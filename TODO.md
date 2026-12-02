@@ -1,1 +1,1 @@
-- Elamite table vs examples disagree (see ~/dev/bin/elamite): ka=𜏌/ki=𜐩 in examples but table K row has I=𜏌 A=𜐩; nu=𜎜 is table U column (nu→ʷOů 𝑢 first); su=𜎒 missing from table; k in hatpak/sušinak₂=𜐵 (3rd of 𜐳𜐲𜐵), n=𜒇 (2nd of 𜒉𜒇)
+- Elamite table vs examples disagree (see ~/dev/bin/elamite): ka=𜏌/ki=𜐩 in examples but table K row has I=𜏌 A=𜐩; nu=𜎜 is table U column (script tries ʷOů first for u); su=𜎒 missing from table; k in hatpak/sušinak₂=𜐵 (3rd of 𜐳𜐲𜐵), n=𜒇 (2nd of 𜒉𜒇)
