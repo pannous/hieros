@@ -16,3 +16,7 @@ Source: ORACC OSL (github.com/oracc/osl 00lib/osl.asl). Both signs are in Unicod
 - Linear Elamite hu-r-t "people" (Puzur-Šušinak: šepk of the hurt of Hatamti) = cuneiform Elamite hu-úr-du 𒄷𒌫𒁺 (dicts/elamite.gloss.tsv 19.210, beside taššup 𒌨𒋗𒌒). Contested: some critics read it as "land" (ert)
 - Linear Elamite has no Unicode block (2021 proposal L2/21-233, revision planned, SEI 2026); installed fonts (LinearElamite.ttf, Elamicon*) use private-use code points (abc/Linear_Elamite.abc: U+E000…)
 - Search the corpus: hatamti-elam.uliege.be
+
+## Linear Elamite Inscription O (LEI 15, Louvre Sb 9382)
+Only LE-corpus text on a clay tablet (with N, R), Susa Donjon, Scheil 1935 MDP 26; possibly pre-Old-Akkadian (<2300 BC), 8 lines, ~43 signs, only ri, ni identified; most signs singletons.
+Purpose speculation: early/proto stage of Linear Elamite (CDLI wiki); not Linear Elamite at all (Desset 2018 "not written with LE signs"; LEI database: script "unknown"); archaicising pseudo-glyphs imitating older writing, no real content (Dahl); a tablet suggests administrative/economic use, but unreadable. Edition: Desset et al. 2026 §2.2.4 pp. 44-47.
