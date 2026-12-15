@@ -11,3 +11,8 @@ Source: ORACC OSL (github.com/oracc/osl 00lib/osl.asl). Both signs are in Unicod
 - tam₆ = DIM₂/GIM 𒁶 U+12076 (MZL 686), Hallock's tam₂ / Stolper's tamₓ[GIM]
 - hal-la-tam₅-ti 𒄬𒆷𒎕𒋾 · hal-tam₆-ti 𒄬𒁶𒋾 (Stolper 2004 writes tam₅, Wiktionary writes tam₆)
 - Other tam values: tam UD 𒌓, tam₂ DAM 𒁮, tam₃ DIM 𒁴, tam₄ TUM 𒌈
+
+## Linear Elamite "people" = hurt / hort (Desset 2022)
+- Linear Elamite hu-r-t "people" (Puzur-Šušinak: šepk of the hurt of Hatamti) = cuneiform Elamite hu-úr-du 𒄷𒌫𒁺 (dicts/elamite.gloss.tsv 19.210, beside taššup 𒌨𒋗𒌒). Contested: some critics read it as "land" (ert)
+- Linear Elamite has no Unicode block (2021 proposal L2/21-233, revision planned, SEI 2026); installed fonts (LinearElamite.ttf, Elamicon*) use private-use code points (abc/Linear_Elamite.abc: U+E000…)
+- Search the corpus: hatamti-elam.uliege.be
