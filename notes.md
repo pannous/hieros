@@ -4,3 +4,10 @@
 - 巳 worm ≈ fetus: 說文 on 包 "象人裹妊，巳在中，象子未成形也" (巳 = the unformed child inside the womb) and on 巳 "巳為蛇，象形" (巳 = snake). Seal 包 𾨮 U+3EA2E is literally a 巳-curl inside 勹. In oracle, slot 巳 is the child-with-arms (not snake-shaped); the snake-shaped 巳 is seal-era. Compare 倮虫 "naked creature" = humans. Render: probes/fetus_snake.png
 - Oracle 汜 󵍂 (U+F5342) = water + 巳, and its 巳 is a square head on a curled, armless tail: the missing link between the child-with-arms 巳 󵉠 and the head-plus-curl signs 󸍩 󸍒 (square head) and 󸍴 󸍬 (round head). So the Shang already drew 巳 as head + curl inside compounds, which supports worm ≈ fetus in the oracle layer too. Render: probes/tuo_vs_worms.png
 - worm ≈ fetus, 它/人/化/匕 series: oracle 它 󵈟 is a snake with head and patterned body; 人 󵃺 and the unidentified bent figures 󸶔󸶢󸶡󸶖󸶣 (uF407D…uF408C, consecutive in the font) are single wriggling strokes between person and worm. Oracle 化 󵅘 = upright + inverted figure (說文 𠤎 "變也，从到人"); oracle 毓 󵌹 (= 育) = mother + head-down child with fluid dots, i.e. birth (說文 𠫓 "不順忽出也，从到子"). The inverted figure marks birth/transformation; 化 is also the word for larval metamorphosis (蠶化, 化生). Render: probes/ta_hua_bi.png, probes/hua_bi_yu.png
+
+## Elamite tam₅ / tam₆ (Haltamti "Elam")
+Source: ORACC OSL (github.com/oracc/osl 00lib/osl.asl). Both signs are in Unicode:
+- tam₅ = PIR₂ 𒎕 U+12395 (MZL 613), Hallock's "PÍR" = Elamite tam; looks like UD
+- tam₆ = DIM₂/GIM 𒁶 U+12076 (MZL 686), Hallock's tam₂ / Stolper's tamₓ[GIM]
+- hal-la-tam₅-ti 𒄬𒆷𒎕𒋾 · hal-tam₆-ti 𒄬𒁶𒋾 (Stolper 2004 writes tam₅, Wiktionary writes tam₆)
+- Other tam values: tam UD 𒌓, tam₂ DAM 𒁮, tam₃ DIM 𒁴, tam₄ TUM 𒌈
