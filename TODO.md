@@ -1,1 +1,2 @@
 - Elamite table vs examples disagree (see ~/dev/bin/elamite): ka=𜏌/ki=𜐩 in examples but table K row has I=𜏌 A=𜐩; nu=𜎜 is table U column (script tries ʷOů first for u); su=𜎒 missing from table; k in hatpak/sušinak₂=𜐵 (3rd of 𜐳𜐲𜐵), n=𜒇 (2nd of 𜒉𜒇)
+- [ ] cuneiformize: ke4 → 𒁲 (DI), expected 𒆤 (KID); find which table/fallback maps it
