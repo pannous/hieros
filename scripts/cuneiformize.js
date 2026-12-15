@@ -132,14 +132,14 @@ map['u%u.sur%sur'] = '𒌏'
 map['u%u.u.reversed%u.reversed'] = '𒌐'
 map['zi%zi'] = '𒍤'
 
-lowers = {
-    '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '7', '₉': '9',
+const SUBSCRIPT_ZERO = 0x2080 // '₀'
+
+function subscriptsToDigits(text) {
+    return text.replace(/[₀-₉]/g, sub => String(sub.charCodeAt(0) - SUBSCRIPT_ZERO))
 }
 
 function norm(text) {
-    for ([dig, big] of lowers) {
-        text = text.replaceAll(dig, big)
-    }
+    text = subscriptsToDigits(text)
     text = text.replace(/1\/3/, '⅓')
     text = text.replace(/2\/3/, '⅔')
     text = text.replace(/^\|/, '')
@@ -267,6 +267,7 @@ function add_variants(trans, glyph, ignore_duplicates = 0) {
     if (glyph[0] == "#")
         return
     if(trans!='\n') trans = trans.trim()
+    trans = subscriptsToDigits(trans) // keys must match norm()ed input
     trans = trans.replace("_", "")
     trans = trans.replace(" x ", "×")
     trans = trans.replace(" /tenu/", "@t") //without space!
