@@ -13,6 +13,8 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 
+SIDE_BEARING = 40  # font units of white space left and right of each rotated sign
+
 
 def set_name(font: TTFont, name_id: int, value: str) -> None:
     name = font["name"]
@@ -47,15 +49,40 @@ def rotate_clockwise_about_bounds(font: TTFont) -> int:
         recording_pen.replay(TransformPen(glyph_pen, transform))
         new_glyph = glyph_pen.glyph()
         glyf[glyph_name] = new_glyph
-        new_glyph.recalcBounds(glyf)
-
-        if glyph_name in hmtx:
-            advance_width, _left_side_bearing = hmtx[glyph_name]
-            hmtx[glyph_name] = (advance_width, getattr(new_glyph, "xMin", 0))
-
         rotated += 1
 
     return rotated
+
+
+def fit_glyphs_to_line(font: TTFont) -> int:
+    """Shrink signs taller than the line, center them in it, and hug each advance to its ink."""
+    os2 = font["OS/2"]
+    top, bottom = os2.sTypoAscender, os2.sTypoDescender
+    glyf = font["glyf"]
+    hmtx = font["hmtx"].metrics
+    shrunk = 0
+
+    for glyph_name in font.getGlyphOrder():
+        glyph = glyf[glyph_name]
+        if glyph.numberOfContours == 0:
+            continue
+        if glyph.isComposite():
+            raise SystemExit(f"{glyph_name}: composite glyph, decompose it before fitting")
+        glyph.recalcBounds(glyf)
+        height = glyph.yMax - glyph.yMin
+        scale = min(1.0, (top - bottom) / height)
+        shrunk += scale < 1
+        coordinates = glyph.coordinates
+        coordinates.scale((scale, scale))
+        glyph.recalcBounds(glyf)
+        coordinates.translate(
+            (SIDE_BEARING - glyph.xMin, (top + bottom - glyph.yMin - glyph.yMax) / 2)
+        )
+        coordinates.toInt()
+        glyph.recalcBounds(glyf)
+        hmtx[glyph_name] = (glyph.xMax + SIDE_BEARING, glyph.xMin)
+
+    return shrunk
 
 
 def rename_font(font: TTFont) -> None:
@@ -76,14 +103,21 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument(
+        "--refit",
+        action="store_true",
+        help="source is already rotated: only fit its glyphs to the line, keep its names",
+    )
     args = parser.parse_args()
 
     font = TTFont(args.source, recalcBBoxes=True, recalcTimestamp=True)
     if "glyf" not in font:
         raise SystemExit("Only TrueType glyf fonts are supported.")
 
-    rotated = rotate_clockwise_about_bounds(font)
-    rename_font(font)
+    if not args.refit:
+        print(f"rotated {rotate_clockwise_about_bounds(font)} glyphs")
+        rename_font(font)
+    print(f"shrunk {fit_glyphs_to_line(font)} glyphs taller than the line")
 
     for table in ("fpgm", "prep", "cvt ", "DSIG"):
         if table in font:
@@ -91,7 +125,6 @@ def main() -> None:
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
     font.save(args.output)
-    print(f"rotated {rotated} glyphs")
     print(args.output)
 
 

@@ -1,0 +1,1 @@
+- ProtoCuneiform90° fonts: signs taller than the line (1566, e.g. stacked numerals) are shrunk individually to fit 800/−200, which loses their size relative to small signs. The alternative is one uniform scale for the whole font (~0.65) that keeps relative sizes and makes every sign smaller. Recommended: keep per-glyph fitting (scripts/rotate_ttf_clockwise.py fit_glyphs_to_line)
