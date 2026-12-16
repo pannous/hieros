@@ -7,7 +7,7 @@ from pathlib import Path
 from fontTools.ttLib import TTFont
 
 FONTS_DIR = Path(__file__).resolve().parent.parent / "fonts"
-ROTATED_FONTS = ["ProtoCuneiform90°.ttf", "ProtoCuneiform90°-dilmun.ttf"]
+ROTATED_FONTS = ["ProtoCuneiform90°.ttf"]
 MAX_SIDE_BEARING = 60  # font units at 1000 upm
 ROUNDING_SLACK = 2
 
