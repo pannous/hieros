@@ -13,7 +13,7 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 
-SIDE_BEARING = 40  # font units of white space left and right of each rotated sign
+SIDE_BEARING = 60  # font units of white space left and right of each rotated sign
 
 
 def set_name(font: TTFont, name_id: int, value: str) -> None:
