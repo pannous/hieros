@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""IVTFF EVA transcription (voynich.eva.txt) as records with page metadata, plus a claim checker.
+"""IVTFF EVA transcription (voynich.zl3b.txt, Zandbergen ZL 3b, with paragraph markup <%> … <$>) as records with page metadata, plus a claim checker.
 
 Every word token carries: folio, line, locus (P paragraph text, L label, C circular, R radial),
 paragraph position (first line / last line), word position in line, and the page variables
@@ -16,7 +16,8 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
-CORPUS = Path(__file__).resolve().parent.parent / "voynich.eva.txt"
+CORPUS = Path(__file__).resolve().parent.parent / "voynich.zl3b.txt"
+PARAGRAPH_START, PARAGRAPH_END = "<%>", "<$>"
 PAGE_HEADER = re.compile(r"^<(f\w+)>\s+<!(.*)>")
 PAGE_VARIABLE = re.compile(r"\$(\w)=(\w+)")
 LINE = re.compile(r"^<(f\w+)\.(\d+),(.)(\w)(\w*)>\s*(.*)$")
@@ -32,8 +33,8 @@ class Token:
     folio: str
     line: int
     locus: str  # P L C R …
-    para_start: bool  # line opens a paragraph (@ or *)
-    para_end: bool  # line closes a paragraph (=)
+    para_start: bool  # line opens a paragraph (<%>)
+    para_end: bool  # line closes a paragraph (<$>)
     line_pos: str  # first / mid / last / only
     I: str
     L: str
@@ -60,7 +61,7 @@ def tokens():
         for i, word in enumerate(words):
             position = ("only" if len(words) == 1 else "first" if i == 0
                         else "last" if i == len(words) - 1 else "mid")
-            yield Token(word, folio, int(number), locus, marker in "@*", marker == "=", position,
+            yield Token(word, folio, int(number), locus, PARAGRAPH_START in text, PARAGRAPH_END in text, position,
                         page.get("I", "?"), page.get("L", "?"), page.get("H", "?"), page.get("Q", "?"))
 
 

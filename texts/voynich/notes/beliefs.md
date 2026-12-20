@@ -26,7 +26,7 @@ Tags: (U) you, (C) Claude, (U+C) both. Facts behind them: facts.md. Others' good
 - (C) Among the first ring signs, 󿐃 behaves like a word-final R/A, 󿐉 like θ (never final), 󿐛 and 󿐜 like rare letters (K, G): a futhark-like order fits the first five better than a b c d e, with 󿐔 = a (vowel), not F.  
 
 ## Calendar and astronomy  
-- (U+C) The zodiac follows a computistical year starting in March (Pisces = mars), as in Easter computus and Paschal tables.  
+- (U+C) The zodiac year started in March (computus, Paschal tables): "mars" sits on Pisces regardless of binding, and the lost f74 right after Sagittarius is where Capricorn and Aquarius (Jan, Feb) would close a March-to-February cycle. Not certain: the start position depends on the f70–f73 bifolia not having moved, and the month names may postdate the rebinding.  
 - (U) The second Aries is a Capricorn drawn like a goat; the second Taurus stands for Aquarius (牛 niú mismatch); the Scorpio lizard may be the Azure Dragon 青龍.  
 - (U+C) The bifolia were reassembled in the wrong order a few decades to a century after writing (later 1400s, before the 17th-c. foliation), so the original layout differed: drawings broken off at the gutter, paint offsets on pages no longer facing, quire marks and the spill stain that ignore the current order (facts.md → Binding order). Any sequence argument (zodiac order, month parity, "reassembled wrongly, see numbers") must use the reconstructed order, not the foliation.  
 - (U) 󿐉 and 󿐔 mark odd and even months (first letters of month labels).  

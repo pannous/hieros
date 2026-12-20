@@ -45,13 +45,13 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - strong positional rules (this corpus, probes/ring_sign_profile.py):  
   EVA q 99% word-initial; y 87% final; m 95% final; r 75% final; l 54% final; k t 84–88% medial; c never final  
 - line is a unit (Currier 1976): line-initial/-final glyph counts differ from mid-line; S/Z-initial words ~0.1× expected at line start; one glyph (m) 85% line-final; no repeated phrase runs across a line break; first word of a line ~1 glyph longer (Vogt 2012)  
-- line-final m/g is a line-wrap effect in language B: 19.9% of B lines that continue the paragraph end in m/g vs 12.7% of paragraph-final lines (our corpus, only 126 paragraph ends detectable, see TODO.md; Bouchard Round 7, ZL transcription, matched panels: 24.6% vs 8.4%)  
+- line-final m/g is a line-wrap effect in language B: 22.2% of B lines that continue the paragraph end in m/g vs 8.4% of paragraph-final lines (ZL 3b, 479 paragraph ends; Bouchard Round 7, matched panels: 24.6% vs 8.4%)  
 - within a line, a word after -n starts with o/qo 36.4% of the time, after -l 27.0% (our corpus; Bouchard Round 7: same sign on all 13 comparable sheets)  
 - across a line break the -y → qo- word coupling (Z = +344 within line) vanishes (Z = +0.07) (arXiv 2612.17262)  
 - trigram repetition 1.2% vs 23% in a genre-matched medieval herbal (anomaly audit)  
 - a bigram chain on the vocabulary regenerates 28.8% of word types vs 3.5–6.6% for matched natural languages (anomaly audit)  
 
-## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py; forum claims, 2026-12-20)  
+## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py on voynich.zl3b.txt; forum claims, 2026-12-20)  
 - totals: daiin 848, ol 559, chedy 508, aiin 500, or 396, qokeedy 307, qokedy 276, qokaiin 266, dain 216, otedy 163, okedy 119, ain 118  
 - daiin thins out from A to B: herbal A 1 word in 21, pharma A 1 in 27, herbal B 1 in 47, bio B 1 in 85, stars B 1 in 91 (Zandbergen)  
 - B marker words: chedy 498× in B, 1× in A; okedy 114× in B, 0× in A; bigram ed 40.4 vs 0.57 per 1000 glyphs (~70×); lk 8.2 vs 0.7 (~12×)  
@@ -62,6 +62,8 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - q is word-initial in 99.4% (33 exceptions in 5432) (Stolfi)  
 - x 41×, eeee 8×, deedy 5× (rare forms; counts vary by transcription)  
 - line-initial words in quire 20: sain 79%, saiin 74%, sar 67%, dair 41%, dain 41%, daiin 40%, dar 30% of their occurrences (~11% expected) (agnosticvoynich)  
+- paragraphs (ZL 3b): 740; 615 (83%) open with a gallows; 372 (50%) opening words occur nowhere else  
+- quire 20: 285 paragraphs, 251 open with a gallows (p 155, t 61, k 20, f 15); 55% of those words are unique in the manuscript (agnosticvoynich: 58/26/9/7%, 57%)  
 - lines made of a single glyph: f66r 31, f49v 26, f76r 9, f75v 6, f69r 5, f1r 3 (plus the f57v ring)  
 - zodiac labels repeat within one ring: okaly and okal 2× on f72r2, otaly 2× on f73r, oteody and ykey 2× on f73v  
 - star labels: f68r1 29 (all stars labelled), f68r2 24, f68r3 12 label lines  
@@ -88,19 +90,21 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - Baresch to Kircher, 21 Apr 1639 (APUG 557 f.353): a first letter went via Moretus ~1637 (lost); Baresch had part of the book copied; he guessed the content was medical  
 - Marci 1665 repeats Raphael Mnishovsky's (d. 1644) story of Rudolf paying 600 ducats; mentions the Roger Bacon attribution without endorsing it  
 - f1r bottom, under UV: "Jacobj à Tepenece" + "No 19"; the noble title dates it after 1608  
-- f116v begins "pox leber" (German, goat's liver; a curse in Hans Sachs); last line written "gasmich" without a space  
+- f116v begins "pox leber" (German, goat's liver; recipe or curse in Hans Sachs); last line written "gasmich" without a space  
 - f9v plant = Viola tricolor (two independent identification lists; Tucker & Talbert dissent: V. bicolor)  
 
 ## Zodiac  
 - 12 zodiac medallions, Capricorn and Aquarius missing, Aries and Taurus doubled (light/dark)  
 - each medallion ringed by nymph figures with star labels; about 30 figures per sign (some 29)  
-- sequence starts with Pisces = "mars"  
+- in the CURRENT binding the zodiac runs Pisces ("mars", f70v2) … Sagittarius ("decebre", f73v); the month names are a later hand, possibly written after the rebinding  
+- "mars" is written on Pisces itself (not on Aries): this pairing holds whatever the page order  
+- f74, cut out (stub, cut mark on f75), followed Sagittarius; quire 12 = the single bifolio f73 (+ lost f74)  
 
 ## f57v ring  
 - cosmological page: 4 concentric text rings, 4 central figures, 4 radial items  
 - one ring = 17 isolated glyphs written 4×: 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠/󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅/󿐌 󿑀  
 - copies differ in 2 of 17 places (f in copies 1–2, p in 3–4; 󿐅 vs 󿐌)  
-- 󿐃 (EVA r) fills two of the 17 places  
+- 󿐃 (EVA r) or SIMILAR sign fills two of the 17 places  
 - the ornate gallows-like sign in each copy is the only glyph leaving its ring band; the four are rotated by a quarter turn each (Pelling)  
 - ring order uncorrelated with text glyph order (ρ = −0.06) and with glyph frequency (ρ = −0.10) (anomaly audit)  
 - in the running text: 󿑩 󿑪 󿑫 󿑀 occur 4–6× each, always standing alone; 󿐛 12×, 󿐜 32× (this corpus)  

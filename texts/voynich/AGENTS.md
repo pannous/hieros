@@ -17,7 +17,8 @@ Many elements are certainly European, but might be understood as a conversion be
 
 
 # Structure  
-voynich.eva.txt                IVTFF transcription with page variables ($I illustration, $L Currier language, $H hand, $Q quire) and locus types (P paragraph, L label, C circular, R radial)  
+voynich.zl3b.txt               Zandbergen ZL 3b (2025), IVTFF 2.0 with paragraph markup <%> … <$>; used by probes  
+voynich.eva.txt                older IVTFF transcription with page variables ($I illustration, $L Currier language, $H hand, $Q quire) and locus types (P paragraph, L label, C circular, R radial)  
 number_abc_mapping.txt         the user's tentative 17-sign f57v ring alphabet (󿐔=0 󿐚=a 󿐉=b 󿐃=c …)  
 
 probes/                        scripts only, no findings  

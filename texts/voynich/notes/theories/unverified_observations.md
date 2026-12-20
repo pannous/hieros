@@ -10,5 +10,4 @@ Codicological and archival details found in one place only; promote to facts.md 
 - Rudolf's accounts: 600 florins to Carl Widemann for "a couple of remarkable books"; link to MS 408 unproven  
 - f2v Nymphaea, f6v Ricinus (two lists in one forum thread; folio of Ricinus disputed)  
 - f88v: first glyphs of the last two lines written before the rest; f115r first 12 lines in another hand; f105r ink change mid-text  
-- quire 20: 183 paragraph-initial gallows words, 57% unique (agnosticvoynich) — our parser marks too few paragraph starts to check  
 - Neal keys in quire 20: p/f words in top lines adjacent 5.4% vs 2.7% chance (Pelling 2026)  
