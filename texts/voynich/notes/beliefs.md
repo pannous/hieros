@@ -28,7 +28,7 @@ Tags: (U) you, (C) Claude, (U+C) both. Facts behind them: facts.md. Others' publ
 ## Calendar and astronomy  
 - (U+C) The zodiac follows a computistical year starting in March (Pisces = mars), as in Easter computus and Paschal tables.  
 - (U) The second Aries is a Capricorn drawn like a goat; the second Taurus stands for Aquarius (牛 niú mismatch); the Scorpio lizard may be the Azure Dragon 青龍.  
-- (U) The pages were bound in the wrong order (now supported by Davis & Layfield 2026).  
+- (U+C) The bifolia were reassembled in the wrong order a few decades to a century after writing (later 1400s, before the 17th-c. foliation), so the original layout differed: drawings broken off at the gutter, paint offsets on pages no longer facing, quire marks and the spill stain that ignore the current order (facts.md → Binding order). Any sequence argument (zodiac order, month parity, "reassembled wrongly, see numbers") must use the reconstructed order, not the foliation.  
 - (U) 󿐉 and 󿐔 mark odd and even months (first letters of month labels).  
 - (U) A 360-day year in groups of 15, starting with Pisces, matches the Chinese agricultural calendar (jieqi).  
 - (C) The month names were added later by a reader of a northern French or Occitan dialect; they date the reader, not the authors.  

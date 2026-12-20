@@ -10,7 +10,19 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - ~240 pages survive of ≥272; 18 of 20 quires; ≥14 folios (28 pages) missing; several foldouts (Rosettes = 6 panels)  
 - quire numbers 1–20 in 15th-c. hand; folio numbers 1–116 in a later hand; binding not original (Collegio Romano period)  
 - later retouching of faded text (Stolfi): f1r f3v f26v f57v f67r2 f71r f72v1 f72v3 f73r  
-- Davis & Layfield 2026: bifolia were probably independent units (singulions) before binding; current order is not original  
+- Davis & Layfield 2026 (Digital Medievalist): bifolia were probably independent units (singulions) before binding; LSA finds the inner faces of a bifolio semantically closest to each other  
+
+## Binding order: physical traces  
+- drawings break off at the current binding: waterspouts on f78v continue across the gutter into pools on its conjoint f81r (Pelling); pictures on f84v and f78r join across a fold → these were facing pages at a former Q13 centrefold  
+- paint offsets: red and blue paint transferred onto pages that do not face them now (f78v↔f81r; blue on f84v↔f78r with an unusual drying pattern); Q13 was painted blue first, green added much later on top  
+- the f84v quire mark sits on a bifolio now flipped and misplaced → quire numbers were written after the scramble  
+- the upper-margin spill stain over quires 1–7 does not follow the current leaf order (f32v stain narrower than f33r) → spill came before the reorder; stain offsets show rebinding while still wet  
+- Quire 9 (f67/f68 foldout): sewn through the wrong fold, quire mark on f67r1 instead of the last verso, unused sewing holes between 67v2 and 67v1  
+- quire marks of Q6 ("9" in "29") and Q3 ("5" in "5t9") have downstrokes continuing onto pages now in another quire  
+- Quire 4: f25/f32 and f26/f31 written by different scribes → hands alternate by bifolio; each bifolio is purely Currier A or purely B  
+- herbal B sunflower-like plants scattered: f33v, f40v, f50r; "chicken scratch" marginalia on f66v (Q8) and f86v3 (Q14) suggest former neighbours  
+- the 17th-c. foliation is written over the stains and follows the current order → reordering happened before ~1600 (Davis: later 1400s rebinding after the spill); f12 cut out after foliation  
+- Pelling's reconstructed Q13: f76 f77 f79 f84 f78 | f81 f75 f80 f82 f83  
 
 ## Provenance  
 - 1639 Georg Baresch letter to Athanasius Kircher: earliest certain mention  
