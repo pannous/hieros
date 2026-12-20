@@ -26,6 +26,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) 4 × 18 = 72 positions, 72 × 5° = 360°; the ring encodes 5-day or 5° steps (pentads).  
 - (C) The pentad reading needs 18, not 17: 4 × 17 = 68 does not divide 360 (5.29 days), 4 × 18 = 72 gives whole 5-day units → supports the un-merger of 󿑫 into two signs.  
 - (C) 4 × 18 equals the Chinese 72 hou grouped by season (4 seasons × 6 jieqi × 3 hou); the "groups of 15" (jieqi) are 3 ring positions each, so 15-day groups and the 4 × 18 ring are one system, not rivals.  
+- (C) Egyptian decans (36 × 10 days, 3 per 30-day month, via Teucer/Abu Ma'shar/Picatrix the medieval "faces", 3 × 10° per sign) are the same triadic design as jieqi/hou at double the unit: decan = 2 pentads, 72 = 2 × 36. The zodiac rings fit the 5/10 grid (10+5, 20+10 on 8 of 12 pages) but show neither 3 × 10 (decans) nor 2 × 15 (jieqi) literally, so they don't decide Egypt/Europe vs China.  
 - (U) 󿑫 is a ligature 󿐀 + 󿐷 (≈ 󿐀 + 󿐁 joined), which explains why i and n are missing as separate ring signs.  
 - (U) The ring starts with a zero 󿐔 followed by a b c …, as 15th-century primers start with ✝ then A B C.  
 - (C) Among the first ring signs, 󿐃 behaves like a word-final R/A, 󿐉 like θ (never final), 󿐛 and 󿐜 like rare letters (K, G): a futhark-like order fits the first five better than a b c d e, with 󿐔 = a (vowel), not F.  

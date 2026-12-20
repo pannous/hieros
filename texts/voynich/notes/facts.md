@@ -98,6 +98,7 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 
 ## Zodiac  
 - 12 zodiac medallions, Capricorn and Aquarius missing, Aries and Taurus doubled (light/dark)  
+- figure labels per zodiac page (ZL 3b, rings = label runs between circular texts): every page has 15 or 30 (one 29); the four half-sign pages (Aries, Taurus) are 10+5 each; full pages 20+10 (f72v1), 19+10+1 (f70v2), 4+16+10 (f73r, f73v), 18+12 (f72v2, f72v3), 5+15+9 (f72r2), 12+11+7 (f72r3); no page has three rings of 10 or two of 15  
 - each medallion ringed by nymph figures with star labels; about 30 figures per sign (some 29)  
 - in the CURRENT binding the zodiac runs Pisces ("mars", f70v2) … Sagittarius ("decebre", f73v); the month names are a later hand, possibly written after the rebinding  
 - "mars" is written on Pisces itself (not on Aries): this pairing holds whatever the page order  
