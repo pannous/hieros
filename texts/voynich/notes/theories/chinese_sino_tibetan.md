@@ -1,4 +1,13 @@
 # Chinese / Sino-Tibetan written phonetically  
+
+## ★ Coarse-phonetic structure: two onset series (probes/onset_coda.py, 2026-12-20)  
+Sound-free, dialect-free evidence of a syllable-internal rule like Chinese co-occurrence constraints.  
+- word = prefix (qo/q/o/y/a) + onset + … + coda; observed/expected onset × coda counts (ZL 3b)  
+- series A — onsets d, s, r (also f, p): prefer codas aiin / aiir / m (d+aiir 3.04, s+aiir 2.90, r+m 2.80, d+aiin 2.31), avoid dy / ey / y / o (d+ey 0.27, s+dy 0.37)  
+- series B — bench onsets ch, sh, cth, ckh, cph, cfh: prefer y / ey / o, avoid aiin / aiir / m (ckh+aiin 0.13, ch+aiir 0.20, sh+aiir 0.23; cth, ckh, cfh + aiir never)  
+- neutral — gallows k, t combine with both (0.8–1.2)  
+- Chinese parallel: Mandarin j q x only before i/ü, z c s and zh ch sh never before them; Middle Chinese avoids labial initial + labial coda → reading: two places of articulation, each with its own rime class (e.g. B palatal/retroflex with -i-like rimes, A dental with nasal rimes)  
+- caveats: gaps mostly 0.2–0.5, not the near-zeros of real Chinese gaps; p/f do not avoid m, so either m ≠ -m or p/f are not labial  
 - Jorge Stolfi (1997–2018): word structure resembles Chinese syllables; tonal language without tone marks  
 - our notes: binomial word lengths, entropy, reduplication (cf. the shi poem); see beliefs.md  
 - https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/  

@@ -7,7 +7,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [verbose cipher](theories/verbose_cipher.md): one sound/letter → several glyphs (aiin, ch, qo as units)  
 
 ## Language  
-- [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones  
+- [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones; ★ two onset series (d/s/r ↔ -aiin/-aiir/-m, bench ↔ -y/-ey/-o), a Chinese-like syllable rule  
 - [Romance dialect of the month names](theories/romance_dialect.md): later annotator, northern French vs Occitan vs Catalan  
 - [Marco Polo circle](theories/marco_polo.md): East Asian calendar/language via the Polos or a Mongol embassy; Voynich MS a later partial copy  
 
