@@ -45,7 +45,7 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - strong positional rules (this corpus, probes/ring_sign_profile.py):  
   EVA q 99% word-initial; y 87% final; m 95% final; r 75% final; l 54% final; k t 84–88% medial; c never final  
 - line is a unit (Currier 1976): line-initial/-final glyph counts differ from mid-line; S/Z-initial words ~0.1× expected at line start; one glyph (m) 85% line-final; no repeated phrase runs across a line break; first word of a line ~1 glyph longer (Vogt 2012)  
-- line-final m/g is a line-wrap effect in language B: 19.9% of B lines that continue the paragraph end in m/g vs 12.7% of paragraph-final lines (our corpus; Bouchard Round 7, ZL transcription, matched panels: 24.6% vs 8.4%)  
+- line-final m/g is a line-wrap effect in language B: 19.9% of B lines that continue the paragraph end in m/g vs 12.7% of paragraph-final lines (our corpus, only 126 paragraph ends detectable, see TODO.md; Bouchard Round 7, ZL transcription, matched panels: 24.6% vs 8.4%)  
 - within a line, a word after -n starts with o/qo 36.4% of the time, after -l 27.0% (our corpus; Bouchard Round 7: same sign on all 13 comparable sheets)  
 - across a line break the -y → qo- word coupling (Z = +344 within line) vanishes (Z = +0.07) (arXiv 2612.17262)  
 - trigram repetition 1.2% vs 23% in a genre-matched medieval herbal (anomaly audit)  
