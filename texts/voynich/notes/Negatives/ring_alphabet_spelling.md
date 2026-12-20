@@ -11,6 +11,7 @@
 
 ## Ring order in the text (probes/alphabet_groups.py, 2026-12-20) — only relevant to the calendar/number reading  
 - the 6 triads (qi) are no more alike in context than random triads: mean similarity 0.279, random ≥ in 57%; only k–p (0.66) are close, as gallows  
+- 十八界 shape (18 dhatu: 6 senses × organ/object/consciousness), probes/alphabet_groups.py: the columns (1st, 2nd, 3rd member of each triad) are no more alike than random (0.268, p 0.92); three consecutive sextets (6 organs | 6 objects | 6 consciousnesses) 0.357, p 0.19 — only the gallows k p t sitting together in the middle sextet  
 - zodiac labels do not count through the alphabet around the ring: Spearman ρ of label position vs ring index of first/second/last sign = +0.08 / −0.02 / −0.16 (26 rings, noise)  
 
 ## Numbering runs in ring order outside f57v (probes/alphabet_runs.py, 2026-12-20)  

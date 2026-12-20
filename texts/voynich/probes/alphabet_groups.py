@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Two tests of the f57v alphabet in the text.
-1. triads(): do the 6 triads (qi of 3 hou) behave alike? (order-dependent: only meaningful for the calendar reading)
+"""Tests of the f57v alphabet in the text.
+1. grouping(): do the 6 triads (qi of 3 hou) behave alike? And the columns (1st, 2nd, 3rd member of each triad), the
+   shape of the 18 dhatu listed per sense)? And
+   three consecutive sextets (the dhatu listed as 6 organs, 6 objects, 6 consciousnesses)? Order-dependent: only meaningful for such readings.
 2. stroke_tails(): abugida test (order-free): if the alphabet signs are radicals and the strokes e a i n h are
    vowel-like marks, every radical should take roughly the same stroke tails."""
 import math
@@ -57,13 +59,13 @@ def stroke_tails():
             print(f"{radical:3} {n:6} " + " ".join(f"{100 * tails[radical][k] / n:6.1f}" for k in columns))
 
 
-def triads():
-    """Each sign gets a context profile (left/right neighbour glyph); signs sharing a triad should be more similar
-    than signs in random triads. Rare signs (<MIN_TOKENS) are left out."""
+def grouping(name, candidate_groups):
+    """Each sign gets a context profile (left/right neighbour glyph); signs sharing a group should be more similar
+    than signs in random groups of the same sizes. Rare signs (<MIN_TOKENS) are left out."""
     profile = profiles()
-    signs = sorted({g for t in TRIADS for g in t if sum(profile[g].values()) >= MIN_TOKENS})
+    signs = sorted({g for t in candidate_groups for g in t if sum(profile[g].values()) >= MIN_TOKENS})
     sim = {(a, b): cosine(profile[a], profile[b]) for a in signs for b in signs}
-    groups = [[g for g in t if g in signs] for t in TRIADS]
+    groups = [[g for g in t if g in signs] for t in candidate_groups]
     groups = [g for g in groups if len(g) > 1]
     observed = mean_within(groups, sim)
     sizes = [len(g) for g in groups]
@@ -73,12 +75,15 @@ def triads():
         random.shuffle(pool)
         it = iter(pool)
         beats += mean_within([[next(it) for _ in range(s)] for s in sizes], sim) >= observed
-    print("triads used:", groups)
-    print(f"mean within-triad context similarity {observed:.3f}; random triads ≥ that: {beats / PERMUTATIONS:.3f}")
+    print(f"\n{name} used:", groups)
+    print(f"mean within-group context similarity {observed:.3f}; random groups ≥ that: {beats / PERMUTATIONS:.3f}")
     for g in groups:
         print("  ", " ".join(g), " ".join(f"{a}-{b} {sim[a, b]:.2f}" for i, a in enumerate(g) for b in g[i + 1:]))
 
 
 if __name__ == "__main__":
-    triads()
+    grouping("triads", TRIADS)
+    grouping("columns", [list(column) for column in zip(*TRIADS)])
+    ring = [g for triad in TRIADS for g in triad]
+    grouping("sextets (6 organs | 6 objects | 6 consciousnesses)", [ring[i:i + 6] for i in range(0, 18, 6)])
     stroke_tails()

@@ -89,3 +89,4 @@ NOT FULL BELIEVS (yet?)
 - (U) The second Aries is a Capricorn drawn like a goat; the second Taurus stands for Aquarius (牛 niú mismatch); the Scorpio lizard may be the Azure Dragon 青龍.  
 
 - (C) Best Chinese-world 17/18 candidate for the f57v alphabet: the Old Uyghur alphabet (18 letters, also counted 17), used by Yuan chancery clerks; the calendar 18s (hou, Earth days) give the count but not signs  
+- (C) The f57v alphabet may be written in the Greek/Semitic letter order by someone whose working script had the Sogdian–Old Uyghur inventory: the slots of daleth, he and teth (dropped in that script) hold the three ring signs almost never used in the text (v, x, @169), and the 17/18 count turns on one sign that is either a letter or a base + mark, as Uyghur shin is samekh + mark. Post hoc, for the user's visual check  
