@@ -6,7 +6,7 @@ Sound-free, dialect-free evidence of a syllable-internal rule like Chinese co-oc
 - series A — onsets d, s, r (also f, p): prefer codas aiin / aiir / m (d+aiir 3.04, s+aiir 2.90, r+m 2.80, d+aiin 2.31), avoid dy / ey / y / o (d+ey 0.27, s+dy 0.37)  
 - series B — bench onsets ch, sh, cth, ckh, cph, cfh: prefer y / ey / o, avoid aiin / aiir / m (ckh+aiin 0.13, ch+aiir 0.20, sh+aiir 0.23; cth, ckh, cfh + aiir never)  
 - neutral — gallows k, t combine with both (0.8–1.2)  
-- Chinese parallel: Mandarin j q x only before i/ü, z c s and zh ch sh never before them; Middle Chinese avoids labial initial + labial coda → reading: two places of articulation, each with its own rime class (e.g. B palatal/retroflex with -i-like rimes, A dental with nasal rimes)  
+- Sinitic parallels (initial–rime restrictions exist in every variety, details differ): Middle Chinese rhyme tables' 等 divisions restrict which initials meet which rimes; labial dissimilation, kept in Cantonese/Yue and Hakka (labial initial turned -m/-p into -n/-t: 凡 faan, 法 faat); Old Mandarin (Zhongyuan Yinyun 1324) has its own restrictions. NOT Mandarin j/q/x — that palatalization is 17th–18th c. and Mandarin-only → reading: two initial series, each with its own rime class  
 - caveats: gaps mostly 0.2–0.5, not the near-zeros of real Chinese gaps; p/f do not avoid m, so either m ≠ -m or p/f are not labial  
 - Jorge Stolfi (1997–2018): word structure resembles Chinese syllables; tonal language without tone marks  
 - our notes: binomial word lengths, entropy, reduplication (cf. the shi poem); see beliefs.md  
