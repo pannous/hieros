@@ -12,6 +12,21 @@ Sound-free, dialect-free evidence of a syllable-internal rule like Chinese co-oc
 - our notes: binomial word lengths, entropy, reduplication (cf. the shi poem); see beliefs.md  
 - https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/  
 
+## ★ Entropy: alphabetic Chinese matches the Voynich h1/h2 (probes/entropy_tonal.py, 2026-12-20)  
+Same method for all: characters plus word space, first 150,000 characters; Chinese romanized syllable by syllable.  
+
+| text | h1 | h2 |  
+|---|---|---|  
+| Voynich EVA | 3.88 | 2.21 |  
+| Latin (Caesar) | 4.02 | 3.31 |  
+| 西遊記 pinyin, tones / toneless | 4.21 / 3.87 | 2.20 / 2.25 |  
+| 紅樓夢 pinyin, tones / toneless | 4.21 / 3.88 | 2.21 / 2.27 |  
+| 西遊記 jyutping, tones / toneless | 4.29 / 3.84 | 2.37 / 2.40 |  
+
+- Toneless Mandarin is almost exactly the Voynich text in both numbers; Cantonese (with -p -t -k -m codas) is close.  
+- Losing the tones lowers h1 (fewer symbols) and barely moves h2. The low h2 comes from the rigid syllable (onset + medial + nucleus + small coda set) written letter by letter, not from the tones.  
+- Not unique to Chinese: any language with a rigid, small syllable inventory written alphabetically (Hawaiian, Japanese romaji, 'Phags-pa-written Mongolian?) is expected low too; still to measure.  
+
 ## Binome test: rhyme yes, alliteration no (probes/onset_coda.py binomes(), 2026-12-20)  
 Chinese two-syllable words favour a shared initial (双声, 参差) or a shared rime (叠韵, 窈窕). Adjacent word pairs in a line, against the same line shuffled 200×:  
 - same coda, other onset: 3704 vs 3380, O/E 1.10 (about 6 SD): adjacent words rhyme  

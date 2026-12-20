@@ -93,3 +93,5 @@ NOT FULL BELIEVS (yet?)
 - (U) The Uyghur letter shapes don't match; the system (inventory, order, positional forms) may have been adopted with an adapted or invented alphabet, as the Mongols adapted Uyghur.  
 - (U) The f49v column o r y c v k s p is the numerals 1–8, read with Chinese number names: yi er san si wu liu qi ba (theories/f49v_numerals.md).  
 - (C) It fits: onsets match for 5 of 8 (二 r, 四 c, 五 v = u, 七 s, 八 p); the ring agrees with it at 1, 5, 6, 7, 8 once the rare x is dropped and m/s swapped; and r = "2" stands at ring slot 12, 十二, so the doubled 󿐃 is no counterexample to the decimal reading. Against: 3 and 6 fit only by coda (-m, -k), and r for 二 (northern) and k for 六 (southern/older) point to different varieties.  
+- (U) A tonal language written without its tones would fit the low second-order entropy.  
+- (C) Measured: toneless pinyin gives h1 3.87 / h2 2.25 against Voynich 3.88 / 2.21 (Latin 4.02 / 3.31); the low h2 comes from the rigid syllable, the tone loss only lowers h1. Other rigid-syllable languages still to be measured.  
