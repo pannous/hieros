@@ -12,6 +12,13 @@ Sound-free, dialect-free evidence of a syllable-internal rule like Chinese co-oc
 - our notes: binomial word lengths, entropy, reduplication (cf. the shi poem); see beliefs.md  
 - https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/  
 
+## Binome test: rhyme yes, alliteration no (probes/onset_coda.py binomes(), 2026-12-20)  
+Chinese two-syllable words favour a shared initial (双声, 参差) or a shared rime (叠韵, 窈窕). Adjacent word pairs in a line, against the same line shuffled 200×:  
+- same coda, other onset: 3704 vs 3380, O/E 1.10 (about 6 SD): adjacent words rhyme  
+- same onset, other coda: 3262 vs 3245, O/E 1.01: no alliteration  
+- both shared: O/E 1.14 (near-repetition, already known)  
+Only half the binome pattern; the rhyme excess may also be the known habit of runs like -dy -dy  
+
 ## Chinese 18s and alphabets vs the f57v alphabet (2026-12-20)  
 - 18 hou per season: 五日谓之候，三候谓之气，六气谓之时 (Suwen 六节藏象论) → 6 qi × 3 hou; seasons start at the 四立 (立春 …), the equinox/solstice (二分二至) opens the 4th qi  
 - 18 Earth days per season: 脾者土也，治中央，常以四时长四脏，各十八日寄治 (Suwen 太阴阳明论): Earth rules the last 18 days of each season, 4 × 18 = 72 days, like each of the other four phases (5 × 72 = 360) — days, not hou, so only a number parallel  
