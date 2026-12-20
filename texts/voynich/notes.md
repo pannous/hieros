@@ -4,3 +4,6 @@
   never a ring letter between, so no "a-l/ph-a-b"; looks like reduplication (f48v9: oly loldy lol) rather than a spelled word  
 - a??ab: only koltoldy (f8r6). a?ab?e / a?b?c?d: 0  
 - ab?c (EVA ld?r): ldar/oldar family, 28 tokens  
+- with 󿐃 (EVA r) read as l (ring slot 11, ≈ 󿑏): al?ab / a?l?ab = 0 hits; r never sits between l…ld  
+- user: "o before a is encouraging": if 󿐔 = ph/F (cf. ᚠ fehu, al'Pha), loldy 󿐚󿐔󿐚󿐉󿐗 reads a·ph·a·b·y ≈ "a(l)phabe-"  
+  (EVA lold 7 tokens; filler in l?ld: o 9×, a 7×)  

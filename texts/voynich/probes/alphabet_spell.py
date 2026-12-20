@@ -17,7 +17,7 @@ EVA_TO_LETTER = {
     "o": "0",  # 󿐔 cross / ain
     "l": "a",  # 󿐚
     "d": "b",  # 󿐉
-    "r": "c",  # 󿐃
+    "r": "l",  # 󿐃 ring positions 3 (c) and 11 (l, ≈ 󿑏); decoded as l, so c is spelled l
     "v": "d",  # 󿐛
     "x": "e",  # 󿐜
     "k": "f",  # 󿐢
