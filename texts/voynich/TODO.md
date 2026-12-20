@@ -1,1 +1,2 @@
 - DONE (voynich.zl3b.txt, ZL 3b with <%> <$>; probes/voynich_corpus.py switched) voynich.eva.txt marks paragraph starts (@P) mostly only at page tops (224 @P0 vs 3607 +P0), so paragraph-level claims (quire 20 Grove words, paragraph-final m/g) cannot be checked exactly; get a transcription with full paragraph markup (e.g. current ZL IVTFF from voynich.nu)  
+- GitHub Dependabot: 8 vulnerabilities on pannous/hieros master (1 critical, 5 high, 2 moderate), probably neolithic-map npm deps — not Voynich-related  
