@@ -16,6 +16,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  
 - [link to the f66r column](theories/f57v_f66r_link.md): 34 = 2 × 17  
 - [Babylonian path of the moon](theories/babylonian_moon_path.md): MUL.APIN's 17-or-18 stations, ambiguous for the same reason (one sign or two)  
+- [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
 ## Structure  
 - [unverified observations](theories/unverified_observations.md): single-source codicology and archive details  
