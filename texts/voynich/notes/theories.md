@@ -16,5 +16,6 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [link to the f66r column](theories/f57v_f66r_link.md): 34 = 2 × 17  
 
 ## Structure  
+- [unverified observations](theories/unverified_observations.md): single-source codicology and archive details  
 - [space-sensitive gallows](theories/space_sensitive_gallows.md): gallows shape and crossbar follow the room above  
 - [misbinding / singulions](theories/singulions_misbinding.md): original order lost in a 15th-c. rebinding  

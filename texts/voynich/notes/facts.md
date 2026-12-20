@@ -51,6 +51,21 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - trigram repetition 1.2% vs 23% in a genre-matched medieval herbal (anomaly audit)  
 - a bigram chain on the vocabulary regenerates 28.8% of word types vs 3.5–6.6% for matched natural languages (anomaly audit)  
 
+## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py; forum claims, 2026-12-20)  
+- totals: daiin 848, ol 559, chedy 508, aiin 500, or 396, qokeedy 307, qokedy 276, qokaiin 266, dain 216, otedy 163, okedy 119, ain 118  
+- daiin thins out from A to B: herbal A 1 word in 21, pharma A 1 in 27, herbal B 1 in 47, bio B 1 in 85, stars B 1 in 91 (Zandbergen)  
+- B marker words: chedy 498× in B, 1× in A; okedy 114× in B, 0× in A; bigram ed 40.4 vs 0.57 per 1000 glyphs (~70×); lk 8.2 vs 0.7 (~12×)  
+- qo- starts 14% of words overall but only 1.2% on the zodiac pages (Pelling)  
+- gallows frequency k > t > p > f (11093, 6998, 1675, 501 incl. bench forms); bench forms ckh 902, cth 921, cph 213, cfh 73  
+- e after gallows: te 1873, ke 4015, but pe 13 and fe 4 (Stolfi)  
+- m follows a or o in 92% of cases (985/1071); g is word-final in 91% (145/159) (Stolfi)  
+- q is word-initial in 99.4% (33 exceptions in 5432) (Stolfi)  
+- x 41×, eeee 8×, deedy 5× (rare forms; counts vary by transcription)  
+- line-initial words in quire 20: sain 79%, saiin 74%, sar 67%, dair 41%, dain 41%, daiin 40%, dar 30% of their occurrences (~11% expected) (agnosticvoynich)  
+- lines made of a single glyph: f66r 31, f49v 26, f76r 9, f75v 6, f69r 5, f1r 3 (plus the f57v ring)  
+- zodiac labels repeat within one ring: okaly and okal 2× on f72r2, otaly 2× on f73r, oteody and ykey 2× on f73v  
+- star labels: f68r1 29 (all stars labelled), f68r2 24, f68r3 12 label lines  
+
 ## Languages and hands  
 - Currier: two statistical "languages" A and B, correlated with hand and section  
 - Davis 2020 (shape of k, DigiPal/Archetype): 5 scribes; hand 1 = language A (herbal A, pharmaceutical); hands 2, 3 = language B; hands alternate by page/bifolio  
@@ -64,6 +79,17 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - f66r: German-like "der Mussteil" near a reclining figure; column of single glyphs and short words  
 - f70v–f73v: month names in a later hand in the zodiac centres: mars aberil may jong iollet augst septe(m)b(r) octe(m)bre nove(m)bre decebre (10 names, Western Romance spelling, Mar–Dec)  
 - f116v: four lines of distorted Latin script ("michiton oladabas …", poxleber, "so nim gei[s]smi[l]ch")  
+
+## Physical and historical, confirmed by a second source  
+- 14 missing folios: f12, f59–64, f74, f91–92, f97–98, f109–110 (voynich.nu; Beinecke catalogue); f12 and f74 cut out, stubs remain  
+- the missing pages were already gone in the photostats Voynich gave Newbold (Pelling; Zandbergen: 12 of 14 lost before the present binding)  
+- 2024 multispectral scans: f1r right margin holds three columns, Latin a–z, Voynich glyphs, a Latin alphabet shifted by one; Davis attributes them to Marci (The Art Newspaper, medievalists.net 2024)  
+- Marci letter (MS 408A, 19 Aug 1665) written by a scribe and only signed by Marci, whose sight had failed  
+- Baresch to Kircher, 21 Apr 1639 (APUG 557 f.353): a first letter went via Moretus ~1637 (lost); Baresch had part of the book copied; he guessed the content was medical  
+- Marci 1665 repeats Raphael Mnishovsky's (d. 1644) story of Rudolf paying 600 ducats; mentions the Roger Bacon attribution without endorsing it  
+- f1r bottom, under UV: "Jacobj à Tepenece" + "No 19"; the noble title dates it after 1608  
+- f116v begins "pox leber" (German, goat's liver; a curse in Hans Sachs); last line written "gasmich" without a space  
+- f9v plant = Viola tricolor (two independent identification lists; Tucker & Talbert dissent: V. bicolor)  
 
 ## Zodiac  
 - 12 zodiac medallions, Capricorn and Aquarius missing, Aries and Taurus doubled (light/dark)  
