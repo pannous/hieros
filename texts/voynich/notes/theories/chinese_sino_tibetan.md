@@ -34,6 +34,23 @@ Same method for all: characters plus word space, first 150,000 characters; Chine
 - A 14th-c. variety sits between: Old Mandarin (no stop codas, -m kept) near modern Mandarin, a southern variety with -p -t -k near Cantonese/Vietnamese, 2.4–2.5.  
 - Caveats: the texts are Ming vernacular novels read in modern or Tang readings, not a 14th-c. text; Wylie spells Tibetan's silent prefixes; Mongolian is modern. Hawaiian and Japanese, the obvious rigid-syllable controls, are not measured.  
 
+## Word ≠ syllable; the qo prefix (2026-12-20)  
+- **How fast new types appear** (probes/entropy_languages.py vocabulary_growth(); distinct types after 5k / 10k / 20k / 37k tokens):  
+  - Voynich words: 1936 / 3325 / 5478 / 8449  
+  - Voynich skeletons (e, a, i removed): 1507 / 2509 / 3867 / 5539  
+  - toneless pinyin syllables: 338 / 360 / 378 / 390  
+  - toned pinyin syllables: 707 / 812 / 921 / 1009  
+  - Tang Middle Chinese syllables: 937 / 1148 / 1353 / 1520  
+  - toneless syllable pairs: 3780 / 6784 / 11527  
+
+  A Voynich word is not one syllable, not even a toned Middle Chinese one. Its vocabulary grows between single syllables and two-syllable words, as expected for one- and two-syllable words mixed (or one syllable plus affixes), which is how Chinese words actually run  
+- **qo-** (15% of text words) binds forward:  
+  - It rarely ends a line (8% of line-final words against 17% mid-line).  
+  - It follows words ending in -y (O/E 1.83) and avoids -n, -l, -r endings (0.33–0.54).  
+  - It alternates with o- and with nothing: qokeey 303, okeey 157, keey 49.  
+
+  By position it is a proclitic or first element: 一 (numeral before a measure word), 以 (instrument, as in 以水煎 "boil with water"), or a recipe verb (去 remove, 入 add). It cannot be the sentence-final 也; the line-final -y/-dy endings (dy O/E 3.6 at line end) fit 也 by position instead. Most common in the bath section (24%), rarest in the herbal (9.5%) and astronomical (6%) sections  
+
 ## Four sound-free angles (probes/phonetic_angles.py, 2026-12-20)  
 - **Signs that swap** (minimal pairs, O/E against glyph frequencies): c/s 9.6 (ch/sh), a/o 7.4, n/r 6.6 (aiin/aiir), m/n 5.9, k/t 4.4, f/p 4.1, l/r 3.9. The gallows form two pairs, {k t} (weight 4698) and {p f}, with p/t weaker: like two places × two manners (the Chinese initial tables run in such rows: p ph b m, t th d n …). ch/sh is one more pair of the same kind (an affricate against a fricative, ts : s?)  
 - **Two ending families**: aiin, aiir and m swap with each other and share an onset profile (cosines 0.88–0.96), while dy, y, ey, o and s form the other family (0.94–0.99); l and r sit between. This fits nasal codas (-n, -ng, -m, freely confused as in dialects that merge them; Mandarin merged -m into -n by the Ming) against open/vowel endings. Shares: nasal-like family about 21% of word ends, against 36% nasal syllables in Mandarin and Cantonese (Cantonese 50 open / 36 nasal / 14 stop)  
@@ -72,6 +89,22 @@ Uses the user's Greek alignment in number_abc_mapping.txt (󿐔 = 0/ω, 󿐚 = �
 - **16 → 18 arhats**: the two additions are appended at the end. The user's alignment has the same shape: ω + α…ξ fill 16 slots (with 󿑫 split), then the two signs with no Greek value, 󿐅/󿐌 (EVA c) and 󿑀 (@172), are appended. In Old Uyghur the two late letters, l (r + hook) and š (s + mark), are also made from older ones. The common arhat pair, Dragon-tamer and Tiger-tamer, are the azure dragon (east) and white tiger (west), the quadrant animals of the 28 lodges  
 - **18 Earth days**: in the oldest scheme (月令), Earth gets one slot, late summer, before 立秋 (Leo 15°); the 4 × 18 version is later (白虎通). A season of 90 days = 72 for its phase + 18 for Earth = 18 hou: two different 18s and two 72s (72 hou, 72 days per phase) in one calendar, easy for an outsider to conflate. On the zodiac pages, rings of 18 figures occur only on Leo (f72v3) and Virgo (f72v2), both 18 + 12; the Earth block falls only in Leo, so this is a number parallel only  
 - **十八界**: the canonical order runs per sense (eye, form, eye-consciousness; ear …), 6 triads like 6 qi × 3 hou; neither the triads, the columns nor the sextets cluster in the text (Negatives/ring_alphabet_spelling.md)  
+
+## Alphabetic writing of Chinese, 13th–15th c. (research 2026-12-20; facts with URLs, unverified marked)  
+- **Tanksuqnama** (Rashid al-Din, Tabriz 1313):  
+  - What survives: volume 1 of 4, one manuscript, Aya Sofya 3596. It is the Mai jue 脉诀 pulse poem with Chinese commentaries, the Chinese verse written in Persian script with Persian glosses set diagonally below.  
+  - Illustrations: 23 (7 anatomical, 8 cosmological in the I Ching tradition, 3 organ–heaven–earth maps, 6 pulse charts). No herbal survives. It was never copied and never left Tabriz/Istanbul. https://comparative-guts.net/arabic-and-persian-materials/ , https://www.academia.edu/76257346/  
+  - The Persian transcriptions record Old Mandarin colloquially. Spellings vary by speaker: some match the capital, some mix in southern features, and the stop codas are inconsistent (Shen Zhongwei, A Phonological History of Chinese, 2020, ch. 8). https://www.cambridge.org/core/books/abs/phonological-history-of-chinese/old-mandarin-the-persian-transcriptions/51D4DE93096B6ED84F10C7FA3546F37A  
+- **Rashid's History of China** spells titles as words: chingsang 丞相, finjan 平章, Sin Shin 先生.  
+- **'Phags-pa (Menggu Ziyun)**: no tones; homophones differing in tone are spelled alike; stop codas gone (獨 = 毒 = tu); one block per syllable. https://babelstone.co.uk/Phags-pa/MengguZiyun.html  
+- **Old Uyghur script**: whole Chinese texts (the Thousand Character Classic) written phonetically, one syllable at a time, in a northwestern dialect. https://www.orientalstudies.ru/eng/images/pdf/p_wmo_2_2015_01_umemura_zieme.pdf  
+- **No Chinese** in the Rasulid Hexaglot, and none in the Codex Cumanicus [unverified]. The Hua-Yi yiyu (1389) writes Mongolian in Chinese characters, the reverse direction.  
+- The only Persian-route proposal for the Voynich manuscript is a blog (voynichrevisionist.com, 2025); there is no peer-reviewed work.  
+- **For the hypothesis:**  
+  - Toneless spelling was the norm in every period system.  
+  - Syllables were written apart there, whereas Voynich words join one or two syllables.  
+  - Stop codas were gone in Old Mandarin and only partly kept in the Persian spellings.  
+  - The one illustrated Chinese medical book in the Ilkhanate has anatomy and pulse charts, no herbal.  
 
 ## Transmission route for Chinese calendar knowledge (verified 2026-12-20)  
 - Zij-i Ilkhani (Nasir al-Din Tusi, Maragha, completed 1272) has a chapter on the Chinese calendar (Tarikh-i Khita), from the Daoist Fu Mengzhi who came with Hülegü; copied into al-Maghribi's zij, later called "Chinese-Uighur" (Ulugh Beg, c. 1445) — Isahaya, SCIAMVS 14 (2013); van Dalen et al., ZGAIW 11 (1997)  

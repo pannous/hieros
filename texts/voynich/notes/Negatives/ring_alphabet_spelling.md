@@ -18,3 +18,7 @@
 - runs of ≥3 ring-successive signs: only "o l d", at chance (word starts 15 vs 12.9 shuffled, isolated glyphs 1 vs 0.8, labels 2 vs 1.1); no list counts through the alphabet  
 - isolated-glyph pairs 52 vs 32.9 shuffled, but the excess is "o l" (split "ol"), not numbering  
 - herbal template crib (probes/phonetic_angles.py template()): no word recurs at the head of herbal pages the way 味/性/毒 would; the most widespread head words are just the commonest words (daiin on 50 pages, enrichment 0.9), the best enrichment is shey 2.1 on 12 pages  
+- zodiac labels as day numbers 初一…/十一…/廿一… (probes/month_isomorph.py days(), decade prefixes + unit suffixes over every ring order, direction and start, against shuffles): 9 of 10 signs at chance; only Leo (f72v3) p 0.01, not significant over 10 signs, and its best reading shows no clean decades  
+- verse (probes/phonetic_angles.py verse()): no section has a fixed words-per-line count (the commonest count covers 15–29% of lines), and line ends rhyme no more on alternate lines (i/i+2) than on adjacent ones  
+- label heads (label_heads()): herbal and pharma labels have no more concentrated endings or starts than the running text; their endings are less concentrated (pharma 40% vs 67%)  
+- recipe formulas (formulas()): no word pair is shared by more than 4 paragraph openings or closings in any section; no fixed 上為細末 / 每服 … formula  

@@ -130,5 +130,31 @@ def main():
         print(f"{name:40} {h1:5.2f} {h2:5.2f} {size:5}")
 
 
+def growth(units, checkpoints=(5_000, 10_000, 20_000, 37_000)):
+    seen, out = set(), []
+    for i, unit in enumerate(units, 1):
+        seen.add(unit)
+        if i in checkpoints:
+            out.append(len(seen))
+    return out
+
+
+def vocabulary_growth():
+    """Is a Voynich word one syllable? Distinct types after 5k–37k tokens: Voynich words (raw, and as skeletons
+    without the strokes e a i), toneless pinyin syllables, and syllable pairs (two-syllable words)."""
+    words = [t.word for t in tokens()]
+    skeleton = [re.sub("[eai]", "", w) or "-" for w in words]
+    syllables = lazy_pinyin(han(CHINESE["西遊記"]), style=Style.NORMAL)
+    toned = lazy_pinyin(han(CHINESE["西遊記"]), style=Style.TONE3)
+    rows = [("Voynich words", words), ("Voynich skeletons (no e a i)", skeleton),
+            ("pinyin syllables, toneless", syllables), ("pinyin syllables, tones", toned),
+            ("Tang Middle Chinese syllables", "".join(unihan_reading(han(CHINESE["西遊記"]), "kTang")).split()),
+            ("pinyin syllable pairs, toneless", [a + b for a, b in zip(syllables[::2], syllables[1::2])])]
+    print("\ndistinct types after 5k / 10k / 20k / 37k tokens")
+    for name, units in rows:
+        print(f"  {name:34}", " ".join(f"{n:6}" for n in growth(units)))
+
+
 if __name__ == "__main__":
     main()
+    vocabulary_growth()
