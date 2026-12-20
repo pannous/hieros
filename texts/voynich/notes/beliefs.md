@@ -24,6 +24,8 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) The f49v column (with Arabic numerals 1–5) and the f57v ring are related (numeral) series: 󿐔 = 0/1 in both.  
 - (U) Several numeral shapes match Brahmi-derived digits (1 ≈ 󿐔 ≈ ၁, 2 ≈ २, 3 ≈ ৩, 4 ≈ ၄, 5 ≈ 𑁖); Myanmar fits best (4 of 7).  
 - (U) 4 × 18 = 72 positions, 72 × 5° = 360°; the ring encodes 5-day or 5° steps (pentads).  
+- (C) The pentad reading needs 18, not 17: 4 × 17 = 68 does not divide 360 (5.29 days), 4 × 18 = 72 gives whole 5-day units → supports the un-merger of 󿑫 into two signs.  
+- (C) 4 × 18 equals the Chinese 72 hou grouped by season (4 seasons × 6 jieqi × 3 hou); the "groups of 15" (jieqi) are 3 ring positions each, so 15-day groups and the 4 × 18 ring are one system, not rivals.  
 - (U) 󿑫 is a ligature 󿐀 + 󿐷 (≈ 󿐀 + 󿐁 joined), which explains why i and n are missing as separate ring signs.  
 - (U) The ring starts with a zero 󿐔 followed by a b c …, as 15th-century primers start with ✝ then A B C.  
 - (C) Among the first ring signs, 󿐃 behaves like a word-final R/A, 󿐉 like θ (never final), 󿐛 and 󿐜 like rare letters (K, G): a futhark-like order fits the first five better than a b c d e, with 󿐔 = a (vowel), not F.  
