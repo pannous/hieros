@@ -27,6 +27,12 @@ Same method for all: characters plus word space, first 150,000 characters; Chine
 - Losing the tones lowers h1 (fewer symbols) and barely moves h2. The low h2 comes from the rigid syllable (onset + medial + nucleus + small coda set) written letter by letter, not from the tones.  
 - Not unique to Chinese: any language with a rigid, small syllable inventory written alphabetically (Hawaiian, Japanese romaji, 'Phags-pa-written Mongolian?) is expected low too; still to measure.  
 
+## Four sound-free angles (probes/phonetic_angles.py, 2026-12-20)  
+- **Signs that swap** (minimal pairs, O/E against glyph frequencies): c/s 9.6 (ch/sh), a/o 7.4, n/r 6.6 (aiin/aiir), m/n 5.9, k/t 4.4, f/p 4.1, l/r 3.9. The gallows form two pairs, {k t} (weight 4698) and {p f}, with p/t weaker: like two places × two manners (the Chinese initial tables run in such rows: p ph b m, t th d n …). ch/sh is one more pair of the same kind (an affricate against a fricative, ts : s?)  
+- **Two ending families**: aiin, aiir and m swap with each other and share an onset profile (cosines 0.88–0.96), while dy, y, ey, o and s form the other family (0.94–0.99); l and r sit between. This fits nasal codas (-n, -ng, -m, freely confused as in dialects that merge them; Mandarin merged -m into -n by the Ming) against open/vowel endings. Shares: nasal-like family about 21% of word ends, against 36% nasal syllables in Mandarin and Cantonese (Cantonese 50 open / 36 nasal / 14 stop)  
+- **Particles by position**: am ends a line in 57 of 71 cases (O/E 6.7), dam 53/77, dy 87/203; line starts favour s- and d- words (sol 36/56, sain, saiin, sar, dor, dair, dain). Candidates for sentence-final particles (也 矣 焉) and sentence openers (夫 若 是 所). Caveat: line-final -m may instead be a scribe's line filler  
+- **Herbal template**: no fixed-formula words at the head of herbal pages (Negatives/ring_alphabet_spelling.md)  
+
 ## Binome test: rhyme yes, alliteration no (probes/onset_coda.py binomes(), 2026-12-20)  
 Chinese two-syllable words favour a shared initial (双声, 参差) or a shared rime (叠韵, 窈窕). Adjacent word pairs in a line, against the same line shuffled 200×:  
 - same coda, other onset: 3704 vs 3380, O/E 1.10 (about 6 SD): adjacent words rhyme  

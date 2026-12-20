@@ -17,3 +17,4 @@
 ## Numbering runs in ring order outside f57v (probes/alphabet_runs.py, 2026-12-20)  
 - runs of ≥3 ring-successive signs: only "o l d", at chance (word starts 15 vs 12.9 shuffled, isolated glyphs 1 vs 0.8, labels 2 vs 1.1); no list counts through the alphabet  
 - isolated-glyph pairs 52 vs 32.9 shuffled, but the excess is "o l" (split "ol"), not numbering  
+- herbal template crib (probes/phonetic_angles.py template()): no word recurs at the head of herbal pages the way 味/性/毒 would; the most widespread head words are just the commonest words (daiin on 50 pages, enrichment 0.9), the best enrichment is shey 2.1 on 12 pages  
