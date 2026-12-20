@@ -12,3 +12,7 @@
 ## Ring order in the text (probes/alphabet_groups.py, 2026-12-20) — only relevant to the calendar/number reading  
 - the 6 triads (qi) are no more alike in context than random triads: mean similarity 0.279, random ≥ in 57%; only k–p (0.66) are close, as gallows  
 - zodiac labels do not count through the alphabet around the ring: Spearman ρ of label position vs ring index of first/second/last sign = +0.08 / −0.02 / −0.16 (26 rings, noise)  
+
+## Numbering runs in ring order outside f57v (probes/alphabet_runs.py, 2026-12-20)  
+- runs of ≥3 ring-successive signs: only "o l d", at chance (word starts 15 vs 12.9 shuffled, isolated glyphs 1 vs 0.8, labels 2 vs 1.1); no list counts through the alphabet  
+- isolated-glyph pairs 52 vs 32.9 shuffled, but the excess is "o l" (split "ol"), not numbering  
