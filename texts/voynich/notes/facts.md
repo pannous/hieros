@@ -31,6 +31,18 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - Collegio Romano (Beckx ex libris) → 1912 Wilfrid Voynich → 1930 Ethel Voynich → 1961 Anne Nill → H.P. Kraus → 1969 Yale  
 - scans online since 2004; full digitisation 2020; multispectral scans of 10 pages 2024  
 
+## Place of origin: the Alpine band, northern Italy – southern Germany (verified 2026-12-20)  
+Each piece below is independent; together they narrow the place to the Alpine band.  
+- vellum 1404–1438 (radiocarbon, Arizona 2009); the consensus range is "southern Germany, Switzerland, northern Italy", all within the Holy Roman Empire then (Wikipedia, citing Zandbergen)  
+- swallowtail (Ghibelline) merlons on the Rosettes castle: mostly a northern-Italian form, closely linked with the Scaliger of Verona from the 14th c.; also found in central Europe (voynich.nu/origin.html)  
+- Brewer (Macquarie): the zodiac symbols, a crown design and the merlons point to "the southern Germanic or northern Italian cultural areas"  
+- German marginalia by early hands: f66r "der Mussteil", f116v "pox leber"  
+- Romance month names in the zodiac centres (aberil, jong, iollet …): a later hand, Western Romance  
+- experts disagree within the band: Panofsky 1954 "produced in Germany"; Toresella puts the herbal style and the script in northern Italy  
+- Zandbergen's summary: "one way to describe the origin … is 'Alpine'", with Italian and German influences (a German in Italy, or people from both regions)  
+- later provenance stays central European: Prague (Rudolf II, Horcicky, Baresch, Marci)  
+- sources: https://www.voynich.nu/origin.html , https://en.wikipedia.org/wiki/Voynich_manuscript , https://www.iflscience.com/the-voynich-manuscript-appears-to-follow-zipfs-law-could-it-be-a-real-language-79136  
+
 ## Sections (conventional)  
 - herbal 126 pp, astronomical/astrological 17 (incl. zodiac f70v–f73v), balneological ("biological") 20, cosmological 14 (incl. Rosettes, f57v), pharmaceutical 16, recipes ("stars") 25, text-only 8  
 
