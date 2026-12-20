@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""IVTFF EVA transcription (voynich.eva.txt) as records with page metadata, plus a claim checker.
+
+Every word token carries: folio, line, locus (P paragraph text, L label, C circular, R radial),
+paragraph position (first line / last line), word position in line, and the page variables
+I (illustration: H herbal, A astro, Z zodiac, B bio, C cosmo, P pharma, S stars, T text),
+L (Currier language), H (hand), Q (quire).
+
+usage: voynich_corpus.py REGEX [--by FIELD] [--where FIELD=VALUE ...] [--glyphs]
+  REGEX is matched against whole EVA words (re.fullmatch), or against glyph sequences with --glyphs (re.search).
+  e.g.  voynich_corpus.py daiin --by L          voynich_corpus.py 'q.*' --by line_pos
+        voynich_corpus.py '.*m' --where locus=P --by line_pos"""
+import argparse
+import re
+from collections import Counter
+from dataclasses import dataclass
+from pathlib import Path
+
+CORPUS = Path(__file__).resolve().parent.parent / "voynich.eva.txt"
+PAGE_HEADER = re.compile(r"^<(f\w+)>\s+<!(.*)>")
+PAGE_VARIABLE = re.compile(r"\$(\w)=(\w+)")
+LINE = re.compile(r"^<(f\w+)\.(\d+),(.)(\w)(\w*)>\s*(.*)$")
+INLINE_COMMENT = re.compile(r"<[^>]*>")
+ALTERNATIVE = re.compile(r"\[([^:\]]*):[^\]]*\]")  # keep the first reading of [a:b]
+WORD_SPLIT = re.compile(r"[.,\s]+")
+GLYPH = re.compile(r"@\d+;|.")
+
+
+@dataclass
+class Token:
+    word: str
+    folio: str
+    line: int
+    locus: str  # P L C R …
+    para_start: bool  # line opens a paragraph (@ or *)
+    para_end: bool  # line closes a paragraph (=)
+    line_pos: str  # first / mid / last / only
+    I: str
+    L: str
+    H: str
+    Q: str
+
+
+def clean(text):
+    text = INLINE_COMMENT.sub("", text)
+    text = ALTERNATIVE.sub(lambda m: m.group(1), text)
+    return re.sub(r"[{}!*?']", "", text)
+
+
+def tokens():
+    page = {}
+    for raw in CORPUS.read_text().splitlines():
+        if header := PAGE_HEADER.match(raw):
+            page = dict(PAGE_VARIABLE.findall(header.group(2)))
+            continue
+        if not (line := LINE.match(raw)):
+            continue
+        folio, number, marker, locus, _, text = line.groups()
+        words = [w for w in WORD_SPLIT.split(clean(text)) if w]
+        for i, word in enumerate(words):
+            position = ("only" if len(words) == 1 else "first" if i == 0
+                        else "last" if i == len(words) - 1 else "mid")
+            yield Token(word, folio, int(number), locus, marker in "@*", marker == "=", position,
+                        page.get("I", "?"), page.get("L", "?"), page.get("H", "?"), page.get("Q", "?"))
+
+
+def glyphs(word):
+    return GLYPH.findall(word)
+
+
+def check(pattern, by=None, where=(), as_glyphs=False):
+    regex = re.compile(pattern)
+    filters = [f.split("=", 1) for f in where]
+    selected = [t for t in tokens() if all(str(getattr(t, k)) == v for k, v in filters)]
+    matches = [t for t in selected if (regex.search(t.word) if as_glyphs else regex.fullmatch(t.word))]
+    print(f"/{pattern}/ {' '.join(where)}: {len(matches)} of {len(selected)} tokens, "
+          f"{len({t.word for t in matches})} types")
+    if by:
+        total, hit = Counter(getattr(t, by) for t in selected), Counter(getattr(t, by) for t in matches)
+        for key, n in hit.most_common():
+            print(f"  {by}={key:8} {n:6}  ({100 * n / total[key]:.2f}% of {total[key]})")
+    print("  top:", Counter(t.word for t in matches).most_common(12))
+    return matches
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser()
+    cli.add_argument("pattern")
+    cli.add_argument("--by")
+    cli.add_argument("--where", nargs="*", default=[])
+    cli.add_argument("--glyphs", action="store_true")
+    args = cli.parse_args()
+    check(args.pattern, args.by, args.where, args.glyphs)

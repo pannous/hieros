@@ -1,4 +1,14 @@
-# Voynich manuscript — ruled out or refuted  
+# Voynich manuscript — bad theories
+Theories we don't follow (with the reason) and refuted ones. Good ones: ../theories.md.
+
+## Open, but we don't follow them (details in theories/)
+- [hoax / meaningless](theories/hoax_meaningless.md): topic–hand–illustration clusters and cross-line structure argue for meaning
+- [glossolalia](theories/glossolalia.md): untestable; strict word grammar is unlike free babbling
+- [constructed language](theories/constructed_language.md): no a-priori category structure visible
+- [abbreviated Latin](theories/abbreviated_latin.md): entropy and fixed glyph positions are unlike Latin, abbreviated or not
+- [other languages](theories/other_languages.md): German (Carnia), Hebrew, Ukrainian, Nahuatl: no reproducible readings
+- [single author](theories/single_author.md): Davis's paleography and A/B by bifolio point to several scribes
+- [f57v cipher wheel](theories/f57v_cipher_wheel.md): ring order unrelated to text glyph use; ring-only signs never used in text  
 
 ## By the physical evidence  
 - modern forgery by Voynich; 16th-c. hoax by Dee/Kelley: parchment 1404–1438 and matching ink make both very unlikely (old blank vellum remains a loophole)  

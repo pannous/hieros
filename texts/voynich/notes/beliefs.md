@@ -1,6 +1,6 @@
 # Voynich manuscript — what we believe  
 Plausible (partial) insights whose alternatives are much less likely. Not proven: each line says why we hold it.  
-Tags: (U) you, (C) Claude, (U+C) both. Facts behind them: facts.md. Others' published proposals: theories.md.  
+Tags: (U) you, (C) Claude, (U+C) both. Facts behind them: facts.md. Others' good proposals: theories.md; ones we reject: Negatives/bad_theories.md.  
 
 ## The text  
 - (U+C) It encodes something meaningful, not random babble: Zipf, topic clusters matching illustrations and hands, strict and productive word grammar. Alternatives (self-citation generator, glossolalia) reproduce some statistics but fail others (word boundary, cross-line information).  
