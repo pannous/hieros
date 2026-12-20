@@ -12,7 +12,7 @@ Sound-free, dialect-free evidence of a syllable-internal rule like Chinese co-oc
 - our notes: binomial word lengths, entropy, reduplication (cf. the shi poem); see beliefs.md  
 - https://www.ic.unicamp.br/~stolfi/voynich/02-01-18-chinese-redux/  
 
-## ★ Entropy: alphabetic Chinese matches the Voynich h1/h2 (probes/entropy_tonal.py, 2026-12-20)  
+## ★ Entropy: alphabetic Chinese matches the Voynich h1/h2 (probes/entropy_languages.py, 2026-12-20)  
 Same method for all: characters plus word space, first 150,000 characters; Chinese romanized syllable by syllable.  
 
 | text | h1 | h2 |  
@@ -22,10 +22,17 @@ Same method for all: characters plus word space, first 150,000 characters; Chine
 | 西遊記 pinyin, tones / toneless | 4.21 / 3.87 | 2.20 / 2.25 |  
 | 紅樓夢 pinyin, tones / toneless | 4.21 / 3.88 | 2.21 / 2.27 |  
 | 西遊記 jyutping, tones / toneless | 4.29 / 3.84 | 2.37 / 2.40 |  
+| 西遊記 pinyin toneless, zh ch sh ng as one letter | 3.92 | 2.39 |  
+| 西遊記 Sino-Vietnamese readings, tones / toneless | 4.66 / 4.06 | 2.80 / 2.50 |  
+| 西遊記 Tang Middle Chinese readings (Unihan kTang, 90% covered) | 4.37 | 2.64 |  
+| Tibetan, classical (Blue Annals, Milarepa), Wylie | 4.12 | 2.93 |  
+| Mongolian, modern Khalkha, Cyrillic | 4.43 | 3.49 |  
 
 - Toneless Mandarin is almost exactly the Voynich text in both numbers; Cantonese (with -p -t -k -m codas) is close.  
 - Losing the tones lowers h1 (fewer symbols) and barely moves h2. The low h2 comes from the rigid syllable (onset + medial + nucleus + small coda set) written letter by letter, not from the tones.  
-- Not unique to Chinese: any language with a rigid, small syllable inventory written alphabetically (Hawaiian, Japanese romaji, 'Phags-pa-written Mongolian?) is expected low too; still to measure.  
+- Ranking: Mandarin 2.2–2.4 < Cantonese 2.4 < Sino-Vietnamese 2.5 < Tang Middle Chinese 2.6 < Tibetan 2.9 < Latin 3.3 < Mongolian 3.5. Only the Sinitic readings come near the Voynich text; the Yuan court's other languages do not. Pinyin's digraphs account for 0.14 of its low h2.  
+- A 14th-c. variety sits between: Old Mandarin (no stop codas, -m kept) near modern Mandarin, a southern variety with -p -t -k near Cantonese/Vietnamese, 2.4–2.5.  
+- Caveats: the texts are Ming vernacular novels read in modern or Tang readings, not a 14th-c. text; Wylie spells Tibetan's silent prefixes; Mongolian is modern. Hawaiian and Japanese, the obvious rigid-syllable controls, are not measured.  
 
 ## Four sound-free angles (probes/phonetic_angles.py, 2026-12-20)  
 - **Signs that swap** (minimal pairs, O/E against glyph frequencies): c/s 9.6 (ch/sh), a/o 7.4, n/r 6.6 (aiin/aiir), m/n 5.9, k/t 4.4, f/p 4.1, l/r 3.9. The gallows form two pairs, {k t} (weight 4698) and {p f}, with p/t weaker: like two places × two manners (the Chinese initial tables run in such rows: p ph b m, t th d n …). ch/sh is one more pair of the same kind (an affricate against a fricative, ts : s?)  

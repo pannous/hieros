@@ -96,3 +96,4 @@ NOT FULL BELIEVS (yet?)
 - (U) A tonal language written without its tones would fit the low second-order entropy.  
 - (C) Measured: toneless pinyin gives h1 3.87 / h2 2.25 against Voynich 3.88 / 2.21 (Latin 4.02 / 3.31); the low h2 comes from the rigid syllable, the tone loss only lowers h1. Other rigid-syllable languages still to be measured.  
 - (C) The ending families aiin/aiir/m (swapping freely, same onset profile) look like nasal codas (-n/-ng/-m) confused as in merging dialects; the gallows pair up {k t} {p f} like two places × two manners; am/dam close lines like final particles. Coarse, sound-free, consistent with a Chinese-type syllable.  
+- (C) Controls: Tibetan (2.93) and Mongolian (3.49) do not reach the Voynich h2 (2.21); Sinitic readings do (Mandarin 2.25, Cantonese 2.40, Sino-Vietnamese 2.50, Tang Middle Chinese 2.64). Among the Yuan court's languages, only a Chinese variety fits the entropy.  
