@@ -31,4 +31,5 @@ notes/                         Claude's notes; never write into the user's notes
   theories.md                  short index of good open theories → one file each in notes/theories/  
   <topic>.md                   positive findings of a task (e.g. ring_alphabet_spelling.md)  
   Negatives/                   all negative findings, same file name as the positive note  
+    facts.md                   checked claims that do not hold  
     bad_theories.md            theories we don't follow and refuted ones, one short reason each → details in Negatives/theories/  
