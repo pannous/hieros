@@ -66,6 +66,7 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - quire 20: 285 paragraphs, 251 open with a gallows (p 155, t 61, k 20, f 15); 55% of those words are unique in the manuscript (agnosticvoynich: 58/26/9/7%, 57%)  
 - word inventory under variant merges (ZL 3b running text, probes/variant_merge.py): raw 7,537 types, 147 / 1,441 / 4,106 types cover 50 / 80 / 90%; after sh=ch, e-runs, i-runs, f=k p=t, cKh=K, dropping paragraph-initial gallows: 5,491 types, 80 / 618 / 2,060; adding qo-=o- and a=o: 4,592 types, 50 / 378 / 1,304  
 - 38% of the hapax (1,419 of 3,781 after plausible merges) split into two of the 500 commonest words; shuffled-glyph control 1%  
+- Currier A and B share most of their vocabulary (ZL 3b, after plausible merges): 73.7% of B tokens are words that also occur in A; mixing equal A and B samples adds only +6.7% distinct words (B|B control 0%); per 5,000 tokens A has 1,586 types, B 1,314 (A is the more varied one); B's frequent B-only words are all -edy (qokedy, otedy, okedy, lchedy, qotedy, kedy)  
 - lines made of a single glyph: f66r 31, f49v 26, f76r 9, f75v 6, f69r 5, f1r 3 (plus the f57v ring)  
 - zodiac labels repeat within one ring: okaly and okal 2× on f72r2, otaly 2× on f73r, oteody and ykey 2× on f73v  
 - star labels: f68r1 29 (all stars labelled), f68r2 24, f68r3 12 label lines  
