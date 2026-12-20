@@ -99,3 +99,5 @@ NOT FULL BELIEVS (yet?)
 - (C) Controls: Tibetan (2.93) and Mongolian (3.49) do not reach the Voynich h2 (2.21); Sinitic readings do (Mandarin 2.25, Cantonese 2.40, Sino-Vietnamese 2.50, Tang Middle Chinese 2.64). Among the Yuan court's languages, only a Chinese variety fits the entropy.  
 - (U) Look for idioms or formulas common at the time; the qo prefix could map to something like 一 yi / 也 ye / 去 qu.  
 - (C) No recipe formulas or fixed openings/closings found. By position qo- is a forward-binding first element (一, 以, 去 …), not 也; the line-final -y/-dy endings fit 也 better. Voynich words are one or two syllables, not one.  
+- (U) The Marco Polo route is more plausible than the Persian one: the Venice connection, and about 100 years of copying that corrupted the message.  
+- (C) Agreed, with a sharper version: Padua. Pietro d'Abano recorded Polo's star observations and drawings c. 1303 in a medical-astrological work, and Abano is a spa town, so astrology, medicine and baths had a Polo source in the Venice–Padua area. The routes are not exclusive: the Polos came home through Tabriz.  
