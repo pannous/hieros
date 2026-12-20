@@ -149,3 +149,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - Davis 2020, Manuscript Studies 5(1) doi:10.1353/mns.2020.0011  
 - arXiv 2612.17262 (line-wrap effects, preprint)  
 - https://github.com/alxbouchard/voynich-research (Round 7 SUMMARY_EN.md; checked with probes/voynich_corpus.py)  
+# Facts about Marco Polo  
+Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
+Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
+- f48v line 3 (Yale scan, IIIF 1006169, checked by eye 2026-12-20): left of the flower alchey.kor.y.keody.olkeeey.chody.chedy.daly, right okeeor.aiin.otar,air,am, as in ZL; the first word has five glyphs a l ch e y (no d). The text wraps around both flower heads, so the flowers were drawn before the text. Stolfi: same plant as pharma f89v1, whose nine labels (okoraldy, otchar, olaiin …) do not occur on f48v  
