@@ -155,6 +155,22 @@ def vocabulary_growth():
         print(f"  {name:34}", " ".join(f"{n:6}" for n in growth(units)))
 
 
+def repeats():
+    """Identical neighbours: Voynich words in a line vs toneless pinyin syllables (homophones, reduplication)."""
+    words = [t.word for t in tokens()]
+    syllables = lazy_pinyin(han(CHINESE["西遊記"]), style=Style.NORMAL)
+    toned = lazy_pinyin(han(CHINESE["西遊記"]), style=Style.TONE3)
+    print("\nidentical neighbours per 1000 pairs (observed / expected from frequencies)")
+    for name, units in (("Voynich words", words), ("pinyin syllables, toneless", syllables),
+                        ("pinyin syllables, tones", toned)):
+        n = len(units) - 1
+        same = sum(a == b for a, b in zip(units, units[1:]))
+        freq = Counter(units)
+        expected = sum((c / len(units)) ** 2 for c in freq.values()) * n
+        print(f"  {name:28} {1000 * same / n:5.1f}  O/E {same / expected:.2f}")
+
+
 if __name__ == "__main__":
     main()
     vocabulary_growth()
+    repeats()

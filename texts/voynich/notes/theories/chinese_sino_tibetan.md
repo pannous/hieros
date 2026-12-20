@@ -44,6 +44,7 @@ Same method for all: characters plus word space, first 150,000 characters; Chine
   - toneless syllable pairs: 3780 / 6784 / 11527  
 
   A Voynich word is not one syllable, not even a toned Middle Chinese one. Its vocabulary grows between single syllables and two-syllable words, as expected for one- and two-syllable words mixed (or one syllable plus affixes), which is how Chinese words actually run  
+- **Repeated neighbours** (repeats()): the Voynich text has identical neighbouring words at 7.8 per 1000 pairs (O/E 2.53 against word frequencies). Chinese syllables in 西遊記 run 9.1 per 1000 with tones (O/E 2.29, reduplication like 青青, 漸漸) and 11.7 without (homophones added). The famous Voynich repeats are within the normal Chinese rate  
 - **qo-** (15% of text words) binds forward:  
   - It rarely ends a line (8% of line-final words against 17% mid-line).  
   - It follows words ending in -y (O/E 1.83) and avoids -n, -l, -r endings (0.33–0.54).  
