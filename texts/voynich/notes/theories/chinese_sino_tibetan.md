@@ -24,3 +24,9 @@ Sound-free, dialect-free evidence of a syllable-internal rule like Chinese co-oc
 - Greek: Chioniades (c. 1300, Trebizond/Tabriz) translated Persian tables; Chrysococces' Persian Syntaxis (1347, Constantinople) adapts the Zij-i Ilkhani itself (Mercier 1984); Meliteniotes' Tribiblos (c. 1350) repeats it — whether the Chinese chapter came along is unverified  
 - European frame for "letters = signs": Sefer Yetzirah (pre-10th c., widely read in medieval Europe) assigns the 22 Hebrew letters to 3 elements, 7 planets, 12 signs/months (from memory)  
 - https://www.ensani.ir/file/download/article/1601981657-10316-98-14.pdf , http://constantinople.ehw.gr/Forms/fLemmaBody.aspx?lemmaid=7601  
+
+## Which Chinese? Lost varieties and alphabetic precedents (2026-12-20, from memory)  
+- documented varieties are a small sample: Middle Chinese (Qieyun 601) is a literary compromise of categories, not a spoken dialect; Old Mandarin (Zhongyuan Yinyun 1324) gives categories, not sounds; Yang Xiong's Fangyan (c. 1st c. BCE) shows regional diversity in words only  
+- lost or inferred: ancestors of Min (not derivable from the Qieyun), Wu, Yue, Hakka, Gan, Xiang; Old Northwest Chinese (Gansu/Dunhuang), known only through Tibetan-script spellings; Yuan-era "Han'er" Mongol-mixed Chinese, in traces in documents and plays; undocumented trade/frontier speech of the Silk Road and Mongol camps  
+- precedents for Chinese written in a foreign alphabet without tones, in or near the period: Tibetan-script Chinese (Dunhuang, 8th–10th c.), 'Phags-pa Chinese (Menggu Ziyun, c. 1308), later Hangul transcriptions (15th c.) and Arabic-script Chinese (later called Xiao'erjing)  
+- consequence: a phonetic Chinese would reflect the variety the scribe heard, through the scribe's own ear → test only variety-invariant structure (monosyllables, small coda set, initial–rime restrictions), never reconstructed sound values  
