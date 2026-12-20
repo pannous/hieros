@@ -6,3 +6,4 @@
 - "ed >125× more common in B": we measure ~70×; "lk 20× rarer in A": we measure ~12× (direction holds, size doesn't)  
 - "okaly 3× on f72r2": we find 2× (+ okal 2×)  
 - Bax "40 of 64 star labels = 70%": arithmetic error (62%)  
+- spelling-variant merges do NOT shrink the whole inventory to syllabary size: even with all 8 merges 4,592 types and 3,145 hapax remain (probes/variant_merge.py)  

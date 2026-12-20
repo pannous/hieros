@@ -64,6 +64,8 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - line-initial words in quire 20: sain 79%, saiin 74%, sar 67%, dair 41%, dain 41%, daiin 40%, dar 30% of their occurrences (~11% expected) (agnosticvoynich)  
 - paragraphs (ZL 3b): 740; 615 (83%) open with a gallows; 372 (50%) opening words occur nowhere else  
 - quire 20: 285 paragraphs, 251 open with a gallows (p 155, t 61, k 20, f 15); 55% of those words are unique in the manuscript (agnosticvoynich: 58/26/9/7%, 57%)  
+- word inventory under variant merges (ZL 3b running text, probes/variant_merge.py): raw 7,537 types, 147 / 1,441 / 4,106 types cover 50 / 80 / 90%; after sh=ch, e-runs, i-runs, f=k p=t, cKh=K, dropping paragraph-initial gallows: 5,491 types, 80 / 618 / 2,060; adding qo-=o- and a=o: 4,592 types, 50 / 378 / 1,304  
+- 38% of the hapax (1,419 of 3,781 after plausible merges) split into two of the 500 commonest words; shuffled-glyph control 1%  
 - lines made of a single glyph: f66r 31, f49v 26, f76r 9, f75v 6, f69r 5, f1r 3 (plus the f57v ring)  
 - zodiac labels repeat within one ring: okaly and okal 2× on f72r2, otaly 2× on f73r, oteody and ykey 2× on f73v  
 - star labels: f68r1 29 (all stars labelled), f68r2 24, f68r3 12 label lines  

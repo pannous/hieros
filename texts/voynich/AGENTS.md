@@ -25,6 +25,7 @@ probes/                        scripts only, no findings
   voynich_corpus.py            parser + claim checker: `python3 probes/voynich_corpus.py REGEX --by L --where locus=P`  
   alphabet_spell.py            decode words with the ring alphabet, search Latin-letter patterns  
   ring_sign_profile.py         frequency and word position of each ring sign  
+  variant_merge.py             word inventory after merging likely spelling variants (monosyllable test)  
 
 notes/                         Claude's notes; never write into the user's notes (voynich.md, notes_and_opinions.txt, docs/)  
   facts.md                     verified facts only: forum claims enter after checking with voynich_corpus.py or a 2nd independent source  
