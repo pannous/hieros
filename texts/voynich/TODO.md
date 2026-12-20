@@ -1,0 +1,1 @@
+- voynich.eva.txt marks paragraph starts (@P) mostly only at page tops (224 @P0 vs 3607 +P0), so paragraph-level claims (quire 20 Grove words, paragraph-final m/g) cannot be checked exactly; get a transcription with full paragraph markup (e.g. current ZL IVTFF from voynich.nu)  
