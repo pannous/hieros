@@ -118,6 +118,7 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - the alphabet in the running text (probes/ring_sign_profile.py, ZL 3b): all 16 distinct signs occur; 10 are ordinary glyphs, 6 are rare (v 15, x 41, @169–@172 5–6 tokens each); they cover 56.2% of glyph tokens; outside: e 10.5%, h 9.3% (mostly in ch/sh), a 7.6%, i 6.2%, s 3.8%, n 3.2%, q 2.8%  
 - coverage with equivalences (cumulative): + i, n (inside 󿑫) 65.6%; + q (≈ 󿑀) 68.4%; + s (≈ 󿑏/󿐃) 72.2%; + h (ch/sh pedestal) 81.4%; + e (c-stroke) 91.9%; + a (≈ o) 99.6%  
 - the text writes "iin" 4,317× and "in" 6,046× (substring counts, ZL 3b) — the strokes that the ring sign 󿑫 joins into one ligature  
+- stroke tails per radical (probes/alphabet_groups.py, strokes = e a i n h): o, y, l, r, q, m take almost none (90–100% bare); c and s take h/he (the ch/sh bench, 72–83%); k and t take e-runs (e, ee 26–34%) and a/aiin; d takes a/aiin/ain (29%) but no e; p and f mostly bare  
 - 󿐃 (EVA r) or SIMILAR sign fills two of the 17 places  
 - the ornate gallows-like sign in each copy is the only glyph leaving its ring band; the four are rotated by a quarter turn each (Pelling)  
 - ring order uncorrelated with text glyph order (ρ = −0.06) and with glyph frequency (ρ = −0.10) (anomaly audit)  
