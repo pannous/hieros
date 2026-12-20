@@ -15,3 +15,20 @@ FACTS:
 Whatever this document is, it is not directly a European language.  
 Many elements are certainly European, but might be understood as a conversion between European and an unknown system, So everything needs to be understood "in the light of" the Central European context of ≈  
 
+
+# Structure  
+voynich.eva.txt                IVTFF transcription with page variables ($I illustration, $L Currier language, $H hand, $Q quire) and locus types (P paragraph, L label, C circular, R radial)  
+number_abc_mapping.txt         the user's tentative 17-sign f57v ring alphabet (󿐔=0 󿐚=a 󿐉=b 󿐃=c …)  
+
+probes/                        scripts only, no findings  
+  voynich_corpus.py            parser + claim checker: `python3 probes/voynich_corpus.py REGEX --by L --where locus=P`  
+  alphabet_spell.py            decode words with the ring alphabet, search Latin-letter patterns  
+  ring_sign_profile.py         frequency and word position of each ring sign  
+
+notes/                         Claude's notes; never write into the user's notes (voynich.md, notes_and_opinions.txt, docs/)  
+  facts.md                     verified facts only: forum claims enter after checking with voynich_corpus.py or a 2nd independent source  
+  beliefs.md                   what the user and Claude believe, tagged (U) (C) (U+C), each with its reason  
+  theories.md                  short index of good open theories → one file each in notes/theories/  
+  <topic>.md                   positive findings of a task (e.g. ring_alphabet_spelling.md)  
+  Negatives/                   all negative findings, same file name as the positive note  
+    bad_theories.md            theories we don't follow and refuted ones, one short reason each → details in Negatives/theories/  
