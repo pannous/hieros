@@ -1,3 +1,6 @@
 [submodule "docs"]
 	path = docs
 	url = git@github.com:pannous/hieros.wiki.git
+[submodule "dicts/strongs"]
+	path = dicts/strongs
+	url = https://github.com/openscriptures/strongs.git
