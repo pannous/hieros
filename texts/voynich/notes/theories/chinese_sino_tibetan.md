@@ -16,7 +16,13 @@ Sound-free, dialect-free evidence of a syllable-internal rule like Chinese co-oc
 - 18 hou per season: 五日谓之候，三候谓之气，六气谓之时 (Suwen 六节藏象论) → 6 qi × 3 hou; seasons start at the 四立 (立春 …), the equinox/solstice (二分二至) opens the 4th qi  
 - 18 Earth days per season: 脾者土也，治中央，常以四时长四脏，各十八日寄治 (Suwen 太阴阳明论): Earth rules the last 18 days of each season, 4 × 18 = 72 days, like each of the other four phases (5 × 72 = 360) — days, not hou, so only a number parallel  
 - alphabets did exist: 'Phags-pa script, made for Kublai, official 1269, 41 letters per the Yuan shi (letters listed in Fashu Kao 1334) — Polo's time and court; the Song rhyme tables' 36 字母 "letter mothers" (initials, from Shouwen's 30), grouped by place of articulation; the 10 stems 甲乙丙丁 … serve as A B C D in lists  
-- none has 17/18 signs or groups of 3: 'Phags-pa/Tibetan order runs in 4s (ka kha ga nga …), the 36 initials in 4s and 5s  
+- none of these Chinese-made scripts has 17/18 signs or groups of 3: 'Phags-pa/Tibetan order runs in 4s (ka kha ga nga …), the 36 initials in 4s and 5s  
+- **Old Uyghur alphabet: 18 letters, also counted 17** — the Sogdian-derived script of the Uyghur clerks of Yuan China, parent of the Mongol script (Sims-Williams 1981 "the eighteen letter Old Uyghur alphabet"; Pandey's Unicode proposal L2/18-126 lists 17 letters; Baidu: 18 minimum, 23 maximum). An alphabet in use at Kublai's court with exactly the 17/18 count; the 3 matres lectionis (aleph, waw, yodh) carry the vowels  
+- **16 → 18 arhats (十八罗汉)**: Xuanzang's text has 16; China added 2 in the late Tang–Song, standard in Yuan temples; Japan kept 16. A list that grew by a disputed pair, like Tail + Swallow  
+- **十八界 (18 dhātu)**: Buddhist 6 sense organs × 6 objects × 6 consciousnesses = 3 groups of 6, the shape of 6 qi × 3 hou turned around  
+- lunar stations: 28 宿 (an early 27 also used, 宿曜經 27 from India); no 17/18-station Chinese system found  
+- other 18s: 十八层地狱 (hells), 十八般武艺 (weapons), 十八学士; 17: 十七史 (Song histories); 中华新韵 18 rhyme groups (1941, too late)  
+- sources: https://en.wikipedia.org/wiki/Uyghur_alphabets , https://www.unicode.org/L2/L2018/18126-old-uyghur.pdf , http://iupress.istanbul.edu.tr/journal/tuded/article/sogd-ses-sistemi-ve-uygur-alfabesinin-kokeni?id=272692 , https://en.wikipedia.org/wiki/Eighteen_Arhats , https://blog.sina.com.cn/s/blog_3f28a6260100nr3t.html (協紀辨方書: 土于四立之前各旺一十八日)  
 - sources: https://huangdineijing.org/docs/su_wen/tai-yin-yang-ming-lun/ , https://www.unicode.org/wg2/docs/n2622.pdf , http://www.chinaknowledge.de/Literature/Script/phagspascript.html  
 
 ## Transmission route for Chinese calendar knowledge (verified 2026-12-20)  

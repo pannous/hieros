@@ -88,3 +88,4 @@ NOT FULL BELIEVS (yet?)
 - (U) 󿐔 (EVA o) word-initially is an article or prefix, "a/ain" (󿐔󿐣 ≈ al-) or π≈β≈φ  
 - (U) The second Aries is a Capricorn drawn like a goat; the second Taurus stands for Aquarius (牛 niú mismatch); the Scorpio lizard may be the Azure Dragon 青龍.  
 
+- (C) Best Chinese-world 17/18 candidate for the f57v alphabet: the Old Uyghur alphabet (18 letters, also counted 17), used by Yuan chancery clerks; the calendar 18s (hou, Earth days) give the count but not signs  
