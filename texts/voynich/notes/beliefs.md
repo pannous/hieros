@@ -26,6 +26,10 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) 4 × 18 = 72 positions, 72 × 5° = 360°; the ring encodes 5-day or 5° steps (pentads).  
 - (C) The pentad reading needs 18, not 17: 4 × 17 = 68 does not divide 360 (5.29 days), 4 × 18 = 72 gives whole 5-day units → supports the un-merger of 󿑫 into two signs.  
 - (C) 4 × 18 equals the Chinese 72 hou grouped by season (4 seasons × 6 jieqi × 3 hou); the "groups of 15" (jieqi) are 3 ring positions each, so 15-day groups and the 4 × 18 ring are one system, not rivals.  
+- (U) Terminology: "the alphabet" = the 17/18 f57v ring signs that divide one season. 5 days = 1 hou, 3 hou = 1 qi, 6 qi = 1 season: one copy of the alphabet = one season of 18 hou in 6 groups of 3; the 4 copies = 4 seasons = 72 hou.  
+- (U) The alphabet overlaps the text's glyph inventory by 90%+, with about three hapax-like signs.  
+- (C) Measured: 10 of 16 distinct signs are ordinary text glyphs, 6 rare (2 rare, 4 near-hapax); by tokens the alphabet covers 56% of the text. What it lacks are the strokes e, a, i, n (+ h, the ch/sh pedestal) → the alphabet looks like the base signs, with strokes as modifiers or vowels.  
+- (C) The 18th sign is most likely slot 9, transcribed as one unit "@169;v" but two glyphs (rather than splitting 󿑫). Then the 18 hou fall into 6 qi: (󿐔 󿐚 󿐉)(󿐃 󿐛 󿐜)(󿐢 󿐄 󿐡)(󿑩 󿐛 󿐣)(󿐃 󿑪 󿑫)(󿐗 󿐌 󿑀). The doubled 󿐃 then opens qi 2 and qi 5, exactly 9 hou = half a season apart, and the variant gallows f/p closes the first half (hou 0–8).  
 - (C) Egyptian decans (36 × 10 days, 3 per 30-day month, via Teucer/Abu Ma'shar/Picatrix the medieval "faces", 3 × 10° per sign) are the same triadic design as jieqi/hou at double the unit: decan = 2 pentads, 72 = 2 × 36. The zodiac rings fit the 5/10 grid (10+5, 20+10 on 8 of 12 pages) but show neither 3 × 10 (decans) nor 2 × 15 (jieqi) literally, so they don't decide Egypt/Europe vs China.  
 - (U) 󿑫 is a ligature 󿐀 + 󿐷 (≈ 󿐀 + 󿐁 joined), which explains why i and n are missing as separate ring signs.  
 - (U) The ring starts with a zero 󿐔 followed by a b c …, as 15th-century primers start with ✝ then A B C.  

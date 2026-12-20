@@ -28,5 +28,19 @@ def profile():
         print(f"{slot:4} {u}  {g:6} {100 * count[g] / total:6.2f}  {shares}   ({count[g]} tokens)")
 
 
+def overlap():
+    """How much of the running text the alphabet covers, and which text glyphs lie outside it."""
+    count = Counter(g for token in tokens() for g in GLYPH.findall(token.word))
+    total = sum(count.values())
+    alphabet = set(RING)
+    covered = sum(count[g] for g in alphabet)
+    print(f"\nalphabet signs used in the text: {sum(count[g] > 0 for g in alphabet)}/{len(alphabet)}; "
+          f"rare (<50 tokens): {[g for g in alphabet if count[g] < 50]}")
+    print(f"text glyph tokens covered by the alphabet: {100 * covered / total:.1f}%")
+    outside = [(g, n) for g, n in count.most_common() if g not in alphabet and n >= 50]
+    print("outside the alphabet (≥50 tokens):", "  ".join(f"{g} {100 * n / total:.1f}%" for g, n in outside))
+
+
 if __name__ == "__main__":
     profile()
+    overlap()
