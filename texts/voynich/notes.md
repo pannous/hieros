@@ -6,4 +6,4 @@
 - ab?c (EVA ld?r): ldar/oldar family, 28 tokens  
 - with 󿐃 (EVA r) read as l (ring slot 11, ≈ 󿑏): al?ab / a?l?ab = 0 hits; r never sits between l…ld  
 - user: "o before a is encouraging": if 󿐔 = ph/F (cf. ᚠ fehu, al'Pha), loldy 󿐚󿐔󿐚󿐉󿐗 reads a·ph·a·b·y ≈ "a(l)phabe-"  
-  (EVA lold 7 tokens; filler in l?ld: o 9×, a 7×)  
+  (EVA lold 7 tokens; filler in l?ld: o 7×, a 7×, k 2×)  
