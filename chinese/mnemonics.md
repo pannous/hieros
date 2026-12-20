@@ -1,0 +1,1 @@
+chinese.mnemonics.tsv

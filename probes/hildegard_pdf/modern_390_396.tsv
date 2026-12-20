@@ -1,0 +1,450 @@
+390,1	God	Gott
+390,2	angel	Engel
+390,3	holy, saint	heilig
+390,4	saviour	Heiland
+390,5	devil	Teufel
+390,6	spirit	Geist
+390,7	human being	Mensch
+390,8	man	Mann
+390,9	woman	Weib, Frau
+390,10	patriarch	Erzvater
+390,11	prophet	Prophet, Weissager
+390,12	soothsayer	Wahrsager
+390,13	apostle	Apostel, Bote
+390,14	martyr	Märtyrer
+390,15	confessor	Beichtvater
+390,16	virgin	Jungfrau, Magd
+390,17	widow	Witwe
+390,18	penitent	Büßer
+390,19	great-great-grandfather	Ururgroßvater
+390,20	grandfather	Großvater, Ahn
+390,21	father	Vater
+390,22	mother	Mutter
+390,23	stepfather	Stiefvater
+390,24	stepmother	Stiefmutter
+390,25	son	Sohn
+390,26	stepson	Stiefsohn
+390,27	infant	Kindlein
+390,28	boy	Knabe
+390,29	youth	Jüngling
+390,30	adolescent	junger Mann
+390,31	old man	Greis, alter Mann
+390,32	brother	Bruder
+390,33	sister	Schwester
+390,34	paternal uncle	Onkel (Vatersbruder)
+390,35	maternal uncle	Oheim (Mutterbruder)
+390,36	paternal aunt	Tante (Vatersschwester), Base
+390,37	maternal aunt	Muhme (Mutterschwester)
+390,38	son-in-law	Schwiegersohn
+390,39	daughter-in-law	Schwiegertochter
+390,40	mother-in-law	Schwiegermutter
+390,41	father-in-law	Schwiegervater
+390,42	nephew, grandson	Neffe, Enkel
+390,43	husband	Ehemann
+390,44	wife	Ehefrau
+390,45	people	Volk, Leute
+390,46	blind	blind
+390,47	deaf	taub
+390,48	squinter	Schielender
+390,49	stammerer	Stammler
+390,50	lisper	Lispler
+391,1	mute	stumm
+391,2	lame	lahm, hinkend
+391,3	eunuch	Verschnittener
+391,4	dropsical	wassersüchtig
+391,5	heart-sick	herzkrank
+391,6	paralytic	gelähmt
+391,7	leper	Aussätziger
+391,8	head	Haupt, Kopf
+391,9	front of the head	Vorderhaupt
+391,10	back of the head	Hinterhaupt
+391,11	crown of the head	Scheitel, Wirbel
+391,12	skull	Schädel
+391,13	baldness	Glatze
+391,14	brain	Hirn
+391,15	cranium	Hirnschale
+391,16	parting of the hair	Scheitel
+391,17	forehead	Stirn
+391,18	nape	Nacken
+391,19	nothing?	nichts?
+391,20	hair	Haar
+391,21	head of hair	Haarschopf
+391,22	curly hair	krauses Haar
+391,23	locks	Locken
+391,24	long hair	Haupthaar
+391,25	eye	Auge
+391,26	pupil	Pupille
+391,27	eyeball	Augapfel
+391,28	eye socket	Augenhöhle
+391,29	eyelash	Wimper
+391,30	eyelid	Augenlid
+391,31	eyebrow	Augenbraue
+391,32	tear	Träne
+391,33	ear	Ohr
+391,34	earwax	Ohrenschmalz
+391,35	ear cartilage	Ohrknorpel
+391,36	nose	Nase
+391,37	nostril	Nasenloch
+391,38	nasal cartilage	Nasenknorpel
+391,39	catarrh, snot	Schnupfen
+391,40	cheeks	Wangen
+391,41	jaw, cheek	Kiefer, Wange
+391,42	temple	Schläfe
+391,43	mouth	Mund
+391,44	lip	Lippe
+391,45	lower jaw	Unterkiefer
+391,46	jawbone	Kinnbacke
+391,48	gums	Zahnfleisch
+391,49	tooth	Zahn
+391,50	molar	Backenzahn
+391,52	palate, gullet	Gaumen
+391,53	uvula	Zäpfchen
+391,54	throat	Kehle
+391,55	neck	Hals
+391,56	tongue	Zunge
+391,57	saliva	Speichel
+391,58	collarbone	Schlüsselbein
+391,59	nape, neck vein	Nacken, Halsader
+391,60	chin	Kinn
+391,61	beard	Bart
+391,62	moustache	Schnurrbart
+391,63	face	Gesicht, Antlitz
+392,1	shoulder	Achsel, Schulter
+392,2	shoulder blade	Schulterblatt
+392,3	armpit	Achselhöhle
+392,4	arm	Arm
+392,5	muscle	Muskel
+392,6	elbow	Ellenbogen
+392,7	forearm	Elle, Unterarm
+392,8	wrist	Handgelenk, Rist
+392,9	hand	Hand
+392,10	finger	Finger
+392,11	thumb	Daumen
+392,12	knuckle	Knöchel
+392,13	nail	Nagel
+392,15	fist	Faust
+392,16	right hand	Rechte
+392,17	left hand	Linke
+392,18	wart	Warze
+392,19	limb	Glied
+392,20	chest	Brust
+392,21	pleura	Brustfell
+392,22	breasts	Brüste
+392,23	belly	Bauch
+392,24	navel	Nabel
+392,25	loins	Lenden
+392,26	thigh, hip	Hüfte, Oberschenkel
+392,27	flanks	Weichen
+392,28	paunch	Wanst, Wamme
+392,29	side	Seite
+392,30	rib	Rippe
+392,31	back	Rücken
+392,32	heart	Herz
+392,33	liver	Leber
+392,34	lung	Lunge
+392,35	stomach	Magen
+392,36	spleen	Milz
+392,37	gall	Galle
+392,38	kidney	Niere
+392,39	fat, lard	Schmer, Fett
+392,40	entrails	Eingeweide
+392,41	intestines	Därme
+392,42	bladder	Blase
+392,43	urine	Harn
+392,44	blood	Blut
+392,45	sweat	Schweiß
+392,46	arse	Arsch
+392,47	buttocks	Gesäß
+392,48	anus	After
+392,49	dung	Kot
+392,50	penis	männliches Glied
+392,52	testicles	Hoden
+392,53	gland	Drüse
+392,54	gland (testicle?)	Drüse (Hode?)
+392,55	female genitals	weibliche Scham
+392,56	thigh	Oberschenkel
+392,57	knee	Knie
+392,58	bone	Knochen
+392,59	shin, leg	Schienbein
+392,61	shank	Schenkel
+392,62	calves	Waden
+392,63	marrow	Mark
+392,64	vein	Ader
+392,65	ankle	Knöchel
+392,66	heel	Ferse
+392,67	sole of the foot	Fußsohle
+392,68	toe	Zehe
+392,69	foot	Fuß
+392,70	scab	Schorf
+392,71	scurf	Grind
+392,72	ulcer	Geschwür
+393,1	blister	Blase
+393,2	venom, pus	Gift, Eiter
+393,3	putrid matter	Wundeiter
+393,4	leprosy	Aussatz
+393,5	dandruff	Schuppen
+393,6	wrinkle	Runzel
+393,7	scabies	Krätze, Räude
+393,8	pope	Papst
+393,9	cardinal	Kardinal
+393,10	patriarch	Patriarch
+393,11	archbishop	Erzbischof
+393,13	bishop	Bischof
+393,14	cleric	Kleriker, Pfaffe
+393,15	priest	Priester
+393,16	presbyter	Priester
+393,17	deacon	Diakon
+393,18	subdeacon	Subdiakon
+393,19	acolyte	Akolyth
+393,20	exorcist	Exorzist, Beschwörer
+393,21	lector	Lektor
+393,22	doorkeeper	Pförtner
+393,23	chancellor	Kanzler
+393,24	provost	Propst
+393,25	dean	Dekan
+393,26	cantor	Kantor, Sänger
+393,27	sacristan	Küster
+393,28	master	Meister
+393,29	schoolmaster	Schulmeister
+393,31	pupil	Schüler
+393,32	disciple	Jünger
+393,33	scribe	Schreiber
+393,34	abbot	Abt
+393,35	prior	Prior
+393,36	monk	Mönch
+393,37	nun	Nonne
+393,38	recluse	Klausner
+393,39	hermit	Einsiedler
+393,40	temple	Tempel, Gotteshaus
+393,41	minster	Münster
+393,42	church	Kirche
+393,43	cloister	Kloster
+393,44	oratory	Bethaus
+393,45	choir	Chor
+393,46	idol temple	Götzentempel
+393,47	porch	Vorhalle
+393,48	door	Tür
+393,49	double doors	Flügeltür
+393,50	threshold	Türschwelle
+393,51	lintel	Türsturz
+393,52	doorposts	Türpfosten
+393,53	hinge	Türangel
+393,54	lock	Schloss
+393,55	hinge	Scharnier
+393,56	key	Schlüssel
+393,57	bolt	Riegel
+393,58	foundation	Fundament
+393,59	stone	Stein
+393,60	ashlar	Quaderstein
+393,61	mortar	Mörtel
+393,62	sand	Sand
+393,63	lime	Kalk
+393,64	plumb line	Lot, Senkblei
+393,65	wall	Mauer
+393,66	pavement	Estrich, Fußboden
+394,1	column	Säule
+394,2	base	Sockel
+394,3	capital	Kapitell
+394,4	arch	Bogen, Schwibbogen
+394,5	vault	Gewölbe
+394,6	carving	Schnitzwerk
+394,7	apse	Apsis
+394,8	lectern	Lesepult
+394,9	tribunal	Richterstuhl
+394,10	bishop's throne	Bischofsstuhl
+394,11	sanctuary	Altarraum
+394,12	altar	Altar
+394,13	step	Stufe
+394,14	ciborium	Ziborium
+394,15	crypt	Krypta, Gruft
+394,16	spiral staircase	Wendeltreppe
+394,17	finial, knob	Knauf
+394,18	small bell	Schelle
+394,19	bell	Glocke
+394,20	rope	Seil
+394,21	ring	Ring
+394,22	panelled ceiling	Kassettendecke
+394,23	painting	Malerei, Gemälde
+394,24	roof	Dach
+394,25	beam	Balken
+394,26	floorboard	Diele
+394,27	board	Brett
+394,28	panelling	Täfelung
+394,29	bricks	Ziegel
+394,30	roof shingle	Schindel
+394,31	pinnacle	Zinne
+394,32	smoke hole	Rauchloch
+394,33	house	Haus
+394,34	wall	Wand
+394,35	chest, case	Kasten
+394,36	church dedication	Kirchweih
+394,37	cross	Kreuz
+394,38	image	Bild
+394,39	censer	Weihrauchfass
+394,40	incense box	Weihrauchschiffchen
+394,41	wax	Wachs
+394,42	tallow	Talg, Unschlitt
+394,43	oil	Öl
+394,44	wax candle	Kerze
+394,45	candle	Licht
+394,46	candlestick	Kerzenständer
+394,47	lamp	Lampe
+394,48	torch	Fackel
+394,49	flame	Flamme
+394,50	pyx	Büchse
+394,51	wafer	Oblate
+394,52	Eucharist	Leib des Herrn
+394,53	chalice	Kelch
+394,54	paten	Patene
+394,55	pipe	Röhre
+394,56	bucket	Eimer
+394,57	aspergillum	Weihwedel
+394,58	ampulla	Ampulle
+394,59	book	Buch
+394,60	missal	Messbuch
+394,62	lectionary	Lektionar
+394,63	gospel book	Evangeliar
+394,65	gradual	Graduale
+394,66	antiphonary	Antiphonar
+394,68	hymnal	Hymnar
+394,69	office book?	Kursbuch?
+394,70	collectar	Kollektar
+394,71	psalter	Psalter
+394,72	homily	Homilie
+394,73	matins book	Mettenbuch
+394,75	breviary	Brevier
+395,1	antiphon	Antiphon
+395,2	responsory	Responsorium
+395,3	verse	Vers
+395,4	canticle	Lobgesang
+395,5	collect	Kollekte
+395,6	chapter	Kapitel
+395,7	undershirt	Unterhemd
+395,8	amice	Schultertuch
+395,9	alb	Albe
+395,10	girdle	Gürtel
+395,11	maniple	Manipel
+395,12	stole	Stola
+395,13	tunicle	Tunicella
+395,14	chasuble	Messgewand
+395,15	pallium	Pallium
+395,16	sandals	Sandalen
+395,17	mitre	Mitra
+395,18	crozier	Bischofsstab
+395,20	banner	Fahne
+395,21	tapestry	Wandteppich
+395,22	curtain	Vorhang
+395,23	clasp, loop	Nestel, Spange
+395,24	silk cloth	Seidenstoff
+395,25	hand towel	Handtuch
+395,26	emperor	Kaiser
+395,27	king	König
+395,28	prince	Fürst
+395,29	count palatine	Pfalzgraf
+395,30	margrave	Markgraf
+395,31	duke	Herzog
+395,32	count	Graf
+395,33	burgrave	Burggraf
+395,34	advocate, reeve	Vogt
+395,35	patron	Schirmherr
+395,37	vidame	Vizedom
+395,38	troop	Schar
+395,39	legion	Legion
+395,40	battle line	Schlachtreihe
+395,41	judge	Richter
+395,42	courtier	Höfling
+395,43	army	Heer
+395,44	common people	Volk
+395,45	crowd	Menge
+395,46	campaign	Heerfahrt, Feldzug
+395,47	fellow soldier	Kriegsgefährte
+395,48	companion	Geselle
+395,49	knight	Ritter
+395,50	hostage	Geisel
+395,51	bailiff	Schultheiß
+395,52	tax collector	Steuereintreiber
+395,53	guarantor	Bürge
+395,54	table companion	Tischgenosse
+395,55	cupbearer	Mundschenk
+395,56	steward	Truchsess
+395,58	baker	Bäcker
+395,59	baker	Bäcker
+395,60	cook	Koch
+395,61	food	Speise
+395,62	drink	Trank
+395,63	cellarer	Kellermeister
+395,64	chamberlain	Kämmerer
+395,65	gardener	Gärtner
+395,66	craftsman	Handwerker
+395,67	peasant	Bauer
+395,68	farmer	Ackermann
+395,69	reaper	Schnitter
+396,1	mower	Mäher
+396,2	vinedresser	Winzer
+396,3	oxherd	Ochsenhirt
+396,4	swineherd	Schweinehirt
+396,5	muleteer	Maultiertreiber
+396,6	shepherd	Schäfer
+396,7	shoemaker	Schuster
+396,8	tanner	Gerber
+396,9	potter	Töpfer
+396,10	wool worker	Wollarbeiter
+396,11	fisherman	Fischer
+396,12	painter	Maler
+396,13	smith	Schmied
+396,14	goldsmith	Goldschmied
+396,15	silversmith	Silberschmied
+396,16	moneyer	Münzer
+396,17	usurer	Wucherer
+396,18	merchant	Kaufmann
+396,19	stonemason	Steinmetz
+396,20	weaver	Weber
+396,21	shipmaster	Schiffsmeister
+396,22	sailor	Schiffer
+396,23	carpenter	Zimmermann
+396,24	butcher	Metzger
+396,25	innkeeper	Wirt
+396,26	toll collector	Zöllner
+396,27	lute player	Saitenspieler
+396,28	minstrel	Spielmann
+396,29	jester	Gaukler, Spötter
+396,30	dancer	Tänzer
+396,31	fornicator	Hurer
+396,32	harlot	Hure
+396,33	magician	Zauberer, Gaukler
+396,34	chatterer	Schwätzer
+396,35	slanderer	Verleumder
+396,36	whisperer	Zuträger
+396,37	flatterer	Schmeichler
+396,38	sewer cleaner	Abtrittfeger
+396,39	glutton	Prasser
+396,40	drinker	Trinker
+396,41	robber	Schächer
+396,42	brigand	Räuber
+396,43	thief	Dieb
+396,44	dwarf	Zwerg
+396,45	giant	Riese
+396,46	arbiter	Schiedsmann
+396,47	trumpeter	Hornbläser
+396,48	fowler	Vogelfänger
+396,49	hunter	Jäger
+396,50	ferryman?	Fährmann?
+396,51	translator	Übersetzer
+396,52	interpreter	Dolmetscher
+396,53	spy	Späher
+396,54	watchman	Wächter
+396,55	archer	Bogenschütze
+396,56	lord	Herr
+396,57	lady	Herrin
+396,58	servant	Knecht
+396,59	maid	Magd
+396,60	stranger	Fremder
+396,61	native	Einheimischer
+396,62	freeman	freier Mann
+396,63	one's own, serf	eigen, Leibeigener
+396,64	vassal	Dienstmann
+396,66	day	Tag
+396,67	night	Nacht
+396,68	Sunday	Sonntag
+396,69	Monday	Montag
+396,70	Tuesday	Dienstag

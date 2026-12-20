@@ -1,0 +1,533 @@
+397,1	Wednesday	Mittwoch
+397,2	Thursday	Donnerstag
+397,3	Friday	Freitag
+397,4	Saturday	Samstag
+397,5	light	Licht
+397,6	darkness	Finsternis
+397,7	shadow	Schatten
+397,8	week	Woche
+397,9	month	Monat
+397,10	year	Jahr
+397,11	morning	früh, Morgen
+397,12	evening	spät, Abend
+397,13	matins	Mette
+397,14	January	Januar
+397,15	February	Februar
+397,16	March	März
+397,17	April	April
+397,18	May	Mai
+397,19	June	Juni
+397,20	July	Juli
+397,21	August	August
+397,22	September	September
+397,23	October	Oktober
+397,24	November	November
+397,25	December	Dezember
+397,26	prime	Prim
+397,27	terce	Terz
+397,28	sext	Sext
+397,29	none	Non
+397,30	vespers	Vesper
+397,31	compline	Komplet
+397,32	shirt	Hemd
+397,33	sleeve	Ärmel
+397,34	breeches	Bruche, Hose
+397,35	leggings	Beinlinge
+397,36	breeches purse?	Hosensack?
+397,37	breeches girdle	Hosengürtel
+397,38	hose	Strumpfhose
+397,39	small shoe	Schühchen
+397,40	slippers	Pantoffeln
+397,41	spur	Sporn
+397,42	strap	Riemen
+397,43	leather	Leder
+397,44	tunic	Rock
+397,45	fur coat	Pelz
+397,46	cowl	Kutte
+397,47	hair shirt	Bußhemd
+397,48	cloak	Mantel
+397,49	cape	Kappe, Cape
+397,50	hood, mitre	Haube
+397,51	hat	Hut
+397,52	mark (money)	Mark
+397,53	talent, pound	Pfund
+397,54	crucible	Tiegel
+397,55	knife	Messer
+397,56	slag	Schlacke, Sinter
+397,57	hammer	Hammer
+397,58	tongs	Zange
+397,59	file	Feile
+397,60	saw	Säge
+397,61	forge	Esse
+397,62	cleft	Kluft, Spalte
+397,63	shears	Schere
+397,64	chisel	Meißel
+397,65	grindstone	Schleifstein
+397,66	whetstone	Wetzstein
+397,67	axe	Axt
+397,68	hatchet	Beil, Barte
+397,69	double axe	Doppelbeil
+397,70	billhook	Hippe
+397,71	cutting knife	Schneidemesser
+398,1	awl	Ahle
+398,2	stylus	Griffel
+398,3	hook	Haken
+398,4	andiron	Feuerbock
+398,5	pan	Pfanne
+398,6	furrowing tool	Furchenzieher
+398,7	plane	Hobel
+398,8	compass	Zirkel
+398,9	auger	Bohrer
+398,10	ploughshare	Pflugschar
+398,11	coulter	Sech
+398,12	gridiron	Rost
+398,13	cauldron	Kessel
+398,14	pot	Topf, Kachel
+398,15	fork	Gabel
+398,16	rake	Rechen
+398,17	scythe	Sense
+398,18	sickle	Sichel
+398,19	double axe	Doppelaxt
+398,20	anvil	Amboss
+398,21	coal	Kohle
+398,22	bellows	Blasebalg
+398,23	cart	Wagen
+398,24	wagon pole	Deichsel
+398,25	axle	Achse
+398,26	wheel	Rad
+398,27	hub	Nabe
+398,28	stake (of a cart)	Runge
+398,30	linchpin	Lünse
+398,31	spoke	Speiche
+398,32	stump	Stumpf
+398,33	tension nail	Spannnagel
+398,34	plough	Pflug
+398,35	plough handle	Pflugsterz
+398,36	ploughshare	Pflugschar
+398,37	coulter	Sech
+398,38	harrow	Egge
+398,39	harness	Siele
+398,40	field	Acker
+398,41	earth	Erde
+398,42	fallow land	Egart, Brachland
+398,43	fallow	Brache
+398,44	land	Land
+398,45	allodium	Eigengut
+398,46	fief	Lehen
+398,47	writing desk	Schreibpult
+398,48	horn	Horn
+398,49	ink	Tinte
+398,50	quill	Feder
+398,51	penknife?	Federmesser?
+398,52	pumice	Bimsstein
+398,53	ruler	Lineal
+398,54	lead	Blei
+398,55	parchment	Pergament
+398,57	press?	Presse?
+398,58	red lead	Mennige
+398,59	saffron	Safran
+398,60	tablet	Tafel
+398,61	stylus	Griffel
+398,62	compass	Zirkel
+398,63	frame	Rahmen
+398,64	spool	Spule
+398,66	skein	Fitze
+398,67	gold braid	Goldborte
+398,68	weft	Schussfaden
+398,69	lead thread?	Bleigarn?
+398,70	splints?	Schienen?
+399,1	embroidery frame?	Stickrahmen?
+399,3	chest	Truhe
+399,4	shrine	Schrein
+399,5	chest	Kiste
+399,6	flax	Flachs
+399,7	tow	Werg
+399,8	distaff	Spinnrocken
+399,9	spindle	Spindel
+399,10	spindle whorl?	Spinnwirtel?
+399,11	yarn	Garn
+399,12	reel	Haspel
+399,13	yarn rack	Garnschragen
+399,14	ball of yarn	Knäuel
+399,15	needle	Nadel
+399,16	thimble	Fingerhut
+399,17	purse	Beutel
+399,19	cloth	Tuch
+399,20	little coat	Röcklein
+399,21	muff, sleeve	Stauche, Muff
+399,23	gusset	Zwickel, Gehren
+399,24	seam	Naht
+399,25	hem	Saum
+399,26	head wreath?	Kopfschmuck?
+399,27	linen	Leinen
+399,28	veil	Schleier
+399,29	headscarf	Kopftuch
+399,30	hair ribbon	Haarband
+399,31	veil	Schleier
+399,32	earrings	Ohrringe
+399,33	necklace	Halsband
+399,34	bracelet	Armreif
+399,35	ring	Fingerring
+399,36	braid, border	Borte
+399,37	leather leggings	Lederhose, Beinschutz
+399,38	helmet	Helm
+399,39	shield	Schild
+399,40	sword	Schwert
+399,41	shield strap	Schildfessel
+399,42	hilt	Schwertgriff
+399,44	scabbard	Scheide
+399,45	shield boss	Schildbuckel
+399,46	rim	Rand
+399,47	weapon	Waffe
+399,48	bow	Bogen
+399,49	bowstring	Sehne
+399,50	bolt	Bolzen
+399,51	shafts	Schäfte
+399,52	arrow	Pfeil (Strahl)
+399,53	arrow	Pfeil
+399,54	hook	Haken
+399,55	shaft	Schaft
+399,56	saddle	Sattel
+399,57	stirrup	Steigbügel
+399,58	saddle cloth	Satteldecke
+399,61	bridle	Zaum
+399,62	breast strap	Vorderzeug
+399,63	shoemaker's last	Leisten
+399,64	awl	Ahle
+399,65	thread	Draht, Pechdraht
+399,66	brush	Bürste
+399,67	scrubbing brush	Schrubber
+399,68	tanbark	Lohe
+399,69	blacking	Schwärze
+399,70	polish	Schliff
+400,1	shoe blacking	Schusterschwärze
+400,2	peg	Pinne, Schuhzwecke
+400,3	wine press	Kelter, Torkel
+400,4	press beam	Schwelle
+400,5	presser	Presser
+400,6	vat	Bütte
+400,7	tub	Zuber
+400,8	contents of a vat?	Butteninhalt?
+400,9	screw	Schraube
+400,10	strainer?	Seihe?
+400,12	pail	Gelte, Kübel
+400,13	quarter (measure)	Viertel
+400,14	bucket	Eimer
+400,15	cartload	Fuder
+400,16	tub	Zuber
+400,17	measure	Sester
+400,18	jug	Kanne
+400,19	cup	Becher, Stauf
+400,20	funnel	Trichter
+400,21	hoop	Reif
+400,22	stave	Daube
+400,23	bottom	Boden
+400,24	vat	Kufe
+400,25	bunghole	Spundloch
+400,26	tap	Zapfen
+400,27	must	Most
+400,28	wine	Wein
+400,29	beer	Bier
+400,30	gruit	Grut
+400,31	hops	Hopfen
+400,32	malt	Malz
+400,33	spent grain?	Treber?
+400,34	vineyard	Weinberg
+400,35	vine	Rebe
+400,36	vine shoot	Rebschoss
+400,37	grape	Traube
+400,38	grape seed	Traubenkern
+400,39	grape stalk	Rappe
+400,40	stake	Pfahl
+400,41	hedge	Hecke
+400,42	stick	Stecken
+400,43	court, farmyard	Hof
+400,44	house	Haus
+400,45	heated chamber	Kemenate
+400,46	heated room	Stube
+400,47	cellar	Keller
+400,48	chamber	Kammer
+400,49	stable	Stall
+400,50	manger	Krippe
+400,51	privy	Abort
+400,52	pit house	Dunk, Grubenhaus
+400,53	granary	Scheune, Speicher
+400,54	threshing floor	Tenne
+400,55	flail	Dreschflegel
+400,56	winnowing fan	Wanne, Futterschwinge
+400,57	broom	Besen
+400,58	sickle	Sichel
+400,59	straw	Stroh
+400,60	chaff	Spreu
+400,61	hay	Heu
+400,62	fodder	Futter
+400,63	floor?	Boden?
+400,64	hearth	Herd
+400,65	fire	Feuer
+400,66	flame	Flamme
+400,67	wood	Holz
+400,68	firebrand	Brand, Feuerscheit
+400,69	ashes	Asche
+400,70	pot	Topf
+400,71	small jug	Krüglein
+400,72	amphora	Amphore
+401,1	gridiron?	Rost?
+401,2	bowl	Schüssel
+401,3	spoon	Löffel
+401,4	cup	Becher
+401,5	goblet	Pokal
+401,6	table	Tisch
+401,7	tablecloth	Tischtuch
+401,8	basin	Becken
+401,9	water	Wasser
+401,10	herb-garlic paste	Kräuterpaste (Moretum)
+401,11	mead	Met
+401,12	honey spice?	Honigwürze?
+401,13	mustard	Senf
+401,14	bread	Brot
+401,15	flatcake	Fladen
+401,16	small cake	Küchlein
+401,17	doughnut	Krapfen
+401,18	fir	Tanne
+401,19	medlar	Mispel
+401,20	almond tree	Mandelbaum
+401,21	maple	Ahorn
+401,22	alder	Erle
+401,23	lime tree	Linde
+401,24	box tree	Buchsbaum
+401,25	chestnut	Kastanie
+401,26	hornbeam	Hainbuche
+401,27	hazel	Hasel
+401,28	quince tree	Quittenbaum
+401,29	cherry	Kirsche
+401,30	cornel cherry	Kornelkirsche
+401,31	oak (Quercus esculus)	Eiche
+401,32	fig	Feige
+401,33	ash	Esche
+401,34	beech	Buche
+401,35	spruce	Fichte
+401,36	spindle tree	Pfaffenhütchen
+401,37	laurel	Lorbeer
+401,38	shrub?	Staude?
+401,39	mastic tree	Mastixstrauch
+401,40	juniper	Wacholder
+401,41	apple tree	Apfelbaum
+401,42	mulberry	Maulbeerbaum
+401,43	tamarisk	Tamariske
+401,44	manna ash	Blumenesche
+401,45	plane tree	Platane
+401,46	peach	Pfirsich
+401,47	pear	Birne
+401,48	holm oak	Steineiche
+401,49	pine	Kiefer
+401,50	Christ's thorn	Christusdorn
+401,51	butcher's broom?	Mäusedorn?
+401,52	savin	Sadebaum
+401,54	dogwood	Hartriegel
+401,55	yew	Eibe
+401,57	osiers	Weidenruten
+401,58	willow	Weide
+401,59	myrtle	Myrte
+401,60	maple	Ahorn
+401,61	oak	Eiche
+401,62	walnut tree	Nussbaum
+401,63	caltrop	Burzeldorn
+401,64	thornbushes	Dornen
+401,65	briars	Dornsträucher
+401,66	reed	Schilfrohr
+401,67	hemlock	Schierling
+401,68	balsam fruit	Balsamfrucht
+401,69	cinnamon	Zimt
+401,70	cardamom	Kardamom
+402,1	spikenard	Narde
+402,2	liquorice	Süßholz
+402,3	pellitory	Bertram
+402,4	herba christiana?	Christwurz?
+402,5	nutmeg	Muskatnuss
+402,6	galangal	Galgant
+402,7	clove	Gewürznelke
+402,8	zedoary	Zitwer
+402,9	ginger	Ingwer
+402,10	bay laurel	Lorbeer
+402,11	pepper	Pfeffer
+402,12	cumin	Kreuzkümmel
+402,13	burnet saxifrage	Bibernelle
+402,14	marjoram?	Majoran?
+402,15	yarrow	Schafgarbe
+402,16	zedoary root	Zitwerwurzel
+402,17	centaury	Tausendgüldenkraut
+402,18	gentian	Enzian
+402,19	elecampane	Alant
+402,21	autumn crocus	Herbstzeitlose
+402,22	sugar	Zucker
+402,23	greater celandine	Schöllkraut
+402,24	plantain	Wegerich
+402,25	silverweed?	Gänsefingerkraut?
+402,26	pennyroyal	Polei
+402,27	wild thyme	Quendel
+402,28	lemon balm	Melisse
+402,29	bladder cherry?	Judenkirsche?
+402,30	orache	Melde
+402,31	poppy	Mohn
+402,32	water mint	Wasserminze
+402,34	horehound	Andorn
+402,35	southernwood	Eberraute
+402,36	pepperwort	Pfefferkraut
+402,37	rose	Rose
+402,38	lily	Lilie
+402,39	agrimony	Odermennig
+402,40	sage	Salbei
+402,41	rue	Raute
+402,42	hyssop	Ysop
+402,43	lavender	Lavendel
+402,44	fennel	Fenchel
+402,45	marigold	Ringelblume
+402,46	betony	Betonie
+402,47	dittany	Diptam
+402,48	mullein	Königskerze, Wollkraut
+402,49	ground ivy	Gundermann
+402,50	catmint	Katzenminze
+402,51	lovage	Liebstöckel
+402,52	savory	Bohnenkraut
+402,53	columbine	Akelei
+402,55	polypody	Engelsüß, Steinfarn
+402,57	bryony	Zaunrübe
+402,58	caper spurge	Springwolfsmilch
+402,59	arnica	Arnika
+402,62	baldmoney	Bärwurz
+402,63	periwinkle	Immergrün
+402,64	comfrey	Beinwell
+402,65	sanicle	Sanikel
+403,1	houseleek	Hauswurz
+403,2	tansy	Rainfarn
+403,3	wormwood	Wermut
+403,5	nightshade	Nachtschatten
+403,6	coltsfoot	Huflattich
+403,8	Roman mint	Römische Minze
+403,10	hart's-tongue fern	Hirschzunge
+403,11	lungwort	Lungenkraut
+403,12	hellebore	Nieswurz
+403,13	onion	Zwiebel
+403,14	chives	Schnittlauch
+403,15	garlic	Knoblauch
+403,17	leek?	Porree?
+403,18	seedling	Setzling, Pflanze
+403,19	henbane	Bilsenkraut
+403,20	brook mint	Bachminze
+403,21	leek	Lauch
+403,22	melon	Melone
+403,23	radish	Rettich
+403,24	radish	Rettich
+403,25	shallot	Schalotte
+403,26	gourd	Kürbis
+403,27	turnip	Rübe
+403,28	dock	Ampfer
+403,29	cress	Kresse
+403,30	carrot	Möhre
+403,31	chervil	Kerbel
+403,32	dill	Dill
+403,33	cabbage	Kohl
+403,34	millet	Hirse
+403,35	celery	Sellerie
+403,36	parsley	Petersilie
+403,37	asarabacca	Haselwurz
+403,38	pimpernel?	Bibernelle?
+403,39	violet	Veilchen
+403,40	germander	Gamander
+403,42	sword lily	Schwertlilie
+403,43	thistle	Distel
+403,44	teasel	Karde
+403,45	reed grass	Riedgras
+403,46	nettle	Brennnessel
+403,47	vegetables	Gemüse, Kohl
+403,48	rush	Binse, Simse
+403,49	hemp	Hanf
+403,50	burdock	Klette
+403,51	clover	Klee
+403,52	wild mint	Wilde Minze
+403,53	wheat	Weizen
+403,54	rye	Roggen
+403,55	spelt	Dinkel
+403,56	barley	Gerste
+403,57	oats	Hafer
+403,58	darnel?	Taumellolch?
+403,60	horsetail	Schachtelhalm
+403,61	bean	Bohne
+403,62	pea	Erbse
+403,63	chickpea	Kichererbse
+403,64	lentil	Linse
+403,65	vetch	Wicke
+403,67	griffin	Greif
+404,1	eagle	Adler
+404,2	vulture	Geier
+404,3	swan	Schwan
+404,4	eagle owl	Uhu
+404,5	pelican	Pelikan
+404,6	heron	Reiher
+404,7	woodpecker	Specht
+404,8	hawk	Habicht
+404,9	sparrowhawk	Sperber
+404,10	gull	Möwe
+404,11	kite, harrier	Weihe
+404,12	heron	Reiher
+404,13	owl	Eule
+404,14	jay	Häher
+404,15	night raven	Nachtrabe
+404,16	starling	Star
+404,17	red-backed shrike	Neuntöter
+404,18	thrush	Drossel
+404,19	kingfisher	Eisvogel
+404,20	thrush	Drossel
+404,21	rook	Saatkrähe
+404,22	snipe	Schnepfe
+404,23	hoopoe	Wiedehopf
+404,24	quail	Wachtel
+404,25	blackbird	Amsel
+404,26	diver	Taucher
+404,27	titmouse	Meise
+404,28	robin?	Rotkehlchen?
+404,29	lark	Lerche
+404,30	nightingale	Nachtigall
+404,31	wagtail	Bachstelze
+404,32	finch	Fink
+404,33	goldfinch	Distelfink, Stieglitz
+404,34	warbler	Grasmücke
+404,35	yellowhammer	Goldammer
+404,36	wren	Zaunkönig
+404,37	shrike	Würger
+404,38	crane	Kranich
+404,39	crow	Krähe
+404,40	stork	Storch
+404,41	ostrich	Strauß
+404,42	parrot	Papagei
+404,43	peacock	Pfau
+404,44	bat	Fledermaus
+404,45	magpie	Elster
+404,47	pelican	Pelikan
+404,49	cock	Hahn
+404,50	hen	Henne
+404,51	capon	Kapaun
+404,52	chick	Küken
+404,53	duck	Ente
+404,54	goose	Gans
+404,55	wild goose?	Wildgans?
+404,56	black grouse	Birkhuhn
+404,57	partridge	Rebhuhn
+404,58	kite	Milan
+404,59	dove	Taube
+404,60	wood pigeon	Ringeltaube
+404,61	turtle dove	Turteltaube
+404,62	swallow	Schwalbe
+404,63	cuckoo	Kuckuck
+404,64	bee	Biene
+404,65	wasp	Wespe
+404,66	beetle	Käfer
+404,67	butterfly	Schmetterling
+404,68	locust	Heuschrecke
+404,69	fly	Fliege
+404,70	gnat	Mücke
+404,71	dog fly	Hundsfliege
+404,72	glow-worm	Glühwürmchen
+404,73	locust larva	Heuschreckenlarve
+404,74	hornet	Hornisse
+404,75	cicada	Zikade
