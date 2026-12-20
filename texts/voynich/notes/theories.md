@@ -9,6 +9,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 ## Language  
 - [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones  
 - [Romance dialect of the month names](theories/romance_dialect.md): later annotator, northern French vs Occitan vs Catalan  
+- [Marco Polo circle](theories/marco_polo.md): East Asian calendar/language via the Polos or a Mongol embassy; Voynich MS a later partial copy  
 
 ## f57v ring  
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  

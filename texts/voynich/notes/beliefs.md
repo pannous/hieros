@@ -41,6 +41,8 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 ## Authors and origin  
 - (B) Written in a European context in the early 15th century by several cooperating scribes who had seen herbals and astrological manuscripts; drawings by 'limited' artists who improved over time.  
 - (U) A member of the Marco Polo circle taught an East Asian language to European scholars; the book may be a scientific/linguistic companion to the Devisement du Monde.  
+- (U) The document may be a (poorly informed) copy of material from such a delegation, not an original; the copyists understood only part of it.  
+- (C) Plausible as a "maybe", not as a belief: the Devisement has astrology (Cambaluc astrologers, astrolabe, tacuin almanacs, 12-year cycle) and pole-star observations, but no tables, diagrams, herbals or Chinese script, and the vellum is ~100 years younger than Polo. The "poorly informed copy" framing fits the facts better than an original: it would explain European drawing conventions around non-European content. See theories/marco_polo.md.  
 - (U) f57v has the look of a Llullian combinatorial wheel.  
 
 ### theories.md  

@@ -1,0 +1,23 @@
+# Marco Polo circle as source  
+Theory: an East Asian language or calendar reached Europe through the Polo circle (or a Mongol embassy) and the Voynich MS is a later, partial European copy of that knowledge.  
+
+## Facts about Polo and the book (standard scholarship; [web] = checked 2026-12-20)  
+- Marco Polo c. 1254–1324, Venetian; with father Niccolò and uncle Maffeo in Yuan China c. 1275–1291  
+- left China escorting the Mongol princess Kököchin to the Ilkhan in Persia (1291–1295), back in Venice 1295  
+- book dictated 1298 in a Genoese prison to Rustichello da Pisa, a romance writer: *Devisement du Monde* (Franco-Italian), later *Il Milione*  
+- no autograph; about 150 manuscripts in many redactions that differ a lot: F (Franco-Italian, BnF fr. 1116), Fr (court French), Z (Latin, Toledo/Zelada, with unique passages), P (Pipino's Latin, 1310s), TA (Tuscan), VA (Venetian), Ramusio's Italian print (1559, with unique material)  
+- illustrated copies (e.g. *Livre des merveilles*, BnF fr. 2810, c. 1410–12) have Western-style miniatures, no Asian script, no diagrams  
+- a Mongol envoy reached Europe independently: Rabban Bar Sauma (1287–88, Rome, Paris, Bordeaux)  
+- Polo's 1324 will freed his Tatar servant Peter  
+
+## Scientific content in the book: natural history and observation, no treatise  
+- astrology [web]: II.33 "astrologers of Cambaluc" — about 5,000 Christian, Saracen and Cathayan astrologers paid by the Khan; an astrolabe with planetary signs, hours and the critical points of the year; yearly almanacs called *tacuin* sold for a groat; the Tartars count years in a 12-year animal cycle ("Lion, Ox, Dragon, Dog…": wrong animals and order; Yule shows the real cycle and the stems/branches). The chapter is bracketed in Yule, i.e. probably from Ramusio, not in F  
+- astronomy [web]: III.9 Java the Less (Sumatra): the North Star can't be seen; in Samara kingdom (5 months' stay) neither the Pole Star nor the stars of the Maestro (NW) were visible; at Comari (Cape Comorin) it is seen again (from memory)  
+- natural history (from memory): coal as "black stones" that burn; asbestos explained as a mineral, not a salamander; rhinoceros as the "unicorn"; rhubarb, ginger, pepper, sago; paper money; Brahmin omens and astrology  
+- none of it is tables, diagrams, herbals or language teaching: the book contains no Chinese words in characters, no glossary, no calendar layout  
+
+## How it would link to the Voynich MS  
+- the Voynich vellum dates to 1404–1438 (C14), about a century after Polo: at best a copy of a copy  
+- 360-day year in 15-day groups, 4 × 18 = 72 = 72 hou ([beliefs](../beliefs.md)): Polo reports almanacs and an astrolabe of "the critical points of the year" but does not explain them  
+- Pisces/March start: also explained by Venetian *more veneto* (beliefs.md)  
+- against: herbals and balneology are European genres; the drawn plants and zodiac (Aries/Taurus doubled, crossbow Sagittarius) are European; no Asian script or iconography has been verified  
