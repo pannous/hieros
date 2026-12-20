@@ -15,6 +15,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  
 - [link to the f66r column](theories/f57v_f66r_link.md): 34 = 2 × 17  
+- [Babylonian path of the moon](theories/babylonian_moon_path.md): MUL.APIN's 17-or-18 stations, ambiguous for the same reason (one sign or two)  
 
 ## Structure  
 - [unverified observations](theories/unverified_observations.md): single-source codicology and archive details  
