@@ -2,7 +2,7 @@
 """Frequency and word position of each f57v ring sign in the running text, to test letter readings
 (e.g. a b c d e … vs futhark-like F U Th R K …): a common letter cannot sit on a nearly absent sign."""
 from collections import Counter, defaultdict
-from alphabet_spell import GLYPH, corpus_words
+from voynich_corpus import GLYPH, tokens
 
 RING = ["o", "l", "d", "r", "v", "x", "k", "m", "p", "@169;", "t", "r", "@170;", "@171;", "y", "c", "@172;"]
 RING_UNICODE = "󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐌 󿑀".split()
@@ -15,8 +15,8 @@ def position(i, length):
 
 def profile():
     count, where = Counter(), defaultdict(Counter)
-    for _, word in corpus_words():
-        glyphs = GLYPH.findall(word)
+    for token in tokens():
+        glyphs = GLYPH.findall(token.word)
         for i, g in enumerate(glyphs):
             count[g] += 1
             where[g][position(i, len(glyphs))] += 1

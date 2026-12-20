@@ -7,9 +7,9 @@ The regex is written in decoded Latin letters; '.' stands for any one EVA glyph.
 import re
 import sys
 from collections import Counter
-from pathlib import Path
 
-CORPUS = Path(__file__).resolve().parent.parent / "voynich.eva.pure.txt"
+from voynich_corpus import GLYPH, tokens
+
 DEFAULT_PATTERNS = [r"a.ab", r"a..ab", r"a.?.?ab.?.?", r"0a.?.?ab"]
 
 # tentative latin letter for each EVA glyph (f57v ring order), see number_abc_mapping.txt
@@ -33,27 +33,17 @@ EVA_TO_LETTER = {
 }
 # glyphs outside the ring stay visible in uppercase EVA so the decoding is honest
 OFF_RING = {"a": "A", "e": "E", "h": "H", "i": "I", "n": "N", "s": "S", "g": "G", "z": "Z"}
-GLYPH = re.compile(r"@\d+;|.")
-WORD_SPLIT = re.compile(r"[.,\s]+")
 
 
 def decode(eva_word):
     return "".join(EVA_TO_LETTER.get(g, OFF_RING.get(g, g)) for g in GLYPH.findall(eva_word))
 
 
-def corpus_words():
-    for line in CORPUS.read_text().splitlines():
-        locus, _, text = line.partition("\t")
-        text = re.sub(r"<[^>]*>|\[([^:\]]*):[^\]]*\]|[{}]", lambda m: m.group(1) or "", text)
-        for word in WORD_SPLIT.split(text):
-            if word:
-                yield locus, word
-
-
 def search(pattern):
     regex = re.compile(pattern)
     hits, loci = Counter(), {}
-    for locus, word in corpus_words():
+    for token in tokens():
+        locus, word = f"{token.folio}.{token.line}", token.word
         decoded = decode(word)
         if regex.search(decoded):
             hits[(word, decoded)] += 1
