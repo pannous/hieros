@@ -36,3 +36,4 @@ Theories we don't follow (with the reason) and refuted ones. Good ones: ../theor
 - Timm & Schinner self-citation generator: misses word-boundary statistics and length autocorrelation  
 - f57v ring order = text glyph order or frequency order: no correlation (ρ = −0.06 / −0.10)  
 - zodiac nymph labels as a counting sequence: positional agreement equals chance (0.358 vs 0.358)  
+- f67r1 labels as numeral month names (十一 = 十 + 一 …): isomorph test at chance (p 0.27) → Negatives/theories/f67r1_numeral_months.md  

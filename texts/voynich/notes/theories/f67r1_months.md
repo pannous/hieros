@@ -15,3 +15,4 @@ The 12 radial labels (ZL lines 8–19) as month names; here compared with Sino-T
 - the labels have adjacent two-part 10 "okeol sal" and 11 "okeey sar", sharing ok-e-; label 9 "ykeeody" shares -kee-; label 12 "dalary" would be the irregular first month → rotation 9 = 10th, 10 = 11th, 11 = 12th, 12 = 1st, 1 = 2nd …  
 - coincidence to note: label 11 ends in the word "sar", Mongolian for month  
 - against: -kee- is in 5.8% of all words, sar/sal/dar are common words, and two-part labels also stand at 4, 6, 7 — the pattern is weak; three hapax labels (sheosam, seeaiir, sosaiir) are the ones most likely to be real names  
+- isomorph test of numeral naming failed (p 0.27): Negatives/theories/f67r1_numeral_months.md; only non-numeral month names remain  

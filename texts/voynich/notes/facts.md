@@ -119,6 +119,7 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - coverage with equivalences (cumulative): + i, n (inside 󿑫) 65.6%; + q (≈ 󿑀) 68.4%; + s (≈ 󿑏/󿐃) 72.2%; + h (ch/sh pedestal) 81.4%; + e (c-stroke) 91.9%; + a (≈ o) 99.6%  
 - the text writes "iin" 4,317× and "in" 6,046× (substring counts, ZL 3b) — the strokes that the ring sign 󿑫 joins into one ligature  
 - stroke tails per radical (probes/alphabet_groups.py, strokes = e a i n h): o, y, l, r, q, m take almost none (90–100% bare); c and s take h/he (the ch/sh bench, 72–83%); k and t take e-runs (e, ee 26–34%) and a/aiin; d takes a/aiin/ain (29%) but no e; p and f mostly bare  
+- slot inventory (ZL 3b): 12 final units cover 95% of words (y l r aiin ey eey ain s o m d air; ≈ 8 families: y/ey/eey, aiin/ain, r/air, l, s, o, m, d); 12 initial units cover 95% (o ch qo d sh a y l s k t c)  
 - 󿐃 (EVA r) or SIMILAR sign fills two of the 17 places  
 - the ornate gallows-like sign in each copy is the only glyph leaving its ring band; the four are rotated by a quarter turn each (Pelling)  
 - ring order uncorrelated with text glyph order (ρ = −0.06) and with glyph frequency (ρ = −0.10) (anomaly audit)  
