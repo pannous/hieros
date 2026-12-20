@@ -120,6 +120,7 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - the text writes "iin" 4,317× and "in" 6,046× (substring counts, ZL 3b) — the strokes that the ring sign 󿑫 joins into one ligature  
 - stroke tails per radical (probes/alphabet_groups.py, strokes = e a i n h): o, y, l, r, q, m take almost none (90–100% bare); c and s take h/he (the ch/sh bench, 72–83%); k and t take e-runs (e, ee 26–34%) and a/aiin; d takes a/aiin/ain (29%) but no e; p and f mostly bare  
 - slot inventory (ZL 3b): 12 final units cover 95% of words (y l r aiin ey eey ain s o m d air; ≈ 8 families: y/ey/eey, aiin/ain, r/air, l, s, o, m, d); 12 initial units cover 95% (o ch qo d sh a y l s k t c)  
+- onset × coda observed/expected (probes/onset_coda.py; word = prefix qo/q/o/y/a + onset … coda): two series — d, s, r (and f, p) prefer codas aiin/aiir/m (d+aiir 3.04, s+aiir 2.90, r+m 2.80, d+aiin 2.31) and avoid dy/ey/y/o (d+ey 0.27, s+dy 0.37); the bench family ch, sh, cth, ckh, cph, cfh prefers y/ey/o and avoids aiin/aiir/m (ckh+aiin 0.13, ch+aiir 0.20, sh+aiir 0.23, cth/ckh/cfh+aiir 0×); gallows k, t are neutral (0.8–1.2)  
 - 󿐃 (EVA r) or SIMILAR sign fills two of the 17 places  
 - the ornate gallows-like sign in each copy is the only glyph leaving its ring band; the four are rotated by a quarter turn each (Pelling)  
 - ring order uncorrelated with text glyph order (ρ = −0.06) and with glyph frequency (ρ = −0.10) (anomaly audit)  
