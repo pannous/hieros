@@ -18,10 +18,10 @@ PREFIX_SOUNDS = {"o": O_SOUND + "-"}  # the others stay unread, in brackets
 ASPIRATION = "ch"  # 󿐌󿐏 is aspiration (user 2026-12-21): after a consonant it aspirates it (pch = pʰ, like the bench of cph);
 # alone it is the breathy onset: h or an aspirated affricate (pinyin h/ch/q/c; earlier tsʰ, tɕ); k holds g/k + j/zh/z
 ASPIRATION_MARK = "ʰ"
-NASAL_ONSET = "N"  # d 󿐉 opens with n- or m- (one sign for both, user 2026-12-21)
+NASAL_ONSET = "nᵈ"  # d 󿐉: n- or m-, printed as the post-stopped nasal of Late Tang northwestern Chinese (user 2026-12-21; earlier N)
 ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": "hʰ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "kʰ", "cth": "tʰ", "cph": "pʰ", "cfh": "pʰ"}  # benched = aspirated (user 2026-12-21)
-CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "l", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
+CODAS = {"dy": "ŋ", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", "l": "l", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
 INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
 VOWELS = {"a": "a", "o": O_SOUND, "e": "ə", "ee": "e", "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
@@ -36,6 +36,7 @@ FOREIGN_MARKS = "‹›"
 # rare signs read as variants of common ones (substitution + position test, 2026-12-21; facts.md → Rare signs as variants)
 VARIANT_SIGNS = str.maketrans({"b": "y", "u": "y", "j": "d", "x": "s"})
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
+LOAN_FINAL_Y = "b"  # final y inside a loan: okary = ʿaqrab (user 2026-12-21); its native value is still open
 
 
 def eva_to_unicode():
@@ -91,6 +92,8 @@ def shown(word):
     if not is_foreign(word):
         return reading
     loan = reading.replace(SYLLABLE_BREAK, "")  # loans are read as whole words, not syllables (user 2026-12-21)
+    if word.endswith("y") and not word.endswith("dy"):
+        loan = loan.removesuffix(CODAS["y"]) + LOAN_FINAL_Y
     return f"{FOREIGN_MARKS[0]}{loan}{FOREIGN_MARKS[1]}"
 
 

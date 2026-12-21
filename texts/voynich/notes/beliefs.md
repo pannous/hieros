@@ -82,10 +82,10 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
   | 󿐚 | l (onset) | l, perhaps merged n/l | twice L alone |  
   | 󿐃 | r (onset) | r (printed r; ʐ only for special cases, user 2026-12-21) ≈ l | open |  
-  | 󿐉 | d (onset) | N = n or m, printed N (user 2026-12-21; earlier n) | d opens 10.2 % of syllables; Chinese n- alone 3–5 %, n- + m- 6–9 %; merging m- into n- brings the onsets closer (0.243 → 0.208 half-L1 against five varieties; Cantonese 0.137) |  
+  | 󿐉 | d | N = n or m, printed nᵈ: the post-stopped nasal of Late Tang northwestern Chinese, which Tibetan writes d (user 2026-12-21; earlier N, n). Word-final d is nᵈ too (oteesed ≈ al-asad) | d opens 10.2 % of syllables; Chinese n- alone 3–5 %, n- + m- 6–9 %; merging m- into n- brings the onsets closer (0.243 → 0.208 half-L1 against five varieties; Cantonese 0.137) |  
   | 󿐉󿐗 | -dy | -ng (spelled n + g) | fits (17.5 % vs 17.1–17.8 %) |  
   | 󿐗 | y- | ŋ- onset | 5.0 % vs 0–4 % (Tang 4.0, Cantonese 2.5, Mandarin 0: northern ŋ- → zero); y- + zero onset 11.0 % vs 10–20 % |  
-  | 󿐗 | -y | ŋ (n/g uncertainty) or open ending | mostly open |  
+  | 󿐗 | -y | native: ŋ or open ending, printed ᵑ (under discussion); in ‹loans› -b (okary = ʿaqrab, user 2026-12-21) | mostly open; -p everywhere fails (coda fit 0.265 → 0.481) |  
   | 󿐀󿐀󿐁 󿐀󿐁 | -iin, -in | -n | fits (15.4 % vs 15.3–18.5 %) |  
   | 󿐆󿐉󿐗 | -edy | -əng/-eng | onset leaning eng 0.48 (S, TS over) |  
   | 󿐌󿐏󿐉󿐗 󿐊󿐏󿐉󿐗 | -dy after a consonant (chdy, shdy) | -iang (jiang qiang xiang) | iang 0.39 (TS +31) |  
