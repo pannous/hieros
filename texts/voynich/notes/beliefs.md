@@ -66,11 +66,30 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) The ring starts with a zero 󿐔 followed by a b c …, as 15th-century primers start with ✝ then A B C.  
 - (C) Among the first ring signs, 󿐃 behaves like a word-final R/A, 󿐉 like θ (never final), 󿐛 and 󿐜 like rare letters (K, G): a futhark-like order fits the first five better than a b c d e, with 󿐔 = a (vowel), not F.  
 
+- (U+C) Current sound mapping (2026-12-21; Chinese sphere, exact dialect unknown; probes/sound_classes.py)  
+  | Unicode | EVA | sound | status |  
+  |---|---|---|---|  
+  | 󿐣 | t | t/d | fits (13.2 % of onsets vs 12–19 %) |  
+  | 󿐡 󿐠 | p, f | p/b (f a variant, f57v slot 9) | fits (3.8 % vs 5–9 %) |  
+  | 󿐢 | k | k/g, perhaps also h/x | twice K alone; fits K + H |  
+  | 󿐌󿐏 (󿐌󿐢󿐏 …) | ch (benched gallows) | affricates ts tʂ tɕ (aspirated?) | fits |  
+  | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
+  | 󿐚 | l (onset) | l, perhaps merged n/l | twice L alone |  
+  | 󿐃 | r (onset) | ʐ / r ≈ l | open |  
+  | 󿐉 | d (onset) | n (user) | twice n- alone |  
+  | 󿐉󿐗 | -dy | -ng (spelled n + g) | fits (17.5 % vs 17.1–17.8 %) |  
+  | 󿐗 | -y | ŋ (n/g uncertainty) or open ending | mostly open |  
+  | 󿐀󿐀󿐁 󿐀󿐁 | -iin, -in | -n | fits (15.4 % vs 15.3–18.5 %) |  
+  | 󿐄 | -m | -m | fits (2.6 % vs 3.2–3.7 %) |  
+  | 󿐚 󿐃 | -l, -r | merged stop coda (-r < -t, Sino-Korean -l) + open | plausible |  
+  | 󿐝󿐔 󿐔 󿐗 󿐐 | qo-, o-, y-, a- | prefixes, not onsets | assumed |  
+  | — | — | m-, ng-, f-, h- onsets | no candidate yet |  
+
 - (U) v101 9 (EVA y, 󿐗) = g; under the Chinese assumption the only fitting sound is ŋ (2026-12-21, on 9hcco89 = ZL ykeeody)  
 - (C) Agreed, with a qualification. y is 84 % word-final, 9 % word-initial (mostly before gallows: yk 585, yt 473), 5 % medial. A consonant that both opens and closes a Chinese syllable can only be a nasal: m, n or ŋ (Middle Chinese also -p -t -k). Of those, ŋ fits the g-like shape (the Latin 9 / con-us sign) and the user's earlier σ/ng/mᵍ reading. Two caveats: (1) one glyph ending 40 % of all words is too many for a single coda (Mandarin -ŋ ≈ ¼ of syllables), so y may cover ŋ plus another coda or an open vowel; (2) northern Yuan Mandarin had largely lost initial ŋ- (疑 → zero), while Wu, Min and Cantonese keep it, so initial y = ŋ- points south, or y- is a prefix (beliefs on o-/qo-/y-/a- prefixes)  
 
 - (U) v101 8 (EVA d, 󿐉) = n? (2026-12-21)  
-- (U) -dy is simply the orthography ng (n + g), as a European would write ŋ; lone 9 = ŋ is then the scribe's uncertainty between n and g (2026-12-21)  
+- (U) -dy (󿐉󿐗) is simply the orthography ng (n + g), as a European would write ŋ; lone 9 = ŋ is then the scribe's uncertainty between n and g (2026-12-21)  
 - (C) Supported, and my 'no syllable has -nŋ' objection was wrong. dy is a unit: 96 % of all dy are word-final (6,679 of 6,963). The three nasal codas come out in Chinese proportions: -dy (ng) 17.5 % of words, -iin/-in (n) 15.4 %, -m (am) 2.6 %; Chinese running text roughly -ng ≈ 20 %, -n ≈ 20 %, -m ≈ 3 % in Old Mandarin (from memory). The remaining ≈ 61 % (-y alone 22.8 %, -l 15.4 %, -r 15.2 %, -o, -s) would be open syllables, as in Chinese (≈ 55–60 %). Lone final -y is too frequent to be only ŋ; more likely mostly an open ending, with some ŋ. d = n also as onset: 26 % word-initial (daiin, dar, dal)  
 
 - (U) Phonetically b ≈ p, t ≈ d, r ≈ l: the script has no room to write them apart (2026-12-21)  
@@ -79,14 +98,14 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (C) Candidate EVA ↔ sound matches under the Chinese assumption (2026-12-21). EVA positions (ZL 3b): q 99 % word-initial (prefix qo-); s 61 % initial; c 52 % initial (ch/sh); d 27 % initial / 69 % medial; gallows k t p f 11–33 % initial and mostly medial, i.e. after a prefix; y 84 %, n 97 %, m 94 %, r 74 %, l 54 % final. First sign after stripping a prefix (qo/o/y/a): k 19.8 %, ch 16.8, t 13.4, d 10.6, l 10.2, sh 8.7, r 4.6, s 3.7, p 3.1, benched gallows 3.0, f 0.7. Candidates (Mandarin onset shares from memory, rough):  
   | sound | EVA | EVA onset share | Mandarin onset |  
   |---|---|---|---|  
-  | p/b (one sign) | p, with f as its variant (f57v slot 9 f ↔ p) or f = f | 3.1 % (+0.7) | b/p ≈ 6 %, f ≈ 2 % |  
-  | t/d (one sign) | t gallows | 13.4 % | d/t ≈ 13 % |  
-  | k/g (one sign) | k gallows | 19.8 % | g/k ≈ 8 % |  
-  | n | d (user) | 10.6 % | n ≈ 3 % (more with n/l merger) |  
-  | l / ʐ (r ≈ l) | l, r | 10.2 % / 4.6 % | l ≈ 5 %, r ≈ 2 % |  
-  | affricates ts tʂ tɕ | ch (benched gallows = aspirated?) | 16.8 % (+3.0) | z c zh ch j q ≈ 20 % |  
-  | sibilants s ʂ ɕ | sh, s | 8.7 % + 3.7 % | s sh x ≈ 12 % |  
-  | codas -ng, -n, -m, -r/-l | -dy (+ some -y), -iin, -m, -l/-r | 17.5, 15.4, 2.6, 30.6 % of word ends | |  
+  | p/b (one sign) | p 󿐡, with f 󿐠 as its variant (f57v slot 9 f ↔ p) or f = f | 3.1 % (+0.7) | b/p ≈ 6 %, f ≈ 2 % |  
+  | t/d (one sign) | t 󿐣 gallows | 13.4 % | d/t ≈ 13 % |  
+  | k/g (one sign) | k 󿐢 gallows (perhaps also h/x) | 19.8 % | g/k ≈ 8 % |  
+  | n | d 󿐉 (user) | 10.6 % | n ≈ 3 % (more with n/l merger) |  
+  | l / ʐ (r ≈ l) | l 󿐚, r 󿐃 | 10.2 % / 4.6 % | l ≈ 5 %, r ≈ 2 % |  
+  | affricates ts tʂ tɕ | ch 󿐌󿐏 (benched gallows 󿐌󿐢󿐏 = aspirated?) | 16.8 % (+3.0) | z c zh ch j q ≈ 20 % |  
+  | sibilants s ʂ ɕ | sh 󿐊󿐏, s 󿐊 | 8.7 % + 3.7 % | s sh x ≈ 12 % |  
+  | codas -ng, -n, -m, -r/-l | -dy 󿐉󿐗 (+ some -y 󿐗), -iin 󿐀󿐀󿐁 / -in 󿐀󿐁, -m 󿐄, -l 󿐚 / -r 󿐃 | 17.5, 15.4, 2.6, 30.6 % of word ends | |  
   Weakest points: k too frequent and l, n too frequent for Mandarin onsets; the shares fit better if k also covers h/x and d/l cover a merged n/l (southern).  
 
 - (C) The coda shares are the strongest Chinese match so far: with -dy = ng, -in = n, -m = m, the EVA shares (17.5 / 15.4 / 2.6 %) fall within the range of Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese and Tang readings of one text (ng 17.1–17.8, n 15.3–18.5, m 3.2–3.7 %); -l/-r fits the merged stop coda plus some open syllables (theories/chinese_sino_tibetan.md, probes/sound_classes.py)  

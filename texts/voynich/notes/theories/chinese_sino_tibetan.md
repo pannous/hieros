@@ -120,7 +120,7 @@ Uses the user's Greek alignment in number_abc_mapping.txt (󿐔 = 0/ω, 󿐚 = �
 - consequence: a phonetic Chinese would reflect the variety the scribe heard, through the scribe's own ear → test only variety-invariant structure (monosyllables, small coda set, initial–rime restrictions), never reconstructed sound values  
 
 ## ★ Codas match the whole Chinese sphere (probes/sound_classes.py, 2026-12-21)  
-Same 50,000 characters of 西遊記 read in Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese and Tang Late Middle Chinese (Unihan), against EVA words (ZL 3b) with candidate codas -dy = ng, -in = n, -m = m, -l/-r = the old stop/-r coda. The dialect itself may be lost; what all varieties share counts.  
+Same 50,000 characters of 西遊記 read in Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese and Tang Late Middle Chinese (Unihan), against EVA words (ZL 3b) with candidate codas -dy 󿐉󿐗 = ng, -in 󿐀󿐁 = n, -m 󿐄 = m, -l 󿐚 / -r 󿐃 = the old stop/-r coda (full mapping with Unicode: beliefs.md → Current sound mapping). The dialect itself may be lost; what all varieties share counts.  
 - -n: EVA 15.4 % of words; varieties 15.3–18.5 %  
 - -ng: EVA 17.5 %; varieties 17.1–17.8 %  
 - -m: EVA 2.6 %; varieties 3.2–3.7 % (Mandarin 0: merged into -n)  
