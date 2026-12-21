@@ -7,6 +7,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [verbose cipher](theories/verbose_cipher.md): one sound/letter → several glyphs (aiin, ch, qo as units)  
 
 ## Language  
+- [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
 - [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones; ★ two onset series (d/s/r ↔ -aiin/-aiir/-m, bench ↔ -y/-ey/-o), a Chinese-like syllable rule  
 - [Romance dialect of the month names](theories/romance_dialect.md): later annotator, northern French vs Occitan vs Catalan  
 - [Marco Polo circle](theories/marco_polo.md): East Asian calendar/language via the Polos or a Mongol embassy; Voynich MS a later partial copy  
@@ -23,8 +24,6 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Babylonian path of the moon](theories/babylonian_moon_path.md): MUL.APIN's 17-or-18 stations, ambiguous for the same reason (one sign or two)  
 - [f49v numerals](theories/f49v_numerals.md): column o r y c v k s p = 1–8 read with Chinese number names; r = 二 also at ring slot 12 (十二), r y c in ring order at 12, 15, 16  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
-
-- [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
 
 ## Structure  
 - [unverified observations](theories/unverified_observations.md): single-source codicology and archive details  
