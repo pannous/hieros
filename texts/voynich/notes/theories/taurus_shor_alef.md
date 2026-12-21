@@ -51,3 +51,20 @@ The candidates were spotted by eye on the zodiac pages, then counted on all twel
   - Rosettes: 5.  
 - "Star" (Hebrew kokhav, Arabic kawkab = ok(o)k(a)y with o = v): only 6 tokens, 1 on the sky pages. No support.  
 - The rule cannot be general: y ends about 40 % of all words, which is far too many for -b/-v. At most it holds in foreign words (‹…›) and labels.  
+
+## Full table: sign names and Voynich candidates (2026-12-21, by eye; readings from read_aloud.py)  
+| sign | page | Arabic | Hebrew | Aramaic / Syriac | Voynich EVA | glyphs | our reading | on own page |  
+|---|---|---|---|---|---|---|---|---|  
+| Aries | f70v1, f71r | الحمل al-Ḥamal | טלה ṭaleh "lamb" | ṭalyā / ʾemrā | otaleky, otalchy | 󿐔󿐣󿐐󿐚󿐆󿐢󿐗, 󿐔󿐣󿐐󿐚󿐌󿐏󿐗 | 󿐔ᶥ-ta·lə·kᵑ, 󿐔ᶥ-ta·l·tɕᵑ | 3 of 14 otal- (weak: otal- is everywhere) |  
+| Taurus | f71v, f72r1 | الثور ath-Thawr | שור shor "bull" | tawrā | char, shar, sharam | 󿐌󿐏󿐐󿐃, 󿐊󿐏󿐐󿐃, 󿐊󿐏󿐐󿐃󿐐󿐄 | tɕar, ʂar, ʂa·ram | 4 of 10 (p 0.0012, chosen after looking) |  
+| Taurus | f72r1 | ألف alf "thousand" / alif | אלף alef "ox" | alpā "ox" | alif, otalef | 󿐐󿐚󿐀󿐠, 󿐔󿐣󿐐󿐚󿐆󿐠 | a·li·fᵊ, 󿐔ᶥ-ta·lə·fᵊ | 2 of 2 (nowhere else) |  
+| Gemini | f72r2 | الجوزاء al-Jawzāʾ / التوأمان at-Tawʾamān | תאומים teʾomim | tāʾmē | otam | 󿐔󿐣󿐐󿐄 | 󿐔ᶥ-tam | 1 of 4 |  
+| Cancer | f72r3 | السرطان as-Saraṭān | סרטן sartan | sarṭānā | osarsheeeo | 󿐔󿐊󿐐󿐃󿐊󿐏󿐆󿐆󿐆󿐔 | 󿐔ᶥ-sa·r·ʂiː󿐔ᶥ | 1 of 3 |  
+| Leo | f72v3 | الأسد al-Asad | אריה aryeh | aryā | orchey, oteesed | 󿐔󿐃󿐌󿐏󿐆󿐗, 󿐔󿐣󿐆󿐆󿐊󿐆󿐉 | 󿐔ᶥ-r·tɕəᵑ, 󿐔ᶥ-te·sə·N | 1 of 2, 1 of 1 |  
+| Virgo | f72v2 | العذراء al-ʿAdhrāʾ / السنبلة as-Sunbula | בתולה betulah | btultā / shebbaltā | opalg | 󿐔󿐡󿐐󿐚󿐋 | 󿐔ᶥ-pa·luaŋ | 1 of 10 (weak) |  
+| Libra | f72v1 | الميزان al-Mīzān | מאזניים moznayim | masāthā | — | | | 0 |  
+| Scorpio | f73r | العقرب al-ʿAqrab | עקרב ʿakrav | ʿaqrbā | okary, ykeeory | 󿐔󿐢󿐐󿐃󿐗, 󿐗󿐢󿐆󿐆󿐔󿐃󿐗 | 󿐔ᶥ-ka·rᵑ, ŋ·ke󿐔ᶥ·rᵑ | 2 of 5 in zodiac (+5 on the Rosettes) |  
+| Sagittarius | f73v | القوس al-Qaws / الرامي ar-Rāmī | קשת keshet | qeshtā | okeos | 󿐔󿐢󿐆󿐔󿐊 | 󿐔ᶥ-ko·s | 1 of 6 (also on Scorpio) |  
+| Capricorn | page lost | الجدي al-Jady | גדי gedi | gadyā | — | | | — |  
+| Aquarius | page lost | الدلو ad-Dalw | דלי deli | dawlā | — | | | — |  
+| Pisces | f70v2 | الحوت al-Ḥūt | דגים dagim | nūnē | — | | | 0 |  
