@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Read Voynich lines aloud with the current sound mapping (notes/beliefs.md → Current sound mapping).
-Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = o, e = ə, ee = i (by the vowel before each coda).
+Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = ɔ (a/o), e = ə, ee = i (by the vowel before each coda).
 Usage: read_aloud.py FOLIO [FOLIO ...] [--lines N]"""
 import argparse
 import ast
@@ -17,8 +17,9 @@ ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ",
           "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "r", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
-INHERENT_VOWEL = {"p": "ᵘ", "f": "ᵘ"}  # user: p carries u unless a vowel follows (p, f: 60 %, 51 % before a consonant)
-VOWELS = {"a": "a", "o": "o", "e": "ə", "ee": "i", "eee": "iː"}  # sound_classes.py nuclei()
+INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
+VOWELS = {"a": "a", "o": "ɔ",  # user: o = a/o
+           "e": "ə", "ee": "i", "eee": "iː"}  # sound_classes.py nuclei()
 SYLLABLE_BREAK = "·"
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
 

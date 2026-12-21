@@ -85,7 +85,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐄 | -m | -m | fits (2.6 % vs 3.2–3.7 %) |  
   | 󿐚 󿐃 | -l, -r | merged stop coda (-r < -t, Sino-Korean -l) + open | plausible |  
   | 󿐐 | a | a | before -m 󿐄 55 % (Cantonese -am/-aam 75 %), before -iin 78 % (Mandarin -an/-ian/-uan 57 %) |  
-  | 󿐔 | o | o | before -dy 8 % + eo 9 % (Mandarin -ong 20 %); before -l/-r 34 % |  
+  | 󿐔 | o | a/o (user), written ɔ | before -dy 8 % + eo 9 % (Mandarin -ong 20 %); before -l/-r 34 % |  
   | 󿐆 | e | ə | before -dy 47 % (Mandarin -eng [əŋ] 19 %) |  
   | 󿐆󿐆 | ee | i | before -dy 24 % (-ing 10–27 %); before -y 31 % |  
   | — | no vowel sign | syllabic consonant (apical ɿ ʅ of zi si shi ri) or ə (-en) | before -iin 17 %, before -y 37 % |  
@@ -159,3 +159,5 @@ NOT FULL BELIEVS (yet?)
 
 - (U) p 󿐡 carries an inherent vowel, pᵘ, unless another vowel follows (2026-12-21)  
 - (C) Supported by position: p 󿐡 stands directly before a consonant in 60 % of cases (764 of them before ch 󿐌󿐏: pch 󿐡󿐌󿐏), f 󿐠 in 51 %, against k 󿐢 14 %, t 󿐣 20 %, ch 󿐌󿐏 11 %. So p 󿐡 and f 󿐠 mostly stand without a written vowel, as an inherent-vowel sign would; read_aloud.py writes pᵘ, fᵘ. Caveat: p 󿐡 and f 󿐠 crowd into the first line of paragraphs, so pch 󿐡󿐌󿐏 may also be a fixed paragraph-opening word  
+- (U) The inherent vowel is ə, between a and u as in feng (pᵊ); o 󿐔 = a/o (2026-12-21)  
+- (C) o 󿐔 = a/o closes part of the -ang gap but not all of it: o 󿐔 + eo 󿐆󿐔 stand before 17 % of -dy 󿐉󿐗, while Mandarin -ang/-iang/-uang + -ong make up about 52 % of -ng. e 󿐆 = ə before -dy 󿐉󿐗 (47 %) then has to cover part of -ang as well, which fits a dialect with a central [ɐŋ]/[əŋ]  
