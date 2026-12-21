@@ -69,6 +69,9 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) v101 9 (EVA y, 󿐗) = g; under the Chinese assumption the only fitting sound is ŋ (2026-12-21, on 9hcco89 = ZL ykeeody)  
 - (C) Agreed, with a qualification. y is 84 % word-final, 9 % word-initial (mostly before gallows: yk 585, yt 473), 5 % medial. A consonant that both opens and closes a Chinese syllable can only be a nasal: m, n or ŋ (Middle Chinese also -p -t -k). Of those, ŋ fits the g-like shape (the Latin 9 / con-us sign) and the user's earlier σ/ng/mᵍ reading. Two caveats: (1) one glyph ending 40 % of all words is too many for a single coda (Mandarin -ŋ ≈ ¼ of syllables), so y may cover ŋ plus another coda or an open vowel; (2) northern Yuan Mandarin had largely lost initial ŋ- (疑 → zero), while Wu, Min and Cantonese keep it, so initial y = ŋ- points south, or y- is a prefix (beliefs on o-/qo-/y-/a- prefixes)  
 
+- (U) v101 8 (EVA d, 󿐉) = n? (2026-12-21)  
+- (C) As an onset, yes: d is 26 % word-initial (daiin, dar, dal) and 69 % medial, mostly after e/o, i.e. it can open a second syllable; n- is a common Chinese initial. As a coda, it is weak: only 4 % word-final. The conflict is -dy: 53 % of all d stand before y, and with y = ŋ that gives -nŋ, which no Chinese syllable has. So both cannot be consonants there: either y after d is a vowel or open ending (n + i/e, as in 呢 ne / 的 ti), or -dy is one final unit  
+
 ## Calendar and astronomy  
 - (B) The zodiac year started in March (computus, Paschal tables): "mars" sits on Pisces regardless of binding, and the lost f74 right after Sagittarius is where Capricorn and Aquarius (Jan, Feb) would close a March-to-February cycle. Not certain: the start position depends on the f70–f73 bifolia not having moved, and the month names may postdate the rebinding.  
 - (U) 󿐉 and 󿐔 mark odd and even months (first letters of month labels).  <<  
