@@ -22,7 +22,10 @@ NASAL_ONSET = "nᵈ"  # d 󿐉: n- or m-, printed as the post-stopped nasal of L
 ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": "hʰ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "kʰ", "cth": "tʰ", "cph": "pʰ", "cfh": "pʰ"}  # benched = aspirated (user 2026-12-21)
 FINAL_Y = "iᵝ"  # -i plus something unknown (user 2026-12-21; alternatives iჼ iᶡ iᵠ iᵛ); 22.8 % of words vs Chinese -i 21–22 %
-CODAS = {"dy": "ŋ", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", "l": "ˡ", "r": "ʳ", "y": FINAL_Y}  # final l/r: open ending + tone/length mark (user 2026-12-21)
+# final l/r by dialect key (user 2026-12-21; facts.md → Coda variants): normal = Mandarin, open ending + tone/length mark
+# (coda fit 0.038); south = Cantonese/Tang, l the entering stop -t/-k as in Sino-Korean -l < -t, r open (≈ 0.10)
+FINAL_LR = {"normal": {"l": "ˡ", "r": "ʳ"}, "south": {"l": "ᵗ", "r": "ʳ"}}
+CODAS = {"dy": "ŋ", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", **FINAL_LR["normal"], "y": FINAL_Y}
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
 INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
 VOWELS = {"a": "a", "o": O_SOUND, "e": "ə", "ee": "e", "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
@@ -103,7 +106,9 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("folios", nargs="+")
     parser.add_argument("--lines", type=int, default=5)
+    parser.add_argument("--key", choices=FINAL_LR, default="normal", help="dialect key for final l/r")
     args = parser.parse_args()
+    CODAS.update(FINAL_LR[args.key])
     glyph = eva_to_unicode()
     lines = defaultdict(list)
     for t in tokens():
