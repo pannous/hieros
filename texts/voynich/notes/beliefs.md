@@ -81,7 +81,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
   | 󿐚 | l (onset) | l, perhaps merged n/l | twice L alone |  
   | 󿐃 | r (onset) | ʐ / r ≈ l | open |  
-  | 󿐉 | d (onset) | n (user) | twice n- alone |  
+  | 󿐉 | d (onset) | N = n or m, printed N (user 2026-12-21; earlier n) | d opens 10.2 % of syllables; Chinese n- alone 3–5 %, n- + m- 6–9 %; merging m- into n- brings the onsets closer (0.243 → 0.208 half-L1 against five varieties; Cantonese 0.137) |  
   | 󿐉󿐗 | -dy | -ng (spelled n + g) | fits (17.5 % vs 17.1–17.8 %) |  
   | 󿐗 | y- | ŋ- onset | 5.0 % vs 0–4 % (Tang 4.0, Cantonese 2.5, Mandarin 0: northern ŋ- → zero); y- + zero onset 11.0 % vs 10–20 % |  
   | 󿐗 | -y | ŋ (n/g uncertainty) or open ending | mostly open |  
@@ -104,7 +104,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐔 | o- (prefix) | 󿐔ᶥ-, the same reading as the vowel o: v or y, decided later (user, 2026-12-21; earlier Vᶥ-, yi-) | decided |  
   | 󿐝󿐔 | qo- | prefix, not onset | assumed |  
   | 󿐐 | a- | no prefix: vowel a of a zero-onset syllable (aly 󿐐󿐚󿐗, ary 󿐐󿐃󿐗 = al, ar; 1.2 % of words, 90 % before l/r) | decided with the user 2026-12-21 |  
-  | — | — | m- onset | no candidate yet |  
+  | 󿐉 | — | m- onset | d 󿐉, shared with n- (above) |  
 
 - (U) v101 9 (EVA y, 󿐗) = g; under the Chinese assumption the only fitting sound is ŋ (2026-12-21, on 9hcco89 = ZL ykeeody)  
 - (C) Agreed, with a qualification. y is 84 % word-final, 9 % word-initial (mostly before gallows: yk 585, yt 473), 5 % medial. A consonant that both opens and closes a Chinese syllable can only be a nasal: m, n or ŋ (Middle Chinese also -p -t -k). Of those, ŋ fits the g-like shape (the Latin 9 / con-us sign) and the user's earlier σ/ng/mᵍ reading. Two caveats: (1) one glyph ending 40 % of all words is too many for a single coda (Mandarin -ŋ ≈ ¼ of syllables), so y may cover ŋ plus another coda or an open vowel; (2) northern Yuan Mandarin had largely lost initial ŋ- (疑 → zero), while Wu, Min and Cantonese keep it, so initial y = ŋ- points south, or y- is a prefix (beliefs on o-/qo-/y-/a- prefixes)  

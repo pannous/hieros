@@ -19,7 +19,7 @@ from read_aloud import is_foreign
 
 SAMPLE_CHARACTERS = 200_000
 # sounds the script does not tell apart: the Chinese class on the left is counted as the one on the right
-MERGED_CLASSES = {"H": "K"}  # k ≈ h: Mandarin h is velar [x]
+MERGED_CLASSES = {"H": "K", "M": "N"}  # k ≈ h: Mandarin h is velar [x]; d 󿐉 = n/m (user 2026-12-21)
 ONSET_CLASSES = [c for c in ["P", "T", "K", "F", "M", "N", "NG", "L", "R", "TS", "S", "H", "0"] if c not in MERGED_CLASSES]
 CODA_CLASSES = ["open", "N", "NG", "M", "P", "T/L/R", "K"]
 SEARCH_ROUNDS = 50

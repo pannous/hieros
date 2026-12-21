@@ -15,7 +15,8 @@ UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|eo|.")
 PREFIXES = {"qo", "q", "o"}  # a- is no prefix: aly, ary are the syllables al, ar (user 2026-12-21)  # stripped only before an onset consonant
 O_SOUND = "󿐔ᶥ"  # the glyph itself + a small i: its consonant (v or y) is decided later; user 2026-12-21
 PREFIX_SOUNDS = {"o": O_SOUND + "-"}  # the others stay unread, in brackets
-ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ", "ch": "tɕ", "sh": "ʂ", "s": "s",
+NASAL_ONSET = "N"  # d 󿐉 opens with n- or m- (one sign for both, user 2026-12-21)
+ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "ʐ", "ch": "tɕ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "l", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
