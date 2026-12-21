@@ -169,6 +169,9 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - Token coverage of the top 10 / 50 / 100 types: Voynich words 12 / 32 / 42 %, Chinese characters 11 / 30 / 42 %, toned syllables 12 / 35 / 51 %, toneless syllables 16 / 49 / 70 %. Voynich words follow characters, not toneless syllables: the spelling keeps as many units apart as the characters do  
 - One-syllable words (60 % of tokens, read_aloud.py): 1,532 spellings, 1,291 readings; top 50 / 100 readings cover 60 / 77 % (toneless Mandarin 49 / 70 %): a few very frequent syllables (oir = ol 󿐔󿐚 / or 󿐔󿐃, nian = daiin 󿐉󿐐󿐀󿐀󿐁, tɕəŋ = chedy 󿐌󿐏󿐆󿐉󿐗) carry more of the text than any Chinese syllable does  
 
+## l 󿐚 / r 󿐃 as final letters (syllable_ideas.py D, 2026-12-21)  
+- Final l/r minimal pairs (22 with both words ≥ 30×) sit at median 0.37 on a per-pair scale (1 = each word with itself, 0 = with words of the same frequency): mostly different words (ol/or 0.21, sal/sar 0.09, okal/okar 0.25), some interchangeable (chol/chor 1.00, cheol/cheor 1.18, dal/dar 0.90). e/ee pairs by contrast sit at 0.83  
+
 ## Non-Voynich writing  
 - f1r right margin: Latin letters a–r (key-like column, added later)  
 - f17r top: one line of Latin-script text  
