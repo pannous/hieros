@@ -449,6 +449,23 @@ Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265
 - Glides alone (ai, ei, ui, oi …): Mandarin 7.7 %, Cantonese 14.4 %.  
 - So final y as -i matches the Mandarin and Cantonese share to within 1–2 points. The ᵑ reading had no such match (-dy already takes the whole -ng share, 17.8 % against 17.1–17.7 %).  
 
+## Cardinal directions (2026-12-21)  
+Candidate spellings under the current key; sky = zodiac, cosmological and astronomical pages (11.6 % of all tokens).  
+
+| Chinese | spelling | tokens | on sky pages |  
+|---|---|---|---|  
+| 東 dōng | t + (e)ody: oteody, otody, teody, qotody | 106 | 36.8 % |  
+| 中 zhōng | k + (e)ody: okeody, qokeody, keody, okody | 120 | 26.7 % |  
+| 天 tiān (earlier) | oteey | 141 | 30.5 % |  
+| 地 dì | oty, ty | 130 | 13.1 % |  
+| 西 xī | shey, shy, sy | 391 | 7.2 % |  
+| 北 běi | opchey, opy, pchey | 64 | 9.4 % |  
+| 南 nán | dain, dan, odain | 223 | 3.6 % |  
+
+- Control for the shared ending: ch + ody is 8.4 % sky, sh + ody 6.1 %. The lean belongs to t/k + o, the known ote-/teo- sky family (teos 70 %, teo 48 % sky), not to -ody.  
+- Placement in the Rosettes: the nine circles form a 3 × 3 grid, like the Chinese nine palaces (九宮: centre + eight directions). Direction words do not sit in the matching circles: the centre (5) has opy ×2 and opchees (北?), and okody (中?) is in circles 2 and 7. Only 6–29 labels per circle.  
+- f85r2 and f86v3 have four paragraphs marked N/E/S/W by page position. Their first words are paragraph-initial gallows forms (f86v3: tchedy, tshedal, toeeedchy, tchol), so they cannot be read as direction names.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
