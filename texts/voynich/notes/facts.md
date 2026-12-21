@@ -232,6 +232,14 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - Davis 2020, Manuscript Studies 5(1) doi:10.1353/mns.2020.0011  
 - arXiv 2612.17262 (line-wrap effects, preprint)  
 - https://github.com/alxbouchard/voynich-research (Round 7 SUMMARY_EN.md; checked with probes/voynich_corpus.py)  
+## Zodiac ring labels: t 󿐣 or k 󿐢 after o- 󿐔 (2026-12-21)  
+The first word of a zodiac ring label is o+t… or o+k… in most labels (e.g. otar 󿐔󿐣󿐐󿐃, okal 󿐔󿐢󿐐󿐚). Counted in ZL order, the share flips between the pages:  
+- Pisces to Taurus (f70v2 to f72r1) lean to t: 51 t against 19 k.  
+- Gemini to Sagittarius (f72r2 to f73v) lean to k: 73 k against 40 t.  
+- Every zodiac page is in hand 4, and the flip falls inside quire K, between f72r1 (Taurus) and f72r2 (Gemini).  
+- In ZL order, t and k do not form runs (87 runs against 88.5 for shuffled labels, p 0.43).  
+Labels repeat within one page: f70v2 has otar three times and oty twice.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  

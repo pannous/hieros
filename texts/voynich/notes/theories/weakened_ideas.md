@@ -9,3 +9,13 @@ There is no hard criterion: the dialect is unknown and may be unknowable, and ea
   Revives if: the prefix marks a lexical class (like a classifier or a word-family element) rather than syntax; the 0.10 bits from the previous word are real.  
 - Line-final m 󿐄 / g 󿐋 as sentence particles (syllable_ideas.py F): line-final -m words come in 273 types (top 5 only 28 %: am, dam, otam, qokam, okam), -g in 78 types; a particle would be a few types. Their rate varies by section from 8 % (biological) to 25 % (stars)  
   Revives if: the particle sits at the sentence end but the line end is not the sentence end, or the -m words are a particle fused with different words.  
+- Section words read backwards (2026-12-21, probes/section_words.py). Plant words (花 hua, 菜 cai, 草, 葉 …) and sky words (星 xing, 青 qing, 天, 月 …) were turned into Voynich spellings with our mapping, with wiggle allowed.  
+  - Their words lean only weakly toward their own section: p 0.08 on onset and coda, 0.29 with the vowel.  
+  - 菜 cai = chey 󿐌󿐏󿐆󿐗 / shey 󿐊󿐏󿐆󿐗 leans herbal only slightly (+0.22).  
+  - 花 hua = oko 󿐔󿐢󿐔 / ka … leans herbal (+0.57) but has only 25 tokens.  
+  - 天 tian leans to the sky pages, but so do 根 and 冬.  
+
+  Revives if: a common word is read finer than (onset, coda); the sections are split by page content rather than by illustration type.  
+- Zodiac labels as degree qualities (masculine or feminine degrees, in runs) (2026-12-21). The t 󿐣 / k 󿐢 initials of the ring labels do not form runs in ZL order (p 0.43).  
+
+  Revives if: the ZL label order is not the order around the ring, or the quality tables (al-Biruni, Lilly) give a different run pattern for a direct comparison.  

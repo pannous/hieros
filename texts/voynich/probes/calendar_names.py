@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Calendar names of any tradition against the Voynich calendar pages, by consonant skeleton in our sound classes
+(beliefs.md → Current sound mapping). Vowels are ignored on both sides; one class covers k/g/h, t/d, p/b …
+1  zodiac pages: does each page carry words closer to ITS sign's name than to the other signs' names?
+   statistic = mean rank of the own page among all pages for each name; null = page↔sign shuffled
+2  f67r1: the 12 radial labels in order against 12-name sets, best of 24 rotations/directions; null = random label sets
+Non-Chinese names romanized from memory; Chinese names read through Unihan (Mandarin, Cantonese)."""
+import random
+import re
+from collections import defaultdict
+
+from entropy_languages import unihan
+from sound_classes import strip_tones
+from voynich_corpus import tokens
+
+SEED = 1
+PERMUTATIONS = 10_000
+RANDOM_LABEL_SETS = 2_000
+MIN_SKELETON = 2
+F67R1_LABELS = ["otaldy", "otoky", "seeaiir", "ykees", "sosaiir", "oteey", "yto", "sheosam", "ykeeody", "okeol",
+                "okeey", "dalary"]  # ZL lines 8–19, first word of each label (theories/f67r1_months.md)
+SIGNS = ["aries", "taurus", "gemini", "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn",
+         "aquarius", "pisces"]
+ZODIAC_PAGES = {"f70v2": "pisces", "f70v1": "aries", "f71r": "aries", "f71v": "taurus", "f72r1": "taurus",
+                "f72r2": "gemini", "f72r3": "cancer", "f72v3": "leo", "f72v2": "virgo", "f72v1": "libra",
+                "f73r": "scorpio", "f73v": "sagittarius"}
+# 12-name sets in zodiac order (Aries first); Chinese sets as characters
+NAME_SETS = {
+    "Arabic signs": "hamal thawr jawza saratan asad sunbula mizan aqrab qaws jady dalw hut",
+    "Persian signs": "barra gav dopaykar kharchang shir khusha tarazu kazhdum kaman buz dol mahi",
+    "Hebrew signs": "taleh shor teomim sartan aryeh betulah moznayim akrav keshet gedi deli dagim",
+    "Latin signs": "aries taurus gemini cancer leo virgo libra scorpio sagittarius capricornus aquarius pisces",
+    "Greek signs": "krios tauros didymoi karkinos leon parthenos zygos skorpios toxotes aigokeros hydrochoos ichthyes",
+    "Persian months": "farvardin ordibehesht khordad tir mordad shahrivar mehr aban azar dey bahman esfand",
+    "Syriac-Arabic months": "nisan ayyar haziran tammuz ab aylul tishrin tishrin kanun kanun shubat adhar",
+    "Hebrew months": "nisan iyyar sivan tammuz av elul tishrei cheshvan kislev tevet shevat adar",
+    "Chinese signs (Tang)": "白羊 金牛 陰陽 巨蟹 獅子 雙女 天秤 天蝎 人馬 磨羯 寶瓶 雙魚",
+    "Chinese solar terms": "春分清明 穀雨立夏 小滿芒種 夏至小暑 大暑立秋 處暑白露 秋分寒露 霜降立冬 小雪大雪 冬至小寒 大寒立春 雨水驚蟄",
+    "Chinese branches": "卯 辰 巳 午 未 申 酉 戌 亥 子 丑 寅",
+    "Chinese animals": "兔 龍 蛇 馬 羊 猴 雞 狗 豬 鼠 牛 虎",
+    "Chinese month numerals": "二 三 四 五 六 七 八 九 十 冬 臘 正",
+    "Turkic animals": "tavishqan luu yilan yunt qoy bichin taqighu it tonguz sichqan ud bars",
+}
+# romanized letters → our classes; longest spelling first; vowels and glides dropped
+LETTER_CLASSES = [("kh", "K"), ("gh", "K"), ("sh", "S"), ("ch", "TS"), ("zh", "TS"), ("th", "T"), ("ph", "P"),
+                  ("ng", "NG"), ("ts", "TS"), ("dz", "TS"), ("tz", "TS"), ("b", "P"), ("p", "P"), ("t", "T"),
+                  ("d", "T"), ("k", "K"), ("g", "K"), ("q", "K"), ("c", "K"), ("h", "K"), ("x", "S"), ("s", "S"),
+                  ("z", "S"), ("j", "TS"), ("f", "F"), ("v", "F"), ("m", "M"), ("n", "N"), ("l", "L"), ("r", "R")]
+PINYIN_CLASSES = [("zh", "TS"), ("ch", "TS"), ("sh", "S"), ("ng", "NG"), ("j", "TS"), ("q", "TS"), ("x", "S"),
+                  ("z", "TS"), ("c", "TS"), ("r", "R")]  # pinyin letters that differ from the general table
+EVA_CLASSES = [("ckh", "TS"), ("cth", "TS"), ("cph", "TS"), ("cfh", "TS"), ("ch", "TS"), ("sh", "S"), ("iin", "N"),
+               ("in", "N"), ("dy", "NG"), ("qo", ""), ("k", "K"), ("t", "T"), ("p", "P"), ("f", "F"), ("d", "N"),
+               ("l", "L"), ("r", "R"), ("s", "S"), ("m", "M"), ("g", "NG")]
+
+
+def skeleton(text, table):
+    out, i = [], 0
+    while i < len(text):
+        spelling, cls = next(((sp, c) for sp, c in table if text.startswith(sp, i)), (text[i], None))
+        if cls and (not out or out[-1] != cls):
+            out.append(cls)
+        i += len(spelling)
+    return tuple(out)
+
+
+def eva_skeleton(word):
+    word = re.sub(r"^y", "", re.sub(r"^q?o", "", word))  # prefixes and onset ŋ- carry no consonant of the name
+    return skeleton(word, EVA_CLASSES)
+
+
+def chinese_skeletons(characters):
+    """one skeleton per variety (Mandarin, Cantonese) for a run of characters"""
+    out = []
+    for field, clean in (("kMandarin", strip_tones), ("kCantonese", lambda r: re.sub(r"\d", "", r))):
+        readings = unihan(field)
+        romanized = "".join(clean(readings[c]) for c in characters if c in readings)
+        out.append(skeleton(romanized, PINYIN_CLASSES + LETTER_CLASSES if field == "kMandarin" else LETTER_CLASSES))
+    return out
+
+
+def name_skeletons(name):
+    if re.search(r"[\u4e00-\u9fff]", name):
+        return chinese_skeletons(name)
+    return [skeleton(name, LETTER_CLASSES)]
+
+
+def lcs(a, b):
+    table = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]
+    for i, x in enumerate(a):
+        for j, y in enumerate(b):
+            table[i + 1][j + 1] = table[i][j] + 1 if x == y else max(table[i][j + 1], table[i + 1][j])
+    return table[-1][-1]
+
+
+def similarity(name_variants, word_skeleton):
+    """shared consonant classes in order, over the longer skeleton (0 … 1), best variety"""
+    return max(lcs(n, word_skeleton) / max(len(n), len(word_skeleton)) for n in name_variants if n)
+
+
+def page_words():
+    words = defaultdict(set)
+    for t in tokens():
+        if t.folio in ZODIAC_PAGES and len(s := eva_skeleton(t.word)) >= MIN_SKELETON:
+            words[t.folio].add(s)
+    return words
+
+
+def zodiac_test(name_set, words, rng):
+    names = name_set.split()
+    pages = list(ZODIAC_PAGES)
+    score = {(p, n): max(similarity(name_skeletons(names[SIGNS.index(sign)]), w) for w in words[p])
+             for p in pages for sign in SIGNS for n in [sign]}
+
+    def mean_rank(assignment):
+        ranks = []
+        for sign in set(assignment.values()):
+            ordered = sorted(pages, key=lambda p: -score[(p, sign)])
+            ranks += [ordered.index(p) + 1 for p in pages if assignment[p] == sign]
+        return sum(ranks) / len(ranks)
+
+    observed = mean_rank(ZODIAC_PAGES)
+    signs = list(ZODIAC_PAGES.values())
+    null = []
+    for _ in range(PERMUTATIONS):
+        rng.shuffle(signs)
+        null.append(mean_rank(dict(zip(pages, signs))))
+    p = sum(n <= observed for n in null) / len(null)
+    return observed, sum(null) / len(null), p
+
+
+def ordered_score(name_variants, labels):
+    best = 0.0
+    for direction in (labels, labels[::-1]):
+        for shift in range(len(direction)):
+            rotated = direction[shift:] + direction[:shift]
+            best = max(best, sum(similarity(n, w) for n, w in zip(name_variants, rotated)))
+    return best
+
+
+def f67r1_test(name_set, label_pool, rng):
+    names = [name_skeletons(n) for n in name_set.split()]
+    observed = ordered_score(names, [eva_skeleton(w) for w in F67R1_LABELS])
+    null = [ordered_score(names, rng.sample(label_pool, len(F67R1_LABELS))) for _ in range(RANDOM_LABEL_SETS)]
+    return observed, sum(null) / len(null), sum(n >= observed for n in null) / len(null)
+
+
+def main():
+    rng = random.Random(SEED)
+    words = page_words()
+    label_pool = [eva_skeleton(t.word) for t in tokens() if t.locus.startswith(("L", "R")) and t.line_pos in
+                  ("first", "only")]
+    tests = len(NAME_SETS)
+    print(f"Bonferroni threshold for {tests} name sets: p < {0.05 / tests:.4f}")
+    print("\n## 1  zodiac pages: mean rank of the own page (1 = best of 12 pages; lower is better)")
+    for name, names in NAME_SETS.items():
+        observed, null_mean, p = zodiac_test(names, words, rng)
+        print(f"  {name:24} own page rank {observed:5.2f}   null {null_mean:5.2f}   p {p:.3f}")
+    print("\n## 2  f67r1 labels in order: summed similarity, best of 24 alignments (higher is better)")
+    for name, names in NAME_SETS.items():
+        observed, null_mean, p = f67r1_test(names, label_pool, rng)
+        print(f"  {name:24} {observed:5.2f}   null {null_mean:5.2f}   p {p:.3f}")
+
+
+if __name__ == "__main__":
+    main()
