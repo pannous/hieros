@@ -67,6 +67,11 @@ MANSION_SETS = {
                          "khrums_stod khrums_smad nam_gru",
 }
 RING_SAMPLES = 1_000
+# Arabic names of the bright stars on medieval European astrolabe retes, article al- left out (from memory)
+ASTROLABE_STARS = ("surrat_faras mirach ras_ghul dabaran rijl ayyuq yad_jawza abur ghumaysa qalb_asad fard dhanab_asad "
+                   "simak simak_ramih fakka qalb_aqrab waqi tair dhanab_dajaja fam_hut markab saq banat_nash jawn dubb "
+                   "kawkab ras_hawwa ras_jathi minkar hanaa unuq_hayya sharatan").split()
+STAR_PAGES = ("f68r1", "f68r2", "f68r3", "f67v1", "f67v2")  # star-label pages
 # rings of about 28 items: page → which lines (None = all label lines) and whether each word is an item (else each line)
 RINGS = {"f69v radial labels": ("f69v", "R", False), "f67r2 red ring words": ("f67r2", range(1, 13), True),
          "f68r1 star labels": ("f68r1", "L", False)}
@@ -229,6 +234,25 @@ def best_ring_alignment(name_set, items):
     return best
 
 
+def stars_main():
+    """each astrolabe star's best label on the star pages (summed), against the same number of labels from other pages"""
+    rng = random.Random(SEED)
+    labels = defaultdict(list)
+    for t in tokens():
+        if t.locus.startswith(("L", "R")):
+            labels[t.folio in STAR_PAGES].append((t.word, label_skeletons(t.word)))
+    names = [(n, name_skeletons(n)) for n in ASTROLABE_STARS]
+    score = lambda pool: sum(max(similarity(sk, w) for _, w in pool) for _, sk in names)
+    observed = score(labels[True])
+    null = [score(rng.sample(labels[False], len(labels[True]))) for _ in range(RING_SAMPLES)]
+    p = (sum(n >= observed for n in null) + 1) / (len(null) + 1)
+    print(f"## 4  {len(names)} astrolabe stars against {len(labels[True])} star-page labels: {observed:.2f}, "
+          f"null {sum(null) / len(null):.2f}, p {p:.3f}")
+    for name, sk in names:
+        word, best = max(((w, similarity(sk, w_sk)) for w, w_sk in labels[True]), key=lambda x: x[1])
+        print(f"  {name:14} {word:12} {best:.2f}")
+
+
 def mansions_main():
     rng = random.Random(SEED)
     print(f"## 3  28 lunar mansions against rings of ~28 items (null: {RING_SAMPLES} random sets of the same kind of"
@@ -271,4 +295,4 @@ def main():
 
 if __name__ == "__main__":
     import sys
-    mansions_main() if "--mansions" in sys.argv else main()
+    stars_main() if "--stars" in sys.argv else mansions_main() if "--mansions" in sys.argv else main()

@@ -483,6 +483,10 @@ Rings of about 28 items: f69v (28 radial labels), the f67r2 red ring (28 words),
 - 15 tests, threshold 0.0033: nothing is significant. The first run drew single words for the null against f69v's whole labels and made every list look good (p 0.009–0.019); fixed.  
 - The Chinese lead on both ordered rings rests on one-consonant matches of single characters (斗 dǒu = otody 󿐔󿐣󿐔󿐉󿐗, 鬼 guǐ = okeey dy, 虛 xū = oeesy, 角 jiǎo = chy, 翼 yì = chky): the kind of match the user distrusts. The long-name lists (Arabic, Sanskrit, Persian) find nothing.  
 
+## Astrolabe star names on the star pages (2026-12-21, probes/calendar_names.py --stars)  
+32 Arabic names of the bright stars on European astrolabe retes (from memory, al- left out) against the 213 labels of f67v1–f68r3: summed best match 22.42, random label sets from other pages 22.81, p 0.74. Nothing.  
+- The lesson: long-looking matches appear by chance whenever ~200 labels are searched. otararain 󿐔󿐣󿐐󿐃󿐐󿐃󿐐󿐀󿐃 ≈ dabaran 0.75, dairkal ≈ ras ghul 0.75, ockhosam ≈ simak 0.67: as good as random labels give. Matches found by eye in a large label pool need this kind of control before they count.  
+
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 
