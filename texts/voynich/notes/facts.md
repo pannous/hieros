@@ -357,6 +357,26 @@ Test: put a common sign in place of the rare one and count how many of the resul
 - So -am is a general line-end shorthand for 'a + coda', not a specific -m; it saves most where the i-strokes would have been longest.  
 - If -am = -aiin (ian), then ajam 󿐐󿐂󿐐󿐄 / cheojam may read m·ian rather than mam, and the m…m objection to j = m falls away. j is still too rare (13 tokens) to be the common m-.  
 
+## Benched gallows against plain gallows (2026-12-21)  
+- What follows each gallows:  
+
+  | gallows | a | ee | y |  
+  |---|---|---|---|  
+  | plain k / t | 27–31 % | 14–22 % | 8 % |  
+  | benched ckh / cth | 4–7 % | 2–3 % | 39–49 % |  
+
+  Benched forms are mostly followed directly by the ending y (cthy, ckhy). They seldom take a or ee, as if the bench already holds the vowel. They do not prefer an i-like vowel, so they are not palatalized k/t (Mandarin j/q).  
+- How common each benched form is beside its plain gallows, against the share of aspirated stops in Chinese (西遊記, 200 000 characters):  
+
+  | place | Voynich | Mandarin | Cantonese |  
+  |---|---|---|---|  
+  | t | 15 % | 34 % | 34 % |  
+  | p | 14 % | 21 % | 24 % |  
+  | f | 17 % | — | — |  
+  | k | 9 % | 32 % | 14 % |  
+
+  The Voynich order t > p > k is the Cantonese order. Mandarin has k ≈ t > p. The Voynich rates are about half the Cantonese ones.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  

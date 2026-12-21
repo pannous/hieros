@@ -2,7 +2,7 @@
 Ordered by how much each would complete the system. Readings: read_aloud.py; agreed rows: beliefs.md.  
 
 ## Onsets  
-1. **Benched gallows cth ckh cph cfh** are all read tsʰ. Each gallows has its benched form at a steady rate: cth/t 15 %, ckh/k 9 %, cph/p 14 %, cfh/f 17 %. A steady rate suggests one modifier for the whole series: aspiration (pʰ tʰ kʰ) or voicing (Wu/Middle Chinese b d g). Chinese aspirates are about 25–30 % of the plain stops.  
+1. **Benched gallows cth ckh cph cfh** are all read tsʰ. Each gallows has its benched form at a steady rate: cth/t 15 %, ckh/k 9 %, cph/p 14 %, cfh/f 17 %. A steady rate suggests one modifier for the whole series: aspiration (pʰ tʰ kʰ) or voicing (Wu/Middle Chinese b d g). Chinese aspirates are about 25–30 % of the plain stops. Tested 2026-12-21 (facts.md → Benched gallows): not palatalization; the order t > p > k fits Cantonese aspiration at half its rate; the bench seems to hold the vowel.  
 2. **p-/b- is too rare**: 3.5 % against 6–8 % in Chinese. **t- is too rare**: 12 % against 12–19 %. **f- is too rare**: 0.7 % against 2–6 %. Candidates: part of the benched gallows, or the paragraph-initial p/f decorations hiding ordinary words.  
 3. **y- does two jobs**: the onset ŋ- and the article variant (y- before ch/sh, o- before l). Decide whether y- at the word start is always the article.  
 4. **m- inside d 󿐉 (N)**: separating n- from m- needs context or pictures.  
