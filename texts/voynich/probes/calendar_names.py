@@ -8,6 +8,7 @@ Non-Chinese names romanized from memory; Chinese names read through Unihan (Mand
 import random
 import re
 from collections import defaultdict
+from functools import cache
 
 from entropy_languages import unihan
 from sound_classes import strip_tones
@@ -39,10 +40,16 @@ NAME_SETS = {
     "Chinese branches": "卯 辰 巳 午 未 申 酉 戌 亥 子 丑 寅",
     "Chinese animals": "兔 龍 蛇 馬 羊 猴 雞 狗 豬 鼠 牛 虎",
     "Chinese month numerals": "二 三 四 五 六 七 八 九 十 冬 臘 正",
+    # Arabic lunar mansions (manazil, 12°51' each from 0° Aries) overlapping each sign; the article al- is left out,
+    # since o- is tested as al-; '_' joins words of one name
+    "Arabic lunar mansions": "sharatayn/butayn/thurayya thurayya/dabaran/haqa haqa/hana/dhira nathra/tarf/jabha "
+                             "jabha/zubra/sarfa sarfa/awwa/simak ghafr/zubana/iklil iklil/qalb/shawla "
+                             "shawla/naaim/balda sad_dhabih/sad_bula/sad_suud sad_suud/sad_akhbiya/fargh_muqaddam "
+                             "fargh_muqaddam/fargh_muakhkhar/batn_hut/risha",
     "Turkic animals": "tavishqan luu yilan yunt qoy bichin taqighu it tonguz sichqan ud bars",
 }
 # romanized letters → our classes; longest spelling first; vowels and glides dropped
-LETTER_CLASSES = [("kh", "K"), ("gh", "K"), ("sh", "S"), ("ch", "TS"), ("zh", "TS"), ("th", "T"), ("ph", "P"),
+LETTER_CLASSES = [("dh", "T"), ("kh", "K"), ("gh", "K"), ("sh", "S"), ("ch", "TS"), ("zh", "TS"), ("th", "T"), ("ph", "P"),
                   ("ng", "NG"), ("ts", "TS"), ("dz", "TS"), ("tz", "TS"), ("b", "P"), ("p", "P"), ("t", "T"),
                   ("d", "T"), ("k", "K"), ("g", "K"), ("q", "K"), ("c", "K"), ("h", "K"), ("x", "S"), ("s", "S"),
                   ("z", "S"), ("j", "TS"), ("f", "F"), ("v", "F"), ("m", "M"), ("n", "N"), ("l", "L"), ("r", "R")]
@@ -78,7 +85,11 @@ def chinese_skeletons(characters):
     return out
 
 
+@cache
 def name_skeletons(name):
+    """skeletons of a name slot; '/' separates alternatives (several mansions fall into one sign)"""
+    if "/" in name:
+        return [s for alternative in name.split("/") for s in name_skeletons(alternative)]
     if re.search(r"[\u4e00-\u9fff]", name):
         return chinese_skeletons(name)
     return [skeleton(name, LETTER_CLASSES)]

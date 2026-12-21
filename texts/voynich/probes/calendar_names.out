@@ -1,0 +1,36 @@
+Bonferroni threshold for 15 name sets: p < 0.0033
+
+## 1  zodiac pages: mean rank of the own page (1 = best of 12 pages; lower is better)
+  Arabic signs             own page rank  5.67   null  6.52   p 0.087
+  Persian signs            own page rank  6.83   null  6.49   p 0.689
+  Hebrew signs             own page rank  5.75   null  6.50   p 0.137
+  Latin signs              own page rank  6.00   null  6.50   p 0.263
+  Greek signs              own page rank  6.25   null  6.49   p 0.358
+  Persian months           own page rank  6.08   null  6.50   p 0.290
+  Syriac-Arabic months     own page rank  5.17   null  6.48   p 0.056
+  Hebrew months            own page rank  5.42   null  6.52   p 0.067
+  Chinese signs (Tang)     own page rank  6.92   null  6.50   p 0.691
+  Chinese solar terms      own page rank  7.08   null  6.51   p 0.757
+  Chinese branches         own page rank  8.33   null  6.48   p 0.988
+  Chinese animals          own page rank  7.00   null  6.50   p 0.833
+  Chinese month numerals   own page rank  6.25   null  6.49   p 0.409
+  Arabic lunar mansions    own page rank  6.42   null  6.50   p 0.406
+  Turkic animals           own page rank  6.08   null  6.50   p 0.297
+
+## 2  f67r1 labels in order: summed similarity, best of 24 alignments (higher is better)
+  Arabic signs              4.50   null  3.71   p 0.070
+  Persian signs             4.08   null  3.49   p 0.128
+  Hebrew signs              4.75   null  3.62   p 0.022
+  Latin signs               3.68   null  3.27   p 0.207
+  Greek signs               3.15   null  3.32   p 0.635
+  Persian months            3.95   null  3.15   p 0.062
+  Syriac-Arabic months      3.75   null  3.44   p 0.260
+  Hebrew months             3.17   null  3.00   p 0.365
+  Chinese signs (Tang)      3.58   null  3.82   p 0.693
+  Chinese solar terms       3.01   null  3.25   p 0.726
+  Chinese branches          3.00   null  2.99   p 0.490
+  Chinese animals           3.00   null  3.17   p 0.610
+  Chinese month numerals    3.67   null  3.63   p 0.469
+  Arabic lunar mansions     5.58   null  4.85   p 0.084
+  Turkic animals            3.48   null  3.44   p 0.452
+python3 probes/calendar_names.py  23.95s user 0.33s system 96% cpu 25.241 total

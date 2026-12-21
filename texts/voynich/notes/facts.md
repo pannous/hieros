@@ -240,6 +240,28 @@ The first word of a zodiac ring label is o+t… or o+k… in most labels (e.g. o
 - In ZL order, t and k do not form runs (87 runs against 88.5 for shuffled labels, p 0.43).  
 Labels repeat within one page: f70v2 has otar three times and oty twice.  
 
+## Words that gather on the sky pages (zodiac, cosmological, astronomical: 11.6 % of all words; 2026-12-21)  
+- The top sky words among the 196 words with at least 30 tokens:  
+
+  | word | sky share | times the 11.6 % baseline |  
+  |---|---|---|  
+  | oteody 󿐔󿐣󿐆󿐔󿐉󿐗 | 21 of 41 | ×4.4 |  
+  | oteey 󿐔󿐣󿐆󿐆󿐗 | 43 of 141 | ×2.6 |  
+  | otey 󿐔󿐣󿐆󿐗 | 18 of 60 | ×2.6 |  
+  | ar 󿐐󿐃 | | ×2.0 |  
+  | am 󿐐󿐄 | | ×2.5 |  
+  | air 󿐐󿐀󿐃 | | ×2.3 |  
+  | okeody 󿐔󿐢󿐆󿐔󿐉󿐗 | | ×2.9 |  
+
+  Most of them stand in the circle text of the zodiac rings.  
+- The vowel after ot- 󿐔󿐣 decides the lean. The sky share is:  
+  - oteo- 45 % (110 of 242);  
+  - oto- 27 %;  
+  - otee- 26 %;  
+  - ote- 17 %;  
+  - ota- 12 %, which is the baseline. ota- includes otaiin and otal.  
+- The words read t·ian (taiin 󿐣󿐐󿐀󿐀󿐁, otaiin, qotaiin, otain, qotain) are rarer on the sky pages than expected: 26 of 436. They are common in the "stars" recipe pages f103–f116 (Currier B text).  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  

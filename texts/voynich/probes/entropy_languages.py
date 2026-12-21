@@ -11,6 +11,7 @@ import math
 import re
 import urllib.request
 from collections import Counter
+from functools import cache
 from pathlib import Path
 from pypinyin import Style, lazy_pinyin
 import pyewts
@@ -62,6 +63,7 @@ def one_letter_per_sound(syllables):
     return romanized([re.sub("|".join(PINYIN_DIGRAPHS), lambda m: PINYIN_DIGRAPHS[m.group()], s) for s in syllables])
 
 
+@cache  # the Unihan file is large: read each field once
 def unihan(field):
     readings = {}
     for line in (DATA / UNIHAN).read_text().splitlines():
