@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Read Voynich lines aloud with the current sound mapping (notes/beliefs.md → Current sound mapping).
-Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = oi, e = ə/u, ee = e/i, eo = o (systematic match, beliefs.md).
+Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = 󿐔ᶥ (v or y + small i), e = ə/u, ee = e/i, eo = o (systematic match, beliefs.md).
 Usage: read_aloud.py FOLIO [FOLIO ...] [--lines N]"""
 import argparse
 import ast
