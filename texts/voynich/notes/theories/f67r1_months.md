@@ -22,3 +22,14 @@ Name-to-name similarity matrix of each calendar vs the labels' matrix, best of 2
 - Hebrew r 0.44 p 0.024 · Syriac 0.40 p 0.036 · Romance (zodiac annotations) 0.37 p 0.12 · Mongolian numeral 0.32 p 0.22 · Tibetan mansions 0.30 p 0.24 · all others p 0.30–0.98 (Chinese numeral 0.70, literary 0.40, branches 0.40; Korean 0.46; Vietnamese 0.77; Tibetan ordinal 0.55; Mongolian animals 0.31; Japanese 0.98; Persian 0.38; Arabic 0.34; Babylonian 0.44; Latin 0.31; Coptic 0.48)  
 - 20 tests: two p < 0.05 are what chance gives (Bonferroni threshold 0.0025) → no calendar fits significantly  
 - the best (Hebrew, clockwise from label 9): Nisan ykeeody · Iyyar okeol sal · Sivan okeey sar · Tammuz dalary · Av otaldy · Elul otoky · Tishrei seeaiir · Cheshvan ykees ary · Kislev sosaiir · Tevet oteey dar · Shevat yto daiir · Adar sheosam — the look-alike pair Tevet/Shevat lands on the look-alike pair oteey dar / yto daiir; Hebrew and Syriac share Babylonian-derived names, so they are not two independent hits, and Babylonian itself is at chance (0.44)  
+
+## f67r2: y- = 月 "month"? (2026-12-21)  
+f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word groups. The user's mnemonic is y 󿐗 ≈ 月 yuè (Middle Chinese ŋjwot, our y = ŋ-).  
+- (C) **The red ring uses y- where o- is normal.** 9 of its 28 words start with y (32 %, sky labels 6.2 %, binomial p ≈ 3 × 10⁻⁵). All 9 are yk-: of the ring's yk-/ok- words, 9 of 12 are yk-, against 17.7 % in sky labels (p ≈ 2 × 10⁻⁵).  
+  - The 12 groups: ykshy·s·aram, ykecho·ols·eesydy, ?ey·shs·okar, shekchy·sykos, ykeody·okchy, dchetay, ykchy·kchey·ykchys, chkchdar, ykar·ykaly, lkshy·kchy·okar, chky·chykchs·chy, ykees·ykchos. Six of the 12 open with y.  
+- (C) The face labels use yt- instead: ytodal, ytchodly, ytokar (3 of 12). The words inside the faces have no y at all (0 of 10).  
+- (C) f67r1, the other 12-sector page, has y- in 3 of its 12 sector labels: ykees ary, yto daiir, ykeeody.  
+- Readings:  
+  - 月 + month name: y = "month", the rest names the month. In Chinese, 月 normally follows the number (正月, 二月), but almanac terms like 月建 "the month's branch" put it first.  
+  - A scribal swap of the article: y- for o- in this red-ink ring. y- is also high on f69v (16 %) and f70r1 (12.5 %), other circular pages.  
+- Next test: does y- also take the place of o- on the other rings that hold 12 or 30 items?  
