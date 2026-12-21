@@ -432,6 +432,12 @@ Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265
 - The main misfit stays the same: -l/-r (31 %) against open endings (EVA 34 % against Chinese 50–64 %).  
 - y = -b/-p limited to loans cannot be seen in this test (loans are 6 % of y-final words).  
 
+## Final y 󿐗 as -i (2026-12-21)  
+- EVA words ending in y but not dy: 22.8 % of all words. Before the y: ey 5.5 %, eey 4.5 %, ch/sh/benched + y 5.7 %, ky 1.9 %, ly 1.3 %, ty 1.1 %; ay and oy are almost absent.  
+- Syllables of 西遊記 that end in -i/-y (vowel i and glide together): Mandarin 22.2 %, Cantonese 21.1 %, Sino-Korean 18.4 %, Sino-Vietnamese 15.7 %.  
+- Glides alone (ai, ei, ui, oi …): Mandarin 7.7 %, Cantonese 14.4 %.  
+- So final y as -i matches the Mandarin and Cantonese share to within 1–2 points. The ᵑ reading had no such match (-dy already takes the whole -ng share, 17.8 % against 17.1–17.7 %).  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
