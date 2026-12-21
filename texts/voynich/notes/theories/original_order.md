@@ -2,6 +2,7 @@
 State 2026-12-21. Web sources checked this day; own tests: probes/bifolio_order.py. Physical traces: facts.md → Binding order.  
 
 Pages per sheet (bifolio table): facts.md → Bifolios.  
+Viewer: local clone of Voynich Viewer (github.com/writtenbyalina/voynichviewer; no licence → local use only) in texts/voynich/voynichviewer (git-ignored), branch local-annotations: our order "uruk" and our sheet notes (source UE) in data/orders.json; served by `python3 -m http.server 8765` there, open http://127.0.0.1:8765/#read/uruk/f57v  
 
 ## Known (physical)  
 - Unit of writing = the bifolio: 50 of 52 surviving bifolios are in one hand and one Currier language; mixed only 57|66 (hands 1 + 5; perhaps not originally conjoint, Davis) and 85|86 Rosettes (hands 2 + 4) — probe §0/§1 agrees  
