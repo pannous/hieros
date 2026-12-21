@@ -12,7 +12,7 @@ from voynich_corpus import tokens
 
 UNICODE_TABLE = Path(__file__).resolve().parent.parent / "voynich_to_unicode.py"
 UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|eo|.")
-PREFIXES = {"qo", "q", "o", "a"}  # stripped only before an onset consonant
+PREFIXES = {"qo", "q", "o"}  # a- is no prefix: aly, ary are the syllables al, ar (user 2026-12-21)  # stripped only before an onset consonant
 PREFIX_SOUNDS = {"o": "yi-"}  # user 2026-12-21; the others stay unread, in brackets
 ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ", "ch": "tɕ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}

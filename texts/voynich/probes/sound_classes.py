@@ -4,7 +4,7 @@ what all varieties share is the evidence; where they disagree, nothing follows).
 
 Chinese side: the characters of 西遊記 (data/pg23962.txt) read in Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese
 and Tang Late Middle Chinese (Unihan), each syllable split into an onset class and a coda class.
-EVA side: words of ZL 3b with a prefix (qo/o/a) stripped (y- is the onset ŋ-); the first sign is the onset, the ending the coda, both
+EVA side: words of ZL 3b with a prefix (qo/o) stripped (y- is the onset ŋ-); the first sign is the onset, the ending the coda, both
 classed by the candidate mapping below (beliefs.md, 2026-12-21).
 
 Classes: P p/b · T t/d · K k/g · F f/v · M · N · NG · L · R r/ʐ · TS affricates · S sibilants · H h/x · 0 zero."""
@@ -40,7 +40,7 @@ HANGUL_VOWELS = "a ae ya yae eo e yeo ye o wa wae oe yo u wo we wi yu eu ui i".s
 TONE_MARKS = {"\u0300", "\u0301", "\u0303", "\u0309", "\u0323", "\u0304", "\u030c"}
 
 # candidate EVA mapping: onset = first sign after the prefix, coda = word ending
-EVA_PREFIX = re.compile(r"^(qo|q|o|a)")
+EVA_PREFIX = re.compile(r"^(qo|q|o)")
 EVA_ONSETS = [("y", "NG"), ("ckh|cth|cph|cfh", "TS"), ("ch", "TS"), ("sh", "S"), ("s", "S"), ("k", "K"), ("t", "T"), ("p", "P"),
               ("f", "P"), ("d", "N"), ("l", "L"), ("r", "R"), ("", "0")]
 EVA_CODAS = [("dy", "NG"), ("in", "N"), ("m", "M"), ("l", "T/L/R"), ("r", "T/L/R"), ("", "open")]
