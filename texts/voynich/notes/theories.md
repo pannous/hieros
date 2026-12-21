@@ -24,6 +24,8 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [f49v numerals](theories/f49v_numerals.md): column o r y c v k s p = 1–8 read with Chinese number names; r = 二 also at ring slot 12 (十二), r y c in ring order at 12, 15, 16  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
+- [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
+
 ## Structure  
 - [unverified observations](theories/unverified_observations.md): single-source codicology and archive details  
 - [space-sensitive gallows](theories/space_sensitive_gallows.md): gallows shape and crossbar follow the room above  
