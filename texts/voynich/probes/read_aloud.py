@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Read Voynich lines aloud with the current sound mapping (notes/beliefs.md → Current sound mapping).
+Prints per line: Voynich Unicode glyphs, EVA, reading. Vowel signs stay as their EVA letters (unmapped).
+Usage: read_aloud.py FOLIO [FOLIO ...] [--lines N]"""
+import argparse
+import ast
+import re
+from collections import defaultdict
+from pathlib import Path
+
+from voynich_corpus import tokens
+
+UNICODE_TABLE = Path(__file__).resolve().parent.parent / "voynich_to_unicode.py"
+UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|.")
+PREFIXES = {"qo", "q", "o", "a"}  # stripped only before an onset consonant
+ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ", "ch": "tɕ", "sh": "ʂ", "s": "s",
+          "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}
+CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "r", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
+MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
+SYLLABLE_BREAK = "·"
+WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
+
+
+def eva_to_unicode():
+    tree = ast.parse(UNICODE_TABLE.read_text())
+    assignment = next(n for n in tree.body if isinstance(n, ast.Assign) and n.targets[0].id == "eva_to_unicode")
+    return ast.literal_eval(assignment.value)
+
+
+def read(word):
+    units = UNITS.findall(word)
+    sounds, start = [], 0
+    if len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS:  # o + final r is a vowel and coda
+        sounds, start = [f"({units[0]})"], 1
+    for i in range(start, len(units)):
+        unit, last = units[i], i == len(units) - 1
+        if i == start and unit in ONSETS:
+            sounds.append(ONSETS[unit])
+        elif last and unit in CODAS:
+            sounds.append(CODAS[unit])
+        elif unit in ONSETS and unit not in WORD_INITIAL_ONLY:  # a new syllable inside the word (Chinese has no clusters)
+            sounds.append(SYLLABLE_BREAK + ONSETS[unit])
+        else:
+            sounds.append(MEDIAL.get(unit, unit))
+    return "".join(sounds)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("folios", nargs="+")
+    parser.add_argument("--lines", type=int, default=5)
+    args = parser.parse_args()
+    glyph = eva_to_unicode()
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.folio in args.folios:
+            lines[(t.folio, t.line)].append(t.word)
+    for folio in args.folios:
+        for (f, number), words in sorted(lines.items(), key=lambda kv: kv[0][1]):
+            if f != folio or number > args.lines:
+                continue
+            print(f"{f}.{number}")
+            print("  " + " ".join("".join(glyph.get(c, c) for c in w) for w in words))
+            print("  " + " ".join(words))
+            print("  " + " ".join(read(w) for w in words))
+
+
+if __name__ == "__main__":
+    main()
