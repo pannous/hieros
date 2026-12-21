@@ -11,4 +11,14 @@ Fixed phrases that recur across the culture of the time could anchor a reading: 
   - 凡 fán "in general, every" (Middle Chinese bjuwm): the usual opener of Chinese recipe and medical rules.  
   - Islamic bi-smi (b-s-m): every chapter starts with bismillah. p is the nearest letter for b.  
   - t 󿐣 (23 %): 治 "treats" (Middle Chinese ɖɨ), the second slot of a Bencao entry, or 又 "further".  
-- None of these is tested. A test would need the opener to change with the section: Buddhist 佛 should not open herbal recipes, 凡/治 should. Herbal paragraphs start with p 6 % of the time, others 7 %, by the transcription's own paragraph flags. That count used the corpus's para_start flag, which marks many line starts, so it needs a recount with <%> paragraphs only.  
+- (C) Openers by section (<%> paragraphs; section from the page's $I):  
+
+  | section | paragraphs | p | t | k | f |  
+  |---|---|---|---|---|---|  
+  | herbal | 247 | 38 % | 28 % | 17 % | 6 % |  
+  | pharma | 44 | 25 % | 20 % | 18 % | 5 % |  
+  | bio | 86 | 55 % | 16 % | 6 % | 0 % |  
+  | recipes (stars) | 292 | 54 % | 22 % | 8 % | 5 % |  
+  | astro/other | 67 | 37 % | 22 % | 1 % | 1 % |  
+
+  p opens paragraphs in every section. That suits a generic opener (凡 "every", bismillah, or a decorative capital) better than 佛, which should not open herbal entries. The herbal pages have the most k-openers (17 %), the place where a plant name could stand first.  
