@@ -342,6 +342,21 @@ Test: put a common sign in place of the rare one and count how many of the resul
 - i 󿐀 is never at the start or end: it is a stroke inside in/iin/ir.  
 - The user's radical table had already paired b with y, put g and j in the d row (γ), and put x in the ζ slot (σ ≈ ζ).  
 
+## What a line-final -am 󿐐󿐄 stands for (2026-12-21)  
+- 74 % of the -am words stand at the line end.  
+- Their stems, found in the middle of a line, end like every other word there:  
+
+  | ending | stems of line-final -am words | all mid-line words |  
+  |---|---|---|  
+  | -aiin | 36 % | 33 % |  
+  | -ar | 23 % | 25 % |  
+  | -al | 18 % | 18 % |  
+  | -ain | 12 % | 14 % |  
+
+- The endings written with extra i-strokes are slightly favoured: -aiiin ×1.66, -aiir ×1.48, -air ×1.27.  
+- So -am is a general line-end shorthand for 'a + coda', not a specific -m; it saves most where the i-strokes would have been longest.  
+- If -am = -aiin (ian), then ajam 󿐐󿐂󿐐󿐄 / cheojam may read m·ian rather than mam, and the m…m objection to j = m falls away. j is still too rare (13 tokens) to be the common m-.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
