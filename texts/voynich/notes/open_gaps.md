@@ -6,6 +6,7 @@ Ordered by how much each would complete the system. Readings: read_aloud.py; agr
 2. **p-/b- is too rare**: 3.5 % against 6–8 % in Chinese. **t- is too rare**: 12 % against 12–19 %. **f- is too rare**: 0.7 % against 2–6 %. Candidates: part of the benched gallows, or the paragraph-initial p/f decorations hiding ordinary words.  
 3. **y- does two jobs**: the onset ŋ- and the article variant (y- before ch/sh, o- before l). Decide whether y- at the word start is always the article.  
 4. **m- inside d 󿐉 (N)**: separating n- from m- needs context or pictures.  
+5a. **Plain affricates z/zh/j**: ch alone (12 % of syllables) fits plain + aspirated affricates together; no gallows form is frequent enough (facts.md → Where the plain affricates could be). Open: ch alone = ts/tsʰ with aspiration unwritten, or k also covering the palatals tɕ.  
 5. **Zero onset (a-, e- starts, 6–9 %)** against Chinese 2–20 %. This depends on the variety.  
 
 ## Codas  

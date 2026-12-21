@@ -389,6 +389,22 @@ Test: put a common sign in place of the rare one and count how many of the resul
 
   Read as pure aspiration, the Chinese affricates ts/tɕ/tʂ (17–25 % of syllables) are left without a sign.  
 
+## Where the plain affricates could be (probes/affricate_slots.py, 2026-12-21)  
+Syllable onsets (every syllable, not only word starts) against 西遊記 initials, plain and aspirated apart:  
+
+| sign | Voynich | Mandarin | Cantonese |  
+|---|---|---|---|  
+| ch 󿐌󿐏 alone | 12.0 % | tsʰ+tʂʰ 4.1 %, all ts/tʂ/tsʰ/tʂʰ 13.8 % | tsʰ 6.0 %, ts+tsʰ 17.7 % |  
+| sh 󿐍󿐏 + s 󿐍 | 8.5 + 5.3 % | ʂ 8.1, ɕ 5.3, s 2.2 % | s 13.2 % |  
+| k 󿐪 + ckh | 19.0 + 1.7 % | k 4.0, kʰ 1.9, h 4.5, + tɕ/tɕʰ/ɕ 16 % | k 8.6, kʰ 1.4, h 6.6 % |  
+| t 󿐫 + cth | 11.4 + 1.7 % | t 8.1, tʰ 4.2 % | t 8.1, tʰ 4.2 % |  
+| p, f, cph, cfh | 2.7, 0.8, 0.4, 0.1 % | p 4.8, pʰ 1.3, f 2.4 % | p 4.7, pʰ 1.5, f 3.5 % |  
+
+- ch alone is three times too frequent for the aspirated affricates only, and fits plain + aspirated together.  
+- The gallows have no spare form for 10–15 %: t, p and f are at or below their Chinese share; the rare forms (cph, cfh, f) add up to 1.3 %.  
+- k has a surplus of 2–9 points over the velars, about the size of Mandarin tɕ (6.9 %). That fits a reading where ji/qi were still gi/ki (as in Cantonese gei), but not a sign for ts/tʂ.  
+- k is followed by ee 󿐇󿐇 (i) in 14 % of cases, t in 8 %: too little for a palatal series of its own.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
