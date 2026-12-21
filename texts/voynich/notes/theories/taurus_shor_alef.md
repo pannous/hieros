@@ -79,3 +79,12 @@ The candidates were spotted by eye on the zodiac pages, then counted on all twel
   - -d: the same varieties end syllables in -t. The Late Tang northwestern dialect (Tibetan transcriptions from Dunhuang) also denasalized n- to nd-, writing it d, so one letter for n and d has a precedent.  
 - (C) Final y covers 40 % of words, and only 6 % of them are loans. So -b/-p can only be its value in loans or a minor value, not its main sound.  
 - (C) Final d: 622 words (1.6 %), mostly -ed/-eed/-od (shed, ched, qokeed, sheod). These look like -edy/-eedy/-ody without the y. If dy is -ŋ, then d could be its entering-tone partner -k/-t, the way Cantonese pairs -ŋ with -k and -n with -t.  
+
+## Second pass with the current key (2026-12-21, by eye + counts)  
+All zodiac labels were read with read_aloud.py (normal key). Nothing new reaches the strength of alef/shor.  
+- (C) otaraldy 󿐔󿐣󿐐󿐃󿐐󿐚󿐉󿐗 ≈ ʿUṭārid (Mercury). Both corpus tokens are on zodiac pages: Taurus dark f72r1 and Gemini f72r2. Gemini is Mercury's house. o = ʿu, ta·ra, final -dy = d; the l is the open mark ˡ. Two tokens only.  
+- (C) Libra f72v1 is the p/f page: 16 % of its labels hold p or f (other signs 0–11 %): chpaly, chpar, opar, topar, opairaly, ofalar, ofaral, opcheolfy. Candidates: Latin libra (l-b-r ≈ p-r-l), Arabic kiffa "scale pan". Latin par "equal" (equinox) is a long shot.  
+- (C) Leo f72v3 has solar 󿐊󿐔󿐚󿐐󿐃, and Leo is the Sun's house. But sol- has 125 tokens in the corpus and only 2 on zodiac pages, so this is weak.  
+- (C) Pisces f70v2 has opysam (Arabic samak "fish"?, 1 token) and chotol (ch = h: ḥūt?). chot- has 162 tokens and only 2 on Pisces, so this is no signal.  
+- (C) Sagittarius f73v: y- starts 18 % of labels (others 0–12 %) and d is 36 %. oram/otaram (ar-rāmī "the archer") appear once each, on Scorpio and Sagittarius.  
+- (C) European month names of the later hand (abril, may, yony …) are not found inside the labels. Pisces "mars" ≈ dar (d = m) is the only match, and dar is common everywhere.  
