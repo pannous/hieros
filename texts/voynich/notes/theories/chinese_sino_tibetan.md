@@ -118,3 +118,12 @@ Uses the user's Greek alignment in number_abc_mapping.txt (󿐔 = 0/ω, 󿐚 = �
 - lost or inferred: ancestors of Min (not derivable from the Qieyun), Wu, Yue, Hakka, Gan, Xiang; Old Northwest Chinese (Gansu/Dunhuang), known only through Tibetan-script spellings; Yuan-era "Han'er" Mongol-mixed Chinese, in traces in documents and plays; undocumented trade/frontier speech of the Silk Road and Mongol camps  
 - precedents for Chinese written in a foreign alphabet without tones, in or near the period: Tibetan-script Chinese (Dunhuang, 8th–10th c.), 'Phags-pa Chinese (Menggu Ziyun, c. 1308), later Hangul transcriptions (15th c.) and Arabic-script Chinese (later called Xiao'erjing)  
 - consequence: a phonetic Chinese would reflect the variety the scribe heard, through the scribe's own ear → test only variety-invariant structure (monosyllables, small coda set, initial–rime restrictions), never reconstructed sound values  
+
+## ★ Codas match the whole Chinese sphere (probes/sound_classes.py, 2026-12-21)  
+Same 50,000 characters of 西遊記 read in Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese and Tang Late Middle Chinese (Unihan), against EVA words (ZL 3b) with candidate codas -dy = ng, -in = n, -m = m, -l/-r = the old stop/-r coda. The dialect itself may be lost; what all varieties share counts.  
+- -n: EVA 15.4 % of words; varieties 15.3–18.5 %  
+- -ng: EVA 17.5 %; varieties 17.1–17.8 %  
+- -m: EVA 2.6 %; varieties 3.2–3.7 % (Mandarin 0: merged into -n)  
+- -l/-r 30.6 % against stop codas -p -t -k together ≈ 13 % and open ≈ 50 % (EVA open 33.9 %): -l/-r would be the merged entering-tone coda (as in the northwestern -r < -t and Sino-Korean -l) plus about 17 % open syllables; then open ≈ 51 %, as in every variety  
+- Onsets fit less well (distance to the cluster mean 0.27 vs 0.24–0.45 between the varieties themselves; Sino-Vietnamese is the outlier): t = T (13.2 vs 12.3–19 %), ch = affricates (16.5 + benched gallows 2.7 vs 10.6–24.5 %), sh + s = sibilants (12.2 vs 13–16 %), p (+f) = P (3.8 vs 5.2–8.6 %) fit; k (19.5 %) is about twice K and fits K + H (cluster 17.6 %); l (10 %) is about twice L and fits a merged n/l; EVA has no candidate yet for m-, ng-, f-, h- and too few zero onsets (7.1 vs 11.6 %). A free many-to-one search (distance 0.27 → 0.18) keeps k, ch, t, l, sh, p, f as proposed and only shuffles d, r, s and the zero onset: overfitting, not evidence  
+
