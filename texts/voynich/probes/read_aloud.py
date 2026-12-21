@@ -16,10 +16,10 @@ PREFIXES = {"qo", "q", "o"}  # a- is no prefix: aly, ary are the syllables al, a
 O_SOUND = "󿐔ᶥ"  # the glyph itself + a small i: its consonant (v or y) is decided later; user 2026-12-21
 PREFIX_SOUNDS = {"o": O_SOUND + "-"}  # the others stay unread, in brackets
 ASPIRATION = "ch"  # 󿐌󿐏 is aspiration (user 2026-12-21): after a consonant it aspirates it (pch = pʰ, like the bench of cph);
-# alone it is the aspirated affricate tsʰ/tɕʰ (earlier tɕ)
+# alone it is the breathy onset: h or an aspirated affricate (pinyin h/ch/q/c; earlier tsʰ, tɕ); k holds g/k + j/zh/z
 ASPIRATION_MARK = "ʰ"
 NASAL_ONSET = "N"  # d 󿐉 opens with n- or m- (one sign for both, user 2026-12-21)
-ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": "tsʰ", "sh": "ʂ", "s": "s",
+ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": "hʰ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "kʰ", "cth": "tʰ", "cph": "pʰ", "cfh": "pʰ"}  # benched = aspirated (user 2026-12-21)
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "l", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}

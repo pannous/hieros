@@ -396,8 +396,8 @@ Syllable onsets (every syllable, not only word starts) against 西遊記 initial
 |---|---|---|---|  
 | ch 󿐌󿐏 alone | 12.0 % | tsʰ+tʂʰ 4.1 %, all ts/tʂ/tsʰ/tʂʰ 13.8 % | tsʰ 6.0 %, ts+tsʰ 17.7 % |  
 | sh 󿐍󿐏 + s 󿐍 | 8.5 + 5.3 % | ʂ 8.1, ɕ 5.3, s 2.2 % | s 13.2 % |  
-| k 󿐪 + ckh | 19.0 + 1.7 % | k 4.0, kʰ 1.9, h 4.5, + tɕ/tɕʰ/ɕ 16 % | k 8.6, kʰ 1.4, h 6.6 % |  
-| t 󿐫 + cth | 11.4 + 1.7 % | t 8.1, tʰ 4.2 % | t 8.1, tʰ 4.2 % |  
+| k 󿐢 + ckh | 19.0 + 1.7 % | k 4.0, kʰ 1.9, h 4.5, + tɕ/tɕʰ/ɕ 16 % | k 8.6, kʰ 1.4, h 6.6 % |  
+| t 󿐣 + cth | 11.4 + 1.7 % | t 8.1, tʰ 4.2 % | t 8.1, tʰ 4.2 % |  
 | p, f, cph, cfh | 2.7, 0.8, 0.4, 0.1 % | p 4.8, pʰ 1.3, f 2.4 % | p 4.7, pʰ 1.5, f 3.5 % |  
 
 - ch alone is three times too frequent for the aspirated affricates only, and fits plain + aspirated together.  
@@ -406,6 +406,16 @@ Syllable onsets (every syllable, not only word starts) against 西遊記 initial
 - k is followed by ee 󿐇󿐇 (i) in 14 % of cases, t in 8 %: too little for a palatal series of its own.  
 - ch alone as h, by variety (initials of the same 西遊記 sample): h alone never reaches 12 % (Mandarin 4.5, Cantonese 6.6, Sino-Korean 6.8, Sino-Vietnamese 7.5, Japanese on 6.4, Tang 7.9 %). h + the aspirated affricates does: Mandarin h + ch + q + c 12.4 %, Sino-Korean h + ch 12.5 %, Sino-Vietnamese h + kh 11.5 %. So ch = "the breathy onsets" (h, tsʰ, tʂʰ, tɕʰ) fits the 12 % in three varieties.  
 - In that reading the plain affricates must sit in k: Mandarin g + k + j + zh + z = 20.6 % against k + ckh 20.7 %. In Sino-Korean, plain c (ㅈ) alone is 13.8 %.  
+- Whole onset map, half-L1 over ten sign groups (k, t, p, f, ch, sh/s, d, l, r, zero/ŋ):  
+
+  | map | Mandarin | Cantonese | Sino-Korean |  
+  |---|---|---|---|  
+  | now: ch = all affricates, k = g/k/h | 0.212 | 0.164 | 0.256 |  
+  | breathy: ch = h + aspirated affricates, k = g/k + plain affricates | **0.109** | **0.123** | **0.221** |  
+  | palatal: k = g/k/h + j/q/x, ch = z/c/zh/ch | 0.143 | | |  
+
+  The breathy map halves the Mandarin distance and wins in all three. It was chosen after seeing the shares, so it has one fitted degree of freedom. What remains off: d 11.7 % against n + m 5.9 %, l 8.9 against 5.7 %, p + f 4.1 against 7–9 %.  
+- The clusters tsh 󿐣󿐍󿐏 (151 words at the start), dsh 󿐉󿐍󿐏 (138) and ksh 󿐢󿐍󿐏 (164) could spell ts/dz/tɕ. Together they are 1.2 % of words, too few to carry the plain affricates.  
 
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  

@@ -76,8 +76,8 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐣 | t | t/d | fits (13.2 % of onsets vs 12–19 %) |  
   | 󿐡 | p | p/b | 2.9 % vs 5–9 % |  
   | 󿐠 | f | f- (user: b≈p frees the second plumed gallows for f) or a p variant (f57v slot 9 f ↔ p) | f/(p+f) 19 % vs F/(P+F) 26 % cluster (Mandarin 28, Cantonese 36); both plumed gallows too rare in absolute terms |  
-  | 󿐢 | k | k/g/h (h = velar [x]) | fits K + H exactly (18.0 % vs 17.6 %) |  
-  | 󿐌󿐏 | ch | aspiration (user 2026-12-21): after a consonant it aspirates it (pch pʰ, kch kʰ, tch tʰ; p is followed by ch in 52 %, f 45 %); alone the aspirated affricate tsʰ/tɕʰ (earlier tɕ) | a bare ʰ at the word start would leave the affricates without a sign (onset fit 0.208 → 0.30–0.34); facts.md → ch as aspiration |  
+  | 󿐢 | k | k/g + the plain affricates j/zh/z (user 2026-12-21, breathy map; earlier k/g/h) | k + ckh 20.7 % against Mandarin g+k+j+zh+z 20.6 %; facts.md → Where the plain affricates could be |  
+  | 󿐌󿐏 | ch | aspiration (user 2026-12-21): after a consonant it aspirates it (pch pʰ, kch kʰ, tch tʰ; p is followed by ch in 52 %, f 45 %); alone the breathy onset hʰ: h or an aspirated affricate (pinyin h/ch/q/c; user 2026-12-21, earlier tsʰ, tɕ) | ch alone 12.0 % against Mandarin h+ch+q+c 12.4 %, Sino-Korean h+ch 12.5 %; whole onset map 0.212 → 0.109 (Mandarin); facts.md → Where the plain affricates could be |  
   | 󿐌󿐢󿐏 󿐌󿐣󿐏 󿐌󿐡󿐏 󿐌󿐠󿐏 | ckh cth cph cfh (benched gallows) | kʰ tʰ pʰ pʰ: aspirates (user 2026-12-21; earlier tsʰ) | not palatalized (they avoid ee: 2–3 % against 14–22 %); benched share t 15 > p 14 > k 9 % follows the Cantonese aspirate order t 34 > p 24 > k 14 % at half the rate; facts.md → Benched gallows |  
   | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
   | 󿐚 | l (onset) | l, perhaps merged n/l | twice L alone |  

@@ -5,6 +5,7 @@ against Mandarin and Cantonese initials of 西遊記, aspirated and plain apart.
 by about the share of the plain affricates is the candidate.
 Usage: affricate_slots.py"""
 import re
+import unicodedata
 from collections import Counter
 
 from voynich_corpus import tokens
@@ -22,6 +23,43 @@ CANTONESE_INITIALS = [("gw", "k"), ("kw", "kʰ"), ("ng", "ŋ"), ("z", "ts"), ("c
                       ("d", "t"), ("t", "tʰ"), ("g", "k"), ("k", "kʰ"), ("m", "m"), ("f", "f"), ("n", "n"),
                       ("l", "l"), ("h", "h"), ("s", "s"), ("j", "0"), ("w", "0")]
 PLAIN_AFFRICATES = {"ts", "tʂ", "tɕ"}
+# whole onset maps: Voynich sign group → spelled initials of each variety (Unihan romanization, tones stripped)
+VOYNICH_GROUPS = {"k": ["k", "ckh"], "t": ["t", "cth"], "p": ["p", "cph", "cfh"], "f": ["f"], "ch": ["ch"],
+                  "sh/s": ["sh", "s"], "d": ["d"], "l": ["l"], "r": ["r"], "zero/ŋ": ["∅", "y"]}
+SHARED = {"f": ["f"], "d": ["n", "m"], "l": ["l"], "r": ["r"], "zero/ŋ": ["0", "ng", "y", "w"]}
+# now = ch is the affricate; breathy = ch is h + aspirated affricates, k takes the plain ones;
+# palatal = k also takes j/q/x (user: k 󿐪 = q/x)
+ONSET_MAPS = {
+    ("kMandarin", "now"): {"k": ["g", "k", "h"], "ch": ["z", "c", "zh", "ch", "j", "q"], "sh/s": ["sh", "x", "s"]},
+    ("kMandarin", "breathy"): {"k": ["g", "k", "j", "zh", "z"], "ch": ["h", "q", "ch", "c"], "sh/s": ["sh", "x", "s"]},
+    ("kMandarin", "palatal"): {"k": ["g", "k", "h", "j", "q", "x"], "ch": ["zh", "ch", "z", "c"], "sh/s": ["sh", "s"]},
+    ("kCantonese", "now"): {"k": ["g", "gw", "k", "kw", "h"], "ch": ["z", "c"], "sh/s": ["s"], "zero/ŋ": ["0", "ng", "j", "w"]},
+    ("kCantonese", "breathy"): {"k": ["g", "gw", "k", "kw", "z"], "ch": ["h", "c"], "sh/s": ["s"], "zero/ŋ": ["0", "ng", "j", "w"]},
+    ("kKorean", "now"): {"k": ["k", "kh", "h"], "ch": ["c", "ch"], "sh/s": ["s", "ss"]},
+    ("kKorean", "breathy"): {"k": ["k", "kh", "c"], "ch": ["h", "ch"], "sh/s": ["s", "ss"]},
+}
+STOPS = {"kMandarin": {"t": ["d", "t"], "p": ["b", "p"]}, "kCantonese": {"t": ["d", "t"], "p": ["b", "p"]},
+         "kKorean": {"t": ["t", "th"], "p": ["p", "ph"]}}
+
+
+def spelled_initials(field, text):
+    readings = unihan(field)
+    counts = Counter()
+    for c in text:
+        if c in readings:
+            plain = "".join(x for x in unicodedata.normalize("NFD", readings[c]) if not unicodedata.combining(x))
+            counts[re.match(r"[^aeiouyəɛɔæɑɨʉɯ\d]*", plain).group(0) or "0"] += 1
+    return counts
+
+
+def map_fit(voynich, field, groups, text):
+    """half-L1 between Voynich sign-group shares and the variety's initials pooled by the map;
+    initials no group takes count fully against the map"""
+    chinese, mapping = shares(spelled_initials(field, text)), {**SHARED, **STOPS[field], **groups}
+    v = {g: sum(voynich.get(sign, 0) for sign in signs) for g, signs in VOYNICH_GROUPS.items()}
+    c = {g: sum(chinese.get(i, 0) for i in mapping[g]) for g in VOYNICH_GROUPS}
+    unmapped = 1 - sum(c.values())
+    return sum(abs(v[g] - c[g]) for g in VOYNICH_GROUPS) / 2 + unmapped / 2, unmapped, c
 
 
 def initial(reading, scheme):
@@ -71,6 +109,12 @@ def main():
     for unit in ["k", "t", "p", "f", "ch", "sh", "s", "d", "l", "r", "ckh", "cth"]:
         row = Counter({f: n for (u, f), n in pairs.items() if u == unit})
         print(f"  {unit:4} {by_unit[unit] / total:5.1%} → " + " ".join(f"{f} {n / by_unit[unit]:.0%}" for f, n in row.most_common(8)))
+    voynich = shares(by_unit)
+    print("\nwhole onset map fit (half-L1, lower is closer)")
+    print("  Voynich: " + " ".join(f"{g} {sum(voynich.get(s, 0) for s in signs):.1%}" for g, signs in VOYNICH_GROUPS.items()))
+    for (field, name), groups in ONSET_MAPS.items():
+        distance, unmapped, pooled = map_fit(voynich, field, groups, text)
+        print(f"  {field:10} {name:8} {distance:.3f} (unmapped {unmapped:.1%}): " + " ".join(f"{g} {v:.1%}" for g, v in pooled.items()))
 
 
 if __name__ == "__main__":
