@@ -22,7 +22,7 @@ NASAL_ONSET = "nᵈ"  # d 󿐉: n- or m-, printed as the post-stopped nasal of L
 ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": "hʰ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "kʰ", "cth": "tʰ", "cph": "pʰ", "cfh": "pʰ"}  # benched = aspirated (user 2026-12-21)
 FINAL_Y = "iᵝ"  # -i plus something unknown (user 2026-12-21; alternatives iჼ iᶡ iᵠ iᵛ); 22.8 % of words vs Chinese -i 21–22 %
-CODAS = {"dy": "ŋ", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", "l": "l", "r": "r", "y": FINAL_Y}
+CODAS = {"dy": "ŋ", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", "l": "ˡ", "r": "ʳ", "y": FINAL_Y}  # final l/r: open ending + tone/length mark (user 2026-12-21)
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
 INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
 VOWELS = {"a": "a", "o": O_SOUND, "e": "ə", "ee": "e", "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
@@ -37,7 +37,7 @@ FOREIGN_MARKS = "‹›"
 # rare signs read as variants of common ones (substitution + position test, 2026-12-21; facts.md → Rare signs as variants)
 VARIANT_SIGNS = str.maketrans({"b": "y", "u": "y", "j": "d", "x": "s"})
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
-LOAN_FINAL_Y = "b"  # final y inside a loan: okary = ʿaqrab (user 2026-12-21); its native value is still open
+LOAN_ENDINGS = {"y": "b", "l": "l", "r": "r"}  # inside a loan the last sign is a consonant: okary = ʿaqrab, alef, sartan
 
 
 def eva_to_unicode():
@@ -93,8 +93,9 @@ def shown(word):
     if not is_foreign(word):
         return reading
     loan = reading.replace(SYLLABLE_BREAK, "")  # loans are read as whole words, not syllables (user 2026-12-21)
-    if word.endswith("y") and not word.endswith("dy"):
-        loan = loan.removesuffix(CODAS["y"]) + LOAN_FINAL_Y
+    last = word.translate(VARIANT_SIGNS)[-1]
+    if last in LOAN_ENDINGS and not word.endswith("dy") and loan.endswith(CODAS[last]):
+        loan = loan.removesuffix(CODAS[last]) + LOAN_ENDINGS[last]
     return f"{FOREIGN_MARKS[0]}{loan}{FOREIGN_MARKS[1]}"
 
 
