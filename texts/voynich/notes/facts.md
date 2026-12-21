@@ -156,6 +156,10 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - topic models (Sterneck, Polish, Bowern 2021): topics cluster with hands; astrological section clusters with hand 4  
 - all colour annotations are on language A / hand 1 pages; strict "titles" only on A / hand 1 pages (f1r f8r f25r f42r f68r2)  
 
+## Gallows variants in v101 (probes/gallows_variants.py)  
+- v101 does not split EVA k: 96.6 % is v101 h (k 1.8 %, W 1.0 %); EVA t is 98.2 % v101 k. Nobody has transcribed a k shape distinction; finding one needs measurements on the scans  
+- v101 splits the plumed gallows: EVA p = g 57 % / j 41 %, EVA f = f 51 % / u 36 % / w 10 %. The split is positional, not by hand (all hands use both): g is in a line-first word 43 % of the time (j 9 %), f 22 % (u 6 %). An initial/ornamental form against a running form, not evidence of two sounds  
+
 ## Non-Voynich writing  
 - f1r right margin: Latin letters a–r (key-like column, added later)  
 - f17r top: one line of Latin-script text  

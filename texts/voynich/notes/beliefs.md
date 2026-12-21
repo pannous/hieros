@@ -70,7 +70,8 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | Unicode | EVA | sound | status |  
   |---|---|---|---|  
   | 󿐣 | t | t/d | fits (13.2 % of onsets vs 12–19 %) |  
-  | 󿐡 󿐠 | p, f | p/b (f a variant, f57v slot 9) | fits (3.8 % vs 5–9 %) |  
+  | 󿐡 | p | p/b | 2.9 % vs 5–9 % |  
+  | 󿐠 | f | f- (user: b≈p frees the second plumed gallows for f) or a p variant (f57v slot 9 f ↔ p) | f/(p+f) 19 % vs F/(P+F) 26 % cluster (Mandarin 28, Cantonese 36); both plumed gallows too rare in absolute terms |  
   | 󿐢 | k | k/g/h (h = velar [x]) | fits K + H exactly (18.0 % vs 17.6 %) |  
   | 󿐌󿐏 (󿐌󿐢󿐏 …) | ch (benched gallows) | affricates ts tʂ tɕ (aspirated?) | fits |  
   | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
@@ -84,7 +85,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐄 | -m | -m | fits (2.6 % vs 3.2–3.7 %) |  
   | 󿐚 󿐃 | -l, -r | merged stop coda (-r < -t, Sino-Korean -l) + open | plausible |  
   | 󿐝󿐔 󿐔 󿐐 | qo-, o-, a- | prefixes, not onsets | assumed |  
-  | — | — | m-, f- onsets | no candidate yet (f- perhaps in p, as b≈p) |  
+  | — | — | m- onset | no candidate yet |  
 
 - (U) v101 9 (EVA y, 󿐗) = g; under the Chinese assumption the only fitting sound is ŋ (2026-12-21, on 9hcco89 = ZL ykeeody)  
 - (C) Agreed, with a qualification. y is 84 % word-final, 9 % word-initial (mostly before gallows: yk 585, yt 473), 5 % medial. A consonant that both opens and closes a Chinese syllable can only be a nasal: m, n or ŋ (Middle Chinese also -p -t -k). Of those, ŋ fits the g-like shape (the Latin 9 / con-us sign) and the user's earlier σ/ng/mᵍ reading. Two caveats: (1) one glyph ending 40 % of all words is too many for a single coda (Mandarin -ŋ ≈ ¼ of syllables), so y may cover ŋ plus another coda or an open vowel; (2) northern Yuan Mandarin had largely lost initial ŋ- (疑 → zero), while Wu, Min and Cantonese keep it, so initial y = ŋ- points south, or y- is a prefix (beliefs on o-/qo-/y-/a- prefixes)  
