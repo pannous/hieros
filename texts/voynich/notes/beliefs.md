@@ -188,3 +188,4 @@ Running text: o- = 一 yi or a classifier, which is Chinese grammar.
 Islamic astronomy came to Yuan and Ming China with Arabic star names @ 回回司天監  
 Huihui lifa (Islamic astronomical tables) was translated in 1383.  
 Hui Muslims even wrote Chinese in Arabic script (Xiao'erjing)  
+- (B) The Taurus labels carry Semitic ox and bull words (2026-12-21). alef 󿐐󿐚󿐆󿐠 is Hebrew/Aramaic "ox". It occurs only on f72r1, twice: char.alif and otalef. char/shar 󿐌󿐏󿐐󿐃 / 󿐊󿐏󿐐󿐃 is close to shor "bull", the Hebrew name of Taurus; 4 of the 5 such zodiac labels are on the two Taurus pages (p 0.0012, pattern chosen after seeing). The labels of the zodiac pages can therefore be Semitic names; see theories/taurus_shor_alef.md  
