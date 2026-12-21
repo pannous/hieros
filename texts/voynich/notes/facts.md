@@ -417,6 +417,21 @@ Syllable onsets (every syllable, not only word starts) against 西遊記 initial
   The breathy map halves the Mandarin distance and wins in all three. It was chosen after seeing the shares, so it has one fitted degree of freedom. What remains off: d 11.7 % against n + m 5.9 %, l 8.9 against 5.7 %, p + f 4.1 against 7–9 %.  
 - The clusters tsh 󿐣󿐍󿐏 (151 words at the start), dsh 󿐉󿐍󿐏 (138) and ksh 󿐢󿐍󿐏 (164) could spell ts/dz/tɕ. Together they are 1.2 % of words, too few to carry the plain affricates.  
 
+## Coda variants from the zodiac loans (probes/coda_variants.py, 2026-12-21)  
+Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265.  
+
+| variant | mean | note |  
+|---|---|---|  
+| final y = -p everywhere | 0.481 | final y is 23 % of word ends; Chinese -p is 0–1.5 % |  
+| final d = -k | 0.268 | neutral: only 1.6 % of words |  
+| final d = -t (pooled with l/r) | 0.281 | T/L/R is already 31 % against 0.7–6 % |  
+| final eo/eeo = -n | 0.273 | |  
+| final o = -n | 0.292 | |  
+
+- No ending variant improves the whole-corpus fit.  
+- The main misfit stays the same: -l/-r (31 %) against open endings (EVA 34 % against Chinese 50–64 %).  
+- y = -b/-p limited to loans cannot be seen in this test (loans are 6 % of y-final words).  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  

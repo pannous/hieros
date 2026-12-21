@@ -27,3 +27,8 @@ There is no hard criterion: the dialect is unknown and may be unknowable, and ea
   - The lunar mansions on the zodiac pages give p 0.41.  
 
   Revives if: the labels name stars or degrees rather than signs and months; or the Semitic lean holds with better romanizations (consonant skeletons favour long consonant-rich names, a bias still to be checked).  
+
+## Final y = -p, final o = -n as general readings (2026-12-21)  
+- Final y read as -p everywhere: the coda fit drops from 0.265 to 0.481. Still open as a reading inside loans only (okary = ʿaqrab).  
+- Final o read as nasal -n (from osarsheeeo = sartan): 0.265 → 0.292. Final eo/eeo alone: 0.273.  
+- Source: facts.md → Coda variants from the zodiac loans.  
