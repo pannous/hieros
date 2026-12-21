@@ -164,6 +164,11 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - Average 1.54 syllables per word: 60 % one, 30 % two, 8 % three, 2 % four or more. Longer on paragraph-first lines (1.74, 24 % hapax), first words of a line (1.78) and labels (1.93, 37 % hapax)  
 - 73 % of words with p 󿐡 stand on paragraph-first lines. Of the p-words that open a paragraph, 56 % are p 󿐡 + a common word (pchor 󿐡󿐌󿐏󿐔󿐃 = p + chor 198×, pshol 󿐡󿐊󿐏󿐔󿐚 = p + shol 175×, paiin 󿐡󿐐󿐀󿐀󿐁 = p + aiin 496×); elsewhere 79 %  
 
+## Voynich words against Chinese units (probes/syllable_ideas.py, 2026-12-21)  
+- Immediate repetition of a word within a line 0.87 %; 西遊記: same character twice 0.92 %, same toneless Mandarin syllable 1.18 %. Voynich repetition is ordinary for Chinese  
+- Token coverage of the top 10 / 50 / 100 types: Voynich words 12 / 32 / 42 %, Chinese characters 11 / 30 / 42 %, toned syllables 12 / 35 / 51 %, toneless syllables 16 / 49 / 70 %. Voynich words follow characters, not toneless syllables: the spelling keeps as many units apart as the characters do  
+- One-syllable words (60 % of tokens, read_aloud.py): 1,532 spellings, 1,291 readings; top 50 / 100 readings cover 60 / 77 % (toneless Mandarin 49 / 70 %): a few very frequent syllables (oir = ol 󿐔󿐚 / or 󿐔󿐃, nian = daiin 󿐉󿐐󿐀󿐀󿐁, tɕəŋ = chedy 󿐌󿐏󿐆󿐉󿐗) carry more of the text than any Chinese syllable does  
+
 ## Non-Voynich writing  
 - f1r right margin: Latin letters a–r (key-like column, added later)  
 - f17r top: one line of Latin-script text  

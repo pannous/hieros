@@ -38,3 +38,4 @@ Theories we don't follow (with the reason) and refuted ones. Good ones: ../theor
 - zodiac nymph labels as a counting sequence: positional agreement equals chance (0.358 vs 0.358)  
 - f67r1 labels as numeral month names (十一 = 十 + 一 …): isomorph test at chance (p 0.27) → Negatives/theories/f67r1_numeral_months.md  
 - star-circle names (f67r1 sectors, f68r stars) as herbal captions: 0 herbal labels / page- / paragraph-initial uses; pharma label reuse is general to all label sets (~3×) → Negatives/theories/star_labels_as_herbal_captions.md  
+- Prefixes none / o- 󿐔 / qo- 󿐝󿐔 as tone marks (2026-12-21, probes/syllable_ideas.py A): the prefix barely depends on the coda (Cramér's V 0.07), while Cantonese tone class depends strongly on it (0.61: entering tone = stop coda; level tone ≈ 65 % before nasals, 31 % on open syllables). Words ending in -l 󿐚 / -r 󿐃, the candidate stop coda, carry all three prefixes (none 71 %)  
