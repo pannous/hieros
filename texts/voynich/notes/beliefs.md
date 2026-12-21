@@ -195,3 +195,9 @@ Islamic astronomy came to Yuan and Ming China with Arabic star names @ 回回司
 Huihui lifa (Islamic astronomical tables) was translated in 1383.  
 Hui Muslims even wrote Chinese in Arabic script (Xiao'erjing)  
 - (B) The Taurus labels carry Semitic ox and bull words (2026-12-21). alef 󿐐󿐚󿐆󿐠 is Hebrew/Aramaic "ox". It occurs only on f72r1, twice: char.alif and otalef. char/shar 󿐌󿐏󿐐󿐃 / 󿐊󿐏󿐐󿐃 is close to shor "bull", the Hebrew name of Taurus; 4 of the 5 such zodiac labels are on the two Taurus pages (p 0.0012, pattern chosen after seeing). The labels of the zodiac pages can therefore be Semitic names; see theories/taurus_shor_alef.md  
+- (B) Rare signs are variants of common ones (2026-12-21). The test swaps the rare sign for a common one, counts how many of the new words exist, and compares where in the word each sign stands:  
+  - b 󿐈 and u 󿐑 = y 󿐗, the final -ᵑ (words exist 73 % and 50 %; position match 90 % and 95 %);  
+  - j 󿐂 = d 󿐉, N (21 %; 76 %);  
+  - x 󿐜 = s 󿐊 (27 %; 91 %; the user's ζ slot, σ ≈ ζ).  
+
+  v 󿐛 (weakly s) and z 󿐞 stay open. read_aloud.py applies the variants; see facts.md → Rare signs as variants.  
