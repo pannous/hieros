@@ -10,7 +10,7 @@ Ordered by how much each would complete the system. Readings: read_aloud.py; agr
 5. **Zero onset (a-, e- starts, 6–9 %)** against Chinese 2–20 %. This depends on the variety.  
 
 ## Codas  
-6. **-l and -r** are two codas whose sound is unknown. -r could be the 儿 er suffix (erhua, a northern diminutive) and standalone ar 󿐐󿐃 (397 tokens, 1.0 %) could be 而/二/兒 ér. -l could be the entering-tone stop (-t/-k) of the southern varieties.  
+6. **-l and -r** are two codas whose sound is unknown. Tested 2026-12-21 (facts.md → Coda variants): as open endings they bring the coda fit from 0.333 to 0.038 against Mandarin. So they are probably vowel or tone marks, not consonants; the southern alternative is one open, one entering stop (0.10). -r could be the 儿 er suffix (erhua, a northern diminutive) and standalone ar 󿐐󿐃 (397 tokens, 1.0 %) could be 而/二/兒 ér. -l could be the entering-tone stop (-t/-k) of the southern varieties.  
 7. **The entering-tone stops -p -t -k** of Middle Chinese, Cantonese and Min have no own sign. If the dialect is southern, they must hide in -l/-r or in open endings. Candidates from the user (2026-12-21): final d (622 words; -ed, -eed, -od, the -edy family without y) for -t/-k, and final y in loans for -b/-p (theories/taurus_shor_alef.md → User observations).  
 8. **Diphthong endings -i and -u** (ai, ei, ao, ou) are not separated. Candidates: 󿐔ᶥ (o) and final y as an open glide.  
 

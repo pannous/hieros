@@ -431,6 +431,16 @@ Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265
 - No ending variant improves the whole-corpus fit.  
 - The main misfit stays the same: -l/-r (31 %) against open endings (EVA 34 % against Chinese 50–64 %).  
 - y = -b/-p limited to loans cannot be seen in this test (loans are 6 % of y-final words).  
+- Final -l/-r, the main misfit (gap 6):  
+
+  | variant | Mandarin | Cantonese | Sino-Korean | Sino-Viet | Tang | mean |  
+  |---|---|---|---|---|---|---|  
+  | baseline (-l/-r = consonant) | 0.333 | 0.250 | 0.248 | 0.244 | 0.248 | 0.265 |  
+  | final l/r = open | **0.038** | 0.140 | 0.140 | 0.145 | 0.146 | 0.122 |  
+  | final r open, l = stop -t/-k | 0.188 | 0.101 | 0.102 | 0.100 | 0.095 | 0.117 |  
+  | final l open, r = stop -t/-k | 0.185 | **0.099** | 0.100 | 0.097 | **0.093** | **0.115** |  
+
+  With -l and -r read as open endings, the EVA codas match Mandarin almost exactly: open 64.2 % against 63.7, N 15.4 against 18.5, NG 17.8 against 17.1. With one of them read as the entering stop, they match the southern varieties and Tang at about 0.10.  
 
 ## Final y 󿐗 as -i (2026-12-21)  
 - EVA words ending in y but not dy: 22.8 % of all words. Before the y: ey 5.5 %, eey 4.5 %, ch/sh/benched + y 5.7 %, ky 1.9 %, ly 1.3 %, ty 1.1 %; ay and oy are almost absent.  

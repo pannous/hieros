@@ -3,7 +3,7 @@
 Each variant puts one ending before the baseline coda list (sound_classes.EVA_CODAS) and reports the coda
 distance (half-L1) to five varieties of 西遊記. Variants from the user's zodiac observations (2026-12-21):
 final y = -p (okary = ʿaqrab), final d = entering stop -t/-k (oteesed = al-asad), final o after e = nasal -n
-(osarsheeeo = sartan).
+(osarsheeeo = sartan); final -l/-r as open endings (gap 6: vowel or tone marks, not consonants).
 Usage: coda_variants.py"""
 from collections import Counter
 
@@ -19,6 +19,9 @@ VARIANTS = {  # name → endings put in front of the baseline list (first match 
     "final d = -t (with l/r)": [("d", "T/L/R")],
     "final eo/eeo = -n": [("eo", "N")],
     "final o = -n": [("o", "N")],
+    "final l/r = open": [("l", "open"), ("r", "open")],
+    "final r = open, l = -t/-k": [("r", "open"), ("l", "K")],
+    "final l = open, r = -t/-k": [("l", "open"), ("r", "K")],
 }
 
 
