@@ -309,6 +309,22 @@ Share of each row:
 
 o- and y- split the stems: y- goes before ch/sh, o- before l. Both go before k/t. qo- prefers k.  
 
+## Where m- could be (2026-12-21)  
+- No separate sign. The unread syllable-opening signs x 23, g 19, v 11, n 5, j 2, z 2 and b 0, plus m 󿐄 at the start (35) or before a vowel inside a word (58), make about 0.4 % of syllables. Chinese m- needs 3–4 %.  
+- Against the Chinese average, d 󿐉 is 6 points too frequent as a syllable start and l 󿐚 3.5 points; p, t, f and the vowel start are too rare.  
+- Endings of one-syllable words decide between them. m- syllables never end in -m, and they often end in -n:  
+
+  | syllable start | ends in -n | ends in -m |  
+  |---|---|---|  
+  | Chinese m- | 27–32 % | 0 % |  
+  | Chinese n- | 8–21 % | 0–6 % |  
+  | Chinese l- | 5–9 % | 0–3 % |  
+  | d 󿐉 | 43 % | 4 % |  
+  | l 󿐚 | 8 % | 1 % |  
+
+  Chinese figures: Mandarin, Cantonese, Late Middle Chinese.  
+- d's endings look like a mixture of n- and m-; l looks like plain l-. daiin alone (798 tokens) carries much of d's -n.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
