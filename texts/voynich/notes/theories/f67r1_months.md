@@ -28,20 +28,22 @@ The first run compared only the first word of each label, so dar, ary, sar, sal 
 - Syriac-Arabic months (the Levant calendar of Arabic: nīsān … ādhār) are the best of 15 sets, summed similarity 5.83 vs 4.52, p 0.013. Next: Persian signs 0.023, Hebrew months 0.037, lunar mansions 0.053. Not significant after 15 tests (threshold 0.0033).  
 - Both good alignments run counterclockwise in ZL label order and differ by one step:  
 
-| month | best alignment | fit | one step on | fit |  
-|---|---|---|---|---|  
-| nīsān | oteey dar | 0.33 | sosaiir | 0.33 |  
-| ayyār | sosaiir | 0.5 | ykees **ary** | 1.0 |  
-| ḥazīrān | ykees ary | 0.5 | **seeaiir** (zīrān) | 0.5 |  
-| tammūz | seeaiir | 0.33 | otoky | 0.33 |  
-| āb | otoky | 0 | otaldy | 0 |  
-| aylūl | otaldy | 0.33 | dalary | 0.33 |  
-| tishrīn I | dalary | 0.5 | okeey **sar** | 0.5 |  
-| tishrīn II | okeey sar | 0.5 | okeol **sal** | 0.25 |  
-| kānūn I | okeol sal | 0.5 | **ykeeody** (k-n) | 1.0 |  
-| kānūn II | **ykeeody** (k-n) | 1.0 | sheosam | 0 |  
-| shubāṭ | **sheosam** (sh-) | 0.33 | yto daiir | 0.33 |  
-| ādhār | yto **daiir** (d-r) | 1.0 | oteey **dar** | 1.0 |  
+| label | month | Syriac-Arabic | Hebrew | EVA | glyphs | our reading | fit | best alignment instead |  
+|---|---|---|---|---|---|---|---|---|  
+| 5 | Apr | nīsān نيسان | nisan | sosaiir | 󿐊󿐔󿐊󿐐󿐀󿐀󿐃 | s󿐔ᶥ·saiiʳ | 0.33 | oteey dar 0.33 |  
+| 4 | May | ayyār أيار | iyyar | ykees **ary** | 󿐗󿐢󿐆󿐆󿐊 󿐐󿐃󿐗 | ‹ŋkes› a·riᵝ | 1.0 | sosaiir 0.5 |  
+| 3 | Jun | ḥazīrān حزيران | sivan | **seeaiir** | 󿐊󿐆󿐆󿐐󿐀󿐀󿐃 | seaiiʳ | 0.5 | ykees ary 0.5 |  
+| 2 | Jul | tammūz تموز | tammuz | otoky | 󿐔󿐣󿐔󿐢󿐗 | 󿐔ᶥ-t󿐔ᶥ·kiᵝ | 0.33 | seeaiir 0.33 |  
+| 1 | Aug | āb آب | av | otaldy | 󿐔󿐣󿐐󿐚󿐉󿐗 | 󿐔ᶥ-ta·liaŋ | 0 | otoky 0 |  
+| 12 | Sep | aylūl أيلول | elul | dalary | 󿐉󿐐󿐚󿐐󿐃󿐗 | ‹nᵈalarb› | 0.33 | otaldy 0.33 |  
+| 11 | Oct | tishrīn I تشرين الأول | tishrei | okeey **sar** | 󿐔󿐢󿐆󿐆󿐗 󿐊󿐐󿐃 | 󿐔ᶥ-keiᵝ saʳ | 0.5 | dalary 0.5 |  
+| 10 | Nov | tishrīn II تشرين الثاني | cheshvan | okeol **sal** | 󿐔󿐢󿐆󿐔󿐚 󿐊󿐐󿐚 | 󿐔ᶥ-koˡ saˡ | 0.25 | okeey sar 0.5 |  
+| 9 | Dec | kānūn I كانون الأول | kislev | **ykeeody** | 󿐗󿐢󿐆󿐆󿐔󿐉󿐗 | ŋ·keəŋ | 1.0 | okeol sal 0.5 |  
+| 8 | Jan | kānūn II كانون الثاني | tevet | sheosam | 󿐊󿐏󿐆󿐔󿐊󿐐󿐄 | ʂo·sam | 0 | ykeeody 1.0 |  
+| 7 | Feb | shubāṭ شباط | shevat | yto daiir | 󿐗󿐣󿐔 󿐉󿐐󿐀󿐀󿐃 | ŋ·t󿐔ᶥ nᵈaiiʳ | 0.33 | sheosam 0.33 |  
+| 6 | Mar | ādhār آذار | adar | oteey **dar** | 󿐔󿐣󿐆󿐆󿐗 󿐉󿐐󿐃 | 󿐔ᶥ-teiᵝ nᵈaʳ | 1.0 | yto daiir 1.0 |  
+
+fit = shared consonant classes in order (0 … 1); total 5.58 here, 5.83 for the best alignment (one step on).  
 
 - (C) What holds in both: ādhār lands on one of the two d-r labels, kānūn on ykeeody (k + n), the two tishrīns on the look-alike pair okeey sar / okeol sal (the only two months that share a name sit on the only two labels of the same form).  
 - Against: dar (300 tokens), sar and sal are common words; āb gets nothing; the Hebrew set (same Babylonian names) is weaker.  
