@@ -2075,6 +2075,8 @@
 # gathering mark 6
 # Same plant as f89v[1,4] ? (Stolfi)
 #
+# ★ line 3 checked on the Yale scan (= ZL); text wraps the flower heads, so flowers came first
+# ★ same plant as f89v1 (Stolfi), but none of its nine labels occurs here → notes/facts.md
 <f48v.1,@P0>      <%>pcheodchy.dshedy.fchedy.los.aiin.ykeeedy.shey.ypchedy.teedy.chdy.ypair,y.chedyty
 <f48v.2,+P0>      chey.tedy.otchody.ykeedy.otar,yotedy.cthdy<->okain.chety.choolkeey
 <f48v.3,+P0>      alchey.kor.y.keody.olkeeey.chody.chedy.daly<->okeeor.aiin.otar,air,am
@@ -2130,6 +2132,8 @@
 # In the left margin there is a vertical sequence 1 2 3 4 5 aligned with
 # the 1st paragraph, starting from line 2.
 #
+# ★ left column o r y c v k s p read as numerals 1–8 with Chinese number names (U)
+# ★ s stands where the f57v ring has m (k s p vs k m p) → notes/theories/f49v_numerals.md
 <f49v.1,@L0>      f
 <f49v.2,=P0>      <%>kshor.shol.cphokchol.ch{cfhh}y
 <f49v.3,*L0>      o
@@ -2515,6 +2519,11 @@
 # meaning 'start here'. Inside innermost ring 8 labels,
 # numbered cf. Petersen.
 #
+# ★ outer ring = 4 copies of the 17/18-sign 'alphabet' = 4 seasons × 18 hou (U+C)
+# ★ every ring starts at ~10:30 (a diagonal, by 'dairal'); slot 10 (@169) falls at the 4 cardinal figures → equinoxes/solstices open hou 10
+# ★ f at slot 9 in quarters 1–2, p in quarters 3–4: switch at the half-year
+# ★ innermost ring (line 5) opens with 18 single signs, a reordered subset incl. s (as on f49v)
+# ★ best 17/18 parallel: Old Uyghur alphabet → notes/theories/f57v_dial.md, notes/beliefs.md
 <f57v.1,@L0>      <!10:30>dairal
 <f57v.2,@Cc>      <!10:30>v.sal,y.soeos.vs.ar.okees.o.d.soefchees.l,g.sos.okey.defo.f.o.rkedam.sh.ofol.sar.ddal.yty.s.y.daiir.otey.dshdy.dkal[s:r].oty,pchchy.a.r.opaiin.dal.karody.v,r,okeey.daram.qokar.okal.okal.d.o.l.shkeal.dy,das.o.k.sher.s,aiin
 #
@@ -2695,6 +2704,8 @@
 # R In the bottom right hand corner there is a symbol that looks like a number 2
 # R on its side.
 #
+# ★ single-glyph column (34 = 2 × 17) holds three ring-successive pairs: f @169 (ZL only), c @172, d r
+# ★ → notes/theories/f57v_f66r_link.md
 <f66r.1,@L0>      rary
 <f66r.2,+L0>      [r:s]als
 <f66r.3,+L0>      qo[r:n]
@@ -2820,6 +2831,8 @@
 # Has 'a' in upper right corner
 # Newbold plate III, Brumbaugh p66, both of whom call it f67r
 #
+# ★ 12 sector labels as month names (U): numeral naming (11 = 10+1) at chance, p 0.27 → named, not numbered
+# ★ no fit with 20 month-name calendars → notes/theories/f67r1_months.md
 <f67r1.1,@P0>     <%>teeodaiin.shey.epairody.osaiin.yteeoey.shey.epaiin.o.aiin
 <f67r1.2,+P0>     daiir.okeody.qoekeey.sar.oeteody.oteey.keey.keo.keeoda[l:?]
 <f67r1.3,+P0>     ycheo.s.o,iim.[che:eee]os.aiin.okesoe.ar.am.shees.dalaiin.dam
@@ -3467,6 +3480,7 @@
 # Each of the figures in the 29 figures is labelled with a "word" or phrase
 # of Voynich text.
 #
+# ★ in the current binding the zodiac starts here (Pisces, 'mars'); month names are a later hand → notes/facts.md
 <f70v2.1,@Cc>     <!10:30>okcheo.dar.otey.ykeey.tchy.otsheo.oteotey.she[y:o].shecth.opcheoldair.dateey.sal.ody.choteey.choeteedy.oteoteotsho.yteos.alain.sheodaly.{c@162;h}o.aiin.cholkal.chokear.oteody.cholaiin.oteeoal.al.sheeos.okey.chol,dy.otees.cho.s.ola[r:n].otoaiin.oteeody.sos.todaiin.chokain.otalal.oteeam
 # Nymph labels, outer ring:
 <f70v2.2,@Lz>     <!09:00>otalalg
@@ -3746,6 +3760,8 @@
 # counting inner to outer (cf. Petersen). Clock position
 # for labels is that of nymph.
 #
+# ★ 18 + 12 figures: one of only two zodiac pages with an 18-ring (with f72v2); Leo holds the Chinese Earth block
+# ★ labels as day numbers 初一…: p 0.01, not significant over 10 signs → notes/Negatives/ring_alphabet_spelling.md
 <f72v3.1,@Cc>     <!09:00>soees,otchs.otedar.oteody.oteodal.oteos.oteokchd?.oteody.sheokeey.sheody.shedykeal.ckhodys.okoleeolar.okeey.shedy.otey,sho.shol.teody.okolshey.ykeed?y.y.okechdy.olaiin.shokeedy.chol.choepchey.teey,teody.ches.okechedy.otechol.cheor.cheey.daiin.oyteeedar.???.shecthy.otycheedy.oteeoly.chokary
 # Outer band of labels
 <f72v3.2,@Lz>     <!10:00>ocham
@@ -3793,6 +3809,7 @@
 # for labels is that of nymph.
 #
 # Added from v101: y.o becomes y.che??.o after ar?k?aly
+# ★ 18 + 12 figures: one of only two zodiac pages with an 18-ring (with f72v3) → notes/theories/chinese_sino_tibetan.md
 <f72v2.1,@Cc>     <!09:30>otos,chs.oty.oteos.oty.chotey.dchy.chopchy.otychal.ctheo,l,shey.tchol,s.choraiin.cheka{iph}y.oteeos,aly.okeedy.cheockhy.ar?k?aly.che??.okedl.okedy.sheos.okeeor.cheey.okeey.teey.cheeey.okeolol.sheeoeky.oekeeo,r,aiin.olalka[in:ir].okolsaiin
 # Outer band of labels
 <f72v2.2,@Lz>     <!10:00>oeedey
@@ -5259,6 +5276,7 @@
 # Petersen loci as {circle:locus} e.g. {1:9} inside circle 1.
 # This is the upper left page with parts of circles 1 and 2.
 #
+# ★ 'x k' (ring order v x k) at line 62: the only rare-sign ring pair outside f66r → notes/theories/f57v_f66r_link.md
 <fRos.1,@L0>      <!1:11>saeeasa?
 <fRos.2,@Cc>      <!10:30>oto.tosaes.adar.otar.otes,okaiin.dal,al,chdar.otdar.chefchs.okor.ol.om.olkeeodaiin.shol.okal.orshees.qoeey.okalol.otodr.ochs.ar,ol.oqokam.oteed.oteedy.okedy.lraiin.or,aiin.okor.okeedy
 # The following are block left of circle, left margin unreadable
@@ -5912,6 +5930,7 @@
 # Currier's language A
 # two rows of plants, at top and bottom of page. 2 paras in between
 #
+# ★ same plant as herbal f48v (Stolfi); its labels do not occur on f48v → notes/facts.md
 <f89v1.1,@Lc>     okoraldy
 <f89v1.2,@Lf>     oto{ikh}y
 <f89v1.3,@Lf>     otchar
