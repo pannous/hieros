@@ -10,7 +10,9 @@
 6. label_heads(): Chinese plant names end in few heads (草 花 根 子 葉): are herbal/pharma label endings or starts
    more concentrated than those of text words?
 7. formulas(): recipe formulas (上為細末 … 每服三十丸 溫酒下) recur at the same place in every recipe: word pairs and
-   triples shared by many paragraph openings or closings of one section."""
+   triples shared by many paragraph openings or closings of one section.
+8. interchange(): are swapping glyphs spelling variants of one sound? Minimal-pair words that are variants of one word
+   share their neighbours (context cosine) and differ by hand (scribal preference); compared across all glyph pairs."""
 import math
 from collections import Counter, defaultdict
 from itertools import combinations, groupby
@@ -20,6 +22,7 @@ from voynich_corpus import glyphs, tokens
 TEMPLATE_LINES = 2  # lines of a herbal page counted as its "entry head"
 MIN_PAGES, MIN_COUNT, SHOWN = 8, 50, 15
 CORE = set("oaydlrsktpfchqeinm")
+INTERCHANGE_MIN = 10  # a word must occur this often for a stable neighbour profile
 
 
 def ratio_table(title, rows):
@@ -81,6 +84,66 @@ def swaps():
                    if w >= MIN_COUNT), reverse=True)
     ratio_table("glyph swaps in minimal pairs: O/E, pair, weight", rows)
     ratio_table("strongest swaps by weight", sorted(((w, p) for _, p, w in rows), reverse=True))
+
+
+def neighbour_vectors():
+    vectors = defaultdict(Counter)
+    for _, line in groupby(tokens(), key=lambda t: (t.folio, t.line)):
+        words = [t.word for t in line]
+        for i, w in enumerate(words):
+            if i:
+                vectors[w]["<" + words[i - 1]] += 1
+            if i + 1 < len(words):
+                vectors[w][">" + words[i + 1]] += 1
+    return vectors
+
+
+def counter_cosine(a, b):
+    dot = sum(v * b[k] for k, v in a.items() if k in b)
+    return dot / (math.sqrt(sum(v * v for v in a.values())) * math.sqrt(sum(v * v for v in b.values())) or 1)
+
+
+def interchange(focus=("l/r", "f/p", "k/t", "d/t", "k/p", "f/t"), min_count=INTERCHANGE_MIN):
+    """per glyph pair: mean neighbour cosine of its minimal word pairs (both words ≥ min_count), the hands' share of
+    the first glyph (spread = scribal preference), and the rank among all glyph pairs"""
+    count, by_hand = Counter(), defaultdict(Counter)
+    for t in tokens():
+        count[t.word] += 1
+        by_hand[t.word][t.H] += 1
+    vectors = neighbour_vectors()
+    frames = defaultdict(list)
+    for word, n in count.items():
+        if n < min_count:
+            continue
+        g = glyphs(word)
+        for i, glyph in enumerate(g):
+            if glyph in CORE:
+                frames["".join(g[:i]) + "_" + "".join(g[i + 1:])].append((glyph, word))
+    cosines, hands = defaultdict(list), defaultdict(lambda: defaultdict(Counter))
+    random_pairs = []
+    for fillers in frames.values():
+        for (a, wa), (b, wb) in combinations(sorted(fillers), 2):
+            key = f"{a}/{b}"
+            cosines[key].append(counter_cosine(vectors[wa], vectors[wb]))
+            for hand in set(by_hand[wa]) | set(by_hand[wb]):
+                hands[key][hand][a] += by_hand[wa][hand]
+                hands[key][hand][b] += by_hand[wb][hand]
+    frequent = [w for w, n in count.items() if n >= min_count]
+    rng = __import__("random").Random(1)
+    for _ in range(3000):
+        wa, wb = rng.sample(frequent, 2)
+        random_pairs.append(counter_cosine(vectors[wa], vectors[wb]))
+    baseline = sum(random_pairs) / len(random_pairs)
+    ranked = sorted(((sum(v) / len(v), k, len(v)) for k, v in cosines.items() if len(v) >= 3), reverse=True)
+    print(f"\n## interchange: neighbour cosine of minimal word pairs (words ≥ {min_count}×); random word pairs {baseline:.3f}")
+    for rank, (mean, key, n) in enumerate(ranked, 1):
+        if key in focus or rank <= 8:
+            a, b = key.split("/")
+            shares = {h: c[a] / (c[a] + c[b]) for h, c in sorted(hands[key].items()) if c[a] + c[b] >= 30 and h != "?"}
+            spread = max(shares.values()) - min(shares.values()) if len(shares) > 1 else 0
+            mark = " *" if key in focus else ""
+            print(f"  {rank:2}/{len(ranked)}  {key:5} pairs {n:3}  cosine {mean:.3f}  share of {a} by hand "
+                  + " ".join(f"{h}:{v:.2f}" for h, v in shares.items()) + f"  spread {spread:.2f}{mark}")
 
 
 def codas():
@@ -177,3 +240,4 @@ if __name__ == "__main__":
     verse()
     label_heads()
     formulas()
+    interchange()
