@@ -15,6 +15,7 @@ from collections import Counter, defaultdict
 
 from voynich_corpus import tokens
 from entropy_languages import CHINESE, han, unihan
+from read_aloud import is_foreign
 
 SAMPLE_CHARACTERS = 200_000
 # sounds the script does not tell apart: the Chinese class on the left is counted as the one on the right
@@ -130,9 +131,13 @@ def variety(text, field, parse):
     return onsets, codas, syllables
 
 
-def eva():
+def eva(skip_foreign=False):
+    """onset and coda counts of EVA words. skip_foreign drops words of three or more syllables (read_aloud.is_foreign);
+    tested 2026-12-21: it does not bring EVA closer (onset 0.171 → 0.176, coda 0.259 → 0.275), so the default keeps them"""
     onsets, codas = Counter(), Counter()
     for t in tokens():
+        if skip_foreign and is_foreign(t.word):
+            continue
         rest = EVA_PREFIX.sub("", t.word)
         onsets[next(c for spelling, c in EVA_ONSETS if re.match(spelling, rest))] += 1
         codas[next(c for spelling, c in EVA_CODAS if t.word.endswith(spelling))] += 1

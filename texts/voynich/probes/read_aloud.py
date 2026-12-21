@@ -26,6 +26,8 @@ RHYME_ENDINGS = [(("ee", "dy"), "uaŋ"), (("e", "dy"), "əŋ"), (("o", "dy"), "�
                  (("a", "in"), "uan"), (("g",), "uaŋ")]
 BARE_NG = "iaŋ"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
+FOREIGN_MIN_SYLLABLES = 3  # user 2026-12-21: such words are foreign to Chinese (names, loanwords)
+FOREIGN_MARKS = "‹›"
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
 
 
@@ -67,6 +69,19 @@ def read(word):
     return "".join(sounds)
 
 
+def syllables(word):
+    return read(word).count(SYLLABLE_BREAK) + 1
+
+
+def is_foreign(word):
+    return syllables(word) >= FOREIGN_MIN_SYLLABLES
+
+
+def shown(word):
+    reading = read(word)
+    return f"{FOREIGN_MARKS[0]}{reading}{FOREIGN_MARKS[1]}" if is_foreign(word) else reading
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("folios", nargs="+")
@@ -84,7 +99,7 @@ def main():
             print(f"{f}.{number}")
             print("  " + " ".join("".join(glyph.get(c, c) for c in w) for w in words))
             print("  " + " ".join(words))
-            print("  " + " ".join(read(w) for w in words))
+            print("  " + " ".join(shown(w) for w in words))
 
 
 if __name__ == "__main__":
