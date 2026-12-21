@@ -281,6 +281,22 @@ Labels take o- more than running text does, and almost never take qo-.
 - l+e/i+f occurs nowhere else in the manuscript. A sign after i other than i, n, r, m, l is rare in general (f only 9 times).  
 - Zodiac labels that start with (o)char/chor/shar/shor: 4 of the 5 are on the two Taurus pages (f71v char, shar; f72r1 char, sharam). Those pages hold 45 of the 350 zodiac labels (12.9 %), so the binomial gives p 0.0012. The pattern was chosen after seeing the words.  
 
+## Words before stems that take o- (2026-12-21)  
+For each word below, the table looks at the unprefixed word that follows it on the same line and measures how often that word's stem carries o- 󿐔 elsewhere. The average over all unprefixed words is 6.8 %.  
+
+| word before | how often the next stem carries o- elsewhere | next word itself carries o- |  
+|---|---|---|  
+| a detached o 󿐔 | 16.3 % | 1.7 % |  
+| y 󿐗 | 14.8 % | |  
+| al 󿐐󿐚 | 11.3 % | 16.7 % (baseline 19.6 %) |  
+| dal | 4.7 % | |  
+| ar 󿐐󿐃 | 3.1 % | |  
+| dar | 3.0 % | |  
+| s | 2.4 % | |  
+| aiin | 2.0 % | |  
+
+A detached o behaves like the prefix written apart: its stems are o-stems and the next word almost never repeats o-. Some cases may be spacing in the transcription (o l 25×). al leans the same way, but more weakly.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
