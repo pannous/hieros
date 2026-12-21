@@ -68,3 +68,14 @@ The candidates were spotted by eye on the zodiac pages, then counted on all twel
 | Capricorn | page lost | الجدي al-Jady | גדי gedi | gadyā | — | | | — |  
 | Aquarius | page lost | الدلو ad-Dalw | דלי deli | dawlā | — | | | — |  
 | Pisces | f70v2 | الحوت al-Ḥūt | דגים dagim | nūnē | — | | | 0 |  
+
+## User observations on the zodiac table (2026-12-21)  
+- (U) 󿐔 o at the start of a loan stands for ʿa or al-ʿa: okary 󿐔󿐢󿐐󿐃󿐗 = (al-)ʿaqrab.  
+- (U) Final -eeeo 󿐆󿐆󿐆󿐔 is a nasalized vowel: osarsheeeo 󿐔󿐊󿐐󿐃󿐊󿐏󿐆󿐆󿐆󿐔 = sartan ≈ sarʂiõ, the way -ain is a + i + n. In the corpus -eeeo is rare (11 words), -eeo has 159 and -eo has 458.  
+- (U) d 󿐉 at the word end stands for -d/-t: oteesed 󿐔󿐣󿐆󿐆󿐊󿐆󿐉 = al-asad; opalg 󿐔󿐡󿐐󿐚󿐋 ≈ paltā (betulah).  
+- (U) Final y 󿐗 can be -b or -v: okary = ʿaqrab, and the -yā of ṭalyā in otaleky 󿐔󿐣󿐐󿐚󿐆󿐢󿐗 (ta·lə·k-vy?).  
+- (C) Chinese precedent for both final readings:  
+  - -b: Middle Chinese, Cantonese, Hakka and Min end syllables in -p, so a southern scribe writes Arabic -b as -p.  
+  - -d: the same varieties end syllables in -t. The Late Tang northwestern dialect (Tibetan transcriptions from Dunhuang) also denasalized n- to nd-, writing it d, so one letter for n and d has a precedent.  
+- (C) Final y covers 40 % of words, and only 6 % of them are loans. So -b/-p can only be its value in loans or a minor value, not its main sound.  
+- (C) Final d: 622 words (1.6 %), mostly -ed/-eed/-od (shed, ched, qokeed, sheod). These look like -edy/-eedy/-ody without the y. If dy is -ŋ, then d could be its entering-tone partner -k/-t, the way Cantonese pairs -ŋ with -k and -n with -t.  
