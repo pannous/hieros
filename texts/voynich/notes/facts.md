@@ -331,12 +331,12 @@ Test: put a common sign in place of the rare one and count how many of the resul
 | rare sign | n | start/mid/end | best common sign | words exist | position match | examples |  
 |---|---|---|---|---|---|---|  
 | b 󿐈 | 15 | 0/13/87 % | y 󿐗 | 73 % | 90 % | oleeeb → oleeey, oteeeb → oteeey |  
-| u | 9 | 11/0/89 % | y 󿐗 | 50 % | 95 % | du → dy, teedu → teedy |  
+| u 󿐑 | 9 | 11/0/89 % | y 󿐗 | 50 % | 95 % | du → dy, teedu → teedy |  
 | g 󿐋 | 154 | 10/8/81 % | y 󿐗 (r 󿐃 next) | 34 % | 97 % | dairg → dairy, chag → char |  
 | j 󿐂 | 14 | 14/57/29 % | d 󿐉 (also l, r) | 21 % | 76 % | chetejy → chetedy, cheojam → cheodam |  
 | x 󿐜 | 41 | 51/29/20 % | s 󿐊 (also l, d) | 27 % | 91 % | xor → sor, xol → sol, xar → sar |  
 | v 󿐛 | 15 | 73/0/27 % | s 󿐊 | 29 % | 75 % | vor → sor; 8 of the 15 stand alone |  
-| z | 9 | 22/67/11 % | o or d | ≤ 33 % | | undecided |  
+| z 󿐞 | 9 | 22/67/11 % | o or d | ≤ 33 % | | undecided |  
 
 - m 󿐄 (94 % at the end) swaps with r and l in existing words (am/ar/al 70 % and 68 %). n 󿐁 swaps with r (daiin/daiir 59 %). Both are endings.  
 - i 󿐀 is never at the start or end: it is a stroke inside in/iin/ir.  
