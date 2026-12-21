@@ -179,3 +179,5 @@ NOT FULL BELIEVS (yet?)
 
 - (U) Words of three or more syllables (labels, paragraph openers) are foreign to Chinese: names or loanwords; Latin has been tested enough elsewhere and is not the assumption (2026-12-21)  
 - (C) Working assumption; read_aloud.py marks such words ‹…› (10 % of words; labels 23 %, paragraph-first lines 18 %). Leaving them out of the onset/coda comparison does not bring EVA closer to Chinese (onset 0.171 → 0.176, coda 0.259 → 0.275), so the statistics give no support either way  
+- (U) oteey 󿐔󿐣󿐆󿐆󿐗 (yi-teᵑ / yi-tiᵑ) = 天 "sky, heaven" (consolidated with the user 2026-12-21; no dialect claim)  
+- (C) oteey is 2.6× more frequent on the sky pages than on average: 43 of its 141 tokens are on the zodiac, cosmological and astronomical pages, which hold 11.6 % of all words. Most stand in the circle text of the zodiac rings. The whole ote-/otee-/oteo- family leans to the sky pages, while ota- does not. The literal t·ian spellings (taiin 󿐣󿐐󿐀󿐀󿐁, otaiin) are rarer there than average (facts.md → Words that gather on the sky pages)  
