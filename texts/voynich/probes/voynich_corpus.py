@@ -4,7 +4,7 @@
 Every word token carries: folio, line, locus (P paragraph text, L label, C circular, R radial),
 paragraph position (first line / last line), word position in line, and the page variables
 I (illustration: H herbal, A astro, Z zodiac, B bio, C cosmo, P pharma, S stars, T text),
-L (Currier language), H (hand), Q (quire).
+L (Currier language), H (hand), Q (quire), B (bifolio in quire), P (page position in quire).
 
 usage: voynich_corpus.py REGEX [--by FIELD] [--where FIELD=VALUE ...] [--glyphs]
   REGEX is matched against whole EVA words (re.fullmatch), or against glyph sequences with --glyphs (re.search).
@@ -40,6 +40,8 @@ class Token:
     L: str
     H: str
     Q: str
+    B: str  # bifolio number within the quire
+    P: str  # page position within the quire (A = first page)
 
 
 def clean(text):
@@ -62,7 +64,8 @@ def tokens():
             position = ("only" if len(words) == 1 else "first" if i == 0
                         else "last" if i == len(words) - 1 else "mid")
             yield Token(word, folio, int(number), locus, PARAGRAPH_START in text, PARAGRAPH_END in text, position,
-                        page.get("I", "?"), page.get("L", "?"), page.get("H", "?"), page.get("Q", "?"))
+                        page.get("I", "?"), page.get("L", "?"), page.get("H", "?"), page.get("Q", "?"),
+                        page.get("B", "?"), page.get("P", "?"))
 
 
 def glyphs(word):
