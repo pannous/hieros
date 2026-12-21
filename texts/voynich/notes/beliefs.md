@@ -33,10 +33,10 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (C) Accepted as the working split. Consequences: the variant gallows f/p still closes the first half of the season (hou 0–8); the doubled 󿐃 sits at hou 3 and 11 (opens qi 2, closes qi 4), so the half-season symmetry of the rejected @169/v split is gone; i and n, two common text glyphs, become neighbours in qi 5 (cf. "in" 6,046× in the text).  
 - (U) Slot 11 (󿑏, transcribed r, perhaps 󿐊 s) is the "sign of confusion": one sign (r) is doubled where another (s) is missing; s occurs only in the other system (f49v), in the slot of 󿐄/󿐟 between 󿐢 and 󿐠/󿐡.  
 - (C) Supported three ways: (1) slot 11 is not the same sign as slot 3 in every copy — Claston reads copy 1 as a rare r-like variant (v101 'x'); (2) s and r are the pair transcribers confuse most after o/a, so "r" at slot 11 is a reading, not a certainty; (3) f49v's column runs k s p where f57v runs k m p. Two readings remain: slot 11 is an s-like sign (alphabet has s, no double), or the two lists swap m and s between systems. The v101 'x' profile (word-final, after a/o) is r-like, not s-like, which slightly favours "variant r", not s.  
-- (U) 󿐈 (EVA b) ≈ 󿐗 (y); is it related to 󿑩 (@169;v)?  
-- (C) b ≈ y: yes — b stands where y usually ends a word (-eeb like -eey), mostly in one hand, so a scribal variant of final y. b ↔ 󿑩: no evidence — b occurs only word-final in running herbal text, 󿑩 only in key lists (f57v ring, f66r column); they share no context. The equal count (5 for @169, about 15 for b and v) is coincidence. Lead: the f66r column has "c @172" (the ring's last pair) and, in ZL's reading only, "f @169".  
-- (U) Summary in voynich.md, "The alphabet, or rather radicals": the ring signs are radicals; c/h (󿐅/󿐌) is one unit; the two systems (f57v ring, f49v column) swap m and s; 󿐈 (b) ≈ 󿐗 (y) at word end after ee(e).  
+- (U) 󿐈 (EVA b) ≈ 󿐗 (y)  
+- (C) b ≈ y: yes — b stands where y usually ends a word (-eeb like -eey), mostly in one hand, so a scribal variant of final y. b occurs only word-final in running herbal text  
 - (C) On b: not a plain y. It never follows fewer than two e and prefers eee (62% vs 10% for y), as if b absorbed one e: b ≈ ey, so eeb ≈ eeey. Testable once b's shape is compared with e+y.  
+- (U) Summary in voynich.md, "The alphabet, or rather radicals": the ring signs are radicals; c/h (󿐅/󿐌) is one unit; the two systems (f57v ring, f49v column) swap m and s; 󿐈 (b) ≈ 󿐗 (y) at word end after ee(e).  
 - (U) Doubt the Chinese had a proto-alphabet; would be surprised by a match.  
 - (C) Partly wrong premise, same conclusion: alphabets existed in Polo's China ('Phags-pa, 41 letters, 1269; the 36 字母 initials), but none has 17/18 signs or triads, so the alphabet's order is not Chinese phonology. The calendar fits instead: in a season starting at 立春 the two unexplained signs open qi 4 and qi 5 — 󿑩 opens the second half, the equinox/solstice qi (春分/夏至/秋分/冬至), right after the variant gallows f/p closes the first half; if the ring is a season dial, 󿑩 marks mid-season (中). 󿑪 (󿐀 + ?) has no calendar role I can see. Details: theories/chinese_sino_tibetan.md.  
 - (U) The Babylonian 18-sign zodiac may be reflected in the ring as a system or legend, not via its readings; ideally with traces in Europe.  
@@ -44,7 +44,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) The off-by-one is absorbed at the start of the list: 󿐔 is both 0/✝ and α, so the Pleiades sit on 0.  
 - (C) That shifts the wrong way: Pleiades on 󿐔 puts the ligature 󿑫 on the Great One. Shifting the other way (󿐔 = α = Bull of Heaven, Pleiades on the last sign 󿑀) makes 󿑫 = Tail-of-the-Swallow and all 17 fit 1:1 — and puts aleph "ox" on the Bull, as Moran paired aleph with the ox mansion. Crazy corollaries: the variant gallows f/p falls on the Scales; the one zodiac sign made of two figures (Pisces, two fishes, from Tail + Swallow + Anunitu) is the one written as a ligature; the Voynich zodiac starts at Pisces, i.e. at the ligature. Letters ↔ moon stations was a live medieval idea (al-Buni's 28 letters = 28 mansions), so "the alphabet" as moon-path signs has a real precedent.  
 - (U) Which source is likeliest — Babylonian, Mayan or Chinese — and through which medium?  
-- (C) Maya: impossible before 1492 (vellum 1404–1438), a parallel only. Babylonian: only as the distant common ancestor; the 17/18 path died out by the Hellenistic era with no known later carrier. Chinese: likeliest for the content (72 hou, 18 per season, 15-day qi), because it was a living system in the 13th–14th c. with a documented written route west: Tusi's Zij-i Ilkhani (1272) has a Chinese-calendar chapter; its tables reached Greek in Chrysococces' Persian Syntaxis (1347) and Meliteniotes (c. 1350). Medium: Persian astronomical tables → Byzantine Greek or Italian/Venetian traffic (Polo family, merchants, missionaries) → a European compiler who framed the signs as an alphabet in the Sefer Yetzirah / al-Buni habit of letters = celestial stations. Fits the "poorly informed copy" belief: tables passed on without the explanation.  
+- (C) Maya: almost impossible before 1492 (vellum 1404–1438), a parallel only. Babylonian: only as the distant common ancestor; the 17/18 path died out by the Hellenistic era with no known later carrier. Chinese: likeliest for the content (72 hou, 18 per season, 15-day qi), because it was a living system in the 13th–14th c. with a documented written route west: Tusi's Zij-i Ilkhani (1272) has a Chinese-calendar chapter; its tables reached Greek in Chrysococces' Persian Syntaxis (1347) and Meliteniotes (c. 1350). Medium: Persian astronomical tables → Byzantine Greek or Italian/Venetian traffic (Polo family, merchants, missionaries) → a European compiler who framed the signs as an alphabet in the Sefer Yetzirah / al-Buni habit of letters = celestial stations. Fits the "poorly informed copy" belief: tables passed on without the explanation.  
 - (U) Ring order need not show in usage: our alphabet order has nothing to do with how letters are used.  
 - (C) Agreed — order tests only test the calendar reading (and failed: Negatives/ring_alphabet_spelling.md). Order-free abugida test: if radicals were consonants and strokes vowel marks (as in 'Phags-pa), every radical would take the same tails. They don't: strokes attach by class — e-runs only after gallows k/t, h only after c/s, a/aiin after d/k/t, none after o y l r q m (word-edge signs). So the strokes are not free vowel marks; the text has positional slots, and the radicals split into "open" (k t d c s) and "closed" (o y l r q m) signs.  
 - (U) The f67r1 sector labels have so much structure that they are likely month names; perhaps earlier researchers looked in the wrong language family.  
@@ -71,19 +71,20 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   |---|---|---|---|  
   | 󿐣 | t | t/d | fits (13.2 % of onsets vs 12–19 %) |  
   | 󿐡 󿐠 | p, f | p/b (f a variant, f57v slot 9) | fits (3.8 % vs 5–9 %) |  
-  | 󿐢 | k | k/g, perhaps also h/x | twice K alone; fits K + H |  
+  | 󿐢 | k | k/g/h (h = velar [x]) | fits K + H exactly (18.0 % vs 17.6 %) |  
   | 󿐌󿐏 (󿐌󿐢󿐏 …) | ch (benched gallows) | affricates ts tʂ tɕ (aspirated?) | fits |  
   | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
   | 󿐚 | l (onset) | l, perhaps merged n/l | twice L alone |  
   | 󿐃 | r (onset) | ʐ / r ≈ l | open |  
   | 󿐉 | d (onset) | n (user) | twice n- alone |  
   | 󿐉󿐗 | -dy | -ng (spelled n + g) | fits (17.5 % vs 17.1–17.8 %) |  
+  | 󿐗 | y- | ŋ- onset | 5.0 % vs 0–4 % (Tang 4.0, Cantonese 2.5, Mandarin 0: northern ŋ- → zero); y- + zero onset 11.0 % vs 10–20 % |  
   | 󿐗 | -y | ŋ (n/g uncertainty) or open ending | mostly open |  
   | 󿐀󿐀󿐁 󿐀󿐁 | -iin, -in | -n | fits (15.4 % vs 15.3–18.5 %) |  
   | 󿐄 | -m | -m | fits (2.6 % vs 3.2–3.7 %) |  
   | 󿐚 󿐃 | -l, -r | merged stop coda (-r < -t, Sino-Korean -l) + open | plausible |  
-  | 󿐝󿐔 󿐔 󿐗 󿐐 | qo-, o-, y-, a- | prefixes, not onsets | assumed |  
-  | — | — | m-, ng-, f-, h- onsets | no candidate yet |  
+  | 󿐝󿐔 󿐔 󿐐 | qo-, o-, a- | prefixes, not onsets | assumed |  
+  | — | — | m-, f- onsets | no candidate yet (f- perhaps in p, as b≈p) |  
 
 - (U) v101 9 (EVA y, 󿐗) = g; under the Chinese assumption the only fitting sound is ŋ (2026-12-21, on 9hcco89 = ZL ykeeody)  
 - (C) Agreed, with a qualification. y is 84 % word-final, 9 % word-initial (mostly before gallows: yk 585, yt 473), 5 % medial. A consonant that both opens and closes a Chinese syllable can only be a nasal: m, n or ŋ (Middle Chinese also -p -t -k). Of those, ŋ fits the g-like shape (the Latin 9 / con-us sign) and the user's earlier σ/ng/mᵍ reading. Two caveats: (1) one glyph ending 40 % of all words is too many for a single coda (Mandarin -ŋ ≈ ¼ of syllables), so y may cover ŋ plus another coda or an open vowel; (2) northern Yuan Mandarin had largely lost initial ŋ- (疑 → zero), while Wu, Min and Cantonese keep it, so initial y = ŋ- points south, or y- is a prefix (beliefs on o-/qo-/y-/a- prefixes)  
@@ -129,8 +130,8 @@ NOT FULL BELIEVS (yet?)
 - (U) ch marks aspiration (pʰ tʰ kʰ): it ligates with p, t, k, f and is mostly word-initial.  
 - (U) chedy and shedy (and similar pairs) are variants of one word.  
 - (U) Topic 2 (aiin ar al or okar …) and topics 3–5 (gok- prefix) are different dialects or keys from topics 0–1.  
-- (U) 󿐔 (EVA o) word-initially is an article or prefix, "a/ain" (󿐔󿐣 ≈ al-) or π≈β≈φ  
-- (U) The second Aries is a Capricorn drawn like a goat; the second Taurus stands for Aquarius (牛 niú mismatch); the Scorpio lizard may be the Azure Dragon 青龍.  
+- (U) 󿐔 (EVA o) word-initially could be article or prefix, "a/ain" (󿐔󿐣 ≈ al-) or π≈β≈φ  
+- (U) The second Aries is a Capricorn drawn like a goat; the second Taurus stands for Aquarius (牛 niú mismatch); the Scorpio lizard may be the Azure Dragon 青龍 (retracted: Scorpio as lizard common in Europe)  
 
 - (C) Best Chinese-world 17/18 candidate for the f57v alphabet: the Old Uyghur alphabet (18 letters, also counted 17), used by Yuan chancery clerks; the calendar 18s (hou, Earth days) give the count but not signs  
 - (C) The f57v alphabet may be written in the Greek/Semitic letter order by someone whose working script had the Sogdian–Old Uyghur inventory: the slots of daleth, he and teth (dropped in that script) hold the three ring signs almost never used in the text (v, x, @169), and the 17/18 count turns on one sign that is either a letter or a base + mark, as Uyghur shin is samekh + mark. Post hoc, for the user's visual check  
@@ -141,8 +142,8 @@ NOT FULL BELIEVS (yet?)
 - (C) Measured: toneless pinyin gives h1 3.87 / h2 2.25 against Voynich 3.88 / 2.21 (Latin 4.02 / 3.31); the low h2 comes from the rigid syllable, the tone loss only lowers h1. Other rigid-syllable languages still to be measured.  
 - (C) The ending families aiin/aiir/m (swapping freely, same onset profile) look like nasal codas (-n/-ng/-m) confused as in merging dialects; the gallows pair up {k t} {p f} like two places × two manners; am/dam close lines like final particles. Coarse, sound-free, consistent with a Chinese-type syllable.  
 - (C) Controls: Tibetan (2.93) and Mongolian (3.49) do not reach the Voynich h2 (2.21); Sinitic readings do (Mandarin 2.25, Cantonese 2.40, Sino-Vietnamese 2.50, Tang Middle Chinese 2.64). Among the Yuan court's languages, only a Chinese variety fits the entropy.  
-- (U) Look for idioms or formulas common at the time; the qo prefix could map to something like 一 yi / 也 ye / 去 qu.  
-- (C) No recipe formulas or fixed openings/closings found. By position qo- is a forward-binding first element (一, 以, 去 …), not 也; the line-final -y/-dy endings fit 也 better. Voynich words are one or two syllables, not one.  
+- (B) Voynich words are one or two syllables, not one.  
+- (B) By position qo- is a forward-binding first element (like 一 yi, 以 yi, 去 qu…), not 也  
 - (U) The Marco Polo route is more plausible than the Persian one: the Venice connection, and about 100 years of copying that corrupted the message.  
 - (C) Agreed, with a sharper version: Padua. Pietro d'Abano recorded Polo's star observations and drawings c. 1303 in a medical-astrological work, and Abano is a spa town, so astrology, medicine and baths had a Polo source in the Venice–Padua area. The routes are not exclusive: the Polos came home through Tabriz.  
 - (C) f57v centre: ☉ in a rosette, four figures on the cardinals (the 8 labels do not sit cleanly on 8 directions); the 4×17 ring starts on a diagonal and its slot 10 (󿑩) falls at the cardinals, at the figures. Read as Chinese seasons (start at 立, equinox/solstice opening hou 10 of 18), the unique sign marks 二分二至. The strongest structural anchor so far; cross-quarter seasons also exist in Varro, Pliny and Bede.  
