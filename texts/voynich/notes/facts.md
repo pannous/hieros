@@ -262,6 +262,19 @@ Labels repeat within one page: f70v2 has otar three times and oty twice.
   - ota- 12 %, which is the baseline. ota- includes otaiin and otal.  
 - The words read t·ian (taiin 󿐣󿐐󿐀󿐀󿐁, otaiin, qotaiin, otain, qotain) are rarer on the sky pages than expected: 26 of 436. They are common in the "stars" recipe pages f103–f116 (Currier B text).  
 
+## Prefixes in labels and in running text (2026-12-21)  
+The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two signs.  
+
+| where | o- | qo- | none |  
+|---|---|---|---|  
+| running text | 17.5 % | 15.7 % | 67 % |  
+| circle text on the sky pages | 30 % | 4.6 % | 65 % |  
+| labels on the sky pages | 50 % | 1.9 % | 48 % |  
+| labels on other pages | 42 % | 1.7 % | 56 % |  
+| first word of a paragraph | 4 % | 3.5 % | 92 % |  
+
+Labels take o- more than running text does, and almost never take qo-.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
