@@ -466,6 +466,21 @@ Candidate spellings under the current key; sky = zodiac, cosmological and astron
 - Placement in the Rosettes: the nine circles form a 3 × 3 grid, like the Chinese nine palaces (九宮: centre + eight directions). Direction words do not sit in the matching circles: the centre (5) has opy ×2 and opchees (北?), and okody (中?) is in circles 2 and 7. Only 6–29 labels per circle.  
 - f85r2 and f86v3 have four paragraphs marked N/E/S/W by page position. Their first words are paragraph-initial gallows forms (f86v3: tchedy, tshedal, toeeedchy, tchol), so they cannot be read as direction names.  
 
+## ar and or as "and" (2026-12-21)  
+Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
+
+| word | tokens | neighbours alike | line-final |  
+|---|---|---|---|  
+| ar 󿐐󿐃 | 299 | 5.0 % | 7 % |  
+| or 󿐔󿐃 | 305 | 8.2 % | 5 % |  
+| al 󿐐󿐚 | 183 | 10.4 % | 13 % |  
+| ol 󿐔󿐚 | 449 | 12.7 % | 8 % |  
+| dar | 185 | 7.6 % | 16 % |  
+| daiin | 482 | 13.1 % | 16 % |  
+| baseline | | 10.0 % | |  
+
+ar and or seldom end a line, as a connective would. They do not join look-alike words.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  

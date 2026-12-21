@@ -212,3 +212,4 @@ Hui Muslims even wrote Chinese in Arabic script (Xiao'erjing)
   - Sagittarius: okeos ≈ qaws "bow".  
 
   Nine of the twelve signs rank their own page in the top three. Most rows rest on one or two words, and the patterns were chosen after looking.  
+- (U) Standalone ar 󿐐󿐃 (aʳ) and or 󿐔󿐃 (󿐔ᶥʳ) ≈ "and", like 而 ér (2026-12-21). Measured: rarely line-final (ar 7 %, or 5 %; daiin and dar 16 %), so they stand before something, as a connective does. The words on either side are not more alike than usual (ar 5.0 %, or 8.2 %, baseline 10.0 %). See facts.md → ar and or as "and"  
