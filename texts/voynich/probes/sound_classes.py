@@ -21,6 +21,10 @@ MERGED_CLASSES = {"H": "K"}  # k ≈ h: Mandarin h is velar [x]
 ONSET_CLASSES = [c for c in ["P", "T", "K", "F", "M", "N", "NG", "L", "R", "TS", "S", "H", "0"] if c not in MERGED_CLASSES]
 CODA_CLASSES = ["open", "N", "NG", "M", "P", "T/L/R", "K"]
 SEARCH_ROUNDS = 50
+EVA_VOWELS = "oaei"
+APICAL_ONSETS = {"TS", "S", "R"}  # Mandarin zi ci si zhi chi shi ri: syllabic consonant, no vowel
+NUCLEUS_CODAS = ["NG", "N", "M", "T/L/R", "y", "open"]
+NUCLEI_SHOWN = 7
 TONE_MARKS = {"\u0300", "\u0301", "\u0303", "\u0309", "\u0323", "\u0304", "\u030c"}
 
 # candidate EVA mapping: onset = first sign after the prefix, coda = word ending
@@ -58,10 +62,17 @@ def strip_tones(text):
     return unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", text) if c not in TONE_MARKS))
 
 
-def split_by(reading, scheme):
+def parts(reading, scheme):
+    """(onset class, nucleus spelling, coda class) of one romanized syllable"""
     onsets, codas = scheme
-    onset = next((c for spelling, c in onsets if reading.startswith(spelling)), "0")
-    coda = next((c for spelling, c in codas if reading.endswith(spelling)), "open")
+    onset, cut = next(((c, len(sp)) for sp, c in onsets if reading.startswith(sp)), ("0", 0))
+    coda, end = next(((c, len(sp)) for sp, c in codas if reading.endswith(sp) and len(reading) - len(sp) >= cut),
+                     ("open", 0))
+    return onset, reading[cut:len(reading) - end], coda
+
+
+def split_by(reading, scheme):
+    onset, _, coda = parts(reading, scheme)
     return onset, coda
 
 
@@ -144,6 +155,42 @@ def best_onset_map(target, rounds=SEARCH_ROUNDS):
         print(f"  {n:5} {100 * signs[n] / total:5.1f} %  → {mapping[n]}{change}")
 
 
+def eva_parts(word):
+    """(nucleus, coda) of a one-syllable EVA word, else None. Final y is kept apart as coda 'y' (ŋ or open)."""
+    rest = EVA_PREFIX.sub("", word)
+    onset = next(re.match(sp, rest) for sp, _ in EVA_ONSETS if re.match(sp, rest))
+    rest = rest[onset.end():]
+    coda, spelling = next((c, sp) for sp, c in EVA_CODAS if rest.endswith(sp))
+    nucleus = rest[:len(rest) - len(spelling)]
+    if coda == "open" and nucleus.endswith("y"):
+        coda, nucleus = "y", nucleus[:-1]
+    if coda == "N":
+        nucleus = nucleus.rstrip("i")
+    return (nucleus or "∅", coda) if set(nucleus) <= set(EVA_VOWELS) else None
+
+
+def nuclei(text):
+    """which vowel stands before which coda: EVA against Mandarin and Cantonese (shares within each coda)"""
+    by_source = {"EVA": Counter(p for t in tokens() if (p := eva_parts(t.word)))}
+    for name, field, scheme, clean in [("Mandarin", "kMandarin", MANDARIN, strip_tones),
+                                       ("Cantonese", "kCantonese", CANTONESE, lambda r: re.sub(r"\d", "", r))]:
+        readings, counts = unihan(field), Counter()
+        for character in text:
+            if character in readings:
+                onset, nucleus, coda = parts(clean(readings[character]), scheme)
+                if name == "Mandarin" and nucleus == "i" and onset in APICAL_ONSETS:
+                    nucleus = "ɿ"
+                counts[(nucleus or "∅", coda)] += 1
+        by_source[name] = counts
+    for coda in NUCLEUS_CODAS:
+        print(f"\n## vowel before coda {coda} (% of syllables with that coda, top {NUCLEI_SHOWN})")
+        for name, counts in by_source.items():
+            total = sum(n for (_, c), n in counts.items() if c == coda) or 1
+            top = sorted(((n, v) for (v, c), n in counts.items() if c == coda), reverse=True)[:NUCLEI_SHOWN]
+            share = 100 * total / sum(counts.values())
+            print(f"  {name:10} ({share:4.1f} % of syllables) " + "  ".join(f"{v} {100 * n / total:.0f}" for n, v in top))
+
+
 def main():
     text = "".join(han(CHINESE["西遊記"]) for _ in [0])[:SAMPLE_CHARACTERS]
     varieties = [
@@ -167,6 +214,7 @@ def main():
     table("onsets", ONSET_CLASSES, onset_rows)
     table("codas", CODA_CLASSES, coda_rows)
     best_onset_map(onset_rows[-1][1])
+    nuclei(text)
 
 
 if __name__ == "__main__":

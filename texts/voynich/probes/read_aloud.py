@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Read Voynich lines aloud with the current sound mapping (notes/beliefs.md → Current sound mapping).
-Prints per line: Voynich Unicode glyphs, EVA, reading. Vowel signs stay as their EVA letters (unmapped).
+Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = o, e = ə, ee = i (by the vowel before each coda).
 Usage: read_aloud.py FOLIO [FOLIO ...] [--lines N]"""
 import argparse
 import ast
@@ -11,12 +11,13 @@ from pathlib import Path
 from voynich_corpus import tokens
 
 UNICODE_TABLE = Path(__file__).resolve().parent.parent / "voynich_to_unicode.py"
-UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|.")
+UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|.")
 PREFIXES = {"qo", "q", "o", "a"}  # stripped only before an onset consonant
 ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ", "ch": "tɕ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "r", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
+VOWELS = {"a": "a", "o": "o", "e": "ə", "ee": "i", "eee": "iː"}  # sound_classes.py nuclei()
 SYLLABLE_BREAK = "·"
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
 
@@ -41,7 +42,7 @@ def read(word):
         elif unit in ONSETS and unit not in WORD_INITIAL_ONLY:  # a new syllable inside the word (Chinese has no clusters)
             sounds.append(SYLLABLE_BREAK + ONSETS[unit])
         else:
-            sounds.append(MEDIAL.get(unit, unit))
+            sounds.append(MEDIAL.get(unit, VOWELS.get(unit, unit)))
     return "".join(sounds)
 
 

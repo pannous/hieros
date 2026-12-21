@@ -84,6 +84,11 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐀󿐀󿐁 󿐀󿐁 | -iin, -in | -n | fits (15.4 % vs 15.3–18.5 %) |  
   | 󿐄 | -m | -m | fits (2.6 % vs 3.2–3.7 %) |  
   | 󿐚 󿐃 | -l, -r | merged stop coda (-r < -t, Sino-Korean -l) + open | plausible |  
+  | 󿐐 | a | a | before -m 󿐄 55 % (Cantonese -am/-aam 75 %), before -iin 78 % (Mandarin -an/-ian/-uan 57 %) |  
+  | 󿐔 | o | o | before -dy 8 % + eo 9 % (Mandarin -ong 20 %); before -l/-r 34 % |  
+  | 󿐆 | e | ə | before -dy 47 % (Mandarin -eng [əŋ] 19 %) |  
+  | 󿐆󿐆 | ee | i | before -dy 24 % (-ing 10–27 %); before -y 31 % |  
+  | — | no vowel sign | syllabic consonant (apical ɿ ʅ of zi si shi ri) or ə (-en) | before -iin 17 %, before -y 37 % |  
   | 󿐝󿐔 󿐔 󿐐 | qo-, o-, a- | prefixes, not onsets | assumed |  
   | — | — | m- onset | no candidate yet |  
 
@@ -148,3 +153,6 @@ NOT FULL BELIEVS (yet?)
 - (U) The Marco Polo route is more plausible than the Persian one: the Venice connection, and about 100 years of copying that corrupted the message.  
 - (C) Agreed, with a sharper version: Padua. Pietro d'Abano recorded Polo's star observations and drawings c. 1303 in a medical-astrological work, and Abano is a spa town, so astrology, medicine and baths had a Polo source in the Venice–Padua area. The routes are not exclusive: the Polos came home through Tabriz.  
 - (C) f57v centre: ☉ in a rosette, four figures on the cardinals (the 8 labels do not sit cleanly on 8 directions); the 4×17 ring starts on a diagonal and its slot 10 (󿑩) falls at the cardinals, at the figures. Read as Chinese seasons (start at 立, equinox/solstice opening hou 10 of 18), the unique sign marks 二分二至. The strongest structural anchor so far; cross-quarter seasons also exist in Varro, Pliny and Bede.  
+
+- (U) Syllables without a vowel sign are no problem: Chinese has syllabic sounds (zi, si, shi, ri) and final -r (2026-12-21)  
+- (C) Agreed, and EVA shows it where Chinese does: the vowel-less EVA syllables cluster before -y 󿐗 (37 %: chy 󿐌󿐏󿐗, shy 󿐊󿐏󿐗) and -iin 󿐀󿐀󿐁 (17 %), and Mandarin has the apical vowel in 10–15 % of syllables after exactly the sibilants and affricates (EVA ch 󿐌󿐏, sh 󿐊󿐏). Vowels by the sound before each coda (sound_classes.py nuclei): a 󿐐 = a, o 󿐔 = o, e 󿐆 = ə, ee 󿐆󿐆 = i. Gap: EVA has almost no a 󿐐 before -dy 󿐉󿐗, while -ang/-iang/-uang are about a third of Mandarin -ng; -ang is not hiding in -aiin either, since EVA -n (18.8 %) already equals Mandarin -n (18.5 %)  
