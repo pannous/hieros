@@ -297,6 +297,18 @@ For each word below, the table looks at the unprefixed word that follows it on t
 
 A detached o behaves like the prefix written apart: its stems are o-stems and the next word almost never repeats o-. Some cases may be spacing in the transcription (o l 25×). al leans the same way, but more weakly.  
 
+## First sign after each prefix (2026-12-21)  
+Share of each row:  
+
+| prefix | k | t | ch | sh | l | d | words |  
+|---|---|---|---|---|---|---|---|  
+| o- 󿐔 | 33 % | 32 % | 1 % | 0 % | 14 % | 3 % | 7496 |  
+| y- 󿐗 | 37 % | 30 % | 13 % | 5 % | 0 % | 4 % | 1564 |  
+| qo- 󿐝󿐔 | 62 % | 22 % | 0 % | 0 % | 2 % | 2 % | 4991 |  
+| none | 5 % | 4 % | 25 % | 13 % | 6 % | 15 % | 24204 |  
+
+o- and y- split the stems: y- goes before ch/sh, o- before l. Both go before k/t. qo- prefers k.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
