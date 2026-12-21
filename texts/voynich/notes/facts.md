@@ -148,6 +148,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - star labels: f68r1 29 (all stars labelled), f68r2 24, f68r3 12 label lines  
 - label words recur as labels in other sections at ~3× frequency-matched chance, whatever the source diagram (f67r1 ×3.5, f68r stars ×2.8, zodiac ×3.3, bio ×2.8, into pharma labels; probes/label_reuse.py, ZL 3b); herbal pages have almost no labels (37 tokens, 26 of them the f49v column)  
 - otoky: f67r1 sector label, f88r label, f99v label (ZL 3b)  
+- ykeeody (v101 9hcco89; ZL f102v1 reads yk[ee:ch]ody) 12×: f67r1 sector label 9, f73v zodiac label, f68v2 circle, f102v1 paragraph start, herbal f41v f48r, f58v ×2, f66r ×2, f69v, f86v3  
 
 ## Languages and hands  
 - Currier: two statistical "languages" A and B, correlated with hand and section  

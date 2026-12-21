@@ -66,6 +66,9 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) The ring starts with a zero 󿐔 followed by a b c …, as 15th-century primers start with ✝ then A B C.  
 - (C) Among the first ring signs, 󿐃 behaves like a word-final R/A, 󿐉 like θ (never final), 󿐛 and 󿐜 like rare letters (K, G): a futhark-like order fits the first five better than a b c d e, with 󿐔 = a (vowel), not F.  
 
+- (U) v101 9 (EVA y, 󿐗) = g; under the Chinese assumption the only fitting sound is ŋ (2026-12-21, on 9hcco89 = ZL ykeeody)  
+- (C) Agreed, with a qualification. y is 84 % word-final, 9 % word-initial (mostly before gallows: yk 585, yt 473), 5 % medial. A consonant that both opens and closes a Chinese syllable can only be a nasal: m, n or ŋ (Middle Chinese also -p -t -k). Of those, ŋ fits the g-like shape (the Latin 9 / con-us sign) and the user's earlier σ/ng/mᵍ reading. Two caveats: (1) one glyph ending 40 % of all words is too many for a single coda (Mandarin -ŋ ≈ ¼ of syllables), so y may cover ŋ plus another coda or an open vowel; (2) northern Yuan Mandarin had largely lost initial ŋ- (疑 → zero), while Wu, Min and Cantonese keep it, so initial y = ŋ- points south, or y- is a prefix (beliefs on o-/qo-/y-/a- prefixes)  
+
 ## Calendar and astronomy  
 - (B) The zodiac year started in March (computus, Paschal tables): "mars" sits on Pisces regardless of binding, and the lost f74 right after Sagittarius is where Capricorn and Aquarius (Jan, Feb) would close a March-to-February cycle. Not certain: the start position depends on the f70–f73 bifolia not having moved, and the month names may postdate the rebinding.  
 - (U) 󿐉 and 󿐔 mark odd and even months (first letters of month labels).  <<  
