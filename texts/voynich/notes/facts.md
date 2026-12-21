@@ -325,6 +325,23 @@ o- and y- split the stems: y- goes before ch/sh, o- before l. Both go before k/t
   Chinese figures: Mandarin, Cantonese, Late Middle Chinese.  
 - d's endings look like a mixture of n- and m-; l looks like plain l-. daiin alone (798 tokens) carries much of d's -n.  
 
+## Rare signs as variants (2026-12-21)  
+Test: put a common sign in place of the rare one and count how many of the resulting words exist (at least 2 tokens); then compare where in the word the two signs stand (word start, middle, end).  
+
+| rare sign | n | start/mid/end | best common sign | words exist | position match | examples |  
+|---|---|---|---|---|---|---|  
+| b 󿐈 | 15 | 0/13/87 % | y 󿐗 | 73 % | 90 % | oleeeb → oleeey, oteeeb → oteeey |  
+| u | 9 | 11/0/89 % | y 󿐗 | 50 % | 95 % | du → dy, teedu → teedy |  
+| g 󿐋 | 154 | 10/8/81 % | y 󿐗 (r 󿐃 next) | 34 % | 97 % | dairg → dairy, chag → char |  
+| j 󿐂 | 14 | 14/57/29 % | d 󿐉 (also l, r) | 21 % | 76 % | chetejy → chetedy, cheojam → cheodam |  
+| x 󿐜 | 41 | 51/29/20 % | s 󿐊 (also l, d) | 27 % | 91 % | xor → sor, xol → sol, xar → sar |  
+| v 󿐛 | 15 | 73/0/27 % | s 󿐊 | 29 % | 75 % | vor → sor; 8 of the 15 stand alone |  
+| z | 9 | 22/67/11 % | o or d | ≤ 33 % | | undecided |  
+
+- m 󿐄 (94 % at the end) swaps with r and l in existing words (am/ar/al 70 % and 68 %). n 󿐁 swaps with r (daiin/daiir 59 %). Both are endings.  
+- i 󿐀 is never at the start or end: it is a stroke inside in/iin/ir.  
+- The user's radical table had already paired b with y, put g and j in the d row (γ), and put x in the ζ slot (σ ≈ ζ).  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  

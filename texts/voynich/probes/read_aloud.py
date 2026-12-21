@@ -30,6 +30,8 @@ BARE_NG = "iaŋ"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
 FOREIGN_MIN_SYLLABLES = 3  # user 2026-12-21: such words are foreign to Chinese (names, loanwords)
 FOREIGN_MARKS = "‹›"
+# rare signs read as variants of common ones (substitution + position test, 2026-12-21; facts.md → Rare signs as variants)
+VARIANT_SIGNS = str.maketrans({"b": "y", "u": "y", "j": "d", "x": "s"})
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
 
 
@@ -50,7 +52,7 @@ def with_rhyme(units):
 
 
 def read(word):
-    units = with_rhyme(UNITS.findall(word))
+    units = with_rhyme(UNITS.findall(word.translate(VARIANT_SIGNS)))
     sounds, start = [], 0
     if len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS:  # o + final r is a vowel and coda
         sounds, start = [PREFIX_SOUNDS.get(units[0], f"({units[0]})")], 1
