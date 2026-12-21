@@ -10,11 +10,11 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - ~240 pages survive of ≥272; 18 of 20 quires; ≥14 folios (28 pages) missing; several foldouts (Rosettes = 6 panels)  
 - quire numbers 1–20 in 15th-c. hand; folio numbers 1–116 in a later hand; binding not original (Collegio Romano period)  
 - later retouching of faded text (Stolfi): f1r f3v f26v f57v f67r2 f71r f72v1 f72v3 f73r  
-- Davis & Layfield 2026 (Digital Medievalist): bifolia were probably independent units (singulions) before binding; LSA finds the inner faces of a bifolio semantically closest to each other  
+- Davis & Layfield 2026 (Digital Medievalist): bifolia were probably independent units (singulions) before binding; LSA finds the inner faces of a bifolio semantically closest to each other (not reproduced by our tf-idf probe); conservator: one sewing only → theories/original_order.md  
 
 ## Binding order: physical traces  
 - drawings break off at the current binding: waterspouts on f78v continue across the gutter into pools on its conjoint f81r (Pelling); pictures on f84v and f78r join across a fold → these were facing pages at a former Q13 centrefold  
-- paint offsets: red and blue paint transferred onto pages that do not face them now (f78v↔f81r; blue on f84v↔f78r with an unusual drying pattern); Q13 was painted blue first, green added much later on top  
+- paint offsets fit the CURRENT binding (33v|40r blue, 58v|65r green, 76v|83r arm; Davis & Layfield 2026, Zandbergen) → painting after the disorder; f78v→f81r is a drawing across the gutter, not an offset; Pelling's blue f84v↔f78r offset unconfirmed; Q13 was painted blue first, green added much later on top  
 - the f84v quire mark sits on a bifolio now flipped and misplaced → quire numbers were written after the scramble  
 - the upper-margin spill stain over quires 1–7 does not follow the current leaf order (f32v stain narrower than f33r) → spill came before the reorder; stain offsets show rebinding while still wet  
 - Quire 9 (f67/f68 foldout): sewn through the wrong fold, quire mark on f67r1 instead of the last verso, unused sewing holes between 67v2 and 67v1  
@@ -85,7 +85,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 
 ## Languages and hands  
 - Currier: two statistical "languages" A and B, correlated with hand and section  
-- Davis 2020 (shape of k, DigiPal/Archetype): 5 scribes; hand 1 = language A (herbal A, pharmaceutical); hands 2, 3 = language B; hands alternate by page/bifolio  
+- Davis 2020 (shape of k, DigiPal/Archetype): 5 scribes; hand 1 = language A (herbal A, pharmaceutical); hands 2, 3 = language B; hands alternate by bifolio; only 57|66 (hands 1+5) and 85|86 (2+4) are mixed  
 - topic models (Sterneck, Polish, Bowern 2021): topics cluster with hands; astrological section clusters with hand 4  
 - all colour annotations are on language A / hand 1 pages; strict "titles" only on A / hand 1 pages (f1r f8r f25r f42r f68r2)  
 
