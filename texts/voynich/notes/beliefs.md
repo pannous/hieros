@@ -77,7 +77,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐡 | p | p/b | 2.9 % vs 5–9 % |  
   | 󿐠 | f | f- (user: b≈p frees the second plumed gallows for f) or a p variant (f57v slot 9 f ↔ p) | f/(p+f) 19 % vs F/(P+F) 26 % cluster (Mandarin 28, Cantonese 36); both plumed gallows too rare in absolute terms |  
   | 󿐢 | k | k/g/h (h = velar [x]) | fits K + H exactly (18.0 % vs 17.6 %) |  
-  | 󿐌󿐏 | ch | affricates ts tʂ tɕ | fits |  
+  | 󿐌󿐏 | ch | aspiration (user 2026-12-21): after a consonant it aspirates it (pch pʰ, kch kʰ, tch tʰ; p is followed by ch in 52 %, f 45 %); alone the aspirated affricate tsʰ/tɕʰ (earlier tɕ) | a bare ʰ at the word start would leave the affricates without a sign (onset fit 0.208 → 0.30–0.34); facts.md → ch as aspiration |  
   | 󿐌󿐢󿐏 󿐌󿐣󿐏 󿐌󿐡󿐏 󿐌󿐠󿐏 | ckh cth cph cfh (benched gallows) | kʰ tʰ pʰ pʰ: aspirates (user 2026-12-21; earlier tsʰ) | not palatalized (they avoid ee: 2–3 % against 14–22 %); benched share t 15 > p 14 > k 9 % follows the Cantonese aspirate order t 34 > p 24 > k 14 % at half the rate; facts.md → Benched gallows |  
   | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
   | 󿐚 | l (onset) | l, perhaps merged n/l | twice L alone |  
