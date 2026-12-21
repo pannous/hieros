@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Read Voynich lines aloud with the current sound mapping (notes/beliefs.md → Current sound mapping).
-Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = ɔ (a/o), e = ə, ee = i (by the vowel before each coda).
+Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = ai/au, e = ə/u, ee = e/i, eo = o (systematic match, beliefs.md).
 Usage: read_aloud.py FOLIO [FOLIO ...] [--lines N]"""
 import argparse
 import ast
@@ -11,15 +11,14 @@ from pathlib import Path
 from voynich_corpus import tokens
 
 UNICODE_TABLE = Path(__file__).resolve().parent.parent / "voynich_to_unicode.py"
-UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|.")
+UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|eo|.")
 PREFIXES = {"qo", "q", "o", "a"}  # stripped only before an onset consonant
 ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ", "ch": "tɕ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "r", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
 INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
-VOWELS = {"a": "a", "o": "ɔ",  # user: o = a/o
-           "e": "ə", "ee": "i", "eee": "iː"}  # sound_classes.py nuclei()
+VOWELS = {"a": "a", "o": "ai", "e": "ə", "ee": "e", "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
 SYLLABLE_BREAK = "·"
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
 
