@@ -404,6 +404,8 @@ Syllable onsets (every syllable, not only word starts) against 西遊記 initial
 - The gallows have no spare form for 10–15 %: t, p and f are at or below their Chinese share; the rare forms (cph, cfh, f) add up to 1.3 %.  
 - k has a surplus of 2–9 points over the velars, about the size of Mandarin tɕ (6.9 %). That fits a reading where ji/qi were still gi/ki (as in Cantonese gei), but not a sign for ts/tʂ.  
 - k is followed by ee 󿐇󿐇 (i) in 14 % of cases, t in 8 %: too little for a palatal series of its own.  
+- ch alone as h, by variety (initials of the same 西遊記 sample): h alone never reaches 12 % (Mandarin 4.5, Cantonese 6.6, Sino-Korean 6.8, Sino-Vietnamese 7.5, Japanese on 6.4, Tang 7.9 %). h + the aspirated affricates does: Mandarin h + ch + q + c 12.4 %, Sino-Korean h + ch 12.5 %, Sino-Vietnamese h + kh 11.5 %. So ch = "the breathy onsets" (h, tsʰ, tʂʰ, tɕʰ) fits the 12 % in three varieties.  
+- In that reading the plain affricates must sit in k: Mandarin g + k + j + zh + z = 20.6 % against k + ckh 20.7 %. In Sino-Korean, plain c (ㅈ) alone is 13.8 %.  
 
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
