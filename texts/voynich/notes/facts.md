@@ -160,6 +160,10 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - v101 does not split EVA k: 96.6 % is v101 h (k 1.8 %, W 1.0 %); EVA t is 98.2 % v101 k. Nobody has transcribed a k shape distinction; finding one needs measurements on the scans  
 - v101 splits the plumed gallows: EVA p = g 57 % / j 41 %, EVA f = f 51 % / u 36 % / w 10 %. The split is positional, not by hand (all hands use both): g is in a line-first word 43 % of the time (j 9 %), f 22 % (u 6 %). An initial/ornamental form against a running form, not evidence of two sounds  
 
+## Word length in syllables (read_aloud.py reading, 2026-12-21)  
+- Average 1.54 syllables per word: 60 % one, 30 % two, 8 % three, 2 % four or more. Longer on paragraph-first lines (1.74, 24 % hapax), first words of a line (1.78) and labels (1.93, 37 % hapax)  
+- 73 % of words with p 󿐡 stand on paragraph-first lines. Of the p-words that open a paragraph, 56 % are p 󿐡 + a common word (pchor 󿐡󿐌󿐏󿐔󿐃 = p + chor 198×, pshol 󿐡󿐊󿐏󿐔󿐚 = p + shol 175×, paiin 󿐡󿐐󿐀󿐀󿐁 = p + aiin 496×); elsewhere 79 %  
+
 ## Non-Voynich writing  
 - f1r right margin: Latin letters a–r (key-like column, added later)  
 - f17r top: one line of Latin-script text  
