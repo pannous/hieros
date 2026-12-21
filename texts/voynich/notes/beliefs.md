@@ -85,7 +85,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐄 | -m | -m | fits (2.6 % vs 3.2–3.7 %) |  
   | 󿐚 󿐃 | -l, -r | merged stop coda (-r < -t, Sino-Korean -l) + open | plausible |  
   | 󿐐 | a | a (58 %) | systematic + before -m 󿐄 55 % (Cantonese -am/-aam 75 %), before -iin 78 % (Mandarin -an/-ian/-uan 57 %) |  
-  | 󿐔 | o | diphthong ai/au (52 %; user's o ~ ai/yi) | systematic match, sound_classes.py vowel_maps: consensus of Mandarin, Cantonese, Sino-Vietnamese, Tang; consolidated with the user 2026-12-21) |  
+  | 󿐔 | o | oi (user, 2026-12-21; systematic match: diphthong ai/au 52 %, o 17 %) | systematic match, sound_classes.py vowel_maps: consensus of Mandarin, Cantonese, Sino-Vietnamese, Tang; consolidated with the user 2026-12-21) |  
   | 󿐆 | e | ə/u, rounded mid (u 31, o 22, ə 20 %; 'as in feng') | before -dy 47 % (systematic match, sound_classes.py vowel_maps: consensus of Mandarin, Cantonese, Sino-Vietnamese, Tang; consolidated with the user 2026-12-21) |  
   | 󿐆󿐆 | ee | e/i (56 %) | before -dy 24 %, before -y 31 % (systematic match, sound_classes.py vowel_maps: consensus of Mandarin, Cantonese, Sino-Vietnamese, Tang; consolidated with the user 2026-12-21) |  
   | 󿐆󿐔 | eo | o (53 %) |(systematic match, sound_classes.py vowel_maps: consensus of Mandarin, Cantonese, Sino-Vietnamese, Tang; consolidated with the user 2026-12-21) |  
