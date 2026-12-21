@@ -181,3 +181,10 @@ NOT FULL BELIEVS (yet?)
 - (C) Working assumption; read_aloud.py marks such words ‹…› (10 % of words; labels 23 %, paragraph-first lines 18 %). Leaving them out of the onset/coda comparison does not bring EVA closer to Chinese (onset 0.171 → 0.176, coda 0.259 → 0.275), so the statistics give no support either way  
 - (B) oteey 󿐔󿐣󿐆󿐆󿐗 (yi-teᵑ / yi-tiᵑ) = 天 "sky, heaven"; no dialect claim (2026-12-21). It is 2.6× more frequent on the sky pages than on average: 43 of its 141 tokens are on the zodiac, cosmological and astronomical pages, which hold 11.6 % of all words. Most stand in the circle text of the zodiac rings. The whole ote-/otee-/oteo- family leans to the sky pages, while ota- does not. The literal t·ian spellings (taiin 󿐣󿐐󿐀󿐀󿐁, otaiin) are rarer there than average (facts.md → Words that gather on the sky pages)  
 - (B) o- 󿐔 behaves like an article "the" and qo- 󿐝󿐔 like "and + the" (2026-12-21); which language it comes from is left open, and the sound reading o- = yi- stands. Labels take o- (42–50 %) but almost never qo- (under 2 %), while running text has qo- at 15.7 %. o- and qo- share 86 % of their stems. Parallels and tests: theories/prefix_article.md  
+ Fused loans: algodón, alcohol and almanac, and the star names Aldebaran odairan 󿐔󿐉󿐐󿐀󿐃󿐐󿐁 (f72v3, Leo) and Altair otair 󿐔󿐣󿐐󿐀󿐃 (f72r2, Gemini) reads as al-Ṭā'ir  
+- (B) Functional article, either:  
+Labels: o- = al-, Arabic star and plant names borrowed with the article.  
+Running text: o- = 一 yi or a classifier, which is Chinese grammar.  
+Islamic astronomy came to Yuan and Ming China with Arabic star names @ 回回司天監  
+Huihui lifa (Islamic astronomical tables) was translated in 1383.  
+Hui Muslims even wrote Chinese in Arabic script (Xiao'erjing)  

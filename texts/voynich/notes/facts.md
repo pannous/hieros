@@ -275,6 +275,12 @@ The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two sign
 
 Labels take o- more than running text does, and almost never take qo-.  
 
+## alef and shar/char on the Taurus pages (2026-12-21)  
+- f72r1 is the second Taurus page. Its ring labels at 03:00 and 07:00 read char.alif 󿐌󿐏󿐐󿐃 󿐐󿐚󿐀󿐠 and otalef,ys.ainam 󿐔󿐣󿐐󿐚󿐆󿐠 …  
+- v101 has 1Ay.aecu and okaecf there, in which c = EVA e. So v101 reads alef both times; ZL gives alif once and alef once.  
+- l+e/i+f occurs nowhere else in the manuscript. A sign after i other than i, n, r, m, l is rare in general (f only 9 times).  
+- Zodiac labels that start with (o)char/chor/shar/shor: 4 of the 5 are on the two Taurus pages (f71v char, shar; f72r1 char, sharam). Those pages hold 45 of the 350 zodiac labels (12.9 %), so the binomial gives p 0.0012. The pattern was chosen after seeing the words.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  

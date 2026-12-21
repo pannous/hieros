@@ -14,6 +14,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [weakened ideas](theories/weakened_ideas.md): prefixes as tone or grammar marks, e/ee as homophone markers, line-end m/g as particles; lost support in one test each, kept open  
 
 - [Prefixes o-/qo- in the world's languages](theories/prefix_article.md): article + "and the" (Arabic/Hebrew), Japanese o-/go-, Tibeto-Burman a-, 阿 a-  
+- [Taurus pages: shor 'bull' and alef 'ox'](theories/taurus_shor_alef.md): char/shar labels and the only alef words sit on the Taurus pages  
 
 ## f57v ring  
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
