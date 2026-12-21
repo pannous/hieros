@@ -1,0 +1,11 @@
+# Weakened, not rejected (syllable_ideas.py, 2026-12-21)  
+There is no hard criterion: the dialect is unknown and may be unknowable, and each test rests on one scale choice. These ideas lost support in one test; they stay open, with what would revive them.  
+
+- Prefixes none / o- 󿐔 / qo- 󿐝󿐔 as tone marks (2026-12-21, probes/syllable_ideas.py A): the prefix barely depends on the coda (Cramér's V 0.07), while Cantonese tone class depends strongly on it (0.61: entering tone = stop coda; level tone ≈ 65 % before nasals, 31 % on open syllables). Words ending in -l 󿐚 / -r 󿐃, the candidate stop coda, carry all three prefixes (none 71 %)  
+  Revives if: tone is carried by another feature (a dialect whose tone does not follow the coda), or -l/-r is not the stop coda.  
+- e 󿐆 / ee 󿐆󿐆 keep homophones apart (2026-12-21, syllable_ideas.py D): e/ee minimal pairs share contexts almost like one word (median 0.83 on a per-pair scale; qokeedy/qokedy 0.97, chedy/cheedy 0.80), so they are variants of one word or one word class, not distinct words  
+  Revives if: shared contexts mean one word class rather than one word (two numerals, two related verbs); a semantic test (labels, illustrations) could separate them.  
+- Prefixes none / o- 󿐔 / qo- 󿐝󿐔 as grammar markers chosen by context (syllable_ideas.py E): the stem predicts the prefix with 0.40 of 1.24 bits, the previous word 0.10, the next word 0.01, line position 0.02 (all beyond a shuffled condition). The prefix belongs to the word; context adds a little  
+  Revives if: the prefix marks a lexical class (like a classifier or a word-family element) rather than syntax; the 0.10 bits from the previous word are real.  
+- Line-final m 󿐄 / g 󿐋 as sentence particles (syllable_ideas.py F): line-final -m words come in 273 types (top 5 only 28 %: am, dam, otam, qokam, okam), -g in 78 types; a particle would be a few types. Their rate varies by section from 8 % (biological) to 25 % (stars)  
+  Revives if: the particle sits at the sentence end but the line end is not the sentence end, or the -m words are a particle fused with different words.  

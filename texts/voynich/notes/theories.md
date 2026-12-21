@@ -11,6 +11,8 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Romance dialect of the month names](theories/romance_dialect.md): later annotator, northern French vs Occitan vs Catalan  
 - [Marco Polo circle](theories/marco_polo.md): East Asian calendar/language via the Polos or a Mongol embassy; Voynich MS a later partial copy  
 
+- [weakened ideas](theories/weakened_ideas.md): prefixes as tone or grammar marks, e/ee as homophone markers, line-end m/g as particles; lost support in one test each, kept open  
+
 ## f57v ring  
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  
