@@ -50,7 +50,7 @@ TONE_MARKS = {"\u0300", "\u0301", "\u0303", "\u0309", "\u0323", "\u0304", "\u030
 # candidate EVA mapping: onset = first sign after the prefix, coda = word ending
 EVA_PREFIX = re.compile(r"^(qo|q|o)")
 EVA_ONSETS = [("y", "NG"), ("ckh|cth|cph|cfh", "TS"), ("ch", "TS"), ("sh", "S"), ("s", "S"), ("k", "K"), ("t", "T"), ("p", "P"),
-              ("f", "P"), ("d", "N"), ("l", "L"), ("r", "R"), ("", "0")]
+              ("f", "F"), ("d", "N"), ("l", "L"), ("r", "R"), ("", "0")]
 EVA_CODAS = [("dy", "NG"), ("g", "NG"), ("in", "N"), ("m", "M"), ("l", "T/L/R"), ("r", "T/L/R"), ("", "open")]
 
 # per variety: (onset spellings longest first, class), (coda spellings, class)
