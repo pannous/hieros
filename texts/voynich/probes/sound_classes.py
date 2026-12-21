@@ -36,6 +36,13 @@ PINYIN_ZERO_ONSET = [("yu", "ü"), ("yi", "i"), ("y", "i"), ("wu", "u"), ("w", "
 VOWEL_CLASS_RULES = [(r"^∅$", "∅"), (r"ɿ", "apical"), (r"[aɑæâăɐ].*[iy]$", "ai"), (r"[aɑæâăɐ].*[uo]$", "au"),
                      (r"[aɑæâăɐ]", "a"), (r"(eo|ə|ơ|ʌ|eu)", "ə"), (r"[eɛê]", "e"), (r"[oôɔœ]", "o"),
                      (r"[uưüʉ]", "u"), (r"[iy]", "i")]
+RHYME_CODAS = ["NG", "N"]
+CODA_SPELLING = {"NG": "ng", "N": "n"}
+RHYME_VOWELS = {"a": "a", "ai": "a", "au": "a", "ə": "e", "e": "e", "o": "o", "u": "o", "i": "i"}
+GLIDE_RHYMES = [(r"^[uwo].*[aɑâăæ]", "ua"), (r"^[iyj].*[aɑâăæɛê]", "ia")]  # glide + a (Vietnamese iê = ia)
+RHYME_ORDER = ["ua", "ia", "a", "e", "o", "i"]
+RHYME_VARIETIES = ["Mandarin", "Cantonese", "Sino-Vietnamese", "Tang (Late MC)"]  # the four whose vowel map beat the null
+RHYME_MIN_TOKENS = 10
 HANGUL_VOWELS = "a ae ya yae eo e yeo ye o wa wae oe yo u wo we wi yu eu ui i".split()
 TONE_MARKS = {"\u0300", "\u0301", "\u0303", "\u0309", "\u0323", "\u0304", "\u030c"}
 
@@ -43,7 +50,7 @@ TONE_MARKS = {"\u0300", "\u0301", "\u0303", "\u0309", "\u0323", "\u0304", "\u030
 EVA_PREFIX = re.compile(r"^(qo|q|o)")
 EVA_ONSETS = [("y", "NG"), ("ckh|cth|cph|cfh", "TS"), ("ch", "TS"), ("sh", "S"), ("s", "S"), ("k", "K"), ("t", "T"), ("p", "P"),
               ("f", "P"), ("d", "N"), ("l", "L"), ("r", "R"), ("", "0")]
-EVA_CODAS = [("dy", "NG"), ("in", "N"), ("m", "M"), ("l", "T/L/R"), ("r", "T/L/R"), ("", "open")]
+EVA_CODAS = [("dy", "NG"), ("g", "NG"), ("in", "N"), ("m", "M"), ("l", "T/L/R"), ("r", "T/L/R"), ("", "open")]
 
 # per variety: (onset spellings longest first, class), (coda spellings, class)
 MANDARIN = ([("zh", "TS"), ("ch", "TS"), ("sh", "S"), ("b", "P"), ("p", "P"), ("m", "M"), ("f", "F"), ("d", "T"),
@@ -119,7 +126,7 @@ def variety(text, field, parse):
             onset, nucleus, coda = classes
             onsets[MERGED_CLASSES.get(onset, onset)] += 1
             codas[coda] += 1
-            syllables[(nucleus or "∅", coda)] += 1
+            syllables[(MERGED_CLASSES.get(onset, onset), nucleus or "∅", coda)] += 1
     return onsets, codas, syllables
 
 
@@ -185,22 +192,95 @@ def best_onset_map(target, rounds=SEARCH_ROUNDS):
         print(f"  {n:5} {100 * signs[n] / total:5.1f} %  → {mapping[n]}{change}")
 
 
-def eva_parts(word):
-    """(nucleus, coda) of a one-syllable EVA word, else None. Final y is kept apart as coda 'y' (ŋ or open)."""
+def eva_syllable(word):
+    """(onset class, nucleus, coda class, coda spelling) of a one-syllable EVA word, else None.
+    Final y is kept apart as coda 'y' (ŋ or open)."""
     rest = EVA_PREFIX.sub("", word)
-    onset = next(re.match(sp, rest) for sp, _ in EVA_ONSETS if re.match(sp, rest))
+    onset, onset_class = next((re.match(sp, rest), c) for sp, c in EVA_ONSETS if re.match(sp, rest))
     rest = rest[onset.end():]
     coda, spelling = next((c, sp) for sp, c in EVA_CODAS if rest.endswith(sp))
     nucleus = rest[:len(rest) - len(spelling)]
     if coda == "open" and nucleus.endswith("y"):
-        coda, nucleus = "y", nucleus[:-1]
-    if coda == "N":
-        nucleus = nucleus.rstrip("i")
-    return (nucleus or "∅", coda) if set(nucleus) <= set(EVA_VOWELS) else None
+        coda, spelling, nucleus = "y", "y", nucleus[:-1]
+    if coda == "N":  # the i strokes before n belong to the coda spelling: n, in, iin, iiin
+        strokes = len(nucleus) - len(nucleus.rstrip("i"))
+        nucleus, spelling = nucleus.rstrip("i"), "i" * strokes + spelling
+    return (onset_class, nucleus or "∅", coda, spelling) if set(nucleus) <= set(EVA_VOWELS) else None
+
+
+def vowel_coda(counts):
+    """(nucleus, coda) counts from (onset, nucleus, coda) counts"""
+    out = Counter()
+    for (_, nucleus, coda), n in counts.items():
+        out[(nucleus, coda)] += n
+    return out
+
+
+def onset_profile(counts, keep):
+    """onset class shares among the syllables that keep() selects"""
+    out = Counter()
+    for (o, *rest), n in counts.items():
+        if keep(rest):
+            out[o] += n
+    total = sum(out.values()) or 1
+    return {o: out[o] / total for o in ONSET_CLASSES}, sum(out.values())
+
+
+def rhyme(nucleus, coda):
+    """broad rhyme label such as uang, ian, eng of a Chinese nucleus before a nasal coda"""
+    vowel = next((r for pattern, r in GLIDE_RHYMES if re.search(pattern, nucleus)), None)
+    vowel = vowel or RHYME_VOWELS.get(vowel_class(nucleus))
+    return vowel and vowel + CODA_SPELLING[coda]
+
+
+def deviation(profile, mean):
+    return {o: profile[o] - mean[o] for o in ONSET_CLASSES}
+
+
+def cosine(a, b):
+    dot = sum(a[o] * b[o] for o in ONSET_CLASSES)
+    norm = (sum(v * v for v in a.values()) * sum(v * v for v in b.values())) ** 0.5
+    return dot / norm if norm else 0.0
+
+
+def coda_rhymes(eva_counts, by_variety, coda):
+    """The EVA spellings of one nasal coda (vowel + ending): which Chinese rhyme (ang/uang/iang/eng/ong/ing, or the
+    -n set) follows the same onsets? Both sides as deviation from their own coda average, cosine (+1 same leaning),
+    averaged over the varieties that fit. Glide rhymes (u-, i-) are invisible in Cantonese (folded into gw-/kw-)."""
+    rhymes = [r + CODA_SPELLING[coda] for r in RHYME_ORDER]
+    has = lambda rest: rest[1] == coda
+    eva_mean, eva_total = onset_profile(eva_counts, has)
+    chinese = {}
+    for name in RHYME_VARIETIES:
+        mean, _ = onset_profile(by_variety[name], has)
+        chinese[name] = {r: deviation(onset_profile(by_variety[name], lambda rest, r=r: has(rest)
+                                                    and rhyme(rest[0], coda) == r)[0], mean) for r in rhymes}
+    print(f"\n## EVA spellings of -{CODA_SPELLING[coda]} against Chinese rhymes: onset leaning, cosine "
+          f"({', '.join(RHYME_VARIETIES)})")
+    print("  " + f"{'EVA':10}{'share':>7}" + "".join(f"{r:>7}" for r in rhymes) + "   best")
+    variants = Counter()
+    for (o, v, c, sp), n in eva_counts.items():
+        if c == coda:
+            variants[(v, sp)] += n
+    for (v, sp), n in variants.most_common():
+        if n < RHYME_MIN_TOKENS:
+            continue
+        lean = deviation(onset_profile(eva_counts, lambda rest: (rest[0], rest[1], rest[2]) == (v, coda, sp))[0], eva_mean)
+        score = {r: sum(cosine(lean, chinese[name][r]) for name in RHYME_VARIETIES) / len(RHYME_VARIETIES) for r in rhymes}
+        print(f"  {v + sp:10}{100 * n / eva_total:6.1f}%" + "".join(f"{score[r]:7.2f}" for r in rhymes)
+              + f"   {max(score, key=score.get)}")
+    for name in RHYME_VARIETIES:
+        shares_ = Counter()
+        for (o, v, c), n in by_variety[name].items():
+            if c == coda and (r := rhyme(v, coda)):
+                shares_[r] += n
+        total = sum(shares_.values()) or 1
+        print(f"  {name:16} rhyme shares: " + "  ".join(f"{r} {100 * shares_[r] / total:.0f}%" for r in rhymes))
 
 
 def nuclei(by_source):
     """which vowel stands before which coda (shares within each coda)"""
+    by_source = {name: vowel_coda(counts) for name, counts in by_source.items()}
     for coda in NUCLEUS_CODAS:
         print(f"\n## vowel before coda {coda} (% of syllables with that coda, top {NUCLEI_SHOWN})")
         for name, counts in by_source.items():
@@ -253,12 +333,15 @@ def shuffled_codas(counts, seed):
 
 def vowel_maps(eva_counts, by_variety):
     """the systematic vowel matching: per variety, which Chinese vowels land on which EVA vowel sign"""
-    frequent = {v for (v, _), n in eva_counts.items() if n / sum(eva_counts.values()) >= EVA_VOWEL_MIN_SHARE}
-    eva_joint = joint(eva_counts, lambda v: v if v in frequent else "other")
+    eva_vc = vowel_coda(eva_counts)
+    frequent = {v for (v, _), n in eva_vc.items() if n / sum(eva_vc.values()) >= EVA_VOWEL_MIN_SHARE}
+    eva_joint = joint(eva_vc, lambda v: v if v in frequent else "other")
     print("\n## systematic vowel map: Chinese nucleus → EVA vowel sign, fitting (vowel, coda) shares; codas grouped "
           f"{CODA_GROUP_NAMES}; null = same search with codas shuffled against vowels")
     votes = defaultdict(Counter)
+    eva_counts = vowel_coda(eva_counts)
     for name, counts in by_variety.items():
+        counts = vowel_coda(counts)
         distance, mapping = best_vowel_map(eva_joint, counts)
         nulls = sorted(best_vowel_map(eva_joint, shuffled_codas(counts, seed))[0] for seed in range(NULL_ROUNDS))
         print(f"\n  {name}: distance {distance:.3f} (null {nulls[0]:.3f}–{nulls[-1]:.3f})")
@@ -299,9 +382,12 @@ def main():
     table("onsets", ONSET_CLASSES, onset_rows)
     table("codas", CODA_CLASSES, coda_rows)
     best_onset_map(onset_rows[-1][1])
-    eva_counts = Counter(p for t in tokens() if (p := eva_parts(t.word)))
+    eva_full = Counter(p for t in tokens() if (p := eva_syllable(t.word)))
+    eva_counts = Counter({(o, v, c): n for (o, v, c, _), n in eva_full.items()})
     nuclei({"EVA": eva_counts, **syllables})
     vowel_maps(eva_counts, syllables)
+    for coda in RHYME_CODAS:
+        coda_rhymes(eva_full, syllables, coda)
 
 
 if __name__ == "__main__":
