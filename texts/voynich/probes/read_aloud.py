@@ -21,6 +21,11 @@ MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
 INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
 VOWELS = {"a": "a", "o": "oi", "e": "ə", "ee": "e", "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
 SYLLABLE_BREAK = "·"
+# word endings read as one rhyme (sound_classes.py coda_rhymes, consolidated with the user 2026-12-21); longest first
+RHYME_ENDINGS = [(("ee", "dy"), "uaŋ"), (("e", "dy"), "əŋ"), (("o", "dy"), "əŋ"), (("a", "iin"), "ian"),
+                 (("a", "in"), "uan"), (("g",), "uaŋ")]
+BARE_NG = "iaŋ"  # dy straight after a consonant (chdy, shdy)
+RHYME_MARK = "="
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
 
 
@@ -30,16 +35,28 @@ def eva_to_unicode():
     return ast.literal_eval(assignment.value)
 
 
+def with_rhyme(units):
+    """replace a known word ending by one rhyme unit"""
+    for ending, sound in RHYME_ENDINGS:
+        if len(units) >= len(ending) and tuple(units[-len(ending):]) == ending:
+            return units[:-len(ending)] + [RHYME_MARK + sound]
+    if len(units) > 1 and units[-1] == "dy" and units[-2] in ONSETS:
+        return units[:-1] + [RHYME_MARK + BARE_NG]
+    return units
+
+
 def read(word):
-    units = UNITS.findall(word)
+    units = with_rhyme(UNITS.findall(word))
     sounds, start = [], 0
     if len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS:  # o + final r is a vowel and coda
         sounds, start = [PREFIX_SOUNDS.get(units[0], f"({units[0]})")], 1
     for i in range(start, len(units)):
         unit, last = units[i], i == len(units) - 1
-        follows_vowel = i + 1 < len(units) and units[i + 1] in VOWELS
+        follows_vowel = i + 1 < len(units) and (units[i + 1] in VOWELS or units[i + 1].startswith(RHYME_MARK))
         inherent = "" if follows_vowel else INHERENT_VOWEL.get(unit, "")
-        if i == start and unit in ONSETS:
+        if unit.startswith(RHYME_MARK):
+            sounds.append(unit[len(RHYME_MARK):])
+        elif i == start and unit in ONSETS:
             sounds.append(ONSETS[unit] + inherent)
         elif last and unit in CODAS:
             sounds.append(CODAS[unit])

@@ -55,8 +55,12 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (C) Coarse-class test done (onset × coda gaps, the analogue of Chinese co-occurrence rules): Voynich words fall into two series — d/s/r-words end in aiin/aiir/m, bench-words (ch sh cth ckh …) end in y/ey/o; gallows k/t combine freely. That is a syllable-internal initial–rime restriction of the Sinitic kind (every variety has one, with different details: Middle Chinese 等 divisions, Cantonese/Hakka labial dissimilation 凡 faan; not Mandarin j/q/x, which is 17th–18th c.), suggesting two initial series, each with its own rime class. Caveat: the gaps are 0.2–0.5, mostly not the near-zeros of real Chinese gaps (except cth/ckh/cfh + aiir = 0). If m were a labial coda, labial onsets should avoid it — p/f don't, so either m ≠ -m or p/f are not labial.  
 - (U) Find all month names and connect them to the structure we have.  
 - (C) Done for 20 calendars (Chinese ×4, Korean, Vietnamese, Tibetan ×3, Mongolian ×2, Japanese, Persian, Arabic, Syriac, Babylonian, Hebrew, Latin, Romance, Coptic) by name-similarity fingerprints: none fits after correcting for 20 tries; Sino-Tibetan sets are all at chance; the top two are Hebrew/Syriac (p 0.02–0.04, one Babylonian-derived family). The labels are probably not a straight month list, or their names don't share pieces the way any of these calendars do. Details: theories/f67r1_months.md.  
+
+
+# CHINESE  
 - (U) Even if the text were certainly Chinese, could it be undecipherable for these reasons (lost varieties, phonetic spelling without tones)?  
 - (C) Possible, not inevitable. Toneless Chinese alone is decodable — pinyin input methods and Dungan/Xiao'erjing readers do it from context (Mandarin ≈ 400 toneless syllables vs ≈ 1,300 toned, from memory). What blocks it is three unknowns at once: glyph → syllable values, the variety/register (no model of a lost dialect), and segmentation — plus the scribe's ear and copying errors. One crib (a plant label with a known Chinese name, the f67r1 months, numbers, or the f57v alphabet as a syllable list) would turn it into a solvable search over ~38k tokens.  
+• We work under the assumption that we are in the correct cluster sphere, but the exact dialect might be lost forever. We might still make progress under that assumption.  
 - (U) Slot 10/11 having its own hapax sign may show what happens at 十一 (shí yī): 10 is a new sign, 11 the first compound.  
 - (C) Fits a decimal-additive count with 󿐔 = 1 (not 0): slot 5 = 󿐛 (EVA v, the Roman V position); slot 10 = 󿑩 = 󿐚·󿐛 = 2 × 5 (Roman X = two V's, Maya 10 = two bars); slot 11 = 󿐣 read as 󿐚󿐚 / 󿐔󿐔 "one-one" (XI, 十一). Prediction to check by eye: slots 12–17 are compounds 10 + 2…7 — the minim-built 󿑪 (󿐀 + ?) and 󿑫 (󿐀 + 󿑮 + 󿐁, n = two minims) look like tallies of I-strokes; the doubled 󿐃 at slot 12 (= slot 4) is the counterexample unless it is really a different sign (the r/s confusion).  
 - (U) Found: 󿐀 󿐁 (i, n) inside the ligature 󿑫 = 󿐀 + 󿑮 + 󿐁; probably 󿑀 ≈ 󿐝 (q) and 󿑏 ≈ 󿐊 (s). Absent if read as Latin/Greek: π ρ σ τ υ φ χ ψ ω. → The alphabet is an independent collection of radicals, but still the radical basis of the glyph system.  
@@ -82,6 +86,13 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐗 | y- | ŋ- onset | 5.0 % vs 0–4 % (Tang 4.0, Cantonese 2.5, Mandarin 0: northern ŋ- → zero); y- + zero onset 11.0 % vs 10–20 % |  
   | 󿐗 | -y | ŋ (n/g uncertainty) or open ending | mostly open |  
   | 󿐀󿐀󿐁 󿐀󿐁 | -iin, -in | -n | fits (15.4 % vs 15.3–18.5 %) |  
+  | 󿐆󿐉󿐗 | -edy | -əng/-eng | onset leaning eng 0.48 (S, TS over) |  
+  | 󿐌󿐏󿐉󿐗 󿐊󿐏󿐉󿐗 | -dy after a consonant (chdy, shdy) | -iang (jiang qiang xiang) | iang 0.39 (TS +31) |  
+  | 󿐆󿐆󿐉󿐗 | -eedy | -uang/-ong | uang 0.51, ong 0.36 (K +25); caveat: 73 % prefixed (qokeedy), the k-lean may be the prefix habit |  
+  | 󿐔󿐉󿐗 | -ody | -eng | eng 0.39 |  
+  | 󿐋 | -g | -uang (line-end form) | weak, 153 words |  
+  | 󿐐󿐀󿐁 | -ain | -uan | uan 0.39 (K +15, 58 % prefixed) |  
+  | 󿐐󿐀󿐀󿐁 | -aiin | -ian | weak: in 0.22, ian 0.15 |  
   | 󿐄 | -m | -m | fits (2.6 % vs 3.2–3.7 %) |  
   | 󿐚 󿐃 | -l, -r | merged stop coda (-r < -t, Sino-Korean -l) + open | plausible |  
   | 󿐐 | a | a (58 %) | systematic + before -m 󿐄 55 % (Cantonese -am/-aam 75 %), before -iin 78 % (Mandarin -an/-ian/-uan 57 %) |  
@@ -164,3 +175,4 @@ NOT FULL BELIEVS (yet?)
 - (C) Supported by position: p 󿐡 stands directly before a consonant in 60 % of cases (764 of them before ch 󿐌󿐏: pch 󿐡󿐌󿐏), f 󿐠 in 51 %, against k 󿐢 14 %, t 󿐣 20 %, ch 󿐌󿐏 11 %. So p 󿐡 and f 󿐠 mostly stand without a written vowel, as an inherent-vowel sign would; read_aloud.py writes pᵘ, fᵘ. Caveat: p 󿐡 and f 󿐠 crowd into the first line of paragraphs, so pch 󿐡󿐌󿐏 may also be a fixed paragraph-opening word  
 - (U) The inherent vowel is ə, between a and u as in feng (pᵊ); o 󿐔 = a/o, superseded by the systematic match: o 󿐔 = ai/au (2026-12-21)  
 - (C) o 󿐔 = a/o closes part of the -ang gap but not all of it: o 󿐔 + eo 󿐆󿐔 stand before 17 % of -dy 󿐉󿐗, while Mandarin -ang/-iang/-uang + -ong make up about 52 % of -ng. e 󿐆 = ə before -dy 󿐉󿐗 (47 %) then has to cover part of -ang as well, which fits a dialect with a central [ɐŋ]/[əŋ]  
+- (C) Rhymes by onset leaning (sound_classes.py coda_rhymes; consolidated with the user 2026-12-21): which onsets an EVA ending follows, against which onsets each Chinese rhyme follows (Mandarin, Cantonese, Sino-Vietnamese, Tang). The test mostly sees the glide that the onset implies (i after palatals, u after velars), so it reads the medial from context more than the vowel itself; glides are invisible in Cantonese (gw-, kw-). Rows in the Current sound mapping table  
