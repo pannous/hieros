@@ -8,9 +8,10 @@ EVA side: words of ZL 3b with a prefix (qo/o/a) stripped (y- is the onset ŋ-); 
 classed by the candidate mapping below (beliefs.md, 2026-12-21).
 
 Classes: P p/b · T t/d · K k/g · F f/v · M · N · NG · L · R r/ʐ · TS affricates · S sibilants · H h/x · 0 zero."""
+import random
 import re
 import unicodedata
-from collections import Counter
+from collections import Counter, defaultdict
 
 from voynich_corpus import tokens
 from entropy_languages import CHINESE, han, unihan
@@ -25,6 +26,17 @@ EVA_VOWELS = "oaei"
 APICAL_ONSETS = {"TS", "S", "R"}  # Mandarin zi ci si zhi chi shi ri: syllabic consonant, no vowel
 NUCLEUS_CODAS = ["NG", "N", "M", "T/L/R", "y", "open"]
 NUCLEI_SHOWN = 7
+CODA_GROUPS = {"NG": "NG", "N": "N", "M": "M"}  # the matched codas; every other ending is pooled as 'other'
+CODA_GROUP_NAMES = ["NG", "N", "M", "other"]
+EVA_VOWEL_MIN_SHARE = 0.01
+NULL_ROUNDS = 5
+STRAY_CONSONANTS = "bcdfghjklmnpqrstvxzʰ'"  # left in a nucleus by an onset list that missed a spelling
+PINYIN_ZERO_ONSET = [("yu", "ü"), ("yi", "i"), ("y", "i"), ("wu", "u"), ("w", "u")]
+# broad vowel class of a nucleus spelling in any variety: first matching rule wins
+VOWEL_CLASS_RULES = [(r"^∅$", "∅"), (r"ɿ", "apical"), (r"[aɑæâăɐ].*[iy]$", "ai"), (r"[aɑæâăɐ].*[uo]$", "au"),
+                     (r"[aɑæâăɐ]", "a"), (r"(eo|ə|ơ|ʌ|eu)", "ə"), (r"[eɛê]", "e"), (r"[oôɔœ]", "o"),
+                     (r"[uưüʉ]", "u"), (r"[iy]", "i")]
+HANGUL_VOWELS = "a ae ya yae eo e yeo ye o wa wae oe yo u wo we wi yu eu ui i".split()
 TONE_MARKS = {"\u0300", "\u0301", "\u0303", "\u0309", "\u0323", "\u0304", "\u030c"}
 
 # candidate EVA mapping: onset = first sign after the prefix, coda = word ending
@@ -68,29 +80,47 @@ def parts(reading, scheme):
     onset, cut = next(((c, len(sp)) for sp, c in onsets if reading.startswith(sp)), ("0", 0))
     coda, end = next(((c, len(sp)) for sp, c in codas if reading.endswith(sp) and len(reading) - len(sp) >= cut),
                      ("open", 0))
-    return onset, reading[cut:len(reading) - end], coda
-
-
-def split_by(reading, scheme):
-    onset, _, coda = parts(reading, scheme)
-    return onset, coda
+    return onset, reading[cut:len(reading) - end].lstrip(STRAY_CONSONANTS), coda
 
 
 def hangul(reading):
     index = ord(reading[0]) - 0xAC00
     if not 0 <= index < 11172:
         return None
-    return HANGUL_ONSETS[index // 588], HANGUL_CODAS.get(index % 28, "open")
+    return HANGUL_ONSETS[index // 588], HANGUL_VOWELS[index % 588 // 28], HANGUL_CODAS.get(index % 28, "open")
+
+
+def mandarin(reading):
+    reading = strip_tones(reading)
+    for spelling, sound in PINYIN_ZERO_ONSET:
+        if reading.startswith(spelling):
+            reading = sound + reading[len(spelling):]
+            break
+    onset, nucleus, coda = parts(reading, MANDARIN)
+    return onset, "ɿ" if nucleus == "i" and onset in APICAL_ONSETS else nucleus, coda
+
+
+# per variety: (name, Unihan field, reading → (onset class, nucleus spelling, coda class))
+VARIETIES = [
+    ("Mandarin", "kMandarin", mandarin),
+    ("Cantonese", "kCantonese", lambda r: parts(re.sub(r"\d", "", r), CANTONESE)),
+    ("Sino-Korean", "kHangul", hangul),
+    ("Sino-Vietnamese", "kVietnamese", lambda r: parts(strip_tones(r), VIETNAMESE)),
+    ("Tang (Late MC)", "kTang", lambda r: parts(strip_tones(r.lstrip("*")), TANG)),
+]
 
 
 def variety(text, field, parse):
+    """onset counts, coda counts and (nucleus, coda) counts of a text read in one variety"""
     readings = unihan(field)
-    onsets, codas = Counter(), Counter()
+    onsets, codas, syllables = Counter(), Counter(), Counter()
     for character in text:
         if character in readings and (classes := parse(readings[character])):
-            onsets[MERGED_CLASSES.get(classes[0], classes[0])] += 1
-            codas[classes[1]] += 1
-    return onsets, codas
+            onset, nucleus, coda = classes
+            onsets[MERGED_CLASSES.get(onset, onset)] += 1
+            codas[coda] += 1
+            syllables[(nucleus or "∅", coda)] += 1
+    return onsets, codas, syllables
 
 
 def eva():
@@ -169,42 +199,97 @@ def eva_parts(word):
     return (nucleus or "∅", coda) if set(nucleus) <= set(EVA_VOWELS) else None
 
 
-def nuclei(text):
-    """which vowel stands before which coda: EVA against Mandarin and Cantonese (shares within each coda)"""
-    by_source = {"EVA": Counter(p for t in tokens() if (p := eva_parts(t.word)))}
-    for name, field, scheme, clean in [("Mandarin", "kMandarin", MANDARIN, strip_tones),
-                                       ("Cantonese", "kCantonese", CANTONESE, lambda r: re.sub(r"\d", "", r))]:
-        readings, counts = unihan(field), Counter()
-        for character in text:
-            if character in readings:
-                onset, nucleus, coda = parts(clean(readings[character]), scheme)
-                if name == "Mandarin" and nucleus == "i" and onset in APICAL_ONSETS:
-                    nucleus = "ɿ"
-                counts[(nucleus or "∅", coda)] += 1
-        by_source[name] = counts
+def nuclei(by_source):
+    """which vowel stands before which coda (shares within each coda)"""
     for coda in NUCLEUS_CODAS:
         print(f"\n## vowel before coda {coda} (% of syllables with that coda, top {NUCLEI_SHOWN})")
         for name, counts in by_source.items():
             total = sum(n for (_, c), n in counts.items() if c == coda) or 1
             top = sorted(((n, v) for (v, c), n in counts.items() if c == coda), reverse=True)[:NUCLEI_SHOWN]
             share = 100 * total / sum(counts.values())
-            print(f"  {name:10} ({share:4.1f} % of syllables) " + "  ".join(f"{v} {100 * n / total:.0f}" for n, v in top))
+            print(f"  {name:16} ({share:4.1f} % of syllables) " + "  ".join(f"{v} {100 * n / total:.0f}" for n, v in top))
+
+
+def joint(counts, label=lambda v: v):
+    """(vowel label, coda group) shares"""
+    out, total = Counter(), sum(counts.values())
+    for (v, c), n in counts.items():
+        out[(label(v), CODA_GROUPS.get(c, "other"))] += n / total
+    return out
+
+
+def half_l1(a, b):
+    return sum(abs(a[k] - b[k]) for k in a.keys() | b.keys()) / 2
+
+
+def best_vowel_map(eva_joint, chinese):
+    """many-to-one map Chinese nucleus → EVA vowel sign whose pooled (vowel, coda) shares come closest to EVA's
+    (local search from each nucleus's nearest sign by coda profile). Returns distance and map."""
+    signs = sorted({v for v, _ in eva_joint})
+    nuclei_ = sorted({v for v, _ in chinese})
+    profile = lambda j, v: {c: j[(v, c)] / (sum(j[(v, g)] for g in CODA_GROUP_NAMES) or 1) for c in CODA_GROUP_NAMES}
+    pooled = joint(chinese)
+    mapping = {n: min(signs, key=lambda s: half_l1(profile(pooled, n), profile(eva_joint, s))) for n in nuclei_}
+    distance = lambda m: half_l1(joint(chinese, lambda v: m[v]), eva_joint)
+    best, improved, rounds = distance(mapping), True, SEARCH_ROUNDS
+    while improved and rounds:
+        improved, rounds = False, rounds - 1
+        for n in nuclei_:
+            for sign in signs:
+                trial = {**mapping, n: sign}
+                if (d := distance(trial)) < best - 1e-9:
+                    mapping, best, improved = trial, d, True
+    return best, mapping
+
+
+def shuffled_codas(counts, seed):
+    """same nucleus and coda totals, pairing broken: the null for the vowel map"""
+    rng = random.Random(seed)
+    nuclei_ = [v for (v, _), n in counts.items() for _ in range(n)]
+    codas = [c for (_, c), n in counts.items() for _ in range(n)]
+    rng.shuffle(codas)
+    return Counter(zip(nuclei_, codas))
+
+
+def vowel_maps(eva_counts, by_variety):
+    """the systematic vowel matching: per variety, which Chinese vowels land on which EVA vowel sign"""
+    frequent = {v for (v, _), n in eva_counts.items() if n / sum(eva_counts.values()) >= EVA_VOWEL_MIN_SHARE}
+    eva_joint = joint(eva_counts, lambda v: v if v in frequent else "other")
+    print("\n## systematic vowel map: Chinese nucleus → EVA vowel sign, fitting (vowel, coda) shares; codas grouped "
+          f"{CODA_GROUP_NAMES}; null = same search with codas shuffled against vowels")
+    votes = defaultdict(Counter)
+    for name, counts in by_variety.items():
+        distance, mapping = best_vowel_map(eva_joint, counts)
+        nulls = sorted(best_vowel_map(eva_joint, shuffled_codas(counts, seed))[0] for seed in range(NULL_ROUNDS))
+        print(f"\n  {name}: distance {distance:.3f} (null {nulls[0]:.3f}–{nulls[-1]:.3f})")
+        total = sum(counts.values())
+        weight = Counter()
+        for (v, _), n in counts.items():
+            weight[v] += n / total
+        for sign in sorted(set(mapping.values()), key=lambda g: -sum(weight[n] for n in mapping if mapping[n] == g)):
+            members = sorted((n for n in mapping if mapping[n] == sign), key=lambda n: -weight[n])
+            print(f"    {sign:6} ← " + ", ".join(f"{n} {100 * weight[n]:.1f}" for n in members if weight[n] >= 0.005))
+            for n in members:
+                if distance < nulls[0]:
+                    votes[sign][vowel_class(n)] += weight[n]
+    print("\n## consensus over the varieties that beat their null: broad vowel classes per EVA sign (summed shares)")
+    for sign, classes in sorted(votes.items(), key=lambda kv: -sum(kv[1].values())):
+        total = sum(classes.values())
+        print(f"  {sign:6} " + "  ".join(f"{c} {100 * n / total:.0f}%" for c, n in classes.most_common(4)))
+
+
+def vowel_class(nucleus):
+    return next(c for pattern, c in VOWEL_CLASS_RULES if re.search(pattern, nucleus))
 
 
 def main():
     text = "".join(han(CHINESE["西遊記"]) for _ in [0])[:SAMPLE_CHARACTERS]
-    varieties = [
-        ("Mandarin", "kMandarin", lambda r: split_by(strip_tones(r), MANDARIN)),
-        ("Cantonese", "kCantonese", lambda r: split_by(re.sub(r"\d", "", r), CANTONESE)),
-        ("Sino-Korean", "kHangul", lambda r: hangul(r)),
-        ("Sino-Vietnamese", "kVietnamese", lambda r: split_by(strip_tones(r), VIETNAMESE)),
-        ("Tang (Late MC)", "kTang", lambda r: split_by(strip_tones(r.lstrip("*")), TANG)),
-    ]
     eva_onsets, eva_codas = eva()
     onset_rows, coda_rows = [("EVA (candidate map)", shares(eva_onsets, ONSET_CLASSES))], [
         ("EVA (candidate map)", shares(eva_codas, CODA_CLASSES))]
-    for name, field, parse in varieties:
-        onsets, codas = variety(text, field, parse)
+    syllables = {}
+    for name, field, parse in VARIETIES:
+        onsets, codas, syllables[name] = variety(text, field, parse)
         onset_rows.append((name, shares(onsets, ONSET_CLASSES)))
         coda_rows.append((name, shares(codas, CODA_CLASSES)))
     cluster = lambda rows: [sum(col) / (len(rows) - 1) for col in zip(*[v for _, v in rows[1:]])]
@@ -214,7 +299,9 @@ def main():
     table("onsets", ONSET_CLASSES, onset_rows)
     table("codas", CODA_CLASSES, coda_rows)
     best_onset_map(onset_rows[-1][1])
-    nuclei(text)
+    eva_counts = Counter(p for t in tokens() if (p := eva_parts(t.word)))
+    nuclei({"EVA": eva_counts, **syllables})
+    vowel_maps(eva_counts, syllables)
 
 
 if __name__ == "__main__":
