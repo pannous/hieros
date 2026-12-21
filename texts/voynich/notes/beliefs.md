@@ -77,7 +77,8 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐡 | p | p/b | 2.9 % vs 5–9 % |  
   | 󿐠 | f | f- (user: b≈p frees the second plumed gallows for f) or a p variant (f57v slot 9 f ↔ p) | f/(p+f) 19 % vs F/(P+F) 26 % cluster (Mandarin 28, Cantonese 36); both plumed gallows too rare in absolute terms |  
   | 󿐢 | k | k/g/h (h = velar [x]) | fits K + H exactly (18.0 % vs 17.6 %) |  
-  | 󿐌󿐏 (󿐌󿐢󿐏 …) | ch (benched gallows) | affricates ts tʂ tɕ (aspirated?) | fits |  
+  | 󿐌󿐏 | ch | affricates ts tʂ tɕ | fits |  
+  | 󿐌󿐢󿐏 󿐌󿐣󿐏 󿐌󿐡󿐏 󿐌󿐠󿐏 | ckh cth cph cfh (benched gallows) | kʰ tʰ pʰ pʰ: aspirates (user 2026-12-21; earlier tsʰ) | not palatalized (they avoid ee: 2–3 % against 14–22 %); benched share t 15 > p 14 > k 9 % follows the Cantonese aspirate order t 34 > p 24 > k 14 % at half the rate; facts.md → Benched gallows |  
   | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
   | 󿐚 | l (onset) | l, perhaps merged n/l | twice L alone |  
   | 󿐃 | r (onset) | ʐ / r ≈ l | open |  
@@ -201,3 +202,13 @@ Hui Muslims even wrote Chinese in Arabic script (Xiao'erjing)
   - x 󿐜 = s 󿐊 (27 %; 91 %; the user's ζ slot, σ ≈ ζ).  
 
   v 󿐛 (weakly s) and z 󿐞 stay open. read_aloud.py applies the variants; see facts.md → Rare signs as variants.  
+- (B) Zodiac sign names stand on their own pages (2026-12-21, by eye; theories/taurus_shor_alef.md):  
+  - Taurus: char/shar ≈ shor, 4 of 10 (the firmest).  
+  - Scorpio: kar/okary ≈ ʿaqrab.  
+  - Leo: orchey ≈ aryeh, oteesed ≈ asad; both unique to the Leo page.  
+  - Gemini: otam ≈ taʾoma "twin".  
+  - Cancer: osarsheeeo ≈ sartan.  
+  - Aries: otal- ≈ taleh "lamb".  
+  - Sagittarius: okeos ≈ qaws "bow".  
+
+  Nine of the twelve signs rank their own page in the top three. Most rows rest on one or two words, and the patterns were chosen after looking.  

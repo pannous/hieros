@@ -55,7 +55,7 @@ LETTER_CLASSES = [("dh", "T"), ("kh", "K"), ("gh", "K"), ("sh", "S"), ("ch", "TS
                   ("z", "S"), ("j", "TS"), ("f", "F"), ("v", "F"), ("m", "M"), ("n", "N"), ("l", "L"), ("r", "R")]
 PINYIN_CLASSES = [("zh", "TS"), ("ch", "TS"), ("sh", "S"), ("ng", "NG"), ("j", "TS"), ("q", "TS"), ("x", "S"),
                   ("z", "TS"), ("c", "TS"), ("r", "R")]  # pinyin letters that differ from the general table
-EVA_CLASSES = [("ckh", "TS"), ("cth", "TS"), ("cph", "TS"), ("cfh", "TS"), ("ch", "TS"), ("sh", "S"), ("iin", "N"),
+EVA_CLASSES = [("ckh", "K"), ("cth", "T"), ("cph", "P"), ("cfh", "P"), ("ch", "TS"), ("sh", "S"), ("iin", "N"),
                ("in", "N"), ("dy", "NG"), ("qo", ""), ("k", "K"), ("t", "T"), ("p", "P"), ("f", "F"), ("d", "N"),
                ("l", "L"), ("r", "R"), ("s", "S"), ("m", "M"), ("g", "NG")]
 
