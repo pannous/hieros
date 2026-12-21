@@ -43,3 +43,11 @@ The candidates were spotted by eye on the zodiac pages, then counted on all twel
 - Nine of the twelve signs land in the top three, but the counts are one or two words and the patterns were chosen after looking. Only Taurus has several tokens.  
 - Leo's two candidates (orchey, oteesed) are unique words on the Leo page.  
 - A clean test needs the patterns fixed before looking: one per sign, from the names' consonants under our mapping, on the reconstructed page order.  
+
+## Final y 󿐗 as -v/-b in foreign words (user, 2026-12-21)  
+- okary 󿐔󿐢󿐐󿐃󿐗 = (al-)ʿaqra-v / akrav "scorpion", if the final y is -v/-b. This fits b 󿐈 being a variant of y and o 󿐔 / y 󿐗 sharing the v/y reading.  
+- k-r-y words (okary, kary, ykary, okeary, okory …): 27 tokens, 37 % of them on the sky pages (baseline 12 %); mostly labels.  
+  - Zodiac: 5. Scorpio f73r has 2 of them (ykeeory, okary) on 7 % of the zodiac words; Pisces, Leo and Virgo have one each.  
+  - Rosettes: 5.  
+- "Star" (Hebrew kokhav, Arabic kawkab = ok(o)k(a)y with o = v): only 6 tokens, 1 on the sky pages. No support.  
+- The rule cannot be general: y ends about 40 % of all words, which is far too many for -b/-v. At most it holds in foreign words (‹…›) and labels.  
