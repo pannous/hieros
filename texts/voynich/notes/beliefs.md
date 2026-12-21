@@ -81,7 +81,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐌󿐢󿐏 󿐌󿐣󿐏 󿐌󿐡󿐏 󿐌󿐠󿐏 | ckh cth cph cfh (benched gallows) | kʰ tʰ pʰ pʰ: aspirates (user 2026-12-21; earlier tsʰ) | not palatalized (they avoid ee: 2–3 % against 14–22 %); benched share t 15 > p 14 > k 9 % follows the Cantonese aspirate order t 34 > p 24 > k 14 % at half the rate; facts.md → Benched gallows |  
   | 󿐊󿐏 󿐊 | sh, s | sibilants s ʂ ɕ | fits |  
   | 󿐚 | l (onset) | l, perhaps merged n/l | twice L alone |  
-  | 󿐃 | r (onset) | ʐ / r ≈ l | open |  
+  | 󿐃 | r (onset) | r (printed r; ʐ only for special cases, user 2026-12-21) ≈ l | open |  
   | 󿐉 | d (onset) | N = n or m, printed N (user 2026-12-21; earlier n) | d opens 10.2 % of syllables; Chinese n- alone 3–5 %, n- + m- 6–9 %; merging m- into n- brings the onsets closer (0.243 → 0.208 half-L1 against five varieties; Cantonese 0.137) |  
   | 󿐉󿐗 | -dy | -ng (spelled n + g) | fits (17.5 % vs 17.1–17.8 %) |  
   | 󿐗 | y- | ŋ- onset | 5.0 % vs 0–4 % (Tang 4.0, Cantonese 2.5, Mandarin 0: northern ŋ- → zero); y- + zero onset 11.0 % vs 10–20 % |  
