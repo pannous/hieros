@@ -469,6 +469,20 @@ Candidate spellings under the current key; sky = zodiac, cosmological and astron
 - Direction words next to each other (probes/directions.py; each page's words shuffled among its lines, 1,000 times): Chinese pairs directions constantly (東南, 西北, 東西, 南北), so direction syllables should neighbour each other. They do not. 東南 11 vs 9.5, 西北 19 vs 19.0, 南北 8 vs 6.4, 東西 12 vs 18.3 (below chance); all pairs 137 vs 141. Lines with ≥ 3 different directions: 107 vs 122. The one surplus, 東中 33 vs 21.8 (p 0.014), is the k/t twin habit (okedy next to otedy), not directions.  
 - Syllable spellings used: 東 t + əŋ/oŋ/uaŋ (otedy, oteedy, tedy …), 南 nᵈ + an/am/uan (dain, dam, dan), 西 s/ʂ + (ə/e)iᵝ (shey, sheey, shy), 北 p(ʰ) + (ə)iᵝ (opchey, cphy, opy), 中 k + əŋ/oŋ/uaŋ (okedy, okeedy, keedy).  
 
+## 28 lunar mansions in five traditions (2026-12-21, probes/calendar_names.py --mansions)  
+Rings of about 28 items: f69v (28 radial labels), the f67r2 red ring (28 words), f68r1 (29 star labels). Each ring against each name list, best rotation and direction, consonant skeletons with the current key; null = 1,000 random sets of the same kind of item from other pages. Lists from memory except Chinese (Unihan); Tibetan stands in for Mongolian, whose mansion names come from the Tibetan and Sanskrit lists.  
+
+| list | f69v | f67r2 red ring | f68r1 |  
+|---|---|---|---|  
+| Arabic manāzil | 0.132 | 0.705 | 0.353 |  
+| Chinese 二十八宿 | **0.043** | **0.012** | 0.835 |  
+| Sanskrit nakṣatra | 0.183 | 0.445 | 0.218 |  
+| Persian (Bundahišn) | 0.126 | 0.062 | 0.395 |  
+| Tibetan rgyu skar | 0.405 | **0.032** | 0.408 |  
+
+- 15 tests, threshold 0.0033: nothing is significant. The first run drew single words for the null against f69v's whole labels and made every list look good (p 0.009–0.019); fixed.  
+- The Chinese lead on both ordered rings rests on one-consonant matches of single characters (斗 dǒu = otody 󿐔󿐣󿐔󿐉󿐗, 鬼 guǐ = okeey dy, 虛 xū = oeesy, 角 jiǎo = chy, 翼 yì = chky): the kind of match the user distrusts. The long-name lists (Arabic, Sanskrit, Persian) find nothing.  
+
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 

@@ -50,6 +50,27 @@ NAME_SETS = {
                              "fargh_muqaddam/fargh_muakhkhar/batn_hut/risha",
     "Turkic animals": "tavishqan luu yilan yunt qoy bichin taqighu it tonguz sichqan ud bars",
 }
+# 28 lunar mansions, each list in its own traditional order (rotation and direction are searched); from memory.
+# Mongolian astrology took its mansion names from the Tibetan and Sanskrit lists, so Tibetan stands in for Mongolian.
+MANSION_SETS = {
+    "Arabic manazil": "sharatan butayn thurayya dabaran haqa hana dhira nathra tarf jabha zubra sarfa awwa simak ghafr "
+                      "zubana iklil qalb shawla naaim balda sad_dhabih sad_bula sad_suud sad_akhbiya fargh_muqaddam "
+                      "fargh_muakhkhar batn_hut",
+    "Chinese xiu (Tang)": "角 亢 氐 房 心 尾 箕 斗 牛 女 虛 危 室 壁 奎 婁 胃 昴 畢 觜 參 井 鬼 柳 星 張 翼 軫",
+    "Sanskrit nakshatra": "ashvini bharani krittika rohini mrigashira ardra punarvasu pushya ashlesha magha "
+                          "purvaphalguni uttaraphalguni hasta chitra svati vishakha anuradha jyeshtha mula purvashadha "
+                          "uttarashadha abhijit shravana dhanishtha shatabhisha purvabhadrapada uttarabhadrapada revati",
+    "Persian (Bundahishn)": "padevar peshparviz parviz paha avesar besn rakhvad taraha avra nahn miyan avdem mashaha spur "
+                            "husru srob nur gel garafsha varant gau goi muru bunda kahtsar vaht miyan kaht",
+    "Tibetan rgyu skar": "tha_skar bra_nye smin_drug snar_ma mgo lag nabs_so rgyal skag mchu gre dbo me_bzhi nag_pa sa_ri "
+                         "sa_ga lha_mtshams snron snrubs chu_stod chu_smad byi_bzhin gro_bzhin mon_gre mon_gru "
+                         "khrums_stod khrums_smad nam_gru",
+}
+RING_SAMPLES = 1_000
+# rings of about 28 items: page → which lines (None = all label lines) and whether each word is an item (else each line)
+RINGS = {"f69v radial labels": ("f69v", "R", False), "f67r2 red ring words": ("f67r2", range(1, 13), True),
+         "f68r1 star labels": ("f68r1", "L", False)}
+
 # romanized letters → our classes; longest spelling first; vowels and glides dropped
 LETTER_CLASSES = [("dh", "T"), ("kh", "K"), ("gh", "K"), ("sh", "S"), ("ch", "TS"), ("zh", "TS"), ("th", "T"), ("ph", "P"),
                   ("ng", "NG"), ("ts", "TS"), ("dz", "TS"), ("tz", "TS"), ("b", "P"), ("p", "P"), ("t", "T"),
@@ -170,6 +191,64 @@ def f67r1_test(name_set, label_pool, rng):
     return observed, sum(null) / len(null), sum(n >= observed for n in null) / len(null)
 
 
+def ring_items(folio, which, by_word):
+    """the ring's items in transcription order, each item a label string"""
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.folio == folio and (t.line in which if isinstance(which, range) else t.locus.startswith(which)):
+            lines[t.line].append(t.word)
+    ordered = [lines[n] for n in sorted(lines)]
+    return [w for line in ordered for w in line] if by_word else [" ".join(line) for line in ordered]
+
+
+def ring_score(names, items):
+    """best summed similarity over all rotations and both directions, names and items of any lengths (wraps around)"""
+    matrix = [[similarity(n, item) for item in items] for n in names]
+    size = len(items)
+    return max(sum(matrix[i][(start + step * i) % size] for i in range(min(len(names), size)))
+               for start in range(size) for step in (1, -1))
+
+
+def ring_test(name_set, items, label_pool, rng):
+    names = [name_skeletons(n) for n in name_set.split()]
+    observed = ring_score(names, [label_skeletons(item) for item in items])
+    null = [ring_score(names, rng.sample(label_pool, len(items))) for _ in range(RING_SAMPLES)]
+    return observed, sum(null) / len(null), (sum(n >= observed for n in null) + 1) / (len(null) + 1)
+
+
+def best_ring_alignment(name_set, items):
+    """(name, item, similarity) rows of the best alignment, for printing"""
+    names, labels = name_set.split(), [label_skeletons(item) for item in items]
+    size, best = len(items), None
+    for start in range(size):
+        for step in (1, -1):
+            rows = [(names[i], items[(start + step * i) % size], similarity(name_skeletons(names[i]),
+                     labels[(start + step * i) % size])) for i in range(min(len(names), size))]
+            if best is None or sum(r[2] for r in rows) > sum(r[2] for r in best):
+                best = rows
+    return best
+
+
+def mansions_main():
+    rng = random.Random(SEED)
+    print(f"## 3  28 lunar mansions against rings of ~28 items (null: {RING_SAMPLES} random sets of the same kind of"
+          " item — label words, or whole label lines — from other pages)")
+    for ring, (folio, which, by_word) in RINGS.items():
+        items = ring_items(folio, which, by_word)
+        label_lines = defaultdict(list)
+        for t in tokens():
+            if t.locus.startswith(("L", "R")) and t.folio != folio:
+                label_lines[(t.folio, t.line)].append(t.word)
+        label_pool = [label_skeletons(w) for line in label_lines.values() for w in line] if by_word else \
+            [label_skeletons(" ".join(line)) for line in label_lines.values()]
+        print(f"\n{ring}: {len(items)} items")
+        for name, names in MANSION_SETS.items():
+            observed, null_mean, p = ring_test(names, items, label_pool, rng)
+            print(f"  {name:22} {observed:5.2f}   null {null_mean:5.2f}   p {p:.3f}")
+            if p < 0.05:
+                print("    " + " · ".join(f"{n} {i} {s:.2f}" for n, i, s in best_ring_alignment(names, items) if s >= 0.5))
+
+
 def main():
     rng = random.Random(SEED)
     words = page_words()
@@ -191,4 +270,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    mansions_main() if "--mansions" in sys.argv else main()
