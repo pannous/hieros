@@ -7,6 +7,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [verbose cipher](theories/verbose_cipher.md): one sound/letter → several glyphs (aiin, ch, qo as units)  
 
 ## Language  
+- [Paragraph openers](theories/paragraph_openers.md): no recurring phrase (max 5×); 45 % of paragraphs open with p: 佛 / 凡 / bismillah as candidates  
 - [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
 - [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones; ★ two onset series (d/s/r ↔ -aiin/-aiir/-m, bench ↔ -y/-ey/-o), a Chinese-like syllable rule  
 - [Romance dialect of the month names](theories/romance_dialect.md): later annotator, northern French vs Occitan vs Catalan  

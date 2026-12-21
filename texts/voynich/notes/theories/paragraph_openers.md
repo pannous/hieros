@@ -1,0 +1,14 @@
+# Recurring phrases and paragraph openers (2026-12-21)  
+
+## The question (U)  
+Fixed phrases that recur across the culture of the time could anchor a reading: Buddhist formulas (南無阿彌陀佛 "Namo Amitābha", 如是我聞 "Thus have I heard", 佛言 "the Buddha said"), the word Buddha itself, Islamic bismillah, the Bencao formula of Chinese herbals (味甘平無毒 主治 … "taste sweet, neutral, not toxic; treats …").  
+
+## What the text has  
+- (C) **No fixed phrase recurs.** The most frequent 3–4-word sequences in running text occur 5× at most: ol s aiin (󿐔ᶥˡ s ian), ol shedy qokedy, chey qol chedy. A recited formula like Namo Amituofo, or a fixed herbal template, would show up dozens of times. Gapped templates (A _ B) in the herbal pages only repeat the most frequent words (chol _ daiin 11×).  
+- (C) **Paragraph openers are the one recurring slot.** Of the 736 paragraphs (marked <%> in ZL), 45 % start with p 󿐡, 4 % with f 󿐠, 23 % with t 󿐣 and 10 % with k 󿐢. Most frequent first words: pol 10, tchedy 9, pchedar 7, tol 7, polaiin 7, pcheol 6, pchor 6. Inside paragraphs p is rare (2.7 % of syllable onsets), so a paragraph-initial p is a known oddity that is usually explained as a decorative capital.  
+- (C) **Readings of the opener, if it is a word and not a capital:**  
+  - 佛 "Buddha" (Middle Chinese bjut, Min put/hut, Cantonese fat): sutra paragraphs open with 佛言/佛告 "the Buddha said/told". pol 󿐡󿐔󿐚 = pᵊ-oˡ ≈ put/fo. 34 of the 54 p/f + o words stand at a paragraph start.  
+  - 凡 fán "in general, every" (Middle Chinese bjuwm): the usual opener of Chinese recipe and medical rules.  
+  - Islamic bi-smi (b-s-m): every chapter starts with bismillah. p is the nearest letter for b.  
+  - t 󿐣 (23 %): 治 "treats" (Middle Chinese ɖɨ), the second slot of a Bencao entry, or 又 "further".  
+- None of these is tested. A test would need the opener to change with the section: Buddhist 佛 should not open herbal recipes, 凡/治 should. Herbal paragraphs start with p 6 % of the time, others 7 %, by the transcription's own paragraph flags. That count used the corpus's para_start flag, which marks many line starts, so it needs a recount with <%> paragraphs only.  
