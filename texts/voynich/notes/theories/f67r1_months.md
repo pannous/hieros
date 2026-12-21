@@ -23,6 +23,30 @@ Name-to-name similarity matrix of each calendar vs the labels' matrix, best of 2
 - 20 tests: two p < 0.05 are what chance gives (Bonferroni threshold 0.0025) → no calendar fits significantly  
 - the best (Hebrew, clockwise from label 9): Nisan ykeeody · Iyyar okeol sal · Sivan okeey sar · Tammuz dalary · Av otaldy · Elul otoky · Tishrei seeaiir · Cheshvan ykees ary · Kislev sosaiir · Tevet oteey dar · Shevat yto daiir · Adar sheosam — the look-alike pair Tevet/Shevat lands on the look-alike pair oteey dar / yto daiir; Hebrew and Syriac share Babylonian-derived names, so they are not two independent hits, and Babylonian itself is at chance (0.44)  
 
+## Arabic lens: Syriac-Arabic months on the whole labels (2026-12-21, probes/calendar_names.py)  
+The first run compared only the first word of each label, so dar, ary, sar, sal and daiir were never seen. Rerun on all words of each label, with the current key (d = n or d, ch = h/q or ch), against whole label lines from other pages:  
+- Syriac-Arabic months (the Levant calendar of Arabic: nīsān … ādhār) are the best of 15 sets, summed similarity 5.83 vs 4.52, p 0.013. Next: Persian signs 0.023, Hebrew months 0.037, lunar mansions 0.053. Not significant after 15 tests (threshold 0.0033).  
+- Both good alignments run counterclockwise in ZL label order and differ by one step:  
+
+| month | best alignment | fit | one step on | fit |  
+|---|---|---|---|---|  
+| nīsān | oteey dar | 0.33 | sosaiir | 0.33 |  
+| ayyār | sosaiir | 0.5 | ykees **ary** | 1.0 |  
+| ḥazīrān | ykees ary | 0.5 | **seeaiir** (zīrān) | 0.5 |  
+| tammūz | seeaiir | 0.33 | otoky | 0.33 |  
+| āb | otoky | 0 | otaldy | 0 |  
+| aylūl | otaldy | 0.33 | dalary | 0.33 |  
+| tishrīn I | dalary | 0.5 | okeey **sar** | 0.5 |  
+| tishrīn II | okeey sar | 0.5 | okeol **sal** | 0.25 |  
+| kānūn I | okeol sal | 0.5 | **ykeeody** (k-n) | 1.0 |  
+| kānūn II | **ykeeody** (k-n) | 1.0 | sheosam | 0 |  
+| shubāṭ | **sheosam** (sh-) | 0.33 | yto daiir | 0.33 |  
+| ādhār | yto **daiir** (d-r) | 1.0 | oteey **dar** | 1.0 |  
+
+- (C) What holds in both: ādhār lands on one of the two d-r labels, kānūn on ykeeody (k + n), the two tishrīns on the look-alike pair okeey sar / okeol sal (the only two months that share a name sit on the only two labels of the same form).  
+- Against: dar (300 tokens), sar and sal are common words; āb gets nothing; the Hebrew set (same Babylonian names) is weaker.  
+- (C) The red ring of f67r2 through the same lens: no Arabic month names. Single look-alikes only: aram (line 1) ≈ muḥarram, ykaly ≈ iklīl (lunar mansion 17), chkchdar ≈ ādhār. Its 28 words in 12 sectors match the 28 lunar mansions in count (2⅓ per sign), but the words are common ones (okar 135, kchy, ykar 34), not 28 names.  
+
 ## f67r2: y- = 月 "month"? (2026-12-21)  
 f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word groups. The user's mnemonic is y 󿐗 ≈ 月 yuè (Middle Chinese ŋjwot, our y = ŋ-).  
 - (C) **The red ring uses y- where o- is normal.** 9 of its 28 words start with y (32 %, sky labels 6.2 %, binomial p ≈ 3 × 10⁻⁵). All 9 are yk-: of the ring's yk-/ok- words, 9 of 12 are yk-, against 17.7 % in sky labels (p ≈ 2 × 10⁻⁵).  
@@ -36,4 +60,5 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
   - yk- on the red month ring = 月建 yuè jiàn "the month's branch", the almanac term that names each month by its earthly branch. It puts 月 first and is written in front of each of the 12 months.  
   - yt- on the face labels = 月頭 yuè tóu "beginning of the month" (yto- = ŋ·t󿐔ᶥ: t + o ≈ tóu), or 月天 yuè tiān "moon deity".  
   This reads the two rings as two kinds of month data: the outer ring names the months (月建 + branch), the inner one marks their start.  
+- (U) The user distrusts one-character-per-word readings like this: the long zodiac matches were much better evidence.  
 - Next test: does y- also take the place of o- on the other rings that hold 12 or 30 items?  

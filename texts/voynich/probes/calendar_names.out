@@ -1,36 +1,35 @@
 Bonferroni threshold for 15 name sets: p < 0.0033
 
 ## 1  zodiac pages: mean rank of the own page (1 = best of 12 pages; lower is better)
-  Arabic signs             own page rank  5.67   null  6.52   p 0.087
-  Persian signs            own page rank  6.83   null  6.49   p 0.689
-  Hebrew signs             own page rank  5.75   null  6.50   p 0.137
-  Latin signs              own page rank  6.00   null  6.50   p 0.263
-  Greek signs              own page rank  6.25   null  6.49   p 0.358
-  Persian months           own page rank  6.08   null  6.50   p 0.290
-  Syriac-Arabic months     own page rank  5.17   null  6.48   p 0.056
-  Hebrew months            own page rank  5.42   null  6.52   p 0.067
-  Chinese signs (Tang)     own page rank  6.92   null  6.50   p 0.691
-  Chinese solar terms      own page rank  7.08   null  6.51   p 0.757
-  Chinese branches         own page rank  8.33   null  6.48   p 0.988
-  Chinese animals          own page rank  7.00   null  6.50   p 0.833
-  Chinese month numerals   own page rank  6.25   null  6.49   p 0.409
-  Arabic lunar mansions    own page rank  6.42   null  6.50   p 0.406
-  Turkic animals           own page rank  6.08   null  6.50   p 0.297
+  Arabic signs             own page rank  5.58   null  6.51   p 0.056
+  Persian signs            own page rank  6.67   null  6.49   p 0.592
+  Hebrew signs             own page rank  5.33   null  6.50   p 0.074
+  Latin signs              own page rank  6.25   null  6.49   p 0.439
+  Greek signs              own page rank  5.33   null  6.49   p 0.070
+  Persian months           own page rank  5.58   null  6.50   p 0.083
+  Syriac-Arabic months     own page rank  5.75   null  6.49   p 0.154
+  Hebrew months            own page rank  5.50   null  6.51   p 0.075
+  Chinese signs (Tang)     own page rank  6.00   null  6.50   p 0.257
+  Chinese solar terms      own page rank  6.00   null  6.51   p 0.312
+  Chinese branches         own page rank  7.83   null  6.48   p 0.955
+  Chinese animals          own page rank  6.83   null  6.50   p 0.829
+  Chinese month numerals   own page rank  5.75   null  6.49   p 0.193
+  Arabic lunar mansions    own page rank  6.33   null  6.50   p 0.273
+  Turkic animals           own page rank  6.25   null  6.49   p 0.384
 
 ## 2  f67r1 labels in order: summed similarity, best of 24 alignments (higher is better)
-  Arabic signs              4.50   null  3.71   p 0.070
-  Persian signs             4.08   null  3.49   p 0.128
-  Hebrew signs              4.75   null  3.62   p 0.022
-  Latin signs               3.68   null  3.27   p 0.207
-  Greek signs               3.15   null  3.32   p 0.635
-  Persian months            3.95   null  3.15   p 0.062
-  Syriac-Arabic months      3.75   null  3.44   p 0.260
-  Hebrew months             3.17   null  3.00   p 0.365
-  Chinese signs (Tang)      3.58   null  3.82   p 0.693
-  Chinese solar terms       3.01   null  3.25   p 0.726
-  Chinese branches          3.00   null  2.99   p 0.490
-  Chinese animals           3.00   null  3.17   p 0.610
-  Chinese month numerals    3.67   null  3.63   p 0.469
-  Arabic lunar mansions     5.58   null  4.85   p 0.084
-  Turkic animals            3.48   null  3.44   p 0.452
-python3 probes/calendar_names.py  23.95s user 0.33s system 96% cpu 25.241 total
+  Arabic signs              5.33   null  4.78   p 0.151
+  Persian signs             5.42   null  4.33   p 0.023
+  Hebrew signs              5.58   null  4.81   p 0.074
+  Latin signs               4.76   null  4.08   p 0.074
+  Greek signs               4.30   null  4.22   p 0.439
+  Persian months            4.70   null  4.23   p 0.193
+  Syriac-Arabic months      5.83   null  4.52   p 0.013
+  Hebrew months             4.92   null  3.94   p 0.037
+  Chinese signs (Tang)      4.17   null  4.08   p 0.460
+  Chinese solar terms       3.38   null  3.67   p 0.749
+  Chinese branches          4.33   null  3.51   p 0.127
+  Chinese animals           3.50   null  3.77   p 0.650
+  Chinese month numerals    4.67   null  4.15   p 0.186
+  Arabic lunar mansions     6.67   null  5.83   p 0.053
+  Turkic animals            4.12   null  4.55   p 0.777

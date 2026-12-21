@@ -22,7 +22,7 @@ There is no hard criterion: the dialect is unknown and may be unknowable, and ea
 - Calendar names as zodiac page words or as the f67r1 ring labels (2026-12-21, probes/calendar_names.py). The test compared consonant skeletons of 15 name sets with the labels.  
   - The name sets: Arabic, Persian, Hebrew, Latin and Greek signs; Persian, Syriac-Arabic and Hebrew months; Chinese signs, solar terms, branches, animals and month numerals; Arabic lunar mansions; Turkic animals.  
   - None passes the Bonferroni threshold p < 0.0033.  
-  - The Semitic sets lean the right way more often than the others. Zodiac pages: Syriac-Arabic months p 0.056, Hebrew months 0.067, Arabic signs 0.087. f67r1: Hebrew signs p 0.022, lunar mansions 0.084.  
+  - The Semitic sets lean the right way more often than the others. Zodiac pages: Syriac-Arabic months p 0.056, Hebrew months 0.067, Arabic signs 0.087. f67r1: Hebrew signs p 0.022, lunar mansions 0.084. Rerun on whole labels with the current key: Syriac-Arabic months p 0.013 best, Hebrew signs 0.074 (theories/f67r1_months.md, Arabic lens).  
   - Every Chinese set is at p ≥ 0.4.  
   - The lunar mansions on the zodiac pages give p 0.41.  
 

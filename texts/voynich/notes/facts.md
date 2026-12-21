@@ -466,6 +466,9 @@ Candidate spellings under the current key; sky = zodiac, cosmological and astron
 - Placement in the Rosettes: the nine circles form a 3 × 3 grid, like the Chinese nine palaces (九宮: centre + eight directions). Direction words do not sit in the matching circles: the centre (5) has opy ×2 and opchees (北?), and okody (中?) is in circles 2 and 7. Only 6–29 labels per circle.  
 - f85r2 and f86v3 have four paragraphs marked N/E/S/W by page position. Their first words are paragraph-initial gallows forms (f86v3: tchedy, tshedal, toeeedchy, tchol), so they cannot be read as direction names.  
 
+- Direction words next to each other (probes/directions.py; each page's words shuffled among its lines, 1,000 times): Chinese pairs directions constantly (東南, 西北, 東西, 南北), so direction syllables should neighbour each other. They do not. 東南 11 vs 9.5, 西北 19 vs 19.0, 南北 8 vs 6.4, 東西 12 vs 18.3 (below chance); all pairs 137 vs 141. Lines with ≥ 3 different directions: 107 vs 122. The one surplus, 東中 33 vs 21.8 (p 0.014), is the k/t twin habit (okedy next to otedy), not directions.  
+- Syllable spellings used: 東 t + əŋ/oŋ/uaŋ (otedy, oteedy, tedy …), 南 nᵈ + an/am/uan (dain, dam, dan), 西 s/ʂ + (ə/e)iᵝ (shey, sheey, shy), 北 p(ʰ) + (ə)iᵝ (opchey, cphy, opy), 中 k + əŋ/oŋ/uaŋ (okedy, okeedy, keedy).  
+
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 

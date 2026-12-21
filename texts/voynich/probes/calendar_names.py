@@ -3,8 +3,10 @@
 (beliefs.md → Current sound mapping). Vowels are ignored on both sides; one class covers k/g/h, t/d, p/b …
 1  zodiac pages: does each page carry words closer to ITS sign's name than to the other signs' names?
    statistic = mean rank of the own page among all pages for each name; null = page↔sign shuffled
-2  f67r1: the 12 radial labels in order against 12-name sets, best of 24 rotations/directions; null = random label sets
+2  f67r1: the 12 radial labels (all their words) in order against 12-name sets, best of 24 rotations/directions;
+   null = 12 random whole label lines from other pages
 Non-Chinese names romanized from memory; Chinese names read through Unihan (Mandarin, Cantonese)."""
+import itertools
 import random
 import re
 from collections import defaultdict
@@ -18,8 +20,8 @@ SEED = 1
 PERMUTATIONS = 10_000
 RANDOM_LABEL_SETS = 2_000
 MIN_SKELETON = 2
-F67R1_LABELS = ["otaldy", "otoky", "seeaiir", "ykees", "sosaiir", "oteey", "yto", "sheosam", "ykeeody", "okeol",
-                "okeey", "dalary"]  # ZL lines 8–19, first word of each label (theories/f67r1_months.md)
+F67R1_LABELS = ["otaldy", "otoky", "seeaiir", "ykees ary", "sosaiir", "oteey dar", "yto daiir", "sheosam", "ykeeody",
+                "okeol sal", "okeey sar", "dalary"]  # ZL lines 8–19, whole labels; a name may sit in any word of its label
 SIGNS = ["aries", "taurus", "gemini", "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn",
          "aquarius", "pisces"]
 ZODIAC_PAGES = {"f70v2": "pisces", "f70v1": "aries", "f71r": "aries", "f71v": "taurus", "f72r1": "taurus",
@@ -55,9 +57,12 @@ LETTER_CLASSES = [("dh", "T"), ("kh", "K"), ("gh", "K"), ("sh", "S"), ("ch", "TS
                   ("z", "S"), ("j", "TS"), ("f", "F"), ("v", "F"), ("m", "M"), ("n", "N"), ("l", "L"), ("r", "R")]
 PINYIN_CLASSES = [("zh", "TS"), ("ch", "TS"), ("sh", "S"), ("ng", "NG"), ("j", "TS"), ("q", "TS"), ("x", "S"),
                   ("z", "TS"), ("c", "TS"), ("r", "R")]  # pinyin letters that differ from the general table
-EVA_CLASSES = [("ckh", "K"), ("cth", "T"), ("cph", "P"), ("cfh", "P"), ("ch", "TS"), ("sh", "S"), ("iin", "N"),
-               ("in", "N"), ("dy", "NG"), ("qo", ""), ("k", "K"), ("t", "T"), ("p", "P"), ("f", "F"), ("d", "N"),
+EVA_CLASSES = [("ckh", "K"), ("cth", "T"), ("cph", "P"), ("cfh", "P"), ("sh", "S"), ("iin", "N"),
+               ("in", "N"), ("dy", "NG"), ("qo", ""), ("k", "K"), ("t", "T"), ("p", "P"), ("f", "F"),
                ("l", "L"), ("r", "R"), ("s", "S"), ("m", "M"), ("g", "NG")]
+# signs with two readings under the current key (beliefs.md): every combination is tried, on both sides of the test
+EVA_AMBIGUOUS = {"ch": ("TS", "K"),  # breathy key: ch alone = h/q (K) or ch/c (TS)
+                 "d": ("N", "T")}  # d = nᵈ, the Late Tang post-stopped nasal: n or d
 
 
 def skeleton(text, table):
@@ -70,9 +75,19 @@ def skeleton(text, table):
     return tuple(out)
 
 
-def eva_skeleton(word):
-    word = re.sub(r"^y", "", re.sub(r"^q?o", "", word))  # prefixes and onset ŋ- carry no consonant of the name
-    return skeleton(word, EVA_CLASSES)
+@cache
+def eva_skeletons(word):
+    """the word's skeleton under every reading of its ambiguous signs; prefixes and onset ŋ- carry no consonant of the name"""
+    word = re.sub(r"^y", "", re.sub(r"^q?o", "", word))
+    signs = list(EVA_AMBIGUOUS)
+    tables = [[(sign, choice[signs.index(sign)]) for sign in signs] + EVA_CLASSES
+              for choice in itertools.product(*EVA_AMBIGUOUS.values())]
+    return tuple({skeleton(word, table) for table in tables})
+
+
+def label_skeletons(label):
+    """all skeletons of all words of a label"""
+    return tuple(s for word in label.split() for s in eva_skeletons(word))
 
 
 def chinese_skeletons(characters):
@@ -103,15 +118,15 @@ def lcs(a, b):
     return table[-1][-1]
 
 
-def similarity(name_variants, word_skeleton):
-    """shared consonant classes in order, over the longer skeleton (0 … 1), best variety"""
-    return max(lcs(n, word_skeleton) / max(len(n), len(word_skeleton)) for n in name_variants if n)
+def similarity(name_variants, word_variants):
+    """shared consonant classes in order, over the longer skeleton (0 … 1), best variety and best reading"""
+    return max((lcs(n, w) / max(len(n), len(w)) for n in name_variants if n for w in word_variants if w), default=0.0)
 
 
 def page_words():
     words = defaultdict(set)
     for t in tokens():
-        if t.folio in ZODIAC_PAGES and len(s := eva_skeleton(t.word)) >= MIN_SKELETON:
+        if t.folio in ZODIAC_PAGES and len((s := eva_skeletons(t.word))[0]) >= MIN_SKELETON:
             words[t.folio].add(s)
     return words
 
@@ -150,7 +165,7 @@ def ordered_score(name_variants, labels):
 
 def f67r1_test(name_set, label_pool, rng):
     names = [name_skeletons(n) for n in name_set.split()]
-    observed = ordered_score(names, [eva_skeleton(w) for w in F67R1_LABELS])
+    observed = ordered_score(names, [label_skeletons(label) for label in F67R1_LABELS])
     null = [ordered_score(names, rng.sample(label_pool, len(F67R1_LABELS))) for _ in range(RANDOM_LABEL_SETS)]
     return observed, sum(null) / len(null), sum(n >= observed for n in null) / len(null)
 
@@ -158,8 +173,11 @@ def f67r1_test(name_set, label_pool, rng):
 def main():
     rng = random.Random(SEED)
     words = page_words()
-    label_pool = [eva_skeleton(t.word) for t in tokens() if t.locus.startswith(("L", "R")) and t.line_pos in
-                  ("first", "only")]
+    label_lines = defaultdict(list)  # every label line elsewhere, as whole labels like F67R1_LABELS
+    for t in tokens():
+        if t.locus.startswith(("L", "R")) and t.folio != "f67r1":
+            label_lines[(t.folio, t.line)].append(t.word)
+    label_pool = [label_skeletons(" ".join(words)) for words in label_lines.values()]
     tests = len(NAME_SETS)
     print(f"Bonferroni threshold for {tests} name sets: p < {0.05 / tests:.4f}")
     print("\n## 1  zodiac pages: mean rank of the own page (1 = best of 12 pages; lower is better)")
