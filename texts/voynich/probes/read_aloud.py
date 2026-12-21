@@ -13,13 +13,14 @@ from voynich_corpus import tokens
 UNICODE_TABLE = Path(__file__).resolve().parent.parent / "voynich_to_unicode.py"
 UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|eo|.")
 PREFIXES = {"qo", "q", "o"}  # a- is no prefix: aly, ary are the syllables al, ar (user 2026-12-21)  # stripped only before an onset consonant
-PREFIX_SOUNDS = {"o": "yi-"}  # user 2026-12-21; the others stay unread, in brackets
+O_SOUND = "Vᶥ"  # 󿐔: consonant v or y (V = decided later) + a small i; user 2026-12-21
+PREFIX_SOUNDS = {"o": O_SOUND + "-"}  # the others stay unread, in brackets
 ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ", "ch": "tɕ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "l", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
 INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
-VOWELS = {"a": "a", "o": "vι", "e": "ə", "ee": "e", "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
+VOWELS = {"a": "a", "o": O_SOUND, "e": "ə", "ee": "e", "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
 SYLLABLE_BREAK = "·"
 # word endings read as one rhyme (sound_classes.py coda_rhymes, consolidated with the user 2026-12-21); longest first
 RHYME_ENDINGS = [(("ee", "dy"), "uaŋ"), (("e", "dy"), "əŋ"), (("o", "dy"), "əŋ"), (("a", "iin"), "ian"),
