@@ -32,3 +32,6 @@ There is no hard criterion: the dialect is unknown and may be unknowable, and ea
 - Final y read as -p everywhere: the coda fit drops from 0.265 to 0.481. Still open as a reading inside loans only (okary = ʿaqrab).  
 - Final o read as nasal -n (from osarsheeeo = sartan): 0.265 → 0.292. Final eo/eeo alone: 0.273.  
 - Source: facts.md → Coda variants from the zodiac loans.  
+
+## Chinese content words by section (2026-12-21)  
+- 草 cho, 花 chain, 水 shey, 根 kain, number words: no section or sequence signal once the Currier A/B spelling effect is controlled (facts.md → Numbers, planets, body and plant words by section). Leads kept open: f67r2 y- words as 月 "month"; 東 oteody and 中 okeody on the sky pages.  

@@ -481,6 +481,14 @@ Running text, words between two neighbours on the same line. "Alike" means the t
 
 ar and or seldom end a line, as a connective would. They do not join look-alike words.  
 
+## Numbers, planets, body and plant words by section (2026-12-21)  
+- **Numbers** under the current key: 一 y (295), 二 ar/or (397/378; also "and", 而 ér is its homophone), 三 sain/saiin (62/119), 四 sy/shy, 五 o (193), 六 ol (552), 七 chy (145, ch = q), 八 pa (none), 九 ko/keo (13), 十 shy/shey. Pairs of these words come at most 2.3× their expected rate (or+ar 9 against 3.9). Short words in general cluster with short words, so this is no number signal.  
+- **Section words** (herbal = H+P 35.3 %, bio 16.5 %):  
+  - cho 󿐌󿐏󿐔 (草 cǎo "herb") 68 % herbal; chain 󿐌󿐏󿐐󿐀󿐁 (花 huā) 58 % herbal (19 tokens). But every ch-o word leans the same way (chol 67 %, chor 84 %, chody 63 %): this is the Currier A spelling of the herbal pages, not meaning.  
+  - shey 󿐊󿐏󿐆󿐗 (水 shuǐ "water") 30 % in the bath pages, against shedy 51 %: below its own family.  
+  - kain 󿐢󿐐󿐀󿐁 (根 gēn "root"): 6 % herbal, the opposite of the prediction.  
+- **f67r2** (12 sectors, 12 moon or planet faces, red outer ring): 7 of the 12 red items start with y- (ykshy, ykecho, ykeody, ykchy, ykar, ykees …). Word-initial y is rare elsewhere (y- opens 2.9 % of syllables). Middle Chinese 月 "moon, month" is ŋjwot, and y = ŋ-: possibly a month word in front of each sector. Lead, not tested.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
