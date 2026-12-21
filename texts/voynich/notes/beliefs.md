@@ -90,7 +90,8 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐆󿐆 | ee | e/i (56 %) | before -dy 24 %, before -y 31 % (systematic match, sound_classes.py vowel_maps: consensus of Mandarin, Cantonese, Sino-Vietnamese, Tang; consolidated with the user 2026-12-21) |  
   | 󿐆󿐔 | eo | o (53 %) |(systematic match, sound_classes.py vowel_maps: consensus of Mandarin, Cantonese, Sino-Vietnamese, Tang; consolidated with the user 2026-12-21) |  
   | — | no vowel sign | syllabic consonant (apical ɿ ʅ of zi si shi ri) or ə (-en) | before -iin 17 %, before -y 37 % |  
-  | 󿐝󿐔 󿐔 󿐐 | qo-, o-, a- | prefixes, not onsets | assumed |  
+  | 󿐔 | o- (prefix) | yi- (user, 2026-12-21) | decided |  
+  | 󿐝󿐔 󿐐 | qo-, a- | prefixes, not onsets | assumed |  
   | — | — | m- onset | no candidate yet |  
 
 - (U) v101 9 (EVA y, 󿐗) = g; under the Chinese assumption the only fitting sound is ŋ (2026-12-21, on 9hcco89 = ZL ykeeody)  

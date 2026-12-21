@@ -13,6 +13,7 @@ from voynich_corpus import tokens
 UNICODE_TABLE = Path(__file__).resolve().parent.parent / "voynich_to_unicode.py"
 UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|eo|.")
 PREFIXES = {"qo", "q", "o", "a"}  # stripped only before an onset consonant
+PREFIX_SOUNDS = {"o": "yi-"}  # user 2026-12-21; the others stay unread, in brackets
 ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ", "ch": "tɕ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "r", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
@@ -33,7 +34,7 @@ def read(word):
     units = UNITS.findall(word)
     sounds, start = [], 0
     if len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS:  # o + final r is a vowel and coda
-        sounds, start = [f"({units[0]})"], 1
+        sounds, start = [PREFIX_SOUNDS.get(units[0], f"({units[0]})")], 1
     for i in range(start, len(units)):
         unit, last = units[i], i == len(units) - 1
         follows_vowel = i + 1 < len(units) and units[i + 1] in VOWELS
