@@ -156,3 +156,6 @@ NOT FULL BELIEVS (yet?)
 
 - (U) Syllables without a vowel sign are no problem: Chinese has syllabic sounds (zi, si, shi, ri) and final -r (2026-12-21)  
 - (C) Agreed, and EVA shows it where Chinese does: the vowel-less EVA syllables cluster before -y 󿐗 (37 %: chy 󿐌󿐏󿐗, shy 󿐊󿐏󿐗) and -iin 󿐀󿐀󿐁 (17 %), and Mandarin has the apical vowel in 10–15 % of syllables after exactly the sibilants and affricates (EVA ch 󿐌󿐏, sh 󿐊󿐏). Vowels by the sound before each coda (sound_classes.py nuclei): a 󿐐 = a, o 󿐔 = o, e 󿐆 = ə, ee 󿐆󿐆 = i. Gap: EVA has almost no a 󿐐 before -dy 󿐉󿐗, while -ang/-iang/-uang are about a third of Mandarin -ng; -ang is not hiding in -aiin either, since EVA -n (18.8 %) already equals Mandarin -n (18.5 %)  
+
+- (U) p 󿐡 carries an inherent vowel, pᵘ, unless another vowel follows (2026-12-21)  
+- (C) Supported by position: p 󿐡 stands directly before a consonant in 60 % of cases (764 of them before ch 󿐌󿐏: pch 󿐡󿐌󿐏), f 󿐠 in 51 %, against k 󿐢 14 %, t 󿐣 20 %, ch 󿐌󿐏 11 %. So p 󿐡 and f 󿐠 mostly stand without a written vowel, as an inherent-vowel sign would; read_aloud.py writes pᵘ, fᵘ. Caveat: p 󿐡 and f 󿐠 crowd into the first line of paragraphs, so pch 󿐡󿐌󿐏 may also be a fixed paragraph-opening word  

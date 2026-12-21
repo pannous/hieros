@@ -17,6 +17,7 @@ ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": "n", "l": "l", "r": "ʐ",
           "y": "ŋ", "ckh": "tsʰ", "cth": "tsʰ", "cph": "tsʰ", "cfh": "tsʰ"}
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "r", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
+INHERENT_VOWEL = {"p": "ᵘ", "f": "ᵘ"}  # user: p carries u unless a vowel follows (p, f: 60 %, 51 % before a consonant)
 VOWELS = {"a": "a", "o": "o", "e": "ə", "ee": "i", "eee": "iː"}  # sound_classes.py nuclei()
 SYLLABLE_BREAK = "·"
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
@@ -35,12 +36,14 @@ def read(word):
         sounds, start = [f"({units[0]})"], 1
     for i in range(start, len(units)):
         unit, last = units[i], i == len(units) - 1
+        follows_vowel = i + 1 < len(units) and units[i + 1] in VOWELS
+        inherent = "" if follows_vowel else INHERENT_VOWEL.get(unit, "")
         if i == start and unit in ONSETS:
-            sounds.append(ONSETS[unit])
+            sounds.append(ONSETS[unit] + inherent)
         elif last and unit in CODAS:
             sounds.append(CODAS[unit])
         elif unit in ONSETS and unit not in WORD_INITIAL_ONLY:  # a new syllable inside the word (Chinese has no clusters)
-            sounds.append(SYLLABLE_BREAK + ONSETS[unit])
+            sounds.append(SYLLABLE_BREAK + ONSETS[unit] + inherent)
         else:
             sounds.append(MEDIAL.get(unit, VOWELS.get(unit, unit)))
     return "".join(sounds)
