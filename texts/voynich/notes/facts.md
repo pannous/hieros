@@ -441,6 +441,7 @@ Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265
   | final l open, r = stop -t/-k | 0.185 | **0.099** | 0.100 | 0.097 | **0.093** | **0.115** |  
 
   With -l and -r read as open endings, the EVA codas match Mandarin almost exactly: open 64.2 % against 63.7, N 15.4 against 18.5, NG 17.8 against 17.1. With one of them read as the entering stop, they match the southern varieties and Tang at about 0.10.  
+- Which vowel comes before final l/r: after a, r is 57 %; after o, 40 %; after eo, 33 %; after ai, 96 %; after i, 93 %. The common vowels take both marks, so the l/r choice is not set by the vowel. That leaves room for tone. -air/-iir (624 words) are the r-twins of -ain/-iin.  
 
 ## Final y 󿐗 as -i (2026-12-21)  
 - EVA words ending in y but not dy: 22.8 % of all words. Before the y: ey 5.5 %, eey 4.5 %, ch/sh/benched + y 5.7 %, ky 1.9 %, ly 1.3 %, ty 1.1 %; ay and oy are almost absent.  
