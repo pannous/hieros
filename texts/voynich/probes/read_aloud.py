@@ -15,8 +15,9 @@ UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|eo|.")
 PREFIXES = {"qo", "q", "o"}  # a- is no prefix: aly, ary are the syllables al, ar (user 2026-12-21)  # stripped only before an onset consonant
 O_SOUND = "󿐔ᶥ"  # the glyph itself + a small i: its consonant (v or y) is decided later; user 2026-12-21
 PREFIX_SOUNDS = {"o": O_SOUND + "-"}  # the others stay unread, in brackets
+ASPIRATION = "ch"  # 󿐌󿐏 is aspiration, not a consonant (user 2026-12-21; earlier tɕ); the bench of cth ckh cph cfh
 NASAL_ONSET = "N"  # d 󿐉 opens with n- or m- (one sign for both, user 2026-12-21)
-ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": "tɕ", "sh": "ʂ", "s": "s",
+ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": "ʰ", "sh": "ʂ", "s": "s",
           "y": "ŋ", "ckh": "kʰ", "cth": "tʰ", "cph": "pʰ", "cfh": "pʰ"}  # benched = aspirated (user 2026-12-21)
 CODAS = {"dy": "ŋ", "iin": "n", "in": "n", "m": "m", "l": "l", "r": "r", "y": "ᵑ"}  # final y: ŋ or open
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
@@ -66,6 +67,8 @@ def read(word):
             sounds.append(ONSETS[unit] + inherent)
         elif last and unit in CODAS:
             sounds.append(CODAS[unit])
+        elif unit == ASPIRATION and i > start and units[i - 1] in ONSETS:  # pch kch tch: the consonant is aspirated
+            sounds[-1] = sounds[-1].removesuffix(INHERENT_VOWEL.get(units[i - 1], "")) + ONSETS[unit]
         elif unit in ONSETS and unit not in WORD_INITIAL_ONLY:  # a new syllable inside the word (Chinese has no clusters)
             sounds.append(SYLLABLE_BREAK + ONSETS[unit] + inherent)
         else:

@@ -377,6 +377,18 @@ Test: put a common sign in place of the rare one and count how many of the resul
 
   The Voynich order t > p > k is the Cantonese order. Mandarin has k ≈ t > p. The Voynich rates are about half the Cantonese ones.  
 
+## ch 󿐌󿐏 as aspiration (2026-12-21)  
+- p 󿐡 is followed directly by ch in 52 % of cases, f 󿐠 in 45 %, t in 16 %, k in 10 %. pch/kch/tch would then be the written-out aspirates, and the benched cph/ckh/cth the same as ligatures.  
+- Onset fit, half-L1 against five varieties (Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese, Tang):  
+
+  | reading of ch at a word start | mean | Cantonese |  
+  |---|---|---|  
+  | tɕ (affricate) | 0.208 | 0.147 |  
+  | zero onset | 0.303 | |  
+  | h | 0.339 | |  
+
+  Read as pure aspiration, the Chinese affricates ts/tɕ/tʂ (17–25 % of syllables) are left without a sign.  
+
 # Facts about Marco Polo  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
