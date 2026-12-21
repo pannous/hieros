@@ -83,7 +83,10 @@ def is_foreign(word):
 
 def shown(word):
     reading = read(word)
-    return f"{FOREIGN_MARKS[0]}{reading}{FOREIGN_MARKS[1]}" if is_foreign(word) else reading
+    if not is_foreign(word):
+        return reading
+    loan = reading.replace(SYLLABLE_BREAK, "")  # loans are read as whole words, not syllables (user 2026-12-21)
+    return f"{FOREIGN_MARKS[0]}{loan}{FOREIGN_MARKS[1]}"
 
 
 def main():
