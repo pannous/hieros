@@ -26,3 +26,18 @@ The candidates are listed from the closest fit:
 Tests that would separate them:  
 - An article should prefer the start of a noun phrase, so the word after o- should rarely carry its own prefix.  
 - Honorifics should gather around particular stems.  
+
+## Articles inside Chinese (2026-12-21)  
+- Classical and Middle Chinese have no articles. Vernacular texts grew them:  
+  - 一 yī (+ classifier) works as an indefinite article "a" in vernacular (baihua) texts from the Song and Yuan on. This fits the reading o- = yi-.  
+  - In Cantonese, Wu and Min, a bare classifier before a noun makes it definite: 本書 "the book".  
+- "and/with" in southern varieties starts with k-: Min Nan 佮 kah, 共 kāng. Mandarin has 跟 gēn. If q 󿐝 is k/g, qo- could be "kah + yi" ("and a").  
+- Problem: an indefinite "a" fits running text, but labels and names would rather be bare or definite.  
+
+## Arabic al- reaching Chinese (the al'Hamburger route)  
+- Borrowing with the article fused is common: Spanish and Portuguese algodón, alcohol, almanac, and the star names Aldebaran, Altair.  
+- Arabic star and planet names came with al- into Yuan and Ming astronomy. Jamal al-Din worked at the Yuan court from 1267, the Muslim Astronomical Bureau 回回司天監 was founded, and the Huihui lifa was translated in 1383. Persian works were rendered in Chinese characters.  
+- Hui Muslims wrote Chinese in Arabic script (Xiao'erjing). This is a sphere in which Chinese and Arabic did mix in writing.  
+- Problem: a fused article explains labels (names), but not o- on about 18 % of running words. That needs grammar, not loans.  
+
+So there may be two layers: in labels o- = al- (Arabic names, fused); in running text o- = 一 yi or a classifier (Chinese grammar).  
