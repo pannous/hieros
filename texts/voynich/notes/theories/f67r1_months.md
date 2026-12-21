@@ -32,4 +32,8 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
 - Readings:  
   - 月 + month name: y = "month", the rest names the month. In Chinese, 月 normally follows the number (正月, 二月), but almanac terms like 月建 "the month's branch" put it first.  
   - A scribal swap of the article: y- for o- in this red-ink ring. y- is also high on f69v (16 %) and f70r1 (12.5 %), other circular pages.  
+- (C) **Variant that fits the k/t split:** with the breathy key, k also holds the plain affricate j. Then:  
+  - yk- on the red month ring = 月建 yuè jiàn "the month's branch", the almanac term that names each month by its earthly branch. It puts 月 first and is written in front of each of the 12 months.  
+  - yt- on the face labels = 月頭 yuè tóu "beginning of the month" (yto- = ŋ·t󿐔ᶥ: t + o ≈ tóu), or 月天 yuè tiān "moon deity".  
+  This reads the two rings as two kinds of month data: the outer ring names the months (月建 + branch), the inner one marks their start.  
 - Next test: does y- also take the place of o- on the other rings that hold 12 or 30 items?  
