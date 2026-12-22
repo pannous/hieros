@@ -37,3 +37,13 @@ Four quarters × ~17 positions, a counting sequence. https://voynich.site/folio/
   - For: gives 18 steps without splitting 󿑫; the oldest Chinese 六 is ∧, the shape of 󿐛; 󿐜 = 6 + 1 works as well as 5 + 1  
   - Against: 󿑩 = 11 needs 5 + 6, and its left part (∟ + hook) is no known 5; 1 + 2·5 = 11 would use all three parts but needs Λ = 5, not 6; loses 󿐔 = 1 and the agreement with the f49v column (󿐔 = 1, 󿐛 = 5 beside written Arabic numerals); no sign is seen for step 1  
   - (C) weaker than 5, 6, 10, kept open  
+
+### Web search: number systems with 5, 5+1, 2×5 (or 6, 6+1) (C, 2026-12-22)  
+No system found that matches the whole ring. Partial parallels ("mem." = from memory, not confirmed by the pages read):  
+- **Runic calendar: the best parallel for the whole ring.** Letters in fixed order used as numbers for the 19-year moon cycle: the 16 runes, plus three signs improvised for 17–19 because the alphabet was too short. Computus Runicus (Gotland, 1328). So "familiar letters + a few signs found nowhere else, on a calendar" existed in Europe before the Voynich. Not matching: 19 signs, improvised ones at the end; ours has 17 and its odd ones at 5, 6, 10, 13, 14, 17. https://en.wikipedia.org/wiki/Runic_calendar  
+- **Pentadic numerals** (later Scandinavian calendars): ∩ = 5 ("inverted letter U"), strokes for ones, two U's facing each other = 10. So 5, 5+1 and 2×5 are all built this way. Dating is a problem: mainly modern. https://en.wikipedia.org/wiki/Pentadic_numerals  
+- **Etruscan**: 5 = 𐌡 (Λ), 10 = 𐌢; 6 = Λ + I follows from the additive system, no inscription seen. About 1500 years too early. https://en.wikipedia.org/wiki/Etruscan_numerals  
+- **Cistercian ciphers** (13th–15th c., also on a 14th-c. Picard astrolabe): 7 = 6 + 1 (mem.), the only support found for the 6, 7 variant; but 11 = 10 + 1 there, and the shapes differ. https://en.wikipedia.org/wiki/Cistercian_numerals  
+- **Chinese ∧ = 6**: stated outright only by a speculative Yijing page; bronze age in any case  
+- **Medieval digit 7 = Λ** (mem.), 4 = a loop like 󿐚. R. Sale (voynich.ninja/thread-3957.html) already noted Λ in fifth place = Roman V upside down, and the 4/7 spacing: with 󿐛 = 7, 󿐚 = 4 the ring counts from 3  
+- **Spoken numbers**: Khmer 6 = 5 + 1 but 10 is a separate word; the same switch at 10 is the usual pattern, 10 = "two fives" is rare. https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_51/August_1897/The_Origin_and_Development_of_Number_Systems  
