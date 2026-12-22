@@ -24,7 +24,7 @@ whole (user 2026-12-22: "o keedy two syllables as yesterday") = the syllables ab
 mapped onto whole syllables of the language, word breaks dropped (Chinese has none): a verbose spelling, several
 signs to one sound, becomes visible to the key.
 
-usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables|whole] [--seed N]"""
+usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables|whole] [--seed N] [--chinese novels|technical]"""
 import argparse
 import random
 import re
@@ -43,7 +43,10 @@ MODEL_UNITS = 150_000  # training text of each language model
 CIPHER_UNITS = 60_000  # each half of a disguised calibration text
 BOUNDARY = "#"
 INTERPOLATION = 0.7  # weight of the longer context in the trigram model, the rest backs off
-CHINESE_MODEL_TEXT, CHINESE_CIPHER_TEXT = "西遊記", "紅樓夢"
+# Chinese (model texts, calibration texts) by genre; technical: zh.wikisource 黃帝內經 / 傷寒論 + 神農本草經 (user 2026-12-22:
+# a herbal or medical text may not score well against novels)
+CHINESE_GENRES = {"novels": ([CHINESE["西遊記"]], [CHINESE["紅樓夢"]]),
+                  "technical": (["neijing.txt"], ["shanghan.txt", "bencao.txt"])}
 DIGRAPHS = ["ngh", "ng", "zh", "ch", "sh", "gw", "kw", "kh", "ph", "th", "tr", "nh", "gh", "tsh", "ts", "dz"]
 VARIETIES = {"Mandarin": "kMandarin", "Cantonese": "kCantonese", "Sino-Korean": "kKorean",
              "Sino-Vietnamese": "kVietnamese", "Tang": "kTang"}
@@ -118,10 +121,10 @@ def voynich_word(word, segment):
     return out + [u for onset, rime in syllables for u in onset_rime(onset, rime)]
 
 
-def chinese_stream(text_name, field, segment):
+def chinese_stream(files, field, segment):
     readings = unihan(field)
     stream = []
-    for character in han(CHINESE[text_name]):
+    for character in "".join(han(name) for name in files):
         if segment == "syllables" and character in PARTICLES:
             stream += [character + ARTICLE_MARK, BOUNDARY]
         elif character in readings and (syllable := bare(readings[character])):
@@ -138,12 +141,13 @@ def alphabetic_stream(language, segment):
     return [unit for word in words for unit in alphabetic_word(word, language, segment)]
 
 
-def language_streams(segment):
+def language_streams(segment, genre="novels"):
     """language → (model text, calibration text): Chinese from two novels, the others from two halves of one text"""
     streams = {}
     for name, field in VARIETIES.items():
-        streams[name] = (chinese_stream(CHINESE_MODEL_TEXT, field, segment)[:MODEL_UNITS],
-                         chinese_stream(CHINESE_CIPHER_TEXT, field, segment)[:2 * CIPHER_UNITS])
+        model_files, cipher_files = CHINESE_GENRES[genre]
+        streams[name] = (chinese_stream(model_files, field, segment)[:MODEL_UNITS],
+                         chinese_stream(cipher_files, field, segment)[:2 * CIPHER_UNITS])
     for name in ALPHABETS:
         stream = alphabetic_stream(name, segment)
         half = len(stream) // 2
@@ -284,11 +288,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--segment", choices=list(RESTARTS), default="syllables")
     parser.add_argument("--seed", type=int, default=SEED, help="another seed shows how far the optimizer wanders")
+    parser.add_argument("--chinese", choices=list(CHINESE_GENRES), default="novels")
     args = parser.parse_args()
     segment, restarts = args.segment, RESTARTS[args.segment]
     rng = random.Random(args.seed)
     cut = "syllables" if segment == "whole" else segment
-    streams = language_streams(cut)
+    streams = language_streams(cut, args.chinese)
     voynich = voynich_halves(cut)
     if segment == "whole":
         streams = {name: tuple(map(whole_syllables, pair)) for name, pair in streams.items()}
@@ -300,7 +305,7 @@ def main():
         hidden = disguised(calibration, rng)
         sources[name] = (hidden[:len(hidden) // 2], hidden[len(hidden) // 2:])  # short texts (Hebrew syllables) too
     names = list(streams)
-    print(f"segmentation: {segment}; {equal} units per language model and solved text, the rest pooled")
+    print(f"segmentation: {segment}, Chinese texts: {args.chinese}; {equal} units per language model and solved text, the rest pooled")
     bits, keys = {}, {}
     for name in names:  # one model in memory at a time (whole syllables: 300³ trigrams)
         model = Model(streams[name][0], equal)
