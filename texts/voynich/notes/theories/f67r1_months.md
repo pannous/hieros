@@ -64,3 +64,11 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
   This reads the two rings as two kinds of month data: the outer ring names the months (月建 + branch), the inner one marks their start.  
 - (U) The user distrusts one-character-per-word readings like this: the long zodiac matches were much better evidence.  
 - Next test: does y- also take the place of o- on the other rings that hold 12 or 30 items?  
+
+## Chance test of the Syriac-Arabic month mapping (months.md), 2026-12-22  
+- (U) probes/month_ring_fit.py, month_ring_fit.out. Each ring label was fitted to its month name (Syriac-Arabic or Hebrew form, the better of the two) under our key, using the name_search score, and the fits were averaged over the ring.  
+  - The months.md alignment scores 0.203. Random orders of the 12 months average 0.132, and 5.4 % of them score as high or higher.  
+  - Among the 24 rotations and reflections of the ring it ranks 2nd. The same direction shifted by one month scores 0.216.  
+  - So the ring direction is supported weakly, at about the 5–8 % level, and the starting month is not fixed.  
+  - The order was chosen after looking at the labels, so the true chance level is higher than 5 %.  
+- Weakest pairs: otaldy 󿐔󿐣󿐐󿐚󿐉󿐗 ~ āb and ykees ary 󿐗󿐢󿐆󿐆󿐊 󿐐󿐃󿐗 ~ ayyār, both too short to fit. Best pairs: ykeeody 󿐗󿐢󿐆󿐆󿐔󿐉󿐗 ~ kānūn/kislev 0.62, okeol sal 󿐔󿐢󿐆󿐔󿐚 󿐊󿐐󿐚 ~ tishrīn/cheshvan 0.60.  
