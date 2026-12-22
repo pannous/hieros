@@ -30,6 +30,8 @@ WORDS = {
     "東": (["oteody", "oteeody"], "east; or 冬 winter, the same sound in all six dialects", "sound fits well, meaning not shown, theories/planet_labels.md"),
     "度": (["oteo", "oteeo"], "degree; 30 to a zodiac sign", "new idea, from the zodiac pages"),
     "周": (["cho"], "circuit; in choteey = 周天, the full circle of the sky", "new idea, only as first part, theories/planet_labels.md"),
+    "大": (["dar", "dal", "dair"], "big; in darchedy = 大星, big star", "user's idea, theories/da_big.md"),
+    "那": (["dar", "dal", "da"], "that; the reading of da by our key, d = n", "open, theories/da_big.md"),
     "土": (["oto"], "earth; in otochedy = 土星 Saturn", "user's idea, only as first part"),
     "木": (["dol"], "wood, tree; in dolchedy = 木星 Jupiter", "user's idea"),
 }
