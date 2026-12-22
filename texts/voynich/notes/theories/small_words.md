@@ -47,3 +47,12 @@ Section (0.10 bits per word), the first letter of the next word (0.07) and the p
 - **qo 󿐝󿐔 follows -edy:** the next word begins with q after -eedy 41 %, -edy 39 %, -ody 27 %, -ey 27 %; after ain, aiin, ar, al, or, ol only 5-9 %  
 - **m:** -am is last in the line in 72 %, and qokar 󿐝󿐔󿐢󿐐󿐃 okar 󿐔󿐢󿐐󿐃 otar 󿐔󿐣󿐐󿐃 almost never (2-4 %, all words 12 %). Together qokar 󿐝󿐔󿐢󿐐󿐃 + qokam 󿐝󿐔󿐢󿐐󿐄 13 %, okar 󿐔󿐢󿐐󿐃 + okam 󿐔󿐢󿐐󿐄 16 %, otar 󿐔󿐣󿐐󿐃 + otam 󿐔󿐣󿐐󿐄 19 %. Every other ending gives similar sums, so this does not show m = r; it agrees with facts.md: -am is a line-end shorthand for a + any ending  
 - short words in -y stand at the line end more often: dy 󿐉󿐗 35 %, oky 󿐔󿐢󿐗 oty 󿐔󿐣󿐗 24 %, qoky 󿐝󿐔󿐢󿐗 19 %; chedy 󿐌󿐏󿐆󿐉󿐗 7 %  
+
+## al 󿐐󿐚 ar 󿐐󿐃 ain 󿐐󿐀󿐁 as numbers? (user's question, 2026-12-22) (U)  
+Probe: number_words.py (+ .out); sounds of the numbers in about 1,550 dialect tables.  
+- **Chinese 二 "two": ar 󿐐󿐃 and al 󿐐󿐚.** ɚ 187 tables, ər 88, ɐr 8, əl 5, ar 4. **三 "three" = an** in 25 tables. 一 "one" is ʔir at Dunhuang. No Chinese number sounds like ain  
+- **Tamil (Dravidian), from general knowledge:** nāl- 4, ain-tu 5, āṟ-u 6. By our key dal 󿐉󿐐󿐚 = nal, so dal 󿐉󿐐󿐚 ain 󿐐󿐀󿐁 ar 󿐐󿐃 would be 4 5 6. The best set of three in one language; Polo describes the Tamil coast (Maabar)  
+- German ain = "one" in Bavarian and Swabian spelling of the 15th century, from general knowledge; al and ar are no numbers there  
+- **Against, in the text:** they never begin a line and lean on the word before; not before 月 okar 󿐔󿐢󿐐󿐃 (9, expected 13), as a Chinese number should be; next to 度 oteo 󿐔󿐣󿐆󿐔 only 3; rows such as ar 󿐐󿐃 al 󿐐󿐚 ar 󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 (f113v) or al 󿐐󿐚 ar 󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 ar 󿐐󿐃 ain 󿐐󿐀󿐁 (f76r) do not count up; as one-word labels only air 󿐐󿐀󿐃, ar 󿐐󿐃, ain 󿐐󿐀󿐁 once each  
+- ar 󿐐󿐃 after okar 󿐔󿐢󿐐󿐃 18 times is no evidence: ar often follows any word in -r  
+- strokes between a and n: 118, 1,668, 3,905, 119 for 0, 1, 2, 3. Numbers in use would be commonest at 1 and then fall  

@@ -1,0 +1,41 @@
+i-strokes between a and the last sign: all words (standing alone)
+  a…n: 0 118 (5)  i 1668 (116)  ii 3905 (505)  iii 119 (47)  iiii 0 (0)
+  a…r: 0 2806 (403)  i 476 (84)  ii 117 (29)  iii 0 (0)  iiii 0 (0)
+  a…l: 0 2112 (261)  i 21 (5)  ii 6 (1)  iii 2 (1)  iiii 0 (0)
+  a…m: 0 781 (86)  i 43 (7)  ii 10 (1)  iii 0 (0)  iiii 0 (0)
+
+small words straight before / after the word that would be counted (observed, expected)
+  月 okar: before 9 (13) {'al': 3, 'aiin': 3, 'am': 1, 'ar': 1}   after 34 (14) {'ar': 18, 'am': 5, 'al': 5, 'ain': 2}
+  度 oteo: before 2 (1) {'aiin': 2}   after 1 (1) {'ar': 1}
+  天 oteey: before 12 (9) {'aiin': 6, 'ar': 3, 'al': 2, 'aiiin': 1}   after 2 (9) {'aiin': 1, 'ar': 1}
+  control chol: before 9 (15) {'al': 3, 'aiin': 3, 'aiiin': 1, 'aiir': 1}   after 6 (16) {'ar': 2, 'air': 2, 'aiin': 1, 'al': 1}
+  control chedy: before 15 (20) {'al': 6, 'aiin': 3, 'ar': 3, 'air': 1}   after 3 (19) {'am': 1, 'ar': 1, 'aiiin': 1}
+  control daiin: before 5 (27) {'ar': 3, 'al': 1, 'aiin': 1}   after 11 (29) {'al': 5, 'ar': 3, 'aiin': 2, 'am': 1}
+
+three or more in a row
+  f58v.24: … okor [air ain ar] als
+  f72v2.33: … otes [al al ar] chetolain
+  f76r.15: … okees [al ar aiin ar ain] chckheed
+  f86v3.4: … yteeey [ar aiin ar am] 
+  f89r2.28: … r [ain ar ain] ol
+  f104r.20: … cheeekan [ar ain ar] alam
+  f111v.36: … qokar [ar ar ain] olr
+  f112r.32: … sor [ar al ar] s
+  f113v.2: … oteol [ar al ar aiin] okal
+  f114r.38: … raiin [ar ain aiin al] chol
+
+same last sign, one after the other: {'ar → ar': 8, 'ar → air': 7, 'al → al': 3, 'air → ar': 2, 'air → air': 1, 'ar → aiir': 1, 'aiim → am': 1, 'ain → aiiin': 1, 'ain → aiin': 1, 'aiir → ar': 1, 'ain → ain': 1}
+alone as a label: [('air', 1), ('ar', 1), ('ain', 1)]
+
+一 it | ih | it | jat | ʔʲit | ʔir
+二 ji | r | ŋi | ji | ɲi | ʑi
+三 sam | se | sam | saam | sɑm | sam
+四 si | sy | si | sei | sʲi | si
+五 goo | u | ŋ | ŋ | ɴu | gu
+六 lak | loh | liuk | luk | lˠɨwk | lug
+七 tshit | chih | tsʰit | cat | tsʲʰit | tsʰir
+八 pat | pah | pat | baat | pat | par
+九 kau | cieu | kiu | gau | kˠɨw | gjiɦu
+十 sip | zeh | ʃip | sap | dʑip | ɕib
+廿 jiap | nie | ŋip | jaa | ɲip | ʑib
+兩 lioŋ | lian | lioŋ | loeŋ | lˠɑŋ | ljaŋ
