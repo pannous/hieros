@@ -1,0 +1,24 @@
+left out, under 80% of the text in 300 units: Arabic, Hebrew
+segmentation: whole, Chinese texts: novels; 300 units per language model and solved text, the rest pooled
+held-out bits per unit (rows: text solved, columns: language model; lower = models the text better; * = best)
+                   Mandarin  Cantonese Sino-Korea Sino-Vietn       Tang      Latin
+VOYNICH              8.305      8.123      8.296      7.930      7.697      7.581*
+Mandarin             9.078      9.024      9.082      9.000      8.754*     8.784 
+Cantonese            9.022      8.931      9.036      8.844      8.650*     8.677 
+Sino-Korean          9.045      8.971      9.018      8.864      8.652*     8.660 
+Sino-Vietnamese      8.957      8.883      8.957      8.827      8.524*     8.610 
+Tang                 8.907      8.755      8.877      8.625      8.378*     8.440 
+Latin                8.436      8.183      8.406      8.098      7.912      7.616*
+
+VOYNICH key under Mandarin: o-=y=i qo-=b=u l=sh=i y=w=u s=zh=e d=ian=y=ou ch=o=sh=en ch=d=a k=eey=sh=eng k=ian=zh=i k=y=d=ao sh=əŋ=h=e d=ar=f=u k=uaŋ=g=an ch=e=y=u k=uan=zh=i ch=əŋ=也- k=əŋ=j=ue =ol=是- k=ar=j=ian l=y=zh=ong d=al=c=i =ian=h=ou =a=g=uan sh=o=j=in k=al=d=e d=a=w=o t=y=g=e sh=ey=r=en ckh=y=w=ang t=əŋ=g=e ch=ey=d=ao ch=ol=l=ai =ar=了- d=uan=d=i =or=x=iao d=j=iao sh=e=w=ei cth=y=x=i t=ian=z=i sh=t=a k=r=u t=ar=zh=u ch=eo=l=i t=o=b=ian =dy=q=i k=ey=x=ue ch=y=x=ia r=x=ian k=a=ch=u t=eey=r=i r=y=j=iang sh=y=n=a t=b=ai l=iaŋ=z=ai k=ol=j=ian t=al=sh=ou =al=s=an k=o=x=iang =o==er
+
+VOYNICH key under Cantonese: o-=? qo-=j=au l=了- y=? s=z=i d=ian=s=ing ch=o=d=ou ch=b=at k=eey=ng=o k=ian=j=i k=y=s=i sh=əŋ=s=oeng d=ar=d=ou k=uaŋ=j=at ch=e=c=i k=uan=j=at ch=əŋ=g=o k=əŋ=j=at =ol=j=an k=ar=j=at l=y=t=aa d=al=s=i =ian=z=oi =a=j=yu sh=o=w=ong k=al=j=at d=a=j=yu t=y=d=aai sh=ey=s=oeng ckh=y=h=au t=əŋ=z=ung ch=ey=m=ou ch=ol=z=oeng =ar=g=aa d=uan=f=u =or=w=ai d=s=an sh=e=z=ung cth=y=z=i t=ian=的- sh=j=iu k=s=iu t=ar=j=yun ch=eo=s=in t=o=l=ei =dy=f=ung k=ey=h=o ch=y=l=oi r=w=an k=a=t=in t=eey=s=au r=y=n=aa sh=y=z=e t=g=un l=iaŋ=h=oi k=ol=m=ing t=al=s=eoi =al=c=oeng k=o=z=yu =o=l=ing
+
+VOYNICH key under Sino-Korean: o-=t=o qo-=? l=pw=ul y=k=ay s=s=eng d=ian=y=u ch=o=ch=en ch=h=yen k=eey=c=ay k=ian=s=o k=y=c=i sh=əŋ=s=a d=ar=w=ang k=uaŋ=s=en ch=e=sw=u k=uan=c=i ch=əŋ=s=ang k=əŋ=hw=a =ol=c=eng k=ar==a l=y=k=um d=al=s=ang =ian=cw=ung =a=的- sh=o=c=a k=al=w=u d=a=h=a t=y=s=i sh=ey=c=ey ckh=y=c=ang t=əŋ==a ch=ey=p=ang ch=ol=kw=u =ar=k=ong d=uan=cw=u =or=p=yen d==uy sh=e=k=o cth=y=c=ang t=ian=了- sh==i k=c=o t=ar=l=ay ch=eo=w=i t=o=n=i =dy=s=in k=ey=t=ong ch=y=th=a r=之- k=a=也- t=eey=ch=a r=y=k=oy sh=y=cw=u t=k=a l=iaŋ=n=a k=ol=y=en t=al=是- =al=mw=un k=o=是- =o=th=ay
+
+VOYNICH key under Sino-Vietnamese: o-=? qo-=? l=d=ao y=? s=ng=a d=ian=t=u ch=o=d=ai ch=h=uu k=eey=th=uong k=ian=的- k=y=n=a sh=əŋ=b=at d=ar=th=u k=uaŋ=v=o ch=e=t=ai k=uan=k=im ch=əŋ=? k=əŋ=b=at =ol=q=uan k=ar=h=oa l=y=l=ai d=al=th=an =ian=l=ai =a=b=ai sh=o=nh=at k=al=tr=ung d=a=k=ien t=y=th=anh sh=ey=nh=at ckh=y=t=am t=əŋ=之- ch=ey=t=ien ch=ol=是- =ar=th=ien d=uan=kh=u =or=th=i d=kh=uoc sh=e=nh=at cth=y=c=a t=ian=q=ua sh=v=uong k=了- t=ar=h=a ch=eo=了- t=o=t=i =dy=th=uy k=ey=kh=au ch=y=t=inh r=x=uat k=a=nh=an t=eey=d=a r=y=t=uc sh=y=c=a t=th=a l=iaŋ=t=uong k=ol=ch=i t=al=h=oi =al=d=ong k=o=s=u =o=d=u
+
+VOYNICH key under Tang: o-=? qo-=? l=? y=? s=? d=ian=? ch=o=? ch=t=en k=eey=m=io k=ian=? k=y=b=it sh=əŋ=? d=ar=? k=uaŋ=m=io ch=e=? k=uan=? ch=əŋ=? k=əŋ=h=iou =ol=? k=ar=dh=i l=y=l=i d=al=dh=i =ian=? =a=nj=in sh=o=dh=u k=al=了- d=a==ng t=y=? sh=ey=? ckh=y=shr=i t=əŋ=m=ing ch=ey=tz=ing ch=ol=zh=ing =ar=g=un d=uan=的- =or=之- d=? sh=e=dh=u cth=y=b=ing t=ian=l=i sh=x=u k=h=iou t=ar=sh=iu ch=eo=是- t=o=tz=i =dy=q=it k=ey=b=iung ch=y=m=ing r=g=yim k=a=m=in t=eey==t r=y=l=ing sh=y=q=it t=zh=ing l=iaŋ=l=i k=ol=了- t=al=g=u =al=s=iu k=o=dzh=i =o=d=u
+
+VOYNICH key under Latin: o-=? qo-=? l=? y=? s==a d=ian=? ch=o=? ch=r=e k=eey=c=o k=ian==i k=y==a sh=əŋ=? d=ar=t=a k=uaŋ=c=o ch=e=? k=uan=p=e ch=əŋ=? k=əŋ=c=o =ol=? k=ar==a l=y=p=o d=al=s=i =ian=? =a=tq=ue sh=o=? k=al==i d=a=? t=y=n=e sh=ey=? ckh=y=l=i t=əŋ=c=e ch=ey=f=i ch=ol=d=e =ar=b=us d=uan=m=i =or=p=a d=t=e sh=e=r=e cth=y=l=i t=ian==o sh=r=e k==e t=ar==a ch=eo=r=i t=o=n=a =dy=d=i k=ey=p=e ch=y=n=i r==e k=a==in t=eey==e r=y==o sh=y=ss=e t==e l=iaŋ==a k=ol==et t=al=l=e =al=n=i k=o=c=um =o=?
+PYTHONPATH=. python3 key_fit.py --segment whole  1141.15s user 12.49s system 85% cpu 22:35.95 total

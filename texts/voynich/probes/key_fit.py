@@ -23,6 +23,8 @@ split off and 200 units each favoured Arabic by its article twin and its large i
 whole (user 2026-12-22: "o keedy two syllables as yesterday") = the syllables above, each one unit (o-, keedy → k=uaŋ),
 mapped onto whole syllables of the language, word breaks dropped (Chinese has none): a verbose spelling, several
 signs to one sound, becomes visible to the key.
+  Does not work: even with the rank start and the abjads left out, every disguised Chinese text picks Tang
+  (key_fit_whole.out); 300 units are too many for this key search. hidden_characters.py takes this question instead.
 
 usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables|whole] [--seed N] [--chinese novels|technical]"""
 import argparse
