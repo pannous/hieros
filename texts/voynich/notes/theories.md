@@ -7,7 +7,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Dunhuang](theories/dunhuang.md): Chinese in Tibetan letters, 8th–10th c.; old -t written -r  
 - [Dunhuang words in the labels](theories/dunhuang_labels.md): okar = 月 in two Moon rings, 7 of 12 month labels in -r; name lists as a whole at chance  
 - [chedy = seŋ / qing](theories/chedy_seng.md): frequency fits, and Voynich A lacks just this rhyme, writing -ol where B has -edy; not shown yet  
-- [ol / qol = 浴 bathe?](theories/ol_bathe.md): homonyms by dialect and combinations; weak, ol comes first in its pairs, 浴 second  
+- [ol / qol = 浴 bathe?](theories/ol_bathe.md): homonyms by dialect; by edit distance 沐浴, 湯浴 gather in the baths if -l = -k, partly because ol does; open  
 - [Old Uyghur](theories/uyghur.md): 17–18 letters like the f57v ring; whole Chinese sutras written in it in Yuan times, 1–3 syllables to a word  
 - [Chinese in Arabic letters](theories/arabic_chinese.md): Tabriz 1313 and Xiao'erjing  
 

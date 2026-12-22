@@ -1,0 +1,89 @@
+{'Min (Taiwan)': 'Pak-ik', 'Wu (Shanghai)': 'Mok-ok', 'Hakka (Meixian, 1900s)': 'Mok-ok', 'Cantonese': 'Mok-ok', 'Tang': 'Mik-ok', 'Dunhuang': 'Pok-ok'}
+
+key open: bath / other B pages, how many times more frequent (hits in the baths); p = share of common Chinese words at least as bath-like
+   Min (Taiwan)           median p 0.33, p<0.05: 1 of 16
+      浴室 ikSik   p 0.037 ×2.7 (6) among 浴 + any: 0.13  schees shees, al ches, or chees
+      洗淨 SiCig   p 0.051 ×2.4 (210)   sheckhy, shedy qokedy, sheky
+      淨浴 Cigik   p 0.060 ×2.3 (51) among 浴 + any: 0.06  chedy qol, qokedy ol, shedy ol
+      清淨 CigCig  p 0.097 ×2.0 (458)   shedy qokedy, chedy qokain, qokedy qokedy
+      洗浴 Siik    p 0.152 ×1.7 (169) among 浴 + any: 0.13  shey, sheey, shear
+      井水 CinSo   p 0.175 ×1.5 (12)   chesy, chedy sol, qokeedy shy
+   Wu (Shanghai)          median p 0.45, p<0.05: 0 of 21
+      浴室 okSik   p 0.053 ×2.1 (10) among 浴 + any: 0.20  ol sheol, olshees, al ches
+      清淨 CinCin  p 0.053 ×2.1 (112)   chedy qokain, qokain chedy, chedy qokedy
+      浴池 okCi    p 0.077 ×2.0 (52) among 浴 + any: 0.41  ol chedy, ol cheey, ol cheedy
+      洗淨 SiCin   p 0.144 ×1.7 (84)   sheckhy, sheky, sheeky
+      井水 CinSo   p 0.167 ×1.5 (12)   chesy, chedy sol, qokeedy shy
+      清水 CinSo   p 0.167 ×1.5 (12)   chesy, chedy sol, qokeedy shy
+   Hakka (Meixian, 1900s) median p 0.44, p<0.05: 0 of 17
+      浴室 okSir   p 0.115 ×2.2 (7) among 浴 + any: 0.22  ol sheol, or chees, ol sheor
+      浴池 okCi    p 0.125 ×2.0 (52) among 浴 + any: 0.26  ol chedy, ol cheey, ol cheedy
+      湯浴 Togok   p 0.155 ×1.8 (11) among 浴 + any: 0.08  qotedy ol, tedy ol, qoteedy al
+      淨浴 Cagok   p 0.190 ×1.6 (40) among 浴 + any: 0.10  qokain ol, qokedy ol, shedy ol
+      藥浴 okok    p 0.215 ×1.4 (16) among 浴 + any: 0.17  ol ol, ol or, or ol
+      井水 CagSo   p 0.255 ×1.3 (11)   chdy shey, chedy sol, qokeedy shy
+   Cantonese              median p 0.35, p<0.05: 0 of 22
+      浴池 okCi    p 0.084 ×2.0 (52) among 浴 + any: 0.24  ol chedy, ol cheey, ol cheedy
+      清淨 CigCig  p 0.084 ×2.0 (458)   shedy qokedy, chedy qokain, qokedy qokedy
+      淨浴 Cigok   p 0.089 ×2.0 (60) among 浴 + any: 0.06  chedy qol, qokedy ol, shedy ol
+      洗淨 SaCig   p 0.097 ×1.9 (75)   shckhedy, schedy, shedy chedy
+      湯浴 Togok   p 0.118 ×1.8 (11) among 浴 + any: 0.10  qotedy ol, tedy ol, qoteedy al
+      女子 NoCi    p 0.156 ×1.5 (10)   doly, dackhy, dasy
+   Tang                   median p 0.54, p<0.05: 2 of 22
+      浴水 okSi    p 0.000 ×4.0 (48) among 浴 + any: 0.09  ol shedy, or shedy, ol sheey
+      熱水 NirSi   p 0.049 ×2.4 (17)   dar shedy, dar shey, dor shey
+      浴室 okSir   p 0.075 ×2.2 (7) among 浴 + any: 0.24  ol sheol, or chees, ol sheor
+      湯浴 Tagok   p 0.150 ×1.7 (21) among 浴 + any: 0.13  dain ol, daiin ol, qotedy ol
+      洗足 SiCo    p 0.155 ×1.7 (49)   sheckhy, sheky, sheeky
+      淨浴 Cagok   p 0.173 ×1.6 (40) among 浴 + any: 0.18  qokain ol, qokedy ol, shedy ol
+   Dunhuang               median p 0.50, p<0.05: 0 of 21
+      洗淨 SiCig   p 0.087 ×2.4 (210)   sheckhy, shedy qokedy, sheky
+      沐浴 Pokok   p 0.095 ×2.3 (5) among 浴 + any: 0.03  pol ol, cphar ol, por ar
+      浴室 okSir   p 0.135 ×2.2 (7) among 浴 + any: 0.26  ol sheol, or chees, ol sheor
+      浴池 okCi    p 0.147 ×2.0 (52) among 浴 + any: 0.36  ol chedy, ol cheey, ol cheedy
+      清淨 CigCig  p 0.147 ×2.0 (458)   shedy qokedy, chedy qokain, qokedy qokedy
+      淨浴 Cigok   p 0.171 ×2.0 (60) among 浴 + any: 0.06  chedy qol, qokedy ol, shedy ol
+
+key stop: bath / other B pages, how many times more frequent (hits in the baths); p = share of common Chinese words at least as bath-like
+   Min (Taiwan)           median p 0.21, p<0.05: 0 of 18
+      洗淨 SiCig   p 0.059 ×2.4 (210)   sheckhy, shedy qokedy, sheky
+      淨浴 Cigik   p 0.077 ×2.3 (105) among 浴 + any: 0.09  chedy qol, shedy qol, qokedy ol
+      清淨 CigCig  p 0.114 ×2.0 (458)   shedy qokedy, chedy qokain, qokedy qokedy
+      浴室 ikSik   p 0.136 ×1.9 (30) among 浴 + any: 0.27  ol cheol, ol sheol, rches
+      湯浴 Tik     p 0.145 ×1.8 (75) among 浴 + any: 0.23  qotal, tal, tol
+      洗浴 Siik    p 0.155 ×1.7 (220) among 浴 + any: 0.26  shey, sheey, shedal
+   Wu (Shanghai)          median p 0.21, p<0.05: 3 of 23
+      沐浴 Mokok   p 0.009 ×3.7 (37) among 浴 + any: 0.01  ol ol, dar ol, ol or
+      浴室 okSik   p 0.022 ×2.8 (113) among 浴 + any: 0.26  ol shedy, olshedy, olshey
+      浴水 okSo    p 0.022 ×2.8 (92) among 浴 + any: 0.25  ol shedy, olshedy, olshey
+      浴池 okCi    p 0.058 ×2.3 (292) among 浴 + any: 0.48  olchedy, olkedy, olkeey
+      清淨 CinCin  p 0.071 ×2.1 (112)   chedy qokain, qokain chedy, chedy qokedy
+      熱水 NikSo   p 0.111 ×1.9 (9)   dal shol, dal so, dol shor
+   Hakka (Meixian, 1900s) median p 0.27, p<0.05: 4 of 18
+      沐浴 Mokok   p 0.000 ×3.7 (37) among 浴 + any: 0.01  ol ol, dar ol, ol or
+      湯浴 Togok   p 0.025 ×3.2 (39) among 浴 + any: 0.01  dain ol, daiin ol, qotedy ol
+      浴水 okSo    p 0.040 ×2.8 (92) among 浴 + any: 0.20  ol shedy, olshedy, olshey
+      浴室 okSir   p 0.045 ×2.7 (98) among 浴 + any: 0.20  ol shedy, olshedy, olshey
+      浴池 okCi    p 0.075 ×2.3 (292) among 浴 + any: 0.35  olchedy, olkedy, olkeey
+      淨浴 Cagok   p 0.164 ×1.8 (86) among 浴 + any: 0.24  qokain ol, chedy qol, qokedy ol
+   Cantonese              median p 0.21, p<0.05: 5 of 23
+      沐浴 Mokok   p 0.000 ×3.7 (37) among 浴 + any: 0.03  ol ol, dar ol, ol or
+      湯浴 Togok   p 0.008 ×3.2 (39) among 浴 + any: 0.03  dain ol, daiin ol, qotedy ol
+      浴水 okSo    p 0.021 ×2.8 (92) among 浴 + any: 0.21  ol shedy, olshedy, olshey
+      浴池 okCi    p 0.037 ×2.3 (292) among 浴 + any: 0.34  olchedy, olkedy, olkeey
+      淨浴 Cigok   p 0.037 ×2.3 (177) among 浴 + any: 0.04  qokain ol, chedy qol, shedy qol
+      清淨 CigCig  p 0.099 ×2.0 (458)   shedy qokedy, chedy qokain, qokedy qokedy
+   Tang                   median p 0.26, p<0.05: 3 of 23
+      沐浴 Mikok   p 0.000 ×5.8 (27) among 浴 + any: 0.00  ol ol, dar ol, dal ol
+      浴水 okSi    p 0.018 ×3.3 (204) among 浴 + any: 0.18  olchedy, ol shedy, olshedy
+      浴室 okSir   p 0.022 ×2.7 (98) among 浴 + any: 0.25  ol shedy, olshedy, olshey
+      熱水 NirSi   p 0.057 ×2.4 (17)   dar shedy, dar shey, dor shey
+      淨浴 Cagok   p 0.167 ×1.8 (86) among 浴 + any: 0.31  qokain ol, chedy qol, qokedy ol
+      湯浴 Tagok   p 0.171 ×1.8 (51) among 浴 + any: 0.33  dain ol, daiin ol, otaiin ol
+   Dunhuang               median p 0.33, p<0.05: 2 of 21
+      浴水 okSo    p 0.032 ×2.8 (92) among 浴 + any: 0.27  ol shedy, olshedy, olshey
+      浴室 okSir   p 0.040 ×2.7 (98) among 浴 + any: 0.28  ol shedy, olshedy, olshey
+      沐浴 Pokok   p 0.061 ×2.6 (30) among 浴 + any: 0.03  ol ol, ol or, or ol
+      洗淨 SiCig   p 0.085 ×2.4 (210)   sheckhy, shedy qokedy, sheky
+      浴池 okCi    p 0.101 ×2.3 (292) among 浴 + any: 0.43  olchedy, olkedy, olkeey
+      淨浴 Cigok   p 0.101 ×2.3 (177) among 浴 + any: 0.06  qokain ol, chedy qol, shedy qol
