@@ -24,3 +24,28 @@ Real Chinese written by ear in a foreign alphabet, without tones: the situation 
 - Takata, Multilingualism in Dunhuang: probes/data/foreign_spellings/papers/Takata_multilingual_Dunhuang.pdf  
 - Brahmi and Sogdian spellings of Chinese: probes/data/foreign_spellings/uyghur/kyoto_73222…pdf, kyoto_66751…pdf  
 - print only: Takata 1988 敦煌資料による中国語史の研究 (Kyoto has only a summary online); Takata 1993 (Long Scroll)  
+
+## ★ Where we came back to it (2026-12-22)  
+(U) Not claimed: an exact match. Claimed: a dialect **similar** to it.  
+| Point | Voynich | Dunhuang | Does it single out the northwest? |  
+|---|---|---|---|  
+| old -t as -r | ar 󿐐󿐃 or 󿐔󿐃 okar 󿐔󿐢󿐐󿐃 | 月 gwar, 日 ʑir, 一 ʔir, 八 par | **yes**, only here and in Uyghur letters |  
+| n written d | d 󿐉 = nᵈ | 那 da, 奈 de | **yes**, but we took this reading from there, so it is no second witness |  
+| 月 | okar 󿐔󿐢󿐐󿐃 | gwar | **yes** for the -r; the word is common everywhere, not only near the Moon |  
+| -r beside -n | chedar 󿐌󿐏󿐆󿐉󿐐󿐃 chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 | -r 4 %, -n 15 % of characters | partly, a few Anhui tables too |  
+| about 17-18 letters | f57v ring | Uyghur letters, the neighbours | partly |  
+| share of -n, -m | 15.6 %, 2.6 % | 13.7 %, 3.2 % of running text | no, most Chinese fits |  
+| 東 宮 度 星 | oteody 󿐔󿐣󿐆󿐔󿐉󿐗 okeody 󿐔󿐢󿐆󿐔󿐉󿐗 oteo 󿐔󿐣󿐆󿐔 chedy 󿐌󿐏󿐆󿐉󿐗 | toŋ koŋ do seŋ | no, fits most dialects |  
+| low h2 | 1.9-2.0 | 2.16-2.51 for Chinese | no, all Chinese |  
+
+### Endings in running text, Dunhuang sounds on our five Chinese texts  
+| | open | -n | -ŋ | -k (g) | -t (r) | -m | -p (b) |  
+|---|---|---|---|---|---|---|---|  
+| Dunhuang | 56 % | 13.7 | 12.7 | 7.2 | 5.9 | 3.2 | 1.2 |  
+| Voynich words | y, o: 26 % | 15.6 | dy 17.5 | l 15.4 ? | r 15.0 | 2.6 | ? |  
+
+### New idea: -r = old -t and -l = old -k (C)  
+- then ol 󿐔󿐚 = 浴 jog and dol 󿐉󿐔󿐚 = 木 (ɦbog, mo), both already our candidates, and okar 󿐔󿐢󿐐󿐃 = 月 gwar  
+- it explains why both letters exist and both are common; it is the "south" option of beliefs.md with -r closed as well  
+- **against:** -r and -l together end 30 % of words, old -t, -k and -p only 14 % of syllables. A related dialect does not cure that, since every Chinese dialect has about this share. So some -r and -l must be something else, for instance 兒 or open syllables  
+- **test to come:** -r words should behave like 一 日 月 八 七 出 說, -l words like 六 國 北 百 浴 藥  

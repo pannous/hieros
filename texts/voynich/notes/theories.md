@@ -4,7 +4,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 
 ## ★ Best leads (2026-12-22)  
 - [Nasal endings in the right ballpark](theories/nasal_endings.md): ŋ 18.1 %, n 16.0 %, m 2.6 % of words, as in Chinese  
-- [Dunhuang](theories/dunhuang.md): Chinese in Tibetan letters, 8th–10th c.; old -t written -r  
+- [Dunhuang](theories/dunhuang.md): Chinese in Tibetan letters, 8th–10th c.; old -t written -r; list of everything that points there, and the idea -r = old -t, -l = old -k  
 - [Dunhuang words in the labels](theories/dunhuang_labels.md): okar = 月 in two Moon rings, 7 of 12 month labels in -r; name lists as a whole at chance  
 - [chedy = seŋ / qing](theories/chedy_seng.md): frequency fits, and Voynich A lacks just this rhyme, writing -ol where B has -edy; not shown yet  
 - [ol / qol = 浴 bathe?](theories/ol_bathe.md): homonyms by dialect; by edit distance 沐浴, 湯浴 gather in the baths if -l = -k, partly because ol does; open  
