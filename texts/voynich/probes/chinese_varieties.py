@@ -113,7 +113,7 @@ def readings(table):
 def table_readings(table):
     if table.startswith("db:"):
         rows = sqlite3.connect(DATABASE).execute(f"select unicode, {table[3:]} from mcpdict where {table[3:]} != ''")
-        return {chr(int(code, 16)): without_tone(value).replace("ng", "ŋ") for code, value in rows}
+        return {chr(int(code, 16)): without_tone(re.sub(r"(?<=.)\(.*?\)", "", value)).replace("ng", "ŋ") for code, value in rows}  # sing1(seng1): the colloquial reading in brackets is a second one
     lines = [l for l in (FOLDER / table).read_text(errors="replace").splitlines() if l.strip()]
     if any("HSD" in line for line in lines[:9]):
         return from_standard_table(lines)

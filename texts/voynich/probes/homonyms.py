@@ -1,0 +1,161 @@
+#!/usr/bin/env python3
+"""Homonym table by dialect for every Voynich word that has a Chinese candidate, and all combinations of these words (user 2026-12-22: "for every word from now on").
+Add a word to WORDS and rerun; writes notes/homonyms.md. Tones ignored, g = k. 'near' = one sound added, dropped or changed, after merging sounds a European would not keep apart.
+Combinations: where two of the words stand side by side (or are written together), which pairs of their homonyms in the same dialect are real neighbours in the Chinese texts.
+Control: do frequent Voynich pairs match frequent Chinese pairs better than with the characters dealt to the words at random?
+usage: PYTHONPATH=. python3 homonyms.py > homonyms.out"""
+import re
+from collections import Counter, defaultdict
+from itertools import permutations, product
+
+import numpy as np
+
+from bath_homophones import NOT_ATTESTED, TEXTS
+from chinese_varieties import CORE, HAN as HAN_RANGE, european_ear, readings
+from dunhuang_labels import dunhuang
+from entropy_languages import DATA, HAN, body
+from read_aloud import eva_to_unicode
+from voynich_corpus import tokens
+
+NOTE = DATA.parent.parent / "notes" / "homonyms.md"
+# character: (Voynich spellings, meaning, standing)
+WORDS = {
+    "水": (["shedy", "shey", "sheey"], "water", "open, theories/shedy_water.md"),
+    "星": (["chedy", "cheedy", "chey"], "star; stands for the whole seŋ family 生 清 精 正 淨 井", "possible, theories/chedy_seng.md"),
+    "浴": (["ol", "qol"], "bathe", "open, theories/ol_bathe.md"),
+    "月": (["okar", "qokar"], "moon, month", "good lead in the Moon rings, theories/dunhuang_labels.md"),
+    "天": (["oteey", "qoteey"], "sky, heaven", "our reading of the label"),
+    "本": (["kaiin", "okaiin", "qokaiin"], "root, origin", "user's idea"),
+    "土": (["oto"], "earth; in otochedy = 土星 Saturn", "user's idea, only as first part"),
+    "木": (["dol"], "wood, tree; in dolchedy = 木星 Jupiter", "user's idea"),
+}
+READING_FIXES = {("Tang", "湯"): "tʰaŋ"}
+SHOWN_SAME, SHOWN_NEAR, SHOWN_PAIRS, MIN_PAIR, MIN_CHINESE, GLOSS_LENGTH = 9, 9, 6, 4, 3, 22
+RARE = 0.02  # per 1000 characters; rarer homonyms are left out
+
+
+def glyphs(word, table=eva_to_unicode()):
+    out = ""
+    while word:
+        n = next(n for n in range(len(word), 0, -1) if word[:n] in table)
+        out, word = out + table[word[:n]], word[n:]
+    return out
+
+
+def glosses():
+    out = {}
+    for line in (DATA / "Unihan_Readings.txt").read_text().splitlines():
+        if "\tkDefinition\t" in line:
+            code, _, text = line.split("\t")
+            text = re.sub(r"\([^)]*\)|\[[^]]*\]", "", text)
+            parts = [p.strip() for p in re.split("[;,?]", text) if p.strip() and not re.search(f"[{HAN_RANGE}]|radical|surname|pronoun", p)]
+            out[chr(int(code[2:], 16))] = (parts or ["?"])[0][:GLOSS_LENGTH]
+    return out
+
+
+def one_edit(a, b):
+    if abs(len(a) - len(b)) > 1:
+        return False
+    i = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+    return a[i + (len(a) >= len(b)):] == b[i + (len(b) >= len(a)):]
+
+
+def dialects():
+    out = {name: dict(readings(table)) for name, table in CORE.items()}
+    out["Dunhuang"] = {c: a.lstrip("ɦ") + b for c, (a, b) in dunhuang()[0].items()} | {"浴": NOT_ATTESTED["Dunhuang"]}
+    for (name, character), sound in READING_FIXES.items():
+        out[name][character] = sound
+    return out
+
+
+def heard(sound):
+    return european_ear(sound).replace("g", "k")
+
+
+def homonyms(character, sounds, share):
+    """(same, near), most frequent first"""
+    own = heard(sounds[character])
+    others = [(c, heard(s)) for c, s in sounds.items() if c != character and share.get(c, 0) >= RARE]
+    ranked = lambda chosen: sorted(chosen, key=lambda c: -share[c])
+    return ranked(c for c, s in others if s == own), ranked(c for c, s in others if s != own and one_edit(s, own))
+
+
+def neighbours():
+    """how often two candidate words stand side by side or are written together, and how often expected"""
+    spelled = {w: c for c, (words, *_) in WORDS.items() for w in words}
+    lines, count = defaultdict(list), Counter()
+    for t in tokens():
+        if t.locus == "P":
+            lines[t.folio, t.line, t.I + t.L].append(t.word)
+            count[t.word] += 1
+    found, spellings = Counter(), defaultdict(Counter)
+    for line in lines.values():
+        for a, b in zip(line, line[1:]):
+            if a in spelled and b in spelled:
+                found[spelled[a], spelled[b]] += 1
+                spellings[spelled[a], spelled[b]][f"{a} {b}"] += 1
+    for a, b in product(spelled, repeat=2):
+        if n := count[a + b]:
+            spellings[spelled[a], spelled[b]][a + b] += n
+    expected = Counter()  # section by section, since the baths are full of several of these words
+    for section in {part for *_, part in lines}:
+        chosen = [line for (*_, part), line in lines.items() if part == section]
+        own = Counter(spelled[w] for line in chosen for w in line if w in spelled)
+        n = sum(map(len, chosen))
+        for a, b in product(WORDS, repeat=2):
+            expected[a, b] += own[a] * own[b] / n * (1 - len(chosen) / n)
+    return found, expected, spellings
+
+
+def main():
+    text = ["".join(HAN.findall(body(f))) for f in TEXTS.values()]
+    single = Counter("".join(text))
+    total = single.total()
+    share = {c: 1000 * n / total for c, n in single.items()}
+    double = Counter(t[i:i + 2] for t in text for i in range(len(t) - 1))
+    meaning, varieties = glosses(), dialects()
+    show = lambda cs, n: ", ".join(f"{c} {meaning.get(c, '?')}" for c in cs[:n]) or "–"
+    eva = lambda w: " ".join(f"{x} {glyphs(x)}" for x in w.split())
+    out = ["# Homonyms of every candidate word, by dialect", "Written by probes/homonyms.py: add a word to WORDS there and rerun, do not edit here. Tones ignored, g = k; most frequent first (five Chinese texts, 1.5 million characters).  ",
+           "Near = one sound added, dropped or changed. English = first meaning in Unihan.  ", ""]
+    groups = {}
+    for character, (words, english, standing) in WORDS.items():
+        out += [f"## {', '.join(map(eva, words))} = {character} {english}?", f"Standing: {standing}  ", "| Dialect | Sound | Same sound | Nearly the same |", "|---|---|---|---|"]
+        for name, sounds in varieties.items():
+            if character not in sounds:
+                out.append(f"| {name} | not listed | | |")
+                continue
+            same, near = homonyms(character, sounds, share)
+            groups[character, name] = [character, *same]
+            out.append(f"| {name} | {sounds[character]} | {show(same, SHOWN_SAME)} | {show(near, SHOWN_NEAR)} |")
+        out.append("")
+    found, expected, spellings = neighbours()
+    out += ["## Combinations", f"Two candidate words side by side in the running text ({MIN_PAIR} times or more, or written together), and the pairs of exact homonyms that are real neighbours in the Chinese texts ({MIN_CHINESE} times or more, more often than chance; number = uses).  ",
+            "Almost any two groups of homonyms give some real pair, so a pair here is only an idea.  ", "| Voynich | Side by side (expected, section by section) | Commonest spellings | Chinese pairs |", "|---|---|---|---|"]
+    lift = lambda a, b, n=total: double[a + b] * n / (single[a] * single[b]) if single[a] and single[b] else 0
+    for (a, b), spelling in sorted(spellings.items(), key=lambda x: -found[x[0]] / expected[x[0]]):
+        if found[a, b] < MIN_PAIR and not any(" " not in s for s in spelling):
+            continue
+        cells = Counter()
+        for name in varieties:
+            for x, y in product(groups.get((a, name), []), groups.get((b, name), [])):
+                if double[x + y] >= MIN_CHINESE and lift(x, y) > 2:
+                    cells[x + y] = double[x + y]
+        pairs = ", ".join(f"{p} {meaning.get(p[0], '?')} + {meaning.get(p[1], '?')} ({n})" for p, n in cells.most_common(SHOWN_PAIRS)) or "none"
+        out.append(f"| {a} {b} | {found[a, b]} ({expected[a, b]:.1f}) | {', '.join(f'{eva(s)} {n}' for s, n in spelling.most_common(3))} | {pairs} |")
+    names = [c for c in WORDS if c not in "土木"]  # parts of words only
+    voynich = np.log((np.array([[found[a, b] for b in names] for a in names]) + 1) / (np.array([[expected[a, b] for b in names] for a in names]) + 1))
+    out += ["", "## Do the pairs agree as a whole?", f"Attraction between the {len(names)} words in Voynich against attraction between their homonym groups in Chinese; p = share of all other ways to deal the characters to the words that agree at least as well.  ", "| Dialect | Correlation | p |", "|---|---|---|"]
+    for name in varieties:
+        size = {c: sum(single[x] for x in groups[c, name]) for c in names}
+        seen = np.array([[sum(double[x + y] for x, y in product(groups[a, name], groups[b, name])) for b in names] for a in names])
+        chinese = np.log((seen + 1) / (np.array([[size[a] * size[b] / total for b in names] for a in names]) + 1))
+        rank = lambda m: m.ravel().argsort().argsort()
+        agree = [np.corrcoef(rank(voynich), rank(chinese[np.ix_(p, p)]))[0, 1] for p in permutations(range(len(names)))]
+        out.append(f"| {name} | {agree[0]:+.2f} | {np.mean(np.array(agree) >= agree[0] - 1e-9):.2f} |")
+    NOTE.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+
+
+if __name__ == "__main__":
+    main()

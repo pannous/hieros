@@ -1,0 +1,29 @@
+1  水 in 1601 dialect tables: starts with s/sh 77%, f/p 7%, x/h 1%, ts 8%;  ends in -i or -e 89%, -u/-o/-a 8%, nasal 0%, stop 0%
+   commonest: ʂuei 161  suei 136  sui 122  ɕy 94  tsui 79  ʃui 54  sɿ 30  ʂʯei 29  uei 29  fei 29  ʃy 27  sy 24  sei 24  fi 23  fu 21  se 17  ʃuei 16  ʂei 15  ɕyei 15  sʮ 14  suəi 14  ʂu 13  s uei 13  sʮei 11
+2  share of the page painted (blue, green): f75r 0.0% 7.0%  f75v 0.1% 1.5%  f76v 0.0% 0.0%  f77r 0.2% 0.0%  f77v 0.1% 0.1%  f78r 0.0% 4.4%  f78v 0.2% 2.9%  f79r 0.1% 3.2%  f79v 0.1% 4.9%  f80r 1.3% 0.0%  f80v 1.0% 0.4%  f81r 0.1% 6.2%  f81v 0.0% 5.0%  f82r 0.3% 5.3%  f82v 0.4% 6.0%  f83r 0.4% 0.0%  f83v 0.1% 3.8%  f84r 0.2% 6.3%  f84v 1.4% 0.1%
+   blue: words within 3% of the page height: 1% of all
+      ol 3/1.1 (p 0.090)  qoky 2/0.6 (p 0.101)  okedy 1/0.2 (p 0.172)  qol 1/0.2 (p 0.201)  dy 1/0.5 (p 0.424)  qokedy 1/0.7 (p 0.544)  qokeey 1/0.8 (p 0.562)  shedy 1/1.0 (p 0.647)  daiin 1/0.9 (p 0.684)  qokain 1/1.4 (p 0.760)  shedy-family 1/1.6 (p 0.808)  chedy 0/1.1 (p 1.000)  cheey 0/0.3 (p 1.000)  chey 0/0.5 (p 1.000)  dain 0/0.1 (p 1.000)  dal 0/0.2 (p 1.000)  dar 0/0.2 (p 1.000)  lchedy 0/0.0 (p 1.000)  or 0/0.1 (p 1.000)  otedy 0/0.2 (p 1.000)  qokaiin 0/0.5 (p 1.000)  qokal 0/0.8 (p 1.000)  qokar 0/0.3 (p 1.000)  qokeedy 0/1.0 (p 1.000)  qotedy 0/0.1 (p 1.000)  sheedy 0/0.0 (p 1.000)  shey 0/0.5 (p 1.000)
+   green: words within 3% of the page height: 2% of all
+      or 6/2.6 (p 0.037)  dar 5/2.7 (p 0.123)  qokal 3/1.7 (p 0.232)  dy 3/2.0 (p 0.331)  dal 2/1.3 (p 0.376)  lchedy 1/0.6 (p 0.447)  qokeey 2/1.8 (p 0.553)  sheedy 1/1.1 (p 0.658)  qokar 1/1.1 (p 0.672)  chedy 3/3.6 (p 0.711)  qotedy 1/1.2 (p 0.722)  otedy 1/1.3 (p 0.750)  chey 1/1.5 (p 0.787)  shedy-family 6/8.3 (p 0.851)  shedy 3/4.8 (p 0.869)  shey 1/2.1 (p 0.882)  qol 1/2.2 (p 0.898)  qokain 2/4.1 (p 0.921)  qoky 1/2.3 (p 0.925)  qokeedy 1/3.3 (p 0.968)  ol 2/5.3 (p 0.981)  cheey 0/0.4 (p 1.000)  daiin 0/0.9 (p 1.000)  dain 0/1.4 (p 1.000)  okedy 0/0.9 (p 1.000)  qokaiin 0/0.6 (p 1.000)  qokedy 0/3.7 (p 1.000)
+   water: words within 3% of the page height: 3% of all
+      or 6/2.6 (p 0.042)  dar 5/2.9 (p 0.149)  dy 4/2.5 (p 0.237)  qokal 3/2.4 (p 0.442)  dal 2/1.5 (p 0.461)  lchedy 1/0.6 (p 0.463)  qokeey 3/2.6 (p 0.500)  qoky 3/2.9 (p 0.569)  sheedy 1/1.1 (p 0.665)  okedy 1/1.1 (p 0.675)  qol 2/2.4 (p 0.703)  qotedy 1/1.2 (p 0.732)  qokar 1/1.4 (p 0.762)  ol 5/6.4 (p 0.774)  otedy 1/1.5 (p 0.778)  shedy 4/5.7 (p 0.826)  chey 1/2.0 (p 0.872)  chedy 3/4.7 (p 0.874)  shedy-family 7/9.8 (p 0.875)  daiin 1/1.9 (p 0.893)  qokain 3/5.5 (p 0.918)  shey 1/2.6 (p 0.926)  qokedy 1/4.5 (p 0.990)  qokeedy 1/4.3 (p 0.991)  cheey 0/0.7 (p 1.000)  dain 0/1.6 (p 1.000)  qokaiin 0/1.1 (p 1.000)
+3  painted share against frequency over the pages (Spearman):
+   blue   qokeey +0.33  qokaiin +0.29  chey +0.23  shedy +0.18  shey +0.16  qokal +0.15  family +0.05  qokain +0.04  ol +0.04  dal -0.04  qoky -0.07  lchedy -0.08  qokeedy -0.08  daiin -0.12  chedy -0.12  dar -0.16  qokedy -0.16  qol -0.30  sheedy -0.37
+   green  dar +0.47  ol +0.19  qokeey +0.17  chey +0.16  qokain +0.08  qol +0.07  sheedy +0.06  qokal +0.06  family +0.04  qokedy +0.02  shey +0.02  qoky -0.00  shedy -0.00  qokeedy -0.01  dal -0.15  chedy -0.21  daiin -0.22  lchedy -0.28  qokaiin -0.37
+   water  dar +0.44  qokeey +0.22  chey +0.17  ol +0.17  qokain +0.13  shey +0.08  qokal +0.05  qoky +0.04  shedy +0.02  family +0.02  qokeedy -0.00  qokedy -0.02  qol -0.04  sheedy -0.06  dal -0.21  chedy -0.27  daiin -0.31  lchedy -0.33  qokaiin -0.34
+4  zodiac, words of the family per sign (words on the page)
+   Pisces* 2/131  Aries 1/176  Taurus 0/205  Gemini 1/113  Cancer* 3/164  Leo 2/118  Virgo 2/108  Libra 1/104  Scorpio* 0/96  Sagittarius 3/99
+   water signs 1.3%, others 1.1%
+5  水 in Chinese texts, per 1000 characters; before; after; doubled
+   黃帝內經     2.7  before [('陽', 22), ('者', 17), ('經', 17), ('為', 16), ('流', 12), ('也', 12), ('曰', 11), ('之', 11)]  after [('下', 36), ('穀', 31), ('不', 22), ('運', 20), ('者', 16), ('之', 12), ('內', 12), ('也', 11)]  水水 4
+   傷寒論      6.2  before [('以', 105), ('飲', 21), ('有', 5), ('冷', 4), ('方', 4), ('雨', 3), ('經', 3), ('用', 3)]  after [('一', 33), ('七', 19), ('三', 16), ('者', 15), ('六', 11), ('五', 10), ('八', 9), ('四', 7)]  水水 2
+   本草       5.7  before [('利', 17), ('下', 8), ('名', 7), ('便', 6), ('腹', 5), ('大', 3), ('二', 3), ('澤', 3)]  after [('道', 20), ('氣', 6), ('腫', 5), ('穀', 4), ('一', 2), ('石', 2), ('下', 2), ('生', 2)]  水水 0
+   西遊記      1.9  before [('在', 36), ('下', 32), ('出', 30), ('山', 27), ('那', 25), ('取', 21), ('開', 18), ('得', 17)]  after [('簾', 53), ('火', 29), ('中', 28), ('來', 28), ('面', 27), ('晶', 25), ('裏', 24), ('去', 24)]  水水 5
+   紅樓夢      0.6  before [('的', 15), ('是', 14), ('了', 12), ('山', 10), ('雨', 10), ('要', 9), ('那', 8), ('舀', 7)]  after [('月', 25), ('溶', 16), ('不', 11), ('的', 11), ('仙', 10), ('又', 9), ('來', 9), ('流', 7)]  水水 2
+   shedy family per 1000 words, doubled (family member next to family member) and expected
+   B B:  59.4 (shedy 34.8)  doubled 5, expected 19.5
+   S B:  25.3 (shedy 10.7)  doubled 6, expected 6.3
+   H B:  16.7 (shedy 10.4)  doubled 1, expected 0.9
+   T B:  39.4 (shedy 20.7)  doubled 7, expected 2.9
+   H A:   6.9 (shedy 0.0)  doubled 0, expected 0.3
+   P A:  17.1 (shedy 0.4)  doubled 0, expected 0.6

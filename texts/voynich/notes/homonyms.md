@@ -1,0 +1,140 @@
+# Homonyms of every candidate word, by dialect  
+Written by probes/homonyms.py: add a word to WORDS there and rerun, do not edit here. Tones ignored, g = k; most frequent first (five Chinese texts, 1.5 million characters).  
+Near = one sound added, dropped or changed. English = first meaning in Unihan.  
+
+## shedy 󿐊󿐏󿐆󿐉󿐗, shey 󿐊󿐏󿐆󿐗, sheey 󿐊󿐏󿐆󿐆󿐗 = 水 water?  
+Standing: open, theories/shedy_water.md  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | sui | 雖 although, 睡 sleep, 隨 follow, 遂 comply with, 瑞 felicitous omen, 垂 let down, 祟 evil spirit | 是 indeed, 時 time, 為 do, 事 affair, 師 teacher, 四 four, 死 die, 西 west, 孫 grandchild |  
+| Wu (Shanghai) | soe | 雖 although, 歲 year, 算 count, 扇 fan, 酸 tart, 閃 flash, 拴 bind with rope, 搧 fan, 祟 evil spirit | 三 three, 然 yes, 山 mountain, 敢 to dare, 半 half, 安 peaceful, 送 see off, 滿 fill, 誰 who |  
+| Hakka (Meixian, 1900s) | sui | 雖 although, 誰 who, 隨 follow, 遂 comply with, 瑞 felicitous omen, 垂 let down, 碎 break, 祟 evil spirit | 是 indeed, 說 speak, 回 return, 時 time, 事 affair, 師 teacher, 四 four, 死 die, 內 inside |  
+| Cantonese | seoi | 雖 although, 誰 who, 睡 sleep, 歲 year, 遂 comply with, 須 must, 瑞 felicitous omen, 垂 let down, 衰 decline | 去 go away, 裏 inside, 四 four, 死 die, 取 take, 女 woman, 虛 false, 對 correct, 隨 follow |  
+| Tang | ɕwi | 雖 although, 帥 commander, 祟 evil spirit, 率 to lead | 師 teacher, 四 four, 所 place, 死 die, 使 cause, 書 book, 位 throne, 思 think, 淚 tears |  
+| Dunhuang | ɕu | 誰 who, 書 book, 隨 follow, 訴 accuse, 須 must, 樹 tree, 輸 transport, 助 help, 娶 marry | 不 no, 是 indeed, 賈 merchant, 時 time, 都 metropolis, 無 negative, 事 affair, 些 little, 師 teacher |  
+
+## chedy 󿐌󿐏󿐆󿐉󿐗, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗, chey 󿐌󿐏󿐆󿐗 = 星 star; stands for the whole seŋ family 生 清 精 正 淨 井?  
+Standing: possible, theories/chedy_seng.md  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | siŋ | 僧 Buddhist priest, 性 nature, 勝 victory, 盛 abundant, 升 arise, 省 province, 乘 ride, 猩 species of orangutan, 昇 rise | 是 indeed, 上 top, 心 heart, 中 central, 時 time, 還 still, 十 ten, 四 four, 眾 masses |  
+| Wu (Shanghai) | shin | 心 heart, 性 nature, 信 trust, 新 new, 興 thrive, 辛 bitter, 姓 one's family name, 醒 wake up, 欣 happy | 下 under, 听 hear, 些 little, 想 think, 請 ask, 先 first, 相 mutual, 西 west, 喜 like |  
+| Hakka (Meixian, 1900s) | sen | 僧 Buddhist priest, 先 first, 善 good, 扇 fan, 省 province, 禪 meditation, 擅 monopolize, 搧 fan, 猩 species of orangutan | 見 see, 等 rank, 身 body, 怎 what, 然 yes, 山 mountain, 神 spirit, 能 to be able, 聖 holy |  
+| Cantonese | siŋ | 聲 sound, 聖 holy, 成 completed, 性 nature, 勝 victory, 城 castle, 盛 abundant, 升 arise, 姓 one's family name | 是 indeed, 笑 smile, 時 time, 小 small, 事 affair, 正 right, 師 teacher, 病 illness, 明 bright |  
+| Tang | seŋ | 醒 wake up, 胜 victory, 腥 raw meat | 笑 smile, 小 small, 生 life, 僧 Buddhist priest, 想 think, 少 few, 聲 sound, 經 classic works, 先 first |  
+| Dunhuang | seŋ | 生 life, 聲 sound, 聖 holy, 成 completed, 性 nature, 盛 abundant, 姓 one's family name, 省 province, 誠 sincere | 行 go, 事 affair, 正 right, 僧 Buddhist priest, 病 illness, 明 bright, 所 place, 先 first, 命 life |  
+
+## ol 󿐔󿐚, qol 󿐝󿐔󿐚 = 浴 bathe?  
+Standing: open, theories/ol_bathe.md  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | ik | 亦 also, 溢 overflow, 腋 armpit, 憶 remember | 一 one, 也 also, 有 have, 得 obtain, 又 and, 玉 jade, 么 interrogative particle, 以 by means of, 與 and |  
+| Wu (Shanghai) | yoh | 曰 say, 月 moon, 欲 desire, 越 exceed, 穴 cave, 悅 pleased, 役 service, 獄 prison, 育 produce | 用 use, 各 each, 六 number six, 國 nation, 服 clothes, 莫 do not, 忽 suddenly, 園 garden, 藥 drugs |  
+| Hakka (Meixian, 1900s) | iuk | 欲 desire, 育 produce, 褥 mattress, 辱 humiliate | 有 have, 又 and, 玉 jade, 若 if, 用 use, 六 number six, 雲 clouds, 服 clothes, 云 say |  
+| Cantonese | juk | 玉 jade, 欲 desire, 肉 flesh, 郁 sweet smelling, 獄 prison, 育 produce, 褥 mattress, 辱 humiliate | 用 use, 六 number six, 足 foot, 服 clothes, 哭 weep, 亦 also, 目 eye, 木 tree, 復 return |  
+| Tang | juk | 欲 desire | 玉 jade, 用 use, 藥 drugs, 亦 also, 容 looks, 毒 poison, 蓉 hibiscus, 俗 social customs, 愈 more and more |  
+| Dunhuang | jog | 欲 desire, 谷 valley | 用 use, 國 nation, 或 or, 忽 suddenly, 藥 drugs, 亦 also, 目 eye, 容 looks, 獨 alone |  
+
+## okar 󿐔󿐢󿐐󿐃, qokar 󿐝󿐔󿐢󿐐󿐃 = 月 moon, month?  
+Standing: good lead in the Moon rings, theories/dunhuang_labels.md  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | guat | 決 decide, 訣 take leave of | 我 our, 說 speak, 曰 say, 外 out, 發 issue, 怪 strange, 原 source, 官 official, 法 law |  
+| Wu (Shanghai) | yoh | 曰 say, 欲 desire, 越 exceed, 穴 cave, 悅 pleased, 役 service, 獄 prison, 育 produce, 浴 bathe | 用 use, 各 each, 六 number six, 國 nation, 服 clothes, 莫 do not, 忽 suddenly, 園 garden, 藥 drugs |  
+| Hakka (Meixian, 1900s) | ŋiet | 吃 eat, 熱 hot, 孽 evil, 訖 finish | 日 sun, 曰 say, 言 words, 年 year, 原 source, 血 blood, 薛 kind of marsh grass, 越 exceed, 雪 snow |  
+| Cantonese | jyut | 曰 say, 越 exceed, 穴 cave, 乙 second, 悅 pleased, 閱 examine | 說 speak, 如 if, 與 and, 於 in, 原 source, 血 blood, 与 and, 語 language, 雨 rain |  
+| Tang | ŋˠwət | – | 曰 say, 原 source, 血 blood, 忽 suddenly, 骨 bone, 越 exceed, 雪 snow, 願 desire, 元 first |  
+| Dunhuang | gwar | 厥 she, 活 live, 訣 take leave of, 刮 shave, 聒 clamor | 說 speak, 過 pass, 曰 say, 官 official, 果 fruit, 管 pipe, 光 light, 觀 see, 關 frontier pass |  
+
+## oteey 󿐔󿐣󿐆󿐆󿐗, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 = 天 sky, heaven?  
+Standing: our reading of the label  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | thian | 展 open, 顛 top | 前 in front, 聽 hear, 千 thousand, 戰 war, 現 appear, 殿 hall, 跳 jump, 疼 aches, 偏 inclined one side |  
+| Wu (Shanghai) | thi | 替 change, 體 body, 添 append, 体 body, 涕 tear, 嚏 sneeze, 梯 ladder | 他 other, 太 very, 氣 air, 起 rise, 前 in front, 听 hear, 些 little, 且 moreover, 先 first |  
+| Hakka (Meixian, 1900s) | tʰien | 殿 hall, 田 field, 嗔 be angry at, 電 electricity | 便 convenience, 前 in front, 定 decide, 千 thousand, 錢 money, 現 appear, 鐵 iron, 全 maintain, 偏 inclined one side |  
+| Cantonese | tin | 田 field, 填 fill in | 見 see, 便 convenience, 前 in front, 面 face, 然 yes, 言 words, 年 year, 先 first, 邊 edge |  
+| Tang | tʰen | 吞 swallow | 聽 hear, 千 thousand, 反 reverse, 戰 war, 現 appear, 鐵 iron, 邢 state in today's Hebei, 偏 inclined one side, 替 change |  
+| Dunhuang | tʰen | – | 親 relatives, 聽 hear, 千 thousand, 鐵 iron, 替 change, 歎 sigh, 體 body, 胎 unborn child, 廳 hall |  
+
+## kaiin 󿐢󿐐󿐀󿐀󿐁, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 = 本 root, origin?  
+Standing: user's idea  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | pun | – | 不 no, 門 gate, 分 divide, 孫 grandchild, 聞 hear, 半 half, 雲 clouds, 云 say, 般 sort |  
+| Wu (Shanghai) | pen | 奔 run fast, 崩 rupture | 不 no, 人 man, 生 life, 等 rank, 身 body, 問 ask, 門 gate, 僧 Buddhist priest, 聲 sound |  
+| Hakka (Meixian, 1900s) | pun | 奔 run fast | 不 no, 們 ?, 問 ask, 門 gate, 分 divide, 孫 grandchild, 聞 hear, 半 half, 雲 clouds |  
+| Cantonese | bun | 半 half, 般 sort, 搬 transfer, 伴 companion, 拌 mix | 們 ?, 便 convenience, 門 gate, 邊 edge, 官 official, 變 change, 管 pipe, 滿 fill, 觀 see |  
+| Tang | pən | 邊 edge, 變 change, 遍 everywhere, 奔 run fast, 編 knit, 鞭 whip, 匾 flat | 這 this, 見 see, 便 convenience, 門 gate, 面 face, 然 yes, 言 words, 年 year, 先 first |  
+| Dunhuang | pon | 奔 run fast | 孫 grandchild, 半 half, 溫 lukewarm, 怨 hatred, 頓 pause, 班 class, 板 plank, 穩 stable, 損 diminish |  
+
+## oto 󿐔󿐣󿐔 = 土 earth; in otochedy = 土星 Saturn?  
+Standing: user's idea, only as first part  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | thoo | 吐 vomit, 涂 name of certain rivers, 兔 rabbit | 苦 bitter, 菩 herb, 徒 disciple, 雨 rain, 祖 ancestor, 虎 tiger, 胡 recklessly, 度 degree, 呼 breathe sigh |  
+| Wu (Shanghai) | thu | 吐 vomit, 妥 satisfactory, 拖 drag, 兔 rabbit, 唾 spit | 他 other, 去 go away, 太 very, 天 sky, 都 metropolis, 到 go to, 可 may, 多 much, 倒 fall over |  
+| Hakka (Meixian, 1900s) | tʰu | 徒 disciple, 吐 vomit, 圖 diagram, 渡 cross, 兔 rabbit, 途 way, 杜 stop | 道 path, 他 other, 著 manifest, 頭 head, 都 metropolis, 到 go to, 處 place, 倒 fall over, 地 earth |  
+| Cantonese | tou | 徒 disciple, 桃 peach, 吐 vomit, 討 to discuss, 肚 belly, 套 case, 涂 name of certain rivers, 逃 escape, 圖 diagram | 道 path, 寶 treasure, 老 old, 好 good, 頭 head, 都 metropolis, 無 negative, 到 go to, 母 mother |  
+| Tang | tʰu | 吐 vomit, 兔 rabbit | 他 other, 都 metropolis, 作 make, 主 master, 取 take, 足 foot, 苦 bitter, 祖 ancestor, 虎 tiger |  
+| Dunhuang | tʰo | – | 主 master, 放 put, 同 same, 苦 bitter, 向 toward, 通 pass through, 替 change, 呼 breathe sigh, 毒 poison |  
+
+## dol 󿐉󿐔󿐚 = 木 wood, tree; in dolchedy = 木星 Jupiter?  
+Standing: user's idea  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | bak | 目 eye, 墨 ink, 沐 bathe | 忙 busy, 六 number six, 莫 do not, 覺 to wake up from sleep, 萬 ten thousand, 落 fall, 肉 flesh, 望 to look at, 腹 stomach |  
+| Wu (Shanghai) | moh | 莫 do not, 目 eye, 摸 gently touch with hand, 沐 bathe, 漠 desert, 寞 silent | 曰 say, 沒 not, 脈 blood vessels, 各 each, 月 moon, 六 number six, 國 nation, 滿 fill, 服 clothes |  
+| Hakka (Meixian, 1900s) | muk | 目 eye, 沐 bathe | 們 ?, 問 ask, 門 gate, 沒 not, 母 mother, 脈 blood vessels, 服 clothes, 莫 do not, 味 taste |  
+| Cantonese | muk | 目 eye, 沐 bathe | 玉 jade, 們 ?, 門 gate, 沒 not, 脈 blood vessels, 妹 younger sister, 六 number six, 足 foot, 滿 fill |  
+| Tang | mɨwk | 目 eye, 沐 bathe | 母 mother, 六 number six, 服 clothes, 肉 flesh, 屋 house, 腹 stomach, 獨 alone, 角 horn, 夢 dream |  
+| Dunhuang | mo | – | 沒 not, 故 ancient, 麼 interrogative final pa, 姑 father's sister, 路 road, 向 toward, 數 number, 悟 to apprehend, 素 white |  
+
+## Combinations  
+Two candidate words side by side in the running text (4 times or more, or written together), and the pairs of exact homonyms that are real neighbours in the Chinese texts (3 times or more, more often than chance; number = uses).  
+Almost any two groups of homonyms give some real pair, so a pair here is only an idea.  
+| Voynich | Side by side (expected, section by section) | Commonest spellings | Chinese pairs |  
+|---|---|---|---|  
+| 天 天 | 4 (0.9) | qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, oteey 󿐔󿐣󿐆󿐆󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1, oteey 󿐔󿐣󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 1 | 天天 sky + sky (153), 顛顛 top + top (6), 殿殿 hall + hall (5), 嗔嗔 be angry at + be angry at (3) |  
+| 木 水 | 8 (2.2) | dol 󿐉󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 4, dol 󿐉󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 2, dol 󿐉󿐔󿐚 shey 󿐊󿐏󿐆󿐗 2 | 目銳 eye + sharp (9), 木水 tree + water (6) |  
+| 浴 星 | 61 (20.3) | olchedy 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 36, olchey 󿐔󿐚󿐌󿐏󿐆󿐗 25, ol 󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 22 | 越性 exceed + nature (34), 欲升 desire + arise (9), 月星 moon + a star (6), 玉醒 jade + wake up (4), 曰辛 say + bitter (3) |  
+| 月 水 | 20 (7.1) | qokar 󿐝󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 11, okar 󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 4, qokar 󿐝󿐔󿐢󿐐󿐃 shey 󿐊󿐏󿐆󿐗 3 | 曰水 say + water (15), 吃水 eat + water (9), 活水 live + water (8), 曰歲 say + year (7), 熱水 hot + water (5), 熱雖 hot + although (4) |  
+| 浴 水 | 58 (21.5) | ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 24, olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 22, olshey 󿐔󿐚󿐊󿐏󿐆󿐗 13 | 玉雖 jade + although (36), 曰水 say + water (15), 玉睡 jade + sleep (13), 曰歲 say + year (7), 浴水 bathe + water (3), 亦隨 also + follow (3) |  
+| 星 月 | 20 (7.7) | chedy 󿐌󿐏󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 10, chedy 󿐌󿐏󿐆󿐉󿐗 okar 󿐔󿐢󿐐󿐃 4, chey 󿐌󿐏󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 3 | 先吃 first + eat (23), 星月 a star + moon (11), 心欲 heart + desire (8), 先熱 first + hot (8), 僧決 Buddhist priest + decide (5), 新月 new + moon (3) |  
+| 水 本 | 34 (13.4) | shedy 󿐊󿐏󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 17, shey 󿐊󿐏󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 8, sheey 󿐊󿐏󿐆󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 4 | 水邊 water + edge (7), 歲半 year + half (6), 書本 book + root (4) |  
+| 木 浴 | 5 (2.1) | dol 󿐉󿐔󿐚 ol 󿐔󿐚 5 | 沐浴 bathe + bathe (19), 木欲 tree + desire (4), 木曰 tree + say (3) |  
+| 天 浴 | 6 (2.5) | oteey 󿐔󿐣󿐆󿐆󿐗 qol 󿐝󿐔󿐚 3, oteey 󿐔󿐣󿐆󿐆󿐗 ol 󿐔󿐚 3 | none |  
+| 月 月 | 7 (3.0) | qokar 󿐝󿐔󿐢󿐐󿐃 okar 󿐔󿐢󿐐󿐃 6, okar 󿐔󿐢󿐐󿐃 qokar 󿐝󿐔󿐢󿐐󿐃 1 | 熱熱 hot + hot (32), 吃吃 eat + eat (14), 活活 live + live (14), 月月 moon + moon (7), 厥厥 she + she (7), 聒聒 clamor + clamor (5) |  
+| 本 月 | 10 (4.5) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokar 󿐝󿐔󿐢󿐐󿐃 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 2 | 半月 half + moon (24), 本欲 root + desire (5) |  
+| 月 浴 | 12 (5.5) | okar 󿐔󿐢󿐐󿐃 ol 󿐔󿐚 6, qokar 󿐝󿐔󿐢󿐐󿐃 ol 󿐔󿐚 5, okarol 󿐔󿐢󿐐󿐃󿐔󿐚 2 | 月月 moon + moon (7), 曰肉 say + flesh (3) |  
+| 浴 本 | 20 (10.2) | olkaiin 󿐔󿐚󿐢󿐐󿐀󿐀󿐁 28, ol 󿐔󿐚 kaiin 󿐢󿐐󿐀󿐀󿐁 10, ol 󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 6 | 玉本 jade + root (14) |  
+| 本 水 | 26 (13.4) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 9, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 6, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 4 | 本書 root + book (12), 變水 change + water (4) |  
+| 本 星 | 26 (14.9) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 9, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 6, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 5 | 半升 half + arise (26), 本性 root + nature (22), 本先 root + first (13), 本姓 root + one's family name (6), 本省 root + province (3) |  
+| 水 月 | 12 (7.1) | shey 󿐊󿐏󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 5, shedy 󿐊󿐏󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 4, shedy 󿐊󿐏󿐆󿐉󿐗 okar 󿐔󿐢󿐐󿐃 3 | 水月 water + moon (26), 水訣 water + take leave of (4), 水欲 water + desire (4), 歲月 year + moon (4), 水疫 water + epidemic (3), 樹活 tree + live (3) |  
+| 星 本 | 24 (14.9) | chedy 󿐌󿐏󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 10, chey 󿐌󿐏󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 6, chey 󿐌󿐏󿐆󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 5 | 升半 arise + half (20), 性本 nature + root (3), 先奔 first + run fast (3) |  
+| 星 浴 | 31 (20.3) | chedy 󿐌󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 13, chey 󿐌󿐏󿐆󿐗 qol 󿐝󿐔󿐚 7, chey 󿐌󿐏󿐆󿐗 ol 󿐔󿐚 5 | 星月 a star + moon (11), 心欲 heart + desire (8), 僧亦 Buddhist priest + also (6), 新月 new + moon (3), 成郁 completed + sweet smelling (3) |  
+| 水 天 | 5 (3.4) | shedy 󿐊󿐏󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 4, sheey 󿐊󿐏󿐆󿐆󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1 | 歲天 year + sky (8), 水田 water + field (4), 算替 count + change (3), 率天 to lead + sky (3) |  
+| 本 浴 | 14 (10.2) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 8, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 4, kaiin 󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 2 | 本欲 root + desire (5) |  
+| 本 本 | 12 (9.2) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 6, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 變變 change + change (97), 般般 sort + sort (14), 奔奔 run fast + run fast (4), 本本 root + root (3), 般本 sort + root (3), 匾匾 flat + flat (3) |  
+| 星 天 | 5 (3.9) | chedy 󿐌󿐏󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 2, chey 󿐌󿐏󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1 | 先天 first + sky (23), 升天 arise + sky (18), 昇天 rise + sky (5), 承天 inherit + sky (3) |  
+| 天 水 | 4 (3.4) | qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 1, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 1, oteey 󿐔󿐣󿐆󿐆󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 1 | 天瑞 sky + felicitous omen (6), 天暑 sky + hot (4) |  
+| 水 浴 | 25 (21.5) | shedy 󿐊󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 8, shedy 󿐊󿐏󿐆󿐉󿐗 ol 󿐔󿐚 6, shey 󿐊󿐏󿐆󿐗 ol 󿐔󿐚 4 | 水月 water + moon (26), 水欲 water + desire (4), 歲月 year + moon (4), 水疫 water + epidemic (3), 碎玉 break + jade (3) |  
+| 月 星 | 8 (7.7) | qokar 󿐝󿐔󿐢󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokar 󿐝󿐔󿐢󿐐󿐃 chey 󿐌󿐏󿐆󿐗 3, okar 󿐔󿐢󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 越性 exceed + nature (34), 曰升 say + arise (9), 曰聖 say + holy (8), 曰勝 say + victory (7), 月生 moon + life (7), 月星 moon + a star (6) |  
+| 月 本 | 4 (4.5) | qokar 󿐝󿐔󿐢󿐐󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, okar 󿐔󿐢󿐐󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1, okar 󿐔󿐢󿐐󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 月半 moon + half (7) |  
+| 浴 浴 | 17 (19.3) | olol 󿐔󿐚󿐔󿐚 16, ol 󿐔󿐚 ol 󿐔󿐚 9, qol 󿐝󿐔󿐚 qol 󿐝󿐔󿐚 4 | 月月 moon + moon (7), 肉肉 flesh + flesh (6) |  
+| 水 水 | 17 (25.5) | shedy 󿐊󿐏󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 9, shedy 󿐊󿐏󿐆󿐉󿐗 shey 󿐊󿐏󿐆󿐗 5, shey 󿐊󿐏󿐆󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 1 | 祟祟 evil spirit + evil spirit (14), 水水 water + water (13), 絮絮 waste cotton + waste cotton (10), 歲歲 year + year (8), 睡睡 sleep + sleep (6), 歲雖 year + although (6) |  
+| 水 星 | 14 (24.9) | shedy 󿐊󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 8, shedy 󿐊󿐏󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 4, shey 󿐊󿐏󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 水性 water + nature (12), 歲星 year + a star (10), 睡醒 sleep + wake up (7), 水聲 water + sound (6), 酸辛 tart + bitter (5), 誰先 who + first (5) |  
+| 星 星 | 14 (26.1) | chedy 󿐌󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 9, chey 󿐌󿐏󿐆󿐗 chey 󿐌󿐏󿐆󿐗 2, chedy 󿐌󿐏󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 1 | 生成 life + completed (22), 心性 heart + nature (19), 猩猩 species of orangutan + species of orangutan (17), 聲聲 sound + sound (15), 辛辛 bitter + bitter (11), 禪僧 meditation + Buddhist priest (11) |  
+| 木 星 | 1 (2.0) | dolchey 󿐉󿐔󿐚󿐌󿐏󿐆󿐗 2, dol 󿐉󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 1, dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 1 | 木生 tree + life (5), 莫信 do not + trust (4), 木勝 tree + victory (3) |  
+| 浴 月 | 2 (5.5) | ol 󿐔󿐚 qokar 󿐝󿐔󿐢󿐐󿐃 2, olokar 󿐔󿐚󿐔󿐢󿐐󿐃 1 | 月月 moon + moon (7), 玉越 jade + exceed (7) |  
+
+## Do the pairs agree as a whole?  
+Attraction between the 6 words in Voynich against attraction between their homonym groups in Chinese; p = share of all other ways to deal the characters to the words that agree at least as well.  
+| Dialect | Correlation | p |  
+|---|---|---|  
+| Min (Taiwan) | +0.24 | 0.07 |  
+| Wu (Shanghai) | -0.03 | 0.51 |  
+| Hakka (Meixian, 1900s) | +0.12 | 0.19 |  
+| Cantonese | +0.04 | 0.38 |  
+| Tang | +0.25 | 0.05 |  
+| Dunhuang | +0.08 | 0.23 |  
