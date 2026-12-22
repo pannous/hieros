@@ -1,0 +1,31 @@
+segmentation: syllables, Chinese texts: technical; 65 units per language model and solved text, the rest pooled
+held-out bits per unit (rows: text solved, columns: language model; lower = models the text better; * = best)
+                   Mandarin  Cantonese Sino-Korea Sino-Vietn       Tang Old Mandar      Latin     Arabic     Hebrew
+VOYNICH              3.380      3.349      3.347      3.264      3.398      3.388      3.278      3.215*     3.300 
+Mandarin             3.148*     3.257      3.241      3.196      3.276      3.157      3.201      3.455      3.330 
+Cantonese            3.306      3.193*     3.256      3.236      3.309      3.295      3.321      3.534      3.469 
+Sino-Korean          3.303      3.263      3.175*     3.215      3.333      3.311      3.293      3.442      3.455 
+Sino-Vietnamese      3.364      3.377      3.434      3.322*     3.488      3.443      3.438      3.619      3.555 
+Tang                 3.401      3.378      3.419      3.314      3.279*     3.417      3.317      3.520      3.384 
+Old Mandarin         3.167      3.294      3.250      3.235      3.253      3.109*     3.246      3.478      3.385 
+Latin                3.470      3.539      3.469      3.471      3.356      3.464      2.653*     3.247      3.167 
+Arabic               3.579      3.612      3.488      3.460      3.229      3.568      2.902      2.375*     2.676 
+Hebrew               3.634      3.774      3.626      3.592      3.236      3.655      2.984      2.788      2.589*
+
+VOYNICH key under Mandarin: #=# k=sh o-=其- ch=y d=q t=d qo-=之- sh=f =y==u l=zh =ian==i =o==u =əŋ==an s=x =ar==i =ol==u =ey==u =a==i =al==ing r=j =eey==ou y=也- =or==e =e==ang =uan==ao =uaŋ==eng kch=r =iaŋ==en =eo==ang tch=g cth=b ckh=w pch=h lch=m =am==ian p=s =eol==ang =ee==a =air==uan =eody==ong dch=ch =dy=而- =eor==in =eeo==ui f=l =ai==ai cph=n ych=c fch=z =eeey==eng =oiin==iang rch=t =qol=者- =eeəŋ==un =l==iao =om==ue =ed==ei =ear==ue =d==uo =aiiin=以-
+
+VOYNICH key under Cantonese: #=# k=z o-=之- ch=h d=s t=s qo-=其- sh=g =y==ing l=j =ian==i =o==ung =əŋ==ou s=c =ar==o =ol==au =ey==ei =a==iu =al==ik r=j =eey==ak y=者- =or==in =e==aa =uan==oeng =uaŋ==uk kch=m =iaŋ==an =eo==eoi tch=f cth=l ckh=m pch=b lch=d =am==at p=t =eol==ang =ee==ok =air==yun =eody==oi dch=k =dy=而- =eor==ong =eeo==it f=w =ai==am cph=d ych=n fch=b =eeey==yut =oiin==yu rch=p =qol=也- =eeəŋ==ai =l==yu =om==ap =ed==aai =ear==on =d==oek =aiiin=以-
+
+VOYNICH key under Sino-Korean: #=# k=s o-=之- ch=c d=ch t=k qo-=其- sh=y =y==a l=h =ian==i =o==ang =əŋ==ang s=w =ar==i =ol==a =ey==u =a==o =al==en r=s =eey==o y=以- =or==ung =e==ong =uan==en =uaŋ==ak kch=hw =iaŋ==an =eo==ay tch=kw cth=cw ckh=hw pch=t lch=p =am==oy p=m =eol==el =ee==ey =air==uk =eody==e dch=n =dy=也- =eor==eng =eeo==in f=ph =ai==al cph=kw ych=th fch=l =eeey==am =oiin==ul rch=pw =qol=者- =eeəŋ==ayng =l==il =om==yeng =ed==ok =ear==ek =d==yen =aiiin==um
+
+VOYNICH key under Sino-Vietnamese: #=# k=d o-=之- ch=th d=t t=t qo-=也- sh=th =y==an l=b =ian==i =o==at =əŋ==u s=h =ar==uc =ol==ien =ey==u =a==ac =al==a r=ch =eey==uong y=其- =or=? =e==ieu =uan==ai =uaŋ==uong kch=c =iaŋ==o =eo==ong tch=v cth=nh ckh=ph pch=ph lch=s =am==inh p=l =eol==ich =ee==anh =air=? =eody==ang dch=kh =dy=者- =eor==ung =eeo==ao f=m =ai==au cph=nh ych=tr fch=ng =eeey==ia =oiin==oi rch=tr =qol=以- =eeəŋ==ay =l==ao =om==ua =ed==uy =ear==iet =d==ach =aiiin=而-
+
+VOYNICH key under Tang: #=# k=g o-=之- ch=b d=h t=bh qo-=其- sh=j =y==i l=? =ian=? =o==in =əŋ==io s=m =ar==u =ol==ing =ey==ing =a=? =al==iou r=s =eey==o y=也- =or==ii =e==it =uan==iou =uaŋ==i kch=sh =iaŋ==iu =eo==it tch=q cth=zh ckh=djh pch=nj lch=shr =am==iut p=tz =eol==iung =ee==iung =air==a =eody==i dch=k =dy=而- =eor==iuk =eeo==en f=ts =ai==eng cph=dzh ych=ng fch=gh =eeey==un =oiin==iun rch=l =qol=以- =eeəŋ==ung =l==ui =om==im =ed==ik =ear==ip =d==ik =aiiin=者-
+
+VOYNICH key under Old Mandarin: #=# k=zh o-=也- ch=y d=sh t=d qo-=之- sh=y =y==u l=b =ian==i =o==u =əŋ==ang s=q =ar==i =ol==ing =ey==ang =a==i =al==ao r=r =eey==ong y=其- =or==eng =e==ue =uan==i =uaŋ==ou kch=g =iaŋ==an =eo==uan tch=h cth=f ckh=w pch=z lch=c =am==en p=j =eol==ong =ee==e =air==a =eody==am dch=ch =dy=而- =eor==im =eeo==e f=t =ai==uo cph=m ych=l fch=s =eeey==uang =oiin==ian rch=x =qol=者- =eeəŋ==e =l==ui =om==ai =ed==un =ear==in =d==ie =aiiin=?
+
+VOYNICH key under Latin: #=# k=r o-==a ch=c d=n t=t qo-==a sh=d =y==i l=? =ian==e =o==u =əŋ==i s=? =ar==e =ol==o =ey==is =a==i =al==em r=l =eey==um y==in =or==e =e==e =uan==es =uaŋ==unt kch=nd =iaŋ==it =eo==io tch=b cth=v ckh=ll pch=s lch=m =am==us p=p =eol==at =ee==ie =air==et =eody==um dch=st =dy==ad =eor==um =eeo==os f=f =ai==e cph=nt ych=ct fch=g =eeey==ent =oiin==ue rch=ss =qol==au =eeəŋ==ant =l==os =om==ae =ed==ium =ear==ia =d==am =aiiin==ex
+
+VOYNICH key under Arabic: #=# k=? o-==ا ch=? d=ف t=? qo-==وا sh=? =y==ة l=? =ian==ي =o==و =əŋ==ات s=? =ar==ي =ol==ا =ey==ة =a==ي =al==ي r=م =eey==ة y==أ =or==ا =e==ية =uan==ي =uaŋ==ية kch=ل =iaŋ==ية =eo==ى tch=س cth=ب ckh=ح pch=ن lch=ر =am==ي p=لم =eol==يات =ee==ال =air==ان =eody==اء dch=د =dy==إ =eor==ون =eeo==ور f=ه =ai==ي cph=ع ych=ق fch=ل =eeey==ام =oiin==ير rch=ج =qol=من =eeəŋ==اية =l==يا =om==ين =ed==ين =ear==ار =d==يد =aiiin==الطب
+
+VOYNICH key under Hebrew: #=# k=? o-=של ch=? d=ל t=ה qo-=? sh=? =y==ימ l=? =ian==ו =o==י =əŋ==יה s=? =ar==ו =ol==ו =ey==ות =a==א =al==ו r=ר =eey==ית y=על =or==ו =e==י =uan==י =uaŋ==ות kch=מ =iaŋ==יות =eo==י tch=מ cth=נ ckh=ד pch=ת lch=פ =am==א p=ב =eol==יו =ee==ומ =air==יימ =eody==וא dch=ג =dy==את =eor==ור =eeo==אל f=כ =ai==או cph=ק ych=ע fch=ש =eeey==ול =oiin==אה rch=ח =qol=עמ =eeəŋ==יא =l==וי =om==ינ =ed==וש =ear==ואה =d==יקה =aiiin==אי
