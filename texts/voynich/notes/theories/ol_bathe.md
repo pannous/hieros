@@ -41,5 +41,5 @@ Key -l 󿐚 = -k:
 
 - with -l 󿐚 = l nothing beats chance but 浴水 in Tang (×4, 48 hits, ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗); so the idea needs the lost stop  
 - **caution:** we have no sign for m-, so 沐浴 matches as "ok-ok", that is ol 󿐔󿐚 ol 󿐔󿐚: a bath word standing next to itself. That is a weak kind of 沐浴  
-- 清水 clear water, 熱水 hot water, 溫泉 hot spring, 女子 women do not gather in the baths, in any dialect  
+- 清水 clear water, 熱水 hot water, 溫泉 hot spring, 女子 women do not gather clearly in the baths in any dialect (best: 熱水 in Tang, ×2.4, 17 hits, p 0.06)  
 - about 250 comparisons were made, so single values near 0.03 count for little; the steadiness of 沐浴 over five dialects is worth more, though these dialects sound alike here  
