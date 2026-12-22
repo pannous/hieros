@@ -23,3 +23,13 @@ Four quarters × ~17 positions, a counting sequence. https://voynich.site/folio/
 - **Mark, not letter (preferred).** With 18 steps per quarter, 9 steps lie before slot 10: it opens the second half, exactly on the axis. A scale needs a special mark there, a text does not. This explains the position, the four copies and the absence from running text together. Holds only if the quarter has 18 steps; with 17 units the middle is slot 9 (f/p)  
 - **Gnomon picture (guess).** ∟ = upright pole + shadow on the ground, which is how equinoxes and solstices were determined (Chinese 表 + 圭, also Western). Against: if the hook is the sun, it is on the same side as the shadow; Λ is unexplained  
 - **What would decide.** The f66r sign after f (ZL @169, EVA o, v101 @165): if it is really 󿑩, it also occurs outside the dial, and "mark only" is weakened  
+
+## The Λ family: slots 5, 6, 10 as 5, 1+5, 2×5 (U idea, C check, 2026-12-22; by eye, two copies)  
+- **Confirmed on the scan:** 󿐜 (EVA x) is 󿐛 (Λ) with a short stem and a bar on top (T over Λ). 󿑩 contains Λ too. So Λ stands at 5, 6 and 10, the places where 5, 5+1 and 2×5 need it  
+- **It stops there:** 7, 8, 9 (󿐢 󿐄 󿐠) contain no Λ, though a system of fives needs 5+2, 5+3, 5+4. That is why no full number system matches  
+- **Same three signs are (nearly) absent from the text:** v 1 token outside f57v, x 34, 󿑩 none sure. Fits number marks set among letters. Not exclusive: 󿑪 󿑫 󿑀 are rare as well and have no Λ  
+- **Notation, not language (from memory, not looked up).** Signs can be built on five where the spoken numbers are not:  
+  - Etruscan: 5 = Λ, exactly this shape; 6 = Λ + one stroke; 10 = X  
+  - Chinese rods: 6 = T (bar 5 + stroke 1), the same T that sits on 󿐜; the abacus has five-beads, two per rod in the classic form, so 5, 5+1 and 2×5 all occur  
+  - 六 = 亠 over 八 also resembles 󿐜 and is itself 6 (already in voynich.md)  
+- **Against:** the "1" in 󿐜 is not 󿐔 (= 1), whereas the "2" in 󿑩 would be 󿐃, which stands at slot 4; the match was noticed afterwards  

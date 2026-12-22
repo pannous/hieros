@@ -275,6 +275,9 @@ The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two sign
 
 Labels take o- more than running text does, and almost never take qo-.  
 
+# ENTROPY  
+The H1 and H2 entropy rule out all non-tonal languages for good. (Stop trying them!)  
+
 ## alef and shar/char on the Taurus pages (2026-12-21)  
 - f72r1 is the second Taurus page. Its ring labels at 03:00 and 07:00 read char.alif 󿐌󿐏󿐐󿐃 󿐐󿐚󿐀󿐠 and otalef,ys.ainam 󿐔󿐣󿐐󿐚󿐆󿐠 …  
 - v101 has 1Ay.aecu and okaecf there, in which c = EVA e. So v101 reads alef both times; ZL gives alif once and alef once.  
