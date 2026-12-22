@@ -1,0 +1,28 @@
+# ol 󿐔󿐚 / qol 󿐝󿐔󿐚 = 浴 "bathe"? Combinations and homonyms (2026-12-22)  
+(C), probes/bath_homophones.py (+ .out). **Standing: weak. The sound is possible and the homonyms cover the use outside the baths, but the fixed partners of 浴 are missing.**  
+Premise: ol 󿐔󿐚 = ok / uk / juk, with final -l a lost stop (the "south" reading of -l 󿐚).  
+
+## Combinations with 浴 in Chinese (48 uses in five texts, 1.5 million characters)  
+- 沐浴 "wash and bathe" 19, 洗浴 "bathe" 9, 浴池 "bathing pool" 4, 浴湯 "hot bath water" 3 (+ 湯浴 1), 浴水 "bath water" 3, 出浴 "leave the bath" 3  
+- herbal texts say 可作浴湯 "can be made into a hot bath"; 內經 has 沐浴清水 "bathe in clear water", 三浴以藥 "three baths with medicine"  
+- 浴 is rare: 0.05 per 1000 characters in 內經, 0.3 in 本草  
+
+## Homonyms (per 1000 characters)  
+| Dialect | 浴 | Same sound | Also ok / uk |  
+|---|---|---|---|  
+| Tang | juk | 欲 "want" 0.5 | 屋 "house", 沃 |  
+| Dunhuang | jog (from 欲; 浴 itself not attested) | 欲, 谷 | 屋 ʔug |  
+| Hakka | iuk | 欲, 育 "raise", 辱; near: 藥 "medicine" iok, 若 "if" iok | 屋 vuk |  
+| Cantonese | juk | 玉 "jade" 4.4 (0.0–2.8 in medical texts), 欲 0.5, 肉 "flesh" 0.4, 育, 獄 | 屋 uk, 惡 "bad" ok |  
+| Wu | yoh | 曰 "say" 2.0, 月 "moon" 0.9, 欲 0.5, 越, 穴 "acupoint" | 屋, 惡 oh |  
+| Min | ik | 亦 "also" 0.5, 溢, 腋; near: 藥 ioh | 屋, 惡 ok |  
+
+- For a bath or medical text the useful ones are 浴 bathe, 藥 medicine, 肉 flesh, 欲 want, 惡 bad / averse, 穴 point  
+
+## Against ol 󿐔󿐚 and qol 󿐝󿐔󿐚  
+- **Frequency:** ol 󿐔󿐚 is about 9 per 1000 words outside the baths. All homonyms together reach 5–6 per 1000 characters in Wu and Cantonese, 1–4 elsewhere: right size for some dialects. In the baths ol 󿐔󿐚 and qol 󿐝󿐔󿐚 together rise to 51 per 1000 words, which would need 浴 far oftener than in any text here  
+- **No 沐浴:** 沐 stands before 40 % of all 浴. ol 󿐔󿐚 in the baths has no such partner: the best is qokain 󿐝󿐔󿐢󿐐󿐀󿐁, 12 of 216 (6 expected); then qokar 󿐝󿐔󿐢󿐐󿐃 5 (1.8), sar 󿐊󿐐󿐃 4 (0.8), dain 󿐉󿐐󿐀󿐁 4 (1.6)  
+- **After ol 󿐔󿐚:** shedy 󿐊󿐏󿐆󿐉󿐗 16 (7.9), chedy 󿐌󿐏󿐆󿐉󿐗 14 (6.7), sheey 󿐊󿐏󿐆󿐆󿐗 5 (1.0), cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 5 (0.9), keedy 󿐢󿐆󿐆󿐉󿐗 5 (0.6). As 清 / 淨 this gives 浴清 "bathe in clear …", 浴淨 "bathe clean", as 水 shey 󿐊󿐏󿐆󿐗 / sheey 󿐊󿐏󿐆󿐆󿐗 浴水 "bath water" (10 against 4.1). But every ch 󿐌󿐏- / sh 󿐊󿐏- word is about twice too frequent there, not only these  
+- **After qol 󿐝󿐔󿐚:** chedy 󿐌󿐏󿐆󿐉󿐗 11 (3.2), shedy 󿐊󿐏󿐆󿐉󿐗 8 (3.8), sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 5 (0.7), chey 󿐌󿐏󿐆󿐗 5 (1.3), cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 4 (0.4); **before qol 󿐝󿐔󿐚:** chedy 󿐌󿐏󿐆󿐉󿐗 12 (3.0), shedy 󿐊󿐏󿐆󿐉󿐗 7 (3.6)  
+- **Written together, bath / elsewhere:** olkain 󿐔󿐚󿐢󿐐󿐀󿐁 26/8, olchedy 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 22/14, olkedy 󿐔󿐚󿐢󿐆󿐉󿐗 19/7, olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 15/7, qolchedy 󿐝󿐔󿐚󿐌󿐏󿐆󿐉󿐗 9/2, qolkeedy 󿐝󿐔󿐚󿐢󿐆󿐆󿐉󿐗 7/1, qoly 󿐝󿐔󿐚󿐗 7/0. In reverse order it is not a bath habit at all: chol 󿐌󿐏󿐔󿐚 10/369, shol 󿐊󿐏󿐔󿐚 14/165, otol 󿐔󿐣󿐔󿐚 10/55  
+- so ol 󿐔󿐚 is a *first* element, while 浴 is mostly second (沐浴, 洗浴). That suits an article, "and", or an adjective (溫 warm, 熱 hot) better than 浴  

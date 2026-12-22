@@ -21,7 +21,7 @@ Published lists mix up subject and language A/B: whatever is B-only looks like a
 - the word after qol 󿐝󿐔󿐚 starts with ch 󿐌󿐏 or sh 󿐊󿐏 in 48 % of cases (22 % expected), with qok 󿐝󿐔󿐢 in 1 % (16 % expected). After ol 󿐔󿐚 the same: 41 % and 3 %. So both stand *before* chedy 󿐌󿐏󿐆󿐉󿐗 / shedy 󿐊󿐏󿐆󿐉󿐗 and behave like one word with and without q  
 - before it: often chedy 󿐌󿐏󿐆󿐉󿐗 (12) and shedy 󿐊󿐏󿐆󿐉󿐗 (7), or the start of a line (13)  
 - (U) o- = "the", qo- = "and the" would make ol 󿐔󿐚 "the l" and qol 󿐝󿐔󿐚 "and the l"  
-- (C) if final -l is a stop: ol = ok / uk, compare 浴 "bathe" (Tang and Cantonese juk, Hakka iuk, Shanghai yoh, Min ik). Untested, and ol 󿐔󿐚 is common in every section, so at best one of several homophones  
+- (C) if final -l is a stop: ol = ok / uk, compare 浴 "bathe" (Tang and Cantonese juk, Hakka iuk, Shanghai yoh, Min ik). Tested in theories/ol_bathe.md: weak. ol 󿐔󿐚 is common in every section, so at best one of several homophones  
 
 ## Published lists  
 | Source | Method | Typical bath words / top words | File |  

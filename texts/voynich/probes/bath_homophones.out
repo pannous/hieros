@@ -1,0 +1,47 @@
+1  combinations with 浴 (count over all texts)
+   黃帝內經   浴 8 of 153407 (0.05 per 1000): 出浴2 浴水2 沐浴1 三浴1 之浴1 可浴1 如浴1 以浴1 浴清1 浴以1 浴之1 浴弗1 浴惡1 浴則1
+      in context: 痺得之沐浴清水而臥  水日後三浴以藥洩汗  下之摩之浴之薄之劫  按可藥可浴弗治脾傳  墯汗出如浴惡風少氣  及得之以浴水氣舍於  過度汗出浴水則傷腎  入房汗出浴則傷腎此
+   傷寒論    浴 0 of 33227 (0.00 per 1000): 
+      in context: 
+   本草     浴 4 of 13872 (0.29 per 1000): 作浴3 浴湯3 湯浴1 浴一1
+      in context: 癢可作湯浴一名益母  除熱可作浴湯生山谷  熱氣可作浴湯殺牛虱  遺溺可作浴湯生川谷
+   西遊記    浴 34 of 588708 (0.06 per 1000): 沐浴18 洗浴9 浴池4 浴了3 了浴2 那浴2 浴更2 浴虔2 浴齋2 浴凌2 徒浴1 而浴1 的浴1 浴在1
+      in context: 恩齋戒沐浴在府中試  意言畢沐浴更衣待時  這皇帝沐浴虔誠尊敬  師徒們洗浴洗浴一發  們洗浴洗浴一發臨行  燈火師徒浴罷坐在燈  見師父洗浴脫下一件  受甘苦沐浴齋戒晝夜  戒焚香沐浴告天公萬  家家家沐浴焚香戶戶  可怕正洗浴打個水花  般支吾洗浴行者放了  會百川而浴日滔星歸  鵝美酒沐浴虔誠拜到  帚待我沐浴了上去掃  爺進齋沐浴我等且上  聲三藏沐浴畢穿了小  七仙姑的浴池自妖精  這怪占了浴池一日三  多時到了浴池但見一
+   紅樓夢    浴 2 of 724619 (0.00 per 1000): 中浴1 出浴1 浴水1 浴太1
+      in context: 都在池中浴水也認不  雪滿盆出浴太真冰作
+   before 浴: [('沐', 19), ('洗', 9), ('出', 3), ('作', 3), ('了', 2), ('那', 2), ('三', 1), ('之', 1), ('可', 1), ('如', 1), ('以', 1), ('湯', 1), ('徒', 1), ('而', 1)] 
+   after 浴: [('池', 4), ('水', 3), ('湯', 3), ('了', 3), ('一', 2), ('更', 2), ('虔', 2), ('齋', 2), ('凌', 2), ('清', 1), ('以', 1), ('之', 1), ('弗', 1), ('惡', 1)]
+2  homophones of 浴 and all ok / uk syllables, by share of the texts (per 1000 characters)
+   Min (Taiwan)           same       ik:   0.6  亦0.5 溢0.1 腋0.0 浴0.0 憶0.0 億0.0 譯0.0
+   Min (Taiwan)           juk …      ik:   0.9  藥0.5 弱0.1 約0.1 逐0.1 褥0.0 辱0.0 躍0.0 慾0.0 鑰0.0 臆0.0
+   Min (Taiwan)           ok, uk …   ik:   0.8  惡0.4 屋0.4 噎0.0 喔0.0
+   Wu (Shanghai)          same       yoh:   4.0  曰2.0 月0.9 欲0.5 越0.3 穴0.1 悅0.0 役0.0 獄0.0 育0.0 浴0.0 岳0.0 疫0.0 閱0.0 域0.0
+   Wu (Shanghai)          juk …      yoh:   4.4  曰2.0 月0.9 欲0.5 越0.3 赶0.2 穴0.1 鬱0.1 悅0.0 郁0.0 役0.0 獄0.0 育0.0 浴0.0 局0.0
+   Wu (Shanghai)          ok, uk …   yoh:   1.9  服0.6 惡0.4 屋0.4 伏0.4 袱0.1 縛0.0 茯0.0 握0.0 沃0.0 渥0.0 幄0.0
+   Hakka (Meixian, 1900s) same       iuk:   0.6  欲0.5 育0.0 浴0.0 褥0.0 辱0.0 慾0.0 溽0.0 燠0.0 峪0.0 噢0.0 毓0.0
+   Hakka (Meixian, 1900s) juk …      iuk:   2.8  若1.5 欲0.5 藥0.5 約0.1 育0.0 浴0.0 褥0.0 辱0.0 躍0.0 慾0.0 鑰0.0 溽0.0 燠0.0 峪0.0
+   Hakka (Meixian, 1900s) ok, uk …   iuk:   0.4  屋0.4 握0.0 沃0.0 渥0.0 幄0.0 堊0.0 喔0.0
+   Cantonese              same       juk:   5.4  玉4.4 欲0.5 肉0.4 郁0.0 獄0.0 浴0.0 褥0.0 辱0.0 慾0.0 沃0.0 溽0.0 勖0.0
+   Cantonese              juk …      juk:   5.5  玉4.4 欲0.5 肉0.4 郁0.0 獄0.0 育0.0 浴0.0 褥0.0 辱0.0 慾0.0 沃0.0 溽0.0 燠0.0 峪0.0
+   Cantonese              ok, uk …   juk:   0.8  惡0.4 屋0.4 獲0.0 媧0.0 蝸0.0 堊0.0 軻0.0
+   Tang                   same       juk:   0.5  欲0.5 浴0.0 慾0.0
+   Tang                   juk …      juk:   0.6  欲0.5 粥0.0 育0.0 浴0.0 慾0.0 毓0.0
+   Tang                   ok, uk …   juk:   1.2  服0.6 屋0.4 复0.1 茯0.0 馥0.0 沃0.0 菔0.0 虙0.0 匐0.0
+   Dunhuang               same       jog:   0.7  欲0.5 谷0.2
+   Dunhuang               juk …      jog:   0.7  欲0.5 谷0.2 育0.0 毓0.0
+   Dunhuang               ok, uk …   jog:   0.4  屋0.4 郁0.0
+3  Voynich: partners in the bath pages, observed / expected from the words' own frequency there
+   before ol   (216): qokain 12/6.3  ol 6/8.7  qokar 5/1.8  qokedy 5/6.2  r 4/1.1  dain 4/1.6  qol 4/4.1  dar 4/2.3  shedy 4/8.6  chedy 4/7.2  sar 4/0.8  shey 3/3.4  daiin 3/3.2  olkain 3/1.0
+   after  ol   (199): shedy 16/7.9  chedy 14/6.7  ol 6/8.0  cheey 5/1.5  sheey 5/1.0  shey 5/3.1  cheedy 5/0.9  keedy 5/0.6  kedy 5/0.7  sheedy 4/1.4  or 4/2.3  kain 3/0.5  chey 3/2.7  aiin 3/1.3
+   before qol  (91): chedy 12/3.0  shedy 7/3.6  qol 4/1.7  qokeedy 4/2.4  sheedy 3/0.7  qokedy 3/2.6
+   after  qol  (95): chedy 11/3.2  shedy 8/3.8  chey 5/1.3  sheedy 5/0.7  qol 4/1.8  ol 4/3.8  cheedy 4/0.4  sheey 3/0.5
+   before sol  (14): 
+   after  sol  (37): shey 3/0.6  shedy 3/1.5  chedy 3/1.2
+   before dol  (23): 
+   after  dol  (28): shedy 3/1.1
+   before lol  (14): qokeedy 3/0.4
+   after  lol  (9): 
+   written together (whole book: bath / elsewhere):
+     ol + …   oly 27/29  olaiin 5/38  olkeedy 16/27  olkeey 17/21  olchedy 22/14  olkain 26/8  oldy 12/16  olkaiin 7/21  olor 16/11  olkedy 19/7  olchey 14/11  olshedy 15/7  olky 12/8  ols 4/15
+     qol + …  qolchedy 9/2  qolchey 7/4  qolkeedy 7/1  qoly 7/0  qolkain 4/1  qolkeey 3/2  qolaiin 1/3  qolky 4/0  qolain 0/3  qolshey 2/0  qolal 1/1  qolcheedy 1/1  qolchy 1/1  qolsheedy 2/0
+     … + ol   chol 10/369  shol 14/165  qokol 22/74  otol 10/55  okol 7/57  cthol 1/55  qotol 7/37  otchol 0/30  kchol 1/24  dchol 2/19  ckhol 0/20  tchol 0/16  olol 8/8  ytol 0/15
