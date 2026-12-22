@@ -72,3 +72,21 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
   - So the ring direction is supported weakly, at about the 5–8 % level, and the starting month is not fixed.  
   - The order was chosen after looking at the labels, so the true chance level is higher than 5 %.  
 - Weakest pairs: otaldy 󿐔󿐣󿐐󿐚󿐉󿐗 ~ āb and ykees ary 󿐗󿐢󿐆󿐆󿐊 󿐐󿐃󿐗 ~ ayyār, both too short to fit. Best pairs: ykeeody 󿐗󿐢󿐆󿐆󿐔󿐉󿐗 ~ kānūn/kislev 0.62, okeol sal 󿐔󿐢󿐆󿐔󿐚 󿐊󿐐󿐚 ~ tishrīn/cheshvan 0.60.  
+
+## Close reading of the ring labels (2026-12-22, by eye, no tests)  
+- (C) **The two-word labels are fixed phrases that recur in running text**, sometimes with qo- "and the":  
+  - keey sar: on the same page in ring text line 2 (qoekeey sar), on f69v, and on f103r as "sal lkeey sar", which keeps the ring order 10 → 11.  
+  - keol sal: f100v qokeol sal.  
+  - oteey dar: in the Scorpio ring text of f73r.22 (oteey dar al …), and on f94v (qodar oteey dar), f116r and f79r.  
+  - dalar(y): 5× on the text pages f58r/f58v, where f58v.29 has "dalar ykeeody" (labels 12 and 9 side by side), and on f79v (okeedy dalary) and f80v.  
+  - Reading: calendar names cited in recipe and bath texts, as in medieval monthly regimens ("in March bathe …").  
+- (C) **Two adjacent look-alike pairs**: 6/7 oteey dar / yto daiir (t-word + d-a-r) and 10/11 okeol sal / okeey sar. sal and sar differ only in the final mark (ˡ vs ʳ), like a "first/second" month pair (tishrīn I/II, kānūn I/II). But the Syriac pairs are contiguous (Oct–Jan), while here sheosam and ykeeody stand between the two pairs.  
+- (U) **Echo at distance 5**: label k resembles label k+5:  
+  - otaldy / oteey dar (ot + d-a);  
+  - otoky / yto daiir (o/y + t-o);  
+  - seeaiir / sheosam (s/sh + e);  
+  - ykees ary / ykeeody (ykee-);  
+  - weaker: sosaiir / okeol sal.  
+  A 5-cycle would be the Chinese five phases, or the stem pairs 5 apart (甲己 乙庚 丙辛 丁壬 戊癸). Gallows pattern around the ring: t t s k s | t t s k k | k d.  
+- (C) **f68v2 outer ring repeats two items with the final -y moved**: otey dalar ~ dalary, and choteey dary ~ oteey dar. So -y (iᵝ) is detachable, and the two rings may carry the same series. Their positions disagree, though: adjacent on f68v2 (its items 1 and 12), opposite on f67r1 (6 and 12). Either the ZL line order is not the ring order on f68v2, or the series differ. To check on the image.  
+- (U) **Zodiac anchors**: if oteey dar is a month name, its place in the Scorpio ring (nove(m)bre) and dalalody opening the Aries ring of f70v1 (aberil) would pin oteey dar ≈ November and dala- ≈ April. On f67r1 the two stand 6 apart; November and April are 5 or 7 apart.  
