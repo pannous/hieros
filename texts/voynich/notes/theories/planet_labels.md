@@ -83,3 +83,11 @@ Most frequent single neighbour, before / after, with equally many uses of the Ch
 - y 󿐗 at the start of a word is already read ŋ, so the sign would be nasal in both places  
 - **limit: not every final y.** Nasal endings are 36 % of words by our key and 9–38 % of syllables in the Chinese texts. With -eey 󿐆󿐆󿐗 41 %, with -ey 󿐆󿐗 instead 42 %, with every final y 59 %, too many. So at most after e / ee, or y is sometimes nasal and sometimes not  
 - consequence: shey 󿐊󿐏󿐆󿐗 / sheey 󿐊󿐏󿐆󿐆󿐗 with a weak nasal cannot be 水; they would be 先 "first" (sjan, sẽ), and cheey 󿐌󿐏󿐆󿐆󿐗 千 "thousand" (tsʰiẽ). Untested  
+
+### Simpler: the listener heard tiä and tiã as the same (U)  
+A European without nasal vowels in his own language may not separate them; then final y 󿐗 = "ends in a vowel, perhaps a little nasal", and only a clear ŋ or n gets dy 󿐉󿐗 or -in 󿐀󿐁.  
+- 天 = oteey 󿐔󿐣󿐆󿐆󿐗 then fits every dialect without a full nasal: 29 % + 23 % = **52 %**  
+- no counting problem: y 󿐗 words are a mix of open and weakly nasal syllables, so the nasals do not rise to 59 %  
+- 水 = shey 󿐊󿐏󿐆󿐗 / sheey 󿐊󿐏󿐆󿐆󿐗 stays possible, beside 先 "first"  
+- price: more homonyms for each y 󿐗 word, so the sound alone decides less  
+- (C) caution: French and Portuguese speakers do separate the two; an Italian or German speaker may not  
