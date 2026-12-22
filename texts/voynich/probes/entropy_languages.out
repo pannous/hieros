@@ -1,0 +1,36 @@
+  kTang: 90% of characters covered
+  kVietnamese: 87% of characters covered
+  kVietnamese: 87% of characters covered
+text                                        h1    h2 chars
+Voynich EVA                               3.88  2.21   105
+Latin, Caesar                             4.02  3.31    23
+西遊記 pinyin, tones                         4.21  2.20    31
+西遊記 pinyin, toneless                      3.87  2.25    27
+西遊記 jyutping, tones                       4.29  2.37    29
+西遊記 jyutping, toneless                    3.84  2.40    23
+紅樓夢 pinyin, tones                         4.21  2.21    31
+紅樓夢 pinyin, toneless                      3.88  2.27    27
+紅樓夢 jyutping, tones                       4.31  2.37    29
+紅樓夢 jyutping, toneless                    3.86  2.40    23
+西遊記 pinyin, toneless, 1 letter/sound      3.92  2.39    31
+西遊記 Tang Middle Chinese                   4.37  2.64    42
+西遊記 Sino-Vietnamese, tones                4.66  2.80    90
+西遊記 Sino-Vietnamese, toneless             4.06  2.50    30
+Tibetan, Wylie                            4.12  2.93    39
+Mongolian, Cyrillic                       4.43  3.49    35
+Arabic, abjad (Wikipedia)                 4.31  3.60    38
+Hebrew, abjad (Wikipedia)                 4.19  3.66    28
+  kTang: 90% of characters covered
+
+distinct types after 5k / 10k / 20k / 37k tokens
+  Voynich words                        1936   3325   5478   8449
+  Voynich skeletons (no e a i)         1507   2509   3867   5539
+  pinyin syllables, toneless            338    360    378    390
+  pinyin syllables, tones               707    812    921   1009
+  Tang Middle Chinese syllables         937   1148   1353   1520
+  pinyin syllable pairs, toneless      3780   6784  11527
+
+identical neighbours per 1000 pairs (observed / expected from frequencies)
+  Voynich words                  7.8  O/E 2.53
+  pinyin syllables, toneless    11.7  O/E 1.67
+  pinyin syllables, tones        9.1  O/E 2.29
