@@ -125,7 +125,9 @@ def main():
              ("西遊記 Tang Middle Chinese", unihan_reading(text, "kTang")),
              ("西遊記 Sino-Vietnamese, tones", unihan_reading(text, "kVietnamese")),
              ("西遊記 Sino-Vietnamese, toneless", unihan_reading(text, "kVietnamese", strip_tones=True)),
-             ("Tibetan, Wylie", tibetan()), ("Mongolian, Cyrillic", mongolian())]
+             ("Tibetan, Wylie", tibetan()), ("Mongolian, Cyrillic", mongolian()),
+             ("Arabic, abjad (Wikipedia)", list(wikipedia_text("arabic.txt", "\u0621-\u064a"))),
+             ("Hebrew, abjad (Wikipedia)", list(wikipedia_text("hebrew.txt", "\u05d0-\u05ea")))]  # user 2026-12-22
     print(f"{'text':40} {'h1':>5} {'h2':>5} {'chars':>5}")
     for name, units in rows:
         h1, h2, size = entropies(units)
