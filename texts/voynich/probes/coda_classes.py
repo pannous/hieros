@@ -44,7 +44,7 @@ def endings():
     for label, table in {**CORE, "Beijing": "北京.tsv"}.items():
         raw = [readings(table)[c] for c in han(d.MEDICAL)[:12_000] if readings(table).get(c)]
         print(f"{label:24}" + ", ".join(f"{name} {sum(s[-1] in ends for s in raw) / len(raw):.1%}" for name, ends in
-              (("-p", "pb"), ("-t", "td"), ("-k", "kg"), ("-ʔ", "ʔh"), ("nasal", "mnŋ"))))
+              (("-p", "pb"), ("-t", "td"), ("-k", "kg"), ("-ʔ", "ʔh"), ("-r -l", "rl"), ("nasal", "mnŋ"))))
     words = [k.UNITS.findall(w) for language in "AB" for w in d.voynich_words(language)]
     for sign in "lr":
         total = sum(w.count(sign) for w in words)

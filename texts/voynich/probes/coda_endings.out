@@ -1,13 +1,13 @@
-Min (Taiwan)            -p 0.8%, -t 8.6%, -k 5.4%, -ʔ 3.6%, nasal 31.5%
-Wu (Shanghai)           -p 0.0%, -t 0.0%, -k 0.0%, -ʔ 19.3%, nasal 23.9%
-Hakka (Meixian, 1900s)  -p 1.5%, -t 11.8%, -k 5.6%, -ʔ 0.0%, nasal 32.0%
-Cantonese               -p 1.6%, -t 7.0%, -k 10.5%, -ʔ 0.0%, nasal 31.8%
-Tang                    -p 1.4%, -t 5.9%, -k 7.3%, -ʔ 0.0%, nasal 30.2%
-Late Tang               -p 1.4%, -t 5.9%, -k 7.3%, -ʔ 0.0%, nasal 30.2%
-Dunhuang, Tibetan letters-p 1.6%, -t 0.0%, -k 8.4%, -ʔ 0.0%, nasal 24.6%
-Old Mandarin 1324       -p 0.0%, -t 0.0%, -k 0.0%, -ʔ 0.0%, nasal 31.0%
-Wu (Shanghai) 1853      -p 0.0%, -t 0.0%, -k 4.1%, -ʔ 13.4%, nasal 31.9%
-Min (Manila) 1604       -p 1.5%, -t 7.9%, -k 5.5%, -ʔ 5.0%, nasal 30.9%
-Beijing                 -p 0.0%, -t 0.0%, -k 0.0%, -ʔ 0.0%, nasal 32.0%
+Min (Taiwan)            -p 0.8%, -t 8.6%, -k 5.4%, -ʔ 3.6%, -r -l 0.0%, nasal 31.5%
+Wu (Shanghai)           -p 0.0%, -t 0.0%, -k 0.0%, -ʔ 19.3%, -r -l 1.9%, nasal 23.9%
+Hakka (Meixian, 1900s)  -p 1.5%, -t 11.8%, -k 5.6%, -ʔ 0.0%, -r -l 0.0%, nasal 32.0%
+Cantonese               -p 1.6%, -t 7.0%, -k 10.5%, -ʔ 0.0%, -r -l 0.0%, nasal 31.8%
+Tang                    -p 1.4%, -t 5.9%, -k 7.3%, -ʔ 0.0%, -r -l 0.0%, nasal 30.2%
+Late Tang               -p 1.4%, -t 5.9%, -k 7.3%, -ʔ 0.0%, -r -l 0.0%, nasal 30.2%
+Dunhuang, Tibetan letters-p 1.6%, -t 0.0%, -k 8.4%, -ʔ 0.0%, -r -l 8.2%, nasal 24.6%
+Old Mandarin 1324       -p 0.0%, -t 0.0%, -k 0.0%, -ʔ 0.0%, -r -l 0.0%, nasal 31.0%
+Wu (Shanghai) 1853      -p 0.0%, -t 0.0%, -k 4.1%, -ʔ 13.4%, -r -l 0.0%, nasal 31.9%
+Min (Manila) 1604       -p 1.5%, -t 7.9%, -k 5.5%, -ʔ 5.0%, -r -l 0.0%, nasal 30.9%
+Beijing                 -p 0.0%, -t 0.0%, -k 0.0%, -ʔ 0.0%, -r -l 0.0%, nasal 32.0%
 l: 9694 times, start 13%, end 55%, middle or alone 32%; ends 15.4% of all words
 r: 6868 times, start 5%, end 76%, middle or alone 19%; ends 15.0% of all words

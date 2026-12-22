@@ -49,6 +49,7 @@ Ten measures, 0 = like Voynich, 1 = one standard deviation between languages. Lo
 
 - So the weak effect does not speak against a southern dialect; it does not speak for one either  
 - ★ l 󿐚 ends 15.4 % of words, r 󿐃 15.0 %. Together they are twice the stops of Tang or Min (15 %), **either one alone has the right size**. This agrees with our "south" option (l 󿐚 = stop, r 󿐃 = open syllable with a mark). Only a match of size, counted per word, not per syllable  
+- ★ **Old northwestern Chinese writes -t as -r.** In the Dunhuang table (Chinese in Tibetan letters, 8th–10th c.) no syllable ends in -t, but 8.2 % end in -r/-l: 月 ɦgwar, 日 ʑir; -k (8.4 %) and -p (1.6 %) stay: 國 kog, 六 lug, 十 ɕib. A real precedent for r 󿐃 (or l 󿐚) as an old stop. The size is only about half of 15 %; r 󿐃 for -t and l 󿐚 for -k would each be too frequent. The table covers 83 % of the text, first listed form per character  
 - Next test: a key in which l 󿐚 and r 󿐃 have separate sounds at the start and at the end of a word, and the ending frequencies against -p -t -k -n -ŋ -m of each dialect  
 
 ## Letter keys: a small, steady lead for Tang and for Gan (key_fit.py --sloppy, key_fit_repeat.py)  
