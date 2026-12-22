@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+"""Words typical of each section, compared only with other sections of the same Currier language, so that A/B does not pass for subject.
+Score = log-odds of the word against the rest of its language, shrunk by the overall frequency, in standard deviations (Monroe's 'fighting words');
+a word must stand on several pages. Then qol: pages, hands, neighbours, place in the line.
+usage: PYTHONPATH=. python3 section_keywords.py"""
+import math
+import re
+from collections import Counter, defaultdict
+
+from voynich_corpus import tokens
+
+SECTIONS = {"H": "herbal", "P": "pharma", "S": "stars", "B": "bath", "T": "text", "C": "cosmological", "A": "sky", "Z": "zodiac"}
+MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
+PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
+
+
+def log_odds(own, rest):
+    total, n, m = own + rest, own.total(), rest.total()
+    scores = {}
+    for w in own:
+        prior = PRIOR * total[w] / (n + m)
+        a, b = own[w] + prior, rest[w] + prior
+        scores[w] = (math.log(a / (n + PRIOR - a)) - math.log(b / (m + PRIOR - b))) / math.sqrt(1 / a + 1 / b)
+    return scores
+
+
+def main():
+    words = [t for t in tokens() if re.fullmatch("[a-z]+", t.word)]
+    groups, pages = defaultdict(Counter), defaultdict(set)
+    for t in words:
+        groups[t.L, t.I][t.word] += 1
+        pages[t.L, t.I, t.word].add(t.folio)
+    for (language, section), own in sorted(groups.items()):
+        if own.total() < MIN_TOKENS:
+            continue
+        rest = sum((c for (l, s), c in groups.items() if l == language and s != section), Counter())
+        scores = log_odds(own, rest)
+        good = [w for w in sorted(scores, key=lambda w: -scores[w]) if own[w] >= MIN_COUNT and len(pages[language, section, w]) >= MIN_PAGES]
+        rate = lambda w: own[w] / own.total() / ((rest[w] + .5) / rest.total())
+        print(f"{SECTIONS[section]} {language} ({own.total()} words) against the rest of {language}:")
+        print("   " + "  ".join(f"{w} {own[w]}/{rest[w]} ×{rate(w):.1f}" for w in good[:TOP]))
+    print("\nper 1000 words by section, language and hand")
+    cells = defaultdict(Counter)
+    for t in words:
+        cells[t.I, t.L, t.H][t.word] += 1
+    print("   " + " " * 20 + "".join(f"{w:>9}" for w in PROFILE))
+    for (i, l, h), c in sorted(cells.items(), key=lambda x: -x[1].total()):
+        if c.total() >= MIN_TOKENS:
+            print(f"   {SECTIONS[i]:13}{l} {h:5}" + "".join(f"{1000 * c[w] / c.total():9.1f}" for w in PROFILE))
+    lines = defaultdict(list)
+    for t in words:
+        lines[t.folio, t.line, t.locus].append(t)
+    for target in ("qol", "ol"):
+        before, after, place, count = Counter(), Counter(), Counter(), Counter()
+        for (*_, ), line in lines.items():
+            if line[0].I != "B":
+                continue
+            for k, t in enumerate(line):
+                if t.word == target:
+                    place["first" if k == 0 else "last" if k == len(line) - 1 else "middle"] += 1
+                    count[t.folio] += 1
+                    before[line[k - 1].word if k else "<line>"] += 1
+                    after[line[k + 1].word if k + 1 < len(line) else "<end>"] += 1
+        starts = lambda c: "  ".join(f"{p} {sum(n for w, n in c.items() if re.match(p, w)) / c.total():.0%}" for p in ("ch|sh", "qok", "ok|ot", "k|t", "l", "d", "a"))
+        print(f"\n{target} in the baths: {dict(place)}\n   pages {dict(count.most_common())}\n   before {before.most_common(12)}\n   after {after.most_common(12)}\n   next word starts with: {starts(after)}")
+    start = Counter(w for t in words if t.I == "B" for w in [t.word])
+    print("   all bath words start with:", "  ".join(f"{p} {sum(n for w, n in start.items() if re.match(p, w)) / start.total():.0%}" for p in ("ch|sh", "qok", "ok|ot", "k|t", "l", "d", "a")))
+
+
+if __name__ == "__main__":
+    main()

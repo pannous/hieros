@@ -150,6 +150,11 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - otoky: f67r1 sector label, f88r label, f99v label (ZL 3b)  
 - ykeeody (v101 9hcco89; ZL f102v1 reads yk[ee:ch]ody) 12×: f67r1 sector label 9, f73v zodiac label, f68v2 circle, f102v1 paragraph start, herbal f41v f48r, f58v ×2, f66r ×2, f69v, f86v3  
 
+## Typical words of each section → [section_words.md](section_words.md)  
+- published tf-idf and keyword lists (Adelaide 2014, Montemurro & Zanette, Amancio, Bloem, Sterneck, Zandbergen, Stolfi), downloaded and compared with our own, which holds language A/B fixed  
+- bath qol 󿐝󿐔󿐚 sol 󿐊󿐔󿐚 olkain 󿐔󿐚󿐢󿐐󿐀󿐁 qokain 󿐝󿐔󿐢󿐐󿐀󿐁; stars cheo 󿐌󿐏󿐆󿐔 lkeey 󿐚󿐢󿐆󿐆󿐗 lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁; pharma okeol 󿐔󿐢󿐆󿐔󿐚 qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗; herbal A cthor 󿐌󿐣󿐏󿐔󿐃 cthy 󿐌󿐣󿐏󿐗 qotchy 󿐝󿐔󿐣󿐌󿐏󿐗; herbal B kchdy 󿐢󿐌󿐏󿐉󿐗 chdy 󿐌󿐏󿐉󿐗  
+- qol 󿐝󿐔󿐚: 16.3 per 1000 words in the bath pages, 0.4 on herbal pages by the same hand, 2.2 in the stars; the next word starts with ch 󿐌󿐏 / sh 󿐊󿐏 in 48 % of cases (22 % expected)  
+
 ## Languages and hands  
 - Currier: two statistical "languages" A and B, correlated with hand and section  
 - Davis 2020 (shape of k, DigiPal/Archetype): 5 scribes; hand 1 = language A (herbal A, pharmaceutical); hands 2, 3 = language B; hands alternate by bifolio; only 57|66 (hands 1+5) and 85|86 (2+4) are mixed  
