@@ -21,6 +21,13 @@ Ten measures, 0 = like Voynich, 1 = one standard deviation between languages. Lo
 - Withdrawn: "more kinds of words and yet more regular, so the variation follows rules" compared whole words with syllables  
 - Limits: one text per non-Chinese language, no medical one; the signs count as sounds  
 
+## Final stops and Japanese (user's questions; probes/coda_classes.py, 5 % misspelling)  
+- Dialects by final stops, median distance (vowel cut A / B): **-p -t -k all kept 0.88 / 0.97**, some 0.96 / 1.07, none 1.01 / 1.18, only -ʔ 1.14 / 1.22. With our cut in signs the same but smaller (1.12 / 1.25 against 1.15 / 1.30), in our sounds slightly reversed (1.19 / 1.55 against 1.13 / 1.50)  
+- The letter key fit does not prefer them: 3.868 bits against 3.815 without stops. Expected if -l/-r stand for several stops, but then no support either  
+- The ten measures never look at which sounds end a syllable; that count is in chinese_sino_tibetan.md (-l/-r 30.6 % against about 13 % stops: too many for stops alone)  
+- Japanese is near because of what is measured: short pieces (2.4 signs, Voynich 2.1–2.6, Chinese 3.0) and few same syllables in a row. It fails on regularity inside the syllable (h1−h2 1.6–2.8 deviations too low), and 84 % of its syllables end in a vowel, against about 34 % open ones in Voynich by our reading  
+- The Japanese sample is poor: a biography full of foreign names (Hans Schmidt)  
+
 ## Letter keys: a small, steady lead for Tang and for Gan (key_fit.py --sloppy, key_fit_repeat.py)  
 Fixed first: key_fit dropped every ŋ of the new readings (voŋ → vo); earlier runs with Min, Wu, Hakka are replaced.  
 - **Tang (盛唐, 中唐 tables) leads** in both directions (odd → even pages, even → odd), at 0, 5 and 15 % misspelling, 6 seeds each: 3.56–3.66 bits against 3.68–3.77 for Arabic, Latin, Hebrew; other Chinese 3.72–3.92. Not with scrambled words (there Hebrew leads), so it is about the order of the signs  

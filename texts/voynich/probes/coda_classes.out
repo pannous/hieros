@@ -1,0 +1,24 @@
+Voynich A, our cut, signs: Japanese 0.87; -p -t -k kept 1.12, no stops 1.15, only -ʔ 1.32, some of -p -t -k 1.19
+    Japanese        off by kinds +0.2, used once +0.8, top-10 share -0.7, length +0.2, length spread -0.7, h1-h2 -1.7, h2 +0.7, start-end +1.3, same twice -0.7, near-same neighbour +0.2
+    Chinese median  off by kinds -0.2, used once +0.3, top-10 share -0.5, length +1.5, length spread +0.1, h1-h2 -0.1, h2 -0.6, start-end +1.9, same twice +1.5, near-same neighbour -1.5
+Voynich B, our cut, signs: Japanese 1.18; -p -t -k kept 1.25, no stops 1.30, only -ʔ 1.25, some of -p -t -k 1.30
+    Japanese        off by kinds +0.7, used once +1.4, top-10 share -1.1, length +0.6, length spread -0.6, h1-h2 -2.1, h2 +0.8, start-end -1.7, same twice +0.2, near-same neighbour +1.3
+    Chinese median  off by kinds +0.3, used once +0.9, top-10 share -0.9, length +1.8, length spread +0.3, h1-h2 -0.5, h2 -0.5, start-end -1.2, same twice +2.3, near-same neighbour -0.4
+Voynich A, our cut, our sounds: Japanese 1.00; -p -t -k kept 1.19, no stops 1.13, only -ʔ 1.26, some of -p -t -k 1.22
+    Japanese        off by kinds +0.2, used once +0.8, top-10 share -0.7, length -0.0, length spread -1.2, h1-h2 -2.4, h2 +0.7, start-end +0.9, same twice -0.7, near-same neighbour -0.1
+    Chinese median  off by kinds -0.2, used once +0.3, top-10 share -0.5, length +1.2, length spread -0.4, h1-h2 -0.8, h2 -0.7, start-end +1.4, same twice +1.5, near-same neighbour -1.8
+Voynich B, our cut, our sounds: Japanese 1.65; -p -t -k kept 1.55, no stops 1.50, only -ʔ 1.37, some of -p -t -k 1.55
+    Japanese        off by kinds +0.7, used once +1.5, top-10 share -1.1, length +0.1, length spread -1.3, h1-h2 -2.8, h2 +0.9, start-end -3.3, same twice +0.1, near-same neighbour +1.4
+    Chinese median  off by kinds +0.3, used once +1.0, top-10 share -0.9, length +1.4, length spread -0.5, h1-h2 -1.2, h2 -0.5, start-end -2.8, same twice +2.2, near-same neighbour -0.3
+Voynich A, vowel cut, signs: Japanese 0.83; -p -t -k kept 0.88, no stops 1.01, only -ʔ 1.14, some of -p -t -k 0.96
+    Japanese        off by kinds -0.6, used once -0.8, top-10 share -0.2, length -0.4, length spread -0.6, h1-h2 -1.6, h2 +0.4, start-end +0.4, same twice -1.1, near-same neighbour +1.0
+    Chinese median  off by kinds -1.0, used once -1.3, top-10 share -0.0, length +0.8, length spread +0.2, h1-h2 +0.0, h2 -0.9, start-end +1.0, same twice +1.1, near-same neighbour -0.6
+Voynich B, vowel cut, signs: Japanese 1.04; -p -t -k kept 0.97, no stops 1.18, only -ʔ 1.22, some of -p -t -k 1.07
+    Japanese        off by kinds -0.4, used once -0.8, top-10 share -0.1, length -0.2, length spread -0.8, h1-h2 -2.1, h2 +0.5, start-end -0.7, same twice +0.0, near-same neighbour +2.0
+    Chinese median  off by kinds -0.8, used once -1.3, top-10 share +0.1, length +1.0, length spread +0.1, h1-h2 -0.5, h2 -0.9, start-end -0.1, same twice +2.2, near-same neighbour +0.4
+
+key fit, bits per unit (lower = better)
+-p -t -k kept       229 tables,  47 fitted: median 3.868, best tenth 3.756
+no stops            545 tables, 100 fitted: median 3.815, best tenth 3.688
+only -ʔ             284 tables,  67 fitted: median 3.860, best tenth 3.760
+some of -p -t -k    104 tables,  22 fitted: median 3.838, best tenth 3.639
