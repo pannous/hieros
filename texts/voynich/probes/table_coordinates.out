@@ -1,0 +1,13 @@
+text | k | words | dependence (0 = free table) | grid fill (1 = free table)
+Latin | 1 | 20000 | 0.116 | 0.76
+Arabic | 1 | 20000 | 0.127 | 0.98
+Hebrew | 1 | 20000 | 0.057 | 0.98
+Chinese syllables (pinyin) | 1 | 20000 | 0.116 | 0.87
+Voynich | 1 | 20000 | 0.038 | 0.95
+free table from Voynich margins | 1 | 20000 | 0.001 | 0.99
+Latin | 2 | 20000 | 0.204 | 0.92
+Arabic | 2 | 20000 | 0.193 | 0.65
+Hebrew | 2 | 20000 | 0.185 | 0.73
+Chinese syllables (pinyin) | 2 | 12925 | 0.420 | 0.55
+Voynich | 2 | 20000 | 0.066 | 0.98
+free table from Voynich margins | 2 | 20000 | -0.001 | 1.00

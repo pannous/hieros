@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""Is a Voynich word a coordinate in a table (start = row, end = column, chosen independently, as in Llull's wheels,
+Trithemius' tables or a Chinese rhyme table), or do its start and end depend on each other, as in a language?
+(user 2026-12-22: "table coordinates")
+
+For every text, each word is cut into a start (its first k units) and an end (its last k units); only words of at
+least 2k units count, so the two never overlap.
+  dependence  mutual information of start and end over the smaller of their entropies, minus the same for the ends
+              shuffled among the words (the floor a perfectly free table reaches with this many words): 0 = table
+  grid fill   cells filled among the most frequent starts × ends, over the cells a free table of the same size fills:
+              1 = table, lower = a language's gaps
+Calibration: Latin, Arabic, Hebrew words (letters); Chinese syllables in pinyin (the rhyme table itself, by
+construction close to a grid); a free table drawn from the Voynich margins (should score 0 and 1).
+
+usage: PYTHONPATH=. python3 table_coordinates.py"""
+import math
+import random
+import re
+from collections import Counter
+
+from entropy_languages import CHINESE, DATA, LATIN, body, han, unihan
+from key_fit import ALPHABETS, CHINESE_INITIAL, HEBREW_FINALS, TEXTS, bare
+from read_aloud import UNITS, VARIANT_SIGNS
+from voynich_corpus import tokens
+
+SEED = 1
+WORDS = 20_000  # words per text, so the sampling floor is comparable
+SPLITS = (1, 2)  # units in the start and in the end
+SHUFFLES = 5
+GRID = 15  # most frequent starts and ends in the fill measure
+
+
+def voynich_words():
+    return [UNITS.findall(t.word.translate(VARIANT_SIGNS)) for t in tokens()]
+
+
+def alphabetic_words(language):
+    text = DATA.joinpath(TEXTS[language]).read_text() if language in TEXTS else body(LATIN)
+    return [list(w) for w in re.findall(f"[{ALPHABETS[language]}]+", text.lower().translate(HEBREW_FINALS))]
+
+
+def chinese_syllables():
+    """pinyin syllables as initial + final letters (one unit for the initial, as the rhyme tables have it)"""
+    readings = unihan("kMandarin")
+    out = []
+    for character in han(CHINESE["西遊記"]):
+        if character in readings and (syllable := bare(readings[character])):
+            initial = CHINESE_INITIAL.match(syllable).group()
+            out.append(([initial] if initial else []) + list(syllable[len(initial):]))
+    return out
+
+
+def entropy(counts):
+    total = sum(counts.values())
+    return -sum(n / total * math.log2(n / total) for n in counts.values())
+
+
+def normalized_information(pairs):
+    starts, ends = Counter(s for s, _ in pairs), Counter(e for _, e in pairs)
+    information = entropy(starts) + entropy(ends) - entropy(Counter(pairs))
+    return information / min(entropy(starts), entropy(ends))
+
+
+def grid_cells(pairs):
+    starts = [s for s, _ in Counter(s for s, _ in pairs).most_common(GRID)]
+    ends = [e for e, _ in Counter(e for _, e in pairs).most_common(GRID)]
+    seen = set(pairs)
+    return sum((s, e) in seen for s in starts for e in ends)
+
+
+def measures(words, k, rng):
+    words = [w for w in words if len(w) >= 2 * k]
+    words = rng.sample(words, min(WORDS, len(words)))
+    pairs = [(tuple(w[:k]), tuple(w[-k:])) for w in words]
+    ends = [e for _, e in pairs]
+    floor, free_cells = 0.0, 0
+    for _ in range(SHUFFLES):
+        rng.shuffle(ends)
+        shuffled = [(s, e) for (s, _), e in zip(pairs, ends)]
+        floor += normalized_information(shuffled) / SHUFFLES
+        free_cells += grid_cells(shuffled) / SHUFFLES
+    return len(pairs), normalized_information(pairs) - floor, grid_cells(pairs) / free_cells
+
+
+def free_table(words, k, rng):
+    """words drawn as independent start × end from the margins of the given words: the pure-table control"""
+    words = [w for w in words if len(w) >= 2 * k]
+    starts, ends = [w[:k] for w in words], [w[-k:] for w in words]
+    return [rng.choice(starts) + rng.choice(ends) for _ in range(WORDS)]
+
+
+def main():
+    rng = random.Random(SEED)
+    voynich = voynich_words()
+    texts = {"Latin": alphabetic_words("Latin"), "Arabic": alphabetic_words("Arabic"),
+             "Hebrew": alphabetic_words("Hebrew"), "Chinese syllables (pinyin)": chinese_syllables(),
+             "Voynich": voynich}
+    print("text | k | words | dependence (0 = free table) | grid fill (1 = free table)")
+    for k in SPLITS:
+        for name, words in {**texts, "free table from Voynich margins": free_table(voynich, k, rng)}.items():
+            n, dependence, fill = measures(words, k, rng)
+            print(f"{name} | {k} | {n} | {dependence:.3f} | {fill:.2f}")
+
+
+if __name__ == "__main__":
+    main()
