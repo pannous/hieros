@@ -513,6 +513,12 @@ All 10! = 3.6 million one-to-one maps of the onset sign groups (k t p f ch sh/s 
 
   The stops and affricates (gallows, ch, sh) almost never end a word; the endings are y, m, iin/in, r, l and partly s. That is the Chinese pattern (stop initials; codas -i, -n, -ŋ, -m and, in the south, l/r-like stops), and it holds for every swap among k/t/p.  
 
+## Swapping the gallows by meaning (2026-12-22, probes/stop_permutations.py)  
+Frequencies cannot tell k 󿐢 t 󿐣 p 󿐡 f 󿐠 apart, so each of the 24 assignments to the classes K T P F was scored by whether 28 expected words, fixed before looking (sky 天斗東宮光北度極道, herbal 根莖皮苦甘毒治主枝節子, bio 腹胎體骨肚頭膽胞), land in their section (one-syllable words; onset + coda class).  
+- No assignment works: best mean log2 enrichment −0.03 (k = F, f = K: driven by the rare, herbal-heavy f), current map 15th of 24 (−0.28). Chance is 0.  
+- The 天 test per gallows (same frame, sky share; base 11.6 %): oteey 30 % vs okeey 15 %; otody 61 % vs okody 71 %; oteody 51 % vs okeody 33 %. The sky lean belongs to the o-…(e)ody frame with either k or t; p and f hardly occur in these frames.  
+- (C) Lead, found after looking: oteody/oteeody 󿐔󿐣󿐆󿐔󿐉󿐗 stand in the circle text of 7 of the 12 zodiac pages (f70v1, f70v2, f71r, f72r3, f72v1, f72v3, f73v): 18 of 53 tokens = 34 % on zodiac pages, base 3.4 % (10×). okeody/okeeody: 16 %. With k and t swapped, oteody = koŋ = 宮 gōng "house, palace", the word every Chinese zodiac sign name ends in (白羊宮, 金牛宮 …). With the current map it is toŋ (東 / 同 / 通).  
+
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 

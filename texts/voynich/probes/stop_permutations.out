@@ -1,0 +1,32 @@
+section base shares: sky 11.6% herbal 35.3% bio 16.5%
+expected words: 天(s TN) 斗(s Topen) 東(s TNG) 宮(s KNG) 光(s KNG) 北(s PI) 度(s Topen) 極(s Kopen) 道(s Topen) 根(h KN) 莖(h KNG) 皮(h Popen) 苦(h Kopen) 甘(h KN) 毒(h Topen) 治(h KI) 主(h Kopen) 枝(h KI) 節(h Kopen) 子(h Kopen) 腹(b Fopen) 胎(b TI) 體(b Topen) 骨(b Kopen) 肚(b Topen) 頭(b Topen) 膽(b TN) 胞(b Popen)
+
+rank  score  K T P F
+   1  -0.028  f t p k
+   2  -0.045  f t k p
+   3  -0.063  f k t p
+   4  -0.078  f k p t
+   5  -0.139  f p t k
+   6  -0.157  t k f p
+   7  -0.170  f p k t
+   8  -0.197  t k p f
+   9  -0.220  p t f k
+  10  -0.232  t p f k
+  11  -0.238  k t f p
+  12  -0.266  t f p k
+  13  -0.270  p k f t
+  14  -0.276  p t k f
+  15  -0.278  k t p f  ← current
+  16  -0.282  t f k p
+  17  -0.288  t p k f
+  18  -0.295  p k t f
+  19  -0.363  k p f t
+  20  -0.364  p f t k
+  21  -0.382  k f t p
+  22  -0.388  k p t f
+  23  -0.395  p f k t
+  24  -0.397  k f p t
+
+K=f T=t P=p F=k: 天 t+N 28/483 ×0.51 · 斗 t+open 180/1451 ×1.07 · 東 t+NG 134/896 ×1.29 · 宮 f+NG 3/45 ×0.66 · 光 f+NG 3/45 ×0.66 · 北 p+I 15/140 ×0.95 · 度 t+open 180/1451 ×1.07 · 極 f+open 14/81 ×1.53 · 道 t+open 180/1451 ×1.07 · 根 f+N 8/11 ×2.01 · 莖 f+NG 13/45 ×0.83 · 皮 p+open 97/263 ×1.05 · 苦 f+open 34/81 ×1.19 · 甘 f+N 8/11 ×2.01 · 毒 t+open 591/1451 ×1.16 · 治 f+I 19/35 ×1.54 · 主 f+open 34/81 ×1.19 · 枝 f+I 19/35 ×1.54 · 節 f+open 34/81 ×1.19 · 子 f+open 34/81 ×1.19 · 腹 k+open 294/1917 ×0.93 · 胎 t+I 117/952 ×0.75 · 體 t+open 174/1451 ×0.73 · 骨 f+open 4/81 ×0.33 · 肚 t+open 174/1451 ×0.73 · 頭 t+open 174/1451 ×0.73 · 膽 t+N 76/483 ×0.96 · 胞 p+open 30/263 ×0.70
+
+K=k T=t P=p F=f: 天 t+N 28/483 ×0.51 · 斗 t+open 180/1451 ×1.07 · 東 t+NG 134/896 ×1.29 · 宮 k+NG 97/1374 ×0.61 · 光 k+NG 97/1374 ×0.61 · 北 p+I 15/140 ×0.95 · 度 t+open 180/1451 ×1.07 · 極 k+open 186/1917 ×0.84 · 道 t+open 180/1451 ×1.07 · 根 k+N 197/1090 ×0.51 · 莖 k+NG 268/1374 ×0.55 · 皮 p+open 97/263 ×1.05 · 苦 k+open 784/1917 ×1.16 · 甘 k+N 197/1090 ×0.51 · 毒 t+open 591/1451 ×1.16 · 治 k+I 515/1460 ×1.00 · 主 k+open 784/1917 ×1.16 · 枝 k+I 515/1460 ×1.00 · 節 k+open 784/1917 ×1.16 · 子 k+open 784/1917 ×1.16 · 腹 f+open 4/81 ×0.33 · 胎 t+I 117/952 ×0.75 · 體 t+open 174/1451 ×0.73 · 骨 k+open 294/1917 ×0.93 · 肚 t+open 174/1451 ×0.73 · 頭 t+open 174/1451 ×0.73 · 膽 t+N 76/483 ×0.96 · 胞 p+open 30/263 ×0.70
