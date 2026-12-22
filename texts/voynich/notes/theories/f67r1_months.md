@@ -122,7 +122,7 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
   | word | H | A | S | Z | C | B | P | T | reading |  
   |---|---|---|---|---|---|---|---|---|---|  
   | dar 󿐉󿐐󿐃 (300×) | 9 | 11 | 4 | 5 | 12 | 9 | 9 | 14 | generic word, lowest in the stars section |  
-  | dary 󿐉󿐐󿐃󿐗 (21×) | 0.5 | 3.4 | 0.3 | – | 0.4 | 0.6 | 0.4 | 0.8 | 4–10× higher on astronomical pages; candidate sky word |  
+  | dary 󿐉󿐐󿐃󿐗 (21×) | 0.5 | 3.4 | 0.3 | – | 0.4 | 0.6 | 0.4 | 0.8 | 4–10× higher on astronomical pages, but explained by line ends (below) |  
   | dalar 󿐉󿐐󿐚󿐐󿐃 (6×) | – | 1.1 | 0.3 | – | – | 0.2 | – | – | candidate sky word |  
 
   Star words with t-r: Sanskrit/Hindi tārā, Middle Persian stārag, Persian sitāra. With d = t, dary reads tari ≈ tārā.  
@@ -143,3 +143,10 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
   - sosaiin ~ sïčqan "mouse";  
   - otii qan ~ tavïšqan "hare".  
   But the animal-cycle order doesn't hold: mouse is 1st and hare is 4th, while sosaiin and otii qan stand side by side (5 and 6). The Polo word-set run (12-animal cycle, polo_word_sets.out) found no Turkic animal above chance either.  
+
+## dary is a line-end form of dar, not a sky word (C, 2026-12-22)  
+- 16 of its 21 occurrences end a line or stand alone (paragraph text: 10 of 14, where 12 % is normal). dar itself: 42 of 264.  
+- General pattern, share of words mid-line → line end: -ry 0.2 → 3.0 %, -ly 0.7 → 3.7 %, -m 0.9 → 15.5 %; plain -r falls from 15.9 to 8.6 %, -l from 16.2 to 11.1 %. So -r and -l tend to turn into -ry, -ly or -m at the end of a line.  
+- Single-word labels behave like line ends (-ry 5.6 %, -ly 6.5 %, -m 5.9 %), radial lines too. Astronomical pages have many short lines, which explains the high rate of dary there.  
+- **For all label matching:** a label's final -ry / -ly may just be -r / -l, and -m may stand for either; compare otary as otar, dary as dar.  
+- The link to tārā "star" loses its main support (the section rates).  

@@ -59,4 +59,21 @@ This is the known pair of onset series (chinese_sino_tibetan.md). So the text lo
   - as speller characters: dependence 0.611, grid fill 0.11;  
   - in pinyin of both spellers: 0.091 / 0.88 at k = 1, 0.340 / 0.67 at k = 2.  
   The upper speller is chosen to match the rhyme's grade, so the two halves are strongly tied. The historical Chinese table code is far less free than Voynich words, which weakens the "fanqie-like spelling" reading above.  
-- Not yet calibrated against a real table-generated text (a Llull or Trithemius page): the fetch was stopped before it was found.  
+
+## A real table cipher: Trithemius, Polygraphia III (C, 2026-12-22)  
+132 columns of invented words, fixed stem + an ending that carries the letter (abra abre abri …, pasa pase pasi …). Key transcribed by J. Hermes (https://github.com/hermesj/R_Voynich_Stats; paper https://ceur-ws.org/Vol-3313/paper7.pdf, who proposes such a cipher for the Voynich). Our Latin text enciphered column after column, as Trithemius prescribes.  
+
+| text | running k = 1 / k = 2 | distinct words k = 1 |  
+|---|---|---|  
+| Trithemius, 132 columns | 0.064 / 0.159 | 0.030 |  
+| Trithemius, 10 columns | 0.177 / 0.344 | too few words |  
+| Latin | 0.116 / 0.201 | 0.012 |  
+| Voynich | 0.038 / 0.065 | 0.005 |  
+
+- The real table cipher scores like a language, not like Voynich: each column has its own set of endings, so stem and ending are tied. Low dependence is therefore no sign of this kind of table; it would need one set of endings shared by all starts.  
+- Trithemius is also about 80 years later than the parchment.  
+
+## The two word families are a neighbour effect (C, 2026-12-22)  
+- Dependence at k = 1 by word length in units (2–3 / 4–5 / 6+): Currier A 0.101 / 0.026 / 0.007, B 0.165 / 0.025 / 0.011, Latin 0.524 / 0.211 / 0.039. It sits in the short words and fades with length, in Voynich as in Latin.  
+- With k or t in between, d- words no longer prefer the a-endings (-ain -ar -al -am): they take -y in 58 % (A) and 68 % (B), the same as ch- words (59 %, 69 %).  
+- So d- prefers -iin/-r/-m only because a follows d directly (daiin, dar, dam), and ch- prefers -y because e/y follow ch. No two word classes, no two tables: a rule about which glyph may follow which.  

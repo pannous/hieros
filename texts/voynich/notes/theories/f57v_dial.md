@@ -19,7 +19,7 @@ Four quarters × ~17 positions, a counting sequence. https://voynich.site/folio/
 
 ## Why 󿑩 exists: close look at slot 10 (C, 2026-12-22; by eye, no test)  
 - **Shape.** Enlarged from the Yale scan (the 12 o'clock copy and the one in f57v_right.jpg; the other two not enlarged this time). Both have the same three parts: a square corner ∟ (upright + base line), a small hook ɂ above the base line, and the caret Λ (= slot 5, 󿐛) joined to or touching the end of the base line. The hook and the base line are separate strokes, as in the 󿐃 written two slots later. So the drawing is upright + 󿐃-like + 󿐛  
-- **2 × 5 without Maya.** 󿐃 looks like the medieval 2 (ꝛ) and is 2 in the user's f49v column; 󿐛 stands at slot 5 and at 5 there. 󿑩 can then be read as "2 · 5" with digits already proposed, at slot 10. Counting in fives is worldwide (Roman V/X, tallies, rod numerals). Against: the ∟ upright is unexplained, 󿐃 also stands at slot 4, and no tradition known to me writes ten as "2·5"  
+- **2 × 5 without Maya.** 󿐃 looks like the medieval 2 (ꝛ) and is 2 in the user's f49v column; 󿐛 stands at slot 5 and at 5 there. 󿑩 can then be read as "2 · 5" with digits already proposed, at slot 10. Counting in fives is worldwide (Roman V/X, tallies, rod numerals). Against: 󿐃 also stands at slot 4, and no tradition known to me writes ten as "2·5"  
 - **Mark, not letter (preferred).** With 18 steps per quarter, 9 steps lie before slot 10: it opens the second half, exactly on the axis. A scale needs a special mark there, a text does not. This explains the position, the four copies and the absence from running text together. Holds only if the quarter has 18 steps; with 17 units the middle is slot 9 (f/p)  
 - **Gnomon picture (guess).** ∟ = upright pole + shadow on the ground, which is how equinoxes and solstices were determined (Chinese 表 + 圭, also Western). Against: if the hook is the sun, it is on the same side as the shadow; Λ is unexplained  
 - **What would decide.** The f66r sign after f (ZL @169, EVA o, v101 @165): if it is really 󿑩, it also occurs outside the dial, and "mark only" is weakened  
@@ -47,3 +47,10 @@ No system found that matches the whole ring. Partial parallels ("mem." = from me
 - **Chinese ∧ = 6**: stated outright only by a speculative Yijing page; bronze age in any case  
 - **Medieval digit 7 = Λ** (mem.), 4 = a loop like 󿐚. R. Sale (voynich.ninja/thread-3957.html) already noted Λ in fifth place = Roman V upside down, and the 4/7 spacing: with 󿐛 = 7, 󿐚 = 4 the ring counts from 3  
 - **Spoken numbers**: Khmer 6 = 5 + 1 but 10 is a separate word; the same switch at 10 is the usual pattern, 10 = "two fives" is rare. https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_51/August_1897/The_Origin_and_Development_of_Number_Systems  
+
+## f66r line 24: the left part of 󿑩 on its own (C, 2026-12-22; Yale full-resolution scan, by eye)  
+- **All four ring copies compared.** The left part is one spiral-like sign: hook on top, right side down, base line to the left, small upward tick at its left end (copies 3 and 4 show the join; in copies 1 and 2 it is broken). So the upright is probably just the foot of this sign. Λ is attached to its right foot  
+- **f66r line 24** has a corner, a base line and a dot above, and no Λ. That is the left part without 󿐛, as ZL codes it (@169 there, "@169;v" in the ring). It is faint: a worn 󿐔 (EVA 2017) can't be excluded, but the plain 󿐔 two lines above looks different  
+- If so: 󿑩 = [left sign] + 󿐛, two signs written together, and the column has f · [left sign] · 󿐜 below each other, against f · [left sign]+󿐛 in the ring  
+- For 2 × 5: supports a composite with Λ as one factor. Against "mark only": the left sign is then used outside the dial, although 󿑩 as a whole still is not  
+- For the 18 count: splitting 󿑩 instead of 󿑫 would also give 18 signs. The user chose 󿑫 (beliefs.md); this is new evidence for the other split, not yet discussed  

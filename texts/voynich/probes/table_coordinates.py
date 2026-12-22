@@ -11,8 +11,8 @@ least 2k units count, so the two never overlap.
               1 = table, lower = a language's gaps
 Calibration: Latin, Arabic, Hebrew words (letters); Chinese syllables in pinyin; Chinese characters respelled by
 their 反切 fanqie (upper speller = initial row, lower speller = rhyme column: a historical table code), as speller
-characters and as pinyin; optional files in probes/data (a missing one is reported, not skipped silently): a real
-table cipher, languages with and without vowel harmony, magic-name lists; a free table drawn from the Voynich margins
+characters and as pinyin; a real table cipher
+(Trithemius' Polygraphia III); optional files in probes/data (a missing one is reported, not skipped silently): languages with and without vowel harmony, magic-name lists; a free table drawn from the Voynich margins
 (should score 0 and 1).
 
 usage: PYTHONPATH=. python3 table_coordinates.py"""
@@ -34,10 +34,13 @@ SHUFFLES = 5
 GRID = 15  # most frequent starts and ends in the fill measure
 UNIHAN_READINGS = "Unihan_Readings.txt"
 # optional comparison files in probes/data: running text, or one name per line ("#" lines are comments)
-FILE_TEXTS = {"Trithemius table cipher": "table_trithemius.txt", "Basque (no harmony)": "basque.txt",
-              "Japanese romaji (no harmony)": "japanese_romaji.txt", "Turkish (harmony)": "turkish.txt",
+FILE_TEXTS = {"Basque (no harmony)": "basque.txt", "Japanese romaji (no harmony)": "japanese_romaji.txt", "Turkish (harmony)": "turkish.txt",
               "Finnish (harmony)": "finnish.txt"}
 NAME_FILES = "names_*.txt"
+# Trithemius, Polygraphia III (1508/1518): 132 columns of invented words, fixed stem + an ending that carries the letter
+# (transcribed by J. Hermes, github.com/hermesj/R_Voynich_Stats)
+TRITHEMIUS_KEY = DATA / "trithemius" / "polygraphia_III_key.csv"
+TRITHEMIUS_COLUMNS = {"Trithemius cipher, all 132 columns": 132, "Trithemius cipher, first 10 columns": 10}
 
 
 def voynich_words():
@@ -91,6 +94,14 @@ def file_words(name):
     return [list(w) for w in re.findall(r"[^\W\d_]+", " ".join(lines))]
 
 
+def trithemius_words(columns):
+    """the Latin text enciphered letter by letter, one table column after the other, as Trithemius prescribes"""
+    letters, *rows = [[c.strip() for c in line.split(",")] for line in TRITHEMIUS_KEY.read_text().splitlines()]
+    tables = [dict(zip(letters, row)) for row in rows[:columns]]
+    plain = [c for c in body(LATIN).lower().translate(str.maketrans("jv", "iu")) if c in tables[0]]
+    return [list(tables[i % len(tables)][c]) for i, c in enumerate(plain[:WORDS])]
+
+
 def entropy(counts):
     total = sum(counts.values())
     return -sum(n / total * math.log2(n / total) for n in counts.values())
@@ -138,6 +149,7 @@ def main():
              "Chinese fanqie (speller characters)": fanqie_words(False),
              "Chinese fanqie (pinyin of both spellers)": fanqie_words(True)}
     texts.update({label: words for label, name in FILE_TEXTS.items() if (words := file_words(name))})
+    texts.update({label: trithemius_words(columns) for label, columns in TRITHEMIUS_COLUMNS.items()})
     names = [w for path in sorted(DATA.glob(NAME_FILES)) for w in file_words(path.name)]
     if names:
         texts[f"magic names ({len(names)})"] = names
