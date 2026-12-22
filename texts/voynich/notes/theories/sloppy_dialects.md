@@ -1,35 +1,37 @@
 # Sloppily spelled Chinese of an unknown dialect (2026-12-22)  
-User: misspelling must be allowed for, Min, Wu and Hakka always included, statistics before matching.  
-Data: 1,104 usable dialect and historical tables of 漢字音典 (1,880 files; the rest are too small or not readable by the loader). Text: 黃帝內經.  
+User: allow for misspelling; always include Min, Wu, Hakka, Cantonese and Tang; statistics before matching; split long words.  
+Data: about 1,160 usable dialect and historical tables of 漢字音典 (of 1,880). Text: 黃帝內經, core varieties also 紅樓夢.  
 
-## ★ Word statistics without any key (probes/dialect_statistics.py)  
-Ten measures (kinds of words, words used once, top-10 share, length, entropy, start–end tie, repeated and near-same neighbours); 0 = like Voynich, 1 = one standard deviation off.  
+## Syllable statistics without any key (probes/dialect_statistics.py)  
+Ten measures, 0 = like Voynich, 1 = one standard deviation between languages. Long Voynich words are cut by our reading or, free of it, by the vowel rule used for the other languages. Every text keeps its best misspelling rate.  
 
-| text | distance |  
-|---|---|  
-| Voynich A, B (against their mean) | 0.10 |  
-| **Chinese, 1 syllable = 1 word, 15 % of sounds misspelled** | **0.55 typical, 0.37 best dialect** |  
-| the same, 30 % / 50 % / 0 % misspelled | 0.61 / 0.83 / 1.21 |  
-| Min (Taiwan) / Hakka (Meixian) / Wu (Shanghai), best setting | 0.63 / 0.65 / 0.75 |  
-| Tibetan syllables | 0.90 |  
-| Latin, Turkish, Finnish, Basque, Japanese cut into syllables, best setting | 0.99–1.11 |  
-| Chinese, 2 syllables = 1 word | 1.00 |  
-| Trithemius cipher | 1.15 |  
-| Arabic, Hebrew, Latin, Turkish as whole words | 1.65–2.4 |  
+| text, syllable by syllable | our cut A / B | vowel cut A / B |  
+|---|---|---|  
+| Chinese, best of 1,160 dialects | 0.59 / 0.80 | 0.26 / 0.43 |  
+| Chinese, median dialect | 1.04 / 1.33 | 0.69 / 0.99 |  
+| **Japanese** | **0.77 / 0.84** | **0.81 / 0.96** |  
+| Hakka · Wu · Min | 1.08 / 1.32 · 1.36 / 1.15 · 1.19 / 1.33 | 0.71 / 0.99 · 1.02 / 0.78 · 0.84 / 1.07 |  
+| Cantonese · Tang | 1.31 / 1.30 · 1.58 / 1.27 | 0.99 / 0.86 · 1.18 / 0.98 |  
+| Basque · Turkish · Finnish · Latin | 1.3–1.9 | 1.2–1.7 |  
+| Tibetan, Mongolian | 2.1–2.2 | 1.6–1.9 |  
 
-- Not an effect of short words: without the two length measures the order stays (0.53 against 0.86 and more)  
-- Exactly spelled Chinese has far too few kinds of words (222–259 in 4,000; Voynich 1,440); misspelling supplies them  
-- The dialect cannot be told: the best 15 lie within 0.37–0.44 and are spread over Shanxi, Gansu, Sichuan, Guizhou and Canton  
-- ★ Correction (user's question): the 1,440 kinds are whole Voynich words. Cut into syllables by our reading (`dialect_statistics.py split`) 4,000 units have only about 570–600 kinds in A and 430–470 in B, against 270–330 for exact Min/Wu/Hakka and 550–680 at 5 % misspelling. So a few per cent of misspelling is enough, and Voynich does **not** have more kinds than sloppy Chinese  
-- The earlier conclusion "more kinds and yet more regular, so the variation follows rules" is withdrawn; it compared whole words with syllables  
-- The cut is ours and leaves bare signs (l, s, y, ch) as units of their own; the distances in the table are still for whole words  
-- Limits: 15 % is the best of the levels tried; one Chinese text; no medical text in Latin or Arabic; the scale of the distance comes from a set of texts that is mostly Chinese  
+- Splitting weakens the first result (whole words: Chinese 0.55, all others 0.9 and more): Japanese syllables come as close as a typical Chinese dialect. European syllables stay clearly further off  
+- The best dialect is the best of 1,160 tries, the others had one; compare medians. Wenzhou and other southern Wu dialects are frequent among the closest  
+- Misspelling needed: 2–10 % of sounds. Kinds of syllables in 4,000: Voynich 430–570 (our cut), 760–820 (vowel cut); exact Chinese 250–400  
+- Withdrawn: "more kinds of words and yet more regular, so the variation follows rules" compared whole words with syllables  
+- Limits: one text per non-Chinese language, no medical one; the signs count as sounds  
 
-## Letter keys with the same misspelling (probes/key_fit.py --sloppy, key_fit_sloppy_*.out)  
-One sign or sign group = one sound, on the corpus with the drawing-gap fix, 12 languages with Min, Wu, Hakka.  
-- Calibration: disguised texts are still recognised at 15 % misspelling (12 of 12, Mandarin and Old Mandarin close) and 30 % (11 of 12). A Chinese text under the *wrong* dialect still fits better than under Latin, Arabic or Hebrew, so a missing dialect would show as "some Chinese"  
-- Voynich: no such lead. Best Chinese against best other: 3.736 / 3.731 (0 %), 3.641 / 3.642 (15 %), 3.710 / 3.666 (30 %); the disguised texts reach 2.1–3.9 under their own language  
-- By syllable parts of our reading (key_fit_syllables_sloppy_*.out): Arabic a little ahead (3.217 against 3.265; 3.252 against 3.262); at 15 % this version confuses the dialects itself, so it says little  
+## Letter keys: a small, steady lead for Tang and for Gan (key_fit.py --sloppy, key_fit_repeat.py)  
+Fixed first: key_fit dropped every ŋ of the new readings (voŋ → vo); earlier runs with Min, Wu, Hakka are replaced.  
+- **Tang (盛唐, 中唐 tables) leads** in both directions (odd → even pages, even → odd), at 0, 5 and 15 % misspelling, 6 seeds each: 3.56–3.66 bits against 3.68–3.77 for Arabic, Latin, Hebrew; other Chinese 3.72–3.92. Not with scrambled words (there Hebrew leads), so it is about the order of the signs  
+- It hangs on the reconstruction: 盛唐 is 39th of 1,169 models, Unihan's Tang (another reconstruction) 300th, behind Arabic (116th), Hebrew, Latin  
+- **Many of the top 40 are Gan dialects of Jiangxi and dialects of eastern Hubei**: 上栗, 安义, 都昌, 奉新, 东乡, 进贤, 樟树; 蕲春, 新洲, 鄂州, 大冶, 浠水, 团风; also 石城, 宁都 (Hakka, Jiangxi). The first (博白永安, 3.426) has only 17 letters: probably misread. By eye, no test of the grouping  
+- They are not easy models in general (`control`): on disguised Cantonese and Latin the 40 do no better than others (correlation 0.02, 0.21), on Arabic a little (0.50)  
+- What helps: many syllables without an initial (correlation −0.7), few in h-, many in -n  
+- Key under 安义, 蕲春, 石城: o = o, a = a (or u), e = ee = e, y = n, iin and r mostly ŋ, ch = s/ts, k = t = i (a medial). The vowels and the nasal iin agree with our reading; k and t as vowels and y = n do not  
+- **Not a solution:** 3.5 bits is what a real Chinese text gets under a *wrong* dialect (Cantonese text under other dialects 3.43; under its own 2.45)  
 
-## Together  
-The words are built like sloppily written Chinese syllables, but a key "one sign = one sound" does not turn their order into Chinese. Ways out: words of one to two syllables, several spellings per sound, signs that carry no sound, or a text that is not running prose (lists, names).  
+## Next  
+- a second reconstruction and a second text for the Gan group; test the region with a proper dialect map  
+- why k and t behave like medials: compare with "k/t/p carry no sound of their own"  
+- Japanese syllables: same key fit (not run)  

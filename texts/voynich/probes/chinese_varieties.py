@@ -15,12 +15,16 @@ from entropy_languages import DATA
 FOLDER = DATA / "mcpdict"
 DATABASE = FOLDER / "mcpdict.db"
 # the core set every Chinese match attempt includes beside the Unihan varieties
-CORE = {"Min (Taiwan)": "db:mn", "Wu (Shanghai)": "db:sh", "Hakka (Meixian, 1900s)": "1900s梅惠客家話字表.tsv"}
+CORE = {"Min (Taiwan)": "db:mn", "Wu (Shanghai)": "db:sh", "Hakka (Meixian, 1900s)": "1900s梅惠客家話字表.tsv",
+        "Cantonese": "db:ct", "Tang": "盛唐.tsv"}  # Cantonese and Tang: user 2026-12-22
+HISTORICAL = {"Late Tang": "中唐.tsv", "Dunhuang, Tibetan letters": "藏文唐宋西北方音.tsv", "Old Mandarin 1324": "中原音韻.tsv",
+              "Wu (Shanghai) 1853": "1853上海.tsv", "Min (Manila) 1604": "1604马尼拉漳州2026-06-22.tsv"}
 # sounds a European would not keep apart, merged
 EAR = {**dict.fromkeys("ɿʅɯɨɪʮʯ", "i"), **dict.fromkeys("əɤɛɘɜᴇ", "e"), **dict.fromkeys("ɔɒøœ", "o"),
        **dict.fromkeys("ɑæɐʌ", "a"), "ʊ": "u", "ʏ": "y", "ɲ": "n", "ȵ": "n", "ɳ": "n", "ʰ": "h", "ʔ": "",
        **dict.fromkeys("ʂɕʃ", "s"), **dict.fromkeys("xχɣɦħ", "h"), **dict.fromkeys("ʐʑɻɹʒ", "r"), "ʋ": "v", "β": "v",
-       "ɓ": "b", "ɗ": "d", "ɬ": "l", "ɡ": "g", "ȶ": "t", "ʦ": "ts", "ʨ": "ts", "ʧ": "ts"}
+       "ɓ": "b", "ɗ": "d", "ɬ": "l", "ɡ": "g", "ȶ": "t", "ʦ": "ts", "ʨ": "ts", "ʧ": "ts",
+       "ˠ": "", "ʲ": "", "ʷ": "u", "ʁ": "h", "ɴ": "ŋ"}
 VOWELS = set("aeiouy")
 HAN = "\u3400-\u9fff"
 TONES = re.compile(r"[\d¹²³⁴⁵⁶⁷⁸⁹⁰˥˦˧˨˩꜀-꜏()\[\]*|/ˀ'’ʼ`-]")
@@ -28,6 +32,7 @@ SYLLABLE = re.compile(r"^[^\W\d_]{1,7}$")
 VOWEL = re.compile("[aeiouyɑɐɒæəɛɜɤɔɨɯɿʅɪʊʏøœʌʮʯ]|[mnŋ]$")
 ZERO = ("0", "∅", "ø", "Ø", "零")  # no initial consonant
 RIME_ROW = re.compile(r"^([^\t\[［]{0,6})\t?\s*(?=[\[［])")
+TONED_ROW = re.compile(rf"^([^\W\d_{HAN}]+\d+)(?=[{HAN}])")  # tsɿ55资姿咨
 NOTE = re.compile(r"\{[^}]*\}|（[^）]*）|\([^)]*\)|〔[^〕]*〕")
 
 
@@ -37,11 +42,21 @@ def without_tone(syllable):
     return TONES.sub("", "".join(c for c in nasal if not unicodedata.combining(c))).lower()
 
 
+def from_standard_table(lines):
+    """HSD format: initial, final, tone, characters"""
+    out = {}
+    for cells in (NOTE.sub("", line).split("\t") for line in lines):
+        if len(cells) > 3 and not cells[0].startswith(("@", "/")):
+            for character in re.findall(f"[{HAN}]", cells[3]):
+                out.setdefault(character, without_tone(("" if cells[0] in ZERO else cells[0]) + cells[1]))
+    return out
+
+
 def from_rime_table(lines):
     """'#rime' headers, then 'initial <tab> [tone]characters', or a whole syllable with its tone in the first cell"""
     out, rime = {}, ""
     for line in lines:
-        head, _, rest = RIME_ROW.sub(r"\1\t", NOTE.sub("", line)).partition("\t")
+        head, _, rest = RIME_ROW.sub(r"\1\t", TONED_ROW.sub(r"\1\t", NOTE.sub("", line))).partition("\t")
         if line.startswith("#") or not rest.strip():
             rime = head.lstrip("#").strip()
             continue
@@ -58,13 +73,13 @@ def from_rows(lines):
     rows = [line.split("\t") for line in lines]
     width = max(map(len, rows))
     cells = [[row[i].strip() if i < len(row) else "" for row in rows] for i in range(width)]
-    character_column = max(range(width), key=lambda i: sum(bool(re.fullmatch(f"[{HAN}]", c)) for c in cells[i]))
+    character_column = max(range(width), key=lambda i: len({c for c in cells[i] if re.fullmatch(f"[{HAN}]", c)}))
     def kinds(i):
         syllables = [without_tone(c) for c in cells[i][1:] if c]
         good = [s for s in syllables if SYLLABLE.match(s) and VOWEL.search(s) and not re.search(f"[{HAN}]", s)]
         return len(set(good)) if len(good) > 0.8 * max(len(syllables), 1) else 0
     parts = [next((i for i, c in enumerate(cells) if re.search(name, c[0])), None) for name in ("[聲声]母", "[韻韵]母")]
-    if None not in parts:
+    if None not in parts and not re.search(f"[{HAN}]", "".join(cells[parts[0]][1:])):
         initials, finals = (cells[i] for i in parts)
         cells.append([("" if a in ZERO else a) + b for a, b in zip(initials, finals)])
         sound_column = width
@@ -78,7 +93,7 @@ def from_rows(lines):
 
 
 def is_rime_table(lines):
-    return sum(l.startswith("#") for l in lines) > 9 or sum(bool(RIME_ROW.match(l)) for l in lines) > len(lines) / 3
+    return sum(l.startswith("#") for l in lines) > 9 or sum(bool(RIME_ROW.match(l) or TONED_ROW.match(l)) for l in lines) > len(lines) / 3
 
 
 @lru_cache(maxsize=None)
@@ -98,8 +113,10 @@ def readings(table):
 def table_readings(table):
     if table.startswith("db:"):
         rows = sqlite3.connect(DATABASE).execute(f"select unicode, {table[3:]} from mcpdict where {table[3:]} != ''")
-        return {chr(int(code, 16)): without_tone(value) for code, value in rows}
+        return {chr(int(code, 16)): without_tone(value).replace("ng", "ŋ") for code, value in rows}
     lines = [l for l in (FOLDER / table).read_text(errors="replace").splitlines() if l.strip()]
+    if any("HSD" in line for line in lines[:9]):
+        return from_standard_table(lines)
     return from_rime_table(lines) if is_rime_table(lines) else from_rows(lines)
 
 

@@ -12,7 +12,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Paragraph openers](theories/paragraph_openers.md): no recurring phrase (max 5×); 45 % of paragraphs open with p: 佛 / 凡 / bismillah as candidates  
 - [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
 - [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones; ★ two onset series (d/s/r ↔ -aiin/-aiir/-m, bench ↔ -y/-ey/-o), a Chinese-like syllable rule  
-- [Sloppily spelled Chinese dialects](theories/sloppy_dialects.md): ★ word statistics closest to Chinese syllables with about 15 % misspelling (1,104 dialects), Min/Wu/Hakka included; no letter key follows from it  
+- [Sloppily spelled Chinese dialects](theories/sloppy_dialects.md): syllable by syllable Voynich is close to Chinese and to Japanese, further from European languages; small steady key-fit lead for Tang and Gan (Jiangxi) dialects, far from a solution  
 - [Romance dialect of the month names](theories/romance_dialect.md): later annotator, northern French vs Occitan vs Catalan  
 - [Others' label and month-name readings](theories/label_theories.md): every published reading of the Latin month names and of Voynich labels (Bax, Tucker & Janick, Herrmann, Ardıç, Ponzi …), wacky ones included  
 - [Marco Polo circle](theories/marco_polo.md): East Asian calendar/language via the Polos or a Mongol embassy; Voynich MS a later partial copy  

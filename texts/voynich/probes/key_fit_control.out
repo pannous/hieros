@@ -1,0 +1,5 @@
+120 tables; correlation of their bits on Voynich with those on Latin 0.21, Arabic 0.50, Cantonese 0.02
+Voynich    mean bits: the 40 best on Voynich 3.568, others 3.837 (spread 0.096)
+Latin      mean bits: the 40 best on Voynich 4.611, others 4.622 (spread 0.092)
+Arabic     mean bits: the 40 best on Voynich 4.631, others 4.697 (spread 0.088)
+Cantonese  mean bits: the 40 best on Voynich 3.436, others 3.433 (spread 0.092)

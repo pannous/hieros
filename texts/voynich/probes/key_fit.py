@@ -77,7 +77,7 @@ SHOWN_KEY_UNITS = 60  # most frequent Voynich units printed with their key
 def bare(reading):
     """a romanized reading without tones, digits or marks"""
     plain = "".join(c for c in unicodedata.normalize("NFD", reading.lower()) if not unicodedata.combining(c))
-    return re.sub(r"[^a-z]", "", plain.replace("đ", "d"))
+    return re.sub(r"[^a-z]", "", plain.replace("đ", "d").replace("ŋ", "ng"))
 
 
 def sound_letters(syllable):
