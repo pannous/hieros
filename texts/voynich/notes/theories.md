@@ -12,6 +12,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
 - [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones; ★ two onset series (d/s/r ↔ -aiin/-aiir/-m, bench ↔ -y/-ey/-o), a Chinese-like syllable rule  
 - [Romance dialect of the month names](theories/romance_dialect.md): later annotator, northern French vs Occitan vs Catalan  
+- [Others' label and month-name readings](theories/label_theories.md): every published reading of the Latin month names and of Voynich labels (Bax, Tucker & Janick, Herrmann, Ardıç, Ponzi …), wacky ones included  
 - [Marco Polo circle](theories/marco_polo.md): East Asian calendar/language via the Polos or a Mongol embassy; Voynich MS a later partial copy  
 
 - [weakened ideas](theories/weakened_ideas.md): prefixes as tone or grammar marks, e/ee as homophone markers, line-end m/g as particles; lost support in one test each, kept open  

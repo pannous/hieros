@@ -35,3 +35,10 @@ Theory: an East Asian language or calendar reached Europe through the Polo circl
 ## Names from the Polo story in the text (2026-12-22)  
 - (U) Kököchin (K-V-K-V-TS-V-N under our key; probes/name_search.py, name_search.out): 18 exact and 145 good (≥0.85) hits, but almost all are two-word pairs ending in -kaiin/-kain, the commonest Voynich ending. Invented names of the same build that also end in -N reach a perfect score in 40 of 60 cases, and 5 of 60 match or beat its count of good hits. Only 3 of the 18 exact hits sit on zodiac, ring or cosmological pages and none on bath pages, below the ~28 % base rate. Single-word exact hits: okychokain 󿐔󿐢󿐗󿐌󿐏󿐔󿐢󿐐󿐀󿐁 󿐔ᶥ-kᵑʰ󿐔ᶥ·kuan (f8v.13) and okechoked 󿐔󿐢󿐆󿐌󿐏󿐔󿐢󿐆󿐉 ‹󿐔ᶥ-kəhʰ󿐔ᶥkənᵈ› (f31v.8), both herbal and both only with the loose double readings. No evidence for the name.  
 - (U) Cogatra: one exact hit, fRos.47 chekadr ol 󿐌󿐏󿐆󿐢󿐐󿐉󿐃 󿐔󿐚 ‹hʰəkanᵈr› 󿐔ᶥˡ (Rosettes), not tested against chance on its own.  
+- (U) Four word sets from the Polo lore (probes/name_search.py --sets, polo_word_sets.out; 79 spelled forms, 24 invented same-shape controls each, final consonant kept):  
+  - the 12-animal cycle (Uyghur/Mongol);  
+  - trade drugs (Persian/Arabic and Chinese);  
+  - names and places;  
+  - bath words.  
+
+  6 of 79 forms beat 95 % of their controls, where chance gives about 4: zedoary zadwar, sandalwood tansiang, Zaiton, Quanzhou, Ghazan, Coja. Each wins through the same pairs, chodaiin 󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 hʰ󿐔ᶥ·nᵈian and cheky 󿐌󿐏󿐆󿐢󿐗 hʰə·kiᵝ, which fit through ch = TS or K and d = T or N. No set gathers its hits where it should sit: animals on astronomical, cosmological and zodiac pages 0.09 against a base rate of 0.11; drugs on herbal and pharmaceutical pages 0.34 against 0.35; names on astronomical, bath, cosmological and zodiac pages 0.21 against 0.28; bath words on bath pages 0.14 against 0.17. No evidence for Polo-lore words.  

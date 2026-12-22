@@ -1,0 +1,98 @@
+64567 distinct words/runs (≤3 adjacent words on a line)
+
+== 12-animal cycle (Uyghur Turkic / Mongol, the Yuan calendar); expected sections ACZ
+gloss | form | classes | ≥0.85 hits | exact | share of controls beaten | best hit
+  mouse | sichqan | S-V-TS-K-V-N | 9 | 0 | 0.58 | shar shkaiin / 󿐊󿐏󿐐󿐃 󿐊󿐏󿐢󿐐󿐀󿐀󿐁 / ʂaʳ ʂ·kian (1×)
+  mouse | qulughana | K-V-L-V-K-V-N-V | 36 | 4 | 0.88 | chol okaiin / 󿐌󿐏󿐔󿐚 󿐔󿐢󿐐󿐀󿐀󿐁 / hʰ󿐔ᶥˡ 󿐔ᶥ-kian (2×)
+  ox | ud | V-T | 20 | 20 | 0.00 | ot / 󿐔󿐣 / 󿐔ᶥ·t (15×)
+  ox | üker | V-K-V-R | 46 | 46 | 0.71 | okar / 󿐔󿐢󿐐󿐃 / 󿐔ᶥ-kaʳ (135×)
+  tiger | bars | P-V-R-S | 8 | 0 | 0.12 | ofals / 󿐔󿐠󿐐󿐚󿐊 / ‹󿐔ᶥ-fals› (1×)
+  hare | tabishghan | T-V-P-V-S-K-V-N | 0 | 0 | 0.00 | —
+  hare | taulai | T-V-L-V | 95 | 95 | 0.38 | daly / 󿐉󿐐󿐚󿐗 / nᵈa·liᵝ (30×)
+  dragon | lu | L-V | 61 | 61 | 0.21 | oly / 󿐔󿐚󿐗 / 󿐔ᶥ-liᵝ (52×)
+  dragon | luu | L-V | 61 | 61 | 0.21 | oly / 󿐔󿐚󿐗 / 󿐔ᶥ-liᵝ (52×)
+  snake | yilan | V-L-V-N | 29 | 29 | 0.17 | olaiin / 󿐔󿐚󿐐󿐀󿐀󿐁 / 󿐔ᶥ-lian (52×)
+  snake | moghai | M-V-K-V | 0 | 0 | 0.00 | —
+  horse | yunt | V-N-T | 5 | 5 | 0.71 | aiin d / 󿐐󿐀󿐀󿐁 󿐉 / ian nᵈ (5×)
+  horse | morin | M-V-R-V-N | 14 | 0 | 0.08 | dar aiin / 󿐉󿐐󿐃 󿐐󿐀󿐀󿐁 / nᵈaʳ ian (6×)
+  sheep | qoy | K-V | 196 | 196 | 0.83 | chol / 󿐌󿐏󿐔󿐚 / hʰ󿐔ᶥˡ (380×)
+  sheep | qonin | K-V-N-V-N | 282 | 121 | 0.75 | chodaiin / 󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 / hʰ󿐔ᶥ·nᵈian (42×)
+  monkey | bichin | P-V-TS-V-N | 62 | 7 | 0.29 | pchodaiin / 󿐡󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 / pʰ󿐔ᶥ·nᵈian (5×)
+  monkey | bechin | P-V-TS-V-N | 62 | 7 | 0.29 | pchodaiin / 󿐡󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 / pʰ󿐔ᶥ·nᵈian (5×)
+  hen | taqighu | T-V-K-V-K-V | 194 | 46 | 0.75 | choky chol / 󿐌󿐏󿐔󿐢󿐗 󿐌󿐏󿐔󿐚 / hʰ󿐔ᶥ·kiᵝ hʰ󿐔ᶥˡ (4×)
+  hen | takiya | T-V-K-V | 187 | 187 | 0.62 | otol chol / 󿐔󿐣󿐔󿐚 󿐌󿐏󿐔󿐚 / 󿐔ᶥ-t󿐔ᶥˡ hʰ󿐔ᶥˡ (7×)
+  dog | it | V-T | 20 | 20 | 0.00 | ot / 󿐔󿐣 / 󿐔ᶥ·t (15×)
+  dog | noqai | N-V-K-V | 60 | 60 | 0.42 | dor chol / 󿐉󿐔󿐃 󿐌󿐏󿐔󿐚 / nᵈ󿐔ᶥʳ hʰ󿐔ᶥˡ (5×)
+  pig | tonguz | T-V-NG-V-TS | 12 | 0 | 0.25 | yteedy okal / 󿐗󿐣󿐆󿐆󿐉󿐗 󿐔󿐢󿐐󿐚 / ŋ·tuaŋ 󿐔ᶥ-kaˡ (1×)
+  pig | ghaqai | K-V-K-V | 300 | 300 | 0.88 | cheky / 󿐌󿐏󿐆󿐢󿐗 / hʰə·kiᵝ (65×)
+-- good hits in ACZ: 0.09 of 6344 occurrences; base rate 0.11
+
+== trade drugs (Persian/Arabic, Chinese); expected sections HP
+gloss | form | classes | ≥0.85 hits | exact | share of controls beaten | best hit
+  rhubarb | ravand | R-V-F-V-N-T | 0 | 0 | 0.00 | —
+  rhubarb | dahuang | T-V-NG | 115 | 115 | 0.58 | otedy / 󿐔󿐣󿐆󿐉󿐗 / 󿐔ᶥ-təŋ (164×)
+  musk | mushk | M-V-S-K | 0 | 0 | 0.00 | —
+  musk | shesiang | S-V-S-V-NG | 130 | 20 | 0.21 | qokal shedy / 󿐝󿐔󿐢󿐐󿐚 󿐊󿐏󿐆󿐉󿐗 / (qo)kaˡ ʂəŋ (13×)
+  camphor | kafur | K-V-F-V-R | 20 | 4 | 0.04 | chepar / 󿐌󿐏󿐆󿐡󿐐󿐃 / hʰə·paʳ (3×)
+  camphor | longnao | L-V-NG-N-V | 3 | 1 | 0.08 | lchedy dar / 󿐚󿐌󿐏󿐆󿐉󿐗 󿐉󿐐󿐃 / lʰəŋ nᵈaʳ (1×)
+  ginger | zanjabil | TS-V-N-TS-V-P-V-L | 4 | 1 | 0.83 | daiin chopol / 󿐉󿐐󿐀󿐀󿐁 󿐌󿐏󿐔󿐡󿐔󿐚 / nᵈian hʰ󿐔ᶥ·p󿐔ᶥˡ (1×)
+  ginger | ganjiang | K-V-N-TS-V-NG | 131 | 20 | 0.92 | qokain chedy / 󿐝󿐔󿐢󿐐󿐀󿐁 󿐌󿐏󿐆󿐉󿐗 / (qo)kuan hʰəŋ (12×)
+  cinnamon | darchini | T-V-R-TS-V-N-V | 38 | 4 | 0.88 | dar okal dal / 󿐉󿐐󿐃 󿐔󿐢󿐐󿐚 󿐉󿐐󿐚 / nᵈaʳ 󿐔ᶥ-kaˡ nᵈaˡ (2×)
+  cinnamon | rougui | R-V-K-V | 9 | 9 | 0.00 | rcheky / 󿐃󿐌󿐏󿐆󿐢󿐗 / rʰə·kiᵝ (3×)
+  galangal | khulanjan | K-V-L-V-N-TS-V-N | 3 | 0 | 0.67 | qokol dykaiin / 󿐝󿐔󿐢󿐔󿐚 󿐉󿐗󿐢󿐐󿐀󿐀󿐁 / (qo)k󿐔ᶥˡ nᵑ·kian (2×)
+  galangal | gaoliangjiang | K-V-L-V-NG-TS-V-NG | 8 | 1 | 0.79 | ckhol ykchody / 󿐌󿐢󿐏󿐔󿐚 󿐗󿐢󿐌󿐏󿐔󿐉󿐗 / kʰ󿐔ᶥˡ ŋ·kʰəŋ (1×)
+  cubeb | kababa | K-V-P-V-P-V | 7 | 4 | 0.08 | chopycphol / 󿐌󿐏󿐔󿐡󿐗󿐌󿐡󿐏󿐔󿐚 / ‹hʰ󿐔ᶥpᵊᵑpʰ󿐔ᶥl› (1×)
+  zedoary | zadwar | TS-V-T-V-R | 386 | 98 | 0.96 ! | chedar / 󿐌󿐏󿐆󿐉󿐐󿐃 / hʰə·nᵈaʳ (34×)
+  zedoary | ezhu | V-TS-V | 115 | 115 | 0.54 | okal / 󿐔󿐢󿐐󿐚 / 󿐔ᶥ-kaˡ (153×)
+  pepper | filfil | F-V-L-F-V-L | 2 | 0 | 0.08 | fchol cphol / 󿐠󿐌󿐏󿐔󿐚 󿐌󿐡󿐏󿐔󿐚 / fʰ󿐔ᶥˡ pʰ󿐔ᶥˡ (1×)
+  pepper | hujiao | V-TS-V | 115 | 115 | 0.54 | okal / 󿐔󿐢󿐐󿐚 / 󿐔ᶥ-kaˡ (153×)
+  clove | qaranful | K-V-R-V-N-F-V-L | 0 | 0 | 0.00 | —
+  clove | dingsiang | T-V-NG-S-V-NG | 85 | 15 | 0.92 | qokedy shedy / 󿐝󿐔󿐢󿐆󿐉󿐗 󿐊󿐏󿐆󿐉󿐗 / (qo)kəŋ ʂəŋ (9×)
+  sandalwood | sandal | S-V-N-T-V-L | 30 | 4 | 0.79 | qokain dal / 󿐝󿐔󿐢󿐐󿐀󿐁 󿐉󿐐󿐚 / (qo)kuan nᵈaˡ (4×)
+  sandalwood | tansiang | T-V-N-S-V-NG | 98 | 20 | 0.96 ! | daiin chedy / 󿐉󿐐󿐀󿐀󿐁 󿐌󿐏󿐆󿐉󿐗 / nᵈian hʰəŋ (9×)
+  aloeswood | 'ud | V-T | 20 | 20 | 0.00 | ot / 󿐔󿐣 / 󿐔ᶥ·t (15×)
+  aloeswood | chensiang | TS-V-N-S-V-NG | 100 | 14 | 0.92 | qokain chedy / 󿐝󿐔󿐢󿐐󿐀󿐁 󿐌󿐏󿐆󿐉󿐗 / (qo)kuan hʰəŋ (12×)
+  borax | buraq | P-V-R-V-K | 7 | 0 | 0.17 | oporody / 󿐔󿐡󿐔󿐃󿐔󿐉󿐗 / 󿐔ᶥ-p󿐔ᶥ·rəŋ (1×)
+  borax | pengsha | P-V-NG-S-V | 10 | 2 | 0.29 | fcho kshy / 󿐠󿐌󿐏󿐔 󿐢󿐊󿐏󿐗 / fʰ󿐔ᶥ k·ʂiᵝ (1×)
+  tutty | tutiya | T-V-T-V | 197 | 197 | 0.71 | otedar / 󿐔󿐣󿐆󿐉󿐐󿐃 / 󿐔ᶥ-tə·nᵈaʳ (13×)
+-- good hits in HP: 0.34 of 3544 occurrences; base rate 0.35
+
+== names and places (Polo lore); expected sections ABCZ
+gloss | form | classes | ≥0.85 hits | exact | share of controls beaten | best hit
+  Kublai | qubilai | K-V-P-V-L-V | 22 | 3 | 0.29 | chopchal / 󿐌󿐏󿐔󿐡󿐌󿐏󿐐󿐚 / hʰ󿐔ᶥ·pʰaˡ (1×)
+  Khanbaliq / Dadu | khanbaliq | K-V-N-P-V-L-V-K | 0 | 0 | 0.00 | —
+  Khanbaliq / Dadu | dadu | T-V-T-V | 197 | 197 | 0.71 | otedar / 󿐔󿐣󿐆󿐉󿐐󿐃 / 󿐔ᶥ-tə·nᵈaʳ (13×)
+  Quinsai / Hangzhou | kinsai | K-V-N-S-V | 156 | 43 | 0.92 | qokain shey / 󿐝󿐔󿐢󿐐󿐀󿐁 󿐊󿐏󿐆󿐗 / (qo)kuan ʂəiᵝ (6×)
+  Quinsai / Hangzhou | hangzhou | V-NG-TS-V | 7 | 7 | 0.58 | ar ykar / 󿐐󿐃 󿐗󿐢󿐐󿐃 / aʳ ŋ·kaʳ (2×)
+  Zaiton / Quanzhou | zaitun | TS-V-T-V-N | 570 | 131 | 0.96 ! | chodaiin / 󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 / hʰ󿐔ᶥ·nᵈian (42×)
+  Zaiton / Quanzhou | quanzhou | K-V-N-TS-V | 254 | 41 | 0.96 ! | okain chey / 󿐔󿐢󿐐󿐀󿐁 󿐌󿐏󿐆󿐗 / 󿐔ᶥ-kuan hʰəiᵝ (7×)
+  Tabriz | tabriz | T-V-P-R-V-TS | 0 | 0 | 0.00 | —
+  Arghun | arghun | V-R-K-V-N | 44 | 4 | 0.71 | olkain / 󿐔󿐚󿐢󿐐󿐀󿐁 / 󿐔ᶥ-l·kuan (34×)
+  Ghazan | ghazan | K-V-TS-V-N | 470 | 67 | 1.00 ! | chodaiin / 󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 / hʰ󿐔ᶥ·nᵈian (42×)
+  Cathay | khitai | K-V-T-V | 262 | 262 | 0.71 | choty / 󿐌󿐏󿐔󿐣󿐗 / hʰ󿐔ᶥ·tiᵝ (38×)
+  Cathay | catai | K-V-T-V | 262 | 262 | 0.71 | choty / 󿐌󿐏󿐔󿐣󿐗 / hʰ󿐔ᶥ·tiᵝ (38×)
+  Manzi | manzi | M-V-N-TS-V | 22 | 0 | 0.38 | daiin chy / 󿐉󿐐󿐀󿐀󿐁 󿐌󿐏󿐗 / nᵈian hʰiᵝ (7×)
+  Hormuz | hormuz | V-R-M-V-TS | 0 | 0 | 0.00 | —
+  Venice | venezia | F-V-N-V-TS-V | 3 | 0 | 0.00 | pchodol chor / 󿐡󿐌󿐏󿐔󿐉󿐔󿐚 󿐌󿐏󿐔󿐃 / pʰ󿐔ᶥ·nᵈ󿐔ᶥˡ hʰ󿐔ᶥʳ (1×)
+  Polo | polo | P-V-L-V | 34 | 34 | 0.38 | polal / 󿐡󿐔󿐚󿐐󿐚 / p󿐔ᶥ·laˡ (2×)
+  Uladai | uladai | V-L-V-T-V | 109 | 24 | 0.12 | oldar / 󿐔󿐚󿐉󿐐󿐃 / 󿐔ᶥ-l·nᵈaʳ (6×)
+  Coja | khoja | K-V-TS-V | 273 | 273 | 1.00 ! | cheky / 󿐌󿐏󿐆󿐢󿐗 / hʰə·kiᵝ (65×)
+  Cogatra | cogatra | K-V-K-V-T-R-V | 4 | 1 | 0.54 | chekadr / 󿐌󿐏󿐆󿐢󿐐󿐉󿐃 / ‹hʰəkanᵈr› (1×)
+-- good hits in ABCZ: 0.21 of 3940 occurrences; base rate 0.28
+
+== bath words (Persian/Arabic, Chinese); expected sections B
+gloss | form | classes | ≥0.85 hits | exact | share of controls beaten | best hit
+  bath | hammam | V-M-V-M | 2 | 2 | 0.00 | amam / 󿐐󿐄󿐐󿐄 / amam (1×)
+  bath | garmaba | K-V-R-M-V-P-V | 0 | 0 | 0.00 | —
+  hot pool | khazina | K-V-TS-V-N-V | 196 | 36 | 0.92 | chokaiin / 󿐌󿐏󿐔󿐢󿐐󿐀󿐀󿐁 / hʰ󿐔ᶥ·kian (15×)
+  hot pool | yuchi | V-TS-V | 115 | 115 | 0.54 | okal / 󿐔󿐢󿐐󿐚 / 󿐔ᶥ-kaˡ (153×)
+  bath attendant | dallak | T-V-L-V-K | 56 | 0 | 0.42 | dalchedy / 󿐉󿐐󿐚󿐌󿐏󿐆󿐉󿐗 / nᵈa·lʰəŋ (5×)
+  soap | sabun | S-V-P-V-N | 22 | 0 | 0.00 | chefaiin / 󿐌󿐏󿐆󿐠󿐐󿐀󿐀󿐁 / hʰə·fian (2×)
+  soap | feitsao | F-V-TS-V | 6 | 6 | 0.00 | fochor / 󿐠󿐔󿐌󿐏󿐔󿐃 / f󿐔ᶥ·hʰ󿐔ᶥʳ (1×)
+  bath cloth | lung | L-V-NG | 22 | 22 | 0.08 | lchedy / 󿐚󿐌󿐏󿐆󿐉󿐗 / lʰəŋ (116×)
+  hot spring | wenquan | V-N-K-V-N | 51 | 5 | 0.92 | aiin okaiin / 󿐐󿐀󿐀󿐁 󿐔󿐢󿐐󿐀󿐀󿐁 / ian 󿐔ᶥ-kian (8×)
+  bathhouse | tsaotang | TS-V-T-V-NG | 376 | 53 | 0.88 | chodaiin / 󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 / hʰ󿐔ᶥ·nᵈian (42×)
+  to bathe | sitsao | S-V-TS-V | 97 | 97 | 0.38 | sheky / 󿐊󿐏󿐆󿐢󿐗 / ʂə·kiᵝ (33×)
+-- good hits in B: 0.14 of 2383 occurrences; base rate 0.17
+
+== words beating 95% of their controls: 6 of 79 forms (chance ≈ 4.0)
