@@ -46,8 +46,8 @@ Standing: good lead in the Moon rings, theories/dunhuang_labels.md
 | Tang | ŋˠwət | – | 曰 say, 原 source, 血 blood, 忽 suddenly, 骨 bone, 越 exceed, 雪 snow, 願 desire, 元 first |  
 | Dunhuang | gwar | 厥 she, 活 live, 訣 take leave of, 刮 shave, 聒 clamor | 說 speak, 過 pass, 曰 say, 官 official, 果 fruit, 管 pipe, 光 light, 觀 see, 關 frontier pass |  
 
-## oteey 󿐔󿐣󿐆󿐆󿐗, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 = 天 sky, heaven?  
-Standing: our reading of the label  
+## otaiin 󿐔󿐣󿐐󿐀󿐀󿐁, qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁, oteey 󿐔󿐣󿐆󿐆󿐗, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 = 天 sky, heaven?  
+Standing: oteey our reading of the label, but fits only Wu tʰi; otaiin has the nasal of all other dialects; theories/planet_labels.md  
 | Dialect | Sound | Same sound | Nearly the same |  
 |---|---|---|---|  
 | Min (Taiwan) | thian | 展 open, 顛 top | 前 in front, 聽 hear, 千 thousand, 戰 war, 現 appear, 殿 hall, 跳 jump, 疼 aches, 偏 inclined one side |  
@@ -79,8 +79,8 @@ Standing: new idea, from the zodiac pages
 | Tang | kˠɨwŋ | 窮 poor, 躬 body, 弓 bow | 中 central, 風 wind, 鳳 male phoenix, 東 east, 同 same, 送 see off, 動 move, 公 fair, 紅 red |  
 | Dunhuang | koŋ | 公 fair, 功 achievement, 工 labor, 躬 body, 孔 opening, 攻 attack, 恭 respectful | 鳳 male phoenix, 故 ancient, 用 use, 東 east, 姑 father's sister, 空 empty, 送 see off, 國 nation, 紅 red |  
 
-## oteody 󿐔󿐣󿐆󿐔󿐉󿐗, oteeody 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 = 東 east?  
-Standing: new idea: the sound of the commonest zodiac word  
+## oteody 󿐔󿐣󿐆󿐔󿐉󿐗, oteeody 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 = 東 east; or 冬 winter, the same sound in all six dialects?  
+Standing: sound fits well, meaning not shown, theories/planet_labels.md  
 | Dialect | Sound | Same sound | Nearly the same |  
 |---|---|---|---|  
 | Min (Taiwan) | taŋ | 動 move, 重 heavy, 童 child, 冬 winter, 銅 copper, 懂 understand, 凍 freeze, 桐 name applied various t, 噹 sound of bells | 大 big, 行 go, 中 central, 等 rank, 忙 busy, 當 bear, 唐 Tang dynasty, 同 same, 黛 blacken eyebrows |  
@@ -128,36 +128,39 @@ Two candidate words side by side in the running text (4 times or more, or writte
 Almost any two groups of homonyms give some real pair, so a pair here is only an idea.  
 | Voynich | Side by side (expected, section by section) | Commonest spellings | Chinese pairs |  
 |---|---|---|---|  
-| 天 天 | 4 (0.9) | qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, oteey 󿐔󿐣󿐆󿐆󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1, oteey 󿐔󿐣󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 1 | 天天 sky + sky (153), 顛顛 top + top (6), 殿殿 hall + hall (5), 嗔嗔 be angry at + be angry at (3) |  
 | 木 水 | 8 (2.2) | dol 󿐉󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 4, dol 󿐉󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 2, dol 󿐉󿐔󿐚 shey 󿐊󿐏󿐆󿐗 2 | 目銳 eye + sharp (9), 木水 tree + water (6) |  
 | 度 星 | 1 (0.3) | oteeo 󿐔󿐣󿐆󿐆󿐔 chedy 󿐌󿐏󿐆󿐉󿐗 1, oteochey 󿐔󿐣󿐆󿐔󿐌󿐏󿐆󿐗 1, oteeochey 󿐔󿐣󿐆󿐆󿐔󿐌󿐏󿐆󿐗 1 | 到城 go to + castle (20), 道承 path + inherit (11), 道姓 path + one's family name (9), 賭勝 bet + victory (5), 都城 metropolis + castle (5) |  
 | 浴 星 | 61 (20.3) | olchedy 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 36, olchey 󿐔󿐚󿐌󿐏󿐆󿐗 25, ol 󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 22 | 越性 exceed + nature (34), 欲升 desire + arise (9), 月星 moon + a star (6), 玉醒 jade + wake up (4), 曰辛 say + bitter (3) |  
 | 月 水 | 20 (7.1) | qokar 󿐝󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 11, okar 󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 4, qokar 󿐝󿐔󿐢󿐐󿐃 shey 󿐊󿐏󿐆󿐗 3 | 曰水 say + water (15), 吃水 eat + water (9), 活水 live + water (8), 曰歲 say + year (7), 熱水 hot + water (5), 熱雖 hot + although (4) |  
 | 浴 水 | 58 (21.5) | ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 24, olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 22, olshey 󿐔󿐚󿐊󿐏󿐆󿐗 13 | 玉雖 jade + although (36), 曰水 say + water (15), 玉睡 jade + sleep (13), 曰歲 say + year (7), 浴水 bathe + water (3), 亦隨 also + follow (3) |  
+| 本 天 | 16 (6.1) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 7, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 4, kaiin 󿐢󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 2 | 半天 half + sky (76) |  
 | 星 月 | 20 (7.7) | chedy 󿐌󿐏󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 10, chedy 󿐌󿐏󿐆󿐉󿐗 okar 󿐔󿐢󿐐󿐃 4, chey 󿐌󿐏󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 3 | 先吃 first + eat (23), 星月 a star + moon (11), 心欲 heart + desire (8), 先熱 first + hot (8), 僧決 Buddhist priest + decide (5), 新月 new + moon (3) |  
+| 天 天 | 12 (4.7) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 4, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, oteey 󿐔󿐣󿐆󿐆󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1 | 天天 sky + sky (153), 顛顛 top + top (6), 殿殿 hall + hall (5), 嗔嗔 be angry at + be angry at (3) |  
 | 水 本 | 34 (13.4) | shedy 󿐊󿐏󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 17, shey 󿐊󿐏󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 8, sheey 󿐊󿐏󿐆󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 4 | 水邊 water + edge (7), 歲半 year + half (6), 書本 book + root (4) |  
 | 木 浴 | 5 (2.1) | dol 󿐉󿐔󿐚 ol 󿐔󿐚 5 | 沐浴 bathe + bathe (19), 木欲 tree + desire (4), 木曰 tree + say (3) |  
-| 天 浴 | 6 (2.5) | oteey 󿐔󿐣󿐆󿐆󿐗 qol 󿐝󿐔󿐚 3, oteey 󿐔󿐣󿐆󿐆󿐗 ol 󿐔󿐚 3 | none |  
 | 月 月 | 7 (3.0) | qokar 󿐝󿐔󿐢󿐐󿐃 okar 󿐔󿐢󿐐󿐃 6, okar 󿐔󿐢󿐐󿐃 qokar 󿐝󿐔󿐢󿐐󿐃 1 | 熱熱 hot + hot (32), 吃吃 eat + eat (14), 活活 live + live (14), 月月 moon + moon (7), 厥厥 she + she (7), 聒聒 clamor + clamor (5) |  
 | 本 月 | 10 (4.5) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokar 󿐝󿐔󿐢󿐐󿐃 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 2 | 半月 half + moon (24), 本欲 root + desire (5) |  
 | 月 浴 | 12 (5.5) | okar 󿐔󿐢󿐐󿐃 ol 󿐔󿐚 6, qokar 󿐝󿐔󿐢󿐐󿐃 ol 󿐔󿐚 5, okarol 󿐔󿐢󿐐󿐃󿐔󿐚 2 | 月月 moon + moon (7), 曰肉 say + flesh (3) |  
 | 浴 本 | 20 (10.2) | olkaiin 󿐔󿐚󿐢󿐐󿐀󿐀󿐁 28, ol 󿐔󿐚 kaiin 󿐢󿐐󿐀󿐀󿐁 10, ol 󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 6 | 玉本 jade + root (14) |  
 | 本 水 | 26 (13.4) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 9, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 6, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 4 | 本書 root + book (12), 變水 change + water (4) |  
+| 星 天 | 18 (9.3) | chedy 󿐌󿐏󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 6, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 3, chedy 󿐌󿐏󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 2 | 先天 first + sky (23), 升天 arise + sky (18), 昇天 rise + sky (5), 承天 inherit + sky (3) |  
+| 天 浴 | 11 (5.9) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 ol 󿐔󿐚 4, oteey 󿐔󿐣󿐆󿐆󿐗 qol 󿐝󿐔󿐚 3, oteey 󿐔󿐣󿐆󿐆󿐗 ol 󿐔󿐚 3 | none |  
 | 本 星 | 26 (14.9) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 9, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 6, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 5 | 半升 half + arise (26), 本性 root + nature (22), 本先 root + first (13), 本姓 root + one's family name (6), 本省 root + province (3) |  
 | 水 月 | 12 (7.1) | shey 󿐊󿐏󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 5, shedy 󿐊󿐏󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 4, shedy 󿐊󿐏󿐆󿐉󿐗 okar 󿐔󿐢󿐐󿐃 3 | 水月 water + moon (26), 水訣 water + take leave of (4), 水欲 water + desire (4), 歲月 year + moon (4), 水疫 water + epidemic (3), 樹活 tree + live (3) |  
 | 星 本 | 24 (14.9) | chedy 󿐌󿐏󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 10, chey 󿐌󿐏󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 6, chey 󿐌󿐏󿐆󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 5 | 升半 arise + half (20), 性本 nature + root (3), 先奔 first + run fast (3) |  
 | 星 浴 | 31 (20.3) | chedy 󿐌󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 13, chey 󿐌󿐏󿐆󿐗 qol 󿐝󿐔󿐚 7, chey 󿐌󿐏󿐆󿐗 ol 󿐔󿐚 5 | 星月 a star + moon (11), 心欲 heart + desire (8), 僧亦 Buddhist priest + also (6), 新月 new + moon (3), 成郁 completed + sweet smelling (3) |  
-| 水 天 | 5 (3.4) | shedy 󿐊󿐏󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 4, sheey 󿐊󿐏󿐆󿐆󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1 | 歲天 year + sky (8), 水田 water + field (4), 算替 count + change (3), 率天 to lead + sky (3) |  
+| 水 天 | 12 (8.1) | shedy 󿐊󿐏󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 4, shedy 󿐊󿐏󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 2, shedy 󿐊󿐏󿐆󿐉󿐗 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 2 | 歲天 year + sky (8), 水田 water + field (4), 算替 count + change (3), 率天 to lead + sky (3) |  
 | 本 浴 | 14 (10.2) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 8, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 4, kaiin 󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 2 | 本欲 root + desire (5) |  
 | 本 本 | 12 (9.2) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 6, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 變變 change + change (97), 般般 sort + sort (14), 奔奔 run fast + run fast (4), 本本 root + root (3), 般本 sort + root (3), 匾匾 flat + flat (3) |  
-| 星 天 | 5 (3.9) | chedy 󿐌󿐏󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 2, chey 󿐌󿐏󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1 | 先天 first + sky (23), 升天 arise + sky (18), 昇天 rise + sky (5), 承天 inherit + sky (3) |  
-| 天 水 | 4 (3.4) | qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 1, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 1, oteey 󿐔󿐣󿐆󿐆󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 1 | 天瑞 sky + felicitous omen (6), 天暑 sky + hot (4) |  
 | 水 浴 | 25 (21.5) | shedy 󿐊󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 8, shedy 󿐊󿐏󿐆󿐉󿐗 ol 󿐔󿐚 6, shey 󿐊󿐏󿐆󿐗 ol 󿐔󿐚 4 | 水月 water + moon (26), 水欲 water + desire (4), 歲月 year + moon (4), 水疫 water + epidemic (3), 碎玉 break + jade (3) |  
+| 天 水 | 9 (8.1) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 5, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 1, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 1 | 天瑞 sky + felicitous omen (6), 天暑 sky + hot (4) |  
 | 月 星 | 8 (7.7) | qokar 󿐝󿐔󿐢󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokar 󿐝󿐔󿐢󿐐󿐃 chey 󿐌󿐏󿐆󿐗 3, okar 󿐔󿐢󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 越性 exceed + nature (34), 曰升 say + arise (9), 曰聖 say + holy (8), 曰勝 say + victory (7), 月生 moon + life (7), 月星 moon + a star (6) |  
 | 月 本 | 4 (4.5) | qokar 󿐝󿐔󿐢󿐐󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, okar 󿐔󿐢󿐐󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1, okar 󿐔󿐢󿐐󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 月半 moon + half (7) |  
 | 浴 浴 | 17 (19.3) | olol 󿐔󿐚󿐔󿐚 16, ol 󿐔󿐚 ol 󿐔󿐚 9, qol 󿐝󿐔󿐚 qol 󿐝󿐔󿐚 4 | 月月 moon + moon (7), 肉肉 flesh + flesh (6) |  
+| 天 本 | 5 (6.1) | qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, oteey 󿐔󿐣󿐆󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | none |  
 | 水 水 | 17 (25.5) | shedy 󿐊󿐏󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 9, shedy 󿐊󿐏󿐆󿐉󿐗 shey 󿐊󿐏󿐆󿐗 5, shey 󿐊󿐏󿐆󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 1 | 祟祟 evil spirit + evil spirit (14), 水水 water + water (13), 絮絮 waste cotton + waste cotton (10), 歲歲 year + year (8), 睡睡 sleep + sleep (6), 歲雖 year + although (6) |  
 | 水 星 | 14 (24.9) | shedy 󿐊󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 8, shedy 󿐊󿐏󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 4, shey 󿐊󿐏󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 水性 water + nature (12), 歲星 year + a star (10), 睡醒 sleep + wake up (7), 水聲 water + sound (6), 酸辛 tart + bitter (5), 誰先 who + first (5) |  
+| 天 星 | 5 (9.3) | oteey 󿐔󿐣󿐆󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 2, qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 1, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 天生 sky + life (27), 天星 sky + a star (23), 天性 sky + nature (7), 天承 sky + inherit (4) |  
 | 星 星 | 14 (26.1) | chedy 󿐌󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 9, chey 󿐌󿐏󿐆󿐗 chey 󿐌󿐏󿐆󿐗 2, chedy 󿐌󿐏󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 1 | 生成 life + completed (22), 心性 heart + nature (19), 猩猩 species of orangutan + species of orangutan (17), 聲聲 sound + sound (15), 辛辛 bitter + bitter (11), 禪僧 meditation + Buddhist priest (11) |  
 | 木 星 | 1 (2.0) | dolchey 󿐉󿐔󿐚󿐌󿐏󿐆󿐗 2, dol 󿐉󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 1, dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 1 | 木生 tree + life (5), 莫信 do not + trust (4), 木勝 tree + victory (3) |  
 | 浴 月 | 2 (5.5) | ol 󿐔󿐚 qokar 󿐝󿐔󿐢󿐐󿐃 2, olokar 󿐔󿐚󿐔󿐢󿐐󿐃 1 | 月月 moon + moon (7), 玉越 jade + exceed (7) |  
@@ -166,9 +169,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 Attraction between the 6 words in Voynich against attraction between their homonym groups in Chinese; p = share of all other ways to deal the characters to the words that agree at least as well.  
 | Dialect | Correlation | p |  
 |---|---|---|  
-| Min (Taiwan) | +0.24 | 0.07 |  
-| Wu (Shanghai) | -0.03 | 0.51 |  
-| Hakka (Meixian, 1900s) | +0.12 | 0.19 |  
-| Cantonese | +0.04 | 0.38 |  
-| Tang | +0.25 | 0.05 |  
-| Dunhuang | +0.08 | 0.23 |  
+| Min (Taiwan) | +0.14 | 0.12 |  
+| Wu (Shanghai) | -0.08 | 0.62 |  
+| Hakka (Meixian, 1900s) | +0.06 | 0.19 |  
+| Cantonese | +0.14 | 0.16 |  
+| Tang | +0.13 | 0.08 |  
+| Dunhuang | +0.01 | 0.31 |  
