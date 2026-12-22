@@ -19,7 +19,29 @@ Dependence (0 = free table), with grid fill (1 = free table) in brackets:
 | free table from the Voynich margins | 0.001 (0.99) | −0.001 (1.00) |  
 
 - With single EVA glyphs at k = 3: Voynich 0.114 against Latin 0.237.  
-- At every k the Voynich start and end depend on each other a third or less as much as in the languages, and the grid is almost full. It is the most table-like text of the set, though not a pure table.  
+- The Voynich start and end depend on each other less than in every language here (Hebrew comes closest at k = 1), and the grid is almost full. It is the most table-like text of the set, though not a pure table.  
+- More languages, running words, k = 1 / k = 2: Turkish 0.104 / 0.235, Finnish 0.068 / 0.167, Basque 0.058 / 0.159, Japanese romaji 0.099 / 0.174.  
+
+## Correction: count every word once (C, 2026-12-22)  
+Much of the dependence in running text comes from frequent words repeating (a repeated word ties its start to its end). 2,500 distinct words per text:  
+
+| text | k = 1 | k = 2 |  
+|---|---|---|  
+| Turkish (harmony) | 0.030 | 0.031 |  
+| Finnish (harmony) | 0.030 | 0.023 |  
+| magic names | 0.027 | 0.029 |  
+| Arabic | 0.025 | 0.022 |  
+| Basque | 0.018 | 0.010 |  
+| Latin | 0.016 | 0.010 |  
+| Japanese romaji | 0.014 | 0.019 |  
+| Hebrew | 0.010 | 0.011 |  
+| **Voynich** | **0.003** | **−0.010** |  
+| free table | −0.004 | −0.002 |  
+
+- Voynich stays the lowest and is now next to the free table; but all gaps are small, so the running-word figures above overstate the contrast.  
+- Harmony does raise the dependence: Turkish and Finnish are the highest at k = 1, so the argument against a harmony language as plain spelling is supported.  
+- **Magic names do not match.** In running form they looked close (0.023 / 0.046), only because a name list hardly repeats. Counted fairly they behave like a language. Their lists were extracted automatically and contain spelling variants.  
+- The distinct Chinese samples (120–1,785) are too small to compare.  
 
 ## Where the dependence sits (C)  
 Observed / expected counts for first unit × last unit:  
@@ -37,4 +59,4 @@ This is the known pair of onset series (chinese_sino_tibetan.md). So the text lo
   - as speller characters: dependence 0.611, grid fill 0.11;  
   - in pinyin of both spellers: 0.091 / 0.88 at k = 1, 0.340 / 0.67 at k = 2.  
   The upper speller is chosen to match the rhyme's grade, so the two halves are strongly tied. The historical Chinese table code is far less free than Voynich words, which weakens the "fanqie-like spelling" reading above.  
-- Not yet calibrated against a real table-generated text (a Llull or Trithemius page) or an agglutinative language without harmony.  
+- Not yet calibrated against a real table-generated text (a Llull or Trithemius page): the fetch was stopped before it was found.  

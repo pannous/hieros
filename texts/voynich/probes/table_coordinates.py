@@ -28,6 +28,7 @@ from voynich_corpus import tokens
 
 SEED = 1
 WORDS = 20_000  # words per text, so the sampling floor is comparable
+DISTINCT_WORDS = 2_500  # sample of distinct words per text: name lists hardly repeat, running text does
 SPLITS = (1, 2)  # units in the start and in the end
 SHUFFLES = 5
 GRID = 15  # most frequent starts and ends in the fill measure
@@ -108,9 +109,9 @@ def grid_cells(pairs):
     return sum((s, e) in seen for s in starts for e in ends)
 
 
-def measures(words, k, rng):
+def measures(words, k, rng, size):
     words = [w for w in words if len(w) >= 2 * k]
-    words = rng.sample(words, min(WORDS, len(words)))
+    words = rng.sample(words, min(size, len(words)))
     pairs = [(tuple(w[:k]), tuple(w[-k:])) for w in words]
     ends = [e for _, e in pairs]
     floor, free_cells = 0.0, 0
@@ -141,13 +142,16 @@ def main():
     if names:
         texts[f"magic names ({len(names)})"] = names
     texts["Voynich"] = voynich
-    print("text | k | words | dependence (0 = free table) | grid fill (1 = free table)")
-    for k in SPLITS:
-        for name, words in {**texts, "free table from Voynich margins": free_table(voynich, k, rng)}.items():
-            if not [w for w in words if len(w) >= 2 * k]:
-                continue
-            n, dependence, fill = measures(words, k, rng)
-            print(f"{name} | {k} | {n} | {dependence:.3f} | {fill:.2f}")
+    distinct = {name: [list(w) for w in sorted(set(map(tuple, words)))] for name, words in texts.items()}
+    for title, group, size in (("running words", texts, WORDS), ("distinct words", distinct, DISTINCT_WORDS)):
+        print(f"\n{title}\ntext | k | words | dependence (0 = free table) | grid fill (1 = free table)")
+        for k in SPLITS:
+            free = free_table(group["Voynich"], k, rng)
+            for name, words in {**group, "free table from Voynich margins": free}.items():
+                if not [w for w in words if len(w) >= 2 * k]:
+                    continue
+                n, dependence, fill = measures(words, k, rng, size)
+                print(f"{name} | {k} | {n} | {dependence:.3f} | {fill:.2f}")
 
 
 if __name__ == "__main__":
