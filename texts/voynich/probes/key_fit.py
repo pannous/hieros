@@ -15,8 +15,10 @@ Segmentations (--segment): letters = one unit per sign or sound letter, '#' betw
 2026-12-22: use what we already know) = every language cut into syllables of onset + rime with '#' after each:
 Voynich words by our reading (o-/qo-/q- before an onset is the article, a word of its own; edy/eedy/ody/aiin/ain/g
 and dy after a consonant are one rhyme; ch after a consonant aspirates it; final y/l/r/m/iin/d are codas), Chinese
-as initial + final, alphabetic texts as consonants + vowels-with-following-consonants (Arabic al- split off as a word,
-the counterpart of the article o-).
+as initial + final, function characters (之 其 而 以 於 也 者 的 了 是) as one unit each, the slot the article o-
+can take; alphabetic texts as consonants + vowels-with-following-consonants. Every model and solved text keeps the
+same number of units, the smallest model inventory (Mandarin syllables: 56), the rest pooled: a run with Arabic al-
+split off and 200 units each favoured Arabic by its article twin and its large inventory (user 2026-12-22).
 
 usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables] [--seed N]"""
 import argparse
@@ -47,10 +49,10 @@ TEXTS = {"Arabic": "arabic.txt", "Hebrew": "hebrew.txt"}
 RIME_MARK = "="  # rime units are told apart from onset units (coda d ≠ onset d)
 ARTICLE_MARK = "-"
 VOWEL_LETTERS = {"Latin": "aeiouy", "Arabic": "اويىأإآة", "Hebrew": "אוי"}
-ARTICLES = {"Arabic": "ال"}  # split off like the Voynich o-
+PARTICLES = set("之其而以於也者的了是")  # Chinese function characters: one unit each, the slot for o-
 CHINESE_INITIAL = re.compile(r"(?:y(?=[aeiou]))?[^aeiouy]*")  # y is an initial only before a vowel at the start
 MIN_UNIT_COUNT = 5  # rarer units of a solved text are pooled into one, so the key is not fitted to noise
-MAX_UNITS = 200  # most frequent units kept per alphabet, model and solved text alike (Arabic syllables: 2,838 kinds)
+MAX_UNITS = 200  # first cap on each model inventory (Arabic syllables: 2,838 kinds); then all are cut to the smallest
 RARE = "?"
 
 
@@ -80,9 +82,6 @@ def alphabetic_word(word, language, segment):
     if segment == "letters":
         return list(word) + [BOUNDARY]
     units = []
-    article = ARTICLES.get(language)
-    if article and word.startswith(article) and len(word) > len(article) + 1:
-        units, word = [article + ARTICLE_MARK, BOUNDARY], word[len(article):]
     vowels = VOWEL_LETTERS[language]
     for onset, rime in re.findall(f"([^{vowels}]*)([{vowels}]+[^{vowels}]*$|[{vowels}]+|$)", word):
         if onset or rime:
@@ -117,7 +116,9 @@ def chinese_stream(text_name, field, segment):
     readings = unihan(field)
     stream = []
     for character in han(CHINESE[text_name]):
-        if character in readings and (syllable := bare(readings[character])):
+        if segment == "syllables" and character in PARTICLES:
+            stream += [character + ARTICLE_MARK, BOUNDARY]
+        elif character in readings and (syllable := bare(readings[character])):
             stream += chinese_syllable(syllable, segment)
         if len(stream) > MODEL_UNITS + 2 * CIPHER_UNITS:
             break
@@ -158,8 +159,8 @@ def voynich_halves(segment):
 class Model:
     """interpolated letter-trigram model over a language's sound letters"""
 
-    def __init__(self, stream):
-        stream, = pooled(stream)
+    def __init__(self, stream, max_units=MAX_UNITS):
+        stream, = pooled(stream, max_units=max_units)
         self.letters = sorted(set(stream))
         self.index = {u: i for i, u in enumerate(self.letters)}
         size = len(self.letters)
@@ -233,15 +234,15 @@ def fit_key(model, train, units, rng):
     return best_key
 
 
-def pooled(*streams):
-    """units rarer than MIN_UNIT_COUNT, or beyond the MAX_UNITS most frequent, become one unit"""
+def pooled(*streams, max_units=MAX_UNITS):
+    """units rarer than MIN_UNIT_COUNT, or beyond the max_units most frequent, become one unit"""
     counts = sum((Counter(stream) for stream in streams), Counter())
-    kept = {u for u, n in counts.most_common(MAX_UNITS - 1) if n >= MIN_UNIT_COUNT} | {BOUNDARY}
+    kept = {u for u, n in counts.most_common(max_units - 1) if n >= MIN_UNIT_COUNT} | {BOUNDARY}
     return [[u if u in kept else RARE for u in stream] for stream in streams]
 
 
 def solve(model, train_stream, test_stream, rng):
-    train_stream, test_stream = pooled(train_stream, test_stream)
+    train_stream, test_stream = pooled(train_stream, test_stream, max_units=len(model.letters))
     units = sorted(set(train_stream) | set(test_stream))
     train, test = trigram_types(train_stream, units), trigram_types(test_stream, units)
     key = fit_key(model, train, units, rng)
@@ -268,7 +269,8 @@ def main():
     segment = args.segment
     rng = random.Random(args.seed)
     streams = language_streams(segment)
-    models = {name: Model(model_text) for name, (model_text, _) in streams.items()}
+    equal = min(len(set(pooled(model_text)[0])) for model_text, _ in streams.values())
+    models = {name: Model(model_text, equal) for name, (model_text, _) in streams.items()}
     sources = {"VOYNICH": voynich_halves(segment)}
     for name, (_, calibration) in streams.items():
         hidden = disguised(calibration, rng)

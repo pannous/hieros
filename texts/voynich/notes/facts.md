@@ -550,24 +550,26 @@ A many-to-one key (Voynich unit → one sound letter of the language, word break
 - Rerun with a faster exact fitter (each unit takes its best letter, all letters weighed at once; 47 s): the table repeats within 0.05 bits on the calibration rows, but the Voynich row wanders by ±0.1 between runs (Latin 3.71 → 3.86, then Hebrew best at 3.78). Voynich differences below ~0.15 bits are noise.  
 
 ### Same test with our reading built in (2026-12-22, `key_fit.py --segment syllables`; user: use the o- article, the combining vowels and ng)  
-Every language cut into syllables of onset + rime with a break after each. Voynich by read_aloud: o-/qo-/q- before an onset is the article and stands as its own word (󿐔󿐣󿐐󿐀󿐀󿐁 otaiin → `o- · t =ian`); edy/eedy/ody/aiin/ain/g and dy after a consonant are one rhyme (󿐢󿐆󿐆󿐉󿐗 qokeedy → `qo- · k =uaŋ`); ch after a consonant aspirates it; final y/l/r/m/iin/d are codas. Chinese as initial + final (莊 zhuang → `zh =uang`); Latin, Arabic, Hebrew as consonants + vowel-with-following-consonants, Arabic ال split off like o-. Alphabets capped at their 200 most frequent units, the rest pooled (pooled share: Chinese ≤ 0.1 %, Latin 0.5 %, Arabic 11 %, Hebrew 15 %, Voynich 0.4 %).  
+Every language cut into syllables of onset + rime with a break after each. Voynich by read_aloud: o-/qo-/q- before an onset is the article and stands as its own word (󿐔󿐣󿐐󿐀󿐀󿐁 otaiin → `o- · t =ian`); edy/eedy/ody/aiin/ain/g and dy after a consonant are one rhyme (󿐢󿐆󿐆󿐉󿐗 qokeedy → `qo- · k =uaŋ`); ch after a consonant aspirates it; final y/l/r/m/iin/d are codas. Chinese as initial + final (莊 zhuang → `zh =uang`), with the function characters 之 其 而 以 於 也 者 的 了 是 as one unit each, a slot for the article; Latin, Arabic, Hebrew as consonants + vowel-with-following-consonants. Every model and solved text cut to the same 66 most frequent units (the smallest inventory), the rest pooled. A first run that split Arabic ال al- off as an article twin and let Arabic/Hebrew/Latin keep 200 units against Mandarin's 56 favoured Arabic by 0.09–0.13 bits in three seeds; equalizing (user) halves that lead.  
 
-| text solved | Mandarin | Cantonese | Sino-Korean | Sino-Viet | Tang | Latin | Arabic | Hebrew |  
-|---|---|---|---|---|---|---|---|---|  
-| **Voynich** (seed 1) | 3.613 | 3.548 | 3.496 | 3.611 | 3.598 | 3.487 | **3.357** | 3.466 |  
-| Voynich, seeds 2 / 3 | 3.609 / 3.622 | 3.530 / 3.544 | 3.487 / 3.451 | 3.598 / 3.574 | 3.576 / 3.596 | 3.479 / 3.477 | **3.357 / 3.363** | 3.458 / 3.481 |  
-| disguised Mandarin | **2.984** | 3.117 | 3.206 | 3.216 | 3.309 | 3.306 | 3.596 | 3.465 |  
-| disguised Cantonese | 3.202 | **3.142** | 3.243 | 3.187 | 3.332 | 3.331 | 3.636 | 3.518 |  
-| disguised Sino-Korean | 3.222 | 3.251 | **3.163** | 3.265 | 3.361 | 3.330 | 3.538 | 3.500 |  
-| disguised Sino-Viet | 3.211 | **3.178** | 3.284 | 3.219 | 3.366 | 3.392 | 3.664 | 3.535 |  
-| disguised Tang | 3.483 | 3.521 | 3.450 | 3.523 | **3.409** | 3.538 | 3.731 | 3.713 |  
-| disguised Latin | 3.532 | 3.569 | 3.458 | 3.550 | 3.562 | **3.116** | 3.602 | 3.532 |  
-| disguised Arabic | 4.029 | 4.053 | 3.833 | 4.028 | 3.950 | 3.734 | **3.162** | 3.399 |  
-| disguised Hebrew | 4.012 | 4.047 | 3.915 | 3.985 | 4.069 | 3.899 | 3.548 | **3.370** |  
+| text solved | Mandarin | Cantonese | Sino-Korean | Sino-Viet | Tang | Latin | Arabic | Hebrew | profile r with Voynich |  
+|---|---|---|---|---|---|---|---|---|---|  
+| **Voynich** | 3.474 | 3.385 | 3.347 | 3.381 | 3.344 | 3.292 | **3.228** | 3.295 | |  
+| disguised Mandarin | **3.194** | 3.275 | 3.286 | 3.258 | 3.287 | 3.330 | 3.551 | 3.455 | −0.90 |  
+| disguised Cantonese | 3.276 | 3.240 | 3.255 | **3.204** | 3.339 | 3.338 | 3.558 | 3.477 | −0.78 |  
+| disguised Sino-Korean | 3.342 | 3.271 | **3.158** | 3.273 | 3.317 | 3.326 | 3.481 | 3.442 | −0.50 |  
+| disguised Sino-Viet | 3.311 | 3.269 | 3.286 | **3.254** | 3.355 | 3.372 | 3.523 | 3.441 | −0.79 |  
+| disguised Tang | 3.305 | 3.370 | 3.332 | 3.316 | **3.117** | 3.299 | 3.452 | 3.388 | −0.35 |  
+| disguised Latin | 3.365 | 3.480 | 3.362 | 3.401 | 3.305 | **2.907** | 3.286 | 3.158 | +0.52 |  
+| disguised Arabic | 3.640 | 3.639 | 3.438 | 3.523 | 3.344 | 2.912 | **2.408** | 2.687 | +0.90 |  
+| disguised Hebrew | 3.769 | 3.718 | 3.658 | 3.670 | 3.288 | 2.964 | 2.834 | **2.557** | +0.82 |  
 
-- Syllable units make the method weaker: the Chinese varieties now separate by only 0.04–0.2 bits and Sino-Vietnamese is mistaken for Cantonese; Latin, Arabic, Hebrew still win by 0.2–0.4.  
-- Our reading does not bring Chinese closer: the Chinese columns stay 3.45–3.62 on Voynich, as far as they are from disguised Latin (3.46–3.57). Under these models the Voynich text looks no more Chinese than Latin does.  
-- Arabic is best in all three seeds, by 0.09–0.13 bits over the next language. The Voynich text fits the Arabic model better than genuine Hebrew (3.55) or Latin (3.60) do, but 0.2 bits worse than genuine Arabic (3.16). Caveats: the abjad 'syllables' are consonant clusters with matres, 11 % of the Arabic stream is one pooled unit (Hebrew has 15 % and does not win), and the keys under Arabic map most Voynich rimes onto ا/ي. A weak lead, no identification.  
+(profile r: correlation of the Voynich row with each calibration row across the eight models, each row centred)  
+- Syllable units blunt the method for Chinese: the varieties separate by under 0.1 bit and disguised Cantonese is taken for Sino-Vietnamese. Chinese is still told from the alphabetic languages clearly (Chinese texts score 0.2–0.5 bits worse under Arabic/Hebrew).  
+- Our reading does not make the text look Chinese. Mandarin is the worst model of the eight (3.47), the Chinese columns are the Voynich row's highest, and the row's profile is the mirror image of every Chinese text (r −0.35 to −0.90) and the copy of the alphabetic ones (Arabic +0.90, Hebrew +0.82, Latin +0.52). Under these models the Voynich text behaves like an alphabetic, Semitic-looking text, not like Chinese syllables.  
+- Arabic is lowest again but only by 0.06 bits over Latin and Hebrew, inside the noise; no identification. Caveat: abjad 'syllables' are consonant clusters, which may resemble Voynich rimes for reasons of spelling, not language.  
+- Under the Mandarin key o- = 是- (the copula/demonstrative slot) and qo- = the rime -er (兒/二/耳 in 西遊記); curious, not evidence.  
+- Letter mode with the same equal-inventory rule (23 units each): Voynich 3.72–3.94, Hebrew/Arabic/Korean/Tang tied at the top (3.72–3.74), Mandarin and Cantonese worst; profile r Arabic +0.56, Hebrew +0.58, Mandarin −0.64, Cantonese −0.74.  
 
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
