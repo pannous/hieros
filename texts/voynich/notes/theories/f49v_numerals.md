@@ -45,3 +45,11 @@ Probe: ring_numbers.py (+ .out), numbers 1–8 in about 1,330 dialect tables, ag
 - **Ring:** 5 of 9 at best, and 14 % of the other orders reach that. Without the rare x 󿐜 it becomes 6 of 8 (Duchang, Gan: it l san sɿ u diuk dzit pat), under 1 % of orders; but leaving x 󿐜 out was chosen because it helps  
 - **Caution:** the sounds of the column were partly chosen with these numbers in view. e 󿐆 as s goes against our key, where e 󿐆 = ə; and 3 and 6 count by their ending, the others by their beginning  
 - **With our key kept strict (e 󿐆 = ə, so 4 fails)** the column still fits 7 of 8 in the same two dialects; about 1 in 1,000 other orders reach that. Without counting 3 as well: 6 of 8, 6 in 1,000  
+
+## Letter names whose value is at the end (user's question, 2026-12-22; from general knowledge, not looked up) (U)  
+Could a sign called "san" stand for -n or -an?  
+- **Latin:** ef, el, em, en, er, es, ix: vowel first, value last  
+- **Runes:** *algiz = z, *ingwaz = ŋ: sounds that never begin a word, so the name can only carry them later  
+- **Sanskrit / Siddham:** aṃ (nasal), aḥ: value last; these alphabets were also written out in Chinese characters  
+- **Chinese rhyme tables (Song, Yuan):** the 16 rhyme groups 攝 are named by a sample word; **山 "san" = the group -an**, 咸 = -am, 通 = -oŋ. In fanqie the second character likewise gives only the ending  
+- **For us:** fits 󿐗 (EVA y, f49v place 3), which is mostly word-final. Weaker for 󿐉 (EVA d = n, ring place 3), which often begins words  
