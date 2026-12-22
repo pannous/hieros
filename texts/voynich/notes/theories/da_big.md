@@ -26,3 +26,4 @@ The user's idea, 2026-12-22. Homonym tables for 大 and 那: [homonyms.md](../ho
 - f67r1 ring: dar 󿐉󿐐󿐃 dchschdy 󿐉󿐌󿐏󿐊󿐌󿐏󿐉󿐗 dar 󿐉󿐐󿐃 dar 󿐉󿐐󿐃 ar 󿐐󿐃, and dair 󿐉󿐐󿐀󿐃 six times on the page. 大 marks the 30-day months in a Chinese calendar; 小, the 29-day months, would have to be found beside it  
 - against: dar 󿐉󿐐󿐃 and dair 󿐉󿐐󿐀󿐃 are mostly followed by small words (ar 󿐐󿐃, ol 󿐔󿐚, al 󿐐󿐚), not by nouns  
 - a further 413 words end in -dar (chedar 󿐌󿐏󿐆󿐉󿐐󿐃, oteodar 󿐔󿐣󿐆󿐔󿐉󿐐󿐃). An adjective after its noun is not Chinese; there the d belongs to the syllable before, see [planet_labels.md](planet_labels.md)  
+- against: dar 󿐉󿐐󿐃 dal 󿐉󿐐󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 may be dy 󿐉󿐗 + ar 󿐐󿐃 al 󿐐󿐚 aiin 󿐐󿐀󿐀󿐁, which never stand apart, see [small_words.md](small_words.md)  

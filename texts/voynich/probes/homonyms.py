@@ -6,7 +6,7 @@ Control: do frequent Voynich pairs match frequent Chinese pairs better than with
 usage: PYTHONPATH=. python3 homonyms.py > homonyms.out"""
 import re
 from collections import Counter, defaultdict
-from itertools import permutations, product
+from itertools import product
 
 import numpy as np
 
@@ -32,11 +32,15 @@ WORDS = {
     "周": (["cho"], "circuit; in choteey = 周天, the full circle of the sky", "new idea, only as first part, theories/planet_labels.md"),
     "大": (["dar", "dal", "dair"], "big; in darchedy = 大星, big star", "user's idea, theories/da_big.md"),
     "那": (["dar", "dal", "da"], "that; the reading of da by our key, d = n", "open, theories/da_big.md"),
+    "也": (["ar", "al"], "also; closes a sentence", "best idea for ar, theories/small_words.md"),
+    "下": (["ar", "al"], "under, down", "second idea for ar, theories/small_words.md"),
+    "焉": (["aiin"], "in it, there; closes a sentence", "fits the sound, aiin is too frequent, theories/small_words.md"),
     "土": (["oto"], "earth; in otochedy = 土星 Saturn", "user's idea, only as first part"),
     "木": (["dol"], "wood, tree; in dolchedy = 木星 Jupiter", "user's idea"),
 }
 READING_FIXES = {("Tang", "湯"): "tʰaŋ"}
 SHOWN_SAME, SHOWN_NEAR, SHOWN_PAIRS, MIN_PAIR, MIN_CHINESE, GLOSS_LENGTH = 9, 9, 6, 4, 3, 22
+SEED, RANDOM_DEALS = 1, 2000
 RARE = 0.02  # per 1000 characters; rarer homonyms are left out
 
 
@@ -88,7 +92,10 @@ def homonyms(character, sounds, share):
 
 def neighbours():
     """how often two candidate words stand side by side or are written together, and how often expected"""
-    spelled = {w: c for c, (words, *_) in WORDS.items() for w in words}
+    spelled = defaultdict(list)  # one spelling can be a candidate for several characters
+    for c, (words, *_) in WORDS.items():
+        for w in words:
+            spelled[w].append(c)
     lines, count = defaultdict(list), Counter()
     for t in tokens():
         if t.locus == "P":
@@ -97,16 +104,17 @@ def neighbours():
     found, spellings = Counter(), defaultdict(Counter)
     for line in lines.values():
         for a, b in zip(line, line[1:]):
-            if a in spelled and b in spelled:
-                found[spelled[a], spelled[b]] += 1
-                spellings[spelled[a], spelled[b]][f"{a} {b}"] += 1
+            for pair in product(spelled.get(a, []), spelled.get(b, [])):
+                found[pair] += 1
+                spellings[pair][f"{a} {b}"] += 1
     for a, b in product(spelled, repeat=2):
         if n := count[a + b]:
-            spellings[spelled[a], spelled[b]][a + b] += n
+            for pair in product(spelled[a], spelled[b]):
+                spellings[pair][a + b] += n
     expected = Counter()  # section by section, since the baths are full of several of these words
     for section in {part for *_, part in lines}:
         chosen = [line for (*_, part), line in lines.items() if part == section]
-        own = Counter(spelled[w] for line in chosen for w in line if w in spelled)
+        own = Counter(c for line in chosen for w in line for c in spelled.get(w, []))
         n = sum(map(len, chosen))
         for a, b in product(WORDS, repeat=2):
             expected[a, b] += own[a] * own[b] / n * (1 - len(chosen) / n)
@@ -149,15 +157,17 @@ def main():
                     cells[x + y] = double[x + y]
         pairs = ", ".join(f"{p} {meaning.get(p[0], '?')} + {meaning.get(p[1], '?')} ({n})" for p, n in cells.most_common(SHOWN_PAIRS)) or "none"
         out.append(f"| {a} {b} | {found[a, b]} ({expected[a, b]:.1f}) | {', '.join(f'{eva(s)} {n}' for s, n in spelling.most_common(3))} | {pairs} |")
-    names = [c for c in WORDS if c not in "土木宮東度"]  # parts of words, or rare
+    names = [c for c in WORDS if c not in "土木宮東度周" and all((c, name) in groups for name in varieties)]  # parts of words, or rare
+    random = np.random.default_rng(SEED)
+    deals = [np.arange(len(names)), *(random.permutation(len(names)) for _ in range(RANDOM_DEALS))]
     voynich = np.log((np.array([[found[a, b] for b in names] for a in names]) + 1) / (np.array([[expected[a, b] for b in names] for a in names]) + 1))
-    out += ["", "## Do the pairs agree as a whole?", f"Attraction between the {len(names)} words in Voynich against attraction between their homonym groups in Chinese; p = share of all other ways to deal the characters to the words that agree at least as well.  ", "| Dialect | Correlation | p |", "|---|---|---|"]
+    out += ["", "## Do the pairs agree as a whole?", f"Attraction between the {len(names)} words in Voynich against attraction between their homonym groups in Chinese; p = share of {RANDOM_DEALS} random ways to deal the characters to the words that agree at least as well.  ", "| Dialect | Correlation | p |", "|---|---|---|"]
     for name in varieties:
         size = {c: sum(single[x] for x in groups[c, name]) for c in names}
         seen = np.array([[sum(double[x + y] for x, y in product(groups[a, name], groups[b, name])) for b in names] for a in names])
         chinese = np.log((seen + 1) / (np.array([[size[a] * size[b] / total for b in names] for a in names]) + 1))
         rank = lambda m: m.ravel().argsort().argsort()
-        agree = [np.corrcoef(rank(voynich), rank(chinese[np.ix_(p, p)]))[0, 1] for p in permutations(range(len(names)))]
+        agree = [np.corrcoef(rank(voynich), rank(chinese[np.ix_(p, p)]))[0, 1] for p in deals]
         out.append(f"| {name} | {agree[0]:+.2f} | {np.mean(np.array(agree) >= agree[0] - 1e-9):.2f} |")
     NOTE.write_text("\n".join(out) + "\n")
     print("\n".join(out))
