@@ -5,7 +5,6 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 ## What the text is  
 - [natural language, phonetic](theories/natural_language_phonetic.md): real language in an invented script  
 - [verbose cipher](theories/verbose_cipher.md): one sound/letter → several glyphs (aiin, ch, qo as units)  
-
 - [Book of names and formulas](theories/magic_names_sources.md): ritual-magic names, degree images, Lull/Abulafia letter wheels, recipe formulas; sources with links (untested)  
 
 ## Language  
