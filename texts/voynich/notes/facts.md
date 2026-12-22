@@ -525,6 +525,7 @@ Frequencies cannot tell k 󿐢 t 󿐣 p 󿐡 f 󿐠 apart, so each of the 24 ass
 - kaiin and -edy are Currier-B words, and B fills the bio and recipe pages: these hits are likely the language split, not meaning.  
 - Every compound is absent: 性寒, 味苦, 主治, 冬至, 北斗, 黃道, 太陽, 太陰, 子宮, 溫泉 never occur as adjacent words (0–1 times). Under this key the text has no Chinese two-word terms.  
 - -m words: kam 42 % herbal (n.s.), dam 9 % sky, -m as -n fails; ɣɛm, sim, dem do not occur.  
+- Rerun under all 24 gallows maps (user: the spellings were written for the current map), open syllables allowed the -l/-r mark (道 = to/tol/tor …): every gallows map gives 2–4 hits of 32; the current map is among the best (4). The compounds stay absent under every map: 性寒 0, 太陽 0, 太陰 0, 溫泉 0, 冬至 ≤ 1, 子宮 ≤ 1, 主治 ≤ 3, 北斗 ≤ 3, 月經 ≤ 3, 味苦 ≤ 5, 黃道 ≤ 5 tokens in 37k words. In a Chinese herbal 主治 would stand in nearly every entry.  
 
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  

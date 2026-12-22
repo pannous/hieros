@@ -1,35 +1,60 @@
 base shares: sky 11.6% herbal 35.3% recipe 37.1% bio 16.5%
-  -m     甘 kam sweet            herbal current: 28/67  42% p 0.161   k↔t: 22/68  32% p 0.732
-  -m     甘 kam (as -n)          herbal current: 151/1017  15% p 1.000 k↔t: 70/434  16% p 1.000
-  -m     南 nam south            sky    current: 8/91   9% p 0.842    k↔t: 8/91   9% p 0.842
-  -m     南 nam (as -n)          sky    current: 72/1122   6% p 1.000 k↔t: 72/1122   6% p 1.000
-  -m     鹹 ɣɛm salty            herbal current: –                    k↔t: –
-  -m     甜 dem sweet            herbal current: 0/1   0% p 1.000     k↔t: 0/1   0% p 1.000
-  -m     心 sim heart            bio    current: –                    k↔t: –
-  -m     陰 ʔim yin, moon        sky    current: 7/33  21% p 0.080    k↔t: 7/33  21% p 0.080
-  herbal 寒 hán cold             herbal current: 11/19  58% p 0.037   k↔t: 11/19  58% p 0.037
-  herbal 平 píng neutral         herbal current: –                    k↔t: –
-  herbal 性寒 nature cold         herbal current: –                    k↔t: –
-  herbal 味苦 tastes bitter       herbal current: –                    k↔t: 0/1   0% p 1.000
-  herbal 主治 mainly treats       herbal current: –                    k↔t: –
-  herbal 根 gēn root             herbal current: 0/4   0% p 1.000     k↔t: –
-  herbal 莖 jīng stem            herbal current: 75/439  17% p 1.000  k↔t: 44/294  15% p 1.000
-  recipe 錢 qián weight          recipe current: 9/47  19% p 0.998    k↔t: 9/47  19% p 0.998
-  recipe 兩 liǎng weight         recipe current: 15/50  30% p 0.884   k↔t: 15/50  30% p 0.884
-  recipe 分 fēn weight           recipe current: 1/6  17% p 0.938     k↔t: 1/6  17% p 0.938
-  recipe 煎 jiān decoct          recipe current: 267/558  48% p 0.000 k↔t: 145/270  54% p 0.000
-  recipe 湯 tāng decoction       recipe current: 93/294  32% p 0.979  k↔t: 110/439  25% p 1.000
-  recipe 散 sǎn powder           recipe current: 29/67  43% p 0.179   k↔t: 29/67  43% p 0.179
-  sky    宮 gōng house           sky    current: 41/165  25% p 0.000  k↔t: 51/130  39% p 0.000
-  sky    冬至 winter solstice     sky    current: –                    k↔t: –
-  sky    北斗 Dipper              sky    current: –                    k↔t: –
-  sky    黃道 ecliptic            sky    current: –                    k↔t: –
-  sky    太陽 sun                 sky    current: –                    k↔t: –
-  sky    太陰 moon                sky    current: –                    k↔t: –
-  sky    星 xīng (five planets)  sky    current: 22/479   5% p 1.000  k↔t: 22/479   5% p 1.000
-  bio    子宮 womb                bio    current: 0/1   0% p 1.000     k↔t: –
-  bio    月經 menses              bio    current: 1/3  33% p 0.419     k↔t: 1/1 100% p 0.165
-  bio    溫泉 hot spring          bio    current: –                    k↔t: –
-  bio    湯 tāng hot water       bio    current: 116/294  39% p 0.000 k↔t: 215/439  49% p 0.000
+per item: current map (k t p f), then the best of the 24 gallows maps
+  -m     甘 kam sweet            herbal current: 28/67  42% p 0.161   best ktpf: 28/67  42% p 0.161   most tokens under any map: 68
+  -m     甘 kam (as -n)          herbal current: 151/1017  15% p 1.000 best fktp: 5/6  83% p 0.023     most tokens under any map: 1017
+  -m     南 nam south            sky    current: 8/91   9% p 0.842    best ktpf: 8/91   9% p 0.842    most tokens under any map: 91
+  -m     南 nam (as -n)          sky    current: 72/1122   6% p 1.000 best ktpf: 72/1122   6% p 1.000 most tokens under any map: 1122
+  -m     鹹 ɣɛm salty            herbal current: –                    best ktpf: –                    most tokens under any map: 0
+  -m     甜 dem sweet            herbal current: 0/1   0% p 1.000     best ktpf: 0/1   0% p 1.000     most tokens under any map: 1
+  -m     心 sim heart            bio    current: –                    best ktpf: –                    most tokens under any map: 0
+  -m     陰 ʔim yin, moon        sky    current: 7/33  21% p 0.080    best ktpf: 7/33  21% p 0.080    most tokens under any map: 33
+  herbal 寒 hán cold             herbal current: 11/19  58% p 0.037   best ktpf: 11/19  58% p 0.037   most tokens under any map: 19
+  herbal 平 píng neutral         herbal current: –                    best tpkf: 75/439  17% p 1.000  most tokens under any map: 439
+  herbal 性寒 nature cold         herbal current: –                    best ktpf: –                    most tokens under any map: 0
+  herbal 味苦 tastes bitter       herbal current: 2/5  40% p 0.577     best tkpf: 2/4  50% p 0.442     most tokens under any map: 5
+  herbal 主治 mainly treats       herbal current: 1/3  33% p 0.729     best ktpf: 1/3  33% p 0.729     most tokens under any map: 3
+  herbal 根 gēn root             herbal current: 0/4   0% p 1.000     best ktpf: 0/4   0% p 1.000     most tokens under any map: 4
+  herbal 莖 jīng stem            herbal current: 75/439  17% p 1.000  best ktpf: 75/439  17% p 1.000  most tokens under any map: 439
+  recipe 錢 qián weight          recipe current: 9/47  19% p 0.998    best ktpf: 9/47  19% p 0.998    most tokens under any map: 47
+  recipe 兩 liǎng weight         recipe current: 15/50  30% p 0.884   best ktpf: 15/50  30% p 0.884   most tokens under any map: 50
+  recipe 分 fēn weight           recipe current: 1/6  17% p 0.938     best kpft: 240/434  55% p 0.000 most tokens under any map: 1021
+  recipe 煎 jiān decoct          recipe current: 267/558  48% p 0.000 best tkpf: 145/270  54% p 0.000 most tokens under any map: 558
+  recipe 湯 tāng decoction       recipe current: 93/294  32% p 0.979  best ktpf: 93/294  32% p 0.979  most tokens under any map: 439
+  recipe 散 sǎn powder           recipe current: 29/67  43% p 0.179   best ktpf: 29/67  43% p 0.179   most tokens under any map: 67
+  sky    宮 gōng house           sky    current: 41/165  25% p 0.000  best tkpf: 51/130  39% p 0.000  most tokens under any map: 165
+  sky    冬至 winter solstice     sky    current: –                    best tkpf: 0/1   0% p 1.000     most tokens under any map: 1
+  sky    北斗 Dipper              sky    current: –                    best ptkf: 1/3  33% p 0.309     most tokens under any map: 3
+  sky    黃道 ecliptic            sky    current: 0/3   0% p 1.000     best ktpf: 0/3   0% p 1.000     most tokens under any map: 5
+  sky    太陽 sun                 sky    current: –                    best ktpf: –                    most tokens under any map: 0
+  sky    太陰 moon                sky    current: –                    best ktpf: –                    most tokens under any map: 0
+  sky    星 xīng (five planets)  sky    current: 22/479   5% p 1.000  best ktpf: 22/479   5% p 1.000  most tokens under any map: 479
+  bio    子宮 womb                bio    current: 0/1   0% p 1.000     best ktpf: 0/1   0% p 1.000     most tokens under any map: 1
+  bio    月經 menses              bio    current: 1/3  33% p 0.419     best tkpf: 1/1 100% p 0.165     most tokens under any map: 3
+  bio    溫泉 hot spring          bio    current: –                    best ktpf: –                    most tokens under any map: 0
+  bio    湯 tāng hot water       bio    current: 116/294  39% p 0.000 best tkpf: 215/439  49% p 0.000 most tokens under any map: 439
 
-items with p < 0.05 in the expected section: current 4, k↔t swapped 4 of 32 (chance ≈ 1.6)
+items with p < 0.05 in the expected section, of 32 (chance ≈ 1.6):
+  k t p f → k t p f: 4  ← current
+  k t p f → k t f p: 4
+  k t p f → k p f t: 4
+  k t p f → k f p t: 4
+  k t p f → t k p f: 4
+  k t p f → t k f p: 4
+  k t p f → t p f k: 4
+  k t p f → t f p k: 4
+  k t p f → f k p t: 4
+  k t p f → f t p k: 4
+  k t p f → k p t f: 3
+  k t p f → k f t p: 3
+  k t p f → t p k f: 3
+  k t p f → t f k p: 3
+  k t p f → p k f t: 3
+  k t p f → p t f k: 3
+  k t p f → f k t p: 3
+  k t p f → f t k p: 3
+  k t p f → f p k t: 3
+  k t p f → f p t k: 3
+  k t p f → p k t f: 2
+  k t p f → p t k f: 2
+  k t p f → p f k t: 2
+  k t p f → p f t k: 2
