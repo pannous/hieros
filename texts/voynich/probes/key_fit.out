@@ -1,27 +1,29 @@
+segmentation: letters; units per language model: Mandarin 30, Cantonese 26, Sino-Korean 23, Sino-Vietnamese 32, Tang 31, Latin 23, Arabic 38, Hebrew 23
 held-out bits per unit (rows: text solved, columns: language model; lower = models the text better; * = best)
                    Mandarin  Cantonese Sino-Korea Sino-Vietn       Tang      Latin     Arabic     Hebrew
-VOYNICH              4.005      3.943      3.892      3.920      3.787      3.751*     3.864      3.766 
-Mandarin             2.249*     3.079      3.235      2.966      3.140      3.688      3.682      3.555 
-Cantonese            3.218      2.180*     3.328      3.111      3.203      3.632      3.856      3.632 
-Sino-Korean          3.332      3.329      2.289*     3.270      3.426      3.500      3.824      3.608 
-Sino-Vietnamese      3.351      3.246      3.280      2.288*     3.270      3.541      3.894      3.608 
-Tang                 3.538      3.359      3.408      3.456      2.353*     3.650      3.817      3.604 
-Latin                4.702      4.657      4.525      4.573      4.625      2.788*     4.480      4.189 
-Arabic               4.941      4.916      4.735      4.854      4.828      4.709      3.174*     4.424 
-Hebrew               4.944      4.856      4.746      4.864      4.843      4.601      4.507      3.273*
+VOYNICH              4.005      3.956      3.843      3.955      3.791      3.855      3.856      3.775*
+Mandarin             2.242*     3.108      3.146      2.934      3.134      3.629      3.682      3.576 
+Cantonese            3.270      2.180*     3.328      3.167      3.196      3.641      3.783      3.598 
+Sino-Korean          3.332      3.325      2.289*     3.314      3.418      3.565      3.855      3.559 
+Sino-Vietnamese      3.340      3.280      3.288      2.304*     3.262      3.583      3.857      3.623 
+Tang                 3.512      3.363      3.422      3.465      2.353*     3.685      3.736      3.637 
+Latin                4.690      4.655      4.494      4.572      4.568      2.789*     4.535      4.265 
+Arabic               5.026      4.913      4.794      4.908      4.839      4.600      3.199*     4.415 
+Hebrew               4.963      4.838      4.743      4.773      4.868      4.563      4.625      3.331*
 
 VOYNICH key under Mandarin: #=# a=a c=g cfh=m ch=d ckh=z cph=ch cth=l d=b dy=ng e=e ee=a eee=x eo=a f=t g=r h=j i=n iin=n in=n k=u l=o m=n n=n o=y p=zh q=f qo=h r=i s=w sh=sh t=u v=q y=i z=k
 
-VOYNICH key under Cantonese: #=# a=a c=gw cfh=b ch=z ckh=h cph=f cth=l d=s dy=k e=u ee=e eee=e eo=i f=b g=t h=y i=a iin=m in=p k=o l=n m=u n=t o=i p=c q=w qo=d r=n s=t sh=g t=j v=b y=ng z=kw
+VOYNICH key under Cantonese: #=# a=e c=w cfh=l ch=j ckh=a cph=f cth=g d=h dy=n e=a ee=u eee=u eo=a f=c g=p h=u i=o iin=k in=k k=o l=i m=ng n=ng o=s p=m q=b qo=z r=i s=t sh=d t=o v=y y=ng z=gw
 
-VOYNICH key under Sino-Korean: #=# a=a c=ph cfh=h ch=s ckh=w cph=kw cth=w d=c dy=n e=e ee=o eee=u eo=e f=t g=th h=u i=u iin=ng in=ng k=y l=l m=y n=ng o=i p=# q=h qo=k r=n s=m sh=ch t=p v=ph y=ng z=h
+VOYNICH key under Sino-Korean: #=# a=y c=t cfh=t ch=c ckh=i cph=ph cth=ch d=k dy=ng e=e ee=e eee=i eo=i f=l g=l h=l i=p iin=o in=o k=a l=u m=o n=o o=w p=h q=kw qo=th r=u s=m sh=s t=a v=kh y=n z=l
 
-VOYNICH key under Sino-Vietnamese: #=# a=o c=tr cfh=ph ch=d ckh=e cph=s cth=kh d=h dy=n e=a ee=a eee=a eo=a f=l g=ch h=y i=a iin=ng in=c k=u l=i m=c n=p o=th p=nh q=v qo=q r=ng s=m sh=b t=u v=k y=t z=g
+VOYNICH key under Sino-Vietnamese: #=# a=o c=tr cfh=v ch=th ckh=e cph=b cth=ch d=h dy=nh e=a ee=a eee=a eo=a f=l g=p h=y i=a iin=ng in=c k=u l=i m=c n=ng o=t p=# q=kh qo=q r=ng s=m sh=d t=u v=k y=n z=ph
 
-VOYNICH key under Tang: #=# a=i c=dz cfh=x ch=g ckh=u cph=q cth=s d=j dy=ng e=e ee=i eee=e eo=a f=zh g=t h=y i=o iin=m in=t k=h l=u m=p n=o o=d p=sh q=ts qo=b r=k s=ng sh=l t=h v=ch y=n z=z
+VOYNICH key under Tang: #=# a=i c=zh cfh=q ch=g ckh=s cph=x cth=l d=j dy=n e=e ee=i eee=i eo=a f=sh g=p h=r i=o iin=t in=n k=h l=u m=o n=p o=d p=# q=ts qo=dz r=k s=m sh=b t=h v=ch y=ng z=z
 
-VOYNICH key under Latin: #=# a=i c=f cfh=h ch=n ckh=a cph=q cth=l d=d dy=m e=u ee=a eee=a eo=o f=v g=b h=b i=u iin=s in=s k=r l=t m=s n=x o=e p=g q=f qo=p r=s s=m sh=c t=r v=v y=e z=f
+VOYNICH key under Latin: #=# a=e c=f cfh=g ch=i ckh=n cph=g cth=p d=d dy=s e=u ee=u eee=u eo=n f=v g=m h=i i=n iin=m in=m k=b l=t m=m n=x o=a p=l q=h qo=o r=t s=c sh=q t=r v=g y=s z=f
 
-VOYNICH key under Arabic: #=# a=ي c=ع cfh=ق ch=و ckh=ت cph=ش cth=أ d=ف dy=ب e=ك ee=ط eee=ج eo=م f=ح g=ى h=ص i=د iin=ة in=ة k=ل l=ن m=ة n=ض o=ا p=ه q=إ qo=ا r=ر s=س sh=و t=ل v=خ y=ب z=غ
+VOYNICH key under Arabic: #=# a=م c=خ cfh=ض ch=ب ckh=ع cph=ج cth=ك d=و dy=ة e=ي ee=ي eee=ح eo=د f=س g=ه h=ث i=ص iin=ن in=ع k=ل l=ت m=ن n=ى o=ا p=ط q=أ qo=ا r=ر s=ق sh=ف t=ل v=غ y=ة z=ش
 
-VOYNICH key under Hebrew: #=# a=ו c=ט cfh=צ ch=ל ckh=ג cph=ז cth=ק d=כ dy=מ e=י ee=י eee=י eo=י f=ס g=פ h=י i=ד iin=נ in=ת k=ע l=ר m=ת n=ס o=ב p=ח q=פ qo=ה r=ת s=ה sh=ש t=א v=צ y=מ z=ז
+VOYNICH key under Hebrew: #=# a=י c=פ cfh=כ ch=א ckh=ח cph=ט cth=כ d=ב dy=ת e=ו ee=ו eee=פ eo=נ f=צ g=ס h=ו i=ד iin=מ in=מ k=ר l=ה m=מ n=ס o=ל p=ג q=ז qo=ה r=מ s=ק sh=ע t=ש v=פ y=ת z=ס
+PYTHONPATH=. python3 key_fit.py --segment letters  19.85s user 0.27s system 56% cpu 35.781 total

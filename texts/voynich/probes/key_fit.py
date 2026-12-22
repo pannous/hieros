@@ -11,7 +11,15 @@ emission term collapsed everything onto i/a/n). Every column of a row scores the
 directly: the lowest is the language that models the text best. Calibration rows: genuine texts of every language,
 disguised by random one-to-one substitution, show whether the method picks the true language.
 
-usage: PYTHONPATH=. python3 key_fit.py"""
+Segmentations (--segment): letters = one unit per sign or sound letter, '#' between words; syllables (user
+2026-12-22: use what we already know) = every language cut into syllables of onset + rime with '#' after each:
+Voynich words by our reading (o-/qo-/q- before an onset is the article, a word of its own; edy/eedy/ody/aiin/ain/g
+and dy after a consonant are one rhyme; ch after a consonant aspirates it; final y/l/r/m/iin/d are codas), Chinese
+as initial + final, alphabetic texts as consonants + vowels-with-following-consonants (Arabic al- split off as a word,
+the counterpart of the article o-).
+
+usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables] [--seed N]"""
+import argparse
 import random
 import re
 import unicodedata
@@ -20,7 +28,7 @@ from collections import Counter
 import numpy as np
 
 from entropy_languages import CHINESE, DATA, LATIN, body, han, unihan
-from read_aloud import UNITS, VARIANT_SIGNS
+from read_aloud import ASPIRATION, CODAS, ONSETS, PREFIXES, UNITS, VARIANT_SIGNS, WORD_INITIAL_ONLY, with_rhyme
 from voynich_corpus import tokens
 
 SEED = 1
@@ -36,6 +44,14 @@ VARIETIES = {"Mandarin": "kMandarin", "Cantonese": "kCantonese", "Sino-Korean": 
 ALPHABETS = {"Latin": "a-z", "Arabic": "\u0621-\u064a", "Hebrew": "\u05d0-\u05ea"}
 HEBREW_FINALS = str.maketrans("ךםןףץ", "כמנפצ")
 TEXTS = {"Arabic": "arabic.txt", "Hebrew": "hebrew.txt"}
+RIME_MARK = "="  # rime units are told apart from onset units (coda d ≠ onset d)
+ARTICLE_MARK = "-"
+VOWEL_LETTERS = {"Latin": "aeiouy", "Arabic": "اويىأإآة", "Hebrew": "אוי"}
+ARTICLES = {"Arabic": "ال"}  # split off like the Voynich o-
+CHINESE_INITIAL = re.compile(r"(?:y(?=[aeiou]))?[^aeiouy]*")  # y is an initial only before a vowel at the start
+MIN_UNIT_COUNT = 5  # rarer units of a solved text are pooled into one, so the key is not fitted to noise
+MAX_UNITS = 200  # most frequent units kept per alphabet, model and solved text alike (Arabic syllables: 2,838 kinds)
+RARE = "?"
 
 
 def bare(reading):
@@ -48,45 +64,94 @@ def sound_letters(syllable):
     return re.findall("|".join(DIGRAPHS) + "|.", syllable)
 
 
-def chinese_stream(text_name, field):
+def onset_rime(onset, rime):
+    """one syllable as units: onset, rime (either may be empty), break"""
+    return ([onset] if onset else []) + ([RIME_MARK + rime] if rime else []) + [BOUNDARY]
+
+
+def chinese_syllable(syllable, segment):
+    if segment == "letters":
+        return sound_letters(syllable) + [BOUNDARY]
+    initial = CHINESE_INITIAL.match(syllable).group()
+    return onset_rime(initial, syllable[len(initial):]) if len(initial) < len(syllable) else onset_rime("", syllable)
+
+
+def alphabetic_word(word, language, segment):
+    if segment == "letters":
+        return list(word) + [BOUNDARY]
+    units = []
+    article = ARTICLES.get(language)
+    if article and word.startswith(article) and len(word) > len(article) + 1:
+        units, word = [article + ARTICLE_MARK, BOUNDARY], word[len(article):]
+    vowels = VOWEL_LETTERS[language]
+    for onset, rime in re.findall(f"([^{vowels}]*)([{vowels}]+[^{vowels}]*$|[{vowels}]+|$)", word):
+        if onset or rime:
+            units += onset_rime(onset, rime)
+    return units
+
+
+def voynich_word(word, segment):
+    """units of a Voynich word: signs, or syllables cut by our reading (read_aloud.read)"""
+    units = UNITS.findall(word)
+    if segment == "letters":
+        return units + [BOUNDARY]
+    units = with_rhyme(units)
+    out = []
+    if len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS:
+        out, units = [units[0] + ARTICLE_MARK, BOUNDARY], units[1:]
+    syllables = []
+    for i, unit in enumerate(units):
+        last = i == len(units) - 1
+        if unit == ASPIRATION and syllables and syllables[-1][0] and not syllables[-1][1]:
+            syllables[-1][0] += ASPIRATION
+        elif unit in ONSETS and not (last and unit in CODAS and syllables) and (i == 0 or unit not in WORD_INITIAL_ONLY):
+            syllables.append([unit, ""])
+        else:
+            if not syllables:
+                syllables.append(["", ""])
+            syllables[-1][1] += unit.removeprefix(RIME_MARK)
+    return out + [u for onset, rime in syllables for u in onset_rime(onset, rime)]
+
+
+def chinese_stream(text_name, field, segment):
     readings = unihan(field)
     stream = []
     for character in han(CHINESE[text_name]):
         if character in readings and (syllable := bare(readings[character])):
-            stream += sound_letters(syllable) + [BOUNDARY]
+            stream += chinese_syllable(syllable, segment)
         if len(stream) > MODEL_UNITS + 2 * CIPHER_UNITS:
             break
     return stream
 
 
-def alphabetic_stream(language):
+def alphabetic_stream(language, segment):
     text = DATA.joinpath(TEXTS[language]).read_text() if language in TEXTS else body(LATIN)
     text = text.lower().translate(HEBREW_FINALS)
     words = re.findall(f"[{ALPHABETS[language]}]+", text)
-    return [unit for word in words for unit in list(word) + [BOUNDARY]]
+    return [unit for word in words for unit in alphabetic_word(word, language, segment)]
 
 
-def language_streams():
+def language_streams(segment):
     """language → (model text, calibration text): Chinese from two novels, the others from two halves of one text"""
     streams = {}
     for name, field in VARIETIES.items():
-        streams[name] = (chinese_stream(CHINESE_MODEL_TEXT, field)[:MODEL_UNITS],
-                         chinese_stream(CHINESE_CIPHER_TEXT, field)[:2 * CIPHER_UNITS])
+        streams[name] = (chinese_stream(CHINESE_MODEL_TEXT, field, segment)[:MODEL_UNITS],
+                         chinese_stream(CHINESE_CIPHER_TEXT, field, segment)[:2 * CIPHER_UNITS])
     for name in ALPHABETS:
-        stream = alphabetic_stream(name)
+        stream = alphabetic_stream(name, segment)
         half = len(stream) // 2
         streams[name] = (stream[:min(half, MODEL_UNITS)], stream[half:half + 2 * CIPHER_UNITS])
     return streams
 
 
-def voynich_halves():
+def voynich_halves(segment):
     """units of the odd pages and of the even pages"""
     halves, pages = ([], []), {}
     for t in tokens():
         word = t.word.translate(VARIANT_SIGNS)
         if re.fullmatch(r"[a-z]+", word):
             half = pages.setdefault(t.folio, len(pages) % 2)
-            halves[half].extend(UNITS.findall(word) + [BOUNDARY])
+            halves[half].extend(voynich_word(word, segment))
     return halves
 
 
@@ -94,6 +159,7 @@ class Model:
     """interpolated letter-trigram model over a language's sound letters"""
 
     def __init__(self, stream):
+        stream, = pooled(stream)
         self.letters = sorted(set(stream))
         self.index = {u: i for i, u in enumerate(self.letters)}
         size = len(self.letters)
@@ -109,7 +175,7 @@ class Model:
         p2 = np.where(row2 > 0, p2, p1)
         row3 = c3.sum(axis=2, keepdims=True)
         p3 = INTERPOLATION * np.divide(c3, row3, out=np.zeros_like(c3), where=row3 > 0) + (1 - INTERPOLATION) * p2[None]
-        self.log_p = np.log2(np.where(row3 > 0, p3, np.broadcast_to(p2[None], p3.shape)))
+        self.log_p = np.log2(np.where(row3 > 0, p3, np.broadcast_to(p2[None], p3.shape))).astype(np.float32)
 
     def bits(self, trigrams, key):
         """bits per unit of a text given as trigram types (a, b, c, counts) through the key"""
@@ -133,33 +199,49 @@ def emission_bits(key, unit_counts, train_counts=None):
 
 
 def fit_key(model, train, units, rng):
-    """best many-to-one key on the training trigrams: hill climbing from random starts, boundary fixed"""
+    """best many-to-one key on the training trigrams: from random starts, each unit in turn takes the letter that
+    lowers the score most (all letters weighed at once), until no unit moves; boundary fixed"""
     boundary = units.index(BOUNDARY)
     a, b, c, counts = train
-    unit_counts = np.bincount(c, weights=counts, minlength=len(units))
-    score = lambda key: model.bits(train, key) + emission_bits(key, unit_counts)
+    unit_counts = np.bincount(c, weights=counts, minlength=len(units)) + 0.1
+    total, letters = counts.sum(), np.arange(len(model.letters))[:, None]
+    involved = [np.flatnonzero((a == u) | (b == u) | (c == u)) for u in range(len(units))]
+    x_log_x = lambda t: t * np.log2(np.maximum(t, 1e-12))
     best_key, best_bits = None, float("inf")
     for _ in range(RESTARTS):
         key = np.array([rng.randrange(len(model.letters)) for _ in units])
         key[boundary] = model.index[BOUNDARY]
-        bits, improved = score(key), True
-        while improved:
-            improved = False
+        moved = True
+        while moved:
+            moved = False
             for unit in rng.sample(range(len(units)), len(units)):
                 if unit == boundary:
                     continue
-                current = key[unit]
-                for letter in range(len(model.letters)):
-                    key[unit] = letter
-                    if (trial := score(key)) < bits - 1e-9:
-                        bits, current, improved = trial, letter, True
-                key[unit] = current
+                rows = involved[unit]
+                ka, kb, kc = (np.where(x[rows] == unit, letters, key[x[rows]]) for x in (a, b, c))
+                model_bits = -(counts[rows] * model.log_p[ka, kb, kc]).sum(axis=1) / total
+                # emission bits = (Σ_letters T log T − Σ_units n log n) / N; only the totals of the letters change
+                rest = np.bincount(key, weights=unit_counts, minlength=len(model.letters))
+                rest[key[unit]] -= unit_counts[unit]
+                emission = (x_log_x(rest + unit_counts[unit]) - x_log_x(rest)) / unit_counts.sum()
+                choice = int(np.argmin(model_bits + emission))
+                if choice != key[unit] and (model_bits + emission)[choice] < (model_bits + emission)[key[unit]] - 1e-12:
+                    key[unit], moved = choice, True
+        bits = model.bits(train, key) + emission_bits(key, unit_counts - 0.1)
         if bits < best_bits:
             best_key, best_bits = key.copy(), bits
     return best_key
 
 
+def pooled(*streams):
+    """units rarer than MIN_UNIT_COUNT, or beyond the MAX_UNITS most frequent, become one unit"""
+    counts = sum((Counter(stream) for stream in streams), Counter())
+    kept = {u for u, n in counts.most_common(MAX_UNITS - 1) if n >= MIN_UNIT_COUNT} | {BOUNDARY}
+    return [[u if u in kept else RARE for u in stream] for stream in streams]
+
+
 def solve(model, train_stream, test_stream, rng):
+    train_stream, test_stream = pooled(train_stream, test_stream)
     units = sorted(set(train_stream) | set(test_stream))
     train, test = trigram_types(train_stream, units), trigram_types(test_stream, units)
     key = fit_key(model, train, units, rng)
@@ -179,14 +261,20 @@ def disguised(stream, rng):
 
 
 def main():
-    rng = random.Random(SEED)
-    streams = language_streams()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--segment", choices=["letters", "syllables"], default="syllables")
+    parser.add_argument("--seed", type=int, default=SEED, help="another seed shows how far the optimizer wanders")
+    args = parser.parse_args()
+    segment = args.segment
+    rng = random.Random(args.seed)
+    streams = language_streams(segment)
     models = {name: Model(model_text) for name, (model_text, _) in streams.items()}
-    sources = {"VOYNICH": voynich_halves()}
+    sources = {"VOYNICH": voynich_halves(segment)}
     for name, (_, calibration) in streams.items():
         hidden = disguised(calibration, rng)
-        sources[name] = (hidden[:CIPHER_UNITS], hidden[CIPHER_UNITS:])
+        sources[name] = (hidden[:len(hidden) // 2], hidden[len(hidden) // 2:])  # short texts (Hebrew syllables) too
     names = list(models)
+    print(f"segmentation: {segment}; units per language model: " + ", ".join(f"{n} {len(m.letters)}" for n, m in models.items()))
     print("held-out bits per unit (rows: text solved, columns: language model; lower = models the text better; * = best)")
     print(f"{'':16}" + "".join(f"{n[:10]:>11}" for n in names))
     keys = {}
