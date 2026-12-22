@@ -24,7 +24,7 @@ WORDS = {
     "星": (["chedy", "cheedy", "chey"], "star; stands for the whole seŋ family 生 清 精 正 淨 井", "possible, theories/chedy_seng.md"),
     "浴": (["ol", "qol"], "bathe", "open, theories/ol_bathe.md"),
     "月": (["okar", "qokar"], "moon, month", "good lead in the Moon rings, theories/dunhuang_labels.md"),
-    "天": (["otaiin", "qotaiin", "oteey", "qoteey"], "sky, heaven", "oteey our reading of the label, but fits only Wu tʰi; otaiin has the nasal of all other dialects; theories/planet_labels.md"),
+    "天": (["otaiin", "qotaiin", "oteey", "qoteey"], "sky, heaven", "oteey if final y is a weak nasal (tʰẽ, tʰĩ, 29 % of dialects) or open (23 %), otaiin for the full -n (48 %); theories/planet_labels.md"),
     "本": (["kaiin", "okaiin", "qokaiin"], "root, origin", "user's idea"),
     "宮": (["okeody", "okeeody", "ykeody", "ykeeody"], "palace; the Chinese word for a zodiac sign, 白羊宮 Aries", "new idea, from the zodiac pages"),
     "東": (["oteody", "oteeody"], "east; or 冬 winter, the same sound in all six dialects", "sound fits well, meaning not shown, theories/planet_labels.md"),

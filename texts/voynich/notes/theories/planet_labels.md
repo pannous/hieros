@@ -46,7 +46,7 @@ probes/sky_homonyms.py (+ .out); full tables in ../homonyms.md
 | 宮 palace, sign | kiŋ | kon | kiuŋ | guŋ | kˠɨwŋ | koŋ |  
 
 **天**  
-- oteey 󿐔󿐣󿐆󿐆󿐗 has no nasal and so fits only Wu thi. **otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 = t + ian fits the others**: Min thian, Hakka tʰien, Cantonese tin, Tang and Dunhuang tʰen  
+- oteey 󿐔󿐣󿐆󿐆󿐗 fits if final y 󿐗 is a weak nasal, t + ẽ (see below), or without nasal as Wu thi. otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 = t + ian fits the dialects with a full -n  
 - both are frequent in the zodiac: otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 9.9 per 1000 words (2–4 in most other sections, 7.1 in the stars recipes), oteey 󿐔󿐣󿐆󿐆󿐗 16.0. But otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 never stands on the sun, moon and star pages, oteey 󿐔󿐣󿐆󿐆󿐗 7 times  
 - few homonyms compete: 田 field, 殿 hall, 電 lightning, 展 open; Wu 體 body, 替 change, 添 add. Near star words in our Chinese texts 天 itself is by far the commonest  
 
@@ -66,3 +66,20 @@ Most frequent single neighbour, before / after, with equally many uses of the Ch
 | okeody 󿐔󿐢󿐆󿐔󿐉󿐗 宮 | 32 | 1 / 2 | 8 / 5 | 5 / 4 | 10 / 8 |  
 - exact spelling shows no phrase at all (天下, 天宮, 東土 would). By coarse sound the gap shrinks a lot, so loose spelling explains part of it. Coarse sounds repeat easily, though  
 - unfair to Voynich in one way: compounds may be written as one word, and then the partner is not a neighbour  
+
+## ★ Final y as a weak nasal: oteey 󿐔󿐣󿐆󿐆󿐗 = tʰẽ / tʰĩ (U)  
+(U) y 󿐗 need not be open: it can carry a nasal part, not a full N but like ã. Test: probes/weak_nasal.py (+ .out)  
+| Dialect tables | Full nasal | Nasalised vowel | No nasal |  
+|---|---|---|---|  
+| 天 sky (1,573) | 48 % | **29 %** (tʰiæ̃, tʰiã, tʰĩ, tʰiẽ) | 23 % |  
+| 先 first (1,537) | 49 % | 29 % | 22 % |  
+| 千 thousand (1,486) | 49 % | 29 % | 22 % |  
+| 星 star (1,545) | 77 % | 10 % | 13 % |  
+| 東 east (451) | 81 % | 6 % | 12 % |  
+| 宮 sign (395) | 82 % | 7 % | 12 % |  
+| 水 water (1,612) | 0 | 0 | 100 % |  
+- Taiwan Min has both: literary thian, colloquial thinn = tʰĩ  
+- **the weak nasal belongs to the 天 rhyme, the full ŋ to 星 東 宮.** Our spellings split the same way: oteey 󿐔󿐣󿐆󿐆󿐗 with y alone, chedy 󿐌󿐏󿐆󿐉󿐗 oteody 󿐔󿐣󿐆󿐔󿐉󿐗 okeody 󿐔󿐢󿐆󿐔󿐉󿐗 with dy  
+- y 󿐗 at the start of a word is already read ŋ, so the sign would be nasal in both places  
+- **limit: not every final y.** Nasal endings are 36 % of words by our key and 9–38 % of syllables in the Chinese texts. With -eey 󿐆󿐆󿐗 41 %, with -ey 󿐆󿐗 instead 42 %, with every final y 59 %, too many. So at most after e / ee, or y is sometimes nasal and sometimes not  
+- consequence: shey 󿐊󿐏󿐆󿐗 / sheey 󿐊󿐏󿐆󿐆󿐗 with a weak nasal cannot be 水; they would be 先 "first" (sjan, sẽ), and cheey 󿐌󿐏󿐆󿐆󿐗 千 "thousand" (tsʰiẽ). Untested  
