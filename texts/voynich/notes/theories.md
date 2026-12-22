@@ -23,6 +23,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 
 ## f57v ring  
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
+- [Chinese sets of 18](theories/eighteen_chinese.md): hou of a season, star names, yarrow oracle against the ring  
 - [72 names of God](theories/f57v_72_names.md): 4 × 18 = 72 as on the Sigillum Dei's ring of 72 single letters; but that ring does not repeat in quarters, so f57v could only be an index to 72 names  
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  
 - [link to the f66r column](theories/f57v_f66r_link.md): 34 = 2 × 17  
