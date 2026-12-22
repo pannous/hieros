@@ -9,8 +9,11 @@ least 2k units count, so the two never overlap.
               shuffled among the words (the floor a perfectly free table reaches with this many words): 0 = table
   grid fill   cells filled among the most frequent starts × ends, over the cells a free table of the same size fills:
               1 = table, lower = a language's gaps
-Calibration: Latin, Arabic, Hebrew words (letters); Chinese syllables in pinyin (the rhyme table itself, by
-construction close to a grid); a free table drawn from the Voynich margins (should score 0 and 1).
+Calibration: Latin, Arabic, Hebrew words (letters); Chinese syllables in pinyin; Chinese characters respelled by
+their 反切 fanqie (upper speller = initial row, lower speller = rhyme column: a historical table code), as speller
+characters and as pinyin; optional files in probes/data (a missing one is reported, not skipped silently): a real
+table cipher, languages with and without vowel harmony, magic-name lists; a free table drawn from the Voynich margins
+(should score 0 and 1).
 
 usage: PYTHONPATH=. python3 table_coordinates.py"""
 import math
@@ -28,6 +31,12 @@ WORDS = 20_000  # words per text, so the sampling floor is comparable
 SPLITS = (1, 2)  # units in the start and in the end
 SHUFFLES = 5
 GRID = 15  # most frequent starts and ends in the fill measure
+UNIHAN_READINGS = "Unihan_Readings.txt"
+# optional comparison files in probes/data: running text, or one name per line ("#" lines are comments)
+FILE_TEXTS = {"Trithemius table cipher": "table_trithemius.txt", "Basque (no harmony)": "basque.txt",
+              "Japanese romaji (no harmony)": "japanese_romaji.txt", "Turkish (harmony)": "turkish.txt",
+              "Finnish (harmony)": "finnish.txt"}
+NAME_FILES = "names_*.txt"
 
 
 def voynich_words():
@@ -48,6 +57,37 @@ def chinese_syllables():
             initial = CHINESE_INITIAL.match(syllable).group()
             out.append(([initial] if initial else []) + list(syllable[len(initial):]))
     return out
+
+
+def fanqie_words(as_pinyin):
+    """each character of the novel replaced by its first fanqie pair: [upper, lower] speller characters, or their
+    pinyin letters joined into one word"""
+    fanqie = {}
+    for line in (DATA / UNIHAN_READINGS).read_text().splitlines():
+        if line.startswith("U+") and (parts := line.split("\t"))[1] == "kFanqie":
+            fanqie[chr(int(parts[0][2:], 16))] = parts[2].split()[0]
+    readings = unihan("kMandarin")
+    words = []
+    for character in han(CHINESE["西遊記"]):
+        if character in fanqie:
+            upper, lower = fanqie[character]
+            if not as_pinyin:
+                words.append([upper, lower])
+            elif upper in readings and lower in readings:
+                words.append(list(bare(readings[upper]) + bare(readings[lower])))
+    return words
+
+
+def file_words(name):
+    """words of a running text, or one entry per line for name lists; None when the file is missing"""
+    path = DATA / name
+    if not path.exists():
+        print(f"missing: {path}")
+        return None
+    lines = [line for line in path.read_text().lower().splitlines() if not line.startswith("#")]
+    if name.startswith("names_"):
+        return [list(re.sub(r"[^\w]", "", line)) for line in lines if line.strip()]
+    return [list(w) for w in re.findall(r"[^\W\d_]+", " ".join(lines))]
 
 
 def entropy(counts):
@@ -94,10 +134,18 @@ def main():
     voynich = voynich_words()
     texts = {"Latin": alphabetic_words("Latin"), "Arabic": alphabetic_words("Arabic"),
              "Hebrew": alphabetic_words("Hebrew"), "Chinese syllables (pinyin)": chinese_syllables(),
-             "Voynich": voynich}
+             "Chinese fanqie (speller characters)": fanqie_words(False),
+             "Chinese fanqie (pinyin of both spellers)": fanqie_words(True)}
+    texts.update({label: words for label, name in FILE_TEXTS.items() if (words := file_words(name))})
+    names = [w for path in sorted(DATA.glob(NAME_FILES)) for w in file_words(path.name)]
+    if names:
+        texts[f"magic names ({len(names)})"] = names
+    texts["Voynich"] = voynich
     print("text | k | words | dependence (0 = free table) | grid fill (1 = free table)")
     for k in SPLITS:
         for name, words in {**texts, "free table from Voynich margins": free_table(voynich, k, rng)}.items():
+            if not [w for w in words if len(w) >= 2 * k]:
+                continue
             n, dependence, fill = measures(words, k, rng)
             print(f"{name} | {k} | {n} | {dependence:.3f} | {fill:.2f}")
 

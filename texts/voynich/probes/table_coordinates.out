@@ -1,13 +1,21 @@
+missing: /Users/me/Documents/uruk_egypt.nosync/texts/voynich/probes/data/table_trithemius.txt
+missing: /Users/me/Documents/uruk_egypt.nosync/texts/voynich/probes/data/basque.txt
+missing: /Users/me/Documents/uruk_egypt.nosync/texts/voynich/probes/data/japanese_romaji.txt
+missing: /Users/me/Documents/uruk_egypt.nosync/texts/voynich/probes/data/turkish.txt
+missing: /Users/me/Documents/uruk_egypt.nosync/texts/voynich/probes/data/finnish.txt
 text | k | words | dependence (0 = free table) | grid fill (1 = free table)
 Latin | 1 | 20000 | 0.116 | 0.76
 Arabic | 1 | 20000 | 0.127 | 0.98
 Hebrew | 1 | 20000 | 0.057 | 0.98
 Chinese syllables (pinyin) | 1 | 20000 | 0.116 | 0.87
-Voynich | 1 | 20000 | 0.038 | 0.95
+Chinese fanqie (speller characters) | 1 | 20000 | 0.611 | 0.11
+Chinese fanqie (pinyin of both spellers) | 1 | 20000 | 0.091 | 0.88
+Voynich | 1 | 20000 | 0.040 | 0.94
 free table from Voynich margins | 1 | 20000 | 0.001 | 0.99
-Latin | 2 | 20000 | 0.204 | 0.92
-Arabic | 2 | 20000 | 0.193 | 0.65
-Hebrew | 2 | 20000 | 0.185 | 0.73
+Latin | 2 | 20000 | 0.203 | 0.93
+Arabic | 2 | 20000 | 0.194 | 0.63
+Hebrew | 2 | 20000 | 0.184 | 0.72
 Chinese syllables (pinyin) | 2 | 12925 | 0.420 | 0.55
-Voynich | 2 | 20000 | 0.066 | 0.98
-free table from Voynich margins | 2 | 20000 | -0.001 | 1.00
+Chinese fanqie (pinyin of both spellers) | 2 | 20000 | 0.340 | 0.67
+Voynich | 2 | 20000 | 0.067 | 0.99
+free table from Voynich margins | 2 | 20000 | -0.000 | 1.00
