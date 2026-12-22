@@ -36,7 +36,7 @@ Four quarters × ~17 positions, a counting sequence. https://voynich.site/folio/
 - **Variant 6, 7, 11 (U, 2026-12-22):** the count starts one step before 󿐔, so the 17 signs are 2–18  
   - For: gives 18 steps without splitting 󿑫; the oldest Chinese 六 is ∧, the shape of 󿐛; 󿐜 = 6 + 1 works as well as 5 + 1  
   - Against: 󿑩 = 11 needs 5 + 6, and its left part (∟ + hook) is no known 5; 1 + 2·5 = 11 would use all three parts but needs Λ = 5, not 6; loses 󿐔 = 1 and the agreement with the f49v column (󿐔 = 1, 󿐛 = 5 beside written Arabic numerals); no sign is seen for step 1  
-  - (C) weaker than 5, 6, 10, kept open  
+  - (U+C) very unlikely: 󿑩 = 11 as 2·5 + 1 needs 󿐛 = 5, but in this count 󿐛 is 6. 5, 6, 10 stays the working reading  
 
 ### Web search: number systems with 5, 5+1, 2×5 (or 6, 6+1) (C, 2026-12-22)  
 No system found that matches the whole ring. Partial parallels ("mem." = from memory, not confirmed by the pages read):  
