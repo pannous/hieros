@@ -26,6 +26,9 @@ WORDS = {
     "月": (["okar", "qokar"], "moon, month", "good lead in the Moon rings, theories/dunhuang_labels.md"),
     "天": (["oteey", "qoteey"], "sky, heaven", "our reading of the label"),
     "本": (["kaiin", "okaiin", "qokaiin"], "root, origin", "user's idea"),
+    "宮": (["okeody", "okeeody", "ykeody", "ykeeody"], "palace; the Chinese word for a zodiac sign, 白羊宮 Aries", "new idea, from the zodiac pages"),
+    "東": (["oteody", "oteeody"], "east", "new idea: the sound of the commonest zodiac word"),
+    "度": (["oteo", "oteeo"], "degree; 30 to a zodiac sign", "new idea, from the zodiac pages"),
     "土": (["oto"], "earth; in otochedy = 土星 Saturn", "user's idea, only as first part"),
     "木": (["dol"], "wood, tree; in dolchedy = 木星 Jupiter", "user's idea"),
 }
@@ -143,7 +146,7 @@ def main():
                     cells[x + y] = double[x + y]
         pairs = ", ".join(f"{p} {meaning.get(p[0], '?')} + {meaning.get(p[1], '?')} ({n})" for p, n in cells.most_common(SHOWN_PAIRS)) or "none"
         out.append(f"| {a} {b} | {found[a, b]} ({expected[a, b]:.1f}) | {', '.join(f'{eva(s)} {n}' for s, n in spelling.most_common(3))} | {pairs} |")
-    names = [c for c in WORDS if c not in "土木"]  # parts of words only
+    names = [c for c in WORDS if c not in "土木宮東度"]  # parts of words, or rare
     voynich = np.log((np.array([[found[a, b] for b in names] for a in names]) + 1) / (np.array([[expected[a, b] for b in names] for a in names]) + 1))
     out += ["", "## Do the pairs agree as a whole?", f"Attraction between the {len(names)} words in Voynich against attraction between their homonym groups in Chinese; p = share of all other ways to deal the characters to the words that agree at least as well.  ", "| Dialect | Correlation | p |", "|---|---|---|"]
     for name in varieties:

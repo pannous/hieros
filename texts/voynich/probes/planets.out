@@ -1,0 +1,22 @@
+1  1029 labels, X+chedy: [('f68r1', 35, 'otochedy'), ('f68r1', 36, 'dolchedy'), ('fRos', 6, 'darchedy'), ('fRos', 7, 'otochedy')]; neighbouring pairs 2, by chance 0.0124, p 0.00000
+   control: 26 endings with 3-6 labels; one neighbouring pair 1, two pairs {'chedy': ['otochedy', 'dolchedy', 'darchedy', 'otochedy']}
+2  51 characters stand before 星; distance of the stem (0 = same), rank among them
+   Min (Taiwan)           otochedy: elements 土 1 木 32 火 10 金 32 水 10 日 32 月 32  of 49;  best 土0.0 戴0.2 斗0.2 有0.4 那0.4 天0.4 得0.4
+   Min (Taiwan)           dolchedy: elements 土 6 木 8 火 15 金 39 水 15 日 11 月 15  of 49;  best 得0.3 德0.3 惡0.3 宿0.3 福0.3 土0.4 那0.4
+   Min (Taiwan)           darchedy: elements 土 10 木 7 火 29 金 42 水 29 日 3 月 2  of 49;  best 那0.3 月0.3 得0.4 德0.4 斗0.4 日0.4 七0.5
+   Wu (Shanghai)          otochedy: elements 土 1 木 17 火 10 金 34 水 10 日 34 月 17  of 49;  best 土0.0 斗0.0 天0.2 戴0.2 五0.4 有0.4 那0.4
+   Wu (Shanghai)          dolchedy: elements 土 9 木 1 火 19 金 42 水 19 日 12 月 2  of 49;  best 木0.1 得0.3 德0.3 惡0.3 月0.3 宿0.3 惑0.3
+   Wu (Shanghai)          darchedy: elements 土 6 木 2 火 28 金 43 水 28 日 13 月 6  of 49;  best 那0.3 得0.4 德0.4 木0.4 白0.5 土0.5 天0.5
+   Hakka (Meixian, 1900s) otochedy: elements 土 1 木 18 火 10 金 35 水 10 日 35 月 35  of 50;  best 土0.0 斗0.0 戴0.2 惡0.4 有0.4 那0.4 天0.4
+   Hakka (Meixian, 1900s) dolchedy: elements 土 4 木 1 火 13 金 42 水 13 日 13 月 13  of 50;  best 木0.1 宿0.3 福0.3 土0.4 得0.4 德0.4 斗0.4
+   Hakka (Meixian, 1900s) darchedy: elements 土 12 木 4 火 28 金 43 水 28 日 6 月 6  of 50;  best 得0.3 德0.3 那0.3 戴0.4 木0.4 七0.5 惑0.5
+   Cantonese              otochedy: elements 土 1 木 16 火 9 金 36 水 9 日 36 月 16  of 51;  best 土0.0 戴0.2 斗0.2 曜0.4 那0.4 天0.4 得0.4
+   Cantonese              dolchedy: elements 土 7 木 1 火 16 金 42 水 16 日 12 月 7  of 51;  best 木0.1 得0.3 德0.3 惡0.3 宿0.3 福0.3 土0.4
+   Cantonese              darchedy: elements 土 12 木 6 火 32 金 23 水 32 日 1 月 6  of 51;  best 得0.3 德0.3 日0.3 那0.3 七0.3 惑0.4 戴0.4
+   Tang                   otochedy: elements 土 1 木 32 火 15 金 32 水 19 日 13 月 32  of 51;  best 土0.0 戴0.2 斗0.2 二0.4 五0.4 惡0.4 那0.4
+   Tang                   dolchedy: elements 土 5 木 1 火 21 金 42 水 26 日 1 月 15  of 51;  best 得0.3 德0.3 日0.3 木0.3 二0.4 土0.4 惑0.4
+   Tang                   darchedy: elements 土 11 木 3 火 11 金 45 水 30 日 1 月 7  of 51;  best 日0.1 那0.3 二0.4 得0.4 德0.4 木0.4 七0.5
+   Dunhuang               otochedy: elements 土 1 木 8 火 19 金 19 水 8 日 34 月 34  of 51;  best 土0.0 斗0.0 戴0.2 那0.2 天0.4 得0.4 德0.4
+   Dunhuang               dolchedy: elements 土 6 木 6 火 25 金 25 水 13 日 13 月 13  of 51;  best 得0.3 德0.3 宿0.3 惑0.3 福0.3 土0.4 惡0.4
+   Dunhuang               darchedy: elements 土 8 木 8 火 12 金 27 水 27 日 6 月 1  of 51;  best 月0.3 得0.4 德0.4 惡0.4 那0.4 七0.5 日0.5
+3  138 different first syllables of labels: planet element best in 4+ dialects for 13 (12% of labels): oto=土(20) oteo=土(14) so=水(12) otor=土(11) dol=木(8) do=土(6) sa=水(6) yto=土(5) to=土(2) yteo=土(2) odor=木(2) tor=土(1) dor=木(1)

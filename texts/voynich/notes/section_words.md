@@ -11,6 +11,10 @@ Published lists mix up subject and language A/B: whatever is B-only looks like a
 - **Zodiac** (against sky and cosmological pages, small sample): olaiin 󿐔󿐚󿐐󿐀󿐀󿐁, okaly 󿐔󿐢󿐐󿐚󿐗, otaly 󿐔󿐣󿐐󿐚󿐗, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁, oteody 󿐔󿐣󿐆󿐔󿐉󿐗, oteos 󿐔󿐣󿐆󿐔󿐊, otey 󿐔󿐣󿐆󿐗  
 - **Cosmological** (same, small): single signs l 󿐚 d 󿐉 r 󿐃 y 󿐗, qokal 󿐝󿐔󿐢󿐐󿐚, aiir 󿐐󿐀󿐀󿐃, ol 󿐔󿐚  
 
+- **Zodiac against the whole book** (probes/sky_keywords.py): oteos 󿐔󿐣󿐆󿐔󿐊 ×28, oteody 󿐔󿐣󿐆󿐔󿐉󿐗 ×16, oteey 󿐔󿐣󿐆󿐆󿐗 ×4.8, otaly 󿐔󿐣󿐐󿐚󿐗 ×17, otey 󿐔󿐣󿐆󿐗 ×7, oteo 󿐔󿐣󿐆󿐔 ×18, al 󿐐󿐚 ×3, okeos 󿐔󿐢󿐆󿐔󿐊 ×19, oteodar 󿐔󿐣󿐆󿐔󿐉󿐐󿐃 ×33, okaly 󿐔󿐢󿐐󿐚󿐗 ×10  
+- **Sun, moon and star pages (f67r1–f68v3)**, weak, no real topic word: daiir 󿐉󿐐󿐀󿐀󿐃 ×8, okeo 󿐔󿐢󿐆󿐔 ×9, okchy 󿐔󿐢󿐌󿐏󿐗 ×6, okol 󿐔󿐢󿐔󿐚 ×3.9, dair 󿐉󿐐󿐀󿐃 ×3, okey 󿐔󿐢󿐆󿐗 ×3.4, dar 󿐉󿐐󿐃 ×1.7  
+- **Stars recipes**, also: cheeo 󿐌󿐏󿐆󿐆󿐔 ×14, cho 󿐌󿐏󿐔 ×12, char 󿐌󿐏󿐐󿐃 ×3.5, chol 󿐌󿐏󿐔󿐚 ×2.2, alam 󿐐󿐚󿐐󿐄 (10 uses, nowhere else in B), otair 󿐔󿐣󿐐󿐀󿐃 ×6  
+
 ## What stands out  
 - **Families, not single words.** Bath: ol with anything before or after it (ol 󿐔󿐚, qol 󿐝󿐔󿐚, sol 󿐊󿐔󿐚, dol 󿐉󿐔󿐚, olkain 󿐔󿐚󿐢󿐐󿐀󿐁, olkedy 󿐔󿐚󿐢󿐆󿐉󿐗). Stars: lk-. Pharma: -eol, -eody. Herbal A: cth-, -chy, -or. A real subject list (as in Alice: queen, hatter, mouse) has unrelated words  
 - (C) So a section's words share a *spelling* or *sound*, which looks more like habit of a scribe, dialect or period than like subject. But hand 2 wrote both the bath and herbal B pages, and there qol 󿐝󿐔󿐚 is 16.3 against 0.4 per 1000 words, sol 󿐊󿐔󿐚 5.8 against 0. The scribe alone does not explain it  
