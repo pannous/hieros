@@ -90,3 +90,30 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
   A 5-cycle would be the Chinese five phases, or the stem pairs 5 apart (甲己 乙庚 丙辛 丁壬 戊癸). Gallows pattern around the ring: t t s k s | t t s k k | k d.  
 - (C) **f68v2 outer ring repeats two items with the final -y moved**: otey dalar ~ dalary, and choteey dary ~ oteey dar. So -y (iᵝ) is detachable, and the two rings may carry the same series. Their positions disagree, though: adjacent on f68v2 (its items 1 and 12), opposite on f67r1 (6 and 12). Either the ZL line order is not the ring order on f68v2, or the series differ. To check on the image.  
 - (U) **Zodiac anchors**: if oteey dar is a month name, its place in the Scorpio ring (nove(m)bre) and dalalody opening the Aries ring of f70v1 (aberil) would pin oteey dar ≈ November and dala- ≈ April. On f67r1 the two stand 6 apart; November and April are 5 or 7 apart.  
+
+### Follow-up of the four leads (2026-12-22, by eye)  
+- (C) **Phrases in running text, positions.** Of about 17 occurrences outside the labels, 8 sit at a line edge.  
+  - At the line end: f58v.36 qokeey dalar, f58v.37 cheeky dalar, f79v.23 okeedy dalary, f94v.10 qodar oteey dar, f100v.18 qokeol sal.  
+  - At the line start: f79r.4 teey dar, the f73r.22 ring opening oteey dar al, and f58v.38 ykeeody.  
+  - "dalar → ykeeody" occurs twice on f58v: within the line on f58v.29, and across the line break f58v.37 → f58v.38. This fixed sequence is made of two ring labels (12 and 9).  
+  - Date-like behaviour (entry edges) fits a calendar term. Line edges are special in Voynich anyway, so this is suggestive only.  
+- (C) **f68v2 image check.** f68v2 is not a 12-sector ring. It has 8 spokes with star clusters around a blue 8-petal centre; its 12 Ro label lines sit along the spokes and among the clusters, some with a star drawn inside the label. So no month order can be aligned with f67r1. But the shared words dalar and oteey dar(y) label star groups there. Either they are star/asterism names, or generic sky words, which would weaken the month reading. A bridge: calendars that name months after lunar mansions (Tibetan, Indian) use the same word for an asterism and a month.  
+- (U) **Zodiac anchors are weak.** Ring openings on the zodiac pages are full of -dar words:  
+  - okcheo dar (Pisces);  
+  - oteodar (Taurus f72r1);  
+  - otedar (Leo);  
+  - chdar and oteey dar (Scorpio).  
+  oteey dar itself appears only on Scorpio, a single hit, so it is no anchor. dalalody opening the Aries ring of f70v1 is likewise a single hit.  
+- (U) **Pairs: no calendar fits** (from memory). The ring needs two "first/second" pairs at 6/7 and 10/11, with two months between them.  
+  - Syriac tishrīn I/II and kānūn I/II, and Islamic rabīʿ I/II and jumādā I/II, are contiguous.  
+  - The Anglo-Saxon Ærra/Æfterra Geola (Dec/Jan) and Liða (Jun/Jul) pairs are 6 apart.  
+  - Hebrew has one pair, Adar I/II, only in leap years.  
+  - Medieval 12-wind roses (also 12 sectors around a central face, as in Isidore and Bede) have compounds two apart (Euronotus, Libonotus), not adjacent pairs.  
+- (U) **The 5-step echo is barely above the other lags.** Mean string similarity of label k to label k+lag (difflib, EVA):  
+  - lag 1: 0.39;  
+  - lag 2: 0.39;  
+  - lag 3: 0.36;  
+  - lag 4: 0.37;  
+  - lag 5: 0.42;  
+  - lag 6: 0.33.  
+  Lag 5 is highest but not clearly. Its best pair is oteey dar / okeey sar (0.78), not one of the pairs picked by eye. Not enough to claim a five-phase cycle.  
