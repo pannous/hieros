@@ -509,7 +509,7 @@ All 10! = 3.6 million one-to-one maps of the onset sign groups (k t p f ch sh/s 
 | ch 󿐌󿐏 / sh 󿐊󿐏 | 55 / 71 % | 45 / 29 % | 0 % |  
 | d 󿐉 | 30 % | 66 % | 4 % |  
 | s 󿐊 / l 󿐚 / r 󿐃 | 48 / 31 / 15 % | 15–22 % | 37 / 47 / 69 % |  
-| y 󿐗 / m 󿐄 / iin 󿐀󿐀󿐈 | 11 / 3 / 1 % | 3–5 % | 84 / 92 / 96 % |  
+| y 󿐗 / m 󿐄 / iin 󿐀󿐀󿐁 | 11 / 3 / 1 % | 3–5 % | 84 / 92 / 96 % |  
 
   The stops and affricates (gallows, ch, sh) almost never end a word; the endings are y, m, iin/in, r, l and partly s. That is the Chinese pattern (stop initials; codas -i, -n, -ŋ, -m and, in the south, l/r-like stops), and it holds for every swap among k/t/p.  
 
