@@ -1,0 +1,23 @@
+{'stars': '59 of 59 names', 'calendar': '80 of 80 names', 'plants': '60 of 60 names', 'body, baths': '52 of 53 names'} characters attested at Dunhuang: 66%
+
+key ours: median p of a list (row) against the labels of a section (column); 0.50 = chance; share with p < 0.05
+                      plants (195)          stars (78)      calendar (274)   body, baths (108)
+stars                     0.50  2%            0.42  2%            0.45  5%            0.45  0%
+calendar                  0.50  5%            0.49  4%            0.59  2%            0.46  6%
+plants                    0.62  2%            0.52  3%            0.59  5%            0.45  5%
+body, baths               0.52  2%            0.49  2%            0.45  0%            0.50  2%
+  best stars: 土星 tʰo+seŋ ~ otochedy (0.00)  奎 kʰe ~ ockhy (0.06)  箕 ki̥ ~ ockhy (0.06)  五車 ɦgu+ki ~ ockhy (0.07)  大角 de+kʰag ~ otykchs (0.07)  紫微 tsi̥+ɦbji ~ chocfhy (0.07)  北斗 pug+doɦu ~ cphocthy (0.13)  織女 tɕi+ɦdʑi ~ odchecthy (0.13)  角 kʰag ~ okos (0.13)  太微 tʰaɦi+ɦbji ~ otary (0.18)  木星 mo+seŋ ~ dolchedy (0.20)  水星 ɕu+seŋ ~ otochedy (0.23)  危 ɦgu ~ cho (0.29)  尾 bu ~ cphy (0.29)
+  best calendar: 小暑 ɕiɦu+ɕu ~ oshesy (0.03)  獅子 si+tse ~ oshesy (0.03)  二月 ʑi+ɦgwar ~ shekal (0.08)  四月 si+ɦgwar ~ shekal (0.08)  大雪 de+sjwar ~ otear (0.08)  小雪 ɕiɦu+sjwar ~ chosar (0.08)  立冬 kʰri̥+toŋ ~ okeeody (0.08)  丁 teŋ ~ otedy (0.12)  兔 tʰu ~ octho (0.12)  己 ki ~ oky (0.12)  庚 keŋ ~ okedy (0.12)  狗 kiɦu ~ oky (0.12)  癸 gjwi ~ oky (0.12)  雞 kje ~ oky (0.12)
+  best plants: 桂枝 kwe+tɕi ~ okechy (0.00)  沙參 sa+ɕim ~ sosam (0.09)  細辛 se+sim ~ sosam (0.09)  大棗 de+tseɦu ~ otoikhy (0.15)  烏頭 ʔo+tʰoɦu ~ oteol (0.15)  胡椒 hu+tseɦu ~ choky (0.15)  豆蔻 deɦu+hiɦu ~ otoikhy (0.15)  附子 bu+tse ~ opchy (0.15)  乳香 ʑu+haŋ ~ chokam (0.29)  天麻 tʰen+ɦba ~ otyda (0.29)  枳實 tɕi+ɕir ~ cheys (0.29)  荊芥 keŋ+kʰe ~ okechy (0.29)  車前 ki+tsʰjan ~ okechy (0.29)  人參 ʑin+ɕim ~ sosam (0.41)
+  best body, baths: 太衝 tʰaɦi+tɕʰuŋ ~ otechdy (0.03)  肝 kan ~ okaiin (0.07)  胎 tʰe ~ oty (0.07)  骨 kor ~ okor (0.07)  曲池 kʰwag+dʑi ~ okalchy (0.08)  氣海 ki+he ~ okeey (0.08)  大腸 de+dʑo ~ otechdy (0.15)  溫泉 ʔon+tsʰwan ~ okaiin (0.15)  經脈 kji+ɦbeg ~ okedor (0.15)  血海 hjar+he ~ okalchy (0.15)  井 tseŋ ~ okedy (0.26)  心 sim ~ shedy (0.26)  湯 taŋ ~ otain (0.26)  腎 ɕin ~ shedy (0.26)
+
+key achung: median p of a list (row) against the labels of a section (column); 0.50 = chance; share with p < 0.05
+                      plants (195)          stars (78)      calendar (274)   body, baths (108)
+stars                     0.50  2%            0.42  2%            0.41  5%            0.45  0%
+calendar                  0.50  5%            0.49  5%            0.61  2%            0.46  6%
+plants                    0.62  2%            0.53  3%            0.61  5%            0.45  5%
+body, baths               0.52  2%            0.49  2%            0.45  0%            0.50  2%
+  best stars: 土星 tʰo+seŋ ~ otochedy (0.00)  奎 kʰe ~ ockhy (0.06)  箕 ki̥ ~ ockhy (0.06)  五車 ɦgu+ki ~ ockhy (0.07)  大角 de+kʰag ~ otykchs (0.07)  紫微 tsi̥+ɦbji ~ chocfhy (0.07)  北斗 pug+doɦu ~ cphocthy (0.13)  織女 tɕi+ɦdʑi ~ odchecthy (0.13)  角 kʰag ~ okos (0.13)  太微 tʰaɦi+ɦbji ~ otary (0.18)  木星 mo+seŋ ~ dolchedy (0.21)  水星 ɕu+seŋ ~ otochedy (0.23)  危 ɦgu ~ cho (0.29)  尾 bu ~ cphy (0.29)
+  best calendar: 小暑 ɕiɦu+ɕu ~ oshesy (0.03)  獅子 si+tse ~ oshesy (0.03)  二月 ʑi+ɦgwar ~ shekal (0.09)  四月 si+ɦgwar ~ shekal (0.09)  大雪 de+sjwar ~ otear (0.09)  小雪 ɕiɦu+sjwar ~ chosar (0.09)  立冬 kʰri̥+toŋ ~ okeeody (0.09)  丁 teŋ ~ otedy (0.14)  兔 tʰu ~ octho (0.14)  己 ki ~ oky (0.14)  庚 keŋ ~ okedy (0.14)  牛 ɦgeɦu ~ ykeee (0.14)  狗 kiɦu ~ oky (0.14)  癸 gjwi ~ oky (0.14)
+  best plants: 桂枝 kwe+tɕi ~ okechy (0.00)  沙參 sa+ɕim ~ sosam (0.09)  細辛 se+sim ~ sosam (0.09)  大棗 de+tseɦu ~ otoikhy (0.15)  烏頭 ʔo+tʰoɦu ~ oteol (0.15)  胡椒 hu+tseɦu ~ choky (0.15)  豆蔻 deɦu+hiɦu ~ otoikhy (0.15)  附子 bu+tse ~ opchy (0.15)  乳香 ʑu+haŋ ~ chokam (0.29)  天麻 tʰen+ɦba ~ otyda (0.29)  枳實 tɕi+ɕir ~ cheys (0.29)  荊芥 keŋ+kʰe ~ okechy (0.29)  車前 ki+tsʰjan ~ okechy (0.29)  人參 ʑin+ɕim ~ sosam (0.41)
+  best body, baths: 太衝 tʰaɦi+tɕʰuŋ ~ otechdy (0.03)  肝 kan ~ okaiin (0.07)  胎 tʰe ~ oty (0.07)  骨 kor ~ okor (0.07)  曲池 kʰwag+dʑi ~ okalchy (0.08)  氣海 ki+he ~ okeey (0.08)  大腸 de+dʑo ~ otechdy (0.15)  溫泉 ʔon+tsʰwan ~ okaiin (0.15)  經脈 kji+ɦbeg ~ okedor (0.15)  血海 hjar+he ~ okalchy (0.15)  井 tseŋ ~ okedy (0.26)  心 sim ~ shedy (0.26)  湯 taŋ ~ otain (0.26)  腎 ɕin ~ shedy (0.26)

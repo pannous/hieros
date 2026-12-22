@@ -17,6 +17,8 @@ Real Chinese written by ear in a foreign alphabet, without tones: the situation 
 - against: only about 5 % of running syllables are old -t, -r 󿐃 ends 15 % of Voynich words; it needs a second source  
 - letter key: Tibetan spellings 3.64–3.70 bits, no better than Latin (3.60–3.68)  
 
+→ words in the labels (月 in the Moon rings, month names in -r): dunhuang_labels.md  
+
 ## Also here  
 - PT1249, vinaya text, characters and transliteration aligned (Takata 2025): probes/data/foreign_spellings/papers/PT1249_Tibetan_script_Chinese_2025.pdf , https://www.orientalstudies.ru/rus/images/pdf/journals/PPV_22_4_63_2025_15.pdf  
 - Takata, Multilingualism in Dunhuang: probes/data/foreign_spellings/papers/Takata_multilingual_Dunhuang.pdf  

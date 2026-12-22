@@ -5,6 +5,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 ## ★ Best leads (2026-12-22)  
 - [Nasal endings in the right ballpark](theories/nasal_endings.md): ŋ 18.1 %, n 16.0 %, m 2.6 % of words, as in Chinese  
 - [Dunhuang](theories/dunhuang.md): Chinese in Tibetan letters, 8th–10th c.; old -t written -r  
+- [Dunhuang words in the labels](theories/dunhuang_labels.md): okar = 月 in two Moon rings, 7 of 12 month labels in -r; name lists as a whole at chance  
 - [Old Uyghur](theories/uyghur.md): 17–18 letters like the f57v ring; whole Chinese sutras written in it in Yuan times, 1–3 syllables to a word  
 - [Chinese in Arabic letters](theories/arabic_chinese.md): Tabriz 1313 and Xiao'erjing  
 
