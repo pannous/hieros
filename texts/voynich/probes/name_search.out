@@ -1,0 +1,61 @@
+64567 distinct words/runs (≤3 adjacent words on a line)
+
+== Kököchin / Cocachin / Kūkājīn / Kuòkuòzhēn  K-V-K-V-TS-V-N: best 1.000, runs ≥0.85: 145, exact: 18
+folio.line | sect | EVA | glyphs | reading | score | skeleton-sim
+  f8v.13 | H | okychokain | 󿐔󿐢󿐗󿐌󿐏󿐔󿐢󿐐󿐀󿐁 | 󿐔ᶥ-kᵑʰ󿐔ᶥ·kuan | 1.000 | 0.75
+  f31v.8 | H | okechoked | 󿐔󿐢󿐆󿐌󿐏󿐔󿐢󿐆󿐉 | ‹󿐔ᶥ-kəhʰ󿐔ᶥkənᵈ› | 1.000 | 0.75
+  f7r.9 | H | chochy kchod | 󿐌󿐏󿐔󿐌󿐏󿐗 󿐢󿐌󿐏󿐔󿐉 | hʰ󿐔ᶥ·hʰiᵝ kʰ󿐔ᶥnᵈ | 1.000 | 1.00
+  f26v.4 | H | okeo chekaiin | 󿐔󿐢󿐆󿐔 󿐌󿐏󿐆󿐢󿐐󿐀󿐀󿐁 | 󿐔ᶥ-ko hʰə·kian | 1.000 | 0.67
+  f68v3.13 | C * | chek okchyd | 󿐌󿐏󿐆󿐢 󿐔󿐢󿐌󿐏󿐗󿐉 | hʰə·k 󿐔ᶥ-kʰᵑnᵈ | 1.000 | 1.00
+  f71v.18 | Z * | okal cheekaiin | 󿐔󿐢󿐐󿐚 󿐌󿐏󿐆󿐆󿐢󿐐󿐀󿐀󿐁 | 󿐔ᶥ-kaˡ hʰe·kian | 1.000 | 0.67
+  f72r2.6 | Z * | ckhal chekaiin | 󿐌󿐢󿐏󿐐󿐚 󿐌󿐏󿐆󿐢󿐐󿐀󿐀󿐁 | kʰaˡ hʰə·kian | 1.000 | 0.67
+  f89v1.9 | P | okol chekaiin | 󿐔󿐢󿐔󿐚 󿐌󿐏󿐆󿐢󿐐󿐀󿐀󿐁 | 󿐔ᶥ-k󿐔ᶥˡ hʰə·kian | 1.000 | 0.67
+  f106r.33 | S | ycheol chokaiin | 󿐗󿐌󿐏󿐆󿐔󿐚 󿐌󿐏󿐔󿐢󿐐󿐀󿐀󿐁 | ŋʰoˡ hʰ󿐔ᶥ·kian | 1.000 | 0.67
+  f107r.39 | S | cheol kchekain | 󿐌󿐏󿐆󿐔󿐚 󿐢󿐌󿐏󿐆󿐢󿐐󿐀󿐁 | hʰoˡ kʰə·kuan | 1.000 | 0.75
+  f107v.7 | S | cheockhy chain | 󿐌󿐏󿐆󿐔󿐌󿐢󿐏󿐗 󿐌󿐏󿐐󿐀󿐁 | hʰo·kʰiᵝ hʰuan | 1.000 | 0.67
+  f113r.17 | S | qoky chokain | 󿐝󿐔󿐢󿐗 󿐌󿐏󿐔󿐢󿐐󿐀󿐁 | (qo)kiᵝ hʰ󿐔ᶥ·kuan | 1.000 | 0.67
+  f4r.3, f47r.3 | H | chol chy chaiin | 󿐌󿐏󿐔󿐚 󿐌󿐏󿐗 󿐌󿐏󿐐󿐀󿐀󿐁 | hʰ󿐔ᶥˡ hʰiᵝ hʰian | 1.000 | 0.67
+  f20v.2 | H | cheol chol choiin | 󿐌󿐏󿐆󿐔󿐚 󿐌󿐏󿐔󿐚 󿐌󿐏󿐔󿐀󿐀󿐁 | hʰoˡ hʰ󿐔ᶥˡ hʰ󿐔ᶥn | 1.000 | 0.67
+  f21v.8 | H | cho l kchochaiin | 󿐌󿐏󿐔 󿐚 󿐢󿐌󿐏󿐔󿐌󿐏󿐐󿐀󿐀󿐁 | hʰ󿐔ᶥ l kʰ󿐔ᶥ·hʰian | 1.000 | 1.00
+  f27v.4 | H | okcho chy kcheed | 󿐔󿐢󿐌󿐏󿐔 󿐌󿐏󿐗 󿐢󿐌󿐏󿐆󿐆󿐉 | 󿐔ᶥ-kʰ󿐔ᶥ hʰiᵝ kʰenᵈ | 1.000 | 1.00
+  f28v.3 | H | chol chy choiin | 󿐌󿐏󿐔󿐚 󿐌󿐏󿐗 󿐌󿐏󿐔󿐀󿐀󿐁 | hʰ󿐔ᶥˡ hʰiᵝ hʰ󿐔ᶥn | 1.000 | 0.67
+  f47r.9 | H | qoko kor chaiin | 󿐝󿐔󿐢󿐔 󿐢󿐔󿐃 󿐌󿐏󿐐󿐀󿐀󿐁 | (qo)k󿐔ᶥ k󿐔ᶥʳ hʰian | 1.000 | 0.67
+
+== Cogatra (Polo)  K-V-K-V-T-R-V: best 1.000, runs ≥0.85: 4, exact: 1
+folio.line | sect | EVA | glyphs | reading | score | skeleton-sim
+  fRos.47 | C * | chekadr ol | 󿐌󿐏󿐆󿐢󿐐󿐉󿐃 󿐔󿐚 | ‹hʰəkanᵈr› 󿐔ᶥˡ | 1.000 | 0.67
+  fRos.47 | C * | chekadr | 󿐌󿐏󿐆󿐢󿐐󿐉󿐃 | ‹hʰəkanᵈr› | 0.909 | 0.67
+  f81v.17 | B * | chckhy dl ral | 󿐌󿐏󿐌󿐢󿐏󿐗 󿐉󿐚 󿐃󿐐󿐚 | hʰ·kʰiᵝ nᵈˡ raˡ | 0.909 | 0.33
+  f113v.19 | S | okal ched lchal | 󿐔󿐢󿐐󿐚 󿐌󿐏󿐆󿐉 󿐚󿐌󿐏󿐐󿐚 | 󿐔ᶥ-kaˡ hʰənᵈ lʰaˡ | 0.909 | 0.67
+  f47v.11 | H | chykydchy | 󿐌󿐏󿐗󿐢󿐗󿐉󿐌󿐏󿐗 | ‹hʰᵑkᵑnᵈʰb› | 0.818 | 0.67
+  f68r3.1 | A * | cheockhedchy | 󿐌󿐏󿐆󿐔󿐌󿐢󿐏󿐆󿐉󿐌󿐏󿐗 | ‹hʰokʰənᵈʰb› | 0.818 | 0.67
+  f68v1.6 | A * | okechdaral | 󿐔󿐢󿐆󿐌󿐏󿐉󿐐󿐃󿐐󿐚 | ‹󿐔ᶥ-kəhʰnᵈaral› | 0.818 | 0.60
+  f72v3.1 | Z * | chokary | 󿐌󿐏󿐔󿐢󿐐󿐃󿐗 | ‹hʰ󿐔ᶥkarb› | 0.818 | 0.33
+  f89v2.4 | P | chokaro | 󿐌󿐏󿐔󿐢󿐐󿐃󿐔 | ‹hʰ󿐔ᶥkar󿐔ᶥ› | 0.818 | 0.33
+  f108r.3 | S | chokedal | 󿐌󿐏󿐔󿐢󿐆󿐉󿐐󿐚 | ‹hʰ󿐔ᶥkənᵈal› | 0.818 | 0.67
+  f111v.4 | S | chokedair | 󿐌󿐏󿐔󿐢󿐆󿐉󿐐󿐀󿐃 | ‹hʰ󿐔ᶥkənᵈair› | 0.818 | 0.67
+  f26v.6, f78v.5 | BH * | cheeky dar | 󿐌󿐏󿐆󿐆󿐢󿐗 󿐉󿐐󿐃 | hʰe·kiᵝ nᵈaʳ | 0.818 | 0.33
+  f41r.3, f66r.61 | HT | cheky daly | 󿐌󿐏󿐆󿐢󿐗 󿐉󿐐󿐚󿐗 | hʰə·kiᵝ nᵈa·liᵝ | 0.818 | 0.33
+  f1v.4 | H | chokeo dair | 󿐌󿐏󿐔󿐢󿐆󿐔 󿐉󿐐󿐀󿐃 | hʰ󿐔ᶥ·ko nᵈaiʳ | 0.818 | 0.33
+  f1v.8 | H | kychol cthol | 󿐢󿐗󿐌󿐏󿐔󿐚 󿐌󿐣󿐏󿐔󿐚 | kᵑʰ󿐔ᶥˡ tʰ󿐔ᶥˡ | 0.818 | 0.67
+  f3v.6 | H | kor chodaly | 󿐢󿐔󿐃 󿐌󿐏󿐔󿐉󿐐󿐚󿐗 | k󿐔ᶥʳ ‹hʰ󿐔ᶥnᵈalb› | 0.818 | 0.67
+  f4r.9 | H | ckhochy tchy | 󿐌󿐢󿐏󿐔󿐌󿐏󿐗 󿐣󿐌󿐏󿐗 | kʰ󿐔ᶥ·hʰiᵝ tʰiᵝ | 0.818 | 0.67
+  f5r.4 | H | cheor chocthy | 󿐌󿐏󿐆󿐔󿐃 󿐌󿐏󿐔󿐌󿐣󿐏󿐗 | hʰoʳ hʰ󿐔ᶥ·tʰiᵝ | 0.818 | 0.33
+
+== chance control: Kököchin best 1.000, ≥0.85: 145, exact: 18
+-- shuffled Kököchin consonants (12 names): best ≥ Kököchin's in 3/12; ≥0.85 count median 17, Kököchin's count beaten/tied by 1/12; exact median 0, max 18
+     K-V-K-V-N-V-TS: best 0.909, ≥0.85 10, exact 0
+     K-V-K-V-TS-V-N: best 1.000, ≥0.85 145, exact 18
+     K-V-N-V-K-V-TS: best 0.909, ≥0.85 17, exact 0
+     K-V-N-V-TS-V-K: best 0.909, ≥0.85 28, exact 0
+     K-V-TS-V-K-V-N: best 1.000, ≥0.85 73, exact 17
+     K-V-TS-V-N-V-K: best 0.909, ≥0.85 10, exact 0
+     N-V-K-V-K-V-TS: best 0.909, ≥0.85 4, exact 0
+     N-V-K-V-TS-V-K: best 0.909, ≥0.85 4, exact 0
+     N-V-TS-V-K-V-K: best 0.909, ≥0.85 4, exact 0
+     TS-V-K-V-K-V-N: best 1.000, ≥0.85 94, exact 17
+     TS-V-K-V-N-V-K: best 0.909, ≥0.85 10, exact 0
+     TS-V-N-V-K-V-K: best 0.909, ≥0.85 28, exact 0
+-- invented, uniform consonants (60 names): best ≥ Kököchin's in 25/60; ≥0.85 count median 3, Kököchin's count beaten/tied by 0/60; exact median 0, max 16
+-- invented, corpus-frequency consonants (60 names): best ≥ Kököchin's in 16/60; ≥0.85 count median 6, Kököchin's count beaten/tied by 1/60; exact median 0, max 38
+-- invented, corpus-frequency consonants, -N final like Kököchin (60 names): best ≥ Kököchin's in 40/60; ≥0.85 count median 21, Kököchin's count beaten/tied by 5/60; exact median 3, max 53
