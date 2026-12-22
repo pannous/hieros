@@ -19,7 +19,7 @@ Ten measures (kinds of words, words used once, top-10 share, length, entropy, st
 
 - Not an effect of short words: without the two length measures the order stays (0.53 against 0.86 and more)  
 - Exactly spelled Chinese has far too few kinds of words (222–259 in 4,000; Voynich 1,440); misspelling supplies them  
-- The dialect cannot be told: the best 15 lie within 0.36–0.42 and are spread over Shanxi, Gansu, Sichuan, Guizhou and Canton  
+- The dialect cannot be told: the best 15 lie within 0.37–0.44 and are spread over Shanxi, Gansu, Sichuan, Guizhou and Canton  
 - Left over: Voynich has more kinds of words (1,440 against about 880) and is at the same time more regular inside the word (h1−h2 1.5–1.6 against 1.1). Random slips destroy regularity, so the variation in Voynich follows rules  
 - Limits: 15 % is the best of the levels tried; one Chinese text; no medical text in Latin or Arabic; the scale of the distance comes from a set of texts that is mostly Chinese  
 
