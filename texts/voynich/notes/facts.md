@@ -622,4 +622,7 @@ A Genoese family's tombstone survives in Yangzhou (Katerina Vilioni, 1342).
 Teachers and informants after the Polos would most likely be from there.  
 Marco claims long stays in the south: Hangzhou (Quinsai), Yangzhou, Fujian. These are Wu and Min areas, not northern Mandarin.  
 
+
+dary is 4 to 10 times more frequent on the astronomical pages than anywhere else. On f68v2 it labels a cluster of stars (choteey dary). The sound fits too. If d is read as t, dary reads "tari", close to Sanskrit and Hindi tārā "star", Middle Persian stārag and Persian sitāra. However, given the entropy, these can only be loans.  
+
 CURRENT STATUS: magic.md  
