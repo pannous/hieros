@@ -117,3 +117,12 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
   - lag 5: 0.42;  
   - lag 6: 0.33.  
   Lag 5 is highest but not clearly. Its best pair is oteey dar / okeey sar (0.78), not one of the pairs picked by eye. Not enough to claim a five-phase cycle.  
+- (U) **dar = "star"?** (user's question, 2026-12-22). Rates per 1000 words by section (H herbal, A astronomical, S stars/recipes, Z zodiac, C cosmological, B bath, P pharmaceutical, T text):  
+
+  | word | H | A | S | Z | C | B | P | T | reading |  
+  |---|---|---|---|---|---|---|---|---|---|  
+  | dar 󿐉󿐐󿐃 (300×) | 9 | 11 | 4 | 5 | 12 | 9 | 9 | 14 | generic word, lowest in the stars section |  
+  | dary 󿐉󿐐󿐃󿐗 (21×) | 0.5 | 3.4 | 0.3 | – | 0.4 | 0.6 | 0.4 | 0.8 | 4–10× higher on astronomical pages; candidate sky word |  
+  | dalar 󿐉󿐐󿐚󿐐󿐃 (6×) | – | 1.1 | 0.3 | – | – | 0.2 | – | – | candidate sky word |  
+
+  Star words with t-r: Sanskrit/Hindi tārā, Middle Persian stārag, Persian sitāra. With d = t, dary reads tari ≈ tārā.  
