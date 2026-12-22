@@ -24,9 +24,32 @@ Ten measures, 0 = like Voynich, 1 = one standard deviation between languages. Lo
 ## Final stops and Japanese (user's questions; probes/coda_classes.py, 5 % misspelling)  
 - Dialects by final stops, median distance (vowel cut A / B): **-p -t -k all kept 0.88 / 0.97**, some 0.96 / 1.07, none 1.01 / 1.18, only -ʔ 1.14 / 1.22. With our cut in signs the same but smaller (1.12 / 1.25 against 1.15 / 1.30), in our sounds slightly reversed (1.19 / 1.55 against 1.13 / 1.50)  
 - The letter key fit does not prefer them: 3.868 bits against 3.815 without stops. Expected if -l/-r stand for several stops, but then no support either  
-- The ten measures never look at which sounds end a syllable; that count is in chinese_sino_tibetan.md (-l/-r 30.6 % against about 13 % stops: too many for stops alone)  
+- The ten measures never look at which sounds end a syllable; that count is in chinese_sino_tibetan.md (-l 󿐚 / -r 󿐃 30.6 % against about 13 % stops in 西遊記, 15–19 % in 黃帝內經: too many for stops alone)  
 - Japanese is near because of what is measured: short pieces (2.4 signs, Voynich 2.1–2.6, Chinese 3.0) and few same syllables in a row. It fails on regularity inside the syllable (h1−h2 1.6–2.8 deviations too low), and 84 % of its syllables end in a vowel, against about 34 % open ones in Voynich by our reading  
 - The Japanese sample is poor: a biography full of foreign names (Hans Schmidt)  
+
+### Why the final stops show so little (coda_classes.py endings)  
+1. **Few syllables have one.** 黃帝內經, share of syllables:  
+
+| dialect | -p | -t | -k | together | -n -ŋ -m |  
+|---|---|---|---|---|---|  
+| Cantonese | 1.6 % | 7.0 % | 10.5 % | 19 % | 32 % |  
+| Hakka (Meixian) | 1.5 % | 11.8 % | 5.6 % | 19 % | 32 % |  
+| Min (Taiwan; -ʔ 3.6 % besides) | 0.8 % | 8.6 % | 5.4 % | 15 % | 32 % |  
+| Tang | 1.4 % | 5.9 % | 7.3 % | 15 % | 30 % |  
+| Wu (Shanghai) | 0 | 0 | 0 | 0 (-ʔ 19 %) | 24 % |  
+| Beijing | 0 | 0 | 0 | 0 | 32 % |  
+
+2. **The measures count signs, not sounds.** Cantonese against Beijing: 十 sap / ʂʅ (3 / 2 signs), 國 gwok / kuo (4 / 3), but 六 luk / liou (3 / 4); much of the difference cancels out.  
+3. **Sloppy spelling can merge the stops.** If -p -t -k were all written l 󿐚 (Korean has -l < -t): 十 sap, 一 jat, 六 luk → sa󿐚, ja󿐚, lu󿐚. Illustration, not a reading.  
+4. **The key allows one sound per sign**, but the signs stand in several places:  
+   - l 󿐚: start 13 % (lchedy 󿐚󿐌󿐏󿐆󿐉󿐗), end 55 % (dal 󿐉󿐐󿐚, chol 󿐌󿐏󿐔󿐚, okal 󿐔󿐢󿐐󿐚), rest in the middle or alone  
+   - r 󿐃: start 5 %, end 76 % (dar 󿐉󿐐󿐃, chor 󿐌󿐏󿐔󿐃)  
+   - l- at the start and -t/-k at the end cannot both be found by this key  
+
+- So the weak effect does not speak against a southern dialect; it does not speak for one either  
+- ★ l 󿐚 ends 15.4 % of words, r 󿐃 15.0 %. Together they are twice the stops of Tang or Min (15 %), **either one alone has the right size**. This agrees with our "south" option (l 󿐚 = stop, r 󿐃 = open syllable with a mark). Only a match of size, counted per word, not per syllable  
+- Next test: a key in which l 󿐚 and r 󿐃 have separate sounds at the start and at the end of a word, and the ending frequencies against -p -t -k -n -ŋ -m of each dialect  
 
 ## Letter keys: a small, steady lead for Tang and for Gan (key_fit.py --sloppy, key_fit_repeat.py)  
 Fixed first: key_fit dropped every ŋ of the new readings (voŋ → vo); earlier runs with Min, Wu, Hakka are replaced.  
@@ -35,7 +58,7 @@ Fixed first: key_fit dropped every ŋ of the new readings (voŋ → vo); earlier
 - **Many of the top 40 are Gan dialects of Jiangxi and dialects of eastern Hubei**: 上栗, 安义, 都昌, 奉新, 东乡, 进贤, 樟树; 蕲春, 新洲, 鄂州, 大冶, 浠水, 团风; also 石城, 宁都 (Hakka, Jiangxi). The first (博白永安, 3.426) has only 17 letters: probably misread. By eye, no test of the grouping  
 - They are not easy models in general (`control`): on disguised Cantonese and Latin the 40 do no better than others (correlation 0.02, 0.21), on Arabic a little (0.50)  
 - What helps: many syllables without an initial (correlation −0.7), few in h-, many in -n  
-- Key under 安义, 蕲春, 石城: o = o, a = a (or u), e = ee = e, y = n, iin and r mostly ŋ, ch = s/ts, k = t = i (a medial). The vowels and the nasal iin agree with our reading; k and t as vowels and y = n do not  
+- Key under 安义, 蕲春, 石城: o 󿐔 = o, a 󿐐 = a (or u), e 󿐆 = ee 󿐆󿐆 = e, y 󿐗 = n, iin 󿐀󿐀󿐁 and r 󿐃 mostly ŋ, ch 󿐌󿐏 = s/ts, k 󿐢 = t 󿐣 = i (a medial). The vowels and the nasal iin agree with our reading; k and t as vowels and y = n do not  
 - **Not a solution:** 3.5 bits is what a real Chinese text gets under a *wrong* dialect (Cantonese text under other dialects 3.43; under its own 2.45)  
 
 ## Next  

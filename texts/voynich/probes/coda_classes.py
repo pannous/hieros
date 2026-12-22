@@ -2,7 +2,8 @@
 """Do dialects that keep the final stops (-p -t -k) come closer to Voynich? (user 2026-12-22)
 Dialect tables grouped by their final stops in the medical text; distance as in dialect_statistics.py at 5 % misspelling,
 the parts of the distance for Japanese, and the key-fit bits per group from key_fit_sweep-style fits on a sample.
-usage: PYTHONPATH=. python3 coda_classes.py [WORKERS]"""
+usage: PYTHONPATH=. python3 coda_classes.py [WORKERS]
+       PYTHONPATH=. python3 coda_classes.py endings   final stops and nasals per variety; where l and r stand in Voynich words"""
 import random
 import re
 import sys
@@ -14,7 +15,7 @@ import numpy as np
 import dialect_statistics as d
 import key_fit as k
 import key_fit_repeat as r
-from chinese_varieties import european_ear, readings, tables
+from chinese_varieties import CORE, readings, tables
 from entropy_languages import han
 
 RATE = 0.05
@@ -39,7 +40,22 @@ def task(item):
     return coda_class(table), rows[0][1], r.sweep_fit((table, None, voynich))[1] if voynich else None
 
 
+def endings():
+    for label, table in {**CORE, "Beijing": "北京.tsv"}.items():
+        raw = [readings(table)[c] for c in han(d.MEDICAL)[:12_000] if readings(table).get(c)]
+        print(f"{label:24}" + ", ".join(f"{name} {sum(s[-1] in ends for s in raw) / len(raw):.1%}" for name, ends in
+              (("-p", "pb"), ("-t", "td"), ("-k", "kg"), ("-ʔ", "ʔh"), ("nasal", "mnŋ"))))
+    words = [k.UNITS.findall(w) for language in "AB" for w in d.voynich_words(language)]
+    for sign in "lr":
+        total = sum(w.count(sign) for w in words)
+        start, end = (sum(len(w) > 1 and w[i] == sign for w in words) / total for i in (0, -1))
+        print(f"{sign}: {total} times, start {start:.0%}, end {end:.0%}, middle or alone {1 - start - end:.0%}; "
+              f"ends {sum(w[-1] == sign for w in words) / len(words):.1%} of all words")
+
+
 def main():
+    if "endings" in sys.argv:
+        return endings()
     workers = int(sys.argv[1]) if len(sys.argv) > 1 else 6
     halves = k.voynich_halves("letters")
     items = [(t, halves if i % FIT_STEP == 0 else None) for i, t in enumerate([*tables(), "db:mn", "db:ct"])]
