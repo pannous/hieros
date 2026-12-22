@@ -1,0 +1,127 @@
+1327 tables with all nine numbers
+
+## f57v ring, first sound only: share of tables where slot n fits number n
+  1 o 󿐔 一  83%  [i 314 øi 153 iəʔ 94 iʔ 52 it 49]  sign fits best: 一 83%, 五 15%, 二 7%
+  2 l 󿐚 二   7%  [ɭ 21 ɭə 20 li 16 l 6 lə 4]  sign fits best: 六 87%, 二 7%, 一 0%
+  3 d 󿐉 三   0%  [n＃a 1 ȵi 1]  sign fits best: 二 25%, 五 8%, 六 5%
+  4 r 󿐃 四   0%  [ɹ 1 z 1]  sign fits best: 二 4%, 一 4%, 四 0%
+  5 v 󿐛 五  50%  [u 299 øu 139 vu 131 v 22 vuᶹ 21]  sign fits best: 五 50%, 六 1%, 八 0%
+  6 x 󿐜 六   1%  [su 6 suʔ 2 so 2 ʃu 1 ɬu 1]  sign fits best: 四 92%, 三 91%, 七 1%
+  7 k 󿐢 七  82%  [tɕʰi 178 ʨʰi 134 tɕʰiəʔ 98 tsʰit 63 tsʰi 49]  sign fits best: 九 96%, 七 82%, 五 4%
+  8 m 󿐄 八   0%  []  sign fits best: 五 5%, 一 0%, 二 0%
+  9 p 󿐡 九   0%  []  sign fits best: 八 93%, 一 1%, 三 0%
+  sum 2.23, mean of all orders 0.86, orders at least as good 5.3%
+  best single dialect fits 4 of 9; other orders reach that in 12.9%
+    4  乐山字表.tsv: iɪ ɭ saq sɿ vuᶹ nʊ tɕʰiɪ pɑ tɕiəu
+    4  乐山字表12.21.tsv: iɪ ɭ saq sɿ vuᶹ nʊ tɕʰiɪ pɑ tɕiəu
+    4  兰陵苍山.tsv: i ɭə saq sɿ u liou tsʰi pɑ ʨiou
+    4  务川字表.tsv: i ɭ san sɿ vuᶹ nuᶹ tɕʰi pa tɕiəu
+    4  务川字表3.15.tsv: i ɭ san sɿ vuᶹ nuᶹ tɕʰi pa tɕiəu
+    4  南召.tsv: i ɭˌ san sɿ u lu tɕʰi pa ʨiou
+    4  南召白土岗.tsv: i lɯ san sɿ u liou tsʰi pa ʨiou
+    4  博山.tsv: øi ɭə saq sɿ vu liəu ʨʰi pɑ ʨiəu
+
+## f57v ring, first or last sound: share of tables where slot n fits number n
+  1 o 󿐔 一  86%  [i 314 øi 153 iəʔ 94 iʔ 52 it 49]  sign fits best: 一 86%, 七 40%, 二 39%
+  2 l 󿐚 二   8%  [ɭ 21 ɭə 20 li 16 øɭ 8 l 6]  sign fits best: 六 87%, 二 8%, 一 0%
+  3 d 󿐉 三  71%  [san 247 saq 163 sæq 119 sam 108 ɬam 57]  sign fits best: 三 71%, 二 26%, 五 9%
+  4 r 󿐃 四   1%  [sɹ 5 ɹ 1 z 1]  sign fits best: 二 32%, 一 4%, 四 1%
+  5 v 󿐛 五  61%  [u 299 øu 139 vu 131 ŋu 55 v 22]  sign fits best: 九 80%, 五 61%, 六 43%
+  6 x 󿐜 六   1%  [su 6 suʔ 2 so 2 ʃu 1 ɬu 1]  sign fits best: 四 92%, 三 91%, 七 1%
+  7 k 󿐢 七  83%  [tɕʰi 178 ʨʰi 134 tɕʰiəʔ 98 tsʰit 63 tsʰi 49]  sign fits best: 九 96%, 七 83%, 六 24%
+  8 m 󿐄 八   0%  []  sign fits best: 三 18%, 五 5%, 九 0%
+  9 p 󿐡 九   0%  []  sign fits best: 八 93%, 一 1%, 六 0%
+  sum 3.10, mean of all orders 1.30, orders at least as good 3.1%
+  best single dialect fits 5 of 9; other orders reach that in 13.9%
+    5  乐山字表.tsv: iɪ ɭ saq sɿ vuᶹ nʊ tɕʰiɪ pɑ tɕiəu
+    5  乐山字表12.21.tsv: iɪ ɭ saq sɿ vuᶹ nʊ tɕʰiɪ pɑ tɕiəu
+    5  兰陵苍山.tsv: i ɭə saq sɿ u liou tsʰi pɑ ʨiou
+    5  务川字表.tsv: i ɭ san sɿ vuᶹ nuᶹ tɕʰi pa tɕiəu
+    5  务川字表3.15.tsv: i ɭ san sɿ vuᶹ nuᶹ tɕʰi pa tɕiəu
+    5  南召.tsv: i ɭˌ san sɿ u lu tɕʰi pa ʨiou
+    5  南召白土岗.tsv: i lɯ san sɿ u liou tsʰi pa ʨiou
+    5  博山.tsv: øi ɭə saq sɿ vu liəu ʨʰi pɑ ʨiəu
+
+## f57v ring without the rare x, first sound only: share of tables where slot n fits number n
+  1 o 󿐔 一  83%  [i 314 øi 153 iəʔ 94 iʔ 52 it 49]  sign fits best: 一 83%, 五 15%, 二 7%
+  2 l 󿐚 二   7%  [ɭ 21 ɭə 20 li 16 l 6 lə 4]  sign fits best: 六 87%, 二 7%, 一 0%
+  3 d 󿐉 三   0%  [n＃a 1 ȵi 1]  sign fits best: 二 25%, 五 8%, 六 5%
+  4 r 󿐃 四   0%  [ɹ 1 z 1]  sign fits best: 二 4%, 一 4%, 四 0%
+  5 v 󿐛 五  50%  [u 299 øu 139 vu 131 v 22 vuᶹ 21]  sign fits best: 五 50%, 六 1%, 八 0%
+  6 k 󿐢 六   0%  [tsʰɿ 1 tsɿ 1]  sign fits best: 七 82%, 五 4%, 一 3%
+  7 m 󿐄 七   0%  []  sign fits best: 五 5%, 一 0%, 二 0%
+  8 p 󿐡 八  93%  [pa 404 pat 162 paʔ 113 pɑ 51 pᴀ 42]  sign fits best: 八 93%, 一 1%, 三 0%
+  sum 2.33, mean of all orders 0.61, orders at least as good 1.4%
+  best single dialect fits 4 of 8; other orders reach that in 6.5%
+    4  _嵩县车村.tsv: i lɐ san sɿ u  ʦʰi pɑ ʨiou
+    4  _赣榆刘沟.tsv: øi lə saq sɿ øu liəu ʦʰi pa ciəu
+    4  乐山字表.tsv: iɪ ɭ saq sɿ vuᶹ nʊ tɕʰiɪ pɑ tɕiəu
+    4  乐山字表12.21.tsv: iɪ ɭ saq sɿ vuᶹ nʊ tɕʰiɪ pɑ tɕiəu
+    4  兰陵苍山.tsv: i ɭə saq sɿ u liou tsʰi pɑ ʨiou
+    4  凌河.tsv: øi ɭɐ θɑq θɿ øu liəu ʦʰi pɑ ʨiəu
+    4  务川字表.tsv: i ɭ san sɿ vuᶹ nuᶹ tɕʰi pa tɕiəu
+    4  务川字表3.15.tsv: i ɭ san sɿ vuᶹ nuᶹ tɕʰi pa tɕiəu
+
+## f57v ring without the rare x, first or last sound: share of tables where slot n fits number n
+  1 o 󿐔 一  86%  [i 314 øi 153 iəʔ 94 iʔ 52 it 49]  sign fits best: 一 86%, 七 40%, 二 39%
+  2 l 󿐚 二   8%  [ɭ 21 ɭə 20 li 16 øɭ 8 l 6]  sign fits best: 六 87%, 二 8%, 一 0%
+  3 d 󿐉 三  71%  [san 247 saq 163 sæq 119 sam 108 ɬam 57]  sign fits best: 三 71%, 二 26%, 五 9%
+  4 r 󿐃 四   1%  [sɹ 5 ɹ 1 z 1]  sign fits best: 二 32%, 一 4%, 四 1%
+  5 v 󿐛 五  61%  [u 299 øu 139 vu 131 ŋu 55 v 22]  sign fits best: 五 61%, 六 43%, 一 1%
+  6 k 󿐢 六  24%  [lok 65 luk 65 lak 60 lʊk 33 liuk 21]  sign fits best: 七 83%, 六 24%, 一 6%
+  7 m 󿐄 七   0%  []  sign fits best: 三 18%, 五 5%, 二 0%
+  8 p 󿐡 八  93%  [pa 404 pat 162 paʔ 113 pɑ 51 pᴀ 42]  sign fits best: 八 93%, 一 1%, 六 0%
+  sum 3.43, mean of all orders 1.01, orders at least as good 0.3%
+  best single dialect fits 6 of 8; other orders reach that in 0.8%
+    6  都昌土塘.tsv: it l san sɿ u diuk dzit pat tɕiəu
+    5  1853上海.tsv: iʔ ɲi sæq sɿ ɦu lok tsʰiʔ pæʔ ciɤ
+    5  _嵩县车村.tsv: i lɐ san sɿ u  ʦʰi pɑ ʨiou
+    5  _赣榆刘沟.tsv: øi lə saq sɿ øu liəu ʦʰi pa ciəu
+    5  ngeesiokthong.tsv: it ji sam su ngou liok tshit pat kiu
+    5  乐山字表.tsv: iɪ ɭ saq sɿ vuᶹ nʊ tɕʰiɪ pɑ tɕiəu
+    5  乐山字表12.21.tsv: iɪ ɭ saq sɿ vuᶹ nʊ tɕʰiɪ pɑ tɕiəu
+    5  云霄2026-8-1.tsv: it dzi saq si ɡou lak tsʰit peʔ kau
+
+## f49v column, first sound only: share of tables where slot n fits number n
+  1 o 󿐔 一  83%  [i 314 øi 153 iəʔ 94 iʔ 52 it 49]  sign fits best: 一 83%, 五 15%, 二 7%
+  2 r 󿐃 二   4%  [zɿ 22 zi 16 ʐo 6 ʐʅ 2 ɻɨ 1]  sign fits best: 二 4%, 一 4%, 四 0%
+  3 y 󿐗 三   0%  []  sign fits best: 一 0%, 二 0%, 三 0%
+  4 e 󿐆 四  92%  [sɿ 762 si 152 ɬi 42 ɕi 41 sei 36]  sign fits best: 四 92%, 三 92%, 七 82%
+  5 v 󿐛 五  50%  [u 299 øu 139 vu 131 v 22 vuᶹ 21]  sign fits best: 五 50%, 六 1%, 八 0%
+  6 k 󿐢 六   0%  [tsʰɿ 1 tsɿ 1]  sign fits best: 七 82%, 五 4%, 一 3%
+  7 s 󿐊 七  82%  [tɕʰi 178 ʨʰi 134 tɕʰiəʔ 98 tsʰit 63 tsʰi 49]  sign fits best: 四 92%, 三 92%, 七 82%
+  8 p 󿐡 八  93%  [pa 404 pat 162 paʔ 113 pɑ 51 pᴀ 42]  sign fits best: 八 93%, 一 1%, 三 0%
+  sum 4.04, mean of all orders 1.12, orders at least as good 0.1%
+  best single dialect fits 6 of 8; other orders reach that in 0.3%
+    6  _山西临猗方言同音字汇.tsv: i zɿ sæq sɿ u liou ʨʰi pa ʨiou
+    6  _湖北武汉湖泗方言同音字汇-20250223.tsv: iʔ zɿ saq sɿ vu nouʔ tsʰeiʔ paʔ ȶiou
+    6  中原音韻.tsv: jɨj ɻɨ sam sɨ u ljɨw tsʰjɨj pa kjɨw
+    6  丰县.tsv: i ɻə saq sɿ u liou tɕʰi pa tɕiou
+    6  会宁会师.tsv: i zɿ sæq sɿ vu liɤu ʨʰi pa ʨiɤu
+    6  保德话同音字表.tsv: iəʔ ʐ saŋ sɿ vu liau tɕʰiəʔ pɑ tɕiau
+    6  兴县话同音字表20220123.tsv: iəʔ zɿ san sɿ uəʔ liou tɕʰiəʔ paʔ tɕiou
+    6  咸宁王畈-20250122.tsv: øi zɿ sɒq sɿ øu nɑu tsʰæ pa ʨiɑu
+
+## f49v column, first or last sound: share of tables where slot n fits number n
+  1 o 󿐔 一  86%  [i 314 øi 153 iəʔ 94 iʔ 52 it 49]  sign fits best: 一 86%, 七 40%, 二 39%
+  2 r 󿐃 二  32%  [ɚ 158 øɚ 96 ər 77 zɿ 22 zi 16]  sign fits best: 二 32%, 一 4%, 四 1%
+  3 y 󿐗 三  30%  [saq 163 sæq 119 sɛq 28 θaq 13 sɑq 13]  sign fits best: 三 30%, 八 1%, 一 1%
+  4 e 󿐆 四  92%  [sɿ 762 si 152 ɬi 42 ɕi 41 sei 36]  sign fits best: 四 92%, 三 92%, 七 82%
+  5 v 󿐛 五  61%  [u 299 øu 139 vu 131 ŋu 55 v 22]  sign fits best: 五 61%, 六 43%, 一 1%
+  6 k 󿐢 六  24%  [lok 65 luk 65 lak 60 lʊk 33 liuk 21]  sign fits best: 七 83%, 六 24%, 一 6%
+  7 s 󿐊 七  82%  [tɕʰi 178 ʨʰi 134 tɕʰiəʔ 98 tsʰit 63 tsʰi 49]  sign fits best: 四 92%, 三 92%, 七 82%
+  8 p 󿐡 八  93%  [pa 404 pat 162 paʔ 113 pɑ 51 pᴀ 42]  sign fits best: 八 93%, 一 1%, 六 0%
+  sum 5.00, mean of all orders 1.43, orders at least as good 0.0%
+  best single dialect fits 8 of 8; other orders reach that in 0.0%
+    8  河源泥金闽语YB_35N16.tsv: it zi saq si ŋou lak tshit pe kau
+    8  澄海大新.tsv: ik zi saq si ŋou lak tsʰik poiʔ kau
+    7  1853上海.tsv: iʔ ɲi sæq sɿ ɦu lok tsʰiʔ pæʔ ciɤ
+    7  _宁夏西吉（震湖乡）方言语音研究.tsv: øi øər sæq sɿ vu liəu tɕhi pɑ tɕiəu
+    7  _山西临猗方言同音字汇.tsv: i zɿ sæq sɿ u liou ʨʰi pa ʨiou
+    7  _旬阳方言同音字汇.tsv: øi øɚ sæq sɿ øu liou ʨʰi pᴀ ʨiou
+    7  _湖北武汉湖泗方言同音字汇-20250223.tsv: iʔ zɿ saq sɿ vu nouʔ tsʰeiʔ paʔ ȶiou
+    7  _甘肃正宁方言同音字汇.tsv: øi øɚ sæq sɿ øu liou tsʰi pa ʨiou
+
+三 = an:
+   玉屏6.13.tsv i e an ɿ uᶹ əu i a iəu
+   釜山荣成话.tsv i ɚ an ɿ u iu i a iu

@@ -1,7 +1,7 @@
-1  兒: plain vowel or other 214 (47%), nasal 121 (27%), r 89 (20%), l 29 (6%)
-   plain vowel or other: ji 42 i 33 dzi 19 ə 12 ɯ 10 zi 9 ɛ 9 e 7 ʒi 5 兒 4 ɤ 4 a 3 | e.g. 1837漳浦.tsv, 1883厦门（英厦辞典）2025-10-15.tsv, 1900s梅惠客家話字表.tsv, 1926嘉應揭西綜合客家話字表202412.tsv, ngeesiokthong.tsv, 三亚2025-3-30.tsv, 三水西南話2026-11-21.tsv, 三都(江西铜鼓).tsv, 上犹.tsv, 东莞东坑黄麻岭ipa.tsv, 东莞茶山字表.tsv, 中寧.tsv, 中山(三乡,已校对).tsv, 中山南蓢莆山2026-12-21.tsv
-   nasal: ȵi 45 ŋi 14 ɲi 7 ŋ 7 ȵiȵi 6 n 5 ngi 5 ni 4 gni 3 ŋɡi 3 ɦn 2 nji 2 | e.g. 1853上海.tsv, 《分韻撮要》擬音及粵拼(壁魚本)-KC-2026.7.4.tsv, 上海川沙字表20220107.tsv, 上海江镇字表20220107.tsv, 东梓关字表20211105.tsv, 中唐.tsv, 中山(南蓢合水).tsv, 中山(隆都)(珠江三角洲).tsv, 中山庫充話2026-12-07 .tsv, 临海方言字表.tsv, 从化吕田水埔2025-7-16.tsv, 仙居.tsv, 仙居方言字表.tsv, 信宜思贺.tsv
-   l: əl 8 li 5 ɭ 5 l 4 lu 2 əɭ 1 lə 1 ɭᵉ 1 ləɜ 1 ɭʅ 1 | e.g. The_Ningpo_Syllabary-ipa.tsv, 上海.tsv, 余姚.tsv, 光山南郊話_20251204.tsv, 南宁马山(片联).tsv, 南安(溪美镇).tsv, 南安2026-1-5.tsv, 嘉善.tsv, 嘉興.tsv, 夜郎今言.tsv, 定海.tsv, 寻乌2025-7-16.tsv, 廣平.tsv, 慈溪浒山.tsv
+1  兒: plain vowel or other 211 (47%), nasal 122 (27%), r 89 (20%), l 31 (7%)
+   plain vowel or other: ji 43 i 31 dzi 19 ə 12 ɯ 10 zi 9 ɛ 9 e 7 ʒi 5 兒 4 ɤ 4 a 3 | e.g. 1837漳浦.tsv, 1883厦门（英厦辞典）2025-10-15.tsv, 1900s梅惠客家話字表.tsv, 1926嘉應揭西綜合客家話字表202412.tsv, ngeesiokthong.tsv, 三亚2025-3-30.tsv, 三水西南話2026-11-21.tsv, 三都(江西铜鼓).tsv, 上犹.tsv, 东莞东坑黄麻岭ipa.tsv, 东莞茶山字表.tsv, 中寧.tsv, 中山(三乡,已校对).tsv, 中山南蓢莆山2026-12-21.tsv
+   nasal: ȵi 45 ŋi 15 ɲi 7 ŋ 7 ȵiȵi 6 n 5 ngi 5 ni 4 gni 3 ŋɡi 3 ɦn 2 nji 2 | e.g. 1853上海.tsv, 《分韻撮要》擬音及粵拼(壁魚本)-KC-2026.7.4.tsv, 上海川沙字表20220107.tsv, 上海江镇字表20220107.tsv, 东梓关字表20211105.tsv, 中唐.tsv, 中山(南蓢合水).tsv, 中山(隆都)(珠江三角洲).tsv, 中山庫充話2026-12-07 .tsv, 临海方言字表.tsv, 从化吕田水埔2025-7-16.tsv, 仙居.tsv, 仙居方言字表.tsv, 信宜思贺.tsv
+   l: əl 8 li 5 ɭ 5 l 4 lu 2 əɭ 1 lə 1 ɭᵉ 1 ləɜ 1 ɭʅ 1 lɵ 1 lɔi 1 | e.g. The_Ningpo_Syllabary-ipa.tsv, 上海.tsv, 余姚.tsv, 光山南郊話_20251204.tsv, 南宁马山(片联).tsv, 南安(溪美镇).tsv, 南安2026-1-5.tsv, 嘉善.tsv, 嘉興.tsv, 夜郎今言.tsv, 定海.tsv, 寻乌2025-7-16.tsv, 廣平.tsv, 慈溪浒山.tsv
    r: ɚ 46 ər 21 øɚ 7 ɦɚ 3 ʌr 2 ɻɨ 1 ǝr 1 ɜr 1 er 1 əɹ 1 əɾ 1 ɻjɨ 1 | e.g. 东阳巍山2026-2-4.tsv, 中原音韻.tsv, 兩當.tsv, 北道（麥積）琥珀.tsv, 卓資.tsv, 南充南部.tsv, 博爾塔拉.tsv, 吉木薩爾.tsv, 同心.tsv, 和順.tsv, 商城長竹園.tsv, 商洛花鼓戲.tsv, 四川泸州字音表.tsv, 四川省樂山市犍為縣同音字彙.tsv
 2  tables with -l or -r: 35; with r, l and n all present: 6
    藏文唐宋西北方音.tsv: -r 4.1%, -l 0.2%, -n 15.4%, -ŋ 13.0%, -stop 12.2%

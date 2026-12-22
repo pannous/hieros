@@ -45,7 +45,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  
 - [link to the f66r column](theories/f57v_f66r_link.md): 34 = 2 × 17  
 - [Babylonian path of the moon](theories/babylonian_moon_path.md): MUL.APIN's 17-or-18 stations, ambiguous for the same reason (one sign or two)  
-- [f49v numerals](theories/f49v_numerals.md): column o r y c v k s p = 1–8 read with Chinese number names; r = 二 also at ring slot 12 (十二), r y c in ring order at 12, 15, 16  
+- [f49v numerals](theories/f49v_numerals.md): column o r y c v k s p = 1–8 read with Chinese number names; r = 二 also at ring slot 12 (十二), r y c in ring order at 12, 15, 16; all 8 fit in Teochew Min, 3 = sã  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
 ## Structure  

@@ -30,6 +30,8 @@ HAN = "\u3400-\u9fff"
 TONES = re.compile(r"[\d¹²³⁴⁵⁶⁷⁸⁹⁰˥˦˧˨˩꜀-꜏()\[\]*|/ˀ'’ʼ`-]")
 SYLLABLE = re.compile(r"^[^\W\d_]{1,7}$")
 VOWEL = re.compile("[aeiouyɑɐɒæəɛɜɤɔɨɯɿʅɪʊʏøœʌʮʯ]|[mnŋ]$")
+INITIAL = re.compile(rf"^(?!.*[aeiouyɑɐɒæəɛɜɤɔɨɯɿʅɪʊʏøœʌʮʯ{HAN}])[^\W\d_][^\d\s]{0,4}$")
+HEADER_ROWS = 2
 ZERO = ("0", "∅", "ø", "Ø", "零")  # no initial consonant
 RIME_ROW = re.compile(r"^([^\t\[［]{0,6})\t?\s*(?=[\[［])")
 TONED_ROW = re.compile(rf"^([^\W\d_{HAN}]+\d+)(?=[{HAN}])")  # tsɿ55资姿咨
@@ -61,11 +63,18 @@ def from_rime_table(lines):
             rime = head.lstrip("#").strip()
             continue
         whole = head[-1:].isdigit()
-        initial = "" if head.strip() in ZERO else head
+        initial = "" if head.strip() in ZERO else head.strip()
         syllable = without_tone(head if whole else initial + rime)
         for character in re.findall(f"[{HAN}]", rest):
             out.setdefault(character, syllable)
     return out
+
+
+def is_initial_column(cells):
+    """only consonants, in tables that keep the initial and the final in two columns"""
+    filled = [c for c in cells[HEADER_ROWS:] if c]
+    initials = [c for c in filled if c in ZERO or INITIAL.match(c)]
+    return len(filled) > len(cells) / 2 and len(initials) > 0.9 * len(filled)
 
 
 def from_rows(lines):
@@ -78,13 +87,15 @@ def from_rows(lines):
         syllables = [without_tone(c) for c in cells[i][1:] if c]
         good = [s for s in syllables if SYLLABLE.match(s) and VOWEL.search(s) and not re.search(f"[{HAN}]", s)]
         return len(set(good)) if len(good) > 0.8 * max(len(syllables), 1) else 0
-    parts = [next((i for i, c in enumerate(cells) if re.search(name, c[0])), None) for name in ("[聲声]母", "[韻韵]母")]
-    if None not in parts and not re.search(f"[{HAN}]", "".join(cells[parts[0]][1:])):
-        initials, finals = (cells[i] for i in parts)
-        cells.append([("" if a in ZERO else a) + b for a, b in zip(initials, finals)])
-        sound_column = width
-    else:
+    headed = [next((i for i, c in enumerate(cells) if re.search(name, " ".join(c[:HEADER_ROWS]))), None) for name in ("[聲声]母|^initial", "[韻韵]母|^final")]
+    if None in headed or re.search(f"[{HAN}]", "".join(cells[headed[0]][HEADER_ROWS:])):
         sound_column = max(range(width), key=kinds)
+        initial_column = sound_column - 1 if sound_column and is_initial_column(cells[sound_column - 1]) else None
+    else:
+        initial_column, sound_column = headed
+    if initial_column is not None:
+        cells.append([("" if a in ZERO else a) + b for a, b in zip(cells[initial_column], cells[sound_column])])
+        sound_column = width
     out = {}
     for character, sound in zip(cells[character_column], cells[sound_column]):
         if re.fullmatch(f"[{HAN}]", character) and (s := without_tone(sound)) and SYLLABLE.match(s):

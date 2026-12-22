@@ -23,3 +23,25 @@ Arabic numerals 1–5 stand beside the top five. The user reads the first run as
   - **Second half.** The column's 2, 3 and 4 (r y c) occur in the ring in the same order, at slots 12, 15 and 16. Slot 12 = r = "2" is 十二 written with its unit only, which fits the decimal reading (10 = 󿑩 = 2×5, 11 = 󿐣 "one-one", 12 = "two"). This removes the doubled-󿐃 counterexample: r at slot 12 is right and r at slot 4 is the odd one out (user: "wrong guess by a later annotator?").  
   - **The offset problem.** y and c at 15 and 16 are "3" and "4" with an offset of 12, not 10, so the composites at 13 and 14 (󿑪, 󿑫) sit between them.  
 - **Alternative: 15th-c. Hindu-Arabic digit shapes.** r looks like r rotunda ꝛ, the medieval form of 2, and the medieval 3 has a y-like tail. The column could be a digit-shape key rather than sounds. The two readings are not exclusive.  
+
+## The third sign: 三 "three" at place 3 (user's question, 2026-12-22) (U)  
+Probe: ring_numbers.py (+ .out), numbers 1–8 in about 1,330 dialect tables, against all other orders of the numbers.  
+- **三 is not "an".** That was a reading error: 23 of the 25 tables keep s- and -an in two columns and only -an was read (Wuhan is san). It is san, sam, saŋ or nasal sã. The other two tables (Yuping, Busan-Rongcheng) have lost all their first consonants too  
+- **f49v column, 3 = y 󿐗: fits as an ending.** A final y 󿐗 as a weak nasal gives sã, sæ̃: the form in 30 % of the tables  
+- **f57v ring, 3 = d 󿐉 (n): fits only as the -n of san**; hardly any dialect starts "three" with n-  
+
+| place | f49v | 中 | sound | f57v ring | fits? |  
+|---|---|---|---|---|---|  
+| 1 | o 󿐔 | 一 | i, it | o 󿐔 | both |  
+| 2 | r 󿐃 | 二 | ɚ, zi | l 󿐚 | column; ring only where 二 = l, əl (8 %) |  
+| 3 | y 󿐗 | 三 | sã, san | d 󿐉 | both, by the ending |  
+| 4 | e 󿐆 | 四 | si, sɿ | r 󿐃 | column if e 󿐆 is a sibilant; ring no |  
+| 5 | v 󿐛 | 五 | u, ŋu | v 󿐛 | both |  
+| 6 | k 󿐢 | 六 | luk, lak | x 󿐜 | column, by the ending -k; ring no |  
+| 7 | s 󿐊 | 七 | tɕʰi, tsʰit | k 󿐢 | column; ring loosely |  
+| 8 | p 󿐡 | 八 | pa, pat | m 󿐄 | column; ring no |  
+
+- **Column:** all 8 fit in two dialects, both Min: Chenghai (Teochew) ik zi sã si ŋou lak tsʰik poiʔ and the Min of Nijin near Heyuan. Fewer than 1 in 2,000 other orders fit as well over all tables  
+- **Ring:** 5 of 9 at best, and 14 % of the other orders reach that. Without the rare x 󿐜 it becomes 6 of 8 (Duchang, Gan: it l san sɿ u diuk dzit pat), under 1 % of orders; but leaving x 󿐜 out was chosen because it helps  
+- **Caution:** the sounds of the column were partly chosen with these numbers in view. e 󿐆 as s goes against our key, where e 󿐆 = ə; and 3 and 6 count by their ending, the others by their beginning  
+- **With our key kept strict (e 󿐆 = ə, so 4 fails)** the column still fits 7 of 8 in the same two dialects; about 1 in 1,000 other orders reach that. Without counting 3 as well: 6 of 8, 6 in 1,000  
