@@ -1,0 +1,40 @@
+segmentation: letters, Chinese texts: technical, misspelled: 15%; 21 units per language model and solved text, the rest pooled
+held-out bits per unit (rows: text solved, columns: language model; lower = models the text better; * = best)
+                   Mandarin  Cantonese Sino-Korea Sino-Vietn       Tang Old Mandar Min (Taiwa Wu (Shangh Hakka (Mei      Latin     Arabic     Hebrew
+VOYNICH              3.794      3.778      3.782      3.716      3.641*     3.821      3.800      3.735      3.822      3.642      3.761      3.695 
+Mandarin             2.478*     2.979      3.099      2.953      3.034      2.612      2.967      2.908      2.891      3.474      3.413      3.471 
+Cantonese            3.148      2.539*     3.252      3.103      3.254      3.145      3.161      3.211      3.163      3.570      3.674      3.616 
+Sino-Korean          3.280      3.229      2.628*     3.260      3.329      3.299      3.160      3.259      3.265      3.561      3.755      3.665 
+Sino-Vietnamese      3.230      3.157      3.248      2.634*     3.181      3.146      3.129      3.201      3.173      3.577      3.678      3.577 
+Tang                 3.439      3.377      3.482      3.444      2.703*     3.436      3.285      3.449      3.340      3.671      3.612      3.551 
+Old Mandarin         2.527      2.981      3.081      2.957      3.005      2.491*     2.996      2.922      2.885      3.463      3.477      3.446 
+Min (Taiwan)         3.146      3.219      3.342      3.212      3.122      3.124      2.655*     3.243      3.102      3.624      3.587      3.550 
+Wu (Shanghai)        2.844      3.055      3.108      3.089      3.105      2.921      3.014      2.497*     2.957      3.402      3.495      3.455 
+Hakka (Meixian, 1900s)     3.048      3.094      3.199      3.130      3.092      2.990      2.940      3.051      2.611*     3.443      3.562      3.593 
+Latin                4.618      4.566      4.490      4.490      4.445      4.614      4.456      4.492      4.492      3.202*     4.284      4.219 
+Arabic               4.624      4.745      4.645      4.618      4.470      4.645      4.552      4.625      4.502      4.319      3.424*     4.186 
+Hebrew               4.754      4.868      4.706      4.746      4.612      4.728      4.617      4.741      4.673      4.442      4.263      3.900*
+
+VOYNICH key under Mandarin: #=# o=y a=a ch=? y=n l=i k=u r=ng e=e dy=ng d=? t=u qo=h sh=sh ee=a iin=o s=zh eo=e in=n i=o p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Cantonese: #=# o=j a=e ch=m y=n l=i k=o r=i e=u dy=k d=h t=a qo=s sh=? ee=a iin=ng s=t eo=a in=ng i=o p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Sino-Korean: #=# o=a a=u ch=s y=n l=k k=y r=ng e=e dy=ng d=w t=y qo=l sh=c ee=e iin=m s=h eo=o in=p i=u p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Sino-Vietnamese: #=# o=? a=a ch=? y=c l=i k=u r=t e=o dy=ng d=b t=u qo=th sh=d ee=o iin=n s=nh eo=a in=m i=e p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Tang: #=# o=? a=i ch=h y=ng l=n k=j r=u e=i dy=o d=b t=h qo=d sh=sh ee=i iin=t s=m eo=i in=t i=a p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Old Mandarin: #=# o=y a=a ch=? y=ng l=i k=u r=n e=e dy=ng d=? t=u qo=h sh=zh ee=o iin=n s=sh eo=e in=m i=a p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Min (Taiwan): #=# o=k a=a ch=i y=ng l=i k=i r=u e=o dy=ng d=s t=i qo=ts sh=t ee=o iin=n s=h eo=a in=m i=n p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Wu (Shanghai): #=# o=y a=o ch=? y=n l=e k=i r=h e=a dy=u d=s t=i qo=sh sh=ts ee=a iin=h s=z eo=e in=h i=e p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Hakka (Meixian, 1900s): #=# o=i a=e ch=s y=a l=n k=i r=t e=u dy=k d=kh t=m qo=tsh sh=f ee=o iin=t s=ts eo=u in=t i=t p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Latin: #=# o=e a=u ch=t y=a l=s k=r r=m e=i dy=o d=c t=r qo=p sh=d ee=i iin=m s=l eo=i in=m i=u p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Arabic: #=# o=ا a=ل ch=? y=ة l=م k=و r=ت e=ي dy=ر d=ا t=ل qo=أ sh=ف ee=ع iin=ك s=ن eo=ه in=ب i=س p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?
+
+VOYNICH key under Hebrew: #=# o=ו a=י ch=ב y=ה l=ת k=ל r=מ e=א dy=ה d=נ t=ר qo=ש sh=פ ee=כ iin=מ s=ק eo=ע in=מ i=ד p=? m=? cth=? ckh=? f=? eee=? h=? cph=? g=? n=? c=? q=? cfh=? v=? z=?

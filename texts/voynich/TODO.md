@@ -2,3 +2,5 @@
 - DONE (minor upgrades + overrides) GitHub Dependabot: 8 vulnerabilities on pannous/hieros master (1 critical, 5 high, 2 moderate), probably neolithic-map npm deps — not Voynich-related  
 - neolithic-map: deliberate major upgrades pending (vinext 0.2→1.x fixes remaining npm-audit fflate/image-size; @cloudflare/vite-plugin 2, TypeScript 7, ESLint 10, @types/node 26)  
 - TODO rerun older Voynich probe outputs after the drawing-gap fix in probes/voynich_corpus.py (2026-12-22): words beside a drawing were fused; first those on long/foreign words, key fits and herbal pages  
+- TODO Min, Wu, Hakka (probes/chinese_varieties.py CORE) and tolerant matching also in affricate_slots, calendar_names, sound_classes, syllable_ideas, hidden_characters (2026-12-22); done in key_fit  
+- TODO probes/chinese_varieties.py: about 780 of 1,880 dialect tables are too small, misread or not readable by the loader (e.g. 北京, 上海老派, 蘇州)  

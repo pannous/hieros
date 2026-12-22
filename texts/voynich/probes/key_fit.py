@@ -26,15 +26,17 @@ signs to one sound, becomes visible to the key.
   Does not work: even with the rank start and the abjads left out, every disguised Chinese text picks Tang
   (key_fit_whole.out); 300 units are too many for this key search. hidden_characters.py takes this question instead.
 
-usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables|whole] [--seed N] [--chinese novels|technical]"""
+usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables|whole] [--seed N] [--chinese novels|technical] [--sloppy 0.15]"""
 import argparse
 import random
 import re
 import unicodedata
 from collections import Counter
+from multiprocessing import Pool
 
 import numpy as np
 
+from chinese_varieties import CORE, european_ear, readings as dialect_readings, respelled
 from entropy_languages import CHINESE, DATA, LATIN, body, han, unihan
 from read_aloud import ASPIRATION, CODAS, ONSETS, PREFIXES, UNITS, VARIANT_SIGNS, WORD_INITIAL_ONLY, with_rhyme
 from voynich_corpus import tokens
@@ -51,7 +53,8 @@ CHINESE_GENRES = {"novels": ([CHINESE["西遊記"]], [CHINESE["紅樓夢"]]),
                   "technical": (["neijing.txt"], ["shanghan.txt", "bencao.txt"])}
 DIGRAPHS = ["ngh", "ng", "zh", "ch", "sh", "gw", "kw", "kh", "ph", "th", "tr", "nh", "gh", "tsh", "ts", "dz"]
 VARIETIES = {"Mandarin": "kMandarin", "Cantonese": "kCantonese", "Sino-Korean": "kKorean",
-             "Sino-Vietnamese": "kVietnamese", "Tang": "kTang", "Old Mandarin": "old"}
+             "Sino-Vietnamese": "kVietnamese", "Tang": "kTang", "Old Mandarin": "old",
+             **CORE}  # Min, Wu and Hakka always (user 2026-12-22)
 OLD_MANDARIN = "old"  # 14th-c. approximation (user 2026-12-22): Mandarin, with -n back to -m where Tang has -m
 # (Zhongyuan Yinyun keeps -m, has lost -p -t -k)
 ALPHABETS = {"Latin": "a-z", "Arabic": "\u0621-\u064a", "Hebrew": "\u05d0-\u05ea"}
@@ -128,6 +131,8 @@ def voynich_word(word, segment):
 
 
 def variety_readings(field):
+    if field in CORE.values():
+        return {c: european_ear(s) for c, s in dialect_readings(field).items()}
     if field != OLD_MANDARIN:
         return unihan(field)
     tang = unihan("kTang")
@@ -168,6 +173,17 @@ def language_streams(segment, genre="novels"):
         half = len(stream) // 2
         streams[name] = (stream[:min(half, MODEL_UNITS)], stream[half:half + 2 * CIPHER_UNITS])
     return streams
+
+
+def sloppy_stream(stream, rate, rng):
+    """the units between two breaks are one word; every word misspelled at the given rate"""
+    words = [[]]
+    for unit in stream:
+        if unit == BOUNDARY:
+            words.append([])
+        else:
+            words[-1].append(unit)
+    return [unit for word in respelled([w for w in words if w], rate, rng) for unit in (*word, BOUNDARY)]
 
 
 def voynich_halves(segment):
@@ -308,16 +324,28 @@ def disguised(stream, rng):
     return [table[u] for u in stream]
 
 
+def solve_all(task):
+    """one language model against every text; a process of its own"""
+    name, model_text, equal, sources, seed, restarts = task
+    model, rng = Model(model_text, equal), random.Random(f"{seed} {name}")
+    return name, {source: solve(model, *halves, rng, restarts) for source, halves in sources.items()}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--segment", choices=list(RESTARTS), default="syllables")
     parser.add_argument("--seed", type=int, default=SEED, help="another seed shows how far the optimizer wanders")
     parser.add_argument("--chinese", choices=list(CHINESE_GENRES), default="novels")
+    parser.add_argument("--sloppy", type=float, default=0, help="share of misspelled sounds in all model and calibration texts")
+    parser.add_argument("--restarts", type=int, help="random starts of the key search")
+    parser.add_argument("--workers", type=int, default=6)
     args = parser.parse_args()
-    segment, restarts = args.segment, RESTARTS[args.segment]
+    segment, restarts = args.segment, args.restarts or RESTARTS[args.segment]
     rng = random.Random(args.seed)
     cut = "syllables" if segment == "whole" else segment
     streams = language_streams(cut, args.chinese)
+    if args.sloppy:
+        streams = {name: tuple(sloppy_stream(text, args.sloppy, rng) for text in pair) for name, pair in streams.items()}
     voynich = voynich_halves(cut)
     if segment == "whole":
         streams = {name: tuple(map(whole_syllables, pair)) for name, pair in streams.items()}
@@ -334,13 +362,13 @@ def main():
         hidden = disguised(calibration, rng)
         sources[name] = (hidden[:len(hidden) // 2], hidden[len(hidden) // 2:])  # short texts (Hebrew syllables) too
     names = list(streams)
-    print(f"segmentation: {segment}, Chinese texts: {args.chinese}; {equal} units per language model and solved text, the rest pooled")
+    print(f"segmentation: {segment}, Chinese texts: {args.chinese}, misspelled: {args.sloppy:.0%}; {equal} units per language model and solved text, the rest pooled")
     bits, keys = {}, {}
-    for name in names:  # one model in memory at a time (whole syllables: 300³ trigrams)
-        model = Model(streams[name][0], equal)
-        for source, (train, test) in sources.items():
-            bits[(source, name)], keys[(source, name)] = solve(model, train, test, rng, restarts)
-        del model
+    tasks = [(name, streams[name][0], equal, sources, args.seed, restarts) for name in names]
+    with Pool(args.workers) as pool:
+        for name, solved in pool.imap_unordered(solve_all, tasks):
+            for source, result in solved.items():
+                bits[(source, name)], keys[(source, name)] = result
     print("held-out bits per unit (rows: text solved, columns: language model; lower = models the text better; * = best)")
     print(f"{'':16}" + "".join(f"{n[:10]:>11}" for n in names))
     for source in sources:

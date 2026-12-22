@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Readings of Chinese characters in many varieties (user 2026-12-22: always include Min, Wu and Hakka).
+Sources: about 1,900 dialect tables of the open 漢字音典 (MIT, github.com/osfans/MCPDict, tools/tables/data) in
+probes/data/mcpdict, its mcpdict.db for Taiwan Min (mn) and Shanghai Wu (sh).
+readings(table) → {character: syllable in IPA without tone}; the first reading of a character counts."""
+import re
+import sqlite3
+import unicodedata
+import zipfile
+from collections import Counter
+from functools import lru_cache
+
+from entropy_languages import DATA
+
+FOLDER = DATA / "mcpdict"
+DATABASE = FOLDER / "mcpdict.db"
+# the core set every Chinese match attempt includes beside the Unihan varieties
+CORE = {"Min (Taiwan)": "db:mn", "Wu (Shanghai)": "db:sh", "Hakka (Meixian, 1900s)": "1900s梅惠客家話字表.tsv"}
+# sounds a European would not keep apart, merged
+EAR = {**dict.fromkeys("ɿʅɯɨɪʮʯ", "i"), **dict.fromkeys("əɤɛɘɜᴇ", "e"), **dict.fromkeys("ɔɒøœ", "o"),
+       **dict.fromkeys("ɑæɐʌ", "a"), "ʊ": "u", "ʏ": "y", "ɲ": "n", "ȵ": "n", "ɳ": "n", "ʰ": "h", "ʔ": "",
+       **dict.fromkeys("ʂɕʃ", "s"), **dict.fromkeys("xχɣɦħ", "h"), **dict.fromkeys("ʐʑɻɹʒ", "r"), "ʋ": "v", "β": "v",
+       "ɓ": "b", "ɗ": "d", "ɬ": "l", "ɡ": "g", "ȶ": "t", "ʦ": "ts", "ʨ": "ts", "ʧ": "ts"}
+VOWELS = set("aeiouy")
+HAN = "\u3400-\u9fff"
+TONES = re.compile(r"[\d¹²³⁴⁵⁶⁷⁸⁹⁰˥˦˧˨˩꜀-꜏()\[\]*|/ˀ'’ʼ`-]")
+SYLLABLE = re.compile(r"^[^\W\d_]{1,7}$")
+VOWEL = re.compile("[aeiouyɑɐɒæəɛɜɤɔɨɯɿʅɪʊʏøœʌʮʯ]|[mnŋ]$")
+ZERO = ("0", "∅", "ø", "Ø", "零")  # no initial consonant
+RIME_ROW = re.compile(r"^([^\t\[［]{0,6})\t?\s*(?=[\[［])")
+NOTE = re.compile(r"\{[^}]*\}|（[^）]*）|\([^)]*\)|〔[^〕]*〕")
+
+
+def without_tone(syllable):
+    marked = unicodedata.normalize("NFD", syllable.strip().split(",")[0].split("/")[0].replace("'", "ʰ"))
+    nasal = marked.replace("\u0303", "ŋ")  # nasal vowel = vowel + ŋ
+    return TONES.sub("", "".join(c for c in nasal if not unicodedata.combining(c))).lower()
+
+
+def from_rime_table(lines):
+    """'#rime' headers, then 'initial <tab> [tone]characters', or a whole syllable with its tone in the first cell"""
+    out, rime = {}, ""
+    for line in lines:
+        head, _, rest = RIME_ROW.sub(r"\1\t", NOTE.sub("", line)).partition("\t")
+        if line.startswith("#") or not rest.strip():
+            rime = head.lstrip("#").strip()
+            continue
+        whole = head[-1:].isdigit()
+        initial = "" if head.strip() in ZERO else head
+        syllable = without_tone(head if whole else initial + rime)
+        for character in re.findall(f"[{HAN}]", rest):
+            out.setdefault(character, syllable)
+    return out
+
+
+def from_rows(lines):
+    """one character per row; the pronunciation is the column with the most different well-formed syllables"""
+    rows = [line.split("\t") for line in lines]
+    width = max(map(len, rows))
+    cells = [[row[i].strip() if i < len(row) else "" for row in rows] for i in range(width)]
+    character_column = max(range(width), key=lambda i: sum(bool(re.fullmatch(f"[{HAN}]", c)) for c in cells[i]))
+    def kinds(i):
+        syllables = [without_tone(c) for c in cells[i][1:] if c]
+        good = [s for s in syllables if SYLLABLE.match(s) and VOWEL.search(s) and not re.search(f"[{HAN}]", s)]
+        return len(set(good)) if len(good) > 0.8 * max(len(syllables), 1) else 0
+    parts = [next((i for i, c in enumerate(cells) if re.search(name, c[0])), None) for name in ("[聲声]母", "[韻韵]母")]
+    if None not in parts:
+        initials, finals = (cells[i] for i in parts)
+        cells.append([("" if a in ZERO else a) + b for a, b in zip(initials, finals)])
+        sound_column = width
+    else:
+        sound_column = max(range(width), key=kinds)
+    out = {}
+    for character, sound in zip(cells[character_column], cells[sound_column]):
+        if re.fullmatch(f"[{HAN}]", character) and (s := without_tone(sound)) and SYLLABLE.match(s):
+            out.setdefault(character, s)
+    return out
+
+
+def is_rime_table(lines):
+    return sum(l.startswith("#") for l in lines) > 9 or sum(bool(RIME_ROW.match(l)) for l in lines) > len(lines) / 3
+
+
+@lru_cache(maxsize=None)
+def simplified():
+    """traditional → simplified, for tables that only list the simplified character"""
+    text = zipfile.ZipFile(DATA / "Unihan.zip").read("Unihan_Variants.txt").decode()
+    pairs = re.findall(r"^U\+(\w+)\tkSimplifiedVariant\tU\+(\w+)", text, re.M)
+    return {chr(int(a, 16)): chr(int(b, 16)) for a, b in pairs}
+
+
+@lru_cache(maxsize=None)
+def readings(table):
+    known = {c: s for c, s in table_readings(table).items() if s and not re.search(f"[{HAN}]", s)}
+    return known | {old: known[new] for old, new in simplified().items() if new in known and old not in known}
+
+
+def table_readings(table):
+    if table.startswith("db:"):
+        rows = sqlite3.connect(DATABASE).execute(f"select unicode, {table[3:]} from mcpdict where {table[3:]} != ''")
+        return {chr(int(code, 16)): without_tone(value) for code, value in rows}
+    lines = [l for l in (FOLDER / table).read_text(errors="replace").splitlines() if l.strip()]
+    return from_rime_table(lines) if is_rime_table(lines) else from_rows(lines)
+
+
+def tables():
+    return sorted(p.name for p in FOLDER.glob("*.tsv"))
+
+
+def european_ear(syllable):
+    return "".join(EAR.get(c, c) for c in syllable)
+
+
+def sloppy(word, rate, rng, letters):
+    """each sound changed with probability rate: exchanged within its class, dropped or doubled"""
+    out = []
+    for c in word:
+        if rng.random() >= rate:
+            out.append(c)
+            continue
+        change = rng.random()
+        if change < 0.6:
+            out.append(rng.choice(letters[c in VOWELS]))
+        elif change >= 0.8:
+            out += [c, c]
+    return out or list(word)
+
+
+def respelled(words, rate, rng):
+    if not rate:
+        return words
+    counts = Counter(c for w in words for c in w)
+    letters = {v: [c for c in counts.elements() if (c in VOWELS) == v] or list(counts) for v in (True, False)}
+    return [sloppy(w, rate, rng, letters) for w in words]
