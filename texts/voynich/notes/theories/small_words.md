@@ -13,7 +13,7 @@
 | okar 󿐔󿐢󿐐󿐃 (control) | 52 | 52 |  
 | daiin 󿐉󿐐󿐀󿐀󿐁 (control) | 323 | 278 |  
 - Instead the y is missing and the two are one word: chedy 󿐌󿐏󿐆󿐉󿐗 ar 󿐐󿐃 1 but chedar 󿐌󿐏󿐆󿐉󿐐󿐃 34; chedy 󿐌󿐏󿐆󿐉󿐗 al 󿐐󿐚 0 but chedal 󿐌󿐏󿐆󿐉󿐐󿐚 26; chedy 󿐌󿐏󿐆󿐉󿐗 aiin 󿐐󿐀󿐀󿐁 0 but chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 39. The same for shedy 󿐊󿐏󿐆󿐉󿐗, oteody 󿐔󿐣󿐆󿐔󿐉󿐗, okeody 󿐔󿐢󿐆󿐔󿐉󿐗, ody 󿐔󿐉󿐗  
-- Two explanations: (1) y drops before a vowel and a small word is attached; (2) y, ar, al, aiin are four endings of one stem, and the scribe left a gap after r, l, n, s. Not decided  
+- Two explanations (settled below, the second one wins): (1) y drops before a vowel and a small word is attached; (2) y, ar, al, aiin are four endings of one stem, and the scribe left a gap after r, l, n, s. Not decided  
 
 ## Which Chinese word?  
 | Word | per 1000 | Candidate | For | Against |  
@@ -26,3 +26,24 @@
 
 ## Consequence for 大  
 dy 󿐉󿐗 ar 󿐐󿐃 apart 0, dar 󿐉󿐐󿐃 323; dy 󿐉󿐗 al 󿐐󿐚 0, dal 󿐉󿐐󿐚 242; dy 󿐉󿐗 aiin 󿐐󿐀󿐀󿐁 0, daiin 󿐉󿐐󿐀󿐀󿐁 849. So dar 󿐉󿐐󿐃, dal 󿐉󿐐󿐚, daiin 󿐉󿐐󿐀󿐀󿐁 may be dy 󿐉󿐗 + small word, not 大 or 那.  
+
+## ★ Follow-up: endings, not words (2026-12-22)  
+Probes: stem_endings.py, line_end_m.py (+ .out).  
+- **The attached-word idea is too small.** If ar 󿐐󿐃 were a free word swallowing the y of -dy, about 60 cases would be missing apart; there are 379 joined words in -dar. al 󿐐󿐚 39 against 265, aiin 󿐐󿐀󿐀󿐁 78 against 530, ain 󿐐󿐀󿐁 18 against 176. So y, ar, al, ain, aiin are endings of one stem: chedy 󿐌󿐏󿐆󿐉󿐗 chedar 󿐌󿐏󿐆󿐉󿐐󿐃 chedal 󿐌󿐏󿐆󿐉󿐐󿐚 chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 are different syllables or words  
+- **Free ar 󿐐󿐃 al 󿐐󿐚 aiin 󿐐󿐀󿐀󿐁 are often tails cut off by a gap**  
+| Pair | Apart | Joined | Expected apart |  
+|---|---|---|---|  
+| s 󿐊 aiin 󿐐󿐀󿐀󿐁 | 58 | 122 saiin 󿐊󿐐󿐀󿐀󿐁 | 4 |  
+| or 󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 | 54 | 31 oraiin 󿐔󿐃󿐐󿐀󿐀󿐁 | 5 |  
+| r 󿐃 aiin 󿐐󿐀󿐀󿐁 | 22 | 63 raiin 󿐃󿐐󿐀󿐀󿐁 | 2 |  
+| s 󿐊 ar 󿐐󿐃 | 16 | 69 sar 󿐊󿐐󿐃 | 3 |  
+| ar 󿐐󿐃 al 󿐐󿐚 | 16 | 16 aral 󿐐󿐃󿐐󿐚 | 2 |  
+- so s and r are the first sounds: s + aiin, r + aiin; or 󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 = o + raiin 󿐃󿐐󿐀󿐀󿐁  
+- by our key saiin 󿐊󿐐󿐀󿐀󿐁 = sian: 先 first, 仙 immortal (Min sian, Hakka sien); raiin 󿐃󿐐󿐀󿐀󿐁 = lian: 年 year, 連, 蓮 lotus (Min lian), 然 (Tang ɲen, Dunhuang ʑan). Ideas only  
+- 也, 下 and 焉 as readings of free ar 󿐐󿐃 and aiin 󿐐󿐀󿐀󿐁 are weakened, and so is ar 󿐐󿐃 = 而 in beliefs.md (not changed there)  
+
+### What goes with an ending, inside one stem  
+Section (0.10 bits per word), the first letter of the next word (0.07) and the place in the line (0.06) count; the endings of the neighbours hardly do (0.02).  
+- **qo 󿐝󿐔 follows -edy:** the next word begins with q after -eedy 41 %, -edy 39 %, -ody 27 %, -ey 27 %; after ain, aiin, ar, al, or, ol only 5-9 %  
+- **m:** -am is last in the line in 72 %, and qokar 󿐝󿐔󿐢󿐐󿐃 okar 󿐔󿐢󿐐󿐃 otar 󿐔󿐣󿐐󿐃 almost never (2-4 %, all words 12 %). Together qokar 󿐝󿐔󿐢󿐐󿐃 + qokam 󿐝󿐔󿐢󿐐󿐄 13 %, okar 󿐔󿐢󿐐󿐃 + okam 󿐔󿐢󿐐󿐄 16 %, otar 󿐔󿐣󿐐󿐃 + otam 󿐔󿐣󿐐󿐄 19 %. That suits m = r at the line end, but al, ain and aiin give similar sums for some stems; see facts.md  
+- short words in -y stand at the line end more often: dy 󿐉󿐗 35 %, oky 󿐔󿐢󿐗 oty 󿐔󿐣󿐗 24 %, qoky 󿐝󿐔󿐢󿐗 19 %; chedy 󿐌󿐏󿐆󿐉󿐗 7 %  

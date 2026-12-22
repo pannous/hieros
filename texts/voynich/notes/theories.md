@@ -12,7 +12,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [★ Planets and zodiac words](theories/planet_labels.md): otochedy 󿐔󿐣󿐔󿐌󿐏󿐆󿐉󿐗 土星 and dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 木星 are neighbours on f68r1; okeody 󿐔󿐢󿐆󿐔󿐉󿐗 宮 sign, oteo 󿐔󿐣󿐆󿐔 度 degree as new ideas  
 - [Every occurrence of the sky words](sky_concordance.md): compounds and neighbours, collected without testing; best new idea choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗 周天 the full circle of the sky  
 - [da = 大 big?](theories/da_big.md): dair 󿐉󿐐󿐀󿐃 fits best by sound and place in the line; dal 󿐉󿐐󿐚 / dar 󿐉󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 大水 three times on f75r; by our key dar 󿐉󿐐󿐃 is 那 that  
-- [★ The small words ar 󿐐󿐃 al 󿐐󿐚 aiin 󿐐󿐀󿐀󿐁](theories/small_words.md): they never begin a line and swallow the final y of the word before: chedy 󿐌󿐏󿐆󿐉󿐗 + ar 󿐐󿐃 = chedar 󿐌󿐏󿐆󿐉󿐐󿐃; best idea for ar 󿐐󿐃 is 也  
+- [★ ar 󿐐󿐃 al 󿐐󿐚 aiin 󿐐󿐀󿐀󿐁: endings, not words](theories/small_words.md): they never begin a line; chedy 󿐌󿐏󿐆󿐉󿐗 chedar 󿐌󿐏󿐆󿐉󿐐󿐃 chedal 󿐌󿐏󿐆󿐉󿐐󿐚 chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 = one stem with four endings; s 󿐊 aiin 󿐐󿐀󿐀󿐁 = saiin 󿐊󿐐󿐀󿐀󿐁 cut by a gap; qo 󿐝󿐔 follows -edy in 40 %  
 - [★ Homonyms of every candidate word](homonyms.md): by dialect, with all combinations  
 - [Old Uyghur](theories/uyghur.md): 17–18 letters like the f57v ring; whole Chinese sutras written in it in Yuan times, 1–3 syllables to a word  
 - [Chinese in Arabic letters](theories/arabic_chinese.md): Tabriz 1313 and Xiao'erjing  

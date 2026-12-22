@@ -1,0 +1,63 @@
+words last in line: 11.8 %
+
+stem in -a: words in -am with the same stem; share last in line of ar, al, aiin/ain, and each one added to am
+dam       84 last  64% | ar 15% → with m 26% | al 22% → with m 34% | ain 13% → with m 27% | aiin 16% → with m 20% | air 6% → with m 34%
+am        73 last  78% | ar 8% → with m 20% | al 12% → with m 29% | ain 9% → with m 36% | aiin 8% → with m 18% | air 2% → with m 42%
+otam      45 last  62% | ar 4% → with m 19% | al 9% → with m 23% | ain 9% → with m 26% | aiin 9% → with m 22% | air 5% → with m 43%
+okam      29 last  69% | ar 3% → with m 16% | al 10% → with m 20% | ain 8% → with m 19% | aiin 6% → with m 14% | air 0% → with m 43%
+qokam     25 last  84% | ar 2% → with m 13% | al 6% → with m 15% | ain 4% → with m 10% | aiin 5% → with m 11% | air 0% → with m 46%
+cham      17 last  65% | ar 1% → with m 13% | al 15% → with m 28% | ain 5% → with m 33% | aiin 21% → with m 32%
+ram       12 last 100% | ar 12% → with m 50% | al 29% → with m 59% | ain 23% → with m 50% | aiin 10% → with m 24%
+ytam      12 last  58% | ar 5% → with m 24% | al 23% → with m 40% | ain 8% → with m 32% | aiin 15% → with m 25%
+qotam     11 last  73% | ar 10% → with m 19% | al 8% → with m 19% | ain 7% → with m 17% | aiin 9% → with m 17%
+olkam     11 last  73% | ar 0% → with m 29% | al 25% → with m 48% | ain 12% → with m 27% | aiin 7% → with m 26%
+chdam     10 last  60% | ar 6% → with m 26% | al 0% → with m 21% | aiin 0% → with m 22%
+alam      10 last  90% | 
+sam        9 last  89% | ar 17% → with m 26% | al 26% → with m 37% | ain 11% → with m 21% | aiin 7% → with m 13% | air 0% → with m 23%
+oram       9 last 100% | al 40% → with m 68% | ain 47% → with m 67% | aiin 19% → with m 38%
+aram       8 last  75% | al 44% → with m 54%
+odam       7 last  57% | ar 15% → with m 26% | al 7% → with m 24% | ain 29% → with m 38% | aiin 9% → with m 14%
+kam        7 last  71% | ar 5% → with m 12% | al 4% → with m 19% | ain 7% → with m 16% | aiin 5% → with m 11% | air 0% → with m 26%
+daram      7 last  71% | 
+sham       6 last  67% | ar 3% → with m 14% | al 0% → with m 19% | aiin 0% → with m 15%
+cheam      6 last  67% | ar 4% → with m 11% | al 7% → with m 18%
+tam        6 last  67% | ar 5% → with m 13% | al 8% → with m 20% | aiin 11% → with m 18% | air 0% → with m 22%
+chedam     6 last  67% | ar 0% → with m 11% | al 4% → with m 17% | ain 6% → with m 21% | aiin 6% → with m 15%
+otcham     5 last  40% | 
+ykam       5 last  60% | ar 3% → with m 11% | al 10% → with m 27% | ain 8% → with m 24% | aiin 7% → with m 12%
+lam        5 last  80% | aiin 8% → with m 28%
+dalam      5 last  80% | 
+olam       5 last 100% | ar 8% → with m 35% | ain 8% → with m 35% | aiin 2% → with m 12%
+lkam       5 last 100% | ar 6% → with m 19% | ain 9% → with m 21% | aiin 6% → with m 15%
+oldam      4 last 100% | aiin 20% → with m 43%
+ydam       4 last  50% | aiin 18% → with m 24%
+alkam      4 last 100% | 
+ALL      452 last  72% | ar 8% → with m 22% | al 13% → with m 29% | ain 9% → with m 26% | aiin 10% → with m 19% | air 3% → with m 44%
+
+word before a free tail: apart, joined, expected apart
+s aiin: 58 / 122 / 3.7   r aiin: 22 / 63 / 1.7   or aiin: 54 / 31 / 4.6   ol aiin: 12 / 43 / 6.4   l aiin: 0 / 13 / 2.2   ar aiin: 25 / 9 / 4.0   d aiin: 8 / 817 / 0.5   o aiin: 6 / 24 / 1.9   y aiin: 1 / 5 / 2.9   chor aiin: 5 / 3 / 2.6   dar aiin: 7 / 2 / 3.2   
+s ain: 7 / 64 / 0.9   r ain: 13 / 22 / 0.4   or ain: 12 / 15 / 1.1   ol ain: 2 / 12 / 1.6   l ain: 1 / 4 / 0.5   ar ain: 7 / 4 / 1.0   d ain: 0 / 211 / 0.1   o ain: 0 / 11 / 0.5   y ain: 0 / 0 / 0.7   chor ain: 0 / 2 / 0.6   dar ain: 2 / 0 / 0.8   
+s ar: 16 / 69 / 2.6   r ar: 5 / 16 / 1.2   or ar: 8 / 7 / 3.3   ol ar: 2 / 12 / 4.6   l ar: 1 / 8 / 1.5   ar ar: 7 / 4 / 2.9   d ar: 0 / 286 / 0.3   o ar: 3 / 10 / 1.4   y ar: 0 / 1 / 2.1   chor ar: 4 / 1 / 1.9   dar ar: 8 / 1 / 2.3   
+s al: 7 / 42 / 1.7   r al: 3 / 17 / 0.8   or al: 8 / 10 / 2.1   ol al: 2 / 5 / 3.0   l al: 0 / 6 / 1.0   ar al: 16 / 16 / 1.9   d al: 0 / 214 / 0.2   o al: 1 / 2 / 0.9   y al: 0 / 0 / 1.4   chor al: 1 / 0 / 1.2   dar al: 5 / 3 / 1.5   
+
+next word begins with q, by last letters
+eedy 1126 q 41%  o 19%  a 1%  c/s 19%  d 4%
+edy 2664 q 39%  o 19%  a 1%  c/s 19%  d 7%
+ody 866 q 27%  o 18%  a 2%  c/s 32%  d 8%
+ey 3529 q 27%  o 18%  a 1%  c/s 20%  d 9%
+dy 986 q 23%  o 22%  a 1%  c/s 23%  d 14%
+hy 1877 q 20%  o 18%  a 1%  c/s 27%  d 15%
+ky 552 q 14%  o 19%  a 1%  c/s 33%  d 16%
+ty 329 q 13%  o 21%  a 1%  c/s 33%  d 17%
+y 726 q 9%  o 17%  a 1%  c/s 37%  d 11%
+ol 3095 q 9%  o 18%  a 2%  c/s 41%  d 13%
+al 1579 q 8%  o 21%  a 4%  c/s 37%  d 13%
+aiin 3261 q 8%  o 30%  a 3%  c/s 43%  d 8%
+other 2624 q 8%  o 24%  a 11%  c/s 36%  d 6%
+o 1118 q 8%  o 8%  a 4%  c/s 22%  d 11%
+ain 1465 q 7%  o 28%  a 8%  c/s 45%  d 6%
+ar 2219 q 6%  o 29%  a 21%  c/s 33%  d 3%
+or 1927 q 5%  o 22%  a 13%  c/s 44%  d 6%
+s 997 q 4%  o 25%  a 29%  c/s 31%  d 3%
+
+first letter of all words {'o': 21, 'c': 19, 'q': 15, 's': 12, 'd': 9, 'a': 5, 'y': 5, 'l': 4, 'k': 3}
