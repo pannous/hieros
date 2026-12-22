@@ -33,3 +33,7 @@ Four quarters × ~17 positions, a counting sequence. https://voynich.site/folio/
   - Chinese rods: 6 = T (bar 5 + stroke 1), the same T that sits on 󿐜; the abacus has five-beads, two per rod in the classic form, so 5, 5+1 and 2×5 all occur  
   - 六 = 亠 over 八 also resembles 󿐜 and is itself 6 (already in voynich.md)  
 - **Against:** the "1" in 󿐜 is not 󿐔 (= 1), whereas the "2" in 󿑩 would be 󿐃, which stands at slot 4; the match was noticed afterwards  
+- **Variant 6, 7, 11 (U, 2026-12-22):** the count starts one step before 󿐔, so the 17 signs are 2–18  
+  - For: gives 18 steps without splitting 󿑫; the oldest Chinese 六 is ∧, the shape of 󿐛; 󿐜 = 6 + 1 works as well as 5 + 1  
+  - Against: 󿑩 = 11 needs 5 + 6, and its left part (∟ + hook) is no known 5; 1 + 2·5 = 11 would use all three parts but needs Λ = 5, not 6; loses 󿐔 = 1 and the agreement with the f49v column (󿐔 = 1, 󿐛 = 5 beside written Arabic numerals); no sign is seen for step 1  
+  - (C) weaker than 5, 6, 10, kept open  
