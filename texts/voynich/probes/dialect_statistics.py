@@ -10,7 +10,8 @@ with one or two syllables per word. Other languages (letters) with the same r st
 what a sign means; distance = root mean square difference to the Voynich text, each measure in standard deviations
 over all texts (0 = same statistics); nolen = the same without the two word-length measures.
 
-usage: PYTHONPATH=. python3 dialect_statistics.py [WORKERS]"""
+usage: PYTHONPATH=. python3 dialect_statistics.py [WORKERS]
+       PYTHONPATH=. python3 dialect_statistics.py split   kinds of syllables: long Voynich words cut by our reading"""
 import random
 import re
 import sys
@@ -19,6 +20,7 @@ from multiprocessing import Pool
 
 import numpy as np
 
+import key_fit
 import table_coordinates as tc
 from chinese_varieties import CORE, european_ear, readings, respelled, tables
 from entropy_languages import han, tibetan
@@ -49,6 +51,7 @@ def cut_words(name):
 OTHERS |= {f"{name} syllables": lambda name=name: cut_words(name) for name in CUT}
 OTHERS["Tibetan syllables"] = lambda: [list(re.sub("[^a-z]", "", w)) for w in "".join(tibetan()).lower().split() if re.search("[a-z]", w)]
 SHOWN = 15
+SPLIT_RATES = [0, 0.02, 0.05, 0.1, 0.15]
 NO_LENGTH = [i for i, m in enumerate(MEASURES) if not m.startswith("length")]
 
 
@@ -99,7 +102,31 @@ def other_rows(name):
     return [((name, f"spelling {rate}", 0), fingerprint(respelled(words[:WORDS], rate, rng), rng)) for rate in (0, 0.15, 0.3)]
 
 
+def kinds_line(label, words):
+    counts = Counter(map(tuple, words[:WORDS]))
+    print(f"{label:44} {len(counts):5} kinds, {sum(n == 1 for n in counts.values()) / len(counts):.0%} once, "
+          f"top ten {sum(n for _, n in counts.most_common(10)) / WORDS:.0%}")
+
+
+def split_counts():
+    """kinds of units in WORDS units: Voynich whole and cut into syllables, core varieties at rising misspelling"""
+    for language in "AB":
+        words = [w for t in tokens() if t.L == language
+                 if re.fullmatch("[a-z]+", w := t.word.translate(key_fit.VARIANT_SIGNS))]
+        parts = [s for w in words for s in key_fit.whole_syllables(key_fit.voynich_word(w, "syllables"))]
+        kinds_line(f"Voynich {language}, whole words", words)
+        kinds_line(f"Voynich {language}, syllables", parts)
+        kinds_line(f"Voynich {language}, syllables without o-/qo-", [s for s in parts if not s.endswith(key_fit.ARTICLE_MARK)])
+    for name, table in CORE.items():
+        sounds = readings(table)
+        syllables = [list(european_ear(sounds[c])) for c in han(TEXT)[:3 * WORDS] if c in sounds]
+        for rate in SPLIT_RATES:
+            kinds_line(f"{name}, {rate:.0%} misspelled", respelled(syllables, rate, random.Random(SEED)))
+
+
 def main():
+    if sys.argv[1:] == ["split"]:
+        return split_counts()
     workers = int(sys.argv[1]) if len(sys.argv) > 1 else 6
     names = tables() + [t for t in CORE.values() if t.startswith("db:")]
     with Pool(workers) as pool:

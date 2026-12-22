@@ -20,7 +20,9 @@ Ten measures (kinds of words, words used once, top-10 share, length, entropy, st
 - Not an effect of short words: without the two length measures the order stays (0.53 against 0.86 and more)  
 - Exactly spelled Chinese has far too few kinds of words (222–259 in 4,000; Voynich 1,440); misspelling supplies them  
 - The dialect cannot be told: the best 15 lie within 0.37–0.44 and are spread over Shanxi, Gansu, Sichuan, Guizhou and Canton  
-- Left over: Voynich has more kinds of words (1,440 against about 880) and is at the same time more regular inside the word (h1−h2 1.5–1.6 against 1.1). Random slips destroy regularity, so the variation in Voynich follows rules  
+- ★ Correction (user's question): the 1,440 kinds are whole Voynich words. Cut into syllables by our reading (`dialect_statistics.py split`) 4,000 units have only about 570–600 kinds in A and 430–470 in B, against 270–330 for exact Min/Wu/Hakka and 550–680 at 5 % misspelling. So a few per cent of misspelling is enough, and Voynich does **not** have more kinds than sloppy Chinese  
+- The earlier conclusion "more kinds and yet more regular, so the variation follows rules" is withdrawn; it compared whole words with syllables  
+- The cut is ours and leaves bare signs (l, s, y, ch) as units of their own; the distances in the table are still for whole words  
 - Limits: 15 % is the best of the levels tried; one Chinese text; no medical text in Latin or Arabic; the scale of the distance comes from a set of texts that is mostly Chinese  
 
 ## Letter keys with the same misspelling (probes/key_fit.py --sloppy, key_fit_sloppy_*.out)  
@@ -30,4 +32,4 @@ One sign or sign group = one sound, on the corpus with the drawing-gap fix, 12 l
 - By syllable parts of our reading (key_fit_syllables_sloppy_*.out): Arabic a little ahead (3.217 against 3.265; 3.252 against 3.262); at 15 % this version confuses the dialects itself, so it says little  
 
 ## Together  
-The words are built like sloppily written Chinese syllables, but a key "one sign = one sound" does not turn their order into Chinese. Ways out: several spellings per sound chosen by rule (position, neighbour), signs that carry no sound, or a text that is not running prose (lists, names).  
+The words are built like sloppily written Chinese syllables, but a key "one sign = one sound" does not turn their order into Chinese. Ways out: words of one to two syllables, several spellings per sound, signs that carry no sound, or a text that is not running prose (lists, names).  
