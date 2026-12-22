@@ -51,7 +51,9 @@ CHINESE_GENRES = {"novels": ([CHINESE["西遊記"]], [CHINESE["紅樓夢"]]),
                   "technical": (["neijing.txt"], ["shanghan.txt", "bencao.txt"])}
 DIGRAPHS = ["ngh", "ng", "zh", "ch", "sh", "gw", "kw", "kh", "ph", "th", "tr", "nh", "gh", "tsh", "ts", "dz"]
 VARIETIES = {"Mandarin": "kMandarin", "Cantonese": "kCantonese", "Sino-Korean": "kKorean",
-             "Sino-Vietnamese": "kVietnamese", "Tang": "kTang"}
+             "Sino-Vietnamese": "kVietnamese", "Tang": "kTang", "Old Mandarin": "old"}
+OLD_MANDARIN = "old"  # 14th-c. approximation (user 2026-12-22): Mandarin, with -n back to -m where Tang has -m
+# (Zhongyuan Yinyun keeps -m, has lost -p -t -k)
 ALPHABETS = {"Latin": "a-z", "Arabic": "\u0621-\u064a", "Hebrew": "\u05d0-\u05ea"}
 HEBREW_FINALS = str.maketrans("ךםןףץ", "כמנפצ")
 TEXTS = {"Arabic": "arabic.txt", "Hebrew": "hebrew.txt"}
@@ -125,8 +127,17 @@ def voynich_word(word, segment):
     return out + [u for onset, rime in syllables for u in onset_rime(onset, rime)]
 
 
+def variety_readings(field):
+    if field != OLD_MANDARIN:
+        return unihan(field)
+    tang = unihan("kTang")
+    readings = {c: bare(r) for c, r in unihan("kMandarin").items()}
+    return {c: r[:-1] + "m" if r.endswith("n") and bare(tang.get(c, "")).endswith("m") else r
+            for c, r in readings.items()}
+
+
 def chinese_stream(files, field, segment):
-    readings = unihan(field)
+    readings = variety_readings(field)
     stream = []
     for character in "".join(han(name) for name in files):
         if segment == "syllables" and character in PARTICLES:
