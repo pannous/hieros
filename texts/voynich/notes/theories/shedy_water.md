@@ -28,3 +28,15 @@
 - zodiac: water signs 1.3 %, others 1.1 %  
 - **Too frequent for one word.** 水 has 2.7 per 1000 characters in 內經, 6.2 in 傷寒論, 5.7 in 本草. Homonyms must carry most of it: 雖 although, 誰 who, 隨 follow, 須 must, 睡 sleep, 歲 year  
 - ol 󿐔󿐚 before the family ("浴水 bath water") stands 58 times, 21.5 expected, but ol 󿐔󿐚 before chedy 󿐌󿐏󿐆󿐉󿐗, chey 󿐌󿐏󿐆󿐗 just as often, 61 against 20.3. So ol 󿐔󿐚 likes all ch 󿐌󿐏 / sh 󿐊󿐏 words, not 水  
+
+## Other words, with the nasal kept  
+probes/shedy_partners.py (+ .out). 52 characters sound like shedy 󿐊󿐏󿐆󿐉󿐗 (s / sh + e, i, a + nasal) in at least three of six dialects. Together they are no more common near 浴 沐 洗 澡 than elsewhere (2.2 % both).  
+- **升 "measure, about a cup"** has the best sound: Tang ɕɨŋ, Dunhuang ɕiŋ, Min and Cantonese siŋ, Hakka ʃin, Wu sen. In 傷寒論 it has 10 per 1000 characters and stands near 水 in 173 of 333 cases (以水五升煮取三升 "boil in five measures of water down to three")  
+- its nearness to bath words (18, expected 2.2) is false: 半夏半升洗 "half a measure of pinellia, rinsed"  
+- **against 升:** it follows a number in 96 % of cases, so nine words cover nearly everything before it. The nine commonest words before shedy 󿐊󿐏󿐆󿐉󿐗 cover only 25 % (244 different words)  
+- 生 "life, raw, fresh", 聲, 身, 山, 先 also fit the sound; none gathers near bath words  
+
+Company of shedy 󿐊󿐏󿐆󿐉󿐗 that chedy 󿐌󿐏󿐆󿐉󿐗 does not share (seen / expected in its own sections, then chedy 󿐌󿐏󿐆󿐉󿐗):  
+- before: qokar 󿐝󿐔󿐢󿐐󿐃 13 / 3.3 (4 / 3.4), dal 󿐉󿐐󿐚 10 / 3.5 (3 / 3.3), dol 󿐉󿐔󿐚 5 / 1.4 (1 / 1.2), otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 5 / 1.8 (1 / 2.3)  
+- after: qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 21 / 5.5 (11 / 5.5), qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 26 / 7.8 (14 / 7.1), qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 24 / 8.0 (14 / 7.6), oteey 󿐔󿐣󿐆󿐆󿐗 5 / 1.7 (0 / 1.9)  
+- so shedy 󿐊󿐏󿐆󿐉󿐗 and chedy 󿐌󿐏󿐆󿐉󿐗 are not simply the same word  
