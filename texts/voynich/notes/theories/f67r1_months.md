@@ -126,3 +126,20 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
   | dalar 󿐉󿐐󿐚󿐐󿐃 (6×) | – | 1.1 | 0.3 | – | – | 0.2 | – | – | candidate sky word |  
 
   Star words with t-r: Sanskrit/Hindi tārā, Middle Persian stārag, Persian sitāra. With d = t, dary reads tari ≈ tārā.  
+
+## Alternative mapping d = q, r = n (user's idea, 2026-12-22; probes/alt_mapping.py, alt_mapping.out)  
+- Ring under it: otalqi · otoki · siaiin · ikis ani · sosaiin · otii qan · ito qaiin · shosam · ikioqi · okol sal · okii san · qalani.  
+- (C) **Merges**: dar and daiin both become qan, although the scribe keeps them apart (300× and 798×, with different section profiles).  
+- (C) **Breaks the Semitic zodiac look-alikes in zodiacs.md**, which all hang on r:  
+  - char/shar ~ shor becomes chan/shan;  
+  - osarsheeeo ~ sarṭan becomes osanshīo;  
+  - orchey ~ aryeh becomes onchəi;  
+  - okary ~ ʿaqrab becomes okani;  
+  - oteesed ~ asad loses its d (otisəq).  
+- (U) What it shows instead is a Turkic/Mongol-looking surface:  
+  - -qan/-an endings: otii qan, ito qaiin, okii san, and on f67r2 itokan, okoqan, tol qan;  
+  - initial iki- ("two"): ikis ani, ikioqi, ikīpolipchi;  
+  - ito ~ it "dog";  
+  - sosaiin ~ sïčqan "mouse";  
+  - otii qan ~ tavïšqan "hare".  
+  But the animal-cycle order doesn't hold: mouse is 1st and hare is 4th, while sosaiin and otii qan stand side by side (5 and 6). The Polo word-set run (12-animal cycle, polo_word_sets.out) found no Turkic animal above chance either.  
