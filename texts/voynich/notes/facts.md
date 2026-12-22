@@ -527,6 +527,27 @@ Frequencies cannot tell k 󿐢 t 󿐣 p 󿐡 f 󿐠 apart, so each of the 24 ass
 - -m words: kam 42 % herbal (n.s.), dam 9 % sky, -m as -n fails; ɣɛm, sim, dem do not occur.  
 - Rerun under all 24 gallows maps (user: the spellings were written for the current map), open syllables allowed the -l/-r mark (道 = to/tol/tor …): every gallows map gives 2–4 hits of 32; the current map is among the best (4). The compounds stay absent under every map: 性寒 0, 太陽 0, 太陰 0, 溫泉 0, 冬至 ≤ 1, 子宮 ≤ 1, 主治 ≤ 3, 北斗 ≤ 3, 月經 ≤ 3, 味苦 ≤ 5, 黃道 ≤ 5 tokens in 37k words. In a Chinese herbal 主治 would stand in nearly every entry.  
 
+## Key fitted by sequence, judged on held-out pages (2026-12-22, probes/key_fit.py)  
+A many-to-one key (Voynich unit → one sound letter of the language, word break allowed) fitted on the odd pages by a letter-trigram model of each language, scored on the even pages as the likelihood of the Voynich units themselves (trigram bits of the mapped text + bits to recover each unit from its letter). Models: 西遊記 read in five Chinese varieties (Unihan), Caesar (Latin), Arabic and Hebrew Wikipedia articles on astronomy, medicine, alchemy and Kabbalah. Calibration: 紅樓夢 and the second halves of the alphabetic texts, disguised by random substitution, solved the same way.  
+
+| text solved | Mandarin | Cantonese | Sino-Korean | Sino-Viet | Tang | Latin | Arabic | Hebrew |  
+|---|---|---|---|---|---|---|---|---|  
+| **Voynich** | 4.005 | 3.943 | 3.892 | 3.920 | 3.787 | **3.751** | 3.864 | 3.766 |  
+| disguised Mandarin | **2.249** | 3.079 | 3.235 | 2.966 | 3.140 | 3.688 | 3.682 | 3.555 |  
+| disguised Cantonese | 3.218 | **2.180** | 3.328 | 3.111 | 3.203 | 3.632 | 3.856 | 3.632 |  
+| disguised Sino-Korean | 3.332 | 3.329 | **2.289** | 3.270 | 3.426 | 3.500 | 3.824 | 3.608 |  
+| disguised Sino-Viet | 3.351 | 3.246 | 3.280 | **2.288** | 3.270 | 3.541 | 3.894 | 3.608 |  
+| disguised Tang | 3.538 | 3.359 | 3.408 | 3.456 | **2.353** | 3.650 | 3.817 | 3.604 |  
+| disguised Latin | 4.702 | 4.657 | 4.525 | 4.573 | 4.625 | **2.788** | 4.480 | 4.189 |  
+| disguised Arabic | 4.941 | 4.916 | 4.735 | 4.854 | 4.828 | 4.709 | **3.174** | 4.424 |  
+| disguised Hebrew | 4.944 | 4.856 | 4.746 | 4.864 | 4.843 | 4.601 | 4.507 | **3.273** |  
+
+(bits per unit on held-out text, lower = better)  
+- The method works: every disguised text picks its own language, by 0.6–1.3 bits, and even the Chinese dialects tell each other apart.  
+- Voynich has no winner: all eight within 0.25 bits, Latin/Hebrew/Tang best, Mandarin worst. Its own trigram model reaches 2.49 bits on the held-out half, so the best language leaves 1.26 bits unexplained; a true match leaves ~0.  
+- The Mandarin key found dy = ng, iin/in/m = n, sh = sh, a = a without help, like our key, but its score is the worst of the eight.  
+- Assumption: one Voynich unit = one sound letter (EVA units with ch, sh, qo, iin, dy, ee, eo as units). A verbose or otherwise re-segmented spelling could hide any language from this test alike.  
+
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 

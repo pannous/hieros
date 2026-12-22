@@ -35,3 +35,4 @@ There is no hard criterion: the dialect is unknown and may be unknowable, and ea
 
 ## Chinese content words by section (2026-12-21)  
 - 草 cho, 花 chain, 水 shey, 根 kain, number words: no section or sequence signal once the Currier A/B spelling effect is controlled (facts.md → Numbers, planets, body and plant words by section). Leads kept open: f67r2 y- words as 月 "month"; 東 oteody and 中 okeody on the sky pages.  
+- Chinese (any variety) as the language under a unit-for-letter key (2026-12-22, probes/key_fit.py): fitted by sequence on half the pages and judged on the other half, no language models the Voynich text like a real match (calibration: true language wins by 0.6–1.3 bits; Voynich: all eight within 0.25, Mandarin worst). Open only if the units are segmented differently.  
