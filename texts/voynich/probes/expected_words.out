@@ -1,0 +1,35 @@
+base shares: sky 11.6% herbal 35.3% recipe 37.1% bio 16.5%
+  -m     甘 kam sweet            herbal current: 28/67  42% p 0.161   k↔t: 22/68  32% p 0.732
+  -m     甘 kam (as -n)          herbal current: 151/1017  15% p 1.000 k↔t: 70/434  16% p 1.000
+  -m     南 nam south            sky    current: 8/91   9% p 0.842    k↔t: 8/91   9% p 0.842
+  -m     南 nam (as -n)          sky    current: 72/1122   6% p 1.000 k↔t: 72/1122   6% p 1.000
+  -m     鹹 ɣɛm salty            herbal current: –                    k↔t: –
+  -m     甜 dem sweet            herbal current: 0/1   0% p 1.000     k↔t: 0/1   0% p 1.000
+  -m     心 sim heart            bio    current: –                    k↔t: –
+  -m     陰 ʔim yin, moon        sky    current: 7/33  21% p 0.080    k↔t: 7/33  21% p 0.080
+  herbal 寒 hán cold             herbal current: 11/19  58% p 0.037   k↔t: 11/19  58% p 0.037
+  herbal 平 píng neutral         herbal current: –                    k↔t: –
+  herbal 性寒 nature cold         herbal current: –                    k↔t: –
+  herbal 味苦 tastes bitter       herbal current: –                    k↔t: 0/1   0% p 1.000
+  herbal 主治 mainly treats       herbal current: –                    k↔t: –
+  herbal 根 gēn root             herbal current: 0/4   0% p 1.000     k↔t: –
+  herbal 莖 jīng stem            herbal current: 75/439  17% p 1.000  k↔t: 44/294  15% p 1.000
+  recipe 錢 qián weight          recipe current: 9/47  19% p 0.998    k↔t: 9/47  19% p 0.998
+  recipe 兩 liǎng weight         recipe current: 15/50  30% p 0.884   k↔t: 15/50  30% p 0.884
+  recipe 分 fēn weight           recipe current: 1/6  17% p 0.938     k↔t: 1/6  17% p 0.938
+  recipe 煎 jiān decoct          recipe current: 267/558  48% p 0.000 k↔t: 145/270  54% p 0.000
+  recipe 湯 tāng decoction       recipe current: 93/294  32% p 0.979  k↔t: 110/439  25% p 1.000
+  recipe 散 sǎn powder           recipe current: 29/67  43% p 0.179   k↔t: 29/67  43% p 0.179
+  sky    宮 gōng house           sky    current: 41/165  25% p 0.000  k↔t: 51/130  39% p 0.000
+  sky    冬至 winter solstice     sky    current: –                    k↔t: –
+  sky    北斗 Dipper              sky    current: –                    k↔t: –
+  sky    黃道 ecliptic            sky    current: –                    k↔t: –
+  sky    太陽 sun                 sky    current: –                    k↔t: –
+  sky    太陰 moon                sky    current: –                    k↔t: –
+  sky    星 xīng (five planets)  sky    current: 22/479   5% p 1.000  k↔t: 22/479   5% p 1.000
+  bio    子宮 womb                bio    current: 0/1   0% p 1.000     k↔t: –
+  bio    月經 menses              bio    current: 1/3  33% p 0.419     k↔t: 1/1 100% p 0.165
+  bio    溫泉 hot spring          bio    current: –                    k↔t: –
+  bio    湯 tāng hot water       bio    current: 116/294  39% p 0.000 k↔t: 215/439  49% p 0.000
+
+items with p < 0.05 in the expected section: current 4, k↔t swapped 4 of 32 (chance ≈ 1.6)

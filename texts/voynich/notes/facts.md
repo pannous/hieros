@@ -519,6 +519,13 @@ Frequencies cannot tell k 󿐢 t 󿐣 p 󿐡 f 󿐠 apart, so each of the 24 ass
 - The 天 test per gallows (same frame, sky share; base 11.6 %): oteey 30 % vs okeey 15 %; otody 61 % vs okody 71 %; oteody 51 % vs okeody 33 %. The sky lean belongs to the o-…(e)ody frame with either k or t; p and f hardly occur in these frames.  
 - (C) Lead, found after looking: oteody/oteeody 󿐔󿐣󿐆󿐔󿐉󿐗 stand in the circle text of 7 of the 12 zodiac pages (f70v1, f70v2, f71r, f72r3, f72v1, f72v3, f73v): 18 of 53 tokens = 34 % on zodiac pages, base 3.4 % (10×). okeody/okeeody: 16 %. With k and t swapped, oteody = koŋ = 宮 gōng "house, palace", the word every Chinese zodiac sign name ends in (白羊宮, 金牛宮 …). With the current map it is toŋ (東 / 同 / 通).  
 
+## Two-consonant words and compounds (2026-12-22, probes/expected_words.py)  
+32 items fixed before looking (-m words in two spellings, herbal formulas, recipe weights and forms, sky compounds, bath words), each under the current map and with k ↔ t swapped; share in the expected section, one-sided binomial.  
+- p < 0.05: 4 of 32 under either map (chance 1.6). Hits: 煎 jiān "decoct" = kaiin 󿐢󿐐󿐀󿐀󿐁 in recipes 48 % (base 37 %, p < 0.001; with k↔t, taiin 54 %); 湯 tāng = tedy in bio 39 % (base 16.5 %; with k↔t, kedy 49 %) but not in recipes (32 % vs 37 %); 宮 = (o)ke(e)ody on sky pages (the earlier lead, not independent); 寒 hán = chain in herbal 58 % (11/19, p 0.037).  
+- kaiin and -edy are Currier-B words, and B fills the bio and recipe pages: these hits are likely the language split, not meaning.  
+- Every compound is absent: 性寒, 味苦, 主治, 冬至, 北斗, 黃道, 太陽, 太陰, 子宮, 溫泉 never occur as adjacent words (0–1 times). Under this key the text has no Chinese two-word terms.  
+- -m words: kam 42 % herbal (n.s.), dam 9 % sky, -m as -n fails; ɣɛm, sim, dem do not occur.  
+
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 
