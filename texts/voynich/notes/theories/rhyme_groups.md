@@ -22,5 +22,5 @@ Endings of all words, by a simple cut before the last vowels (inline count, all 
 󿐗 9.8 %, 󿐐󿐀󿐀󿐁 9.7, 󿐆󿐉󿐗 7.5, 󿐔󿐚 6.9, 󿐐󿐃 6.6, 󿐆󿐗 5.4, 󿐐󿐚 5.0, 󿐔󿐃 4.5, 󿐆󿐆󿐗 4.3, 󿐐󿐀󿐁 4.2, 󿐉󿐗 3.7, 󿐆󿐆󿐉󿐗 2.9, 󿐔 2.3, 󿐐󿐄 1.9, 󿐆󿐔󿐚 1.8, 󿐊 1.5  
 (y, aiin, edy, ol, ar, ey, al, or, eey, ain, dy, eedy, o, am, eol, s)  
 - **The 16 commonest endings cover 78 % of all words.** The size is right for Chinese, but the cut at 16 is ours: the list runs on without a gap  
-- By our key: edy əŋ = 曾/梗, eedy uaŋ = 宕, ody oŋ = 通, ain/aiin uan/ian = 山, am = 咸, ey/eey = 止/蟹 open. No place yet for ol, or, al, ar (24 % with eol): open groups 果 假 流 效, or the old -k and -t (dunhuang.md)  
+- By our key: edy əŋ = 曾/梗, eedy uaŋ = 宕, ody oŋ = 通, ain/aiin uan/ian = 山, am = 咸, ey/eey = 止/蟹 open. No place yet for ol, or, al, ar (25 % with eol): open groups 果 假 流 效, or the old -k and -t (dunhuang.md)  
 - Next: which ending belongs to which group, from how often each group occurs in the five Chinese texts  
