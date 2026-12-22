@@ -1,0 +1,43 @@
+Uyghur letters: 859 characters, 1425 spellings, 17 letters + 3 marks
+  old -p   32 forms: 𐽼 pe 59%, 𐽱 beth 16%, 𐽰 aleph 9%, 𐽶 yodh 9%, 𐽲𐾂 gimel-heth 3%
+  old -t   58 forms: 𐽾 resh 62%, 𐽶 yodh 12%, 𐾀 taw 9%, 𐽳 waw 7%, 𐽸 lamedh 3%
+  old -k  107 forms: 𐽲 gimel-heth 24%, 𐽷 kaph 24%, 𐽳 waw 15%, 𐽲𐾄 gimel-heth 11%, 𐽲𐾂 gimel-heth 9%
+  old -m   61 forms: 𐽹 mem 66%, 𐽺𐾂 nun 20%, 𐽰 aleph 11%, 𐽲 gimel-heth 2%, 𐽶 yodh 2%
+  old -n  229 forms: 𐽺𐾂 nun 86%, 𐽶 yodh 4%, 𐽹 mem 3%, 𐽷 kaph 2%, 𐽳 waw 2%
+  old -ŋ  330 forms: 𐽲 gimel-heth 33%, 𐽳 waw 22%, 𐽷 kaph 17%, 𐽶 yodh 15%, 𐽺𐾂 nun 9%
+Tibetan letters: 1396 characters, 2504 spellings, 45 letters + 6 marks
+  old -p   57 forms: བ ba 75%, ྀ tibetan vowel sign reversed i 5%, ི tibetan vowel sign i 4%, མ ma 4%, ེ tibetan vowel sign e 2%
+  old -t  115 forms: ར ra 79%, ད da 4%, ི tibetan vowel sign i 3%, ས sa 3%, བ ba 2%
+  old -k  195 forms: ག ga 90%, ོ tibetan vowel sign o 2%, ུ tibetan vowel sign u 2%, ས sa 2%, ི tibetan vowel sign i 2%
+  old -m   81 forms: མ ma 90%, ན na 5%, ྷ ha 1%, ས sa 1%, ག ga 1%
+  old -n  376 forms: ན na 93%, ང nga 2%, ེ tibetan vowel sign e 1%, མ ma 1%, ག ga 1%
+  old -ŋ  438 forms: ང nga 71%, ེ tibetan vowel sign e 12%, ོ tibetan vowel sign o 10%, ི tibetan vowel sign i 3%, ུ tibetan vowel sign u 2%
+
+20483 syllables of the medical text known to all (41%, 345 characters)
+                                     kinds used onc top-10 s   length length s    h1-h2       h2 start-en same twi near-sam
+Voynich A: our cut, signs          568.000    0.489    0.339    2.296    0.983    1.388    2.345    0.076    0.008    0.118
+Voynich B: our cut, signs          432.000    0.454    0.363    2.116    0.930    1.451    2.314    0.138    0.005    0.082
+Voynich A: our cut, our sounds     570.000    0.489    0.336    2.415    1.143    1.510    2.363    0.085    0.008    0.129
+Voynich B: our cut, our sounds     426.000    0.448    0.364    2.346    1.170    1.584    2.302    0.171    0.005    0.079
+Voynich A: vowel cut, signs        819.000    0.590    0.308    2.627    0.952    1.362    2.441    0.095    0.010    0.091
+Voynich B: vowel cut, signs        756.000    0.586    0.302    2.527    1.005    1.456    2.423    0.117    0.005    0.058
+Uyghur letters                     215.000    0.181    0.371    2.921    0.956    1.465    2.168    0.182    0.032    0.096
+Uyghur, dots left out              201.000    0.139    0.371    2.557    0.693    1.041    2.313    0.175    0.031    0.153
+Tibetan letters                    413.000    0.206    0.185    2.610    0.778    1.623    2.643    0.274    0.016    0.051
+Min (Taiwan)                       176.000    0.142    0.354    3.144    1.040    1.337    2.194    0.284    0.038    0.048
+Wu (Shanghai)                      155.000    0.135    0.403    2.960    0.819    1.706    1.996    0.303    0.038    0.052
+Hakka (Meixian, 1900s)             167.000    0.126    0.391    3.086    0.988    1.386    2.115    0.236    0.040    0.050
+Cantonese                          177.000    0.141    0.370    3.331    1.175    1.691    2.241    0.267    0.036    0.018
+Tang                               196.000    0.179    0.354    3.082    0.909    1.553    2.309    0.348    0.033    0.043
+
+letter keys, 17 units each, 6 seeds: median bits per unit odd→even, even→odd (lowest … highest)
+Arabic                     3.539 3.495  (3.490 … 3.640)
+Min (Taiwan)               3.522 3.576  (3.509 … 3.695)
+Wu (Shanghai)              3.603 3.599  (3.557 … 3.642)
+Cantonese                  3.591 3.627  (3.561 … 3.709)
+Latin                      3.677 3.601  (3.570 … 3.710)
+Hakka (Meixian, 1900s)     3.634 3.649  (3.604 … 3.700)
+Tibetan letters            3.645 3.701  (3.617 … 3.758)
+Tang                       3.739 3.694  (3.650 … 3.787)
+Uyghur, dots left out      3.809 3.779  (3.744 … 3.862)
+Uyghur letters             3.810 3.816  (3.773 … 3.906)

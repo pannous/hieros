@@ -4,3 +4,4 @@
 - TODO rerun older Voynich probe outputs after the drawing-gap fix in probes/voynich_corpus.py (2026-12-22): words beside a drawing were fused; first those on long/foreign words, key fits and herbal pages  
 - TODO Min, Wu, Hakka, Cantonese, Tang (probes/chinese_varieties.py CORE) and tolerant matching also in affricate_slots, calendar_names, sound_classes, syllable_ideas, hidden_characters (2026-12-22); done in key_fit  
 - TODO probes/chinese_varieties.py: about 780 of 1,880 dialect tables are too small, misread or not readable by the loader (e.g. 上海老派)  
+- TODO type off the 15 leaves of Chinese in Uyghur letters (probes/data/foreign_spellings/uyghur/kyoto_87993…pdf), then repeat word lengths, endings and key fit on them (2026-12-22, notes/theories/uyghur.md)  

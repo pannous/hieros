@@ -98,12 +98,12 @@ Uses the user's Greek alignment in number_abc_mapping.txt (󿐔 = 0/ω, 󿐚 = �
   - The Persian transcriptions record Old Mandarin colloquially. Spellings vary by speaker: some match the capital, some mix in southern features, and the stop codas are inconsistent (Shen Zhongwei, A Phonological History of Chinese, 2020, ch. 8). https://www.cambridge.org/core/books/abs/phonological-history-of-chinese/old-mandarin-the-persian-transcriptions/51D4DE93096B6ED84F10C7FA3546F37A  
 - **Rashid's History of China** spells titles as words: chingsang 丞相, finjan 平章, Sin Shin 先生.  
 - **'Phags-pa (Menggu Ziyun)**: no tones; homophones differing in tone are spelled alike; stop codas gone (獨 = 毒 = tu); one block per syllable. https://babelstone.co.uk/Phags-pa/MengguZiyun.html  
-- **Old Uyghur script**: whole Chinese texts (the Thousand Character Classic) written phonetically, one syllable at a time, in a northwestern dialect. https://www.orientalstudies.ru/eng/images/pdf/p_wmo_2_2015_01_umemura_zieme.pdf  
+- **Old Uyghur script**: whole Chinese texts (the Thousand Character Classic) written phonetically, one to three syllables to a word, in a northwestern dialect. https://www.orientalstudies.ru/eng/images/pdf/p_wmo_2_2015_01_umemura_zieme.pdf  
 - **No Chinese** in the Rasulid Hexaglot, and none in the Codex Cumanicus [unverified]. The Hua-Yi yiyu (1389) writes Mongolian in Chinese characters, the reverse direction.  
 - The only Persian-route proposal for the Voynich manuscript is a blog (voynichrevisionist.com, 2025); there is no peer-reviewed work.  
 - **For the hypothesis:**  
   - Toneless spelling was the norm in every period system.  
-  - Syllables were written apart there, whereas Voynich words join one or two syllables.  
+  - Syllables were written apart in 'Phags-pa, but Yuan Uyghur-letter sutras join 1–3 syllables to a word, as Voynich words seem to do (uyghur.md).  
   - Stop codas were gone in Old Mandarin and only partly kept in the Persian spellings.  
   - The one illustrated Chinese medical book in the Ilkhanate has anatomy and pulse charts, no herbal.  
 

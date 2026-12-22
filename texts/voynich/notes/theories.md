@@ -2,6 +2,12 @@
 Reasonable open proposals we follow or keep in play. One line each; details in theories/.  
 Theories we don't follow and refuted ones: Negatives/bad_theories.md.  
 
+## ★ Best leads (2026-12-22)  
+- [Nasal endings in the right ballpark](theories/nasal_endings.md): ŋ 18.1 %, n 16.0 %, m 2.6 % of words, as in Chinese  
+- [Dunhuang](theories/dunhuang.md): Chinese in Tibetan letters, 8th–10th c.; old -t written -r  
+- [Old Uyghur](theories/uyghur.md): 17–18 letters like the f57v ring; whole Chinese sutras written in it in Yuan times, 1–3 syllables to a word  
+- [Chinese in Arabic letters](theories/arabic_chinese.md): Tabriz 1313 and Xiao'erjing  
+
 ## What the text is  
 - [natural language, phonetic](theories/natural_language_phonetic.md): real language in an invented script  
 - [verbose cipher](theories/verbose_cipher.md): one sound/letter → several glyphs (aiin, ch, qo as units)  

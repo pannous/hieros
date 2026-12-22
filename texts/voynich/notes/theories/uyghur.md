@@ -1,0 +1,50 @@
+# ★ Old Uyghur: the second very good lead (U)  
+User: Uyghur has a 17–18 letter alphabet, and so has the f57v ring, even if it looks different; not everything matches, but close enough.  
+
+## What matches  
+1. **Number of signs.** Unicode proposal L2/20-191 (2020): 18 letters, the first 17 "basic"; the 2018 proposal had 17; Clauson: "all the eighteen letters". Ring: 17, or 18 with one sign split. The attested spellings of Chinese use exactly 17 different letters, not counting dots (859 characters, 1,425 spellings).  
+2. **Whole Chinese texts exist in this alphabet**, from the Yuan period, Polo's time: 15 leaves in St. Petersburg, U 5335 in Berlin (Shōgaito). Monks read Chinese sutras aloud this way.  
+3. **They wrote words, not single syllables.** Page SI Kr. IV 266: t'ycwnk 大中, kyncwnk 顕中, cy'wqwd'y 持於廣大. This corrects our older note that syllables always stood apart.  
+
+| syllables per word | 1 | 2 | 3 | 4 |  
+|---|---|---|---|---|  
+| Uyghur page (82 words) | 33 % | 52 % | 13 % | 1 % |  
+| Voynich B, our cut | 41 % | 49 % | 9 % | 1 % |  
+| Voynich A, our cut | 53 % | 38 % | 8 % | 1 % |  
+| Voynich, plain vowel cut | 66 % | 30 % | 3 % | 0 % |  
+
+4. **ŋ is written with two letters**, n + g or n + k (49 % of the spellings of old -ŋ), like the two signs of our -dy 󿐉󿐗 = ŋ, where d is already N.  
+5. **Endings of the page:** y (i) 34 %, n 18 %, w (o/u) 16 %, nk (ŋ) 13 %. Voynich: -y 󿐗 22.5 %, -dy 󿐉󿐗 18.1 %, -iin 󿐀󿐀󿐁/-in 󿐀󿐁 16.0 %. The commonest ending is an i-sound in both if final y is iᵝ.  
+6. **Teeth.** Uyghur a (aleph) and n are the same small stroke inside a word, and only the end of the word tells them apart: compare -ain 󿐐󿐀󿐁, -aiin 󿐐󿐀󿐀󿐁, where strokes are counted before a tailed end sign.  
+7. **A silent letter at the start.** Words beginning with o/u are written aleph + w. That is a sign which stands only at the start before one vowel, as q does before o in qo- 󿐝󿐔. (C, untested)  
+
+## What does not match  
+- letter key: Uyghur spellings fit Voynich **worst** of ten models (3.81 bits; Arabic 3.52, Min 3.55, Latin 3.64). So the text is not simply Uyghur letters in disguise, at least not this mix of spellings and centuries  
+- the letter shapes differ  
+- words of the page have 4.8 letters, Voynich words 3.6  
+- nothing in the page ends like -l 󿐚 and -r 󿐃 (30 % of Voynich words); -r is 1 %  
+- low letter predictability (h2 2.18 on the page, Voynich 1.9–2.0) is shared by Chinese in every spelling (2.16–2.51), other languages 2.6–3.0: it supports Chinese, not Uyghur  
+- point 3 depends on our cut (o- as a syllable), on one page, ± 5 points, damaged words left out  
+- points 4–7 were found by looking for likenesses, so they are ideas to test, not evidence  
+
+## Also useful  
+- reading tradition: m- without a nasal ending became p/b (蜜 pyr, 默 pyk), n- became t/d (南 t'm), -ŋ was lost after a and e (當 tw, 長 cw, 明 my) but kept in 中 cwnk  
+- this could explain why the Voynich text has no clear sign for m- (C)  
+
+## Next  
+- type off the 15 leaves of the Kyoto paper (its text layer is too noisy to use) and repeat the word and ending counts on ~10 × more text  
+- key fit against this running text instead of the mixed word list  
+- test q as a silent start letter  
+
+## Data in probes/data/foreign_spellings/uyghur/  
+| file | what |  
+|---|---|  
+| Shogaito_Ondoku_Kundoku.pdf | English; the clean page and the sound rules — https://www.jstage.jst.go.jp/article/gengo/Supplement.1/0/Supplement.1_155/_pdf |  
+| kyoto_87993 …, kyoto_260261 … | Shōgaito: the Chinese sutras in Uyghur script, 98 + 31 pages — https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/87993 |  
+| kyoto_87799 …, 87789 …, 87839 … | 禮懺文, Āgama, Thousand Character Classic |  
+| Wilkens_Handwoerterbuch_CC-BY-SA.pdf | whole Old Uyghur dictionary — https://doi.org/10.17875/gup2021-1590 |  
+| Pandey_L2_20-191 …, L2_18-126 … | alphabet, letter forms — https://www.unicode.org/L2/L2020/20191-old-uyghur.pdf |  
+| ../../mcpdict/突厥-回鶻文唐宋西北方音.tsv | 1,819 spellings with letters and source |  
+
+Not obtained: Berlin U 5335 edition (Brepols 2015, print), VOHD XIII,25 medical catalogue and Danka on the abecedaries (servers sent error pages).  
+Probes: silk_road_scripts.py, uyghur_sutra_page.py (+ .out)  
