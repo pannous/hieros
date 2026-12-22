@@ -1,0 +1,75 @@
+check: 江K江 東T通 冬T通 鍾TS通 陽0宕 唐T宕 庚K梗 清TS梗 青TS梗 蒸TS曾 登T曾 真TS臻 文N臻 魂K臻 元NG山 寒K山 山S山 先S山 侵TS深 覃T咸 鹽0咸 之TS止 支TS止 微N止 魚NG遇 虞NG遇 模N遇 齊TS蟹 祭TS蟹 灰K蟹 咍K蟹 蕭S效 豪K效 歌K果 戈K果 麻N假 尤0流 侯K流 幽0流 學K江ʔ 木N通ʔ 白P梗ʔ 石S梗ʔ 直TS曾ʔ 北P曾ʔ 日R臻ʔ 月NG山ʔ 八P山ʔ 十S深ʔ 葉0咸ʔ
+
+23206 one-syllable words, 15812 longer ones left out; 23 endings with 150+ words cover 91%
+
+## 1 sizes, largest first
+  16 groups   14.3% 10.4% 9.2% 8.7% 8.4% 7.8% 6.7% 6.6% 6.1% 5.7% 4.8% 4.3% 2.4% 2.3% 2.0% 0.2%
+  16 endings  12.0% 9.0% 7.5% 7.4% 6.3% 5.8% 5.3% 5.1% 5.1% 4.6% 3.8% 2.5% 2.4% 2.2% 1.7% 1.6%
+  黃帝內經: 通3.6% 江0.1% 宕5.7% 梗4.6% 曾0.8% 臻4.1% 山6.2% 深2.7% 咸1.1% 止22.2% 遇9.6% 蟹6.5% 效2.8% 果1.9% 假6.1% 流5.7% 通ʔ1.7% 宕ʔ0.8% 梗ʔ2.7% 曾ʔ2.6% 臻ʔ2.6% 山ʔ4.1% 深ʔ1.1% 咸ʔ0.6%
+  傷寒論: 通2.8% 江0.1% 宕8.1% 梗3.8% 曾1.6% 臻3.6% 山7.6% 深1.9% 咸2.5% 止19.2% 遇8.7% 蟹5.5% 效3.1% 果1.5% 假7.0% 流5.4% 通ʔ2.7% 宕ʔ0.8% 梗ʔ2.7% 曾ʔ1.5% 臻ʔ4.2% 山ʔ3.8% 深ʔ1.1% 咸ʔ0.6%
+  本草: 通5.4% 江0.0% 宕4.5% 梗8.0% 曾0.6% 臻4.6% 山10.5% 深1.4% 咸1.5% 止17.5% 遇11.3% 蟹3.7% 效2.9% 果0.9% 假3.0% 流4.7% 通ʔ6.1% 宕ʔ0.7% 梗ʔ3.9% 曾ʔ0.8% 臻ʔ3.4% 山ʔ3.4% 深ʔ0.8% 咸ʔ0.2%
+  西遊記: 通3.3% 江0.4% 宕7.1% 梗4.3% 曾1.2% 臻4.8% 山9.3% 深1.5% 咸1.7% 止12.4% 遇7.5% 蟹8.9% 效8.7% 果7.1% 假4.8% 流6.4% 通ʔ0.8% 宕ʔ0.9% 梗ʔ1.7% 曾ʔ1.5% 臻ʔ2.6% 山ʔ1.5% 深ʔ0.6% 咸ʔ0.6%
+  紅樓夢: 通2.4% 江0.1% 宕5.2% 梗3.0% 曾0.5% 臻6.3% 山9.0% 深1.3% 咸1.2% 止13.9% 遇7.5% 蟹10.2% 效10.4% 果5.7% 假4.5% 流7.0% 通ʔ1.5% 宕ʔ0.5% 梗ʔ2.8% 曾ʔ1.0% 臻ʔ3.2% 山ʔ1.1% 深ʔ1.0% 咸ʔ0.5%
+
+## 2 do first sounds and endings go together as in Chinese?
+Voynich: mean match 0.56; first sounds dealt at random 0.66, at least as good 97.6%
+Voynich A: mean match 0.59; first sounds dealt at random 0.70, at least as good 94.3%
+Voynich B: mean match 0.61; first sounds dealt at random 0.67, at least as good 90.3%
+Voynich, ch = h and aspirates, k also plain affricates: mean match 0.55; first sounds dealt at random 0.66, at least as good 98.2%
+  control 傷寒論, 0% noise: passes the 5 % line in 100% of copies, 42% of its groups found again
+  control 傷寒論, 20% noise: passes the 5 % line in 22% of copies, 44% of its groups found again
+  control 傷寒論, 40% noise: passes the 5 % line in 35% of copies, 37% of its groups found again
+  control 傷寒論, 60% noise: passes the 5 % line in 25% of copies, 22% of its groups found again
+
+## 3 best groups per ending (-1 … 1), * = our key; A and B = best group in each half
+  aiin  󿐐󿐀󿐀󿐁 12.0%  果 +0.39  臻 +0.32  臻ʔ +0.22  宕ʔ +0.20   key 山 山+0.18(rank 5)   A:果 B:臻   after N+0.9 R+0.2
+  ol    󿐔󿐚  9.0%  臻ʔ +0.56  流 +0.55  假 +0.42  曾 +0.36   key –    A:通 B:臻ʔ   after 0+0.6 TS+0.3
+  edy   󿐆󿐉󿐗  7.5%  曾* +0.59  梗* +0.56  深ʔ +0.51  曾ʔ +0.47   key 曾梗 曾+0.59(rank 1) 梗+0.56(rank 2)   A:通ʔ B:梗   after TS+0.5 S+0.5
+  ar    󿐐󿐃  7.4%  果 +0.41  臻ʔ +0.37  梗ʔ +0.21  山 +0.18   key –    A:果 B:果   after N+0.7 0+0.2
+  y     󿐗  6.3%  效 +0.70  咸ʔ +0.63  梗ʔ +0.48  通 +0.43   key –    A:咸ʔ B:效   after T+0.5 L+0.4
+  al    󿐐󿐚  5.8%  果 +0.58  宕ʔ +0.45  山 +0.33  咸ʔ +0.27   key –    A:果 B:果   after N+0.6 K+0.3
+  or    󿐔󿐃  5.3%  臻ʔ +0.47  流 +0.40  效 +0.26  曾 +0.26   key –    A:通 B:臻ʔ   after 0+0.6 L+0.4
+  eey   󿐆󿐆󿐗  5.1%  江 +0.64  宕ʔ +0.49  咸ʔ +0.49  曾ʔ +0.40   key 止 止-0.17(rank 19)   A:江 B:江   after K+0.7 T+0.2
+  ain   󿐐󿐀󿐁  5.1%  宕ʔ +0.70  果 +0.59  山* +0.40  江 +0.22   key 山 山+0.40(rank 3)   A:果 B:宕ʔ   after K+0.6 N+0.4
+  ey    󿐆󿐗  4.6%  曾 +0.61  梗 +0.60  止* +0.51  深ʔ +0.48   key 止 止+0.51(rank 3)   A:江 B:梗   after TS+0.6 S+0.5
+  eedy  󿐆󿐆󿐉󿐗  3.8%  宕ʔ +0.62  咸ʔ +0.59  江 +0.58  果 +0.43   key 宕 宕-0.17(rank 19)   A:通ʔ B:咸ʔ   after K+0.8 T+0.2
+  o     󿐔  2.5%  曾 +0.62  臻ʔ +0.54  宕 +0.54  深 +0.45   key –    A:曾 B:臻ʔ   after 0+0.6 S+0.4
+  dy    󿐉󿐗  2.4%  臻ʔ +0.39  通ʔ +0.32  假 +0.26  止 +0.26   key 宕 宕+0.11(rank 8)   A:臻ʔ B:止   after 0+0.5 L+0.5
+  eol   󿐆󿐔󿐚  2.2%  梗 +0.53  曾 +0.49  止 +0.47  通 +0.45   key –    A:江 B:止   after TS+0.6 S+0.3
+  am    󿐐󿐄  1.7%  臻 +0.56  臻ʔ +0.33  果 +0.27  梗ʔ +0.15   key 咸 咸-0.26(rank 17)   A:臻 B:臻   after N+0.6 R+0.5
+  air   󿐐󿐀󿐃  1.6%  果 +0.41  臻ʔ +0.29  山 +0.25  通ʔ +0.24   key –    A:果 B:山ʔ   after N+0.8 NG+0.1
+  s     󿐊  1.5%  臻ʔ +0.89  假 +0.65  流 +0.51  山ʔ +0.30   key –    A:臻ʔ B:臻ʔ   after 0+0.9 NG-0.0
+  ody   󿐔󿐉󿐗  1.5%  曾* +0.56  通* +0.52  曾ʔ +0.49  止 +0.38   key 通曾梗 通+0.52(rank 2) 曾+0.56(rank 1) 梗+0.17(rank 6)   A:曾 B:曾   after TS+0.6 T+0.3
+  eody  󿐆󿐔󿐉󿐗  1.4%  曾ʔ +0.62  通 +0.59  江 +0.42  咸ʔ +0.38   key –    A:江 B:通   after TS+0.5 T+0.3
+  l     󿐚  1.2%  臻ʔ +0.86  假 +0.62  流 +0.44  山ʔ +0.23   key –    A:臻ʔ B:臻ʔ   after 0+0.9 NG+0.1
+  eor   󿐆󿐔󿐃  1.0%  止 +0.59  梗 +0.55  通 +0.47  曾 +0.46   key –    A:江 B:梗   after TS+0.8 S+0.3
+  eo    󿐆󿐔  0.9%  梗 +0.56  曾 +0.53  止 +0.51  通 +0.45   key –    A:曾 B:止   after TS+0.7 S+0.4
+  r     󿐃  0.8%  臻ʔ +0.80  假 +0.52  流 +0.44  山ʔ +0.22   key –    A:臻ʔ B:臻ʔ   after 0+0.8 L+0.2
+  our key +0.23; groups dealt at random +0.06, at least as good 7.6%
+
+## 4 do -l and -r endings lean like open groups or like old -k -t -p?
+  ol    open +0.01  stop +0.24  nasal -0.19
+  or    open +0.15  stop +0.18  nasal -0.30
+  al    open -0.19  stop +0.30  nasal -0.04
+  ar    open -0.15  stop +0.39  nasal -0.15
+  eol   open +0.18  stop -0.51  nasal +0.20
+  eor   open +0.20  stop -0.55  nasal +0.22
+  y     open +0.18  stop +0.40  nasal -0.51
+  ey    open +0.12  stop -0.50  nasal +0.26
+  eey   open +0.11  stop -0.28  nasal +0.10
+  o     open -0.14  stop +0.16  nasal +0.02
+  edy   open +0.13  stop -0.45  nasal +0.21
+  eedy  open +0.03  stop -0.07  nasal +0.02
+  dy    open +0.28  stop +0.02  nasal -0.31
+  ody   open +0.11  stop -0.00  nasal -0.11
+  aiin  open -0.14  stop +0.02  nasal +0.14
+  ain   open -0.18  stop -0.06  nasal +0.24
+  am    open -0.32  stop +0.33  nasal +0.08
+
+## 5 a or o? share of a before the same last letter, by first sound (e-less endings and eo together)
+  -l: P 25% (67), T 43% (538), K 50% (774), N 70% (381), S 16% (433), TS 8% (628), L 21% (72), R 48% (61), 0 27% (985)
+  -r: P 51% (59), T 63% (435), K 70% (516), N 82% (438), S 38% (314), TS 22% (401), L 28% (96), R 52% (48), 0 50% (854)
+  likeness of the first sounds (1 = same): al–ar +0.88, al–am +0.76, ar–am +0.80, ar–aiin +0.88, ol–or +0.91, eol–eor +0.96, ol–al -0.63, or–ar -0.20, edy–ey +0.98, eedy–eey +0.94
+  Chinese groups with the same vowel: 宕–山 -0.55, 山–咸 -0.25, 宕–咸 +0.71, 山–蟹 -0.18, 山–效 -0.24, 宕–果 -0.58, 臻–曾 -0.05, 臻–深 -0.14, 山–山ʔ +0.35, 臻–臻ʔ +0.36, 宕–宕ʔ -0.14
+  Chinese groups with each other: median -0.10, above 0.8 in 1% of pairs
+  Voynich endings with each other: median -0.12, above 0.8 in 13% of pairs
