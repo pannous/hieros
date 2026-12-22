@@ -1,0 +1,123 @@
+
+Latin (Caesar): 30880 words, 1830 lines; classes as spelling families: 1.62× (1 = not at all); 25 most frequent, most even first
+word        share    DP class joins likes  start    end
+in          2.39%  0.12     5     0.57 ( 143)   2.7%   0.0%
+ad          1.54%  0.16     5     0.86 ( 104)   2.7%   0.0%
+et          1.65%  0.20     1     0.76 (  43)   0.2%   0.0%
+cum         1.28%  0.20     1     1.00 (  97)   9.4%   0.0%
+ut          0.82%  0.20     1     0.62 (  39)   1.2%   0.0%
+se          0.78%  0.20    10     1.05 (  54)   0.4%   0.0%
+atque       0.98%  0.21     1     1.62 (  30)   1.3%   0.0%
+quod        0.73%  0.23     0     0.43 (  38)  12.9%   0.0%
+non         0.64%  0.23     4     1.25 (  26)   8.0%   0.0%
+ex          0.97%  0.23     5     0.53 (  77)   4.3%   0.0%
+qui         0.69%  0.24     1     0.43 (  38)   7.5%   0.0%
+ab          0.78%  0.24     5     0.66 (  49)   3.3%   0.0%
+quae        0.51%  0.25     1     0.00 (  24)  10.8%   0.0%
+ne          0.41%  0.29     1     0.00 (  13)   7.1%   0.0%
+neque       0.43%  0.30     1     0.48 (  17)  12.0%   0.0%
+omnibus     0.35%  0.31     2     0.21 (  39)   3.7%   0.0%
+esse        0.42%  0.32     8     0.54 (  15)   0.8%   4.7%
+caesar      0.44%  0.32     0     0.58 (  28)  25.9%   2.2%
+de          0.43%  0.34     5     0.30 (  27)   3.7%   0.0%
+quam        0.37%  0.34     8     0.48 (  17)   4.4%   0.0%
+eo          0.34%  0.35     0     0.48 (  34)  18.1%   0.0%
+omnes       0.35%  0.36     1     0.25 (  33)   5.5%   0.0%
+ac          0.35%  0.37     0     0.00 (   5)  10.3%   0.0%
+est         0.39%  0.43     3     0.68 (  12)   0.8%  13.2%
+aut         0.38%  0.48     1     1.62 (   5)   0.9%   0.0%
+classes (most frequent members):
+   1: et cum atque ut qui quae neque ne aut omnes tamen ante quid celeriter
+   0: quod caesar ac eo si his sed erat quo hoc quibus ipse qua haec
+   5: in ad ex ab de a per pro inter iam rei sine belli sub
+  10: se eius hostium hostes legiones caesarem eum militum eos fines bellum suos oppidum exercitum
+   7: re sibi tempore caesaris eis legionibus numero die equitatu praesidio hostibus proelio una periculo
+   3: est rebus sunt esset erant milites res civitates passuum pars sua animo facere nostros
+   2: omnibus loco castris parte suis copiis consilio oppido omni hibernis reliquis fuga civitatibus partibus
+   4: non eorum id galliae ea omnium rem autem hominum eadem nulla animi impetum
+   9: iubet posse posset mittit possent equitum consilium imperat proficiscitur rerum superiore constituit pervenit videretur
+  11: castra locum partem locis gallia bello finibus unum partes dies milibus galliam vallo hiberna
+   8: esse quam causa etiam circiter legatos minus loci uti multitudo prope paene nullum
+   6: milia longius quidem enim fere tempus suo castrorum amplius spatio longe
+
+Chinese (西遊記, characters): 588708 words, 118476 lines; classes as spelling families: nan× (1 = not at all); 25 most frequent, most even first
+word        share    DP class joins likes  start    end
+道           1.88%  0.29     1     1.42 ( 358)   6.9%  91.5%
+不           1.51%  0.29     5     0.63 (3103)  29.8%   3.4%
+那           1.27%  0.30     3     0.28 (2234)  52.2%   4.1%
+一           1.36%  0.31     3     0.93 (2689)  22.7%   3.5%
+了           1.32%  0.35     9     0.22 (1629)   3.6%  38.8%
+來           1.02%  0.36     9     1.27 (2049)   5.4%  42.4%
+是           1.10%  0.36     4     1.40 (3379)  11.3%  11.4%
+行           0.96%  0.39     0     2.25 (1196)  62.5%   8.5%
+我           1.23%  0.41     5     1.31 (2038)  48.0%   9.0%
+個           0.97%  0.41     3     0.93 (3017)   2.9%   7.4%
+得           0.65%  0.41     8     0.97 (1526)   4.1%  12.4%
+有           0.76%  0.42     4     0.82 (1995)  20.6%   5.8%
+上           0.63%  0.42     9     0.59 (1085)  10.5%  21.4%
+這           0.65%  0.42     3     0.74 (1301)  49.1%   2.8%
+的           0.92%  0.43     9     1.03 (1616)   3.5%  21.6%
+者           0.85%  0.43     2     0.12 (3325)   2.6%  14.9%
+大           0.72%  0.43     0     1.96 (1725)  26.7%   6.9%
+見           0.58%  0.44     4     0.88 (1954)  14.6%  13.5%
+在           0.57%  0.45     4     0.72 (1325)  10.3%   5.8%
+他           0.98%  0.46     5     1.30 (1828)  31.4%  13.5%
+去           0.63%  0.46     9     1.14 (1361)   6.0%  42.1%
+你           0.94%  0.48     5     1.21 (1026)  60.4%   9.4%
+人           0.57%  0.49    10     1.02 (1128)   6.9%  27.7%
+三           0.57%  0.50     3     1.30 (1131)  44.5%   2.7%
+老           0.58%  0.52     0     0.38 (1430)  31.5%   6.8%
+classes (most frequent members):
+   5: 不 我 他 你 也 又 只 就 卻 怎 們 正 還 都
+  10: 人 裏 頭 此 兒 父 中 身 時 心 何 日 言 家
+   9: 了 來 的 上 去 下 之 出 看 前 無 麼 生 回
+   4: 是 有 見 在 著 與 將 如 把 等 到 和 教 為
+   0: 行 大 老 天 師 八 小 唐 長 金 眾 沙 國 西
+   3: 一 那 個 這 三 兩 二 十 甚 真 四 五 幾 千
+   2: 者 子 僧 王 妖 戒 聖 藏 怪 孫 精 仙 魔 官
+  11: 說 打 叫 走 笑 吃 做 聽 問 變 聞 取 拜 坐
+   1: 道 寶 菩 罷 哩 花 悟 玉 呵 白 衣 性 香 鐵
+   8: 得 好 要 知 住 多 過 分 敢 曾 會 能 死 用
+   6: 山 門 手 馬 水 空 雲 洞 宮 朝 海 殿 城 石
+   7: 即 而 急 徑 飛 快 跳
+
+Voynich: 38255 words, 5385 lines; classes as spelling families: 2.39× (1 = not at all); 25 most frequent, most even first
+word        share    DP class joins likes  start    end
+aiin        1.30%  0.36    10     0.68 ( 192)   0.0%   8.3%
+daiin       2.09%  0.36     2     1.36 ( 179)  20.2%  16.2%
+ol          1.44%  0.38     1     1.41 ( 237)   5.8%   7.4%
+chey        0.91%  0.39     1     0.98 ( 145)   1.7%   5.4%
+y           0.77%  0.39     2     0.98 (  67)  25.1%  15.9%
+dar         0.78%  0.41     1     1.75 (  85)  13.7%  15.3%
+ar          1.04%  0.42    10     1.05 ( 147)   1.0%   7.8%
+or          0.99%  0.42    10     0.89 ( 141)   8.7%   4.8%
+chedy       1.31%  0.43     1     1.55 ( 246)   1.4%   7.0%
+s           0.81%  0.47     5     1.13 ( 105)   9.4%  14.2%
+okaiin      0.56%  0.47     1     1.53 (  74)   8.9%   8.5%
+al          0.67%  0.48    10     0.99 (  96)   0.4%  11.3%
+dal         0.60%  0.48     1     1.10 (  65)   3.5%  21.2%
+chol        0.99%  0.48     7     1.40 ( 161)   5.0%   1.3%
+shey        0.71%  0.49     1     1.05 ( 102)   2.2%   4.8%
+qokeey      0.80%  0.49     4     1.62 ( 121)  10.4%   3.6%
+o           0.50%  0.50     5     0.69 (  52)  18.1%   8.3%
+dy          0.61%  0.51     0     1.85 (  45)   0.9%  42.9%
+qokaiin     0.69%  0.51     4     2.15 ( 116)  10.9%   4.5%
+shedy       1.13%  0.52     1     1.57 ( 227)   1.6%   5.1%
+qokal       0.51%  0.56     4     1.76 (  88)   8.7%   7.7%
+qokeedy     0.79%  0.56     4     2.09 ( 134)  10.6%   1.3%
+qokedy      0.70%  0.59     4     1.87 ( 127)   7.4%   3.7%
+qokain      0.73%  0.62     4     2.79 ( 130)   9.0%   3.6%
+chor        0.52%  0.66    10     1.64 (  58)   6.1%   3.5%
+classes (most frequent members):
+   1: ol chedy shedy chey dar shey dal okaiin cheol otedy okal otaiin sheey oteey
+   2: daiin y dain shol dol shor oky shy qoty otol okol qokchy dor odaiin
+   4: qokeey qokeedy qokain qokedy qokaiin qokal okeey qokar qoky qol lchedy qokey qokol qotedy
+  10: aiin ar or al chor cheey ain cheor air cheo cho chear sheo sheor
+   5: s o saiin sho dair sar sain sol qo sor taiin tol tar lor
+   0: dy cheody am dam oly otam chaiin ody olchedy okam otchdy olor oldy aly
+   7: chol chy cthy cthol cthor kchy tchy ckhey she kchol keol ckhol ty
+  11: l kaiin raiin keedy keey lchey lkaiin kedy lkeey lkeedy lkain ky okeeey qotchdy
+   9: r otar char qotar kar ches kain chees lkar kal chdar shear keody
+   6: olkeey pchedy tchedy dshedy otchedy ykeedy yteey yteedy qokchey okchdy dchedy olchey qotey olshedy
+   8: qotol qoteey okchey okeo
+   3: daly lkedy qokam ldy rol

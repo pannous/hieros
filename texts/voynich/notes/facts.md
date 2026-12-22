@@ -571,6 +571,14 @@ Every language cut into syllables of onset + rime with a break after each. Voyni
 - Under the Mandarin key o- = 是- (the copula/demonstrative slot) and qo- = the rime -er (兒/二/耳 in 西遊記); curious, not evidence.  
 - Letter mode with the same equal-inventory rule (23 units each): Voynich 3.72–3.94, Hebrew/Arabic/Korean/Tang tied at the top (3.72–3.74), Mandarin and Cantonese worst; profile r Arabic +0.56, Hebrew +0.58, Mandarin −0.64, Cantonese −0.74.  
 
+## Function words from structure alone (2026-12-22, probes/function_words.py; user: treat it as an unknown language)  
+Language-blind: frequent words clustered by their left and right neighbours only (12 classes), evenness over pages (Gries' DP, 0 = spread like the text), share at line start/end. Calibrated on Caesar and 西遊記 (characters as words, clauses as lines).  
+- Calibration: the clusters find grammar unaided. Latin: prepositions (in ad ex ab de a per pro inter sub), conjunctions (et cum atque ut neque aut), case classes. Chinese: pronouns/adverbs (不 我 他 你 也 又 就), numerals (一 那 個 這 三 兩), verbs and coverbs (是 有 見 在 與 將 把 和 為), clause-final 了 來 去 (39–42 % clause-final).  
+- Voynich clusters are spelling families: qok- words (qokeey qokeedy qokain qokedy qokaiin qokal); ch/sh-edy/-ey with ol, dar (chedy shedy chey shey dal okaiin); short a-/o- words (aiin ar or al ain air); s o sar sain sol saiin; l-/k- words (l kaiin keedy lchey lkaiin). Two members of one class share their first two signs 2.39× as often as two random clustered words (Latin 1.62×, from inflected forms of one lemma). The context a Voynich word stands in follows its spelling more than in a language.  
+- No grammar class of short, unlike-looking, evenly spread words: the most even Voynich words (daiin, aiin, ol, chey, y; DP 0.36–0.39) are far less even than Latin in/ad/et/cum (0.12–0.20).  
+- Position candidates: dy 󿐉󿐗 ends 43 % of its lines (like Chinese clause-final 了/來/去); daiin 󿐉󿐐󿐀󿐀󿐁 starts 20 %, y 󿐗 25 %, o 󿐔 18 %; dal 21 % line-final.  
+- The 'joins likes' score (a word between two neighbours of one class, as "X and Y") fails on Latin itself (et 0.76), so it says nothing about an "and"; the high Voynich values for qok- words (1.6–2.8) only repeat that like follows like.  
+
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 
