@@ -45,5 +45,5 @@ Probes: stem_endings.py, line_end_m.py (+ .out).
 ### What goes with an ending, inside one stem  
 Section (0.10 bits per word), the first letter of the next word (0.07) and the place in the line (0.06) count; the endings of the neighbours hardly do (0.02).  
 - **qo 󿐝󿐔 follows -edy:** the next word begins with q after -eedy 41 %, -edy 39 %, -ody 27 %, -ey 27 %; after ain, aiin, ar, al, or, ol only 5-9 %  
-- **m:** -am is last in the line in 72 %, and qokar 󿐝󿐔󿐢󿐐󿐃 okar 󿐔󿐢󿐐󿐃 otar 󿐔󿐣󿐐󿐃 almost never (2-4 %, all words 12 %). Together qokar 󿐝󿐔󿐢󿐐󿐃 + qokam 󿐝󿐔󿐢󿐐󿐄 13 %, okar 󿐔󿐢󿐐󿐃 + okam 󿐔󿐢󿐐󿐄 16 %, otar 󿐔󿐣󿐐󿐃 + otam 󿐔󿐣󿐐󿐄 19 %. That suits m = r at the line end, but al, ain and aiin give similar sums for some stems; see facts.md  
+- **m:** -am is last in the line in 72 %, and qokar 󿐝󿐔󿐢󿐐󿐃 okar 󿐔󿐢󿐐󿐃 otar 󿐔󿐣󿐐󿐃 almost never (2-4 %, all words 12 %). Together qokar 󿐝󿐔󿐢󿐐󿐃 + qokam 󿐝󿐔󿐢󿐐󿐄 13 %, okar 󿐔󿐢󿐐󿐃 + okam 󿐔󿐢󿐐󿐄 16 %, otar 󿐔󿐣󿐐󿐃 + otam 󿐔󿐣󿐐󿐄 19 %. Every other ending gives similar sums, so this does not show m = r; it agrees with facts.md: -am is a line-end shorthand for a + any ending  
 - short words in -y stand at the line end more often: dy 󿐉󿐗 35 %, oky 󿐔󿐢󿐗 oty 󿐔󿐣󿐗 24 %, qoky 󿐝󿐔󿐢󿐗 19 %; chedy 󿐌󿐏󿐆󿐉󿐗 7 %  
