@@ -1,0 +1,47 @@
+3,628,800 maps · current map: k=K t=T p=P f=F ch=TS sh/s=S d=N l=L r=R y=NG
+
+## Mandarin
+  current map: joint 0.246 (rank 17,106), marginal 0.226 (rank 32,865), pairing gain -0.003
+  best map: joint 0.170, marginal 0.147, pairing gain -0.006 (codas shuffled: -0.000 ± 0.001)
+    0.170  sh/s=K ch=T d=P p=F k=TS t=S y=N l=L r=R f=NG
+    0.171  sh/s=K t=T d=P p=F k=TS ch=S y=N l=L r=R f=NG
+    0.172  sh/s=K ch=T d=P p=F k=TS t=S l=N y=L r=R f=NG
+    0.172  sh/s=K ch=T l=P p=F k=TS t=S d=N y=L r=R f=NG
+    0.172  sh/s=K ch=T l=P p=F k=TS t=S y=N d=L r=R f=NG
+
+## Cantonese
+  current map: joint 0.242 (rank 1,746), marginal 0.147 (rank 2,479), pairing gain -0.016
+  best map: joint 0.206, marginal 0.109, pairing gain -0.004 (codas shuffled: -0.000 ± 0.001)
+    0.206  t=K sh/s=T y=P p=F k=TS ch=S d=N l=L f=R r=NG
+    0.206  ch=K sh/s=T y=P p=F k=TS t=S d=N l=L f=R r=NG
+    0.207  t=K sh/s=T l=P p=F k=TS ch=S d=N y=L f=R r=NG
+    0.207  ch=K sh/s=T l=P p=F k=TS t=S d=N y=L f=R r=NG
+    0.207  k=K sh/s=T y=P p=F ch=TS t=S d=N l=L f=R r=NG
+
+## Sino-Korean
+  current map: joint 0.294 (rank 4,767), marginal 0.236 (rank 12,470), pairing gain -0.015
+  best map: joint 0.254, marginal 0.169, pairing gain -0.005 (codas shuffled: -0.000 ± 0.001)
+    0.254  ch=K sh/s=T d=P p=F k=TS t=S l=N y=L r=R f=NG
+    0.254  ch=K sh/s=T d=P f=F k=TS t=S l=N y=L r=R p=NG
+    0.254  ch=K sh/s=T d=P r=F k=TS t=S l=N p=L f=R y=NG
+    0.254  ch=K sh/s=T d=P r=F k=TS t=S l=N p=L y=R f=NG
+    0.254  ch=K sh/s=T d=P r=F k=TS t=S l=N y=L p=R f=NG
+
+## Sino-Vietnamese
+  current map: joint 0.351 (rank 22,729), marginal 0.270 (rank 27,921), pairing gain +0.004
+  best map: joint 0.277, marginal 0.180, pairing gain -0.004 (codas shuffled: +0.001 ± 0.001)
+    0.277  ch=K k=T y=P sh/s=F t=TS p=S d=N l=L f=R r=NG
+    0.277  ch=K k=T p=P sh/s=F t=TS y=S d=N l=L f=R r=NG
+    0.279  ch=K k=T r=P sh/s=F t=TS p=S d=N l=L f=R y=NG
+    0.280  ch=K k=T r=P sh/s=F t=TS y=S d=N l=L f=R p=NG
+    0.281  ch=K k=T p=P sh/s=F t=TS r=S d=N l=L f=R y=NG
+
+## Tang (Late MC)
+  current map: joint 0.243 (rank 485), marginal 0.163 (rank 3,841), pairing gain -0.002
+  best map: joint 0.213, marginal 0.093, pairing gain +0.002 (codas shuffled: -0.000 ± 0.002)
+    0.213  k=K ch=T l=P f=F sh/s=TS t=S d=N y=L p=R r=NG
+    0.213  k=K ch=T l=P p=F sh/s=TS t=S d=N y=L f=R r=NG
+    0.213  k=K ch=T y=P p=F sh/s=TS t=S d=N l=L f=R r=NG
+    0.213  k=K ch=T y=P f=F sh/s=TS t=S d=N l=L p=R r=NG
+    0.216  k=K ch=T l=P r=F sh/s=TS t=S d=N y=L f=R p=NG
+PYTHONPATH=. python3 onset_permutations.py  11.16s user 0.34s system 86% cpu 13.232 total

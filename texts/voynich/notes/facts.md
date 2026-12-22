@@ -487,6 +487,32 @@ Rings of about 28 items: f69v (28 radial labels), the f67r2 red ring (28 words),
 32 Arabic names of the bright stars on European astrolabe retes (from memory, al- left out) against the 213 labels of f67v1–f68r3: summed best match 22.42, random label sets from other pages 22.81, p 0.74. Nothing.  
 - The lesson: long-looking matches appear by chance whenever ~200 labels are searched. otararain 󿐔󿐣󿐐󿐃󿐐󿐃󿐐󿐀󿐃 ≈ dabaran 0.75, dairkal ≈ ras ghul 0.75, ockhosam ≈ simak 0.67: as good as random labels give. Matches found by eye in a large label pool need this kind of control before they count.  
 
+## Swapping the onset signs (2026-12-22, probes/onset_permutations.py)  
+All 10! = 3.6 million one-to-one maps of the onset sign groups (k t p f ch sh/s d l r y) to consonant classes, each word read as one syllable (onset × coda), against 200k characters of 西遊記 in five varieties.  
+
+| variety | current map: joint distance (rank of 3.6 M) | best map | pairing gain current / best / codas shuffled |  
+|---|---|---|---|  
+| Mandarin | 0.246 (17,106) | 0.170 | −0.003 / −0.006 / 0.000 |  
+| Cantonese | 0.242 (1,746) | 0.206 | −0.016 / −0.004 / 0.000 |  
+| Sino-Korean | 0.294 (4,767) | 0.254 | −0.015 / −0.005 / 0.000 |  
+| Sino-Vietnamese | 0.351 (22,729) | 0.277 | +0.004 / −0.004 / +0.001 |  
+| Tang | 0.243 (485) | 0.213 | −0.002 / +0.002 / 0.000 |  
+
+- Our map is in the best 0.01–0.6 % of all maps, but the winners differ by variety and scramble classes (Mandarin best: k = TS, t = S, ch = T, sh/s = K). Dozens of maps tie within 0.002: frequencies alone cannot tell k, t, p apart.  
+- Which onset goes with which ending carries no Chinese signal under any map (pairing gain ≈ 0, same as with endings shuffled among words).  
+- Position, the coarse sense (user: consonants should start a syllable, rarely end it), after the prefix:  
+
+| sign | start | middle | end |  
+|---|---|---|---|  
+| k 󿐢 / t 󿐣 / p 󿐡 / f 󿐠 | 67 / 75 / 75 / 59 % | 23–36 % | 1–4 % |  
+| ckh cth cph cfh | 33–66 % | 34–66 % | 0 % |  
+| ch 󿐌󿐏 / sh 󿐊󿐏 | 55 / 71 % | 45 / 29 % | 0 % |  
+| d 󿐉 | 30 % | 66 % | 4 % |  
+| s 󿐊 / l 󿐚 / r 󿐃 | 48 / 31 / 15 % | 15–22 % | 37 / 47 / 69 % |  
+| y 󿐗 / m 󿐄 / iin 󿐀󿐀󿐈 | 11 / 3 / 1 % | 3–5 % | 84 / 92 / 96 % |  
+
+  The stops and affricates (gallows, ch, sh) almost never end a word; the endings are y, m, iin/in, r, l and partly s. That is the Chinese pattern (stop initials; codas -i, -n, -ŋ, -m and, in the south, l/r-like stops), and it holds for every swap among k/t/p.  
+
 ## ar and or as "and" (2026-12-21)  
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 
