@@ -1,0 +1,6 @@
+hidden: 1000 characters of 黃帝內經; observed: 300 syllables; held-out bits per syllable
+text                          unigram      HMM  own bigram  Chinese gain
+Chinese, Mandarin-spelled       7.465    7.839       7.568        -0.375
+Latin                           7.025    6.484       5.651         0.541
+VOYNICH                         6.566    6.384       6.091         0.182
+PYTHONPATH=. python3 hidden_characters.py  567.81s user 17.33s system 88% cpu 10:59.18 total
