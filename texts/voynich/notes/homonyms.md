@@ -101,6 +101,17 @@ Standing: new idea, from the zodiac pages
 | Tang | du | 徒 disciple, 肚 belly, 圖 diagram, 渡 cross, 途 way, 杜 stop | 賈 merchant, 都 metropolis, 無 negative, 五 five, 夫 man, 父 father, 地 earth, 住 reside, 故 ancient |  
 | Dunhuang | do | 奴 slave, 途 way, 杜 stop | 那 that, 大 big, 打 strike, 地 earth, 故 ancient, 弟 young brother, 姑 father's sister, 黛 blacken eyebrows, 路 road |  
 
+## cho 󿐌󿐏󿐔 = 周 circuit; in choteey = 周天, the full circle of the sky?  
+Standing: new idea, only as first part, theories/planet_labels.md  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | tsiu | 酒 wine, 咒 curse, 州 administrative divisio, 洲 continent, 舟 boat | 之 marks preceding phrase, 者 that which, 只 only, 此 this, 自 self, 姐 elder sister, 手 hand, 走 walk, 則 rule |  
+| Wu (Shanghai) | tseu | 走 walk, 奏 memorialize emperor, 咒 curse, 州 administrative divisio, 洲 continent, 晝 daytime, 肘 the elbow, 帚 broom, 皺 wrinkles | 者 that which, 只 only, 正 right, 手 hand, 怎 what, 則 rule, 再 again, 真 real, 做 work |  
+| Hakka (Meixian, 1900s) | tʃiu | 酒 wine, 咒 curse, 州 administrative divisio, 洲 continent, 晝 daytime, 揪 grasp with hand, 肘 the elbow, 舟 boat, 帚 broom | 之 marks preceding phrase, 子 offspring, 著 manifest, 只 only, 就 just, 知 know, 姐 elder sister, 正 right, 手 hand |  
+| Cantonese | zau | 就 just, 走 walk, 酒 wine, 奏 memorialize emperor, 咒 curse, 袖 sleeve, 州 administrative divisio, 洲 continent, 岫 mountain peak | 有 have, 著 manifest, 又 and, 頭 head, 僧 Buddhist priest, 手 hand, 怎 what, 則 rule, 住 reside |  
+| Tang | tɕɨw | 走 walk, 酒 wine, 奏 memorialize emperor, 州 administrative divisio, 洲 continent, 祝 pray for happiness or , 舟 boat, 帚 broom, 皺 wrinkles | 之 marks preceding phrase, 子 offspring, 只 only, 事 affair, 手 hand, 則 rule, 眾 masses, 至 reach, 進 advance |  
+| Dunhuang | dʑiɦu | 咒 curse, 扭 turn, 皺 wrinkles, 綢 silk cloth | 就 just, 酒 wine, 朝 dynasty, 照 shine, 趙 Warring States-era kin, 抓 scratch, 柔 soft, 晝 daytime, 爪 claw |  
+
 ## oto 󿐔󿐣󿐔 = 土 earth; in otochedy = 土星 Saturn?  
 Standing: user's idea, only as first part  
 | Dialect | Sound | Same sound | Nearly the same |  
@@ -131,6 +142,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 木 水 | 8 (2.2) | dol 󿐉󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 4, dol 󿐉󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 2, dol 󿐉󿐔󿐚 shey 󿐊󿐏󿐆󿐗 2 | 目銳 eye + sharp (9), 木水 tree + water (6) |  
 | 度 星 | 1 (0.3) | oteeo 󿐔󿐣󿐆󿐆󿐔 chedy 󿐌󿐏󿐆󿐉󿐗 1, oteochey 󿐔󿐣󿐆󿐔󿐌󿐏󿐆󿐗 1, oteeochey 󿐔󿐣󿐆󿐆󿐔󿐌󿐏󿐆󿐗 1 | 到城 go to + castle (20), 道承 path + inherit (11), 道姓 path + one's family name (9), 賭勝 bet + victory (5), 都城 metropolis + castle (5) |  
 | 浴 星 | 61 (20.3) | olchedy 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 36, olchey 󿐔󿐚󿐌󿐏󿐆󿐗 25, ol 󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 22 | 越性 exceed + nature (34), 欲升 desire + arise (9), 月星 moon + a star (6), 玉醒 jade + wake up (4), 曰辛 say + bitter (3) |  
+| 周 本 | 2 (0.7) | chokaiin 󿐌󿐏󿐔󿐢󿐐󿐀󿐀󿐁 15, cho 󿐌󿐏󿐔 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, cho 󿐌󿐏󿐔 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 就搬 just + transfer (4) |  
 | 月 水 | 20 (7.1) | qokar 󿐝󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 11, okar 󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 4, qokar 󿐝󿐔󿐢󿐐󿐃 shey 󿐊󿐏󿐆󿐗 3 | 曰水 say + water (15), 吃水 eat + water (9), 活水 live + water (8), 曰歲 say + year (7), 熱水 hot + water (5), 熱雖 hot + although (4) |  
 | 浴 水 | 58 (21.5) | ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 24, olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 22, olshey 󿐔󿐚󿐊󿐏󿐆󿐗 13 | 玉雖 jade + although (36), 曰水 say + water (15), 玉睡 jade + sleep (13), 曰歲 say + year (7), 浴水 bathe + water (3), 亦隨 also + follow (3) |  
 | 本 天 | 16 (6.1) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 7, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 4, kaiin 󿐢󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 2 | 半天 half + sky (76) |  
@@ -147,6 +159,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 天 浴 | 11 (5.9) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 ol 󿐔󿐚 4, oteey 󿐔󿐣󿐆󿐆󿐗 qol 󿐝󿐔󿐚 3, oteey 󿐔󿐣󿐆󿐆󿐗 ol 󿐔󿐚 3 | none |  
 | 本 星 | 26 (14.9) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 9, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 6, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 5 | 半升 half + arise (26), 本性 root + nature (22), 本先 root + first (13), 本姓 root + one's family name (6), 本省 root + province (3) |  
 | 水 月 | 12 (7.1) | shey 󿐊󿐏󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 5, shedy 󿐊󿐏󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 4, shedy 󿐊󿐏󿐆󿐉󿐗 okar 󿐔󿐢󿐐󿐃 3 | 水月 water + moon (26), 水訣 water + take leave of (4), 水欲 water + desire (4), 歲月 year + moon (4), 水疫 water + epidemic (3), 樹活 tree + live (3) |  
+| 周 浴 | 1 (0.6) | chool 󿐌󿐏󿐔󿐔󿐚 2, cho 󿐌󿐏󿐔 ol 󿐔󿐚 1 | 奏玉 memorialize emperor + jade (16), 就欲 just + desire (8), 走肉 walk + flesh (5), 酒肉 wine + flesh (5), 奏曰 memorialize emperor + say (4), 洲曰 continent + say (4) |  
 | 星 本 | 24 (14.9) | chedy 󿐌󿐏󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 10, chey 󿐌󿐏󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 6, chey 󿐌󿐏󿐆󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 5 | 升半 arise + half (20), 性本 nature + root (3), 先奔 first + run fast (3) |  
 | 星 浴 | 31 (20.3) | chedy 󿐌󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 13, chey 󿐌󿐏󿐆󿐗 qol 󿐝󿐔󿐚 7, chey 󿐌󿐏󿐆󿐗 ol 󿐔󿐚 5 | 星月 a star + moon (11), 心欲 heart + desire (8), 僧亦 Buddhist priest + also (6), 新月 new + moon (3), 成郁 completed + sweet smelling (3) |  
 | 水 天 | 12 (8.1) | shedy 󿐊󿐏󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 4, shedy 󿐊󿐏󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 2, shedy 󿐊󿐏󿐆󿐉󿐗 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 2 | 歲天 year + sky (8), 水田 water + field (4), 算替 count + change (3), 率天 to lead + sky (3) |  
@@ -164,14 +177,16 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 星 星 | 14 (26.1) | chedy 󿐌󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 9, chey 󿐌󿐏󿐆󿐗 chey 󿐌󿐏󿐆󿐗 2, chedy 󿐌󿐏󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 1 | 生成 life + completed (22), 心性 heart + nature (19), 猩猩 species of orangutan + species of orangutan (17), 聲聲 sound + sound (15), 辛辛 bitter + bitter (11), 禪僧 meditation + Buddhist priest (11) |  
 | 木 星 | 1 (2.0) | dolchey 󿐉󿐔󿐚󿐌󿐏󿐆󿐗 2, dol 󿐉󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 1, dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 1 | 木生 tree + life (5), 莫信 do not + trust (4), 木勝 tree + victory (3) |  
 | 浴 月 | 2 (5.5) | ol 󿐔󿐚 qokar 󿐝󿐔󿐢󿐐󿐃 2, olokar 󿐔󿐚󿐔󿐢󿐐󿐃 1 | 月月 moon + moon (7), 玉越 jade + exceed (7) |  
+| 浴 周 | 0 (0.6) | olcho 󿐔󿐚󿐌󿐏󿐔 2 | 欲走 desire + walk (10), 曰周 say + Zhou dynasty (4) |  
+| 周 木 | 0 (0.3) | chodol 󿐌󿐏󿐔󿐉󿐔󿐚 2 | 走莫 walk + do not (3) |  
 
 ## Do the pairs agree as a whole?  
-Attraction between the 6 words in Voynich against attraction between their homonym groups in Chinese; p = share of all other ways to deal the characters to the words that agree at least as well.  
+Attraction between the 7 words in Voynich against attraction between their homonym groups in Chinese; p = share of all other ways to deal the characters to the words that agree at least as well.  
 | Dialect | Correlation | p |  
 |---|---|---|  
-| Min (Taiwan) | +0.14 | 0.12 |  
-| Wu (Shanghai) | -0.08 | 0.62 |  
-| Hakka (Meixian, 1900s) | +0.06 | 0.19 |  
-| Cantonese | +0.14 | 0.16 |  
-| Tang | +0.13 | 0.08 |  
-| Dunhuang | +0.01 | 0.31 |  
+| Min (Taiwan) | +0.11 | 0.16 |  
+| Wu (Shanghai) | -0.07 | 0.66 |  
+| Hakka (Meixian, 1900s) | -0.00 | 0.44 |  
+| Cantonese | +0.02 | 0.40 |  
+| Tang | -0.00 | 0.43 |  
+| Dunhuang | -0.01 | 0.44 |  

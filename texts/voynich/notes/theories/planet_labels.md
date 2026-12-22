@@ -91,3 +91,20 @@ A European without nasal vowels in his own language may not separate them; then 
 - 水 = shey 󿐊󿐏󿐆󿐗 / sheey 󿐊󿐏󿐆󿐆󿐗 stays possible, beside 先 "first"  
 - price: more homonyms for each y 󿐗 word, so the sound alone decides less  
 - (C) caution: French and Portuguese speakers do separate the two; an Italian or German speaker may not  
+
+## ★ Fixed phrases around the sky words: collected, nothing tested (U)  
+All occurrences: [sky_concordance.md](../sky_concordance.md), written by probes/sky_phrases.py. Ideas by ear and by page only.  
+| Word | Could be | Where | Doubt |  
+|---|---|---|---|  
+| choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗 chotey 󿐌󿐏󿐔󿐣󿐆󿐗 | **周天** the full circle of the sky (365 1/4 度), or 諸天 all heavens | 10 of 17 on the sky and zodiac pages, 1 on f85r2 | 5 in the herbal pages |  
+| oteotey 󿐔󿐣󿐆󿐔󿐣󿐆󿐗 | 度天, or X + 天 | 5, all sky and zodiac pages | 度天 is no normal Chinese phrase |  
+| otochedy 󿐔󿐣󿐔󿐌󿐏󿐆󿐉󿐗 tochedy 󿐣󿐔󿐌󿐏󿐆󿐉󿐗 | 土星 Saturn | f68r1, f72r3, Rosettes; f68r3 | |  
+| dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 | 木星 Jupiter | f68r1, f106r | |  
+| oteodar 󿐔󿐣󿐆󿐔󿐉󿐐󿐃 | 度 + 日 day? | 5 of 7 on the sky and zodiac pages, once a label (f72v2) | dar = 日 is weak |  
+| oteodal 󿐔󿐣󿐆󿐔󿐉󿐐󿐚 | 度 + ? | 4 of 6 on the zodiac pages and f67r1 | |  
+| oteodaiin 󿐔󿐣󿐆󿐔󿐉󿐐󿐀󿐀󿐁 | 度 + 年 year? | 4 of 8 on sky pages | bare daiin is mostly herbal, so it is not simply 年 |  
+| lkar 󿐚󿐢󿐐󿐃 olkar 󿐔󿐚󿐢󿐐󿐃 | 六月 sixth month, 臘月 twelfth month | mostly recipes | the other months would have to turn up too |  
+| sakar 󿐊󿐐󿐢󿐐󿐃 | 三月 third month | f67v2, once | |  
+| chokeody 󿐌󿐏󿐔󿐢󿐆󿐔󿐉󿐗 | 中宮 central palace | f67r1, else herbal | 中 has a nasal, cho none |  
+- f68r3 line 1 has, in the middle, oteo 󿐔󿐣󿐆󿐔 choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗 oeteody 󿐔󿐆󿐣󿐆󿐔󿐉󿐗: 度 周天 東/冬 by our reading  
+- chotaiin 󿐌󿐏󿐔󿐣󿐐󿐀󿐀󿐁 is mostly herbal (6 of 10), so it does not look like the same phrase as choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗  

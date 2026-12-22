@@ -10,6 +10,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [ol / qol = 浴 bathe?](theories/ol_bathe.md): homonyms by dialect; by edit distance 沐浴, 湯浴 gather in the baths if -l = -k, partly because ol does; open  
 - [shedy 󿐊󿐏󿐆󿐉󿐗 = 水 water?](theories/shedy_water.md): label on the f77v pipe, frequent in the baths; not nearer the painted water; shey 󿐊󿐏󿐆󿐗 fits the sound better; open  
 - [★ Planets and zodiac words](theories/planet_labels.md): otochedy 󿐔󿐣󿐔󿐌󿐏󿐆󿐉󿐗 土星 and dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 木星 are neighbours on f68r1; okeody 󿐔󿐢󿐆󿐔󿐉󿐗 宮 sign, oteo 󿐔󿐣󿐆󿐔 度 degree as new ideas  
+- [Every occurrence of the sky words](sky_concordance.md): compounds and neighbours, collected without testing; best new idea choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗 周天 the full circle of the sky  
 - [★ Homonyms of every candidate word](homonyms.md): by dialect, with all combinations  
 - [Old Uyghur](theories/uyghur.md): 17–18 letters like the f57v ring; whole Chinese sutras written in it in Yuan times, 1–3 syllables to a word  
 - [Chinese in Arabic letters](theories/arabic_chinese.md): Tabriz 1313 and Xiao'erjing  
