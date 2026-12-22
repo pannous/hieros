@@ -1,3 +1,4 @@
 - DONE (voynich.zl3b.txt, ZL 3b with <%> <$>; probes/voynich_corpus.py switched) voynich.eva.txt marks paragraph starts (@P) mostly only at page tops (224 @P0 vs 3607 +P0), so paragraph-level claims (quire 20 Grove words, paragraph-final m/g) cannot be checked exactly; get a transcription with full paragraph markup (e.g. current ZL IVTFF from voynich.nu)  
 - DONE (minor upgrades + overrides) GitHub Dependabot: 8 vulnerabilities on pannous/hieros master (1 critical, 5 high, 2 moderate), probably neolithic-map npm deps — not Voynich-related  
 - neolithic-map: deliberate major upgrades pending (vinext 0.2→1.x fixes remaining npm-audit fflate/image-size; @cloudflare/vite-plugin 2, TypeScript 7, ESLint 10, @types/node 26)  
+- TODO rerun older Voynich probe outputs after the drawing-gap fix in probes/voynich_corpus.py (2026-12-22): words beside a drawing were fused; first those on long/foreign words, key fits and herbal pages  

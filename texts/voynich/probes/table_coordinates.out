@@ -1,64 +1,64 @@
 
 running words
 text | k | words | dependence (0 = free table) | grid fill (1 = free table)
-Latin | 1 | 20000 | 0.116 | 0.76
-Arabic | 1 | 20000 | 0.127 | 0.98
+Latin | 1 | 20000 | 0.116 | 0.75
+Arabic | 1 | 20000 | 0.131 | 0.96
 Hebrew | 1 | 20000 | 0.057 | 0.98
-Chinese syllables (pinyin) | 1 | 20000 | 0.116 | 0.87
-Chinese fanqie (speller characters) | 1 | 20000 | 0.611 | 0.11
-Chinese fanqie (pinyin of both spellers) | 1 | 20000 | 0.091 | 0.88
-Basque (no harmony) | 1 | 20000 | 0.058 | 0.97
-Japanese romaji (no harmony) | 1 | 20000 | 0.099 | 0.82
-Turkish (harmony) | 1 | 20000 | 0.104 | 0.98
-Finnish (harmony) | 1 | 20000 | 0.068 | 0.94
-Trithemius cipher, all 132 columns | 1 | 20000 | 0.064 | 0.79
-Trithemius cipher, first 10 columns | 1 | 20000 | 0.177 | 0.64
-magic names (4692) | 1 | 4692 | 0.024 | 0.95
-Voynich | 1 | 20000 | 0.038 | 0.96
-free table from Voynich margins | 1 | 20000 | 0.001 | 0.99
-Latin | 2 | 20000 | 0.201 | 0.93
-Arabic | 2 | 20000 | 0.194 | 0.67
-Hebrew | 2 | 20000 | 0.184 | 0.75
-Chinese syllables (pinyin) | 2 | 12925 | 0.421 | 0.55
-Chinese fanqie (pinyin of both spellers) | 2 | 20000 | 0.342 | 0.67
-Basque (no harmony) | 2 | 20000 | 0.156 | 0.94
-Japanese romaji (no harmony) | 2 | 20000 | 0.173 | 0.98
-Turkish (harmony) | 2 | 20000 | 0.234 | 0.83
-Finnish (harmony) | 2 | 20000 | 0.166 | 0.93
+Chinese syllables (pinyin) | 1 | 20000 | 0.115 | 0.87
+Chinese fanqie (speller characters) | 1 | 20000 | 0.610 | 0.13
+Chinese fanqie (pinyin of both spellers) | 1 | 20000 | 0.090 | 0.88
+Basque (no harmony) | 1 | 20000 | 0.059 | 0.97
+Japanese romaji (no harmony) | 1 | 20000 | 0.101 | 0.78
+Turkish (harmony) | 1 | 20000 | 0.105 | 0.97
+Finnish (harmony) | 1 | 20000 | 0.071 | 0.93
+Trithemius cipher, all 132 columns | 1 | 20000 | 0.064 | 0.80
+Trithemius cipher, first 10 columns | 1 | 20000 | 0.178 | 0.63
+magic names (4692) | 1 | 4692 | 0.023 | 0.94
+Voynich | 1 | 20000 | 0.039 | 0.94
+free table from Voynich margins | 1 | 20000 | -0.000 | 0.99
+Latin | 2 | 20000 | 0.203 | 0.92
+Arabic | 2 | 20000 | 0.193 | 0.66
+Hebrew | 2 | 20000 | 0.185 | 0.72
+Chinese syllables (pinyin) | 2 | 12925 | 0.420 | 0.55
+Chinese fanqie (pinyin of both spellers) | 2 | 20000 | 0.342 | 0.66
+Basque (no harmony) | 2 | 20000 | 0.158 | 0.94
+Japanese romaji (no harmony) | 2 | 20000 | 0.174 | 0.98
+Turkish (harmony) | 2 | 20000 | 0.235 | 0.84
+Finnish (harmony) | 2 | 20000 | 0.164 | 0.93
 Trithemius cipher, all 132 columns | 2 | 19667 | 0.159 | 0.93
-Trithemius cipher, first 10 columns | 2 | 20000 | 0.344 | 0.75
-magic names (4692) | 2 | 4575 | 0.049 | 0.90
-Voynich | 2 | 20000 | 0.065 | 0.98
-free table from Voynich margins | 2 | 20000 | 0.001 | 1.00
+Trithemius cipher, first 10 columns | 2 | 20000 | 0.345 | 0.75
+magic names (4692) | 2 | 4575 | 0.048 | 0.90
+Voynich | 2 | 20000 | 0.070 | 0.98
+free table from Voynich margins | 2 | 20000 | -0.000 | 1.00
 
 distinct words
 text | k | words | dependence (0 = free table) | grid fill (1 = free table)
-Latin | 1 | 2500 | 0.012 | 0.96
-Arabic | 1 | 2500 | 0.027 | 1.00
-Hebrew | 1 | 2500 | 0.011 | 0.96
-Chinese syllables (pinyin) | 1 | 383 | -0.091 | 1.10
-Chinese fanqie (speller characters) | 1 | 1785 | -0.005 | 0.67
-Chinese fanqie (pinyin of both spellers) | 1 | 1371 | 0.001 | 1.01
-Basque (no harmony) | 1 | 2500 | 0.014 | 0.97
-Japanese romaji (no harmony) | 1 | 2500 | 0.020 | 0.90
-Turkish (harmony) | 1 | 2500 | 0.036 | 0.98
-Finnish (harmony) | 1 | 2500 | 0.024 | 0.96
-Trithemius cipher, all 132 columns | 1 | 2236 | 0.030 | 0.88
-Trithemius cipher, first 10 columns | 1 | 201 | 0.055 | 0.92
-magic names (4692) | 1 | 2500 | 0.023 | 0.95
-Voynich | 1 | 2500 | 0.005 | 0.97
-free table from Voynich margins | 1 | 2500 | 0.003 | 0.98
-Latin | 2 | 2500 | 0.017 | 0.97
-Arabic | 2 | 2500 | 0.037 | 0.80
-Hebrew | 2 | 2500 | 0.010 | 0.87
-Chinese syllables (pinyin) | 2 | 120 | -0.205 | 1.47
-Chinese fanqie (pinyin of both spellers) | 2 | 1370 | -0.002 | 1.01
-Basque (no harmony) | 2 | 2500 | 0.007 | 0.98
-Japanese romaji (no harmony) | 2 | 2500 | 0.015 | 1.01
-Turkish (harmony) | 2 | 2500 | 0.025 | 0.91
-Finnish (harmony) | 2 | 2500 | 0.019 | 0.94
-Trithemius cipher, all 132 columns | 2 | 2202 | -0.046 | 1.08
-Trithemius cipher, first 10 columns | 2 | 201 | -0.130 | 1.40
-magic names (4692) | 2 | 2500 | 0.031 | 0.88
-Voynich | 2 | 2500 | -0.009 | 0.99
-free table from Voynich margins | 2 | 2500 | 0.000 | 1.00
+Latin | 1 | 2500 | 0.014 | 0.97
+Arabic | 1 | 2500 | 0.023 | 0.98
+Hebrew | 1 | 2500 | 0.012 | 0.99
+Chinese syllables (pinyin) | 1 | 383 | -0.085 | 1.12
+Chinese fanqie (speller characters) | 1 | 1785 | -0.006 | 0.72
+Chinese fanqie (pinyin of both spellers) | 1 | 1371 | -0.002 | 1.00
+Basque (no harmony) | 1 | 2500 | 0.015 | 0.94
+Japanese romaji (no harmony) | 1 | 2500 | 0.021 | 0.92
+Turkish (harmony) | 1 | 2500 | 0.035 | 0.98
+Finnish (harmony) | 1 | 2500 | 0.034 | 0.91
+Trithemius cipher, all 132 columns | 1 | 2236 | 0.030 | 0.89
+Trithemius cipher, first 10 columns | 1 | 201 | 0.052 | 0.91
+magic names (4692) | 1 | 2500 | 0.019 | 0.96
+Voynich | 1 | 2500 | 0.002 | 1.01
+free table from Voynich margins | 1 | 2500 | 0.001 | 0.97
+Latin | 2 | 2500 | 0.015 | 1.00
+Arabic | 2 | 2500 | 0.039 | 0.80
+Hebrew | 2 | 2500 | 0.007 | 0.99
+Chinese syllables (pinyin) | 2 | 120 | -0.236 | 1.53
+Chinese fanqie (pinyin of both spellers) | 2 | 1370 | 0.001 | 0.99
+Basque (no harmony) | 2 | 2500 | 0.010 | 1.01
+Japanese romaji (no harmony) | 2 | 2500 | 0.017 | 0.99
+Turkish (harmony) | 2 | 2500 | 0.026 | 0.87
+Finnish (harmony) | 2 | 2500 | 0.021 | 0.97
+Trithemius cipher, all 132 columns | 2 | 2202 | -0.044 | 1.06
+Trithemius cipher, first 10 columns | 2 | 201 | -0.116 | 1.35
+magic names (4692) | 2 | 2500 | 0.027 | 0.92
+Voynich | 2 | 2500 | -0.011 | 0.99
+free table from Voynich margins | 2 | 2500 | -0.002 | 0.99

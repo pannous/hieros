@@ -21,6 +21,7 @@ PARAGRAPH_START, PARAGRAPH_END = "<%>", "<$>"
 PAGE_HEADER = re.compile(r"^<(f\w+)>\s+<!(.*)>")
 PAGE_VARIABLE = re.compile(r"\$(\w)=(\w+)")
 LINE = re.compile(r"^<(f\w+)\.(\d+),(.)(\w)(\w*)>\s*(.*)$")
+DRAWING_GAP = re.compile(r"<[-~]>")  # a drawing or column gap interrupts the line: the words beside it are separate
 INLINE_COMMENT = re.compile(r"<[^>]*>")
 ALTERNATIVE = re.compile(r"\[([^:\]]*):[^\]]*\]")  # keep the first reading of [a:b]
 WORD_SPLIT = re.compile(r"[.,\s]+")
@@ -47,6 +48,7 @@ class Token:
 
 
 def clean(text):
+    text = DRAWING_GAP.sub(".", text)
     text = INLINE_COMMENT.sub("", text)
     text = ALTERNATIVE.sub(lambda m: m.group(1), text)
     return re.sub(r"[{}!*?']", "", text)
