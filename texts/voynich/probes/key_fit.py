@@ -61,6 +61,8 @@ CHINESE_INITIAL = re.compile(r"(?:y(?=[aeiou]))?[^aeiouy]*")  # y is an initial 
 MIN_UNIT_COUNT = 5  # rarer units of a solved text are pooled into one, so the key is not fitted to noise
 MAX_UNITS = 200  # first cap on each model inventory (Arabic syllables: 2,838 kinds); then all are cut to the smallest
 WHOLE_UNITS = 300  # cap for whole syllables: 92 % of Voynich syllables, 98 % Mandarin, 52–64 % of the abjads
+MIN_COVERAGE = 0.8  # a language whose capped units cover less of its text is left out (its pooled unit swallowed the
+                    # keys: a first whole-syllable run matched every Chinese text to Hebrew)
 RARE = "?"
 SHOWN_KEY_UNITS = 60  # most frequent Voynich units printed with their key
 
@@ -180,6 +182,7 @@ class Model:
         np.add.at(c2, (ids[:-1], ids[1:]), 1)
         c3 = np.zeros((size, size, size))
         np.add.at(c3, (ids[:-2], ids[1:-1], ids[2:]), 1)
+        self.frequency = c1
         p1 = (c1 + 0.5) / (c1.sum() + 0.5 * size)
         row2 = c2.sum(axis=1, keepdims=True)
         p2 = INTERPOLATION * np.divide(c2, row2, out=np.zeros_like(c2), where=row2 > 0) + (1 - INTERPOLATION) * p1
@@ -221,6 +224,14 @@ def whole_syllables(stream):
     return syllables
 
 
+def rank_key(model, unit_counts):
+    """the n-th most frequent unit → the n-th most frequent letter (the rare tail shares the last letter)"""
+    letters = np.argsort(-model.frequency)
+    key = np.empty(len(unit_counts), dtype=int)
+    key[np.argsort(-unit_counts)] = letters[np.minimum(np.arange(len(unit_counts)), len(letters) - 1)]
+    return key
+
+
 def fit_key(model, train, units, rng, restarts):
     """best many-to-one key on the training trigrams: from random starts, each unit in turn takes the letter that
     lowers the score most (all letters weighed at once), until no unit moves; boundary fixed"""
@@ -231,8 +242,8 @@ def fit_key(model, train, units, rng, restarts):
     involved = [np.flatnonzero((a == u) | (b == u) | (c == u)) for u in range(len(units))]
     x_log_x = lambda t: t * np.log2(np.maximum(t, 1e-12))
     best_key, best_bits = None, float("inf")
-    for _ in range(restarts):
-        key = np.array([rng.randrange(len(model.letters)) for _ in units])
+    for restart in range(restarts):
+        key = rank_key(model, unit_counts) if restart == 0 else np.array([rng.randrange(len(model.letters)) for _ in units])
         if boundary is not None:
             key[boundary] = model.index[BOUNDARY]
         moved = True
@@ -299,6 +310,11 @@ def main():
         streams = {name: tuple(map(whole_syllables, pair)) for name, pair in streams.items()}
         voynich = tuple(map(whole_syllables, voynich))
     cap = WHOLE_UNITS if segment == "whole" else MAX_UNITS
+    covered = lambda stream: 1 - pooled(stream, max_units=cap)[0].count(RARE) / len(stream)
+    left_out = [name for name, (model_text, _) in streams.items() if covered(model_text) < MIN_COVERAGE]
+    streams = {name: pair for name, pair in streams.items() if name not in left_out}
+    if left_out:
+        print(f"left out, under {MIN_COVERAGE:.0%} of the text in {cap} units: {', '.join(left_out)}")
     equal = min(len(set(pooled(model_text, max_units=cap)[0])) for model_text, _ in streams.values())
     sources = {"VOYNICH": voynich}
     for name, (_, calibration) in streams.items():
