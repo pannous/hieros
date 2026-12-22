@@ -108,3 +108,8 @@ All occurrences: [sky_concordance.md](../sky_concordance.md), written by probes/
 | chokeody 󿐌󿐏󿐔󿐢󿐆󿐔󿐉󿐗 | 中宮 central palace | f67r1, else herbal | 中 has a nasal, cho none |  
 - f68r3 line 1 has, in the middle, oteo 󿐔󿐣󿐆󿐔 choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗 oeteody 󿐔󿐆󿐣󿐆󿐔󿐉󿐗: 度 周天 東/冬 by our reading  
 - chotaiin 󿐌󿐏󿐔󿐣󿐐󿐀󿐀󿐁 is mostly herbal (6 of 10), so it does not look like the same phrase as choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗  
+### Follow-up: what stands after oteo 󿐔󿐣󿐆󿐔, and the f68r3 ring (U, read by eye)  
+- **dar 󿐉󿐐󿐃 dal 󿐉󿐐󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 are not special to oteo 󿐔󿐣󿐆󿐔.** The same endings follow che-: chedar 󿐌󿐏󿐆󿐉󿐐󿐃 34, chedal 󿐌󿐏󿐆󿐉󿐐󿐚 26, chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 39. So 日, 年 or numbers after 度 are unlikely; in Chinese the number stands before 度 anyway  
+- **Better split: the d belongs to the first syllable.** oteody 󿐔󿐣󿐆󿐔󿐉󿐗 東 + ar 󿐐󿐃 al 󿐐󿐚 aiin 󿐐󿐀󿐀󿐁 = oteodar 󿐔󿐣󿐆󿐔󿐉󿐐󿐃 oteodal 󿐔󿐣󿐆󿐔󿐉󿐐󿐚 oteodaiin 󿐔󿐣󿐆󿐔󿐉󿐐󿐀󿐀󿐁; chedy 󿐌󿐏󿐆󿐉󿐗 星 + the same = chedar 󿐌󿐏󿐆󿐉󿐐󿐃 chedal 󿐌󿐏󿐆󿐉󿐐󿐚 chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁. dy = ŋ loses its y before a vowel  
+- 度 is weakened: about 40 free uses, and no word repeats before it as a numeral should. For it: otey 󿐔󿐣󿐆󿐗 oteo 󿐔󿐣󿐆󿐔 (f71r), oteey 󿐔󿐣󿐆󿐆󿐗 oteeo 󿐔󿐣󿐆󿐆󿐔 (f105v), yteey 󿐗󿐣󿐆󿐆󿐗 oteo 󿐔󿐣󿐆󿐔 (f67r1) = 天度, a real term, degrees of the sky  
+- f68r3 ring: 東 or 冬 up to four times (oteodaiin 󿐔󿐣󿐆󿐔󿐉󿐐󿐀󿐀󿐁, oeteody 󿐔󿐆󿐣󿐆󿐔󿐉󿐗, oteeody 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 twice), 星 three times (chedy 󿐌󿐏󿐆󿐉󿐗, dchedy 󿐉󿐌󿐏󿐆󿐉󿐗, dascheedy 󿐉󿐐󿐊󿐌󿐏󿐆󿐆󿐉󿐗); oteeody 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 dascheedy 󿐉󿐐󿐊󿐌󿐏󿐆󿐆󿐉󿐗 oteeody 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 stand together. Segment 3 begins with tochedy 󿐣󿐔󿐌󿐏󿐆󿐉󿐗 土星; segment 8 has oteey 󿐔󿐣󿐆󿐆󿐗 twice  
