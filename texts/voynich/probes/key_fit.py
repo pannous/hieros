@@ -20,7 +20,11 @@ can take; alphabetic texts as consonants + vowels-with-following-consonants. Eve
 same number of units, the smallest model inventory (Mandarin syllables: 56), the rest pooled: a run with Arabic al-
 split off and 200 units each favoured Arabic by its article twin and its large inventory (user 2026-12-22).
 
-usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables] [--seed N]"""
+whole (user 2026-12-22: "o keedy two syllables as yesterday") = the syllables above, each one unit (o-, keedy → k=uaŋ),
+mapped onto whole syllables of the language, word breaks dropped (Chinese has none): a verbose spelling, several
+signs to one sound, becomes visible to the key.
+
+usage: PYTHONPATH=. python3 key_fit.py [--segment letters|syllables|whole] [--seed N]"""
 import argparse
 import random
 import re
@@ -34,7 +38,7 @@ from read_aloud import ASPIRATION, CODAS, ONSETS, PREFIXES, UNITS, VARIANT_SIGNS
 from voynich_corpus import tokens
 
 SEED = 1
-RESTARTS = 20
+RESTARTS = {"letters": 20, "syllables": 20, "whole": 8}  # whole syllables: ~3 s a restart
 MODEL_UNITS = 150_000  # training text of each language model
 CIPHER_UNITS = 60_000  # each half of a disguised calibration text
 BOUNDARY = "#"
@@ -53,7 +57,9 @@ PARTICLES = set("之其而以於也者的了是")  # Chinese function characters
 CHINESE_INITIAL = re.compile(r"(?:y(?=[aeiou]))?[^aeiouy]*")  # y is an initial only before a vowel at the start
 MIN_UNIT_COUNT = 5  # rarer units of a solved text are pooled into one, so the key is not fitted to noise
 MAX_UNITS = 200  # first cap on each model inventory (Arabic syllables: 2,838 kinds); then all are cut to the smallest
+WHOLE_UNITS = 300  # cap for whole syllables: 92 % of Voynich syllables, 98 % Mandarin, 52–64 % of the abjads
 RARE = "?"
+SHOWN_KEY_UNITS = 60  # most frequent Voynich units printed with their key
 
 
 def bare(reading):
@@ -199,19 +205,32 @@ def emission_bits(key, unit_counts, train_counts=None):
     return -(unit_counts * np.log2(learnt / letter_totals[key])).sum() / unit_counts.sum()
 
 
-def fit_key(model, train, units, rng):
+def whole_syllables(stream):
+    """one unit per syllable: the units between breaks joined"""
+    syllables, current = [], ""
+    for unit in stream:
+        if unit == BOUNDARY:
+            syllables.append(current)
+            current = ""
+        else:
+            current += unit
+    return syllables
+
+
+def fit_key(model, train, units, rng, restarts):
     """best many-to-one key on the training trigrams: from random starts, each unit in turn takes the letter that
     lowers the score most (all letters weighed at once), until no unit moves; boundary fixed"""
-    boundary = units.index(BOUNDARY)
+    boundary = units.index(BOUNDARY) if BOUNDARY in units else None
     a, b, c, counts = train
     unit_counts = np.bincount(c, weights=counts, minlength=len(units)) + 0.1
     total, letters = counts.sum(), np.arange(len(model.letters))[:, None]
     involved = [np.flatnonzero((a == u) | (b == u) | (c == u)) for u in range(len(units))]
     x_log_x = lambda t: t * np.log2(np.maximum(t, 1e-12))
     best_key, best_bits = None, float("inf")
-    for _ in range(RESTARTS):
+    for _ in range(restarts):
         key = np.array([rng.randrange(len(model.letters)) for _ in units])
-        key[boundary] = model.index[BOUNDARY]
+        if boundary is not None:
+            key[boundary] = model.index[BOUNDARY]
         moved = True
         while moved:
             moved = False
@@ -241,11 +260,11 @@ def pooled(*streams, max_units=MAX_UNITS):
     return [[u if u in kept else RARE for u in stream] for stream in streams]
 
 
-def solve(model, train_stream, test_stream, rng):
+def solve(model, train_stream, test_stream, rng, restarts):
     train_stream, test_stream = pooled(train_stream, test_stream, max_units=len(model.letters))
     units = sorted(set(train_stream) | set(test_stream))
     train, test = trigram_types(train_stream, units), trigram_types(test_stream, units)
-    key = fit_key(model, train, units, rng)
+    key = fit_key(model, train, units, rng, restarts)
     train_counts = np.bincount(train[2], weights=train[3], minlength=len(units))
     test_counts = np.bincount(test[2], weights=test[3], minlength=len(units))
     bits = model.bits(test, key) + emission_bits(key, test_counts, train_counts)
@@ -263,33 +282,40 @@ def disguised(stream, rng):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--segment", choices=["letters", "syllables"], default="syllables")
+    parser.add_argument("--segment", choices=list(RESTARTS), default="syllables")
     parser.add_argument("--seed", type=int, default=SEED, help="another seed shows how far the optimizer wanders")
     args = parser.parse_args()
-    segment = args.segment
+    segment, restarts = args.segment, RESTARTS[args.segment]
     rng = random.Random(args.seed)
-    streams = language_streams(segment)
-    equal = min(len(set(pooled(model_text)[0])) for model_text, _ in streams.values())
-    models = {name: Model(model_text, equal) for name, (model_text, _) in streams.items()}
-    sources = {"VOYNICH": voynich_halves(segment)}
+    cut = "syllables" if segment == "whole" else segment
+    streams = language_streams(cut)
+    voynich = voynich_halves(cut)
+    if segment == "whole":
+        streams = {name: tuple(map(whole_syllables, pair)) for name, pair in streams.items()}
+        voynich = tuple(map(whole_syllables, voynich))
+    cap = WHOLE_UNITS if segment == "whole" else MAX_UNITS
+    equal = min(len(set(pooled(model_text, max_units=cap)[0])) for model_text, _ in streams.values())
+    sources = {"VOYNICH": voynich}
     for name, (_, calibration) in streams.items():
         hidden = disguised(calibration, rng)
         sources[name] = (hidden[:len(hidden) // 2], hidden[len(hidden) // 2:])  # short texts (Hebrew syllables) too
-    names = list(models)
-    print(f"segmentation: {segment}; units per language model: " + ", ".join(f"{n} {len(m.letters)}" for n, m in models.items()))
+    names = list(streams)
+    print(f"segmentation: {segment}; {equal} units per language model and solved text, the rest pooled")
+    bits, keys = {}, {}
+    for name in names:  # one model in memory at a time (whole syllables: 300³ trigrams)
+        model = Model(streams[name][0], equal)
+        for source, (train, test) in sources.items():
+            bits[(source, name)], keys[(source, name)] = solve(model, train, test, rng, restarts)
+        del model
     print("held-out bits per unit (rows: text solved, columns: language model; lower = models the text better; * = best)")
     print(f"{'':16}" + "".join(f"{n[:10]:>11}" for n in names))
-    keys = {}
-    for source, (train, test) in sources.items():
-        row = []
-        for name in names:
-            bits, key = solve(models[name], train, test, rng)
-            row.append(bits)
-            keys[(source, name)] = key
-        best = min(row)
-        print(f"{source:16}" + "".join(f"{v:10.3f}{'*' if v == best else ' '}" for v in row), flush=True)
+    for source in sources:
+        row = [bits[(source, name)] for name in names]
+        print(f"{source:16}" + "".join(f"{v:10.3f}{'*' if v == min(row) else ' '}" for v in row))
+    shown = [u for u, _ in Counter(voynich[0] + voynich[1]).most_common(SHOWN_KEY_UNITS)]
     for name in names:
-        print(f"\nVOYNICH key under {name}: " + " ".join(f"{u}={l}" for u, l in sorted(keys[('VOYNICH', name)].items())))
+        key = keys[("VOYNICH", name)]
+        print(f"\nVOYNICH key under {name}: " + " ".join(f"{u}={key.get(u, RARE)}" for u in shown))
 
 
 if __name__ == "__main__":
