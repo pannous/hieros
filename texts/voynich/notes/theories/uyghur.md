@@ -16,7 +16,7 @@ User: Uyghur has a 17–18 letter alphabet, and so has the f57v ring, even if it
 4. **ŋ is written with two letters**, n + g or n + k (49 % of the spellings of old -ŋ), like the two signs of our -dy 󿐉󿐗 = ŋ, where d is already N.  
 5. **Endings of the page:** y (i) 34 %, n 18 %, w (o/u) 16 %, nk (ŋ) 13 %. Voynich: -y 󿐗 22.5 %, -dy 󿐉󿐗 18.1 %, -iin 󿐀󿐀󿐁/-in 󿐀󿐁 16.0 %. The commonest ending is an i-sound in both if final y is iᵝ.  
 6. **Teeth.** Uyghur a (aleph) and n are the same small stroke inside a word, and only the end of the word tells them apart: compare -ain 󿐐󿐀󿐁, -aiin 󿐐󿐀󿐀󿐁, where strokes are counted before a tailed end sign.  
-7. **A silent letter at the start.** Words beginning with o/u are written aleph + w. That is a sign which stands only at the start before one vowel, as q does before o in qo- 󿐝󿐔. (C, untested)  
+7. **A silent letter at the start.** Words beginning with o/u are written aleph + w. That is a sign which stands only at the start before one vowel, as q does before o in qo- 󿐝󿐔. (C) Against: only 2 of 82 words of the page (2.6 % of syllables in the word list) start so, but 9% of Voynich A and 17% of B words start with qo-  
 
 ## What does not match  
 - letter key: Uyghur spellings fit Voynich **worst** of ten models (3.81 bits; Arabic 3.52, Min 3.55, Latin 3.64). So the text is not simply Uyghur letters in disguise, at least not this mix of spellings and centuries  
@@ -34,7 +34,6 @@ User: Uyghur has a 17–18 letter alphabet, and so has the f57v ring, even if it
 ## Next  
 - type off the 15 leaves of the Kyoto paper (its text layer is too noisy to use) and repeat the word and ending counts on ~10 × more text  
 - key fit against this running text instead of the mixed word list  
-- test q as a silent start letter  
 
 ## Data in probes/data/foreign_spellings/uyghur/  
 | file | what |  
