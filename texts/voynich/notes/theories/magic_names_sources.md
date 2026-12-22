@@ -16,3 +16,7 @@
 
 ## Recipe formulas  
 - Antidotarium Nicolai (~300 formulas): https://en.wikipedia.org/wiki/Antidotarium_Nicolai · 13th-c. manuscript Basel H154: https://www.e-codices.unifr.ch/en/searchresult/list/one/phmb/H00154 · 1471 print: https://archive.org/details/McGillLibrary-osl_antidotarium_WZ230N6397a1471-19972  
+
+## Assessment (2026-12-22)  
+- (C) None of these books is pure babble: even the Ars Notoria and Abulafia's permutation tables sit inside readable Latin/Hebrew. A Voynich "book of names" would need two grammar patterns switching inside paragraphs; the paragraph text is known to be uniform (two patterns only by page: Currier A/B, and labels vs text).  
+- (U) The user: this has been tested before; we are probably on the wrong track. No test run.  
