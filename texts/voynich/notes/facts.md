@@ -1,7 +1,7 @@
-# Voynich manuscript — established facts  
+# Voynich manuscript — established facts
 Verifiable from the object, the archives or the transcription. Interpretation goes to beliefs.md / theories.md.  
 
-## Object  
+## Object
 - Beinecke Library, Yale, MS 408. 23.5 × 16.2 × 5 cm  
 - calfskin vellum (protein test 2014), from ≥14–15 whole skins; not a palimpsest (multispectral)  
 - radiocarbon (Univ. Arizona 2009): parchment 1404–1438  
@@ -12,7 +12,7 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - later retouching of faded text (Stolfi): f1r f3v f26v f57v f67r2 f71r f72v1 f72v3 f73r  
 - Davis & Layfield 2026 (Digital Medievalist): bifolia were probably independent units (singulions) before binding; LSA finds the inner faces of a bifolio semantically closest to each other (not reproduced by our tf-idf probe); conservator: one sewing only → theories/original_order.md  
 
-## Bifolios: pages per sheet (current binding, outer → inner; ✗ = lost)  
+## Bifolios: pages per sheet (current binding, outer → inner; ✗ = lost)
 Checked 2026-12-21: ZL 3b ($Q/$B/$P) and the 2017 EVA file ($Q/$P) agree on quire and position for all 227 pages (EVA 2017 omits the f12 slot in Q2); losses as voynich.nu/descr.html; hands per bifolio as Davis 2025/26. Caveat: 57·66 may not be one original sheet (Davis: held by conservation tissue; Zandbergen disagrees). Panel order inside foldouts is ZL's.  
 Folio = one leaf (recto r + verso v). Bifolio = one folded sheet = two conjoint leaves = 4 pages (foldouts more).  
 Laid flat, a sheet shows on its inside the first leaf's verso + the second leaf's recto, and on its outside the second leaf's verso + the first leaf's recto.  
@@ -76,7 +76,7 @@ Laid flat, a sheet shows on its inside the first leaf's verso + the second leaf'
 | | 108 · 111 | f108r f108v · f111r f111v | B 3 |  
 | | 109 · 110 ✗ | lost centre | |  
 
-## Binding order: physical traces  
+## Binding order: physical traces
 - drawings break off at the current binding: waterspouts on f78v continue across the gutter into pools on its conjoint f81r (Pelling); pictures on f84v and f78r join across a fold → these were facing pages at a former Q13 centrefold  
 - paint offsets fit the CURRENT binding (33v|40r blue, 58v|65r green, 76v|83r arm; Davis & Layfield 2026, Zandbergen) → painting after the disorder; f78v→f81r is a drawing across the gutter, not an offset; Pelling's blue f84v↔f78r offset unconfirmed; Q13 was painted blue first, green added much later on top  
 - the f84v quire mark sits on a bifolio now flipped and misplaced → quire numbers were written after the scramble  
@@ -88,14 +88,14 @@ Laid flat, a sheet shows on its inside the first leaf's verso + the second leaf'
 - the 17th-c. foliation is written over the stains and follows the current order → reordering happened before ~1600 (Davis: later 1400s rebinding after the spill); f12 cut out after foliation  
 - Pelling's reconstructed Q13: f76 f77 f79 f84 f78 | f81 f75 f80 f82 f83  
 
-## Provenance  
+## Provenance
 - 1639 Georg Baresch letter to Athanasius Kircher: earliest certain mention  
 - Jacobus Horcicky de Tepenec (ennobled 1608) name on f1r, visible under UV  
 - 1665/66 Jan Marek Marci cover letter: "Dr Raphael" said Rudolf II paid 600 ducats  
 - Collegio Romano (Beckx ex libris) → 1912 Wilfrid Voynich → 1930 Ethel Voynich → 1961 Anne Nill → H.P. Kraus → 1969 Yale  
 - scans online since 2004; full digitisation 2020; multispectral scans of 10 pages 2024  
 
-## Place of origin: the Alpine band, northern Italy – southern Germany (verified 2026-12-20)  
+## Place of origin: the Alpine band, northern Italy – southern Germany (verified 2026-12-20)
 Each piece below is independent; together they narrow the place to the Alpine band.  
 - vellum 1404–1438 (radiocarbon, Arizona 2009); the consensus range is "southern Germany, Switzerland, northern Italy", all within the Holy Roman Empire then (Wikipedia, citing Zandbergen)  
 - swallowtail (Ghibelline) merlons on the Rosettes castle: mostly a northern-Italian form, closely linked with the Scaliger of Verona from the 14th c.; also found in central Europe (voynich.nu/origin.html)  
@@ -107,10 +107,10 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - later provenance stays central European: Prague (Rudolf II, Horcicky, Baresch, Marci)  
 - sources: https://www.voynich.nu/origin.html , https://en.wikipedia.org/wiki/Voynich_manuscript , https://www.iflscience.com/the-voynich-manuscript-appears-to-follow-zipfs-law-could-it-be-a-real-language-79136  
 
-## Sections (conventional)  
+## Sections (conventional)
 - herbal 126 pp, astronomical/astrological 17 (incl. zodiac f70v–f73v), balneological ("biological") 20, cosmological 14 (incl. Rosettes, f57v), pharmaceutical 16, recipes ("stars") 25, text-only 8  
 
-## Script and text  
+## Script and text
 - left to right; ~170,000 glyphs; 37,919 word tokens, 8,114 types (EVA counts vary with transcription)  
 - core inventory ~20–25 glyphs + a few dozen rare ones, many hapax  
 - four gallows f p k t (+ pedestalled cfh cph ckh cth), ascending above the line  
@@ -127,7 +127,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - trigram repetition 1.2% vs 23% in a genre-matched medieval herbal (anomaly audit)  
 - a bigram chain on the vocabulary regenerates 28.8% of word types vs 3.5–6.6% for matched natural languages (anomaly audit)  
 
-## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py; counts from voynich.eva.txt 2017 unless marked ZL 3b; forum claims, 2026-12-20)  
+## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py; counts from voynich.eva.txt 2017 unless marked ZL 3b; forum claims, 2026-12-20)
 - totals: daiin 848, ol 559, chedy 508, aiin 500, or 396, qokeedy 307, qokedy 276, qokaiin 266, dain 216, otedy 163, okedy 119, ain 118  
 - daiin thins out from A to B: herbal A 1 word in 21, pharma A 1 in 27, herbal B 1 in 47, bio B 1 in 85, stars B 1 in 91 (Zandbergen)  
 - B marker words: chedy 498× in B, 1× in A; okedy 114× in B, 0× in A; bigram ed 40.4 vs 0.57 per 1000 glyphs (~70×); lk 8.2 vs 0.7 (~12×)  
@@ -150,29 +150,29 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - otoky: f67r1 sector label, f88r label, f99v label (ZL 3b)  
 - ykeeody (v101 9hcco89; ZL f102v1 reads yk[ee:ch]ody) 12×: f67r1 sector label 9, f73v zodiac label, f68v2 circle, f102v1 paragraph start, herbal f41v f48r, f58v ×2, f66r ×2, f69v, f86v3  
 
-## Languages and hands  
+## Languages and hands
 - Currier: two statistical "languages" A and B, correlated with hand and section  
 - Davis 2020 (shape of k, DigiPal/Archetype): 5 scribes; hand 1 = language A (herbal A, pharmaceutical); hands 2, 3 = language B; hands alternate by bifolio; only 57|66 (hands 1+5) and 85|86 (2+4) are mixed  
 - topic models (Sterneck, Polish, Bowern 2021): topics cluster with hands; astrological section clusters with hand 4  
 - all colour annotations are on language A / hand 1 pages; strict "titles" only on A / hand 1 pages (f1r f8r f25r f42r f68r2)  
 
-## Gallows variants in v101 (probes/gallows_variants.py)  
+## Gallows variants in v101 (probes/gallows_variants.py)
 - v101 does not split EVA k: 96.6 % is v101 h (k 1.8 %, W 1.0 %); EVA t is 98.2 % v101 k. Nobody has transcribed a k shape distinction; finding one needs measurements on the scans  
 - v101 splits the plumed gallows: EVA p = g 57 % / j 41 %, EVA f = f 51 % / u 36 % / w 10 %. The split is positional, not by hand (all hands use both): g is in a line-first word 43 % of the time (j 9 %), f 22 % (u 6 %). An initial/ornamental form against a running form, not evidence of two sounds  
 
-## Word length in syllables (read_aloud.py reading, 2026-12-21)  
+## Word length in syllables (read_aloud.py reading, 2026-12-21)
 - Average 1.54 syllables per word: 60 % one, 30 % two, 8 % three, 2 % four or more. Longer on paragraph-first lines (1.74, 24 % hapax), first words of a line (1.78) and labels (1.93, 37 % hapax)  
 - 73 % of words with p 󿐡 stand on paragraph-first lines. Of the p-words that open a paragraph, 56 % are p 󿐡 + a common word (pchor 󿐡󿐌󿐏󿐔󿐃 = p + chor 198×, pshol 󿐡󿐊󿐏󿐔󿐚 = p + shol 175×, paiin 󿐡󿐐󿐀󿐀󿐁 = p + aiin 496×); elsewhere 79 %  
 
-## Voynich words against Chinese units (probes/syllable_ideas.py, 2026-12-21)  
+## Voynich words against Chinese units (probes/syllable_ideas.py, 2026-12-21)
 - Immediate repetition of a word within a line 0.87 %; 西遊記: same character twice 0.92 %, same toneless Mandarin syllable 1.18 %. Voynich repetition is ordinary for Chinese  
 - Token coverage of the top 10 / 50 / 100 types: Voynich words 12 / 32 / 42 %, Chinese characters 11 / 30 / 42 %, toned syllables 12 / 35 / 51 %, toneless syllables 16 / 49 / 70 %. Voynich words follow characters, not toneless syllables: the spelling keeps as many units apart as the characters do  
 - One-syllable words (60 % of tokens, read_aloud.py): 1,532 spellings, 1,291 readings; top 50 / 100 readings cover 60 / 77 % (toneless Mandarin 49 / 70 %): a few very frequent syllables (oir = ol 󿐔󿐚 / or 󿐔󿐃, nian = daiin 󿐉󿐐󿐀󿐀󿐁, tɕəŋ = chedy 󿐌󿐏󿐆󿐉󿐗) carry more of the text than any Chinese syllable does  
 
-## l 󿐚 / r 󿐃 as final letters (syllable_ideas.py D, 2026-12-21)  
+## l 󿐚 / r 󿐃 as final letters (syllable_ideas.py D, 2026-12-21)
 - Final l/r minimal pairs (22 with both words ≥ 30×) sit at median 0.37 on a per-pair scale (1 = each word with itself, 0 = with words of the same frequency): mostly different words (ol/or 0.21, sal/sar 0.09, okal/okar 0.25), some interchangeable (chol/chor 1.00, cheol/cheor 1.18, dal/dar 0.90). e/ee pairs by contrast sit at 0.83  
 
-## Non-Voynich writing  
+## Non-Voynich writing
 - f1r right margin: Latin letters a–r (key-like column, added later)  
 - f17r top: one line of Latin-script text  
 - f49v left margin: column of single Voynich glyphs, Arabic numerals 1–5 beside the top five: 󿐔 󿐃 󿐗 󿐌 󿐰 …  
@@ -180,7 +180,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - f70v–f73v: month names in a later hand in the zodiac centres: mars aberil may jong iollet augst septe(m)b(r) octe(m)bre nove(m)bre decebre (10 names, Western Romance spelling, Mar–Dec)  
 - f116v: four lines of distorted Latin script ("michiton oladabas …", poxleber, "so nim gei[s]smi[l]ch")  
 
-## Physical and historical, confirmed by a second source  
+## Physical and historical, confirmed by a second source
 - 14 missing folios: f12, f59–64, f74, f91–92, f97–98, f109–110 (voynich.nu; Beinecke catalogue); f12 and f74 cut out, stubs remain  
 - the missing pages were already gone in the photostats Voynich gave Newbold (Pelling; Zandbergen: 12 of 14 lost before the present binding)  
 - 2024 multispectral scans: f1r right margin holds three columns, Latin a–z, Voynich glyphs, a Latin alphabet shifted by one; Davis attributes them to Marci (The Art Newspaper, medievalists.net 2024)  
@@ -191,7 +191,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - f116v begins "pox leber" (German, goat's liver; recipe or curse in Hans Sachs); last line written "gasmich" without a space  
 - f9v plant = Viola tricolor (two independent identification lists; Tucker & Talbert dissent: V. bicolor)  
 
-## Zodiac  
+## Zodiac
 - 12 zodiac medallions, Capricorn and Aquarius missing, Aries and Taurus doubled (light/dark)  
 - figure labels per zodiac page (ZL 3b, rings = label runs between circular texts): every page has 15 or 30 (one 29); the four half-sign pages (Aries, Taurus) are 10+5 each; full pages 20+10 (f72v1), 19+10+1 (f70v2), 4+16+10 (f73r, f73v), 18+12 (f72v2, f72v3), 5+15+9 (f72r2), 12+11+7 (f72r3); no page has three rings of 10 or two of 15  
 - each medallion ringed by nymph figures with star labels; about 30 figures per sign (some 29)  
@@ -199,7 +199,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - "mars" is written on Pisces itself (not on Aries): this pairing holds whatever the page order  
 - f74, cut out (stub, cut mark on f75), followed Sagittarius; quire 12 = the single bifolio f73 (+ lost f74)  
 
-## f57v ring  
+## f57v ring
 - cosmological page: 4 concentric text rings, 4 central figures, 4 radial items  
 - one ring = 17 isolated glyphs written 4×: 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠/󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅/󿐌 󿑀  
 - copies differ in 2 of 17 places (f in copies 1–2, p in 3–4; 󿐅 vs 󿐌)  
@@ -222,7 +222,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - in the running text: 󿑩 󿑪 󿑫 󿑀 occur 4–6× each, always standing alone; 󿐛 12×, 󿐜 32× (this corpus)  
 - f49v sequence 󿐔 󿐃 󿐗 󿐌 󿐰 󿐢 󿐊 󿐡 shares 󿐔, 󿐃, 󿐢 and a 󿐛-like 󿐰 with the ring  
 
-## Sources  
+## Sources
 - https://en.wikipedia.org/wiki/Voynich_manuscript  
 - https://www.voynich.nu/writing.html , https://www.voynich.nu/extra/curr_main.html  
 - https://github.com/Tlepkali/voynich-anomaly-audit  
@@ -232,7 +232,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - Davis 2020, Manuscript Studies 5(1) doi:10.1353/mns.2020.0011  
 - arXiv 2612.17262 (line-wrap effects, preprint)  
 - https://github.com/alxbouchard/voynich-research (Round 7 SUMMARY_EN.md; checked with probes/voynich_corpus.py)  
-## Zodiac ring labels: t 󿐣 or k 󿐢 after o- 󿐔 (2026-12-21)  
+## Zodiac ring labels: t 󿐣 or k 󿐢 after o- 󿐔 (2026-12-21)
 The first word of a zodiac ring label is o+t… or o+k… in most labels (e.g. otar 󿐔󿐣󿐐󿐃, okal 󿐔󿐢󿐐󿐚). Counted in ZL order, the share flips between the pages:  
 - Pisces to Taurus (f70v2 to f72r1) lean to t: 51 t against 19 k.  
 - Gemini to Sagittarius (f72r2 to f73v) lean to k: 73 k against 40 t.  
@@ -240,7 +240,7 @@ The first word of a zodiac ring label is o+t… or o+k… in most labels (e.g. o
 - In ZL order, t and k do not form runs (87 runs against 88.5 for shuffled labels, p 0.43).  
 Labels repeat within one page: f70v2 has otar three times and oty twice.  
 
-## Words that gather on the sky pages (zodiac, cosmological, astronomical: 11.6 % of all words; 2026-12-21)  
+## Words that gather on the sky pages (zodiac, cosmological, astronomical: 11.6 % of all words; 2026-12-21)
 - The top sky words among the 196 words with at least 30 tokens:  
 
   | word | sky share | times the 11.6 % baseline |  
@@ -262,7 +262,7 @@ Labels repeat within one page: f70v2 has otar three times and oty twice.
   - ota- 12 %, which is the baseline. ota- includes otaiin and otal.  
 - The words read t·ian (taiin 󿐣󿐐󿐀󿐀󿐁, otaiin, qotaiin, otain, qotain) are rarer on the sky pages than expected: 26 of 436. They are common in the "stars" recipe pages f103–f116 (Currier B text).  
 
-## Prefixes in labels and in running text (2026-12-21)  
+## Prefixes in labels and in running text (2026-12-21)
 The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two signs.  
 
 | where | o- | qo- | none |  
@@ -275,13 +275,13 @@ The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two sign
 
 Labels take o- more than running text does, and almost never take qo-.  
 
-## alef and shar/char on the Taurus pages (2026-12-21)  
+## alef and shar/char on the Taurus pages (2026-12-21)
 - f72r1 is the second Taurus page. Its ring labels at 03:00 and 07:00 read char.alif 󿐌󿐏󿐐󿐃 󿐐󿐚󿐀󿐠 and otalef,ys.ainam 󿐔󿐣󿐐󿐚󿐆󿐠 …  
 - v101 has 1Ay.aecu and okaecf there, in which c = EVA e. So v101 reads alef both times; ZL gives alif once and alef once.  
 - l+e/i+f occurs nowhere else in the manuscript. A sign after i other than i, n, r, m, l is rare in general (f only 9 times).  
 - Zodiac labels that start with (o)char/chor/shar/shor: 4 of the 5 are on the two Taurus pages (f71v char, shar; f72r1 char, sharam). Those pages hold 45 of the 350 zodiac labels (12.9 %), so the binomial gives p 0.0012. The pattern was chosen after seeing the words.  
 
-## Words before stems that take o- (2026-12-21)  
+## Words before stems that take o- (2026-12-21)
 For each word below, the table looks at the unprefixed word that follows it on the same line and measures how often that word's stem carries o- 󿐔 elsewhere. The average over all unprefixed words is 6.8 %.  
 
 | word before | how often the next stem carries o- elsewhere | next word itself carries o- |  
@@ -297,7 +297,7 @@ For each word below, the table looks at the unprefixed word that follows it on t
 
 A detached o behaves like the prefix written apart: its stems are o-stems and the next word almost never repeats o-. Some cases may be spacing in the transcription (o l 25×). al leans the same way, but more weakly.  
 
-## First sign after each prefix (2026-12-21)  
+## First sign after each prefix (2026-12-21)
 Share of each row:  
 
 | prefix | k | t | ch | sh | l | d | words |  
@@ -309,7 +309,7 @@ Share of each row:
 
 o- and y- split the stems: y- goes before ch/sh, o- before l. Both go before k/t. qo- prefers k.  
 
-## Where m- could be (2026-12-21)  
+## Where m- could be (2026-12-21)
 - No separate sign. The unread syllable-opening signs x 23, g 19, v 11, n 5, j 2, z 2 and b 0, plus m 󿐄 at the start (35) or before a vowel inside a word (58), make about 0.4 % of syllables. Chinese m- needs 3–4 %.  
 - Against the Chinese average, d 󿐉 is 6 points too frequent as a syllable start and l 󿐚 3.5 points; p, t, f and the vowel start are too rare.  
 - Endings of one-syllable words decide between them. m- syllables never end in -m, and they often end in -n:  
@@ -325,7 +325,7 @@ o- and y- split the stems: y- goes before ch/sh, o- before l. Both go before k/t
   Chinese figures: Mandarin, Cantonese, Late Middle Chinese.  
 - d's endings look like a mixture of n- and m-; l looks like plain l-. daiin alone (798 tokens) carries much of d's -n.  
 
-## Rare signs as variants (2026-12-21)  
+## Rare signs as variants (2026-12-21)
 Test: put a common sign in place of the rare one and count how many of the resulting words exist (at least 2 tokens); then compare where in the word the two signs stand (word start, middle, end).  
 
 | rare sign | n | start/mid/end | best common sign | words exist | position match | examples |  
@@ -342,7 +342,7 @@ Test: put a common sign in place of the rare one and count how many of the resul
 - i 󿐀 is never at the start or end: it is a stroke inside in/iin/ir.  
 - The user's radical table had already paired b with y, put g and j in the d row (γ), and put x in the ζ slot (σ ≈ ζ).  
 
-## What a line-final -am 󿐐󿐄 stands for (2026-12-21)  
+## What a line-final -am 󿐐󿐄 stands for (2026-12-21)
 - 74 % of the -am words stand at the line end.  
 - Their stems, found in the middle of a line, end like every other word there:  
 
@@ -357,7 +357,7 @@ Test: put a common sign in place of the rare one and count how many of the resul
 - So -am is a general line-end shorthand for 'a + coda', not a specific -m; it saves most where the i-strokes would have been longest.  
 - If -am = -aiin (ian), then ajam 󿐐󿐂󿐐󿐄 / cheojam may read m·ian rather than mam, and the m…m objection to j = m falls away. j is still too rare (13 tokens) to be the common m-.  
 
-## Benched gallows against plain gallows (2026-12-21)  
+## Benched gallows against plain gallows (2026-12-21)
 - What follows each gallows:  
 
   | gallows | a | ee | y |  
@@ -377,7 +377,7 @@ Test: put a common sign in place of the rare one and count how many of the resul
 
   The Voynich order t > p > k is the Cantonese order. Mandarin has k ≈ t > p. The Voynich rates are about half the Cantonese ones.  
 
-## ch 󿐌󿐏 as aspiration (2026-12-21)  
+## ch 󿐌󿐏 as aspiration (2026-12-21)
 - p 󿐡 is followed directly by ch in 52 % of cases, f 󿐠 in 45 %, t in 16 %, k in 10 %. pch/kch/tch would then be the written-out aspirates, and the benched cph/ckh/cth the same as ligatures.  
 - Onset fit, half-L1 against five varieties (Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese, Tang):  
 
@@ -389,7 +389,7 @@ Test: put a common sign in place of the rare one and count how many of the resul
 
   Read as pure aspiration, the Chinese affricates ts/tɕ/tʂ (17–25 % of syllables) are left without a sign.  
 
-## Where the plain affricates could be (probes/affricate_slots.py, 2026-12-21)  
+## Where the plain affricates could be (probes/affricate_slots.py, 2026-12-21)
 Syllable onsets (every syllable, not only word starts) against 西遊記 initials, plain and aspirated apart:  
 
 | sign | Voynich | Mandarin | Cantonese |  
@@ -417,7 +417,7 @@ Syllable onsets (every syllable, not only word starts) against 西遊記 initial
   The breathy map halves the Mandarin distance and wins in all three. It was chosen after seeing the shares, so it has one fitted degree of freedom. What remains off: d 11.7 % against n + m 5.9 %, l 8.9 against 5.7 %, p + f 4.1 against 7–9 %.  
 - The clusters tsh 󿐣󿐍󿐏 (151 words at the start), dsh 󿐉󿐍󿐏 (138) and ksh 󿐢󿐍󿐏 (164) could spell ts/dz/tɕ. Together they are 1.2 % of words, too few to carry the plain affricates.  
 
-## Coda variants from the zodiac loans (probes/coda_variants.py, 2026-12-21)  
+## Coda variants from the zodiac loans (probes/coda_variants.py, 2026-12-21)
 Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265.  
 
 | variant | mean | note |  
@@ -443,13 +443,13 @@ Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265
   With -l and -r read as open endings, the EVA codas match Mandarin almost exactly: open 64.2 % against 63.7, N 15.4 against 18.5, NG 17.8 against 17.1. With one of them read as the entering stop, they match the southern varieties and Tang at about 0.10.  
 - Which vowel comes before final l/r: after a, r is 57 %; after o, 40 %; after eo, 33 %; after ai, 96 %; after i, 93 %. The common vowels take both marks, so the l/r choice is not set by the vowel. That leaves room for tone. -air/-iir (624 words) are the r-twins of -ain/-iin.  
 
-## Final y 󿐗 as -i (2026-12-21)  
+## Final y 󿐗 as -i (2026-12-21)
 - EVA words ending in y but not dy: 22.8 % of all words. Before the y: ey 5.5 %, eey 4.5 %, ch/sh/benched + y 5.7 %, ky 1.9 %, ly 1.3 %, ty 1.1 %; ay and oy are almost absent.  
 - Syllables of 西遊記 that end in -i/-y (vowel i and glide together): Mandarin 22.2 %, Cantonese 21.1 %, Sino-Korean 18.4 %, Sino-Vietnamese 15.7 %.  
 - Glides alone (ai, ei, ui, oi …): Mandarin 7.7 %, Cantonese 14.4 %.  
 - So final y as -i matches the Mandarin and Cantonese share to within 1–2 points. The ᵑ reading had no such match (-dy already takes the whole -ng share, 17.8 % against 17.1–17.7 %).  
 
-## Cardinal directions (2026-12-21)  
+## Cardinal directions (2026-12-21)
 Candidate spellings under the current key; sky = zodiac, cosmological and astronomical pages (11.6 % of all tokens).  
 
 | Chinese | spelling | tokens | on sky pages |  
@@ -469,7 +469,7 @@ Candidate spellings under the current key; sky = zodiac, cosmological and astron
 - Direction words next to each other (probes/directions.py; each page's words shuffled among its lines, 1,000 times): Chinese pairs directions constantly (東南, 西北, 東西, 南北), so direction syllables should neighbour each other. They do not. 東南 11 vs 9.5, 西北 19 vs 19.0, 南北 8 vs 6.4, 東西 12 vs 18.3 (below chance); all pairs 137 vs 141. Lines with ≥ 3 different directions: 107 vs 122. The one surplus, 東中 33 vs 21.8 (p 0.014), is the k/t twin habit (okedy next to otedy), not directions.  
 - Syllable spellings used: 東 t + əŋ/oŋ/uaŋ (otedy, oteedy, tedy …), 南 nᵈ + an/am/uan (dain, dam, dan), 西 s/ʂ + (ə/e)iᵝ (shey, sheey, shy), 北 p(ʰ) + (ə)iᵝ (opchey, cphy, opy), 中 k + əŋ/oŋ/uaŋ (okedy, okeedy, keedy).  
 
-## 28 lunar mansions in five traditions (2026-12-21, probes/calendar_names.py --mansions)  
+## 28 lunar mansions in five traditions (2026-12-21, probes/calendar_names.py --mansions)
 Rings of about 28 items: f69v (28 radial labels), the f67r2 red ring (28 words), f68r1 (29 star labels). Each ring against each name list, best rotation and direction, consonant skeletons with the current key; null = 1,000 random sets of the same kind of item from other pages. Lists from memory except Chinese (Unihan); Tibetan stands in for Mongolian, whose mansion names come from the Tibetan and Sanskrit lists.  
 
 | list | f69v | f67r2 red ring | f68r1 |  
@@ -483,11 +483,11 @@ Rings of about 28 items: f69v (28 radial labels), the f67r2 red ring (28 words),
 - 15 tests, threshold 0.0033: nothing is significant. The first run drew single words for the null against f69v's whole labels and made every list look good (p 0.009–0.019); fixed.  
 - The Chinese lead on both ordered rings rests on one-consonant matches of single characters (斗 dǒu = otody 󿐔󿐣󿐔󿐉󿐗, 鬼 guǐ = okeey dy, 虛 xū = oeesy, 角 jiǎo = chy, 翼 yì = chky): the kind of match the user distrusts. The long-name lists (Arabic, Sanskrit, Persian) find nothing.  
 
-## Astrolabe star names on the star pages (2026-12-21, probes/calendar_names.py --stars)  
+## Astrolabe star names on the star pages (2026-12-21, probes/calendar_names.py --stars)
 32 Arabic names of the bright stars on European astrolabe retes (from memory, al- left out) against the 213 labels of f67v1–f68r3: summed best match 22.42, random label sets from other pages 22.81, p 0.74. Nothing.  
 - The lesson: long-looking matches appear by chance whenever ~200 labels are searched. otararain 󿐔󿐣󿐐󿐃󿐐󿐃󿐐󿐀󿐃 ≈ dabaran 0.75, dairkal ≈ ras ghul 0.75, ockhosam ≈ simak 0.67: as good as random labels give. Matches found by eye in a large label pool need this kind of control before they count.  
 
-## Swapping the onset signs (2026-12-22, probes/onset_permutations.py)  
+## Swapping the onset signs (2026-12-22, probes/onset_permutations.py)
 All 10! = 3.6 million one-to-one maps of the onset sign groups (k t p f ch sh/s d l r y) to consonant classes, each word read as one syllable (onset × coda), against 200k characters of 西遊記 in five varieties.  
 
 | variety | current map: joint distance (rank of 3.6 M) | best map | pairing gain current / best / codas shuffled |  
@@ -513,13 +513,13 @@ All 10! = 3.6 million one-to-one maps of the onset sign groups (k t p f ch sh/s 
 
   The stops and affricates (gallows, ch, sh) almost never end a word; the endings are y, m, iin/in, r, l and partly s. That is the Chinese pattern (stop initials; codas -i, -n, -ŋ, -m and, in the south, l/r-like stops), and it holds for every swap among k/t/p.  
 
-## Swapping the gallows by meaning (2026-12-22, probes/stop_permutations.py)  
+## Swapping the gallows by meaning (2026-12-22, probes/stop_permutations.py)
 Frequencies cannot tell k 󿐢 t 󿐣 p 󿐡 f 󿐠 apart, so each of the 24 assignments to the classes K T P F was scored by whether 28 expected words, fixed before looking (sky 天斗東宮光北度極道, herbal 根莖皮苦甘毒治主枝節子, bio 腹胎體骨肚頭膽胞), land in their section (one-syllable words; onset + coda class).  
 - No assignment works: best mean log2 enrichment −0.03 (k = F, f = K: driven by the rare, herbal-heavy f), current map 15th of 24 (−0.28). Chance is 0.  
 - The 天 test per gallows (same frame, sky share; base 11.6 %): oteey 30 % vs okeey 15 %; otody 61 % vs okody 71 %; oteody 51 % vs okeody 33 %. The sky lean belongs to the o-…(e)ody frame with either k or t; p and f hardly occur in these frames.  
 - (C) Lead, found after looking: oteody/oteeody 󿐔󿐣󿐆󿐔󿐉󿐗 stand in the circle text of 7 of the 12 zodiac pages (f70v1, f70v2, f71r, f72r3, f72v1, f72v3, f73v): 18 of 53 tokens = 34 % on zodiac pages, base 3.4 % (10×). okeody/okeeody: 16 %. With k and t swapped, oteody = koŋ = 宮 gōng "house, palace", the word every Chinese zodiac sign name ends in (白羊宮, 金牛宮 …). With the current map it is toŋ (東 / 同 / 通).  
 
-## Two-consonant words and compounds (2026-12-22, probes/expected_words.py)  
+## Two-consonant words and compounds (2026-12-22, probes/expected_words.py)
 32 items fixed before looking (-m words in two spellings, herbal formulas, recipe weights and forms, sky compounds, bath words), each under the current map and with k ↔ t swapped; share in the expected section, one-sided binomial.  
 - p < 0.05: 4 of 32 under either map (chance 1.6). Hits: 煎 jiān "decoct" = kaiin 󿐢󿐐󿐀󿐀󿐁 in recipes 48 % (base 37 %, p < 0.001; with k↔t, taiin 54 %); 湯 tāng = tedy in bio 39 % (base 16.5 %; with k↔t, kedy 49 %) but not in recipes (32 % vs 37 %); 宮 = (o)ke(e)ody on sky pages (the earlier lead, not independent); 寒 hán = chain in herbal 58 % (11/19, p 0.037).  
 - kaiin and -edy are Currier-B words, and B fills the bio and recipe pages: these hits are likely the language split, not meaning.  
@@ -527,7 +527,7 @@ Frequencies cannot tell k 󿐢 t 󿐣 p 󿐡 f 󿐠 apart, so each of the 24 ass
 - -m words: kam 42 % herbal (n.s.), dam 9 % sky, -m as -n fails; ɣɛm, sim, dem do not occur.  
 - Rerun under all 24 gallows maps (user: the spellings were written for the current map), open syllables allowed the -l/-r mark (道 = to/tol/tor …): every gallows map gives 2–4 hits of 32; the current map is among the best (4). The compounds stay absent under every map: 性寒 0, 太陽 0, 太陰 0, 溫泉 0, 冬至 ≤ 1, 子宮 ≤ 1, 主治 ≤ 3, 北斗 ≤ 3, 月經 ≤ 3, 味苦 ≤ 5, 黃道 ≤ 5 tokens in 37k words. In a Chinese herbal 主治 would stand in nearly every entry.  
 
-## Key fitted by sequence, judged on held-out pages (2026-12-22, probes/key_fit.py)  
+## Key fitted by sequence, judged on held-out pages (2026-12-22, probes/key_fit.py)
 A many-to-one key (Voynich unit → one sound letter of the language, word break allowed) fitted on the odd pages by a letter-trigram model of each language, scored on the even pages as the likelihood of the Voynich units themselves (trigram bits of the mapped text + bits to recover each unit from its letter). Models: 西遊記 read in five Chinese varieties (Unihan), Caesar (Latin), Arabic and Hebrew Wikipedia articles on astronomy, medicine, alchemy and Kabbalah. Calibration: 紅樓夢 and the second halves of the alphabetic texts, disguised by random substitution, solved the same way.  
 
 | text solved | Mandarin | Cantonese | Sino-Korean | Sino-Viet | Tang | Latin | Arabic | Hebrew |  
@@ -549,7 +549,7 @@ A many-to-one key (Voynich unit → one sound letter of the language, word break
 - Assumption: one Voynich unit = one sound letter (EVA units with ch, sh, qo, iin, dy, ee, eo as units). A verbose or otherwise re-segmented spelling could hide any language from this test alike.  
 - Rerun with a faster exact fitter (each unit takes its best letter, all letters weighed at once; 47 s): the table repeats within 0.05 bits on the calibration rows, but the Voynich row wanders by ±0.1 between runs (Latin 3.71 → 3.86, then Hebrew best at 3.78). Voynich differences below ~0.15 bits are noise.  
 
-### Same test with our reading built in (2026-12-22, `key_fit.py --segment syllables`; user: use the o- article, the combining vowels and ng)  
+### Same test with our reading built in (2026-12-22, `key_fit.py --segment syllables`; user: use the o- article, the combining vowels and ng)
 Every language cut into syllables of onset + rime with a break after each. Voynich by read_aloud: o-/qo-/q- before an onset is the article and stands as its own word (󿐔󿐣󿐐󿐀󿐀󿐁 otaiin → `o- · t =ian`); edy/eedy/ody/aiin/ain/g and dy after a consonant are one rhyme (󿐢󿐆󿐆󿐉󿐗 qokeedy → `qo- · k =uaŋ`); ch after a consonant aspirates it; final y/l/r/m/iin/d are codas. Chinese as initial + final (莊 zhuang → `zh =uang`), with the function characters 之 其 而 以 於 也 者 的 了 是 as one unit each, a slot for the article; Latin, Arabic, Hebrew as consonants + vowel-with-following-consonants. Every model and solved text cut to the same 66 most frequent units (the smallest inventory), the rest pooled. A first run that split Arabic ال al- off as an article twin and let Arabic/Hebrew/Latin keep 200 units against Mandarin's 56 favoured Arabic by 0.09–0.13 bits in three seeds; equalizing (user) halves that lead.  
 
 | text solved | Mandarin | Cantonese | Sino-Korean | Sino-Viet | Tang | Latin | Arabic | Hebrew | profile r with Voynich |  
@@ -571,14 +571,14 @@ Every language cut into syllables of onset + rime with a break after each. Voyni
 - Under the Mandarin key o- = 是- (the copula/demonstrative slot) and qo- = the rime -er (兒/二/耳 in 西遊記); curious, not evidence.  
 - Letter mode with the same equal-inventory rule (23 units each): Voynich 3.72–3.94, Hebrew/Arabic/Korean/Tang tied at the top (3.72–3.74), Mandarin and Cantonese worst; profile r Arabic +0.56, Hebrew +0.58, Mandarin −0.64, Cantonese −0.74.  
 
-## Key fit on medical classics, whole syllables, hidden characters (2026-12-22)  
+## Key fit on medical classics, whole syllables, hidden characters (2026-12-22)
 - **Chinese trained on 黃帝內經**, calibrated on 傷寒論 + 神農本草經 (zh.wikisource; `key_fit.py --chinese technical`; user: a herbal may not score well against novels). Syllable mode: every disguised text, all five Chinese varieties included, picks its own language. Voynich: Arabic 3.224, Sino-Vietnamese 3.259, Latin 3.271, Cantonese and Sino-Korean 3.305, Mandarin 3.361, Hebrew 3.287, Tang 3.391. Against the novel-trained models the Chinese columns gained 0.08–0.12 bits (Mandarin −0.11, Sino-Vietnamese −0.12; Tang +0.05) while Latin, Arabic, Hebrew moved ≤ 0.02 and disguised Latin got worse under the medical Chinese models (Mandarin 3.37 → 3.47). The gap to the best language shrank from 0.12 to 0.035 bits, inside the seed noise: a tie, not a win. Profile r with Mandarin −0.90 → −0.50, with Arabic +0.90 → +0.54. Letter mode: Tang 3.705, Arabic 3.707, Latin 3.750, the rest 3.80–3.91; changes against the novels within the ±0.1 noise.  
 - **Southern readings and Old Mandarin, three seeds** (user: which variety; `key_fit_varieties_seed{1,2,3}.out`; Old Mandarin approximated as Mandarin with -n back to -m where Tang has -m: 三 sam, 心 xim, 南 nam, 本 ben). Voynich, seeds 1/2/3: Arabic 3.215/3.218/3.211 (best every time), Latin 3.278/3.272/3.277, Sino-Vietnamese 3.264/3.298/3.301, Hebrew 3.28–3.30, Cantonese 3.31–3.35, Sino-Korean 3.32–3.35, Old Mandarin 3.37–3.39, Mandarin 3.38–3.39, Tang 3.39–3.40. No Chinese variety pulls ahead: the southern readings with -p/-t/-k/-m (Sino-Vietnamese first) are the best Chinese, 0.05–0.09 bits behind Arabic; restoring -m to Mandarin does not help. (U) The Arabic lead is not pursued: Arabic is ruled out by its h2 (3.60 against Voynich 2.21) and by the Voynich word structure; a small key-fit lead does not outweigh that. Calibration: every text picks its own language except that Mandarin and Old Mandarin take each other (they differ only in -m).  
 - **Whole syllables** (each Voynich syllable one unit onto whole syllables of the language; `--segment whole`): fails its calibration, also after leaving out the abjads (300 types cover only 52–64 % of them) and adding a frequency-rank start: every disguised Chinese text picks Tang. The key search cannot handle 300 units; no reading of the Voynich row.  
 - **Hidden characters, phonetics learnt** (probes/hidden_characters.py; user: we don't know the phonetics of the time): an HMM over the 1,000 most frequent characters of 黃帝內經 (bigram transitions), each character's Voynich syllable learnt by EM on the odd pages, scored on the even pages. Fails its calibration: Chinese spelled through Mandarin readings loses 0.38 bits against plain syllable frequencies (overfitting: 300,000 spelling probabilities from 23,000 syllables), while Latin gains 0.54. The reason it cannot work: whole Chinese syllables carry almost no order information at this size; the Mandarin-spelled text's own bigram model is worse than its unigram (7.57 vs 7.47 bits), Latin's is 1.37 bits better, Voynich's 0.48 better. What tells Chinese apart in the working tests is inside the syllable (which rime goes with which initial), and that needs the phonetics; take the phonetics away and the order of whole syllables is too weak a signal for 38,000 words.  
 - Voynich syllables (as we cut them) are more predictable from their neighbour than Chinese syllables are (0.48 bits vs none), though the article o-/qo- before an onset is part of that.  
 
-## Function words from structure alone (2026-12-22, probes/function_words.py; user: treat it as an unknown language)  
+## Function words from structure alone (2026-12-22, probes/function_words.py; user: treat it as an unknown language)
 Language-blind: frequent words clustered by their left and right neighbours only (12 classes), evenness over pages (Gries' DP, 0 = spread like the text), share at line start/end. Calibrated on Caesar and 西遊記 (characters as words, clauses as lines).  
 - Calibration: the clusters find grammar unaided. Latin: prepositions (in ad ex ab de a per pro inter sub), conjunctions (et cum atque ut neque aut), case classes. Chinese: pronouns/adverbs (不 我 他 你 也 又 就), numerals (一 那 個 這 三 兩), verbs and coverbs (是 有 見 在 與 將 把 和 為), clause-final 了 來 去 (39–42 % clause-final).  
 - Voynich clusters are spelling families: qok- words (qokeey qokeedy qokain qokedy qokaiin qokal); ch/sh-edy/-ey with ol, dar (chedy shedy chey shey dal okaiin); short a-/o- words (aiin ar or al ain air); s o sar sain sol saiin; l-/k- words (l kaiin keedy lchey lkaiin). Two members of one class share their first two signs 2.39× as often as two random clustered words (Latin 1.62×, from inflected forms of one lemma). The context a Voynich word stands in follows its spelling more than in a language.  
@@ -586,7 +586,7 @@ Language-blind: frequent words clustered by their left and right neighbours only
 - Position candidates: dy 󿐉󿐗 ends 43 % of its lines (like Chinese clause-final 了/來/去); daiin 󿐉󿐐󿐀󿐀󿐁 starts 20 %, y 󿐗 25 %, o 󿐔 18 %; dal 21 % line-final.  
 - The 'joins likes' score (a word between two neighbours of one class, as "X and Y") fails on Latin itself (et 0.76), so it says nothing about an "and"; the high Voynich values for qok- words (1.6–2.8) only repeat that like follows like.  
 
-## ar and or as "and" (2026-12-21)  
+## ar and or as "and" (2026-12-21)
 Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
 
 | word | tokens | neighbours alike | line-final |  
@@ -601,7 +601,7 @@ Running text, words between two neighbours on the same line. "Alike" means the t
 
 ar and or seldom end a line, as a connective would. They do not join look-alike words.  
 
-## Numbers, planets, body and plant words by section (2026-12-21)  
+## Numbers, planets, body and plant words by section (2026-12-21)
 - **Numbers** under the current key: 一 y (295), 二 ar/or (397/378; also "and", 而 ér is its homophone), 三 sain/saiin (62/119), 四 sy/shy, 五 o (193), 六 ol (552), 七 chy (145, ch = q), 八 pa (none), 九 ko/keo (13), 十 shy/shey. Pairs of these words come at most 2.3× their expected rate (or+ar 9 against 3.9). Short words in general cluster with short words, so this is no number signal.  
 - **Section words** (herbal = H+P 35.3 %, bio 16.5 %):  
   - cho 󿐌󿐏󿐔 (草 cǎo "herb") 68 % herbal; chain 󿐌󿐏󿐐󿐀󿐁 (花 huā) 58 % herbal (19 tokens). But every ch-o word leans the same way (chol 67 %, chor 84 %, chody 63 %): this is the Currier A spelling of the herbal pages, not meaning.  
@@ -609,9 +609,17 @@ ar and or seldom end a line, as a connective would. They do not join look-alike 
   - kain 󿐢󿐐󿐀󿐁 (根 gēn "root"): 6 % herbal, the opposite of the prediction.  
 - **f67r2** (12 sectors, 12 moon or planet faces, red outer ring): 7 of the 12 red items start with y- (ykshy, ykecho, ykeody, ykchy, ykar, ykees …). Word-initial y is rare elsewhere (y- opens 2.9 % of syllables). Middle Chinese 月 "moon, month" is ŋjwot, and y = ŋ-: possibly a month word in front of each sector. Lead, not tested.  
 
-# Facts about Marco Polo  
+# Facts about Marco Polo
+see ./notes/theories/marco_polo.md
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
 - f48v line 3 (Yale scan, IIIF 1006169, checked by eye 2026-12-20): left of the flower alchey.kor.y.keody.olkeeey.chody.chedy.daly, right okeeor.aiin.otar,air,am, as in ZL; the first word has five glyphs a l ch e y (no d). The text wraps around both flower heads, so the flowers were drawn before the text. Stolfi: same plant as pharma f89v1, whose nine labels (okoraldy, otchar, olaiin …) do not occur on f48v  
+
+Unihan has no Min readings, so Sino-Vietnamese is the nearest stand-in we have.
+Southern ports are where Europeans actually lived:
+Franciscan bishops sat in Zaiton (Andrew of Perugia, 1320s).
+A Genoese family's tombstone survives in Yangzhou (Katerina Vilioni, 1342).
+Teachers and informants after the Polos would most likely be from there.
+Marco claims long stays in the south: Hangzhou (Quinsai), Yangzhou, Fujian. These are Wu and Min areas, not northern Mandarin.
 
 CURRENT STATUS: magic.md  
