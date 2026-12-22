@@ -1,0 +1,59 @@
+1  -ŋ kept after the main vowel of the Tang reading
+   Tibetan letters  {'e': '83% of 122', 'a': '62% of 279', 'o/u': '100% of 38'}
+   Uyghur letters   {'a': '31% of 230', 'e': '69% of 131', 'o/u': '75% of 44'}
+   Voynich A, -V+dy / (-V+dy or -V+y): e 2% of 991  o 88% of 447  a 80% of 5  
+   Voynich B, -V+dy / (-V+dy or -V+y): e 60% of 6675  o 95% of 503  a 65% of 23  
+2  share of syllables: affricate + eŋ (清 正), fricative + eŋ (生 星), k + eŋ (經 輕, 'qing' today); commonest characters
+   黃帝內經   {'fricative': '1.9%', 'affricate': '1.3%', 'k': '0.3%'} 生勝正清精政徵盛成升星庚
+   傷寒論    {'affricate': '0.7%', 'fricative': '1.6%', 'k': '0.4%'} 升生證承鞕清乘正成盛青景
+   本草     {'k': '1.4%', 'fricative': '2.7%', 'affricate': '1.0%'} 生輕精驚癥青增痙勝性成升
+   西遊記    {'fricative': '1.8%', 'affricate': '1.2%', 'k': '0.3%'} 聖生正星聲請稱勝成驚性丞
+   紅樓夢    {'affricate': '1.0%', 'fricative': '0.9%', 'k': '0.3%'} 生正情請成曾聲政性僧清警
+   Voynich A: -chedy 0.1%  -shedy 0.0% of words
+   Voynich B: -chedy 5.1%  -shedy 2.7% of words
+2b the same characters (sibilant + eŋ at Dunhuang) in the 黃帝內經, read by dialect
+   Min (Taiwan)           14 syllables: siŋ 32%  senn 20%  tsiann 17%  tsiŋ 7%  tshiŋ 7%  siann 7%  tin 5%  tshiann 2%
+   Wu (Shanghai)           9 syllables: sen 45%  tsen 23%  chin 10%  zen 9%  cin 7%  shin 5%  zhin 1%  san 0%
+   Hakka (Meixian, 1900s) 14 syllables: ʃin 37%  tʃin 23%  saŋ 23%  tsin 7%  sen 5%  tsʰiaŋ 2%  tsaŋ 1%  tsʰin 0%
+   Cantonese              12 syllables: siŋ 30%  saaŋsaŋ 20%  ziŋzeŋ 17%  ziŋ 11%  ciŋceŋ 10%  siŋseŋ 8%  saaŋ 2%  zaŋcaaŋ 1%
+   Tang                   20 syllables: ɕɨŋ 23%  ʂaŋ 21%  tɕaŋ 16%  dʑaŋ 8%  tsʲʰaŋ 7%  tsʲaŋ 7%  ʈˠɨŋ 4%  seŋ 3%
+3  A words ranked by neighbours shared with a B word (72 candidates); control: the same word is found at median rank 4, first 24%
+   B chedy    ~ A chy 0.35 cthol 0.35 shey 0.34 dy 0.34 chaiin 0.34 okal 0.33 dal 0.32 qoty 0.32   | chey 27, chy 1, shey 3, chol 13
+   B shedy    ~ A sheol 0.40 okal 0.38 sheey 0.35 odaiin 0.34 chaiin 0.34 shey 0.34 cheol 0.33 cheo 0.33   | chey 17, chy 11, shey 6, chol 61
+   B qokeedy  ~ A qokol 0.40 okeey 0.38 qokeey 0.37 qoky 0.37 qokeol 0.36 shody 0.35 qoty 0.34 saiin 0.33   | chey 40, chy 42, shey 14, chol 44
+   B qokedy   ~ A qokeol 0.40 dol 0.40 qokol 0.37 qokchy 0.34 saiin 0.33 qoky 0.33 l 0.33 qoty 0.32   | chey 69, chy 59, shey 17, chol 12
+   B otedy    ~ A qokchy 0.39 qotchy 0.39 oky 0.38 cthol 0.36 qokeey 0.36 char 0.36 choky 0.35 l 0.35   | chey 70, chy 44, shey 32, chol 54
+   B → A: same stem, other ending; mean percentile among all words (shuffled partners, p), number of pairs
+     -edy   -ol 70% (49%, p 0.002) n7 | -y 65% (64%, p 0.389) n9
+     -eedy  -y 77% (67%, p 0.117) n6 | -ol 47% (41%, p 0.280) n6
+     -eol   
+     -ol    -ol 57% (50%, p 0.283) n5 | -y 55% (57%, p 0.621) n6
+     -ey    -ol 71% (56%, p 0.037) n5 | -y 69% (63%, p 0.249) n5
+     -y     -y 82% (69%, p 0.013) n11 | -ol 70% (59%, p 0.095) n6 | -aiin 53% (43%, p 0.094) n6
+   A → B: same stem, other ending; mean percentile among all words (shuffled partners, p), number of pairs
+     -eol   
+     -ol    -aiin 71% (40%, p 0.008) n5 | -edy 58% (34%, p 0.002) n7 | -al 76% (53%, p 0.016) n5 | -eey 66% (45%, p 0.022) n6 | -ain 72% (59%, p 0.077) n5
+     -y     -eey 76% (43%, p 0.001) n6 | -al 66% (49%, p 0.049) n7 | -ain 39% (27%, p 0.051) n6 | -y 76% (65%, p 0.044) n11 | -eedy 67% (59%, p 0.180) n6
+     -ey    
+   A ch   -y 12%  -ey 9%  -eey 4%  -ol 29%  -eol 7%  -or 19%  -eor 5%  -ody 5%  -eody 3%  -aiin 4%
+   B ch   -y 3%  -ey 18%  -eey 10%  -ol 7%  -eol 7%  -al 2%  -eor 2%  -ody 3%  -eody 4%  -edy 36%  -eedy 4%
+   A sh   -y 13%  -ey 12%  -eey 9%  -ol 25%  -eol 8%  -or 14%  -eor 5%  -ody 5%  -eody 3%  -aiin 3%
+   B sh   -y 3%  -ey 18%  -eey 9%  -ol 5%  -eol 6%  -or 2%  -eor 2%  -ody 2%  -eody 3%  -edy 39%  -eedy 7%
+   A qok  -y 13%  -ey 7%  -eey 15%  -ol 18%  -eol 13%  -al 6%  -or 6%  -eor 4%  -eody 7%  -aiin 8%
+   B qok  -y 6%  -ey 5%  -eey 14%  -ol 3%  -al 9%  -aiin 13%  -ain 15%  -edy 15%  -eedy 17%
+   A ok   -y 14%  -ey 6%  -eey 10%  -ol 14%  -eol 12%  -al 12%  -or 7%  -eor 5%  -eody 3%  -aiin 12%  -ain 3%
+   B ok   -y 6%  -ey 4%  -eey 14%  -ol 2%  -eol 2%  -al 12%  -aiin 19%  -ain 14%  -edy 13%  -eedy 11%
+   A qot  -y 26%  -ey 3%  -eey 8%  -ol 19%  -eol 5%  -al 4%  -or 15%  -ody 4%  -eody 3%  -aiin 11%
+   B qot  -y 11%  -ey 4%  -eey 6%  -ol 4%  -al 10%  -aiin 13%  -ain 11%  -edy 18%  -eedy 15%
+   A ot   -y 22%  -ey 4%  -eey 7%  -ol 20%  -eol 7%  -al 11%  -or 7%  -eody 3%  -aiin 16%
+   B ot   -y 7%  -ey 4%  -eey 11%  -ol 3%  -eol 2%  -al 12%  -or 2%  -ody 2%  -aiin 13%  -ain 11%  -edy 18%  -eedy 11%
+4  bath pages against other pages of hand 2 (6375, 4771 words), 29 common words:
+   qol ×14.2 (104)  qokain ×9.6 (160)  qoteedy ×6.9 (41)  qokeedy ×6.4 (148)  qokal ×4.0 (103)  qoky ×3.9 (60)  lchedy ×3.7 (51)  cheey ×3.0 (42)  qokeey ×2.9 (78)  qokedy ×2.8 (158)  shey ×2.5 (86)  sheedy ×2.4 (40)  ol ×2.4 (222)  qotedy ×2.2 (46)  shedy ×2.2 (219)  okain ×2.0 (40)
+   shedy rank 15 ×2.2  chedy rank 20 ×1.5  shey rank 11 ×2.5  chey rank 21 ×1.4
+   before shedy: [('ol', 16), ('qokal', 9), ('qokain', 8), ('qokedy', 8), ('qol', 8), ('or', 7), ('qokar', 6), ('dal', 6), ('qokaiin', 6)]  after: [('qokedy', 17), ('qokeedy', 11), ('qokaiin', 11), ('qokain', 8), ('qol', 7), ('qokeey', 6), ('qoky', 6), ('chedy', 5), ('ol', 4)]
+5  黃帝內經 chedy: nearest of 94: ji ʑi pu ki ɕin si bu gu; -eŋ syllables at {'tseŋ': 19, 'ɕeŋ': 34, 'tɕeŋ': 63, 'ɕiŋ': 79}
+5  黃帝內經 shedy: nearest of 94: ji ʑi pu si ɕin gu de sim; -eŋ syllables at {'tseŋ': 16, 'ɕeŋ': 19, 'tɕeŋ': 64, 'ɕiŋ': 75}
+5  本草 chedy: nearest of 57: tɕuŋ pu dʑi bʑer ha tuŋ li gu; -eŋ syllables at {'tseŋ': 18, 'ɕeŋ': 45}
+5  本草 shedy: nearest of 57: dʑi ɕu gu pu ku ɕin hjar tuŋ; -eŋ syllables at {'tseŋ': 26, 'ɕeŋ': 50}
+5  西遊記 chedy: nearest of 114: tɕi pu tsi leɦu le da de ha; -eŋ syllables at {'ɕeŋ': 33, 'tɕeŋ': 70, 'tseŋ': 83, 'seŋ': 99}
+5  西遊記 shedy: nearest of 114: tɕi ke ʑi ga le leɦu pu da; -eŋ syllables at {'ɕeŋ': 22, 'tɕeŋ': 68, 'seŋ': 80, 'tseŋ': 84}
