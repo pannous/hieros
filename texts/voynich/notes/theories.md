@@ -6,6 +6,8 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [natural language, phonetic](theories/natural_language_phonetic.md): real language in an invented script  
 - [verbose cipher](theories/verbose_cipher.md): one sound/letter → several glyphs (aiin, ch, qo as units)  
 
+- [Book of names and formulas](theories/magic_names_sources.md): ritual-magic names, degree images, Lull/Abulafia letter wheels, recipe formulas; sources with links (untested)  
+
 ## Language  
 - [Paragraph openers](theories/paragraph_openers.md): no recurring phrase (max 5×); 45 % of paragraphs open with p: 佛 / 凡 / bismillah as candidates  
 - [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
