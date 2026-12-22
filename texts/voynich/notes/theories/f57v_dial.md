@@ -19,7 +19,7 @@ Four quarters × ~17 positions, a counting sequence. https://voynich.site/folio/
 
 ## Why 󿑩 exists: close look at slot 10 (C, 2026-12-22; by eye, no test)  
 - **Shape.** Enlarged from the Yale scan (the 12 o'clock copy and the one in f57v_right.jpg; the other two not enlarged this time). Both have the same three parts: a square corner ∟ (upright + base line), a small hook ɂ above the base line, and the caret Λ (= slot 5, 󿐛) joined to or touching the end of the base line. The hook and the base line are separate strokes, as in the 󿐃 written two slots later. So the drawing is upright + 󿐃-like + 󿐛  
-- **2 × 5 without Maya.** 󿐃 looks like the medieval 2 (ꝛ) and is 2 in the user's f49v column; 󿐛 stands at slot 5 and at 5 there. 󿑩 can then be read as "2 · 5" with digits already proposed, at slot 10. Counting in fives is worldwide (Roman V/X, tallies, rod numerals). Against: 󿐃 also stands at slot 4, and no tradition known to me writes ten as "2·5"  
+- (superseded 2026-12-22, see "middle part is 󿐗") **2 × 5 without Maya.** 󿐃 looks like the medieval 2 (ꝛ) and is 2 in the user's f49v column; 󿐛 stands at slot 5 and at 5 there. 󿑩 can then be read as "2 · 5" with digits already proposed, at slot 10. Counting in fives is worldwide (Roman V/X, tallies, rod numerals). Against: 󿐃 also stands at slot 4, and no tradition known to me writes ten as "2·5"  
 - **Mark, not letter (preferred).** With 18 steps per quarter, 9 steps lie before slot 10: it opens the second half, exactly on the axis. A scale needs a special mark there, a text does not. This explains the position, the four copies and the absence from running text together. Holds only if the quarter has 18 steps; with 17 units the middle is slot 9 (f/p)  
 - **Gnomon picture (guess).** ∟ = upright pole + shadow on the ground, which is how equinoxes and solstices were determined (Chinese 表 + 圭, also Western). Against: if the hook is the sun, it is on the same side as the shadow; Λ is unexplained  
 - **What would decide.** The f66r sign after f (ZL @169, EVA o, v101 @165): if it is really 󿑩, it also occurs outside the dial, and "mark only" is weakened  
@@ -52,5 +52,16 @@ No system found that matches the whole ring. Partial parallels ("mem." = from me
 - **All four ring copies compared.** The left part is one spiral-like sign: hook on top, right side down, base line to the left, small upward tick at its left end (copies 3 and 4 show the join; in copies 1 and 2 it is broken). So the upright is probably just the foot of this sign. Λ is attached to its right foot  
 - **f66r line 24** has a corner, a base line and a dot above, and no Λ. That is the left part without 󿐛, as ZL codes it (@169 there, "@169;v" in the ring). It is faint: a worn 󿐔 (EVA 2017) can't be excluded, but the plain 󿐔 two lines above looks different  
 - If so: 󿑩 = [left sign] + 󿐛, two signs written together, and the column has f · [left sign] · 󿐜 below each other, against f · [left sign]+󿐛 in the ring  
-- For 2 × 5: supports a composite with Λ as one factor. Against "mark only": the left sign is then used outside the dial, although 󿑩 as a whole still is not  
+- Supports a composite with Λ as one part. Against "mark only": the left sign is then used outside the dial, although 󿑩 as a whole still is not  
 - For the 18 count: splitting 󿑩 instead of 󿑫 would also give 18 signs. The user chose 󿑫 (beliefs.md); this is new evidence for the other split, not yet discussed  
+
+## 󿑩 = ∟ + 󿐗 + 󿐛: the middle part is 󿐗 (U, confirmed by C on the scan, 2026-12-22)  
+Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/slot10_parts.png).  
+- The middle has the curl and the thin fading tail of 󿐗 (EVA y), smaller and raised, sitting in the corner of ∟. 󿐚 (EVA l) has a crossed foot in all four copies and is excluded. 󿐃 (EVA r) bends back to the left and ends in a separate foot; the earlier note calling the middle 󿐃-like was wrong. The third copy is only partly in the picture  
+- **Consequence: 2 × 5 loses its 2.** Neither 󿐚 (slot 2) nor 󿐃 (2 in f49v) is in the sign. 󿐗 is 3 in the f49v column, slot 15 in the ring; 3 and 5 don't make 10. Only "contains 󿐛 (5)" remains. The 5, 6 pair 󿐛 / 󿐜 is untouched  
+- **∟ is foreign to the script**: it is in no other ring sign. Perhaps a picture: a corner or right angle, repeated at each quarter  
+- **Sound reading under our key (guess):** 󿐗- = ŋ (settled), 󿐛 = u only if it is the Latin v/u (not established). Then 󿐗󿐛 = ŋu:  
+  - 五 "five", Middle Chinese nguX, beside a sign that may itself be 5  
+  - 午 "noon, south, midsummer", also nguX; fits one cardinal, not all four  
+  - 隅 "corner", ngju: ∟ would be the picture and 󿐗󿐛 the sound, built like a Chinese character (阝 + 禺). There are four, 四隅, but these are the diagonals, while 󿑩 sits at the cardinals  
+- **Latin alternative (guess):** a small raised 9 is the abbreviation -us, so ∟⁹ = L + us. No word found that fits  
