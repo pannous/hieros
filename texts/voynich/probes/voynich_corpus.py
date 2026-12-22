@@ -42,6 +42,8 @@ class Token:
     Q: str
     B: str  # bifolio number within the quire
     P: str  # page position within the quire (A = first page)
+    locus_type: str = ""  # ZL locus code after the letter: Lz zodiac nymph, Ls star, Lp plant, Lf plant part, Lc jar,
+    # Ln nymph, Lt tube, La astronomical, L0 other label, Lx outside; Cc circular; Ri/Ro radial inner/outer
 
 
 def clean(text):
@@ -58,14 +60,14 @@ def tokens():
             continue
         if not (line := LINE.match(raw)):
             continue
-        folio, number, marker, locus, _, text = line.groups()
+        folio, number, marker, locus, locus_type, text = line.groups()
         words = [w for w in WORD_SPLIT.split(clean(text)) if w]
         for i, word in enumerate(words):
             position = ("only" if len(words) == 1 else "first" if i == 0
                         else "last" if i == len(words) - 1 else "mid")
             yield Token(word, folio, int(number), locus, PARAGRAPH_START in text, PARAGRAPH_END in text, position,
                         page.get("I", "?"), page.get("L", "?"), page.get("H", "?"), page.get("Q", "?"),
-                        page.get("B", "?"), page.get("P", "?"))
+                        page.get("B", "?"), page.get("P", "?"), locus + locus_type)
 
 
 def glyphs(word):
