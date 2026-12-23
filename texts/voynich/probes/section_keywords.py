@@ -8,8 +8,8 @@ import math
 import re
 from collections import Counter, defaultdict
 
-from dictionary import ENDING_MISMATCH, senses
-from homonyms import SPECULATIVE
+from dictionary import ranked_senses, senses
+from homonyms import LONG_SHOT
 from homonyms import NOTE, glyphs
 from read_aloud import certain_syllables, shown
 from voynich_corpus import tokens
@@ -17,7 +17,6 @@ from voynich_corpus import tokens
 SECTIONS = {"H": "herbal", "P": "pharma", "S": "stars", "B": "bath", "T": "text", "C": "cosmological", "A": "sky", "Z": "zodiac"}
 MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
 PREFIXED_FORMS = ("o", "qo")  # a bare syllable is also looked up with these prefixes
-MARKDOWN_BREAK = "  "  # every text line but headings ends in a hard line break, as the repository's md-line-breaks hook writes it
 PLAIN_TOP = 12  # words per section in the page-order lists
 SECTION_PAGE = NOTE.parent.parent / "sections.md"  # our own words per section, with dictionary candidates (paper's clusters: topic-clusters.md)
 PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
@@ -43,12 +42,12 @@ def split_cells(w):
     return "·".join(parts), "·".join(glyphs(p) for p in parts)
 
 
-def syllable_candidates(w, meaning):
+def syllable_candidates(w, ranked):
     """for a word without candidates: the best-lead and possible candidates of its syllables (long shots left out)"""
     parts = certain_syllables(w)
     def known(eva):  # the dictionary lists syllables with or without their prefix (teey as oteey)
-        return next((meaning[f] for f in (eva, *(p + eva for p in PREFIXED_FORMS)) if f in meaning), [])
-    found = [f"{eva}: {', '.join(g for g in known(eva) if not g.lstrip(ENDING_MISMATCH).startswith(SPECULATIVE))}" for eva, _ in parts if len(parts) > 1]
+        return next((ranked[f] for f in (eva, *(p + eva for p in PREFIXED_FORMS)) if f in ranked), [])
+    found = [f"{eva}: {', '.join(g for rank, g in known(eva) if rank < LONG_SHOT)}" for eva, _ in parts if len(parts) > 1]
     found = [f for f in found if not f.endswith(": ")]
     return f"by syllable — {'; '.join(found)}" if found else "—"
 
@@ -61,11 +60,11 @@ def page_order_lists(words):
         word_pages[t.word].add(t.folio)
         all_pages.add(t.folio)
         section_pages[t.I, t.word].add(t.folio)
-    meaning = senses(with_source=False)
+    meaning, ranked = senses(with_source=False), ranked_senses(with_source=False)
     page = ["# Voynich sections: words typical of each section",
             "Written by probes/section_keywords.py; sections in page order, words ranked by tf-idf (count in the section × log(all pages / pages with the word)), at least "
-            f"{MIN_PAGES} pages in the section. Candidates from probes/homonyms.py (no mark = best lead, ~ possible, ? long shot, ✗ ending disagrees). "
-            "EVA and glyphs are cut (·) at the o/qo prefix and between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' best-lead and possible ones. "
+            f"{MIN_PAGES} pages in the section. Candidates from probes/homonyms.py (all uncertain, best lead first; ✗ = the ending disagrees). "
+            "EVA and glyphs are cut (·) at the o/qo prefix and between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' stronger candidates. "
             "The paper's topic clusters: topic-clusters.md.", ""]
     for section, own in counts.items():  # dicts keep first-seen order = page order
         idf = {w: math.log(len(all_pages) / len(word_pages[w])) for w in own}
@@ -75,9 +74,9 @@ def page_order_lists(words):
         print("   count:  " + "  ".join(labelled(w, n) for w, n in own.most_common(PLAIN_TOP)))
         print("   tf-idf: " + "  ".join(labelled(w, own[w]) for w in tfidf[:PLAIN_TOP]))
         page += [f"## {SECTIONS[section]} ({pages} pages, {own.total()} words)", "", "| EVA | glyphs | reading | count | candidates |", "|---|---|---|---|---|"]
-        page += [f"| {' | '.join(split_cells(w))} | {shown(w)} | {own[w]} | {', '.join(meaning.get(w, [])) or syllable_candidates(w, meaning)} |" for w in tfidf[:PLAIN_TOP]]
+        page += [f"| {' | '.join(split_cells(w))} | {shown(w)} | {own[w]} | {', '.join(meaning.get(w, [])) or syllable_candidates(w, ranked)} |" for w in tfidf[:PLAIN_TOP]]
         page += ["", "most frequent overall: " + " · ".join(f"{w} {glyphs(w)} {own[w]}" for w, _ in own.most_common(PLAIN_TOP)), ""]
-    SECTION_PAGE.write_text("\n".join(line + MARKDOWN_BREAK if line and not line.startswith("#") else line for line in page) + "\n")
+    SECTION_PAGE.write_text("\n".join(page) + "\n")
     print()
 
 

@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 
 from chinese_varieties import readings
 
-from homonyms import CERTAINTY, NOTE, SPECULATIVE, WORDS, glyphs
+from homonyms import CERTAINTY, LONG_SHOT, NOTE, WORDS, glyphs
 from read_aloud import shown
 from voynich_corpus import tokens
 
@@ -37,13 +37,19 @@ def ending_fits(word, character):
     return wants is None or is_stopped(character) == wants
 
 
-def senses(with_source=True):
+def ranked_senses(with_source=True):
+    """{word: [(rank, gloss)]}, fitting endings first, then by rank (best lead first)"""
     out = defaultdict(list)
     for character, (words, english, standing) in WORDS.items():
         source = f" ({standing.split(',')[0]})" if with_source else ""
         for w in words:
-            out[w].append((not ending_fits(w, character), f"{'' if ending_fits(w, character) else ENDING_MISMATCH}{CERTAINTY.get(character, SPECULATIVE)}{character} {english.split(';')[0]}{source}"))
-    return {w: [gloss for _, gloss in sorted(glosses, key=lambda g: g[0])] for w, glosses in out.items()}
+            fits = ending_fits(w, character)
+            out[w].append((not fits, CERTAINTY.get(character, LONG_SHOT), f"{'' if fits else ENDING_MISMATCH}{character} {english.split(';')[0]}{source}"))
+    return {w: [(rank, gloss) for _, rank, gloss in sorted(glosses, key=lambda g: g[:2])] for w, glosses in out.items()}
+
+
+def senses(with_source=True):
+    return {w: [gloss for _, gloss in glosses] for w, glosses in ranked_senses(with_source).items()}
 
 
 def sign(eva):
@@ -64,7 +70,7 @@ def main():
     meaning = senses()
     words = sorted(set(meaning) | {w for w, _ in counts.most_common(MOST_FREQUENT)}, key=lambda w: -counts[w])
     rows = ["# Voynich dictionary (tentative)",
-            "Written by probes/dictionary.py from homonyms.py WORDS and CERTAINTY; edit there and rerun. Everything here is speculative. Marks per gloss: no mark = best lead, **~** possible, **?** long shot. — = no candidate yet. **✗** = the ending disagrees: -l wants a stopped syllable (-p/-t/-k in Cantonese or Tang), -r an open one; listed last.  ",
+            "Written by probes/dictionary.py from homonyms.py WORDS and CERTAINTY; edit there and rerun. Everything here is speculative, so candidates carry no certainty marks; they are ordered best lead first. — = no candidate yet. **✗** = the ending disagrees: -l wants a stopped syllable (-p/-t/-k in Cantonese or Tang), -r an open one; listed last.  ",
             "Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/ʂ/ɕ, E = e/i, N = n or m), rhymes in pinyin.", "",
             "| EVA | glyphs | reading | count | where | candidates |", "|---|---|---|---|---|---|"]
     for w in words:
