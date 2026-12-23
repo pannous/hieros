@@ -1,64 +1,66 @@
-EVA|glyphs|reading|count|comment / candidates|modern
-1|󿐔/󿐔||一|EVA o  ain 𐩲 ayn 𐤏 ዐ|yi
-2|󿐚/󿐃||二/兩|EVA r/l|er/liang
-3|󿐉/󿐗||三|EVA d/y
-4|󿐃/󿐌||四|EVA r/c/s!
-5|󿐛/󿐛||五|EVA v/v
-6|󿐜/󿐢||六|EVA x/k
-7|󿐢/󿐊||七|EVA k/s
-8|󿐄/󿐡||八|EVA m/p
-9|󿐠/󿐡||九|EVA f/p
-10|󿑩||十|EVA @169 
-11|󿐣||十一|EVA t
-12|󿐃||十二|EVA r/s!
-13|󿑪||十三|EVA @170 
-14|󿑫||十四|EVA @171 
-15|󿐗||十五|EVA y 
-16|󿐌||十六|EVA c(h)
-17|󿑀||十七|EVA @172
-d|󿐉|N:n/m||nasal  3 ≈ san/sam
-o|󿐔|ᴵ||prefix article & anti-aspiration ≈ 󿐝󿐔  qok	󿐝󿐔󿐢 => !K ?
-r|󿐃|-a -ü -e||in glides
-a|󿐐|a|14829|vowel a; a+i outside aiin/ain = ia (the a/i flip): dair = Niaʳ, air = yaʳ|a / ia
-e|󿐆|ə|7551|vowel ə (≈ e/u)|e
-ee|󿐆󿐆|E: e/i/ia|4459|collapsed e or i; eedy = E + ng|e / i / ie
+EVA|glyphs|reading|count|comment / candidate homonyms|modern
+0/1|󿐔/󿐔||一|EVA o  ain 𐩲 ayn 𐤏 ዐ|yi
+2|󿐚/󿐃||二/兩|EVA r/l ≈ 2|er/liang
+3|󿐉/󿐗||三|EVA d/y|san/sam
+4|󿑏/󿐌||四|EVA c/s/r ƒ! 󿑏≈󿐊≈󿐃|si
+5|󿐛/󿐛||五|EVA v/v|wu
+6|󿐜/󿐢||六|EVA x/k (六 ≈ 󿐜 ≈ 󿐛一 5+1)|liao
+7|󿐢/󿐊||七|EVA k/s 󿐊|qi
+8|󿐄/󿐡||八|EVA m/p|ba
+9|󿐠/󿐡||九|EVA f/p|?
+10|󿑩||十|EVA @169 L󿐗󿐛 2*5  兩五 ≈ ニ五 in rhymes|liǎng-wu
+11|󿐣||十一|"EVA t  /tsap-yi/    󿑧 󿑨  第一 tē-it ""first"" "| 
+12|󿐃/󿑏||十二|EVA r/s! 󿑏≈󿐊≈2|shi-er
+13|󿑪||十三|EVA @170 | 
+14+15|󿑫||十四|EVA @171 | 
+15/16|󿐗||十五|EVA y | 
+16/17|󿐌||十六|EVA c(h)| 
+17/18|󿑀||十七|EVA @172| 
+o|󿐔|ᴵ||prefix article & anti-aspiration ≈ 󿐝󿐔  qok	󿐝󿐔󿐢 => !K ?|yi / u
+o|󿐔|U: u/uo/o|7817|u / uo / o ≈ 󿐐 !|u / uo / o
+r|󿐃|r ʳ -a -ü -e||in glides  儿 suffix|-o -a
+e|󿐆|ə|7551|vowel ə (≈ e/u/i)|e / i
+ee|󿐆󿐆|E: e/i/ia|4459|collapsed e or i; eedy = E + ng|e / i / ie / ia
 eo|󿐆󿐔|o|3445|vowel o (e + o)|o / uo
-o|󿐔|U: u/uo/o|7817|chol = HUˡ, dol = NUˡ; also the u glide: chor = hu(a) 花|u / uo / o
-y|󿐗|ŋ|1989|velar nasal onset; alone y = 五 ŋ̍|ng- / wu
+a|󿐐|iᵃ üᵃ uᵃ|14829|vowel i(a) ≈ 󿐔 !|i / ia / e / uᵃ
+a|󿐀|aᶥ||vowel a(i)|a / ai
+aiin|󿐐󿐀󿐀󿐁|-ian|3905|-ian / yan|-ian / yan
+ain|󿐐󿐀󿐁|-uan|1668|-uan / yuan|-uan / yuan
+n|󿐁|n|||n
+d|󿐉|N:n/m||nasal  3 ≈ san/sam  dy = ng|n / m 
+y|󿐗|ŋ|1989|velar nasal onset; alone y = 五 ŋ̍ wu ≈ ﻭ|ng- / (g)w
 y|󿐗|ⁿ|15729|nasal ending, as in oteey 天 tʰẽ, 三 sã; iⁿ after a consonant (sy = Siⁿ)|-n / -ng
 l|󿐚|l|1456||l
-l|󿐚|ˡ|5998|stopped syllable: -p/-t/-k in Cantonese, Min, Tang (出 chut, 則 tsak)|(entering tone)
-r (word end)|󿐃|ʳ|5864|open syllable (火 huo, 苦 khu)|(open)
-k|󿐢|K: k/g/ts/tɕ/tʂ|10106|plain stop or affricate|g / j / zh / z
-t|󿐣|t|6017||d / t
-p|󿐡|pᵊ|1442|inherent ə unless a vowel follows|b / p
+l|󿐚|ˡ|5998|stopped syllable: -p/-t/-k in Cantonese, Min, Tang (出 chut, 則 tsak) 了 suffix|(entering tone)
+r|󿐃|ʳ|5864|open syllable /  glide to uo ua|(open)
+k|󿐢|K: k/g/ts/tɕ/tʂ|10106|󿐌󿐢󿐏 kʰ plain stop or affricate|g / j / zh / z
+t|󿐣|t|6017|󿐌󿐣󿐏	tʰ|d / t
+p|󿐡|pᵊ|1442|󿐌󿐡󿐏 / 󿐌󿐠󿐏	pʰ inherent ə unless a vowel follows|b / p
 f|󿐠|fᵊ|418|variant of p (f in quarters 1–2)|f / b
-ch (alone)|󿐌󿐏|H: h/ḫ/x/tsʰ/tɕʰ|7000|breathy onset|h / q / x / ch / c
-ch (after a consonant)|󿐌󿐏|ʰ|4094|aspirates the consonant: kch = Kʰ, lch = lʰ|p / t / k / q / ch / c
-sh|󿐊󿐏|Š: s/ʂ/ɕ|4534|sibilant|sh / x / s
-s|󿐊|S: s/ʂ/ɕ|2825|sibilant; alone s = 是 / 四|s / sh / x
+ch|󿐌󿐏|H: h/ḫ/x/tsʰ/tɕʰ|7000|breathy onset / ligature:|h / q / x / ch / c
+ch|󿐌󿐏|ʰ|4094|aspirates the consonant: kch = Kʰ, lch = lʰ|pʰ / tʰ / kʰ / qʰ / ch 
 ckh|󿐌󿐢󿐏|kʰ|898|benched gallows = aspirate|k / q
 cth|󿐌󿐣󿐏|tʰ|923|benched gallows = aspirate (cthy, cthol, cthor: herbal)|t
 cph / cfh|󿐌󿐡󿐏 / 󿐌󿐠󿐏|pʰ|285|benched gallows = aspirate|p
-q / qo|󿐝 / 󿐝󿐔|(unread)|5401|word prefix like o; qok = o + k|—
+s|󿐊|S: s/ʂ/ɕ|2825|sibilant  (alone 是 / 四)|s / sh / x
+sh|󿐊󿐏|Š: sh/ʂ/ɕ|4534|sibilant|sh / x / s
+q / qo|󿐝 / 󿐝󿐔|(unread)|5401|word prefix like o; qok = o + k  anti-aspirate?|—
 m|󿐄|-m|1031|final m kept (南 nam, 三 sam): a southern trait|-n
-g|󿐋|-uang|142|rare; still read uang (TODO.md)|-uang
 dy|󿐉󿐗|-ng|6822|nasal coda; alone dy = 唔 / 五 / 午 / 黃 (ŋ̍)|-ng
+g|󿐋|-uang|142|rare ligature for 󿐉󿐗|-uang
 edy|󿐆󿐉󿐗|-eng|2946|rhyme|-eng
-eedy|󿐆󿐆󿐉󿐗|-Eng|1241|E + ng; uang dropped|-eng / -ing
+eedy|󿐆󿐆󿐉󿐗|-Eng|1241|E + ng; uang dropped|-eng / -ing / -iang
 ody|󿐔󿐉󿐗|-Ung|1163|U + ng|-ong / -ung
-chdy / shdy|󿐌󿐏󿐉󿐗 / 󿐊󿐏󿐉󿐗|-iang|668|dy straight after a consonant|-iang
-aiin|󿐐󿐀󿐀󿐁|-ian|3905|no onset: yan|-ian / yan
-ain|󿐐󿐀󿐁|-uan|1668|no onset: yuan 元|-uan / yuan
-daiin|󿐉󿐐󿐀󿐀󿐁|Nian|849|年 year / 人 man, person (7 per 1000)|
-ol|󿐔󿐚|ᴵˡ|562|一 one / 浴 bathe|
-chedy|󿐌󿐏󿐆󿐉󿐗|Heng|507|星 star / 青 blue-green in 青龍 / 行 go, act )|
-aiin|󿐐󿐀󿐀󿐁|yan|505|焉 in it, there|
-shedy|󿐊󿐏󿐆󿐉󿐗|Šeng|435|水 water|
+|||||
+daiin|󿐉󿐐󿐀󿐀󿐁|Nian|849|年 year / 人 man, person (7 per 1000) ... !|nian / ren / mian?
+ol|󿐔󿐚|ᴵˡ|562|一 one / 乙 yǐ / 以	yǐ / 意	yì / 已	yǐ  / 衣 yī / 邑 yì / 义 yì ... :(  浴 bathe|yi / al ?
+chedy|󿐌󿐏󿐆󿐉󿐗|Heng|507|星 star / 青 cyan in 青龍 / 行 go, act |xian
+aiin|󿐐󿐀󿐀󿐁|yan|505|焉 in it, there 言 yán|
+shedy|󿐊󿐏󿐆󿐉󿐗|Šeng|435|水 water see shey 󿐊󿐏󿐆󿐗|
 ar|󿐐󿐃|aʳ|403|也 also / 下 under, down|
 chol|󿐌󿐏󿐔󿐚|HUˡ|396|雀 sparrow, bird / 出 come out )|
 or|󿐔󿐃|ᴵʳ|391|雨 rain / ✗一 one|
-s|󿐊|S|353|是 is / 四 four|
+s|󿐊|S|353|是 is / 四 four / ...|si / shi
 chey|󿐌󿐏󿐆󿐗|Həⁿ|353|星 star|
 dar|󿐉󿐐󿐃|Naʳ|323|麻 hemp, sesame/ 米 rice/ 馬 horse/ 那 that|
 qokeedy|󿐝󿐔󿐢󿐆󿐆󿐉󿐗|KEng|307|經 meridian, classic / 精 essence|
@@ -66,22 +68,22 @@ qokeey|󿐝󿐔󿐢󿐆󿐆󿐗|KEⁿ|307|之 of, it / 雞 chicken / 治 treat  
 y|󿐗|ŋ/wu|306|五 five|
 qokain|󿐝󿐔󿐢󿐐󿐀󿐁|Kuan|279|灌 pour, irrigate|
 shey|󿐊󿐏󿐆󿐗|Šəⁿ|278|水 water|
-dy|󿐉󿐗|ng|276|唔 not / 午 noon, the 7th earthly branch  / 黃 yellow / 五 five / 武 martial (玄武) / 未 not yet|
+dy|󿐉󿐗|ng|276|唔 not / 午 noon, the 7th earthly branch  / 黃 yellow / 五 five / 武 martial / 未 not yet|
 qokedy|󿐝󿐔󿐢󿐆󿐉󿐗|Keng|276|蒸 steam / 更 again, further|
 qokaiin|󿐝󿐔󿐢󿐐󿐀󿐀󿐁|Kian|265|錢 coin / 根 root  / 見 see / 間 between / 堅 hard / 煎 boil down|
 al|󿐐󿐚|aˡ|261|✗也 also / ✗下 under, down|
 dal|󿐉󿐐󿐚|Naˡ|242|末 powder/ 麥 wheat/ ✗麻 hemp, sesame/ ✗那 that|
-okaiin|󿐔󿐢󿐐󿐀󿐀󿐁|ᴵKian|216|錢 coin / 根 root  / 見 see / 間 between / 堅 hard / 煎 boil down|
+okaiin|󿐔󿐢󿐐󿐀󿐀󿐁|ᴵKian|216|根 root  / 見 see / 間 between / 堅 hard / 煎 boil / 錢 coin |
 dain|󿐉󿐐󿐀󿐁|Nuan|214|人 man, person (7 per 1000) / 暖 warm|
-chor|󿐌󿐏󿐔󿐃|HUʳ|211|虎 tiger / 火 fire / 和 mix, and / 花 flower / 去 remove )|
-o|󿐔|ᴵ|201|—|
+chor|󿐌󿐏󿐔󿐃|HUʳ|211|花 flower / 和 mix, and / 去 go remove / 虎 tiger / 火 fire |
+o|󿐔|ᴵ|201|一 yi / al- ?|
+l|󿐚|l|189|一 yi / al- ?|
 qokal|󿐝󿐔󿐢󿐐󿐚|Kaˡ|197|各 each / 葛 kudzu (葛根)|
-l|󿐚|l|189|—|
 shol|󿐊󿐏󿐔󿐚|ŠUˡ|186|熟 cooked / 食 eat|
 cheey|󿐌󿐏󿐆󿐆󿐗|HEⁿ|185|起 rise / 其 its )/ 氣 qi )|
 okeey|󿐔󿐢󿐆󿐆󿐗|ᴵKEⁿ|184|之 of, it / 雞 chicken / 治 treat  )|
 cheol|󿐌󿐏󿐆󿐔󿐚|Hoˡ|173|合 combine / ✗何 what, why )|
-r|󿐃|r|169|—|
+r|󿐃|r|169|而 ér 耳 ěr 合	hé? |
 chy|󿐌󿐏󿐗|Hiⁿ|165|虎 tiger|
 otedy|󿐔󿐣󿐆󿐉󿐗|ᴵteng|165|疼 pain / 湯 decoction, soup (麻黃湯)|
 qokar|󿐝󿐔󿐢󿐐󿐃|Kaʳ|159|✗月 moon, month|
