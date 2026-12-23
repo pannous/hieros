@@ -20,12 +20,13 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from bath_homophones import TEXTS
-from chinese_varieties import CORE, HISTORICAL, european_ear, readings, simplified
+from chinese_varieties import CORE, HISTORICAL, readings, simplified
 from entropy_languages import HAN, body
 from recipe_syllables import pinyin
 from homonyms import WORDS, glyphs
 from read_aloud import O_SOUND, is_foreign, read, syllable_split
 from section_keywords import SECTIONS as SECTION_NAMES
+from sound_similarity import MIN_SIMILARITY, ours, plain_ipa, prefix_confidence, report_unknown, similarity
 from voynich_corpus import tokens
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -56,24 +57,9 @@ SECTION_TEXTS = {"H": ["本草"], "P": ["本草", "傷寒論"], "S": ["傷寒論
 MIN_SECTION_COUNT = 3
 STOPS = ("p", "t", "k", "ʔ")
 ROMANIZED_STOP = "h"  # Min and Wu romanizations write the glottal stop as final h
-# our onset classes as patterns over the plain form (aspiration written h: tsh, kh, th, ph)
-ONSETS = {"K": "(?:k|g|ts)(?!h)", "H": "(?:h|tsh)", "S": "(?:s|z)(?!h)", "Š": "(?:s|z)(?!h)", "N": "[nm]", "ŋ": "(?:ŋ|g|[jw])?",
-          "t": "(?:[td]h?)(?!s)", "tʰ": "th", "kʰ": "kh", "pʰ": "ph", "Kʰ": "(?:kh|tsh)", "fʰ": "(?:ph|f)", "lʰ": "l", "Nʰ": "[nm]", "rʰ": "r",
-          "p": "[pbf]h?", "f": "[fpbh](?!h)", "l": "l", "r": "(?:r|j|n|z|dz)", "k": "k(?!h)", "": "[jw]?"}
-RHYMES = {"ian": "[ij][ae]n", "yan": "[ij][ae]n", "uan": "[uw][ao]n", "yuan": "[uw][ao]n", "an": "an",  # Old Mandarin 賢 xjɛn fits ian; 干 kan never had the i of 見 kjɛn (user 2026-12-23)
-          "iang": "[ij]?a[ŋn]",
-          "yang": "[ij]?a[ŋn]", "eng": "[jiu]?[eiə]{1,2}[ŋn]", "Eng": "[jiu]?[eiə]{1,2}[ŋn]", "Ung": "[uwj]?[uo]{1,2}ŋ", "ong": "[uwj]?[uo]{1,2}ŋ",
-          "uang": "[uw]a[ŋn]", "wang": "[uw]a[ŋn]", "ng": "(?:ŋ|m)", "a": "[ijw]?a", "ia": "[ij]a", "ya": "[ij]a", "ə": "(?:[jw]?e|u)",
-          "E": "(?:[ij]?e|i|ie|ia|ei)", "o": "(?:[uw]?o|e)", "U": "(?:[uw]?[ou]|[uw]a)", "i": "(?:[ij]?i|ei)", O_SOUND: "[j]?i", "": "(?:i|e|u|y)?",
-          "ᵊ": "[eau]", "Uᵊ": "(?:[uw]?[ou])"}
-NASAL_OPTIONAL = "(?:n|ŋ|m)?"
-# Cantonese and Hakka turned h-/kʰ- before u into f- (花 faa, 苦 fu); elsewhere f- is an old p- (方 pjaŋ, 風 pjuwŋ) and no H
-SOUTHERN_ONSETS = {"H": "(?:h|tsh|f)"}
-SOUTHERN_VARIETIES = ("C", "K")
 # clean endings (user 2026-12-23: "focus on -ng -ian -uang, where it's consistent between dialects"): the character must end in this
 # nasal in every judge variety; Hakka, Min and Wu are no judges, they merge -n and -ŋ
 CLEAN_CODAS = {**dict.fromkeys(["ian", "yan", "uan", "yuan", "an"], "n"), **dict.fromkeys(["eng", "Eng", "Ung", "ong", "iang", "yang", "uang", "wang"], "ŋ")}  # dy alone: no -ŋ in Mandarin 五
-CODA_JUDGES = ("M", "O", "T", "C")
 # (their vowels moved: Mandarin -ian is Tang -en, Cantonese -in, so they cannot judge the vowel without letting everything in)
 MIN_CLEAN_COUNT = 5  # words shown in the focus list
 FOCUS = Path(__file__).with_suffix(".out")
@@ -111,43 +97,15 @@ def plain(syllable, variety):
     elif variety in "nw":
         s = respelled(syllable.replace("chh", "tsh").replace("ch", "tsh" if variety == "w" else "ts").replace("c", "ts"), [])
     else:
-        s = european_ear(syllable.replace("ʈ", "t").replace("q", "k").replace("ɴ", "ŋ").replace("ʰ", "h").replace("ʃ", "s"))
+        s = plain_ipa(syllable)
     stopped = syllable.endswith(STOPS) or (variety in "nwW" and syllable.endswith(ROMANIZED_STOP) and len(syllable) > 2)
     return (s[:-1] if stopped and s[-1:] in "ptkhʔ" else s), stopped
 
 
-def pattern(sound):
-    """our syllable (as read_aloud prints it) → ({variety or None: regex}, ending class, clean coda) or None when it cannot be matched"""
-    sound = sound.strip("·")
-    ending = ENDINGS.get(sound[-1:]) if sound else None
-    core = sound[:-1] if ending else sound
-    onset = next((o for o in sorted(ONSETS, key=len, reverse=True) if o and core.startswith(o)), "")
-    rhyme = core[len(onset):]
-    if rhyme not in RHYMES:
-        return None
-    nasal = NASAL_OPTIONAL if ending == "nasal" else ""
-    def compiled(onsets):
-        body_pattern = RHYMES["ng"] if onset == "ŋ" and not rhyme else onsets[onset] + RHYMES[rhyme]  # a lone y is a syllabic ŋ like dy
-        return re.compile(f"^{body_pattern}{nasal}$")
-    regexes = {v: compiled(ONSETS | SOUTHERN_ONSETS) for v in SOUTHERN_VARIETIES} | {None: compiled(ONSETS)}
-    return regexes, ending or ("nasal" if rhyme[-1:] in "nŋg" else "open"), None if ending else CLEAN_CODAS.get(rhyme)
-
-
 def clean_coda(sound):
     """the nasal ending our reading names clearly (-n or -ŋ), or None"""
-    found = pattern(sound.strip("·"))
-    return found[2] if found else None
-
-
-def coda_agrees(readings_of, coda):
-    judged = [readings_of[v] for v in CODA_JUDGES if v in readings_of]
-    return all(not stopped and s.endswith(coda) for s, stopped in judged)
-
-
-def matches(regex, ending, sound, stopped):
-    if ending == "stop":
-        return stopped and bool(regex.match(sound))
-    return not stopped and bool(regex.match(sound))
+    parsed = ours(sound)
+    return parsed and CLEAN_CODAS.get(parsed[-1])
 
 
 def frequency_list():
@@ -182,28 +140,24 @@ def text_shares():
 _FOUND = {}
 
 
-def candidates(sound, section, variety, ranks, sounds, shares):
+def candidates(sound, section, variety, ranks, sounds, shares, confidence=1):
     """cached: many words share their syllables"""
-    key = (sound, section, variety, id(ranks))
+    key = (sound, section, variety, id(ranks), confidence)
     if key not in _FOUND:
-        _FOUND[key] = fresh_candidates(sound, section, variety, ranks, sounds, shares)
+        _FOUND[key] = fresh_candidates(sound, section, variety, ranks, sounds, shares, confidence)
     return _FOUND[key]
 
 
-def fresh_candidates(sound, section, variety, ranks, sounds, shares):
-    """characters whose reading in this variety fits our syllable, best first (frequency in the ranking list + section fit)"""
-    found = pattern(sound)
-    if not found:
-        return []
-    regexes, ending, coda = found
-    regex = regexes.get(variety, regexes[None])
+def fresh_candidates(sound, section, variety, ranks, sounds, shares, confidence=1):
+    """characters whose reading in this variety is similar enough to our syllable, best first (similarity × (frequency in the
+    ranking list + section fit))"""
     scored = []
     for c, rank in ranks.items():
-        if variety not in sounds[c] or (coda and not coda_agrees(sounds[c], coda)):
+        if variety not in sounds[c]:
             continue
-        if matches(regex, ending, *sounds[c][variety]):
-            fit = shares.get(section, {}).get(c, 0)
-            scored.append((math.log10(len(ranks) / rank) + math.log10(1 + fit), c))
+        fit = confidence * similarity(sound, variety, *sounds[c][variety])
+        if fit >= MIN_SIMILARITY:
+            scored.append((fit * (math.log10(len(ranks) / rank) + math.log10(1 + shares.get(section, {}).get(c, 0))), c))
     return [c for _, c in sorted(scored, reverse=True)]
 
 
@@ -233,10 +187,12 @@ def votes(word, columns, section, sounds, shares):
     """how many old varieties each character fits the word's single syllable in; None for longer or unreadable words"""
     if is_foreign(word):
         return None
-    syllables = [s for _, s in syllable_split(word) if not (s == O_SOUND or s.startswith("("))]
-    if len(syllables) != 1 or not pattern(syllables[0]):
+    split = [s for _, s in syllable_split(word)]
+    syllables = [s for s in split if not (s == O_SOUND or s.startswith("("))]
+    if len(syllables) != 1 or not ours(syllables[0]):
         return None
-    return Counter(c for variety, ranks, _ in columns.values() for c in candidates(syllables[0], section, variety, ranks, sounds, shares))
+    confidence = prefix_confidence(split)
+    return Counter(c for variety, ranks, _ in columns.values() for c in candidates(syllables[0], section, variety, ranks, sounds, shares, confidence))
 
 
 def supported_by(word, fits):
@@ -264,10 +220,13 @@ def cell_text(word, column, section, sounds, shares):
     variety, ranks, spelled = column
     if is_foreign(word):
         return "‹loan›"
-    syllables = [s for _, s in syllable_split(word) if not (s == O_SOUND or s.startswith("("))] or [s for _, s in syllable_split(word)]
+    split = [s for _, s in syllable_split(word)]
+    syllables = [s for s in split if not (s == O_SOUND or s.startswith("("))] or split
+    confidence = prefix_confidence(split) if syllables != split else 1
+    found = {s: candidates(s, section, variety, ranks, sounds, shares, confidence) for s in syllables}
     if len(syllables) == 1:
-        return shown(candidates(syllables[0], section, variety, ranks, sounds, shares), spelled, BEST) or "—"
-    return " · ".join(f"{s}: {shown(candidates(s, section, variety, ranks, sounds, shares), spelled, PER_SYLLABLE) or '—'}" for s in syllables)
+        return shown(found[syllables[0]], spelled, BEST) or "—"
+    return " · ".join(f"{s}: {shown(found[s], spelled, PER_SYLLABLE) or '—'}" for s in syllables)
 
 
 def setup():
@@ -336,13 +295,12 @@ def main():
             kept += 1
         lines[k] = "|".join(cells)
         filled += 1
-        found = pattern(syllable_split(word)[-1][1].strip("·")) if not is_foreign(word) else None
-        if found and found[2] and int(cells[3]) >= MIN_CLEAN_COUNT and len([s for e, s in syllable_split(word) if s != O_SOUND and not s.startswith("(")]) == 1:
+        if not is_foreign(word) and clean_coda(syllable_split(word)[-1][1]) and int(cells[3]) >= MIN_CLEAN_COUNT and len([s for e, s in syllable_split(word) if s != O_SOUND and not s.startswith("(")]) == 1:
             focus.append("\t".join([word, cells[1], cells[2], cells[3], str(section and SECTION_NAMES.get(section, section))]
                                    + [texts[name] for name in FOCUS_COLUMNS]))
     DICTIONARY.write_text("\n".join(lines))
     WRITTEN.write_text(json.dumps(written_now, ensure_ascii=False, indent=0))
-    FOCUS.write_text("clean endings (-ng, -ian, -uan): ending the same in Mandarin, Old Mandarin 1324, Tang, Cantonese\n"
+    FOCUS.write_text("clean endings in our reading (-ng, -ian, -uan)\n"
                      + "\t".join(["EVA", "glyphs", "reading", "count", "section", *FOCUS_COLUMNS]) + "\n" + "\n".join(focus) + "\n"
                      + f"\ndropped from '{HOMONYMS}': fits fewer than {MIN_AGREEING} old dialects, no argument in homonyms.py\n"
                      + "\n".join(dropped) + "\n")
@@ -369,21 +327,24 @@ def main():
 
 
 def voynich_classes(language=None):
-    """our readable syllables, counted over the running text (prefixes and the bare o sound left out)"""
+    """our readable syllables, counted over the running text (prefixes and the bare o sound left out; a prefixed word weighs less)"""
     counts = Counter()
     for t in tokens():
         if (language and t.L != language) or not re.fullmatch("[a-z]+", t.word) or is_foreign(t.word):
             continue
-        counts.update(s.strip("·") for _, s in syllable_split(t.word) if s != O_SOUND and not s.startswith("(") and pattern(s))
+        split = [s for _, s in syllable_split(t.word)]
+        for s in split:
+            if s != O_SOUND and not s.startswith("(") and ours(s):
+                counts[s.strip("·")] += prefix_confidence(split)
     return counts
 
 
 def class_distribution(fits, char_counts):
-    """share of each syllable class in the old texts: a character counts in every class its reading fits"""
+    """share of each syllable class in the old texts: a character counts in every class its reading fits, weighted by the similarity"""
     mass = Counter()
     for c, n in char_counts.items():
-        for s in fits.get(c, ()):
-            mass[s] += n
+        for s, weight in fits.get(c, {}).items():
+            mass[s] += n * weight
     total = mass.total()
     return {s: m / total for s, m in mass.items()}
 
@@ -417,7 +378,6 @@ def dialect_fit():
     _, sounds, _, _, _, old_counts = setup()
     voynich = {"all": voynich_classes(), "A": voynich_classes("A"), "B": voynich_classes("B")}
     classes = set().union(*voynich.values())
-    compiled = {s: pattern(s) for s in classes}
     rng = random.Random(FIT_SEED)
     lines = ["Which variety fits under our key: old texts (" + ", ".join(OLD_TEXTS) + ") read in each variety → share of each of our "
              f"{len(classes)} syllable classes, against the Voynich shares. overlap = summed minimum (1 = same), ρ = rank correlation, "
@@ -429,7 +389,7 @@ def dialect_fit():
         by_reading = defaultdict(list)
         for c, r in readable.items():
             by_reading[r].append(c)
-        reading_fits = {r: [s for s, (regexes, ending, _) in compiled.items() if matches(regexes.get(v, regexes[None]), ending, *r)] for r in by_reading}
+        reading_fits = {r: {s: w for s in classes if (w := similarity(s, v, *r)) >= MIN_SIMILARITY} for r in by_reading}
         fits = {c: reading_fits[r] for c, r in readable.items()}
         counts = {c: old_counts[c] for c in readable}
         real = class_distribution(fits, counts)
@@ -447,6 +407,7 @@ def dialect_fit():
         lines.append(f"{name:28} {coverage:8.0%} | " + " | ".join(cells))
         print(lines[-1], flush=True)
     FIT_OUT.write_text("\n".join(lines) + "\n")
+    report_unknown()
 
 
 if __name__ == "__main__":

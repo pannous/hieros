@@ -1,12 +1,12 @@
-Which variety fits under our key: old texts (黃帝內經, 傷寒論, 本草, 西遊記) read in each variety → share of each of our 507 syllable classes, against the Voynich shares. overlap = summed minimum (1 = same), ρ = rank correlation, none = Voynich share with no fitting character; shuffled = readings shuffled over the variety's characters, mean of 5.
+Which variety fits under our key: old texts (黃帝內經, 傷寒論, 本草, 西遊記) read in each variety → share of each of our 846 syllable classes, against the Voynich shares. overlap = summed minimum (1 = same), ρ = rank correlation, none = Voynich share with no fitting character; shuffled = readings shuffled over the variety's characters, mean of 5.
 
 variety                      coverage |               all               |                A                |                B               
                                       |  overlap ρ none  shuffled ov ρ  |  overlap ρ none  shuffled ov ρ  |  overlap ρ none  shuffled ov ρ 
-Mandarin today (control)         100% | 0.355 +0.12  17%  0.347 +0.09 | 0.310 +0.08  22%  0.318 +0.09 | 0.333 +0.09  15%  0.323 +0.07
-Old Mandarin 1324 (IPA)           92% | 0.359 +0.10  21%  0.368 +0.09 | 0.309 +0.07  27%  0.309 +0.06 | 0.335 +0.09  18%  0.348 +0.06
-Min 1604 (IPA)                    84% | 0.373 +0.17  22%  0.393 +0.16 | 0.327 +0.14  24%  0.328 +0.13 | 0.351 +0.11  21%  0.373 +0.12
-Wu 1853 (IPA)                     92% | 0.356 +0.18   8%  0.360 +0.16 | 0.339 +0.19   7%  0.333 +0.17 | 0.328 +0.12   9%  0.332 +0.09
-Tang (IPA)                        97% | 0.356 +0.13  16%  0.353 +0.12 | 0.296 +0.10  21%  0.302 +0.12 | 0.343 +0.12  14%  0.339 +0.08
-Cantonese (jyutping)             100% | 0.354 +0.16  15%  0.340 +0.12 | 0.324 +0.18  13%  0.309 +0.14 | 0.328 +0.11  16%  0.316 +0.07
-Hakka (IPA)                       99% | 0.382 +0.22   4%  0.369 +0.20 | 0.350 +0.22   3%  0.330 +0.19 | 0.351 +0.16   4%  0.343 +0.12
-Min today (Tâi-lô)                97% | 0.380 +0.22   6%  0.376 +0.20 | 0.349 +0.23   8%  0.345 +0.23 | 0.353 +0.20   5%  0.346 +0.14
+Mandarin today (control)         100% | 0.329 +0.15  16%  0.328 +0.15 | 0.318 +0.14  21%  0.327 +0.16 | 0.300 +0.10  14%  0.294 +0.10
+Old Mandarin 1324 (IPA)           92% | 0.341 +0.13  16%  0.335 +0.12 | 0.312 +0.09  21%  0.313 +0.09 | 0.315 +0.11  14%  0.309 +0.10
+Min 1604 (IPA)                    84% | 0.359 +0.18  10%  0.360 +0.19 | 0.346 +0.21   9%  0.344 +0.22 | 0.321 +0.14  10%  0.322 +0.14
+Wu 1853 (IPA)                     92% | 0.351 +0.22   2%  0.349 +0.22 | 0.326 +0.22   2%  0.326 +0.22 | 0.322 +0.16   3%  0.322 +0.16
+Tang (IPA)                        97% | 0.323 +0.12  14%  0.321 +0.13 | 0.297 +0.12  16%  0.302 +0.14 | 0.304 +0.08  13%  0.302 +0.08
+Cantonese (jyutping)             100% | 0.323 +0.14  11%  0.315 +0.14 | 0.327 +0.21  11%  0.323 +0.21 | 0.289 +0.09  11%  0.281 +0.09
+Hakka (IPA)                       99% | 0.340 +0.17   0%  0.329 +0.17 | 0.337 +0.21   0%  0.329 +0.22 | 0.308 +0.10   0%  0.296 +0.10
+Min today (Tâi-lô)                97% | 0.342 +0.19   0%  0.347 +0.20 | 0.336 +0.22   0%  0.346 +0.25 | 0.308 +0.15   0%  0.310 +0.14

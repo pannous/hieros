@@ -71,10 +71,9 @@ Fixed first: key_fit dropped every ŋ of the new readings (voŋ → vo); earlier
 - why k and t behave like medials: compare with "k/t/p carry no sound of their own"  
 - Japanese syllables: same key fit (not run)  
 
-## Under our key: Hakka and Min today fit best, by inventory more than by frequency (freq_candidates.py --dialect-fit, 2026-12-23)  
-The old texts were read in each variety, sorted into our syllable classes with the same vowel wiggle room as the candidate columns, and compared with the Voynich class frequencies. probes/dialect_fit.out  
-- Fewest Voynich syllables with no fitting character: Hakka 4 %, Min today 6 %, Wu 8 %. Cantonese 15 %, Tang 16 %, Old Mandarin 21 %, Min 1604 22 % (a small table).  
-- Best overlap and rank correlation: Hakka (0.382, ρ +0.22) and Min today (0.380, +0.22). Tang and Cantonese are mid-table, Old Mandarin and Mandarin last.  
-- Shuffling each variety's readings over its characters (same inventory, no frequency link) costs only about 0.01 overlap and 0.02 ρ. The fit therefore comes from which syllables a variety has, not from how often its words occur. Min 1604 even does better shuffled.  
-- A fits every variety a little better than shuffled; B barely.  
-- This differs from the key-free letter test, where Tang led (above). Our key was built with southern codas in mind, so part of this agreement is by design.  
+## Under our key: no dialect stands out once matching is graded (freq_candidates.py --dialect-fit, sound_similarity.py, 2026-12-23)  
+The old texts were read in each variety and every character was scored against each of our syllable classes by one similarity: onset × medial × vowel (distance in height, backness, rounding) × coda × ending, kept from 0.35 up. A match found only after stripping qo counts 0.9, after o 0.8. Result in probes/dialect_fit.out.  
+- Wu 1853 has the best rank correlation (ρ +0.22) and Min 1604 the best overlap (0.359); Hakka, Min today and Old Mandarin follow close behind; Tang, Cantonese and Mandarin come last.  
+- Every variety scores the same with its readings shuffled over its characters (±0.01). Under our key the frequency of words carries no dialect signal; only the syllable inventory does. With graded matching Hakka and Min today leave no Voynich syllable without a candidate (0 %), so the 'none' share no longer separates them.  
+- The earlier yes/no-pattern run put Hakka and Min today first by a small margin; that edge disappears with graded vowels.  
+- The key-free letter test above, where Tang led, is still the only dialect result that is not shaped by our own key.  

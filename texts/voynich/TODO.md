@@ -10,3 +10,4 @@
 - read_aloud: final g still reads uang and keeps the vowel before it (cheg = Həuang); with eedy = Eng, g needs its own value (2026-12-23)  
 - test: -ang is nearly missing (a + dy 12 tokens vs 9–25 % of Chinese -ng syllables): where does -ang hide? (2026-12-23)  
 - homonyms.glyphs has no glyph for the rare signs @140 @169 @170 @171 @172 @192 @240 @243 (rare.tsv shows ? for them; freq_candidates.py lists them on every run)  
+- [ ] sound_similarity: readings with symbols no table knows (h j p r w ŋ η left inside the rhyme) are scored as mismatches: parse or clean them (probes/sound_similarity.py report_unknown)  
