@@ -1,4 +1,28 @@
 
+text (2352 words): largest gap against any one topic (z), and the smallest
+| EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
+|---|---|---|---|---|---|---|---|
+| shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 43 | 7.4 | herbal | -3.6 | bath |
+| ar | 󿐐󿐃 | aʳ | 38 | 6.0 | bath | -1.2 | astronomical |
+| or | 󿐔󿐃 | ᴵʳ | 44 | 5.1 | recipes | 1.3 | pharma |
+| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 40 | 5.1 | herbal | -2.9 | bath |
+| dar | 󿐉󿐐󿐃 | Naʳ | 32 | 5.0 | recipes | 1.2 | astronomical |
+| qokar | 󿐝󿐔󿐢󿐐󿐃 | (qo)Kaʳ | 24 | 4.7 | herbal | 1.4 | bath |
+| aiin | 󿐐󿐀󿐀󿐁 | yan | 39 | 4.5 | bath | -0.6 | recipes |
+| qokaiin | 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | (qo)Kian | 20 | 4.1 | astronomical | -1.5 | bath |
+| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 26 | 4.1 | herbal | -0.8 | bath |
+| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 14 | 4.1 | herbal | -3.3 | bath |
+| chol | 󿐌󿐏󿐔󿐚 | HUˡ | 19 | 4.0 | bath | -3.5 | herbal |
+| ol | 󿐔󿐚 | ᴵˡ | 42 | 3.9 | herbal | -3.8 | bath |
+| ykaiin | 󿐗󿐢󿐐󿐀󿐀󿐁 | ŋ·Kian | 12 | 3.8 | recipes | 2.6 | pharma |
+| d | 󿐉 | N | 9 | 3.7 | recipes | 0.3 | astronomical |
+| dain | 󿐉󿐐󿐀󿐁 | Nuan | 17 | 3.6 | astronomical | -0.4 | herbal |
+| al | 󿐐󿐚 | aˡ | 17 | 3.5 | herbal | -2.0 | recipes |
+| dal | 󿐉󿐐󿐚 | Naˡ | 20 | 3.4 | recipes | -0.5 | bath |
+| ykar | 󿐗󿐢󿐐󿐃 | ŋ·Kaʳ | 8 | 3.3 | recipes | 1.9 | herbal |
+| dy | 󿐉󿐗 | ng | 12 | 3.2 | recipes | -2.9 | herbal |
+| shdy | 󿐊󿐏󿐉󿐗 | Šiang | 9 | 3.1 | bath | 2.0 | astronomical |
+
 herbal (11517 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
@@ -8,25 +32,25 @@ herbal (11517 words): largest gap against any one topic (z), and the smallest
 | dy | 󿐉󿐗 | ng | 147 | 8.6 | recipes | 2.3 | astronomical |
 | chol | 󿐌󿐏󿐔󿐚 | HUˡ | 227 | 8.5 | recipes | 0.8 | pharma |
 | chy | 󿐌󿐏󿐗 | Hiⁿ | 111 | 7.3 | recipes | 3.0 | astronomical |
-| shol | 󿐊󿐏󿐔󿐚 | ŠUˡ | 115 | 6.8 | recipes | 3.0 | pharma |
+| shol | 󿐊󿐏󿐔󿐚 | ŠUˡ | 115 | 6.8 | recipes | 2.6 | text |
 | sho | 󿐊󿐏󿐔 | ŠU | 93 | 6.6 | recipes | 2.6 | pharma |
-| cthy | 󿐌󿐣󿐏󿐗 | tʰiⁿ | 92 | 5.9 | recipes | 3.4 | pharma |
+| cthy | 󿐌󿐣󿐏󿐗 | tʰiⁿ | 92 | 5.9 | recipes | 2.9 | text |
 | shy | 󿐊󿐏󿐗 | Šiⁿ | 69 | 5.8 | recipes | 2.3 | pharma |
-| shor | 󿐊󿐏󿐔󿐃 | ŠUʳ | 68 | 5.8 | recipes | 2.1 | pharma |
-| dar | 󿐉󿐐󿐃 | Naʳ | 117 | 5.3 | recipes | 0.1 | astronomical |
+| shor | 󿐊󿐏󿐔󿐃 | ŠUʳ | 68 | 5.8 | recipes | 1.4 | text |
+| dar | 󿐉󿐐󿐃 | Naʳ | 117 | 5.3 | recipes | -1.4 | text |
 | qotchy | 󿐝󿐔󿐣󿐌󿐏󿐗 | (qo)tʰiⁿ | 49 | 4.8 | recipes | 2.3 | pharma |
 | dol | 󿐉󿐔󿐚 | NUˡ | 48 | 4.8 | recipes | -1.7 | pharma |
-| oky | 󿐔󿐢󿐗 | ᴵKiⁿ | 54 | 4.7 | recipes | 1.3 | pharma |
+| oky | 󿐔󿐢󿐗 | ᴵKiⁿ | 54 | 4.7 | recipes | 0.5 | text |
 | cthol | 󿐌󿐣󿐏󿐔󿐚 | tʰUˡ | 46 | 4.6 | recipes | 1.4 | pharma |
 | dor | 󿐉󿐔󿐃 | NUʳ | 42 | 4.6 | recipes | 0.1 | pharma |
-| dain | 󿐉󿐐󿐀󿐁 | Nuan | 92 | 4.4 | astronomical | 1.2 | bath |
-| chaiin | 󿐌󿐏󿐐󿐀󿐀󿐁 | Hian | 39 | 4.1 | recipes | 2.3 | pharma |
-| d | 󿐉 | N | 36 | 4.0 | recipes | -0.3 | astronomical |
+| dain | 󿐉󿐐󿐀󿐁 | Nuan | 92 | 4.4 | astronomical | 0.4 | text |
+| chaiin | 󿐌󿐏󿐐󿐀󿐀󿐁 | Hian | 39 | 4.1 | recipes | 2.1 | text |
+| d | 󿐉 | N | 36 | 4.0 | recipes | -0.5 | text |
 
 astronomical (4412 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
-| ar | 󿐐󿐃 | aʳ | 92 | 7.8 | bath | 2.7 | recipes |
+| ar | 󿐐󿐃 | aʳ | 92 | 7.8 | bath | 1.2 | text |
 | oteey | 󿐔󿐣󿐆󿐆󿐗 | ᴵtEⁿ | 43 | 6.8 | herbal | 2.8 | recipes |
 | al | 󿐐󿐚 | aˡ | 50 | 6.5 | herbal | -0.6 | recipes |
 | dy | 󿐉󿐗 | ng | 36 | 5.8 | recipes | -2.3 | herbal |
@@ -38,12 +62,12 @@ astronomical (4412 words): largest gap against any one topic (z), and the smalle
 | oteos | 󿐔󿐣󿐆󿐔󿐊 | ᴵto·S | 19 | 4.5 | herbal | 2.3 | pharma |
 | oteedy | 󿐔󿐣󿐆󿐆󿐉󿐗 | ᴵtEng | 18 | 4.4 | herbal | -0.7 | recipes |
 | otey | 󿐔󿐣󿐆󿐗 | ᴵtəⁿ | 18 | 4.3 | herbal | 1.7 | bath |
-| dar | 󿐉󿐐󿐃 | Naʳ | 44 | 4.2 | recipes | -0.1 | herbal |
-| am | 󿐐󿐄 | am | 24 | 4.0 | bath | 2.4 | pharma |
+| dar | 󿐉󿐐󿐃 | Naʳ | 44 | 4.2 | recipes | -1.2 | text |
+| am | 󿐐󿐄 | am | 24 | 4.0 | bath | 1.8 | text |
 | air | 󿐐󿐀󿐃 | yaʳ | 22 | 4.0 | herbal | 1.4 | recipes |
 | dair | 󿐉󿐐󿐀󿐃 | Niaʳ | 22 | 3.9 | bath | -0.0 | pharma |
-| d | 󿐉 | N | 15 | 3.8 | recipes | 0.3 | herbal |
-| otody | 󿐔󿐣󿐔󿐉󿐗 | ᴵtUng | 14 | 3.8 | recipes | 2.2 | pharma |
+| d | 󿐉 | N | 15 | 3.8 | recipes | -0.3 | text |
+| otody | 󿐔󿐣󿐔󿐉󿐗 | ᴵtUng | 14 | 3.8 | recipes | 2.1 | text |
 | okeo | 󿐔󿐢󿐆󿐔 | ᴵKo | 13 | 3.7 | herbal | 1.0 | pharma |
 | dal | 󿐉󿐐󿐚 | Naˡ | 34 | 3.7 | recipes | -1.1 | bath |
 
@@ -57,9 +81,9 @@ recipes (11626 words): largest gap against any one topic (z), and the smallest
 | qokain | 󿐝󿐔󿐢󿐐󿐀󿐁 | (qo)Kuan | 102 | 7.1 | herbal | -8.2 | bath |
 | ar | 󿐐󿐃 | aʳ | 170 | 6.8 | bath | -2.7 | astronomical |
 | okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 98 | 6.7 | herbal | -0.2 | pharma |
-| aiin | 󿐐󿐀󿐀󿐁 | yan | 217 | 6.7 | bath | 1.2 | astronomical |
+| aiin | 󿐐󿐀󿐀󿐁 | yan | 217 | 6.7 | bath | 0.6 | text |
 | qokaiin | 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | (qo)Kian | 125 | 6.6 | herbal | -1.1 | bath |
-| l | 󿐚 | l | 103 | 6.3 | herbal | 2.7 | astronomical |
+| l | 󿐚 | l | 103 | 6.3 | herbal | 2.3 | text |
 | shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 118 | 6.0 | herbal | -10.6 | bath |
 | oteedy | 󿐔󿐣󿐆󿐆󿐉󿐗 | ᴵtEng | 57 | 5.3 | herbal | 0.7 | astronomical |
 | oteey | 󿐔󿐣󿐆󿐆󿐗 | ᴵtEⁿ | 64 | 5.3 | herbal | -2.8 | astronomical |
@@ -67,54 +91,54 @@ recipes (11626 words): largest gap against any one topic (z), and the smallest
 | lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 53 | 5.0 | herbal | -2.8 | bath |
 | okain | 󿐔󿐢󿐐󿐀󿐁 | ᴵKuan | 71 | 5.0 | herbal | -0.1 | bath |
 | otain | 󿐔󿐣󿐐󿐀󿐁 | ᴵtuan | 53 | 4.7 | herbal | 0.9 | bath |
-| ain | 󿐐󿐀󿐁 | yuan | 58 | 4.6 | herbal | 1.4 | pharma |
-| raiin | 󿐃󿐐󿐀󿐀󿐁 | rian | 41 | 4.5 | herbal | 1.9 | bath |
+| ain | 󿐐󿐀󿐁 | yuan | 58 | 4.6 | herbal | 0.2 | text |
+| raiin | 󿐃󿐐󿐀󿐀󿐁 | rian | 41 | 4.5 | herbal | 1.3 | text |
 | qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 51 | 4.3 | herbal | -7.5 | bath |
 
 bath (6375 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
-| shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 219 | 13.5 | herbal | 7.4 | pharma |
-| ol | 󿐔󿐚 | ᴵˡ | 222 | 11.7 | herbal | 4.3 | pharma |
-| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 184 | 11.2 | herbal | 5.1 | recipes |
-| qokedy | 󿐝󿐔󿐢󿐆󿐉󿐗 | (qo)Keng | 158 | 11.0 | herbal | 6.2 | pharma |
-| qokeedy | 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 148 | 10.8 | herbal | 5.7 | recipes |
-| qokain | 󿐝󿐔󿐢󿐐󿐀󿐁 | (qo)Kuan | 160 | 10.7 | herbal | 6.3 | pharma |
-| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 103 | 9.2 | herbal | 4.9 | pharma |
-| qol | 󿐝󿐔󿐚 | qoˡ | 104 | 9.0 | recipes | 4.9 | pharma |
+| shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 219 | 13.5 | herbal | 3.6 | text |
+| ol | 󿐔󿐚 | ᴵˡ | 222 | 11.7 | herbal | 3.8 | text |
+| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 184 | 11.2 | herbal | 2.9 | text |
+| qokedy | 󿐝󿐔󿐢󿐆󿐉󿐗 | (qo)Keng | 158 | 11.0 | herbal | 5.3 | text |
+| qokeedy | 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 148 | 10.8 | herbal | 5.1 | text |
+| qokain | 󿐝󿐔󿐢󿐐󿐀󿐁 | (qo)Kuan | 160 | 10.7 | herbal | 5.6 | text |
+| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 103 | 9.2 | herbal | 3.3 | text |
+| qol | 󿐝󿐔󿐚 | qoˡ | 104 | 9.0 | recipes | 4.6 | text |
 | qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 78 | 7.6 | herbal | -1.1 | recipes |
 | qokaiin | 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | (qo)Kian | 81 | 7.0 | herbal | 1.1 | recipes |
-| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 86 | 6.8 | herbal | 2.1 | pharma |
-| lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 51 | 6.2 | herbal | 2.8 | recipes |
+| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 86 | 6.8 | herbal | 0.8 | text |
+| lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 51 | 6.2 | herbal | 1.9 | text |
 | dy | 󿐉󿐗 | ng | 50 | 6.0 | recipes | -2.9 | herbal |
-| qotedy | 󿐝󿐔󿐣󿐆󿐉󿐗 | (qo)teng | 46 | 5.9 | herbal | 3.3 | pharma |
-| sheedy | 󿐊󿐏󿐆󿐆󿐉󿐗 | ŠEng | 40 | 5.7 | herbal | 3.1 | pharma |
+| qotedy | 󿐝󿐔󿐣󿐆󿐉󿐗 | (qo)teng | 46 | 5.9 | herbal | 2.5 | text |
+| sheedy | 󿐊󿐏󿐆󿐆󿐉󿐗 | ŠEng | 40 | 5.7 | herbal | 2.2 | text |
 | sol | 󿐊󿐔󿐚 | SUˡ | 37 | 5.5 | recipes | 2.0 | pharma |
 | dal | 󿐉󿐐󿐚 | Naˡ | 63 | 5.4 | recipes | 0.2 | pharma |
-| qoteedy | 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 | (qo)tEng | 41 | 5.4 | herbal | 3.2 | pharma |
-| qoky | 󿐝󿐔󿐢󿐗 | (qo)Kiⁿ | 60 | 5.3 | recipes | 3.1 | pharma |
-| qokey | 󿐝󿐔󿐢󿐆󿐗 | (qo)Kəⁿ | 35 | 5.2 | herbal | 0.7 | pharma |
+| qoteedy | 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 | (qo)tEng | 41 | 5.4 | herbal | 2.8 | text |
+| qoky | 󿐝󿐔󿐢󿐗 | (qo)Kiⁿ | 60 | 5.3 | recipes | 2.2 | text |
+| qokey | 󿐝󿐔󿐢󿐆󿐗 | (qo)Kəⁿ | 35 | 5.2 | herbal | 0.7 | text |
 
 pharma (2577 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
 | daiin | 󿐉󿐐󿐀󿐀󿐁 | Nian | 96 | 8.6 | recipes | -0.6 | herbal |
 | s | 󿐊 | S | 45 | 7.4 | recipes | 0.4 | herbal |
-| okeol | 󿐔󿐢󿐆󿐔󿐚 | ᴵKoˡ | 31 | 7.0 | herbal | 4.7 | astronomical |
+| okeol | 󿐔󿐢󿐆󿐔󿐚 | ᴵKoˡ | 31 | 7.0 | herbal | 3.9 | text |
 | chol | 󿐌󿐏󿐔󿐚 | HUˡ | 44 | 6.7 | bath | -0.8 | herbal |
-| qokeol | 󿐝󿐔󿐢󿐆󿐔󿐚 | (qo)Koˡ | 25 | 6.3 | herbal | 4.4 | astronomical |
-| cheol | 󿐌󿐏󿐆󿐔󿐚 | Hoˡ | 37 | 6.3 | herbal | 4.4 | bath |
+| qokeol | 󿐝󿐔󿐢󿐆󿐔󿐚 | (qo)Koˡ | 25 | 6.3 | herbal | 3.5 | text |
+| cheol | 󿐌󿐏󿐆󿐔󿐚 | Hoˡ | 37 | 6.3 | herbal | 3.8 | text |
 | okol | 󿐔󿐢󿐔󿐚 | ᴵKUˡ | 21 | 5.7 | recipes | 2.6 | astronomical |
 | chor | 󿐌󿐏󿐔󿐃 | HUʳ | 25 | 5.6 | recipes | -1.4 | herbal |
 | okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 23 | 5.5 | herbal | 0.2 | recipes |
 | qokol | 󿐝󿐔󿐢󿐔󿐚 | (qo)KUˡ | 22 | 5.5 | recipes | 2.8 | bath |
 | dol | 󿐉󿐔󿐚 | NUˡ | 18 | 5.3 | recipes | 1.4 | bath |
 | cheor | 󿐌󿐏󿐆󿐔󿐃 | Hoʳ | 21 | 5.2 | recipes | 2.9 | astronomical |
-| qokeody | 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 | (qo)Kong | 16 | 5.1 | recipes | 3.3 | astronomical |
+| qokeody | 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 | (qo)Kong | 16 | 5.1 | recipes | 2.2 | text |
 | qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 21 | 4.5 | herbal | -2.3 | recipes |
-| sheol | 󿐊󿐏󿐆󿐔󿐚 | Šoˡ | 20 | 4.4 | herbal | 2.1 | bath |
-| cheody | 󿐌󿐏󿐆󿐔󿐉󿐗 | Hong | 19 | 4.0 | herbal | 2.7 | astronomical |
+| sheol | 󿐊󿐏󿐆󿐔󿐚 | Šoˡ | 20 | 4.4 | herbal | 1.4 | text |
+| cheody | 󿐌󿐏󿐆󿐔󿐉󿐗 | Hong | 19 | 4.0 | herbal | 2.5 | text |
 | cthey | 󿐌󿐣󿐏󿐆󿐗 | tʰəⁿ | 10 | 3.9 | recipes | 0.9 | herbal |
 | dal | 󿐉󿐐󿐚 | Naˡ | 24 | 3.9 | recipes | -0.2 | bath |
-| ckhey | 󿐌󿐢󿐏󿐆󿐗 | kʰəⁿ | 11 | 3.9 | recipes | 2.7 | astronomical |
+| ckhey | 󿐌󿐢󿐏󿐆󿐗 | kʰəⁿ | 11 | 3.9 | recipes | 2.0 | text |
 | dy | 󿐉󿐗 | ng | 15 | 3.8 | recipes | -2.7 | herbal |

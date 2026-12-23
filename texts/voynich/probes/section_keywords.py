@@ -22,7 +22,7 @@ MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
 PREFIXED_FORMS = ("o", "qo")  # a bare syllable is also looked up with these prefixes
 PLAIN_TOP = 12  # words per section in the page-order lists
 SECTION_PAGE = NOTE.parent.parent / "sections.md"  # our own words per section, with dictionary candidates (paper's clusters: topic-clusters.md)
-TOPICS = {"herbal": "H", "pharma": "P", "recipes": "S", "bath": "B", "astronomical": "CAZ"}  # cosmological, sky, zodiac together
+TOPICS = {"herbal": "H", "pharma": "P", "recipes": "S", "bath": "B", "astronomical": "CAZ", "text": "T"}  # cosmological, sky, zodiac together
 CONTRAST_TOP = 20
 PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
 
@@ -57,42 +57,15 @@ def syllable_candidates(w, ranked):
     return f"by syllable — {'; '.join(found)}" if found else "—"
 
 
-def page_order_lists(words):
-    """each section where it first appears in the manuscript: its most frequent words, then its tf-idf words (idf over all pages)"""
-    counts, word_pages, all_pages, section_pages = defaultdict(Counter), defaultdict(set), set(), defaultdict(set)
-    for t in words:
-        counts[t.I][t.word] += 1
-        word_pages[t.word].add(t.folio)
-        all_pages.add(t.folio)
-        section_pages[t.I, t.word].add(t.folio)
-    meaning, ranked = senses(with_source=False), ranked_senses(with_source=False)
-    page = ["# Voynich sections: words typical of each section",
-            "Written by probes/section_keywords.py; sections in page order, words ranked by tf-idf (count in the section × log(all pages / pages with the word)), at least "
-            f"{MIN_PAGES} pages in the section. Candidates from probes/homonyms.py (all uncertain, best lead first; ✗ = the ending disagrees). "
-            "EVA and glyphs are cut (·) at the o/qo prefix and between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' stronger candidates. "
-            "The paper's topic clusters: topic-clusters.md.", ""]
-    for section, own in counts.items():  # dicts keep first-seen order = page order
-        idf = {w: math.log(len(all_pages) / len(word_pages[w])) for w in own}
-        tfidf = sorted((w for w in own if len(section_pages[section, w]) >= MIN_PAGES), key=lambda w: -own[w] * idf[w])
-        pages = len({p for (s, _), ps in section_pages.items() if s == section for p in ps})
-        print(f"{SECTIONS[section]} ({own.total()} words, {pages} pages)")
-        print("   count:  " + "  ".join(labelled(w, n) for w, n in own.most_common(PLAIN_TOP)))
-        print("   tf-idf: " + "  ".join(labelled(w, own[w]) for w in tfidf[:PLAIN_TOP]))
-        page += [f"## {SECTIONS[section]} ({pages} pages, {own.total()} words)", "", "| EVA | glyphs | reading | count | candidates |", "|---|---|---|---|---|"]
-        page += [f"| {' | '.join(split_cells(w))} | {shown(w)} | {own[w]} | {', '.join(meaning.get(w, [])) or syllable_candidates(w, ranked)} |" for w in tfidf[:PLAIN_TOP]]
-        page += ["", "most frequent overall: " + " · ".join(f"{w} {glyphs(w)} {own[w]}" for w, _ in own.most_common(PLAIN_TOP)), ""]
-    SECTION_PAGE.write_text("\n".join(page) + "\n")
-    print()
-
-
-def contrast(words):
-    """per topic: words by their largest log-odds gap against any single other topic, with the smallest gap and both topics"""
+def topic_gaps(words):
+    """per topic, in page order: (word counts, words with their largest log-odds gap against any single other topic and the smallest)"""
     counts, pages = defaultdict(Counter), defaultdict(set)
     topic_of = {section: topic for topic, sections in TOPICS.items() for section in sections}
     for t in words:
         if t.I in topic_of:
-            counts[topic_of[t.I]][t.word] += 1
+            counts[topic_of[t.I]][t.word] += 1  # dicts keep first-seen order = page order
             pages[topic_of[t.I], t.word].add(t.folio)
+    out = {}
     for topic, own in counts.items():
         gaps = {other: log_odds(own, counts[other]) for other in counts if other != topic}
         rows = []
@@ -101,9 +74,40 @@ def contrast(words):
                 by_topic = {other: g[w] for other, g in gaps.items()}
                 most, least = max(by_topic, key=by_topic.get), min(by_topic, key=by_topic.get)
                 rows.append((by_topic[most], w, most, by_topic[least], least))
+        pages_in_topic = len({f for (tp, _), fs in pages.items() if tp == topic for f in fs})
+        out[topic] = (own, sorted(rows, reverse=True), pages_in_topic)
+    return out
+
+
+def page_order_lists(words):
+    """each topic where it first appears: its words by largest gap against any one other topic, smallest gap beside it (user 2026-12-23)"""
+    meaning, ranked = senses(with_source=False), ranked_senses(with_source=False)
+    page = ["# Voynich sections: words typical of each topic",
+            "Written by probes/section_keywords.py; topics in page order (astronomical = cosmological + sky + zodiac). Words ranked by their largest gap against any single "
+            "other topic (log-odds z, some topics are alike); the smallest gap, against the most similar topic, beside it: high in both = unique to the topic. "
+            f"Herbal and pharma are mostly Currier A, bath and recipes B, so a largest gap across that line is partly dialect. At least {MIN_COUNT} times on {MIN_PAGES} pages. "
+            "Candidates from probes/homonyms.py (all uncertain, best lead first; ✗ = the ending disagrees). "
+            "EVA and glyphs are cut (·) at the o/qo prefix and between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' stronger candidates. "
+            "The paper's topic clusters: topic-clusters.md.", ""]
+    for topic, (own, rows, pages) in topic_gaps(words).items():
+        print(f"{topic} ({own.total()} words, {pages} pages)")
+        print("   count:  " + "  ".join(labelled(w, n) for w, n in own.most_common(PLAIN_TOP)))
+        print("   largest gap: " + "  ".join(labelled(w, own[w]) for _, w, *_ in rows[:PLAIN_TOP]))
+        page += [f"## {topic} ({pages} pages, {own.total()} words)", "",
+                 "| EVA | glyphs | reading | count | largest gap | smallest gap | candidates |", "|---|---|---|---|---|---|---|"]
+        page += [f"| {' | '.join(split_cells(w))} | {shown(w)} | {own[w]} | {most_z:.1f} vs {most} | {least_z:.1f} vs {least} | "
+                 f"{', '.join(meaning.get(w, [])) or syllable_candidates(w, ranked)} |" for most_z, w, most, least_z, least in rows[:CONTRAST_TOP]]
+        page += ["", "most frequent overall: " + " · ".join(f"{w} {glyphs(w)} {own[w]}" for w, _ in own.most_common(PLAIN_TOP)), ""]
+    SECTION_PAGE.write_text("\n".join(page) + "\n")
+    print()
+
+
+def contrast(words):
+    """all topics' tables, as in sections.md but without candidates"""
+    for topic, (own, rows, _) in topic_gaps(words).items():
         print(f"\n{topic} ({own.total()} words): largest gap against any one topic (z), and the smallest")
         print("| EVA | glyphs | reading | count | largest gap | against | smallest gap | against |\n|---|---|---|---|---|---|---|---|")
-        for most_z, w, most, least_z, least in sorted(rows, reverse=True)[:CONTRAST_TOP]:
+        for most_z, w, most, least_z, least in rows[:CONTRAST_TOP]:
             print(f"| {w} | {glyphs(w)} | {shown(w)} | {own[w]} | {most_z:.1f} | {most} | {least_z:.1f} | {least} |")
 
 
