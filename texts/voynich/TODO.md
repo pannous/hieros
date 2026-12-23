@@ -14,3 +14,4 @@
 - probes/chinese_varieties.py: ruff E741 (ambiguous variable name l) on old lines; rename (found 2026-12-23)  
 - Dunhuang Tibetan-letter table: some spellings are Tibetan names written in Chinese (論 = blon 'minister', 旦 = brtan 'firm'), not Chinese sounds; mark them (source notes / manuscript) and leave them out of the D variety  
 - probes/grammar.py: fold in the internal tests run inline on 2026-12-23 (ending position per stem, line-opening alternation by section, A B A frames, line template) so notes/grammar.md 'Internal logic' is reproducible  
+- probes/chinese_varieties.py readings(): 41 mcpdict tables in homophone-row layout (reading then characters, e.g. 莘县张鲁回族话, 东干陕西话1208 with Cyrillic/IPA/tone columns) come back nearly empty; probes/dialect_sweep.py homophone_rows() reads them as a stopgap, move it into readings() (found 2026-12-23)  
