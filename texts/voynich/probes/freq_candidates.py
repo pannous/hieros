@@ -11,7 +11,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from bath_homophones import TEXTS
-from chinese_varieties import CORE, HISTORICAL, european_ear, readings
+from chinese_varieties import CORE, HISTORICAL, european_ear, readings, simplified
 from entropy_languages import HAN, body
 from recipe_syllables import pinyin
 from read_aloud import O_SOUND, is_foreign, syllable_split
@@ -37,7 +37,7 @@ ROMANIZED_STOP = "h"  # Min and Wu romanizations write the glottal stop as final
 ONSETS = {"K": "(?:k|g|ts)(?!h)", "H": "(?:h|tsh|f)", "S": "(?:s|z)(?!h)", "Š": "(?:s|z)(?!h)", "N": "[nm]", "ŋ": "(?:ŋ|g|[jw])?",
           "t": "(?:[td]h?)(?!s)", "tʰ": "th", "kʰ": "kh", "pʰ": "ph", "Kʰ": "(?:kh|tsh)", "fʰ": "(?:ph|f)", "lʰ": "l", "Nʰ": "[nm]", "rʰ": "r",
           "p": "[pbf]h?", "f": "[fpbh](?!h)", "l": "l", "r": "(?:r|j|n|z|dz)", "k": "k(?!h)", "": "[jw]?"}
-RHYMES = {"ian": "[ij]?an", "yan": "[ij]?an", "uan": "[uw]?[ao]n", "yuan": "[uw]?[ao]n", "iang": "[ij]?a[ŋn]",
+RHYMES = {"ian": "[ij]an", "yan": "[ij]an", "uan": "[uw][ao]n", "yuan": "[uw][ao]n", "an": "an",  # 干 kan never had the i of 見 kjɛn (user 2026-12-23) "iang": "[ij]?a[ŋn]",
           "yang": "[ij]?a[ŋn]", "eng": "[jiu]?[eiə]{1,2}[ŋn]", "Eng": "[jiu]?[eiə]{1,2}[ŋn]", "Ung": "[uwj]?[uo]{1,2}ŋ", "ong": "[uwj]?[uo]{1,2}ŋ",
           "uang": "[uw]a[ŋn]", "wang": "[uw]a[ŋn]", "ng": "(?:ŋ|m)", "a": "[ijw]?a", "ia": "[ij]a", "ya": "[ij]a", "ə": "(?:[jw]?e|u)",
           "E": "(?:[ij]?e|i|ie|ia|ei)", "o": "(?:[uw]?o|e)", "U": "(?:[uw]?[ou]|[uw]a)", "i": "(?:[ij]?i|ei)", O_SOUND: "[j]?i", "": "(?:i|e|u|y)?",
@@ -45,7 +45,7 @@ RHYMES = {"ian": "[ij]?an", "yan": "[ij]?an", "uan": "[uw]?[ao]n", "yuan": "[uw]
 NASAL_OPTIONAL = "(?:n|ŋ|m)?"
 # clean endings (user 2026-12-23: "focus on -ng -ian -uang, where it's consistent between dialects"): the character must end in this
 # nasal in every judge variety; Hakka, Min and Wu are no judges, they merge -n and -ŋ
-CLEAN_CODAS = {**dict.fromkeys(["ian", "yan", "uan", "yuan"], "n"), **dict.fromkeys(["eng", "Eng", "Ung", "ong", "iang", "yang", "uang", "wang"], "ŋ")}  # dy alone: no -ŋ in Mandarin 五
+CLEAN_CODAS = {**dict.fromkeys(["ian", "yan", "uan", "yuan", "an"], "n"), **dict.fromkeys(["eng", "Eng", "Ung", "ong", "iang", "yang", "uang", "wang"], "ŋ")}  # dy alone: no -ŋ in Mandarin 五
 CODA_JUDGES = ("M", "O", "T", "C")
 WHOLE_SYLLABLE_JUDGE = "M"  # a clean word's candidate must fit entirely in Mandarin; the older varieties judge only the ending
 # (their vowels moved: Mandarin -ian is Tang -en, Cantonese -in, so they cannot judge the vowel without letting everything in)
@@ -116,7 +116,13 @@ def matches(regex, ending, sound, stopped):
 def frequency_list():
     rows = [line.split("\t") for line in FREQUENCY.read_text().splitlines() if line.count("\t") >= 3]
     mandarin = pinyin()  # Unihan: the pinyin column of the frequency list is not always clean
-    return {r[1]: (int(r[0]), mandarin[r[1]]) for r in rows if r[0].isdigit() and len(r[1]) == 1 and r[1] in mandarin}
+    ranks = {}
+    for r in rows:
+        if r[0].isdigit() and len(r[1]) == 1:
+            ranks.setdefault(r[1], int(r[0]))
+    # the list is simplified, the old texts traditional: a traditional character takes its simplified form's rank (見 ← 见)
+    ranks |= {old: min(ranks[new], ranks.get(old, ranks[new])) for old, new in simplified().items() if new in ranks}
+    return {c: (rank, mandarin[c]) for c, rank in ranks.items() if c in mandarin}
 
 
 def section_of(word, sections, totals):
