@@ -29,7 +29,7 @@ from section_keywords import MIN_TOKENS, log_odds
 from sound_similarity import MIN_SIMILARITY, ours, prefix_confidence, similarity
 from voynich_corpus import tokens
 
-OLD_VARIETIES = "NnWTCK"  # Old Mandarin left out: it lost the stop endings
+OLD_VARIETIES = "NnWTCKDU"  # Old Mandarin left out: it lost the stop endings
 TOPICS = {"herbal": "H", "pharma": "P", "recipes": "S", "bath": "B", "astronomical": "CAZ"}
 LANGUAGES = ("A", "B")
 TOPIC_TEXTS = {"herbal": "本草", "pharma": "傷寒論", "recipes": "傷寒論"}  # topic → the classic whose own characters define it

@@ -20,7 +20,7 @@ from read_aloud import O_SOUND, is_foreign, syllable_split
 from sound_similarity import ours
 from voynich_corpus import tokens
 
-OLD_VARIETIES = "NnWTCK"  # Old Mandarin left out: it lost the stop endings (user 2026-12-23)
+OLD_VARIETIES = "NnWTCKDU"  # Old Mandarin left out: it lost the stop endings (user 2026-12-23)
 POSITIVE_VARIETY = "K"
 NOISE = (0, .3, .6, .9)
 MIN_CLASS_COUNT = 3  # our syllables rarer than this in the Voynich are left out of the vocabulary

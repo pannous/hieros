@@ -94,9 +94,10 @@ REVERSE_MIN_TOKENS = 20  # only Voynich syllables this frequent can account for 
 WRITTEN = Path(__file__).with_suffix(".written.json")
 EMPTY_CELLS = ("", "—")
 LETTER_VARIETIES = ("D", "U")  # spellings in a foreign script of the time, not reconstructions
-TIBETAN_PREFIX = re.compile(r"^(?:[ɦrsml]|[bdg](?=[bdgkptsɕʑ])(?!dz|dʑ))(?=[^aeiouɨəjw])")
+TIBETAN_PREFIX = re.compile(r"^(?:[ɦrsml]|(?!dz|dʑ)[bdg])+(?=[^aeiouɨəjwʰ])")  # prefix and superscript letters: brtan 旦 → tan
+TIBETAN_SUBSCRIPT = re.compile(r"^[^aeiouɨəjw]+?([rl])(?=[aeiouɨə])")  # a root with subscript r/l is heard as the liquid: klu 樓, kʰri 立
 LETTER_LIQUIDS = "rl"
-LETTER_STOPS = "bdgptkqɣsx"
+LETTER_STOPS = "bdgptkqɣsxh"
 ENDINGS = {"ˡ": "stop", "ʳ": "open", "ⁿ": "nasal"}
 PINYIN_ONSETS = [("zh", "ts"), ("ch", "tsh"), ("sh", "s"), ("x", "s"), ("q", "tsh"), ("j", "ts"), ("c", "tsh"), ("z", "ts"), ("p", "ph"), ("t", "th"),
                  ("k", "kh"), ("b", "p"), ("d", "t"), ("g", "k")]
@@ -117,7 +118,7 @@ def letters(spelling, variety):
     """a spelling in Tibetan or Old Uyghur letters (original material, user 2026-12-23) → (sound, stopped): the letters' values are left
     open where they are unknown: Tibetan prefix letters drop out of the onset, the a-chung ɦ inside a rhyme only separates vowels,
     final -r/-l (old -t in this dialect) is its own class, final stops and a post-final s mark a stopped syllable"""
-    s = TIBETAN_PREFIX.sub("", spelling) if variety == "D" else spelling
+    s = TIBETAN_SUBSCRIPT.sub(r"\1", TIBETAN_PREFIX.sub("", spelling)) if variety == "D" else spelling
     s = s[:1] + s[1:].replace("ɦ", "")
     if s[-1:] in LETTER_LIQUIDS and len(s) > 2:
         return plain_ipa(s[:-1]), LIQUID
@@ -419,7 +420,7 @@ def agreement(shares, voynich):
 def variety_gaps(name, variety, scores, by_reading, counts, voynich):
     """both directions of what a variety lacks: frequent Voynich syllables without a good character, frequent syllables
     of the variety's texts that no frequent Voynich syllable writes"""
-    best = {s: max((row[s], r) for r, row in scores.items()) for s in voynich}
+    best = {s: max(((row[s], r) for r, row in scores.items()), key=lambda pair: pair[0]) for s in voynich}
     total = voynich.total()
     graded = sum(n * best[s][0] for s, n in voynich.items()) / total
     poor = [(n, s) for s, n in voynich.items() if best[s][0] < GOOD_FIT]

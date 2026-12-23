@@ -1,59 +1,59 @@
 Held-out topic prediction (user 2026-12-23: "held-out prediction", after the calibration showed the frequency test is blind).
 
-varieties: N Min 1604 (IPA), n Min today (Tâi-lô), W Wu 1853 (IPA), T Tang (IPA), C Cantonese (jyutping), K Hakka (IPA)
+varieties: N Min 1604 (IPA), n Min today (Tâi-lô), W Wu 1853 (IPA), T Tang (IPA), C Cantonese (jyutping), K Hakka (IPA), D Dunhuang, Tibetan letters, U NW, Old Uyghur letters
 topic characters (automatic): herbal 一主久利名味咳女子寒山川平年延惡服殺毒池治溫澤濕熱甘生痔痹瘕瘡癇癰白益目石破積老耐聚腫臟苦蟲蠱補谷身輕辛逐邪除饑驚鬼鹹鼠; pharma 一七三乾二但便兩八六冷利加升半去參反吐四大宜微必愈承方日更服枝桂棗欲水汗沉浮湯溫炙煩煮甘當發緊胡脈自若草薑藥表解語遲附麻; recipes 一七三乾二但便兩八六冷利加升半去參反吐四大宜微必愈承方日更服枝桂棗欲水汗沉浮湯溫炙煩煮甘當發緊胡脈自若草薑藥表解語遲附麻
 topic characters (hand list, semi-blind): bath 冷水浴浸淋淨清灌熱生精納經肉蒸身骨; herbal 冬出土天年暖本樹羶臭花芹草莧菽葶輕辛門青香; pharma 一先兩共分勺各合斤末根浴為烘煉煎研等膏芍蜜錢骨鮮; recipes 火煎研
 hand-list source words left out of its predictions: 55
 
 ## Voynich, automatic list
-frozen prediction (Voynich, automatic list): herbal 353 words, e.g. daiin 󿐉󿐐󿐀󿐀󿐁 ol 󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 or 󿐔󿐃 ar 󿐐󿐃; pharma 373 words, e.g. ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 or 󿐔󿐃 chol 󿐌󿐏󿐔󿐚 chey 󿐌󿐏󿐆󿐗 ar 󿐐󿐃; recipes 373 words, e.g. ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 or 󿐔󿐃 chol 󿐌󿐏󿐔󿐚 chey 󿐌󿐏󿐆󿐗 ar 󿐐󿐃
+frozen prediction (Voynich, automatic list): herbal 406 words, e.g. daiin 󿐉󿐐󿐀󿐀󿐁 ol 󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 or 󿐔󿐃 ar 󿐐󿐃; pharma 433 words, e.g. daiin 󿐉󿐐󿐀󿐀󿐁 ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 or 󿐔󿐃 chol 󿐌󿐏󿐔󿐚 chey 󿐌󿐏󿐆󿐗; recipes 433 words, e.g. daiin 󿐉󿐐󿐀󿐀󿐁 ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 or 󿐔󿐃 chol 󿐌󿐏󿐔󿐚 chey 󿐌󿐏󿐆󿐗
 
 even pages (ratio = topic share of the predicted words' tokens / base share; pct = share of controls below)
 topic         lang words tokens  ratio  binom p random pct shuffled pct
-herbal        A      265   1692   0.97  9.6e-01         1%          10%
-pharma        A      265   2018   0.93  9.4e-01        31%           7%
-recipes       A      265   2018   0.97  6.9e-01        52%          47%
-herbal        B      318   4018   0.98  6.8e-01        71%          90%
-recipes       B      340   3704   0.92  1.0e+00         0%           0%
+herbal        A      305   1912   0.97  9.6e-01         0%           3%
+pharma        A      306   2376   0.92  9.7e-01        30%           7%
+recipes       A      306   2376   0.90  9.7e-01        18%           7%
+herbal        B      365   4599   0.93  9.6e-01        16%          37%
+recipes       B      396   4794   0.95  1.0e+00         0%           3%
 
 among the 30 words most typical of the topic on odd pages: even-page ratio, Chinese-predicted vs not
 topic         lang   predicted: n ratio   not predicted: n ratio
 herbal        A          11        1.30           19        1.28
-pharma        A          11        1.87           19        2.45
+pharma        A          13        1.89           17        2.44
 herbal        B          13        1.58           17        1.82
-recipes       B          10        1.36           20        1.44
+recipes       B          12        1.35           18        1.46
 
 ## Voynich, hand list
-frozen prediction (Voynich, hand list): bath 98 words, e.g. s 󿐊 okal 󿐔󿐢󿐐󿐚 saiin 󿐊󿐐󿐀󿐀󿐁 okedy 󿐔󿐢󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 shor 󿐊󿐏󿐔󿐃; herbal 253 words, e.g. chey 󿐌󿐏󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 oty 󿐔󿐣󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qoty 󿐝󿐔󿐣󿐗; pharma 106 words, e.g. or 󿐔󿐃 ar 󿐐󿐃 otedy 󿐔󿐣󿐆󿐉󿐗 okal 󿐔󿐢󿐐󿐚 saiin 󿐊󿐐󿐀󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗; recipes 22 words, e.g. cheor 󿐌󿐏󿐆󿐔󿐃 cheeky 󿐌󿐏󿐆󿐆󿐢󿐗 cheeo 󿐌󿐏󿐆󿐆󿐔 cheeor 󿐌󿐏󿐆󿐆󿐔󿐃 cheodaiin 󿐌󿐏󿐆󿐔󿐉󿐐󿐀󿐀󿐁 pcheol 󿐡󿐌󿐏󿐆󿐔󿐚
+frozen prediction (Voynich, hand list): bath 112 words, e.g. s 󿐊 okal 󿐔󿐢󿐐󿐚 saiin 󿐊󿐐󿐀󿐀󿐁 okedy 󿐔󿐢󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 shor 󿐊󿐏󿐔󿐃; herbal 278 words, e.g. chey 󿐌󿐏󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 oty 󿐔󿐣󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qoty 󿐝󿐔󿐣󿐗; pharma 137 words, e.g. or 󿐔󿐃 ar 󿐐󿐃 otedy 󿐔󿐣󿐆󿐉󿐗 okal 󿐔󿐢󿐐󿐚 saiin 󿐊󿐐󿐀󿐀󿐁 oteey 󿐔󿐣󿐆󿐆󿐗; recipes 34 words, e.g. qokar 󿐝󿐔󿐢󿐐󿐃 okar 󿐔󿐢󿐐󿐃 cheor 󿐌󿐏󿐆󿐔󿐃 kar 󿐢󿐐󿐃 cheeky 󿐌󿐏󿐆󿐆󿐢󿐗 cheeo 󿐌󿐏󿐆󿐆󿐔
 
 even pages (ratio = topic share of the predicted words' tokens / base share; pct = share of controls below)
 topic         lang words tokens  ratio  binom p random pct shuffled pct
-herbal        A      185    893   1.12  2.6e-08       100%         100%
-pharma        A       68    327   0.99  5.4e-01        68%          87%
-recipes       A       15     58   0.67  8.8e-01        38%          33%
-herbal        B      216   1737   0.98  6.2e-01        32%          23%
-recipes       B       20     77   1.29  2.4e-02        96%          87%
-bath          B       91    921   1.12  2.3e-02        84%          87%
+herbal        A      204    970   1.11  1.0e-07       100%          97%
+pharma        A       90    460   0.83  9.7e-01        20%          20%
+recipes       A       25    102   2.83  1.5e-09       100%          80%
+herbal        B      240   1870   0.99  5.6e-01        20%          23%
+recipes       B       32    294   0.90  9.3e-01        25%          23%
+bath          B      103   1000   1.12  1.5e-02        86%          93%
 
 among the 30 words most typical of the topic on odd pages: even-page ratio, Chinese-predicted vs not
 topic         lang   predicted: n ratio   not predicted: n ratio
 herbal        A          12        1.31           18        1.27
-pharma        A           3        1.52           27        2.24
-herbal        B           4        3.22           26        1.64
+pharma        A           4        1.63           26        2.23
+herbal        B           5        3.35           25        1.63
 recipes       B           1        2.21           29        1.40
-bath          B           5        1.43           25        1.84
+bath          B           7        1.36           23        1.86
 
 ## Calibration: the classics written with our key as Hakka, pages of 300 characters, topics herbal = 本草, recipes = 傷寒論 (text = 黃帝內經)
 topic characters come from all of each classic (an upper bound: the same texts)
 noise 0%
 topic         lang words tokens  ratio  binom p random pct shuffled pct
-herbal        A       48  47938   1.20  9.9e-31       100%         100%
-recipes       A       58  67170   1.01  4.9e-02       100%          83%
+herbal        A       54  55616   1.13  1.5e-16       100%         100%
+recipes       A       65  68191   1.01  7.7e-02       100%          87%
 noise 30%
 topic         lang words tokens  ratio  binom p random pct shuffled pct
-herbal        A      208  46613   1.14  8.0e-17       100%         100%
-recipes       A      224  60978   1.01  2.8e-01        80%          73%
+herbal        A      238  54022   1.10  9.7e-10       100%         100%
+recipes       A      258  64900   1.01  2.7e-01        94%          90%
 noise 60%
 topic         lang words tokens  ratio  binom p random pct shuffled pct
-herbal        A      213  45680   1.07  5.2e-05        98%         100%
-recipes       A      226  54726   1.00  3.1e-01        93%          87%
+herbal        A      241  52523   1.05  7.4e-04       100%         100%
+recipes       A      261  62024   1.01  2.0e-01       100%          87%

@@ -40,7 +40,8 @@ MIN_SIMILARITY = .35  # a character below this is no candidate
 # -l stopped / -r open is a hint, not a law (user 2026-12-23: "way too harsh … just an idea, a hint"):
 # a marked ending that disagrees costs a little, an unmarked syllable says nothing about a stop
 STOP_HINT = .7
-LIQUID = "liquid"  # a final -r/-l in a foreign script of the time (Dunhuang: old -t written -r): fits our -l and -r alike
+LIQUID = 2  # stopped = False/True/LIQUID: a final -r/-l in a foreign script of the time (Dunhuang: old -t written -r) fits our -l and -r alike
+ENDING_NAMES = {False: "no stop", True: "stop", LIQUID: "liquid"}
 def stop_similarity(ending, stopped):
     if ending is None or ending == "nasal" or stopped == LIQUID and ending in ("stop", "open"):
         return 1
@@ -75,7 +76,8 @@ ONSET_SIMILARITY["Š"] = ONSET_SIMILARITY["S"]
 SOUTHERN_ONSETS = {"C": {"H": {"f": 1}}, "K": {"H": {"f": 1}}}
 OUR_ONSETS = sorted(ONSET_SIMILARITY, key=len, reverse=True)
 THEIR_ONSETS = sorted({o for table in ONSET_SIMILARITY.values() for o in table} | {"j", "w", "v"}, key=len, reverse=True)
-THEIR_MEDIALS = {"j": "i", "i": "i", "w": "u", "u": "u", "y": "y"}
+THEIR_MEDIALS = {"j": "i", "i": "i", "w": "u", "u": "u", "y": "y", "jw": "y", "ju": "y", "iw": "y"}
+THEIR_SPELLINGS = {"ː": "", "η": "ŋ", "fh": "f", "ch": "tsh"}  # length marks, a Greek eta for ŋ (Min 1604), Tang fʰ, Wu cʰ
 THEIR_CODAS = (("nn", "~"), ("ŋ", "ŋ"), ("n", "n"), ("m", "m"))
 UNKNOWN = set()  # symbols a variety uses that the tables above do not know: printed by report_unknown()
 
@@ -117,21 +119,26 @@ def ours(sound):
 @cache
 def theirs(reading):
     """a plain reading (stop already removed) → (onset, medial, nucleus, coda)"""
+    for spelled, sound in THEIR_SPELLINGS.items():
+        reading = reading.replace(spelled, sound)
     onset = next((o for o in THEIR_ONSETS if o and reading.startswith(o) and o not in "jw"), "")
     rest = reading[len(onset):]
     coda = ""
     for spelled, label in THEIR_CODAS:
         if rest.endswith(spelled) and len(rest) > len(spelled):
             coda, rest = label, rest[:-len(spelled)]
+            if len(rest) > 1 and rest[-1] in "wu" and rest[-2] in VOWEL_FEATURES:  # Tang ɨwŋ 東: a rounding before the nasal
+                rest = rest[:-1]
             break
     if not coda and rest in ("ŋ", "m", "n"):  # syllabic nasal after a consonant: Min thŋ 湯
         return onset, "", "", rest
     if not rest and onset in ("ŋ", "m", "n"):  # a lone syllabic nasal: Cantonese, Hakka ŋ 五
         return "", "", "", onset
     medial = ""
-    if len(rest) > 1 and rest[0] in THEIR_MEDIALS and rest[1] in VOWEL_FEATURES:
-        medial, rest = THEIR_MEDIALS[rest[0]], rest[1:]
-    if not coda and len(rest) > 1 and rest[-1] in "iuɪʊjw":
+    glides = next((g for g in (rest[:2], rest[:1]) if g in THEIR_MEDIALS and rest[len(g):len(g) + 1] in VOWEL_FEATURES), "")
+    if len(rest) > len(glides) > 0:
+        medial, rest = THEIR_MEDIALS[glides], rest[len(glides):]
+    if not coda and len(rest) > 1 and rest[-1] in "iuɪʊjwv":  # v: Old Uyghur letters write the u glide v
         coda, rest = ("i" if rest[-1] in "iɪj" else "u"), rest[:-1]
     for c in rest:
         if c not in VOWEL_FEATURES:
@@ -173,7 +180,7 @@ def parts(sound, variety, reading, stopped):
     found.append(("vowel", vowel or "∅", nucleus or "∅", vowel_similarity(vowel, nucleus, medial, their_medial)))
     expected = coda or glide or (ending if ending in ("nasal", "open") else "open" if ending != "stop" else "")
     found.append(("coda", expected or "stop", their_coda or "∅", CODA_SIMILARITY[expected or "open"].get(their_coda, MISSING)))
-    found.append(("stop", ending or "unmarked", "stop" if stopped else "no stop", stop_similarity(ending, stopped)))
+    found.append(("stop", ending or "unmarked", ENDING_NAMES[stopped], stop_similarity(ending, stopped)))
     return tuple(found)
 
 
