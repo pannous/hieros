@@ -67,3 +67,17 @@ User: "rather use original material with unknown phonetics" than reconstructions
 - Dunhuang gaps both ways are the same as before: its labial syllables are missing in the Voynich (聞 bun, 方 bwaŋ, 萬 ban, 凡 bam). We have no word for m/b-, and the old reading is m written b.  
 - The held-out hand list (semi-blind) gave recipes A 2.83, but on 102 tokens, beating 80 % of shuffled controls. Herbal A 1.11 was already there before. Neither is evidence.  
 - (U) Verdict: the original spellings do not rescue the sequence signal. Either the key misreads more than about 60 % of syllables, or the text is not Chinese read this way.  
+
+## Modern northwest dialects and d = n/m/b (2026-12-23)  
+User popup: "d = n/m/b test", "Modern NW tables". Added 沙洲 (Dunhuang today), 酒泉, 张掖 and 蘭州 as test-only varieties (freq_candidates.NORTHWEST_TODAY, not dictionary columns).  
+
+| variety | graded match | below 0.6 | sequence z (inside words, along lines) |  
+|---|---|---|---|  
+| Dunhuang, Tibetan letters (9th–10th c.) | 0.91 | 6 % | +0.4, −0.2 |  
+| Dunhuang today (沙洲) | 0.85 | 14 % | −0.5, −0.5 |  
+| Jiuquan today | 0.80 | 22 % | −0.4, −1.2 |  
+| Lanzhou today | 0.80 | 19 % | −0.7, +0.3 |  
+| Zhangye today | 0.77 | 35 % | −1.5, −0.8 |  
+
+- The modern northwest fits worse than the old Tibetan-letter spellings: it lost the -r (old -t) and merged its codas. The sequence test is flat for all of them.  
+- d = n/m/b (the "d also b-" variant) gives the best graded match of all variants: 0.860 against 0.853 canonical. The gain is in Min 1604 (+0.026), Min today (+0.017) and Lanzhou (+0.030), but only +0.001 for the Dunhuang letters themselves, and the distribution test is flat (Δρ +0.003). It is harmless to allow, but it is no evidence.  

@@ -22,14 +22,14 @@ import numpy as np
 
 from bath_homophones import TEXTS
 from entropy_languages import HAN, body
-from freq_candidates import VARIETY_NAMES, setup
+from freq_candidates import TESTED_NAMES, setup
 from homonyms import glyphs
 from read_aloud import O_SOUND, certain_syllables, is_foreign
 from section_keywords import MIN_TOKENS, log_odds
 from sound_similarity import MIN_SIMILARITY, ours, prefix_confidence, similarity
 from voynich_corpus import tokens
 
-OLD_VARIETIES = "NnWTCKDU"  # Old Mandarin left out: it lost the stop endings
+OLD_VARIETIES = "NnWTCKDUSJZL"  # Old Mandarin left out: it lost the stop endings
 TOPICS = {"herbal": "H", "pharma": "P", "recipes": "S", "bath": "B", "astronomical": "CAZ"}
 LANGUAGES = ("A", "B")
 TOPIC_TEXTS = {"herbal": "本草", "pharma": "傷寒論", "recipes": "傷寒論"}  # topic → the classic whose own characters define it
@@ -263,7 +263,7 @@ def main():
     by_classic = topic_characters(classics)
     automatic = {topic: by_classic[name] for topic, name in TOPIC_TEXTS.items()}
     hand_chars, hand_words = hand_list()
-    lines = [__doc__.split("\n")[0], "", "varieties: " + ", ".join(f"{v} {VARIETY_NAMES[v]}" for v in OLD_VARIETIES),
+    lines = [__doc__.split("\n")[0], "", "varieties: " + ", ".join(f"{v} {TESTED_NAMES[v]}" for v in OLD_VARIETIES),
              "topic characters (automatic): " + "; ".join(f"{t} {''.join(sorted(c))}" for t, c in automatic.items()),
              "topic characters (hand list, semi-blind): " + "; ".join(f"{t} {''.join(sorted(c))}" for t, c in hand_chars.items()),
              f"hand-list source words left out of its predictions: {len(hand_words)}", ""]

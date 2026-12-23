@@ -12,6 +12,10 @@ Hakka (IPA)                       99% | 0.346 +0.22   0%  0.339 +0.21 | 0.344 +0
 Min today (Tâi-lô)                97% | 0.352 +0.23   0%  0.358 +0.23 | 0.344 +0.28   0%  0.356 +0.30 | 0.320 +0.18   0%  0.325 +0.17
 Dunhuang, Tibetan letters         79% | 0.336 +0.19   5%  0.341 +0.20 | 0.320 +0.24   6%  0.329 +0.26 | 0.314 +0.14   4%  0.316 +0.14
 NW, Old Uyghur letters            49% | 0.353 +0.21  11%  0.335 +0.18 | 0.343 +0.28  13%  0.330 +0.24 | 0.326 +0.15  10%  0.305 +0.12
+Dunhuang today (沙洲)               93% | 0.357 +0.24   6%  0.363 +0.25 | 0.319 +0.24   7%  0.327 +0.25 | 0.339 +0.19   5%  0.341 +0.20
+Jiuquan today                     89% | 0.360 +0.26   9%  0.358 +0.25 | 0.320 +0.26   8%  0.330 +0.26 | 0.341 +0.20   9%  0.337 +0.19
+Zhangye today                     92% | 0.334 +0.21   7%  0.341 +0.22 | 0.295 +0.21   5%  0.300 +0.21 | 0.318 +0.17   8%  0.325 +0.17
+Lanzhou today                     90% | 0.357 +0.27   5%  0.357 +0.26 | 0.313 +0.26   6%  0.313 +0.25 | 0.341 +0.24   4%  0.339 +0.22
 
 ## Mandarin today (control): Voynich matched at 0.88 on average (best character per syllable, by tokens); 5% of Voynich syllables below 0.6; 1% of the variety's text unwritten
    Voynich syllables it lacks: ŋ 1726×→iaŋ 0.30  ng 278×→iaŋ 0.30  KEUˡ 54×→tsi 0.42  kʰiang 25×→tshiaŋ 0.50  tEUˡ 17×→ti 0.42  ŠEUˡ 15×→si 0.42  pʰUng 13×→phiŋ 0.05  pʰong 13×→pheŋ 0.05  NUm 12×→noŋ 0.50  HEUˡ 10×→tshi 0.42
@@ -62,6 +66,26 @@ NW, Old Uyghur letters            49% | 0.353 +0.21  11%  0.335 +0.18 | 0.343 +0
    Voynich syllables it lacks: ŋ 1726×→joŋ 0.30  Nian 1414×→dien 0.30  Kuan 578×→kuɯn 0.50  Nuan 395×→man 0.40  ng 278×→joŋ 0.30  liang 267×→laŋ 0.30  tʰəⁿ 183×→ti 0.41  tuan 180×→tan 0.40  Hiang 168×→hiŋ 0.21  rian 166×→nan 0.30
    key wiggles that would make it fit (part: ours → theirs, share of the missing fit): vowel: ∅ → o 17%  onset: N → d 12%  vowel: ə → ɯ 7%  vowel: e → i 7%  medial: i → ∅ 7%  onset: tʰ → t 6%  vowel: ə → i 6%  stop: stop → no stop 5%
    its syllables Voynich lacks: vin 問文 0.4%  pun 本判 0.2%  pan 煩盤班 0.2%  vr 物 0.2%  ven 圓 0.0%  ban 板版 0.0%  viŋ 豐 0.0%  vam 梵 0.0%  van 曼 0.0%  vuŋ 馮 0.0%
+
+## Dunhuang today (沙洲): Voynich matched at 0.85 on average (best character per syllable, by tokens); 14% of Voynich syllables below 0.6; 3% of the variety's text unwritten
+   Voynich syllables it lacks: ŋ 1726×→iæŋ 0.30  Kuan 578×→tsuɔŋ 0.50  kʰiⁿ 438×→tshi 0.50  Nuan 395×→nuæŋ 0.45  ng 278×→iæŋ 0.30  Nam 200×→niæŋ 0.32  tuan 180×→tuæŋ 0.45  Hoˡ 177×→hou 0.56  Koˡ 159×→tsiou 0.56  Šoˡ 136×→sou 0.56
+   key wiggles that would make it fit (part: ours → theirs, share of the missing fit): coda: n → ŋ 23%  vowel: ∅ → æ 22%  stop: stop → no stop 21%  vowel: a → æ 12%  coda: m → ŋ 4%  onset: kʰ → tsh 3%  coda: open → u 3%  vowel: a → ɔ 3%
+   its syllables Voynich lacks: rəŋ 人認忍 0.7%  vɔŋ 王往望 0.6%  vəŋ 聞問溫 0.5%  ɚ 二耳餌 0.4%  ræŋ 然哩染 0.3%  pæŋ 半般班 0.2%  ŋæŋ 安暗按 0.2%  væŋ 萬晚碗 0.2%  ŋəŋ 恩 0.0%  pɔŋ 綁膀邦 0.0%
+
+## Jiuquan today: Voynich matched at 0.80 on average (best character per syllable, by tokens); 22% of Voynich syllables below 0.6; 3% of the variety's text unwritten
+   Voynich syllables it lacks: ŋ 1726×→huɑŋŋ 0.09  yan 594×→hæŋ 0.06  Kuan 578×→tsuɑŋŋ 0.50  ᴵˡ 562×→ʀɯ 0.47  a 493×→ha 0.30  kʰiⁿ 438×→tshi 0.50  aʳ 403×→ha 0.30  Nuan 395×→nuæŋ 0.45  Ho 321×→hu 0.55  ng 278×→huɑŋŋ 0.09
+   key wiggles that would make it fit (part: ours → theirs, share of the missing fit): onset: ∅ → h 27%  coda: n → ŋ 14%  vowel: ∅ → ɑ 14%  stop: stop → no stop 13%  vowel: o → u 8%  vowel: a → æ 6%  medial: i → ∅ 5%  vowel: a → ɑ 4%
+   its syllables Voynich lacks: rəŋŋ 人認忍 0.8%  vɑŋŋ 王往望 0.6%  vəŋŋ 聞問溫 0.5%  fɑŋŋ 方放房 0.4%  pæŋ 半般班 0.3%  væŋ 萬晚碗 0.2%  tshɑŋŋ 常腸場 0.2%  ræŋ 然染燃 0.2%  pɑŋŋ 棒綁膀 0.1%  hɑŋŋ 項昂夯 0.0%
+
+## Zhangye today: Voynich matched at 0.77 on average (best character per syllable, by tokens); 35% of Voynich syllables below 0.6; 9% of the variety's text unwritten
+   Voynich syllables it lacks: Nian 1414×→miəŋ 0.45  Kian 748×→tsiəŋ 0.45  Naʳ 710×→nɛ 0.50  yan 594×→øiəŋ 0.15  Kuan 578×→kuəŋ 0.32  ᴵˡ 562×→ȿʅ 0.47  Naˡ 513×→nɛ 0.35  a 493×→ȿɛ 0.50  Kaʳ 485×→tsɛ 0.50  Na 438×→nɛ 0.50
+   key wiggles that would make it fit (part: ours → theirs, share of the missing fit): vowel: a → ɛ 27%  vowel: a → ə 23%  coda: n → ŋ 14%  stop: stop → no stop 13%  medial: i → ∅ 4%  vowel: o → ɔ 4%  vowel: o → u 4%  vowel: ᴵ → ʅ 3%
+   its syllables Voynich lacks: hᴀŋ 行寒安 1.5%  vᴀŋ 王萬往 0.8%  rəŋ 人認忍 0.8%  fᴀŋ 方放反 0.7%  sᴀŋ 三散喪 0.7%  tȿᴀŋ 長戰張 0.5%  vəŋ 聞問溫 0.5%  pᴀŋ 半棒般 0.4%  tᴀŋ 當但丹 0.4%  thᴀŋ 唐湯堂 0.4%
+
+## Lanzhou today: Voynich matched at 0.80 on average (best character per syllable, by tokens); 19% of Voynich syllables below 0.6; 5% of the variety's text unwritten
+   Voynich syllables it lacks: ŋ 1726×→iɛŋ 0.30  Kuan 578×→kuɑŋ 0.50  kʰiⁿ 438×→tshi 0.50  Nuan 395×→nuɛŋ 0.35  Ho 321×→huɤ 0.55  ng 278×→iɛŋ 0.30  lʰeng 203×→niəŋ 0.50  Nam 200×→niɑŋ 0.35  Šo 184×→sɔ 0.55  tuan 180×→tuɛŋ 0.35
+   key wiggles that would make it fit (part: ours → theirs, share of the missing fit): coda: n → ŋ 18%  vowel: ∅ → ɛ 17%  onset: l → n 17%  stop: stop → no stop 16%  vowel: a → ɛ 4%  vowel: a → ɑ 4%  coda: m → ŋ 3%  vowel: o → ɤ 3%
+   its syllables Voynich lacks: v 如無五 1.3%  hɑŋ 行項巷 0.9%  rəŋ 人忍任 0.7%  vɑŋ 王往望 0.6%  vəŋ 聞問溫 0.5%  fɑŋ 方放雙 0.4%  vɛŋ 萬晚軟 0.2%  tshɑŋ 常腸場 0.2%  rɛŋ 然染燃 0.2%  pɑŋ 棒綁榜 0.1%
 
 ## The 20 frequent Voynich syllables (at least 50×) worst matched even by their best old variety (0.0% of syllables have no variety at 0.6 or better)
    KEUˡ 54×: best 0.70 in Tang (IPA)

@@ -42,6 +42,10 @@ OLD_TEXTS = ["黃帝內經", "傷寒論", "本草", "西遊記"]
 # each column in the spelling its source uses (user 2026-12-23: pinyin only for Mandarin), toneless
 VARIETY_NAMES = {"O": "Old Mandarin 1324 (IPA)", "N": "Min 1604 (IPA)", "W": "Wu 1853 (IPA)", "T": "Tang (IPA)", "C": "Cantonese (jyutping)",
                  "K": "Hakka (IPA)", "n": "Min today (Tâi-lô)", "D": "Dunhuang, Tibetan letters", "U": "NW, Old Uyghur letters"}
+# modern northwest dialects: background for the tests, not dictionary columns (user 2026-12-23: "Modern NW tables")
+NORTHWEST_TODAY = {"S": ("Dunhuang today (沙洲)", "沙洲 《敦煌方言志》1988，完全体.tsv"), "J": ("Jiuquan today", "酒泉.tsv"),
+                   "Z": ("Zhangye today", "张掖.tsv"), "L": ("Lanzhou today", "蘭州.tsv")}
+TESTED_NAMES = VARIETY_NAMES | {v: name for v, (name, _) in NORTHWEST_TODAY.items()}
 ROMANIZED = ("C", "n")  # their tables write ng as ŋ; shown again as the romanization spells it
 # the user's column of candidate homonyms keeps only characters most old dialects agree on, or that the context argues for
 # (user 2026-12-23): listed in homonyms.py under this spelling with a standing (section, picture or theory note)
@@ -53,7 +57,7 @@ FOCUS_COLUMNS = [VARIETY_NAMES["O"], VARIETY_NAMES["T"], VARIETY_NAMES["C"], MOD
 BEST, PER_SYLLABLE = 8, 3  # four missed likely homonyms (chaiin: 前 千 錢 乾 先 鮮 閑 鹹; user 2026-12-23)
 VARIETIES = {"O": HISTORICAL["Old Mandarin 1324"], "N": HISTORICAL["Min (Manila) 1604"], "W": HISTORICAL["Wu (Shanghai) 1853"],
              "T": CORE["Tang"], "C": CORE["Cantonese"], "K": CORE["Hakka (Meixian, 1900s)"], "n": CORE["Min (Taiwan)"],
-             "D": HISTORICAL["Dunhuang, Tibetan letters"], "U": HISTORICAL["NW, Old Uyghur letters"]}
+             "D": HISTORICAL["Dunhuang, Tibetan letters"], "U": HISTORICAL["NW, Old Uyghur letters"], **{v: table for v, (_, table) in NORTHWEST_TODAY.items()}}
 # modern Shanghai Wu is left out: it has merged -ŋ into -n and dropped most codas
 # section → medical texts whose vocabulary it should share (sky, zodiac, cosmos: none, frequency alone)
 SECTION_TEXTS = {"H": ["本草"], "P": ["本草", "傷寒論"], "S": ["傷寒論", "黃帝內經", "本草"], "B": ["傷寒論", "黃帝內經"], "T": ["黃帝內經"]}
@@ -473,7 +477,7 @@ def fit_key(sounds, old_counts, voynich=None):
              f"none = Voynich share with no fitting character; shuffled = readings shuffled over the variety's characters, mean of {FIT_SHUFFLES}.", ""]
     lines.append(f"{'variety':28} {'coverage':>8} | " + " | ".join(f"{k:^31}" for k in voynich))
     lines.append(f"{'':28} {'':>8} | " + " | ".join(f"{'overlap ρ none  shuffled ov ρ':^31}" for _ in voynich))
-    for v, name in {"M": "Mandarin today (control)", **VARIETY_NAMES}.items():
+    for v, name in {"M": "Mandarin today (control)", **TESTED_NAMES}.items():
         readable = {c: sounds[c][v] for c in old_counts if v in sounds.get(c, {})}
         by_reading = defaultdict(list)
         for c, r in readable.items():

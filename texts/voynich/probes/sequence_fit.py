@@ -15,12 +15,12 @@ from pathlib import Path
 
 from bath_homophones import TEXTS
 from entropy_languages import HAN, body
-from freq_candidates import OLD_TEXTS, VARIETY_NAMES, character_classes, setup, voynich_classes
+from freq_candidates import OLD_TEXTS, TESTED_NAMES, character_classes, setup, voynich_classes
 from read_aloud import O_SOUND, is_foreign, syllable_split
 from sound_similarity import ours
 from voynich_corpus import tokens
 
-OLD_VARIETIES = "NnWTCKDU"  # Old Mandarin left out: it lost the stop endings (user 2026-12-23)
+OLD_VARIETIES = "NnWTCKDUSJZL"  # Old Mandarin left out: it lost the stop endings (user 2026-12-23)
 POSITIVE_VARIETY = "K"
 NOISE = (0, .3, .6, .9)
 MIN_CLASS_COUNT = 3  # our syllables rarer than this in the Voynich are left out of the vocabulary
@@ -152,13 +152,13 @@ def main():
              "cells: gain under the variety's model, mean gain under its shuffled readings, z of the difference (bits per syllable)", "",
              f"{'variety':26} | {'Voynich inside words':^22} | {'Voynich along lines':^22} | " + " | ".join(f"{f'Hakka text, noise {n:.0%}':^22}" for n in NOISE)]
     for v in OLD_VARIETIES:
-        lines.append(f"{VARIETY_NAMES[v]:26} | {cell(v, inside):^22} | {cell(v, running):^22} | " + " | ".join(f"{cell(v, fakes[n]):^22}" for n in NOISE))
+        lines.append(f"{TESTED_NAMES[v]:26} | {cell(v, inside):^22} | {cell(v, running):^22} | " + " | ".join(f"{cell(v, fakes[n]):^22}" for n in NOISE))
     # which Voynich pairs the best variety predicts most (shown, not tested)
     best = max(OLD_VARIETIES, key=lambda v: models[v].gain(running))
     model = models[best]
     words = Counter(running)
     scored = sorted(words, key=lambda p: -words[p] * math.log2(model.bigram(*p) / model.unigram(p[1])))[:SHOWN_PAIRS]
-    lines += ["", f"Voynich syllable pairs the {VARIETY_NAMES[best]} model predicts best (count × bits saved):"]
+    lines += ["", f"Voynich syllable pairs the {TESTED_NAMES[best]} model predicts best (count × bits saved):"]
     lines += [f"  {a}·{b} ×{words[a, b]}  {math.log2(model.bigram(a, b) / model.unigram(b)):+.2f} bits" for a, b in scored]
     OUT.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
