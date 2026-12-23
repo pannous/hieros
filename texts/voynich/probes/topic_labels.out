@@ -195,3 +195,44 @@ Score = mean over the names of the best-fitting label. Null 1: labels of other k
 | okockhy | 󿐔󿐢󿐔󿐌󿐢󿐏󿐗 | ᴵKU·kʰiⁿ | 鬼卿 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku · Hakka kʰin Min kʰiŋ Cantonese hiŋ Tang kˠʰaŋ Dunhuang keŋ |
 | opaldaiin | 󿐔󿐡󿐐󿐚󿐉󿐐󿐀󿐀󿐁 | ᴵpa·l·Nian | 馬陸 | 1.00 | Hakka ma Min bɛ Wu mo Cantonese maa Tang ma Dunhuang ɦbaɦ · Hakka liuk Min liɔk Cantonese luk Tang lˠɨwk |
 
+# strict: one variety at a time, ranks instead of raw similarity
+
+## A strict  section topic words, one variety at a time, rank among all characters
+
+Each word scores the expected number of a subject's characters among its 15 best-fitting characters of the variety (ties broken at random); a section scores its own subject minus the mean of the other subjects. Null: page draws as above.
+Calibration: in each row 8 of the 25 enriched words replaced by characters of the own subject written through our key in that variety with 30% noise (z planted).
+
+| section | Hakka z | planted z | Min 1604 z | planted z | Wu 1853 z | planted z | Cantonese z | planted z | Tang z | planted z | Dunhuang letters z | planted z |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| herbal A | -0.0 | +2.7 | -0.0 | +0.5 | -1.9 | +0.2 | -0.9 | +0.4 | -1.9 | -0.2 | -0.6 | +1.6 |
+| herbal B | +1.6 | +5.0 | -0.2 | +0.9 | -1.3 | -0.6 | +1.4 | +2.4 | +2.4 | +1.5 | +1.1 | +0.7 |
+| pharma A | +0.0 | +0.8 | -0.6 | -0.7 | +1.7 | +2.5 | +0.3 | +1.3 | +0.5 | +0.9 | +1.1 | +1.3 |
+| recipes B | +1.3 | +2.0 | +1.3 | +1.5 | +1.0 | +0.3 | +1.6 | +0.5 | +0.4 | +1.0 | +0.8 | +0.3 |
+| bath B | -1.3 | +1.5 | -1.2 | -0.2 | -0.4 | +0.2 | -0.2 | +0.7 | +1.0 | +2.2 | -1.5 | -1.0 |
+| sky (zodiac, astro, cosmo) | -1.1 | -1.4 | -0.5 | +0.3 | -2.2 | -1.1 | -1.3 | +1.5 | -0.9 | -0.3 | -1.8 | +0.2 |
+| mean z | +0.08 |  | -0.20 |  | -0.53 |  | +0.14 |  | +0.23 |  | -0.16 | |
+
+## B strict  labels, one variety at a time, rank among all names of the same length
+
+A name's best label fit is ranked among the best label fits of all names of its length (single characters: the 1500 most frequent; 2 and 3 characters: the 3000 and 1000 most frequent medical n-grams). Score = mean rank of the test names (0.5 = chance). z other: against labels of other kinds matched in syllable count; z scrambled: against the same labels with their syllables shuffled across the group (20 times).
+Calibration: 40 herb names written through our key in that variety with 30% noise replace 40 root and jar labels; planted = their mean rank and the share in the top 5 %, z = the whole test with them.
+
+| test | Hakka rank | z other | z scrambled | Min 1604 rank | z other | z scrambled | Wu 1853 rank | z other | z scrambled | Cantonese rank | z other | z scrambled | Tang rank | z other | z scrambled | Dunhuang letters rank | z other | z scrambled |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| zodiac × months | 0.519 | +1.6 | +0.6 | 0.396 | -2.5 | -3.0 | 0.736 | +0.2 | +0.6 | 0.415 | +0.6 | +0.1 | 0.425 | -0.9 | +0.3 | 0.690 | -0.6 | -0.7 |
+| zodiac × 二十八宿 | 0.500 | +0.5 | +nan | 0.587 | +3.1 | +nan | 0.490 | +0.1 | +nan | 0.466 | +0.8 | +nan | 0.472 | -1.8 | +nan | 0.522 | -0.3 | +nan |
+| zodiac × 十二辰 | 0.562 | +0.6 | +nan | 0.530 | +0.9 | +nan | 0.468 | +0.7 | +nan | 0.511 | +1.4 | +nan | 0.599 | +0.5 | +nan | 0.532 | +0.1 | +nan |
+| zodiac × 二十四節氣 | 0.532 | -0.6 | -0.4 | 0.585 | +2.2 | +2.3 | 0.639 | +0.6 | +1.4 | 0.499 | -0.5 | +0.1 | 0.574 | +1.3 | +1.9 | 0.429 | -2.6 | -0.7 |
+| plant/root/jar × 本草 herb names | 0.538 | +1.6 | -1.5 | 0.472 | +1.1 | -0.2 | 0.511 | +2.5 | -2.7 | 0.513 | +2.4 | -0.4 | 0.502 | +3.1 | -0.2 | 0.485 | +0.1 | +0.8 |
+
+Calibration (plant/root/jar × herb names, planted names):
+
+| variety | planted mean rank | planted in top 5 % | test score with planted | z other | z scrambled |
+|---|---|---|---|---|---|
+| Hakka | 0.778 | 50% | 0.550 | +2.5 | +0.6 |
+| Min 1604 | 0.664 | 35% | 0.494 | +2.9 | +1.5 |
+| Wu 1853 | 0.670 | 10% | 0.508 | +2.4 | -0.1 |
+| Cantonese | 0.729 | 32% | 0.502 | +1.6 | -0.6 |
+| Tang | 0.748 | 35% | 0.515 | +4.4 | +2.0 |
+| Dunhuang letters | 0.764 | 52% | 0.573 | +5.7 | +2.6 |
+

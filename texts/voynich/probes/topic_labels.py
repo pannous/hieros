@@ -10,9 +10,13 @@ B  labels against pictures: zodiac nymph labels against month names, 二十八�
    kinds matched in syllable count, and invented names of the same lengths (a character shared by half the names kept).
 Similarity: each Voynich syllable against each character, best of six varieties (graded, sound_similarity), a word or
 label aligned with a name at the best offset (isomorph_cribs.units: prefixes and unreadable pieces dropped).
-usage: PYTHONPATH=. python3 topic_labels.py   (writes topic_labels.out)"""
+--strict (coordinator 2026-12-23, after the power problem): each variety on its own, and ranks instead of raw similarity
+(a word's rank among all characters; a name's best label fit ranked among all names of its length), with planted matches
+written through our key at 30 % noise to show the score has power. Appends its section to topic_labels.out.
+usage: PYTHONPATH=. python3 topic_labels.py [--strict]   (writes topic_labels.out)"""
 import random
 import statistics
+import sys
 from collections import Counter, defaultdict
 from functools import cache
 from pathlib import Path
@@ -36,9 +40,16 @@ TOP_WORDS = 25  # enriched Voynich words per section
 TOP_CHARACTERS = 40  # characters per Chinese subject
 NULL_DRAWS = 200
 LABEL_NULL_DRAWS = 200
+SCRAMBLES = 20
 INVENTED_DRAWS = 30
 SHOWN_PAIRS = 10
 OUT = Path(__file__).with_suffix(".out")
+STRICT_FLAG, STRICT_HEADER = "--strict", "# strict: one variety at a time, ranks instead of raw similarity"
+POOL_CHARACTERS = 1500  # rank pool for single characters: the most frequent medical characters
+POOL_NAMES = {2: 3000, 3: 1000}  # rank pools for longer names: the most frequent medical n-grams
+PLANT_NOISE = .3
+PLANTED_WORDS, PLANTED_LABELS = 8, 40
+TOP_CHARACTERS_PER_WORD = 15  # 1 % of the character pool
 
 HERBAL_TEXTS, RECIPE_TEXTS, OTHER_MEDICAL = ["本草"], ["傷寒論"], ["黃帝內經"]
 # fixed before looking at any result: 40 characters each
@@ -259,7 +270,245 @@ def labels_section(rng):
     return out
 
 
+# ---------------------------------------------------------------- strict: one variety at a time, ranks instead of raw similarity
+
+class Variety:
+    """similarity of every Voynich syllable to every character in one variety, and fits of syllable runs to names"""
+
+    def __init__(self, v, inventory, characters):
+        self.v, self.table = v, TABLES[v]
+        self.syllables = list(inventory)
+        self.weights = np.array([inventory[s] for s in self.syllables], float)
+        self.syllable_id = {s: i for i, s in enumerate(self.syllables)}
+        self.characters = [c for c in characters if self.table.get(c)]
+        self.character_id = {c: i for i, c in enumerate(self.characters)}
+        self.similar = np.array([[similarity(s, v, *plain(self.table[c], v)) for c in self.characters] for s in self.syllables], np.float32)
+
+    def readable(self, name):
+        return all(c in self.character_id for c in name)
+
+    def ids(self, names):
+        return np.array([[self.character_id[c] for c in n] for n in names], np.int32).reshape(len(names), -1)
+
+    def fits(self, sounds, names):
+        """a syllable run against equally long names (character id rows) at the best offset, as in fit()"""
+        rows = self.similar[[self.syllable_id[s] for s in sounds if s in self.syllable_id]]
+        k, m = len(rows), names.shape[1]
+        if not k:
+            return np.zeros(len(names), np.float32)
+        if k >= m:
+            return np.max([sum(rows[o + i, names[:, i]] for i in range(m)) / m for o in range(k - m + 1)], axis=0)
+        return np.max([sum(rows[i, names[:, o + i]] for i in range(k)) / m for o in range(m - k + 1)], axis=0)
+
+    def encoded(self, name, rng):
+        """a name written through our key: each character as one of its best-fitting syllables, a share replaced by noise"""
+        out = []
+        for c in name:
+            if rng.random() < PLANT_NOISE:
+                out.append(rng.choices(self.syllables, self.weights)[0])
+            else:
+                column = self.similar[:, self.character_id[c]]
+                out.append(self.syllables[rng.choice(np.flatnonzero(column == column.max()).tolist())])
+        return tuple(out)
+
+
+def percentile(values, pool):
+    """share of the pool below each value, ties counted half"""
+    pool = np.sort(pool)
+    return (np.searchsorted(pool, values, "left") + np.searchsorted(pool, values, "right")) / 2 / len(pool)
+
+
+def inventory():
+    found = Counter()
+    for t in tokens():
+        found.update(syllables((t.word,)))
+    return found
+
+
+def medical_ngrams():
+    runs = [run for n in [*HERBAL_TEXTS, *RECIPE_TEXTS, *OTHER_MEDICAL] for run in HAN.findall(body(TEXTS[n]))]
+    counts = Counter(c for run in runs for c in run)
+    grams = {m: Counter(run[i:i + m] for run in runs for i in range(len(run) - m + 1)) for m in POOL_NAMES}
+    return counts, grams
+
+
+class WordRanks:
+    """A: each word's rank row over all characters, and its mean rank of a subject's characters"""
+
+    def __init__(self, variety):
+        self.variety = variety
+        self.subject_ids = {s: [variety.character_id[c] for c in chars if c in variety.character_id] for s, chars in SUBJECTS.items()}
+        self.cache = {}
+
+    def subject_scores(self, sounds):
+        """expected number of the subject's characters among the word's TOP_CHARACTERS best (ties broken at random)"""
+        if sounds not in self.cache:
+            rows = self.variety.similar[[self.variety.syllable_id[s] for s in sounds]]
+            best = rows.max(axis=0)
+            ordered = np.sort(best)
+            greater = len(best) - np.searchsorted(ordered, best, "right")
+            equal = np.searchsorted(ordered, best, "right") - np.searchsorted(ordered, best, "left")
+            credit = np.clip((TOP_CHARACTERS_PER_WORD - greater) / equal, 0, 1)
+            self.cache[sounds] = {s: float(credit[ids].sum()) for s, ids in self.subject_ids.items()}
+        return self.cache[sounds]
+
+    def excess(self, words, subject):
+        fits = {s: statistics.mean(self.subject_scores(w)[s] for w in words) for s in SUBJECTS}
+        return fits[subject] - statistics.mean(v for s, v in fits.items() if s != subject)
+
+
+def z_of(real, nulls):
+    spread = statistics.stdev(nulls)
+    return (real - statistics.mean(nulls)) / spread if spread else float("nan")
+
+
+def strict_topics(varieties, rng):
+    by_page = pages()
+    draws = []  # (row, real words, null word lists), shared by all varieties
+    for row in ROWS:
+        everyone, own_pages = pool(row, by_page)
+        words = [syllables((w,)) for w in enriched(own_pages, [f for f in everyone if f not in own_pages], by_page)]
+        nulls = []
+        for _ in range(NULL_DRAWS):
+            drawn = rng.sample(everyone, len(own_pages))
+            nulls.append([syllables((w,)) for w in enriched(drawn, [f for f in everyone if f not in drawn], by_page)])
+        draws.append((row, words, nulls))
+    out = ["## A strict  section topic words, one variety at a time, rank among all characters", "",
+           f"Each word scores the expected number of a subject's characters among its {TOP_CHARACTERS_PER_WORD} best-fitting characters of the variety (ties broken at random); "
+           "a section scores its own subject minus the mean of the other subjects. Null: page draws as above.",
+           f"Calibration: in each row {PLANTED_WORDS} of the {TOP_WORDS} enriched words replaced by characters of the own subject written through our key "
+           f"in that variety with {PLANT_NOISE:.0%} noise (z planted).", "",
+           "| section | " + " | ".join(f"{FUZZY_VARIETIES[v]} z | planted z" for v in varieties) + " |", "|---|" + "---|---|" * len(varieties)]
+    totals = defaultdict(list)
+    for row, words, nulls in draws:
+        cells = []
+        for v, variety in varieties.items():
+            ranks = WordRanks(variety)
+            null_scores = [ranks.excess(n, row[3]) for n in nulls]
+            real = z_of(ranks.excess(words, row[3]), null_scores)
+            own = [c for c in SUBJECTS[row[3]] if variety.readable(c)]
+            planted = [variety.encoded(rng.choice(own), rng) for _ in range(PLANTED_WORDS)] + words[PLANTED_WORDS:]
+            fake = z_of(ranks.excess(planted, row[3]), null_scores)
+            totals[v].append(real)
+            cells.append(f"{real:+.1f} | {fake:+.1f}")
+        out.append(f"| {row[0]} | " + " | ".join(cells) + " |")
+    out += ["| mean z | " + " | ".join(f"{statistics.mean(totals[v]):+.2f} | " for v in varieties) + "|", ""]
+    return out
+
+
+def name_pools(variety, names, grams):
+    """per name length: the pool of names of that length (frequent medical n-grams, single characters, and the names themselves)"""
+    pools = {}
+    for m in sorted({len(n) for n in names}):
+        common = variety.characters[:POOL_CHARACTERS] if m == 1 else [g for g, _ in grams[m].most_common(POOL_NAMES[m] * 3) if variety.readable(g)][:POOL_NAMES[m]]
+        own = [n for n in names if len(n) == m]
+        pool = list(dict.fromkeys([*own, *common]))
+        pools[m] = (pool, [pool.index(n) for n in own])
+    return pools
+
+
+def label_matrix(variety, labels, pool):
+    ids = variety.ids(pool)
+    return np.array([variety.fits(sounds, ids) for sounds in labels], np.float32)
+
+
+def scrambled_scores(variety, labels, pools, rng):
+    """null 3: the same labels with their syllables shuffled across the group (inventory kept, names destroyed)"""
+    flat, scores = [s for sounds in labels for s in sounds], []
+    for _ in range(SCRAMBLES):
+        rng.shuffle(flat)
+        cut, start = [], 0
+        for sounds in labels:
+            cut.append(tuple(flat[start:start + len(sounds)]))
+            start += len(sounds)
+        scores.append(rank_score([(label_matrix(variety, cut, pool), own) for pool, own in pools.values()], list(range(len(cut)))))
+    return scores
+
+
+def rank_score(matrices, rows):
+    """mean over the test names of the rank of their best label fit among all names of the same length"""
+    scores = []
+    for matrix, own in matrices:
+        best = matrix[rows].max(axis=0)
+        scores += percentile(best[own], best).tolist()
+    return statistics.mean(scores)
+
+
+def strict_labels(varieties, rng):
+    groups = label_groups()
+    group_sounds = {kind: [syllables(words) for *_, words in xs] for kind, xs in groups.items()}
+    zodiac = [s for k in ZODIAC_KINDS for s in group_sounds[k]]
+    plants = [s for k in PLANT_KINDS for s in group_sounds[k]]
+    not_zodiac = [s for k, xs in group_sounds.items() if k not in ZODIAC_KINDS for s in xs]
+    not_plants = [s for k, xs in group_sounds.items() if k not in PLANT_KINDS for s in xs]
+    _, grams = medical_ngrams()
+    herbs = herb_names()
+    tests = [(f"zodiac × {name}", zodiac, not_zodiac, names) for name, names in CALENDAR.items()]
+    tests.append(("plant/root/jar × 本草 herb names", plants, not_plants, herbs))
+    out = ["## B strict  labels, one variety at a time, rank among all names of the same length", "",
+           f"A name's best label fit is ranked among the best label fits of all names of its length (single characters: the {POOL_CHARACTERS} most frequent; "
+           f"2 and 3 characters: the {POOL_NAMES[2]} and {POOL_NAMES[3]} most frequent medical n-grams). Score = mean rank of the test names (0.5 = chance). "
+           f"z other: against labels of other kinds matched in syllable count; z scrambled: against the same labels with their syllables shuffled across the group ({SCRAMBLES} times).",
+           f"Calibration: {PLANTED_LABELS} herb names written through our key in that variety with {PLANT_NOISE:.0%} noise replace {PLANTED_LABELS} root and jar labels; "
+           "planted = their mean rank and the share in the top 5 %, z = the whole test with them.", ""]
+    header = "| test | " + " | ".join(f"{FUZZY_VARIETIES[v]} rank | z other | z scrambled" for v in varieties) + " |"
+    rows_out, calibration = [header, "|---|" + "---|---|---|" * len(varieties)], []
+    for title, labels, others, names in tests:
+        cells = []
+        for v, variety in varieties.items():
+            readable = [n for n in names if variety.readable(n)]
+            pools = name_pools(variety, readable, grams)
+            everything = labels + others
+            matrices = [(label_matrix(variety, everything, pool), own) for pool, own in pools.values()]
+            own_rows = list(range(len(labels)))
+            by_length = defaultdict(list)
+            for k, sounds in enumerate(others):
+                by_length[len(sounds)].append(len(labels) + k)
+
+            def matched():
+                return [rng.choice(by_length[min(by_length, key=lambda m: (abs(m - len(s)), m))]) for s in labels]
+            nulls = [rank_score(matrices, matched()) for _ in range(LABEL_NULL_DRAWS)]
+            real = rank_score(matrices, own_rows)
+            scrambled = scrambled_scores(variety, labels, pools, rng)
+            cells.append(f"{real:.3f} | {z_of(real, nulls):+.1f} | {z_of(real, scrambled):+.1f}")
+            if names is herbs:
+                planted_names = rng.sample(readable, PLANTED_LABELS)
+                planted = [variety.encoded(n, rng) for n in planted_names]
+                kept = rng.sample(own_rows, len(labels) - PLANTED_LABELS)
+                extra = [(label_matrix(variety, planted, pool), own) for pool, own in pools.values()]
+                combined = [(np.vstack([m, e]), own) for (m, own), (e, _) in zip(matrices, extra)]
+                rows = kept + list(range(len(everything), len(everything) + PLANTED_LABELS))
+                fake = rank_score(combined, rows)
+                pool, own = pools[2]
+                best = combined[0][0][rows].max(axis=0)
+                ranks = percentile(best, best)
+                planted_ranks = [ranks[pool.index(n)] for n in planted_names]
+                group = [labels[k] for k in kept] + planted
+                calibration.append(f"| {FUZZY_VARIETIES[v]} | {statistics.mean(planted_ranks):.3f} | {np.mean(np.array(planted_ranks) >= .95):.0%} | "
+                                   f"{fake:.3f} | {z_of(fake, nulls):+.1f} | {z_of(fake, scrambled_scores(variety, group, pools, rng)):+.1f} |")
+        rows_out.append(f"| {title} | " + " | ".join(cells) + " |")
+    out += rows_out + ["", "Calibration (plant/root/jar × herb names, planted names):", "",
+                       "| variety | planted mean rank | planted in top 5 % | test score with planted | z other | z scrambled |", "|---|---|---|---|---|---|", *calibration, ""]
+    return out
+
+
+def strict():
+    rng = random.Random(SEED)
+    subjects()
+    counts, _ = medical_ngrams()
+    characters = [c for c, _ in counts.most_common()]
+    extra = {c for names in [*CALENDAR.values(), herb_names(), *SUBJECTS.values()] for n in names for c in n}
+    found = inventory()
+    varieties = {v: Variety(v, found, characters[:POOL_CHARACTERS] + sorted(extra - set(characters[:POOL_CHARACTERS]))) for v in FUZZY_VARIETIES}
+    section = [STRICT_HEADER, "", *strict_topics(varieties, rng), *strict_labels(varieties, rng)]
+    kept = OUT.read_text().split(STRICT_HEADER)[0].rstrip("\n") if OUT.exists() else ""
+    OUT.write_text(kept + "\n\n" + "\n".join(section) + "\n")
+    print("\n".join(section))
+
+
 def main():
+    if STRICT_FLAG in sys.argv:
+        return strict()
     rng = random.Random(SEED)
     subjects()
     out = [f"# {__doc__.splitlines()[0]}", "", *topic_words(rng), *labels_section(rng)]

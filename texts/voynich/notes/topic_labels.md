@@ -51,3 +51,65 @@ Prefixes and unreadable pieces are dropped (isomorph_cribs.units).
 ## What this does and does not rule out  
 - The graded similarity is too generous for short words: with six varieties and wiggle room, most Voynich syllables find a perfect match among any 40 characters. Tests by meaning need a stricter score (one variety at a time, or a rank among all characters instead of the best fit) to have power.  
 - Earlier tests with a coarse edit distance were at chance too (weakened_ideas.md → Chinese content words by section; dunhuang_labels.md).  
+
+## Strict rerun: one variety at a time, ranks instead of raw similarity (2026-12-23)  
+Asked for after the power problem above.  
+Command: `topic_labels.py --strict`; the section is appended to topic_labels.out.  
+Each of Hakka, Min 1604, Wu 1853, Cantonese, Tang and Dunhuang letters is reported on its own, with no best-of-six.  
+Planted matches go through our key in the same variety, with 30 % of syllables replaced by noise.  
+
+### A  Section topic words  
+- Score: the expected number of a subject's characters among a word's 15 best-fitting characters, out of a pool of about 1,500 (ties broken at random).  
+- A first version used a word's mean rank over all 40 subject characters. Planted words were invisible there (planted z no better than real), so it was replaced.  
+- Calibration: 8 of the 25 enriched words replaced by planted subject characters.  
+  - Hakka finds them well (planted z +2.7, +5.0 in the herbal rows).  
+  - In the other varieties planted z is mostly +0.2 to +2.5.  
+  - The score has some power, but not much.  
+
+| variety | mean z over the 6 sections |  
+|---|---|  
+| Hakka | +0.08 |  
+| Min 1604 | −0.20 |  
+| Wu 1853 | −0.53 |  
+| Cantonese | +0.14 |  
+| Tang | +0.23 |  
+| Dunhuang letters | −0.16 |  
+
+- (C) No variety shows section topic words sounding like their subject. The best single cell is herbal B in Tang, +2.4, among 36 cells.  
+
+### B  Labels  
+- Score: a name's best label fit, ranked among all names of the same length. The pools: the 1,500 most frequent characters, the 3,000 most frequent medical bigrams, and the 1,000 most frequent trigrams. Score 0.5 = chance.  
+- Two nulls:  
+  - other labels: labels of other kinds, matched in syllable count;  
+  - scrambled: the group's own syllables shuffled across its labels. This keeps the syllable inventory and destroys any names.  
+
+| test | Hakka | Min | Wu | Cantonese | Tang | Dunhuang |  
+|---|---|---|---|---|---|---|  
+| zodiac × months, z other | +1.6 | −2.5 | +0.2 | +0.6 | −0.9 | −0.6 |  
+| zodiac × 二十八宿, z other | +0.5 | +3.1 | +0.1 | +0.8 | −1.8 | −0.3 |  
+| zodiac × 十二辰, z other | +0.6 | +0.9 | +0.7 | +1.4 | +0.5 | +0.1 |  
+| zodiac × 二十四節氣, z other | −0.6 | +2.2 | +0.6 | −0.5 | +1.3 | −2.6 |  
+| root/jar × 本草 herb names, z other | +1.8 | +1.0 | +2.3 | +2.4 | +3.2 | +0.1 |  
+| root/jar × 本草 herb names, z scrambled | −1.6 | −0.5 | −1.6 | −0.2 | −0.2 | +0.2 |  
+
+Calibration: 40 planted herb names replace 40 root and jar labels.  
+
+| variety | planted mean rank | planted in top 5 % | z other | z scrambled |  
+|---|---|---|---|---|  
+| Hakka | 0.778 | 50 % | +2.5 | +0.6 |  
+| Min 1604 | 0.664 | 35 % | +2.9 | +1.5 |  
+| Wu 1853 | 0.670 | 10 % | +2.4 | −0.1 |  
+| Cantonese | 0.729 | 32 % | +1.6 | −0.6 |  
+| Tang | 0.748 | 35 % | +4.4 | +2.0 |  
+| Dunhuang letters | 0.764 | 52 % | +5.7 | +2.6 |  
+
+- (C) The root and jar labels fit herb names better than other labels do, in Tang (+3.2), Cantonese (+2.4), Wu (+2.3) and Hakka (+1.8). This is about as strong as 40 planted names.  
+- Against their own scrambled syllables, the advantage disappears (−1.6 to +0.2). So it comes from which syllables the pharma labels use, not from names in order.  
+- The scrambled null has little power, though: 40 planted names reach only z −0.6 to +2.6 against it. So "no names" is weak evidence, not a firm negative.  
+- Calendar sets: Min 二十八宿 +3.1 and Min 二十四節氣 +2.2 stand out among 30 cells, but Min months is −2.5. With about 30 tests, a maximum around +2.5 is expected by chance.  
+- For single-character sets the scrambled null is undefined: a label's best fit to one character depends only on which syllables it holds.  
+
+### Verdict  
+- The negative now holds per variety and with rank scores. No section and no label set prefers its own subject in any variety beyond the noise.  
+- The label test can see about 40 planted names among 224 labels against other labels, but hardly against scrambled labels.  
+- The one standing pattern: pharma labels share their syllable inventory with herb names. That is a lead worth a direct test: compare the syllable distribution of the pharma labels with that of the herb names, against the other labels.  
