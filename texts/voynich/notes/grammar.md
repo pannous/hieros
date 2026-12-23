@@ -1,5 +1,5 @@
 # Grammar without a key (2026-12-23)  
-User: "Is there anything we can learn from the grammar at all? Without a Rosetta Stone?" Probe: probes/grammar_junctions.py (+ .out). Controls: Latin words, classical Tibetan syllables, Chinese classics read in Hakka. All are cut into chunks of 10 units and shuffled within the chunk.  
+User: "Is there anything we can learn from the grammar at all? Without a Rosetta Stone?" Probe: probes/grammar.py (+ .out). Controls: Latin words, classical Tibetan syllables, Chinese classics read in Hakka. All are cut into chunks of 10 units and shuffled within the chunk.  
 
 ## 1. Junctions: the end of one word predicts the start of the next  
 | text | MI(last letter → next first letter), excess over shuffled |  

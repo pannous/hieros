@@ -5,7 +5,7 @@
 2 allomorph pairs: one-letter pairs of frequent units whose preceding endings are disjoint (pa/ba: 0.62, gyi/kyi: 0.98)
 3 where okar (一箇, numeral + classifier) stands and what surrounds it
 calibrated on Latin words, Tibetan syllables, Chinese read in Hakka (chunks of 10 units)
-usage: PYTHONPATH=. python3 grammar_junctions.py > grammar_junctions.out"""
+usage: PYTHONPATH=. python3 grammar.py > grammar.out"""
 import math, random
 from collections import Counter
 from entropy_languages import tibetan, body, HAN, latin
