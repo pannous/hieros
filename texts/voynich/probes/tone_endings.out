@@ -1,0 +1,21 @@
+Are the Voynich endings (y m r l s iin dy …) tone marks rather than codas? (user 2026-12-23: test "endings = tone marks")
+varieties: N Min 1604 (IPA), W Wu 1853 (IPA), T Tang (IPA), C Cantonese (jyutping), K Hakka (IPA), n Min today (Tâi-lô)
+
+Voynich endings (share of syllables): open 34.6%  y 17.2%  dy 12.4%  l 10.9%  r 10.7%  iin 8.0%  in 3.2%  m 2.0%  d 1.1%
+
+  -open: s 󿐊, y 󿐗, o 󿐔
+  -y: chey 󿐌󿐏󿐆󿐗, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗, shey 󿐊󿐏󿐆󿐗
+  -dy: chedy 󿐌󿐏󿐆󿐉󿐗, shedy 󿐊󿐏󿐆󿐉󿐗, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗
+  -l: ol 󿐔󿐚, chol 󿐌󿐏󿐔󿐚, al 󿐐󿐚
+  -r: ar 󿐐󿐃, or 󿐔󿐃, dar 󿐉󿐐󿐃
+  -iin: daiin 󿐉󿐐󿐀󿐀󿐁, aiin 󿐐󿐀󿐀󿐁, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁
+
+                             (a) distance to sorted shares         (b) onset predicts         (c) vowel predicts
+                                     tones           codas           tone        coda           tone        coda
+Voynich endings                                                                 0.097                      0.282
+Min 1604 (IPA)                       0.087           0.080          0.203       0.237          0.149       0.289   (8 tones, 7 codas)
+Wu 1853 (IPA)                        0.052           0.296          0.301       0.204          0.108       0.131   (9 tones, 6 codas)
+Tang (IPA)                           0.344           0.143          0.096       0.208          0.078       0.220   (4 tones, 7 codas)
+Cantonese (jyutping)                 0.154           0.155          0.327       0.240          0.200       0.221   (9 tones, 7 codas)
+Hakka (IPA)                          0.240           0.224          0.159       0.224          0.138       0.233   (6 tones, 7 codas)
+Min today (Tâi-lô)                   0.134           0.142          0.132       0.159          0.121       0.267   (9 tones, 8 codas)

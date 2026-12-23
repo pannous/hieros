@@ -44,17 +44,27 @@ def without_tone(syllable):
     return TONES.sub("", "".join(c for c in nasal if not unicodedata.combining(c))).lower()
 
 
-def from_standard_table(lines):
+TONE_DIGITS = re.compile(r"(\d+)\D*$")
+BRACKET_TONE = re.compile(rf"\[(\d)\]|([{HAN}])")  # 1604 Min: [1]悲卑[2]脾 — the tone stands before its characters
+
+
+def tone_of(syllable):
+    """the tone number a table writes after a syllable (first reading), or '' when none is written"""
+    found = TONE_DIGITS.search(syllable.strip().split(",")[0].split("/")[0])
+    return found.group(1) if found else ""
+
+
+def from_standard_table(lines, spell=without_tone):
     """HSD format: initial, final, tone, characters"""
     out = {}
     for cells in (NOTE.sub("", line).split("\t") for line in lines):
         if len(cells) > 3 and not cells[0].startswith(("@", "/")):
             for character in re.findall(f"[{HAN}]", cells[3]):
-                out.setdefault(character, without_tone(("" if cells[0] in ZERO else cells[0]) + cells[1]))
+                out.setdefault(character, cells[2].strip() if spell is tone_of else spell(("" if cells[0] in ZERO else cells[0]) + cells[1]))
     return out
 
 
-def from_rime_table(lines):
+def from_rime_table(lines, spell=without_tone):
     """'#rime' headers, then 'initial <tab> [tone]characters', or a whole syllable with its tone in the first cell"""
     out, rime = {}, ""
     for line in lines:
@@ -64,9 +74,12 @@ def from_rime_table(lines):
             continue
         whole = head[-1:].isdigit()
         initial = "" if head.strip() in ZERO else head.strip()
-        syllable = without_tone(head if whole else initial + rime)
-        for character in re.findall(f"[{HAN}]", rest):
-            out.setdefault(character, syllable)
+        syllable = spell(head if whole else initial + rime)
+        for bracket, character in BRACKET_TONE.findall(rest):
+            if bracket and spell is tone_of:
+                syllable = bracket
+            elif character:
+                out.setdefault(character, syllable)
     return out
 
 
@@ -77,7 +90,7 @@ def is_initial_column(cells):
     return len(filled) > len(cells) / 2 and len(initials) > 0.9 * len(filled)
 
 
-def from_rows(lines):
+def from_rows(lines, spell=without_tone):
     """one character per row; the pronunciation is the column with the most different well-formed syllables"""
     rows = [line.split("\t") for line in lines]
     width = max(map(len, rows))
@@ -99,7 +112,7 @@ def from_rows(lines):
     out = {}
     for character, sound in zip(cells[character_column], cells[sound_column]):
         if re.fullmatch(f"[{HAN}]", character) and (s := without_tone(sound)) and SYLLABLE.match(s):
-            out.setdefault(character, s)
+            out.setdefault(character, spell(sound))
     return out
 
 
@@ -121,14 +134,23 @@ def readings(table):
     return known | {old: known[new] for old, new in simplified().items() if new in known and old not in known}
 
 
-def table_readings(table):
+def table_readings(table, spell=without_tone):
+    """character → reading; spell=tone_of gives the tone number instead"""
     if table.startswith("db:"):
         rows = sqlite3.connect(DATABASE).execute(f"select unicode, {table[3:]} from mcpdict where {table[3:]} != ''")
-        return {chr(int(code, 16)): without_tone(re.sub(r"(?<=.)\(.*?\)", "", value)).replace("ng", "ŋ") for code, value in rows}  # sing1(seng1): the colloquial reading in brackets is a second one
+        clean = spell if spell is tone_of else lambda value: spell(value).replace("ng", "ŋ")
+        return {chr(int(code, 16)): clean(re.sub(r"(?<=.)\(.*?\)", "", value)) for code, value in rows}  # sing1(seng1): the colloquial reading in brackets is a second one
     lines = [l for l in (FOLDER / table).read_text(errors="replace").splitlines() if l.strip()]
     if any("HSD" in line for line in lines[:9]):
-        return from_standard_table(lines)
-    return from_rime_table(lines) if is_rime_table(lines) else from_rows(lines)
+        return from_standard_table(lines, spell)
+    return from_rime_table(lines, spell) if is_rime_table(lines) else from_rows(lines, spell)
+
+
+@lru_cache(maxsize=None)
+def tones(table):
+    """character → tone number as the table writes it (traditional forms filled in from simplified ones)"""
+    known = {c: s for c, s in table_readings(table, tone_of).items() if s}
+    return known | {old: known[new] for old, new in simplified().items() if new in known and old not in known}
 
 
 def tables():
