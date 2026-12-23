@@ -19,22 +19,29 @@ ASPIRATION = "ch"  # 󿐌󿐏 is aspiration (user 2026-12-21): after a consonant
 # alone it is the breathy onset: h or an aspirated affricate (pinyin h/ch/q/c; earlier tsʰ, tɕ); k holds g/k + j/zh/z
 ASPIRATION_MARK = "ʰ"
 NASAL_ONSET = "nᵈ"  # d 󿐉: n- or m-, printed as the post-stopped nasal of Late Tang northwestern Chinese (user 2026-12-21; earlier N)
-ONSETS = {"k": "k", "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": "hʰ", "sh": "ʂ", "s": "s",
+# collapsed sound classes are written as capitals (archiphonemes, user 2026-12-23): one letter, several possible sounds
+PLAIN_AFFRICATE_OR_K = "K"  # k, g, ts, tɕ, tʂ
+BREATHY = "H"  # h, x, tsʰ, tɕʰ
+SIBILANT = "S"  # s, ʂ, ɕ, ʃ
+SIBILANT_SH = "Š"  # the same class written with 󿐊󿐏
+E_OR_I = "E"  # ee: e or i
+ONSETS = {"k": PLAIN_AFFRICATE_OR_K, "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": BREATHY, "sh": SIBILANT_SH, "s": SIBILANT,
           "y": "ŋ", "ckh": "kʰ", "cth": "tʰ", "cph": "pʰ", "cfh": "pʰ"}  # benched = aspirated (user 2026-12-21)
 FINAL_Y = "iᵝ"  # -i plus something unknown (user 2026-12-21; alternatives iჼ iᶡ iᵠ iᵛ); 22.8 % of words vs Chinese -i 21–22 %
 # final l/r by dialect key (user 2026-12-21; facts.md → Coda variants): normal = Mandarin, open ending + tone/length mark
 # (coda fit 0.038); south = Cantonese/Tang, l the entering stop -t/-k as in Sino-Korean -l < -t, r open (≈ 0.10)
 FINAL_LR = {"normal": {"l": "ˡ", "r": "ʳ"}, "south": {"l": "ᵗ", "r": "ʳ"}}
-CODAS = {"dy": "ŋ", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", **FINAL_LR["normal"], "y": FINAL_Y}
+CODAS = {"dy": "ng", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", **FINAL_LR["normal"], "y": FINAL_Y}
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
 INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
-VOWELS = {"a": "a", "o": O_SOUND, "e": "ə", "ee": "e", "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
+VOWELS = {"a": "a", "o": O_SOUND, "e": "ə", "ee": E_OR_I, "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
 SYLLABLE_BREAK = "·"
 # word endings read as one rhyme (sound_classes.py coda_rhymes, consolidated with the user 2026-12-21); longest first
-RHYME_ENDINGS = [(("ee", "dy"), "uaŋ"), (("e", "dy"), "əŋ"), (("o", "dy"), "əŋ"), (("a", "iin"), "ian"),
-                 (("a", "in"), "uan"), (("g",), "uaŋ")]
-BARE_NG = "iaŋ"  # dy straight after a consonant (chdy, shdy)
+RHYME_ENDINGS = [(("ee", "dy"), "uang"), (("e", "dy"), "eng"), (("o", "dy"), "eng"), (("a", "iin"), "ian"),
+                 (("a", "in"), "uan"), (("g",), "uang")]  # pinyin spelling (user 2026-12-23)
+BARE_NG = "iang"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
+ZERO_ONSET = {"ian": "yan", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
 FOREIGN_MIN_SYLLABLES = 3  # user 2026-12-21: such words are foreign to Chinese (names, loanwords)
 FOREIGN_MARKS = "‹›"
 # rare signs read as variants of common ones (substitution + position test, 2026-12-21; facts.md → Rare signs as variants)
@@ -62,14 +69,15 @@ def with_rhyme(units):
 def read(word):
     units = with_rhyme(UNITS.findall(word.translate(VARIANT_SIGNS)))
     sounds, start = [], 0
-    if len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS:  # o + final r is a vowel and coda
+    if (len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS) or (len(units) == 2 and units[0] in PREFIXES and units[1].startswith(RHYME_MARK)):  # o + final r is a vowel and coda; o + ain = article + yuan
         sounds, start = [PREFIX_SOUNDS.get(units[0], f"({units[0]})")], 1
     for i in range(start, len(units)):
         unit, last = units[i], i == len(units) - 1
         follows_vowel = i + 1 < len(units) and (units[i + 1] in VOWELS or units[i + 1].startswith(RHYME_MARK))
         inherent = "" if follows_vowel else INHERENT_VOWEL.get(unit, "")
         if unit.startswith(RHYME_MARK):
-            sounds.append(unit[len(RHYME_MARK):])
+            rhyme = unit[len(RHYME_MARK):]
+            sounds.append(ZERO_ONSET.get(rhyme, rhyme) if i == start else rhyme)
         elif i == start and unit in ONSETS:
             sounds.append(ONSETS[unit] + inherent)
         elif last and unit in CODAS:
@@ -102,6 +110,17 @@ def shown(word):
     return f"{FOREIGN_MARKS[0]}{loan}{FOREIGN_MARKS[1]}"
 
 
+def candidate_characters(word):
+    """Chinese characters proposed for this word in homonyms.WORDS (hypothetical; several = still open)"""
+    from homonyms import WORDS  # late import: homonyms imports this module
+    return [c for c, (words, *_rest) in WORDS.items() if word in words]
+
+
+def glossed(word):
+    characters = candidate_characters(word)
+    return shown(word) + (" " + "/".join(characters) if characters else "")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("folios", nargs="+")
@@ -121,7 +140,7 @@ def main():
             print(f"{f}.{number}")
             print("  " + " ".join("".join(glyph.get(c, c) for c in w) for w in words))
             print("  " + " ".join(words))
-            print("  " + " ".join(shown(w) for w in words))
+            print("  " + " ".join(glossed(w) for w in words))
 
 
 if __name__ == "__main__":

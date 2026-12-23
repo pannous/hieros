@@ -16,11 +16,11 @@ import read_aloud
 import voynich_corpus
 
 DIRECTIONS = {  # reading patterns under the current key; Middle Chinese / Mandarin / Cantonese in the comment
-    "東": r"t[əoe]?ŋ|tuaŋ",  # tuwng / dōng / dung
+    "東": r"t(?:[əoE]|󿐔ᶥ)?ng|tuang|teng",  # tuwng / dōng / dung
     "南": r"nᵈu?a[nm]",  # nom / nán / naam
-    "西": r"[sʂ][əe]?iᵝ|[sʂ]e",  # sej / xī / sai
-    "北": r"pʰ?ᵊ?[əe]?iᵝ|pᵊ",  # pok / běi / bak
-    "中": r"k[əoe]?ŋ|kuaŋ",  # trjuwng / zhōng / zung
+    "西": r"[SŠ][əE]?iᵝ|[SŠ]E",  # sej / xī / sai
+    "北": r"pʰ?ᵊ?[əE]?iᵝ|pᵊ",  # pok / běi / bak
+    "中": r"K(?:[əoE]|󿐔ᶥ)?ng|Kuang|Keng",  # trjuwng / zhōng / zung
 }
 SHUFFLES = 1000
 SEED = 1

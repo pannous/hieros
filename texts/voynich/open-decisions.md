@@ -1,0 +1,1 @@
+- Reading notation for collapsed sound classes (2026-12-23): capitals as archiphonemes (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/ʂ/ɕ, E = e/i; nᵈ kept for d = n/m). Alternative: small capitals ᴋ ʜ ꜱ ᴇ, which clash with IPA (ʜ, ɴ are IPA sounds). Pinyin for rhymes (eng, uang, iang) and for onset-less ones (yan, yang, yuan, wang). Change in probes/read_aloud.py constants.  
