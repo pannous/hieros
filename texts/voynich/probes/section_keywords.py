@@ -3,9 +3,12 @@
 Score = log-odds of the word against the rest of its language, shrunk by the overall frequency, in standard deviations (Monroe's 'fighting words');
 a word must stand on several pages. Then qol: pages, hands, neighbours, place in the line.
 First, simpler lists per section in page order (user 2026-12-23): plain counts, and tf-idf with pages as documents.
-usage: PYTHONPATH=. python3 section_keywords.py"""
+--contrast: each of five topics against each other topic separately (user 2026-12-23: some topics are alike, so a word is
+scored by its largest gap, against the topic it differs from most); the smallest gap (against the most similar topic) beside it.
+usage: PYTHONPATH=. python3 section_keywords.py [--contrast]"""
 import math
 import re
+import sys
 from collections import Counter, defaultdict
 
 from dictionary import ranked_senses, senses
@@ -19,6 +22,8 @@ MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
 PREFIXED_FORMS = ("o", "qo")  # a bare syllable is also looked up with these prefixes
 PLAIN_TOP = 12  # words per section in the page-order lists
 SECTION_PAGE = NOTE.parent.parent / "sections.md"  # our own words per section, with dictionary candidates (paper's clusters: topic-clusters.md)
+TOPICS = {"herbal": "H", "pharma": "P", "recipes": "S", "bath": "B", "astronomical": "CAZ"}  # cosmological, sky, zodiac together
+CONTRAST_TOP = 20
 PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
 
 
@@ -80,8 +85,32 @@ def page_order_lists(words):
     print()
 
 
+def contrast(words):
+    """per topic: words by their largest log-odds gap against any single other topic, with the smallest gap and both topics"""
+    counts, pages = defaultdict(Counter), defaultdict(set)
+    topic_of = {section: topic for topic, sections in TOPICS.items() for section in sections}
+    for t in words:
+        if t.I in topic_of:
+            counts[topic_of[t.I]][t.word] += 1
+            pages[topic_of[t.I], t.word].add(t.folio)
+    for topic, own in counts.items():
+        gaps = {other: log_odds(own, counts[other]) for other in counts if other != topic}
+        rows = []
+        for w in own:
+            if own[w] >= MIN_COUNT and len(pages[topic, w]) >= MIN_PAGES:
+                by_topic = {other: g[w] for other, g in gaps.items()}
+                most, least = max(by_topic, key=by_topic.get), min(by_topic, key=by_topic.get)
+                rows.append((by_topic[most], w, most, by_topic[least], least))
+        print(f"\n{topic} ({own.total()} words): largest gap against any one topic (z), and the smallest")
+        print("| EVA | glyphs | reading | count | largest gap | against | smallest gap | against |\n|---|---|---|---|---|---|---|---|")
+        for most_z, w, most, least_z, least in sorted(rows, reverse=True)[:CONTRAST_TOP]:
+            print(f"| {w} | {glyphs(w)} | {shown(w)} | {own[w]} | {most_z:.1f} | {most} | {least_z:.1f} | {least} |")
+
+
 def main():
     words = [t for t in tokens() if re.fullmatch("[a-z]+", t.word)]
+    if "--contrast" in sys.argv[1:]:
+        return contrast(words)
     page_order_lists(words)
     groups, pages = defaultdict(Counter), defaultdict(set)
     for t in words:
