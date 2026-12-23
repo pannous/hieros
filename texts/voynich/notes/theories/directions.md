@@ -30,8 +30,8 @@ North shares its spellings with 不, 佛 and 白, so it can't be told apart by s
 (U) 北風 = qopar qopchedy on f86v6 is a lead, not a result. The Four Symbols are weakened (theories/weakened_ideas.md), not rejected: the spellings of 虎, 朱, 武 are guesses.  
 
 ## Why "exactly at chance" is partly luck (C, 2026-12-23)  
-- Control: 45 random pairs of frequent words (expected ≥ 5). Observed/expected has a median of 0.69, because word pairs across a line break don't count but the expected count includes them. Only 7 % land within ±10 % of expected; 29 % fall below half of it and 11 % reach double. Word order in the Voynich is far from random.  
-- So 朱雀 ky chol at 15 against 16 (0.94) is a 1-in-14 coincidence. Measured against the typical 0.69, it is even slightly above normal (×1.36), which is too little to mean much.  
+- Control (300 random pairs of frequent words, see the next section): observed/expected has a median of 0.81, partly because pairs across a line break don't count while the expected count includes them. Only 7 % land within ±10 %; 30 % fall below half and 17 % reach double.  
+- So 朱雀 ky chol at 15 against 16 (0.94) is a 1-in-14 coincidence. Measured against the typical 0.81, it is slightly above normal (×1.16), which means nothing.  
 - The small pairs (1 against 1.1, 2 against 2.4) are integers next to a small expectation. That says nothing either way.  
 
 ## Do languages pair words by their frequencies? (C, 2026-12-23; probes/pair_attraction.py → .out)  
