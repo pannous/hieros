@@ -81,3 +81,18 @@ ar 󿐐󿐃 aʳ, or 󿐔󿐃 ᴵʳ, aiin, dar 󿐉󿐐󿐃 Naʳ: high on all thr
 - Pharma: 各 (okeol) should stand next to amounts (錢 cheey, 斤 okey) and late in recipe lines.  
 - Bath: 冷 lchedy and 清/熱 should split by page if pools are hot or cold.  
 - One spelling, two topics (ol = 浴 in bath, 一 in pharma): check whether ol's neighbours differ by section.  
+
+## Spellings for 水 water (user: water appears in every topic)  
+
+‰ in herbal A, pharma A, herbal B, bath B, recipes B, text B. Water should be spread over all of them, highest in bath.  
+
+| how the dialect says 水 | spelling | ‰ per topic | spread |  
+|---|---|---|---|  
+| Tang ɕwi, Cantonese seoi, Hakka sui (glide heard as y) | shey 󿐊󿐏󿐆󿐗 | 4.3 7.7 2.3 13.5 7.7 10.7 | everywhere, peak in bath: best |  
+| same | sheey 󿐊󿐏󿐆󿐆󿐗 | 2.5 7.0 1.7 4.4 4.5 5.1 | everywhere, flat |  
+| same | soy, shoy | 2 times each | too rare |  
+| Hakka, Min sui as an open ending | sor 󿐊󿐔󿐃 | 2.0 1.5 0.6 2.5 0.6 0.9 | everywhere but thin |  
+| same | shor 󿐊󿐏󿐔󿐃 | 7.7 2.3 1.7 0.5 0.6 3.7 | almost absent from bath |  
+| Wu sɿ (no vowel) | s 󿐊 | 18.4 17.4 11.8 4.2 2.6 6.1 | herbal-heavy, low in bath |  
+| Min 1604 tsui (ts = K) | key, qokey | 15, 108 times | qokey is K-onset recipe vocabulary |  
+| needs a stop ending, which 水 never has | sol 󿐊󿐔󿐚 | 1.6 2.3 0.3 5.8 0.6 0.5 | 11× bath-specific: a bath word, not general water |  
