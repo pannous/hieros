@@ -1,0 +1,270 @@
+rare two-syllable words (count 2–9); a pair counts when attested ≥3× in 黃帝內經 傷寒論 本草
+setting	words	candidates per syllable and variety	real words with a pair	shuffled (chance)	best shuffle
+plain	1099	2	48.9%	49.2%	50.6%
+plain	1099	5	58.0%	57.8%	59.1%
+plain	1099	25	61.4%	61.1%	62.8%
+collocations (PMI ≥ 3)	1099	2	21.1%	19.3%	20.7%
+collocations (PMI ≥ 3)	1099	5	41.7%	41.6%	43.8%
+collocations (PMI ≥ 3)	1099	25	54.1%	53.0%	54.3%
+syllables with a vowel	625	2	49.8%	48.0%	50.2%
+syllables with a vowel	625	5	56.6%	55.0%	57.3%
+syllables with a vowel	625	25	59.8%	58.2%	60.6%
+vowel + collocations	625	2	21.3%	19.9%	23.4%
+vowel + collocations	625	5	40.5%	39.4%	41.9%
+vowel + collocations	625	25	52.6%	50.2%	52.6%
+
+vowel + collocations, 5 candidates per variety
+EVA	glyphs	reading	count	section	compounds (occurrences in the medical texts)
+shory	󿐊󿐏󿐔󿐃󿐗	ŠU·riⁿ	5	T	少陰 345 / 十二 166 / 所以 93 / 使然 39
+sory	󿐊󿐔󿐃󿐗	SU·riⁿ	2	T	少陰 345 / 十二 166 / 所以 93 / 使然 39
+otary	󿐔󿐣󿐐󿐃󿐗	ᴵta·riⁿ	6	A	太陰 305
+chordy	󿐌󿐏󿐔󿐃󿐉󿐗	HU·riang	2	H	五藏 260 / 化成 7 / 惡瘍 3
+opoly	󿐔󿐡󿐔󿐚󿐗	ᴵpU·liⁿ	2	B	不能 243 / 不利 84 / 腹裏 9 / 和利 7
+poly	󿐡󿐔󿐚󿐗	pU·liⁿ	2	S	不能 243 / 不利 84 / 腹裏 9 / 和利 7
+shekchy	󿐊󿐏󿐆󿐢󿐌󿐏󿐗	Šə·Kʰiⁿ	5	A	邪氣 207 / 須其 9 / 輸刺 6 / 洗去 3
+chekchy	󿐌󿐏󿐆󿐢󿐌󿐏󿐗	Hə·Kʰiⁿ	5	A	邪氣 207 / 血氣 136 / 後取 12
+shechy	󿐊󿐏󿐆󿐌󿐏󿐗	Šə·Hiⁿ	2	B	邪氣 207 / 受氣 26 / 輸刺 6 / 洗去 3
+sheekchy	󿐊󿐏󿐆󿐆󿐢󿐌󿐏󿐗	ŠE·Kʰiⁿ	2	B	邪氣 207 / 如此 25 / 如前 6
+sheeckhy	󿐊󿐏󿐆󿐆󿐌󿐢󿐏󿐗	ŠE·kʰiⁿ	2	B	邪氣 207 / 死期 5
+chekeey	󿐌󿐏󿐆󿐢󿐆󿐆󿐗	Hə·KEⁿ	6	A	取之 193 / 且至 6
+cheory	󿐌󿐏󿐆󿐔󿐃󿐗	Ho·riⁿ	3	H	何如 148 / 何以 97 / 可以 81 / 草二 51
+chodchy	󿐌󿐏󿐔󿐉󿐌󿐏󿐗	HU·Nʰiⁿ	4	A	何如 148 / 苦微 16 / 化鳴 3
+chesy	󿐌󿐏󿐆󿐊󿐗	Hə·Siⁿ	3	A	何如 148
+choror	󿐌󿐏󿐔󿐃󿐔󿐃	HU·rUʳ	3	P	何如 148 / 可與 31 / 火欲 5
+choshy	󿐌󿐏󿐔󿐊󿐏󿐗	HU·Šiⁿ	2	H	何如 148 / 苦辛 14
+chaly	󿐌󿐏󿐐󿐚󿐗	Ha·liⁿ	5	T	下利 85 / 和利 7 / 下臨 7 / 火臨 3
+okeoly	󿐔󿐢󿐆󿐔󿐚󿐗	ᴵKo·liⁿ	6	Z	下利 85 / 故令 17 / 果李 5 / 五里 4
+keoly	󿐢󿐆󿐔󿐚󿐗	Ko·liⁿ	2	Z	下利 85 / 故令 17 / 果李 5 / 五里 4
+qokeoly	󿐝󿐔󿐢󿐆󿐔󿐚󿐗	(qo)Ko·liⁿ	2	Z	下利 85 / 故令 17 / 果李 5 / 五里 4
+chokan	󿐌󿐏󿐔󿐢󿐐󿐁	HU·Kan	2	H	惡寒 81 / 苦寒 48 / 除寒 12 / 好顏 10
+shekey	󿐊󿐏󿐆󿐢󿐆󿐗	Šə·Kəⁿ	5	C	手足 80 / 所見 13 / 寫足 11 / 鬚者 3
+sheokey	󿐊󿐏󿐆󿐔󿐢󿐆󿐗	Šo·Kəⁿ	3	Z	手足 80 / 所見 13 / 寫足 11
+oteotey	󿐔󿐣󿐆󿐔󿐣󿐆󿐗	ᴵto·təⁿ	5	Z	頭痛 80
+shoky	󿐊󿐏󿐔󿐢󿐗	ŠU·Kiⁿ	7	A	所至 74 / 所見 13 / 須其 9 / 士之 9
+shekeey	󿐊󿐏󿐆󿐢󿐆󿐆󿐗	Šə·KEⁿ	6	A	所至 74 / 寫之 58 / 瀉之 29 / 所見 13
+shokeey	󿐊󿐏󿐔󿐢󿐆󿐆󿐗	ŠU·KEⁿ	3	C	所至 74 / 所見 13 / 須其 9 / 士之 9
+sheokeey	󿐊󿐏󿐆󿐔󿐢󿐆󿐆󿐗	Šo·KEⁿ	3	A	所至 74 / 寫之 58 / 所見 13 / 細子 7
+sheoky	󿐊󿐏󿐆󿐔󿐢󿐗	Šo·Kiⁿ	7	P	所至 74 / 瀉之 29 / 所見 13 / 細子 7
+sheekeey	󿐊󿐏󿐆󿐆󿐢󿐆󿐆󿐗	ŠE·KEⁿ	3	T	所至 74 / 所見 13
+cheekey	󿐌󿐏󿐆󿐆󿐢󿐆󿐗	HE·Kəⁿ	6	C	刺足 66 / 取足 40 / 耳中 13
+pochedy	󿐡󿐔󿐌󿐏󿐆󿐉󿐗	pU·Heng	2	H	服輕 61 / 無形 11
+chokody	󿐌󿐏󿐔󿐢󿐔󿐉󿐗	HU·KUng	2	H	五臟 55
+chorchy	󿐌󿐏󿐔󿐃󿐌󿐏󿐗	HU·rʰiⁿ	2	H	草二 51
+oloky	󿐔󿐚󿐔󿐢󿐗	ᴵlU·Kiⁿ	2	B	女子 51
+lokeey	󿐚󿐔󿐢󿐆󿐆󿐗	lU·KEⁿ	2	S	女子 51
+sheedal	󿐊󿐏󿐆󿐆󿐉󿐐󿐚	ŠE·Naˡ	2	C	四逆 48 / 四末 11
+chopchy	󿐌󿐏󿐔󿐡󿐌󿐏󿐗	HU·pʰiⁿ	5	Z	苦平 44 / 和平 9
+choteol	󿐌󿐏󿐔󿐣󿐆󿐔󿐚	HU·toˡ	3	C	可得 44 / 化度 28 / 五奪 3
+chochy	󿐌󿐏󿐔󿐌󿐏󿐗	HU·Hiⁿ	5	H	可刺 44 / 可治 33 / 化成 7
+chocphy	󿐌󿐏󿐔󿐌󿐡󿐏󿐗	HU·pʰiⁿ	3	A	苦平 44 / 和平 9
+chepchy	󿐌󿐏󿐆󿐡󿐌󿐏󿐗	Hə·pʰiⁿ	4	Z	苦平 44 / 和平 9
+chefchy	󿐌󿐏󿐆󿐠󿐌󿐏󿐗	Hə·fʰiⁿ	3	T	苦平 44 / 此非 7
+chotal	󿐌󿐏󿐔󿐣󿐐󿐚	HU·taˡ	8	C	可得 44 / 五奪 3
+chocfhy	󿐌󿐏󿐔󿐌󿐠󿐏󿐗	HU·pʰiⁿ	2	A	苦平 44 / 和平 9
+chokor	󿐌󿐏󿐔󿐢󿐔󿐃	HU·KUʳ	5	H	取足 40 / 此諸 16 / 可作 9 / 化作 7
+choko	󿐌󿐏󿐔󿐢󿐔	HU·KU	2	H	取足 40 / 此諸 16 / 可作 9 / 化作 7
+chokol	󿐌󿐏󿐔󿐢󿐔󿐚	HU·KUˡ	4	A	取足 40 / 可作 9 / 化作 7 / 可屈 6
+chekey	󿐌󿐏󿐆󿐢󿐆󿐗	Hə·Kəⁿ	7	Z	取足 40 / 苦走 4
+chokeol	󿐌󿐏󿐔󿐢󿐆󿐔󿐚	HU·Koˡ	4	Z	取足 40 / 可作 9 / 化作 7
+chekol	󿐌󿐏󿐆󿐢󿐔󿐚	Hə·KUˡ	4	P	取足 40 / 五穀 13 / 此屬 5 / 膚滑 3
+chokey	󿐌󿐏󿐔󿐢󿐆󿐗	HU·Kəⁿ	7	C	取足 40 / 可見 11 / 苦走 4
+soraiin	󿐊󿐔󿐃󿐐󿐀󿐀󿐁	SU·rian	8	T	使然 39
+polor	󿐡󿐔󿐚󿐔󿐃	pU·lUʳ	2	S	不老 39
+shoshy	󿐊󿐏󿐔󿐊󿐏󿐗	ŠU·Šiⁿ	2	T	所勝 38 / 十四 29 / 燥勝 9
+tosheo	󿐣󿐔󿐊󿐏󿐆󿐔	tU·Šo	2	T	多少 38 / 獨受 3
+chechey	󿐌󿐏󿐆󿐌󿐏󿐆󿐗	Hə·Həⁿ	2	H	惡風 36 / 惡血 23 / 除邪 17 / 火化 16
+soral	󿐊󿐔󿐃󿐐󿐚	SU·raˡ	3	P	十日 35 / 沙石 4
+cheoky	󿐌󿐏󿐆󿐔󿐢󿐗	Ho·Kiⁿ	9	P	可治 33 / 可見 11 / 且至 6
+cheoteey	󿐌󿐏󿐆󿐔󿐣󿐆󿐆󿐗	Ho·tEⁿ	2	H	可治 33
+cheoty	󿐌󿐏󿐆󿐔󿐣󿐗	Ho·tiⁿ	5	C	可治 33
+chetody	󿐌󿐏󿐆󿐣󿐔󿐉󿐗	Hə·tUng	2	H	胡湯 31 / 膚痛 9 / 虎湯 7
+soshy	󿐊󿐔󿐊󿐏󿐗	SU·Šiⁿ	2	H	十四 29
+cheotol	󿐌󿐏󿐆󿐔󿐣󿐔󿐚	Ho·tUˡ	2	H	化度 28
+choto	󿐌󿐏󿐔󿐣󿐔	HU·tU	2	H	化度 28 / 火土 6
+chotol	󿐌󿐏󿐔󿐣󿐔󿐚	HU·tUˡ	9	Z	化度 28 / 五奪 3
+chotor	󿐌󿐏󿐔󿐣󿐔󿐃	HU·tUʳ	4	P	化度 28 / 火土 6
+chokchey	󿐌󿐏󿐔󿐢󿐌󿐏󿐆󿐗	HU·Kʰəⁿ	3	P	五寸 28 / 除邪 17 / 草乾 5
+sokeedy	󿐊󿐔󿐢󿐆󿐆󿐉󿐗	SU·KEng	2	B	少宮 27 / 數驚 3
+kaly	󿐢󿐐󿐚󿐗	Ka·liⁿ	2	H	假令 26 / 果李 5
+okalchy	󿐔󿐢󿐐󿐚󿐌󿐏󿐗	ᴵKa·lʰiⁿ	3	B	假令 26
+okechedy	󿐔󿐢󿐆󿐌󿐏󿐆󿐉󿐗	ᴵKə·Heng	5	Z	結胸 26 / 足脛 11 / 俱盛 9
+taral	󿐣󿐐󿐃󿐐󿐚	ta·raˡ	2	B	多食 26
+qokechedy	󿐝󿐔󿐢󿐆󿐌󿐏󿐆󿐉󿐗	(qo)Kə·Heng	4	B	結胸 26 / 足脛 11 / 俱盛 9
+sheckhal	󿐊󿐏󿐆󿐌󿐢󿐏󿐐󿐚	Šə·kʰaˡ	2	B	邪客 26 / 數及 4
+kechedy	󿐢󿐆󿐌󿐏󿐆󿐉󿐗	Kə·Heng	3	S	結胸 26 / 足脛 11 / 俱盛 9
+otaral	󿐔󿐣󿐐󿐃󿐐󿐚	ᴵta·raˡ	2	S	多食 26
+shokal	󿐊󿐏󿐔󿐢󿐐󿐚	ŠU·Kaˡ	5	Z	少角 25
+cheodor	󿐌󿐏󿐆󿐔󿐉󿐔󿐃	Ho·NUʳ	2	H	草木 25 / 毫毛 21
+chokedy	󿐌󿐏󿐔󿐢󿐆󿐉󿐗	HU·Keng	4	S	五升 23 / 夫經 7 / 可更 6 / 取井 5
+koshey	󿐢󿐔󿐊󿐏󿐆󿐗	KU·Šəⁿ	2	T	左手 22 / 故使 12 / 五輸 7
+daky	󿐉󿐐󿐢󿐗	Na·Kiⁿ	2	H	乃止 20 / 麻子 4 / 摩之 3
+toror	󿐣󿐔󿐃󿐔󿐃	tU·rUʳ	2	H	著於 19 / 大怒 5 / 多怒 3 / 土欲 3
+sheekar	󿐊󿐏󿐆󿐆󿐢󿐐󿐃	ŠE·Kaʳ	2	H	所過 19 / 如甲 3
+shokar	󿐊󿐏󿐔󿐢󿐐󿐃	ŠU·Kaʳ	3	S	所過 19 / 疏乍 4 / 數乍 4 / 鬚者 3
+shekar	󿐊󿐏󿐆󿐢󿐐󿐃	Šə·Kaʳ	2	S	所過 19 / 數乍 4 / 鬚者 3
+aky	󿐐󿐢󿐗	a·Kiⁿ	4	S	踝之 19
+chetey	󿐌󿐏󿐆󿐣󿐆󿐗	Hə·təⁿ	7	A	血多 18
+chetar	󿐌󿐏󿐆󿐣󿐐󿐃	Hə·taʳ	6	C	血多 18 / 五奪 3
+qotechy	󿐝󿐔󿐣󿐆󿐌󿐏󿐗	(qo)tə·Hiⁿ	2	S	短氣 18
+koly	󿐢󿐔󿐚󿐗	KU·liⁿ	2	H	故令 17 / 果李 5 / 五淋 3
+okoly	󿐔󿐢󿐔󿐚󿐗	ᴵKU·liⁿ	4	P	故令 17 / 自利 14 / 五苓 9 / 五里 4
+cheekaiin	󿐌󿐏󿐆󿐆󿐢󿐐󿐀󿐀󿐁	HE·Kian	2	H	耳前 17 / 處言 3
+chosar	󿐌󿐏󿐔󿐊󿐐󿐃	HU·Saʳ	2	H	除邪 17 / 草瀉 4 / 苦瀉 3
+okolchy	󿐔󿐢󿐔󿐚󿐌󿐏󿐗	ᴵKU·lʰiⁿ	3	A	故令 17 / 自利 14 / 果李 5 / 五里 4
+keechy	󿐢󿐆󿐆󿐌󿐏󿐗	KE·Hiⁿ	3	S	其處 17
+keechey	󿐢󿐆󿐆󿐌󿐏󿐆󿐗	KE·Həⁿ	2	A	其處 17 / 自和 6 / 下空 6 / 之父 4
+qokolchey	󿐝󿐔󿐢󿐔󿐚󿐌󿐏󿐆󿐗	(qo)KU·lʰəⁿ	2	A	故令 17 / 五癃 7
+okolchey	󿐔󿐢󿐔󿐚󿐌󿐏󿐆󿐗	ᴵKU·lʰəⁿ	2	C	故令 17 / 五癃 7
+qokeechy	󿐝󿐔󿐢󿐆󿐆󿐌󿐏󿐗	(qo)KE·Hiⁿ	6	A	其處 17 / 自還 3
+ofaral	󿐔󿐠󿐐󿐃󿐐󿐚	ᴵfa·raˡ	2	Z	八日 17 / 飽食 6
+okeechy	󿐔󿐢󿐆󿐆󿐌󿐏󿐗	ᴵKE·Hiⁿ	2	C	其處 17 / 自還 3
+chochor	󿐌󿐏󿐔󿐌󿐏󿐔󿐃	HU·HUʳ	2	H	火化 16 / 苦和 4
+kary	󿐢󿐐󿐃󿐗	Ka·riⁿ	5	C	加人 16 / 過與 9 / 解時 6 / 坐而 6
+okairy	󿐔󿐢󿐐󿐀󿐃󿐗	ᴵKia·riⁿ	2	Z	加人 16 / 甲子 14
+okechey	󿐔󿐢󿐆󿐌󿐏󿐆󿐗	ᴵKə·Həⁿ	2	A	骨空 14 / 諸分 6 / 自和 6 / 下空 6
+otechdy	󿐔󿐣󿐆󿐌󿐏󿐉󿐗	ᴵtə·Hiang	5	T	頭項 14 / 獨行 6 / 短長 3 / 地蒼 3
+shokaiin	󿐊󿐏󿐔󿐢󿐐󿐀󿐀󿐁	ŠU·Kian	4	H	所見 13
+shokey	󿐊󿐏󿐔󿐢󿐆󿐗	ŠU·Kəⁿ	5	A	所見 13
+chokchol	󿐌󿐏󿐔󿐢󿐌󿐏󿐔󿐚	HU·KʰUˡ	4	H	五穀 13 / 可屈 6
+okeedal	󿐔󿐢󿐆󿐆󿐉󿐐󿐚	ᴵKE·Naˡ	4	T	其末 13
+saral	󿐊󿐐󿐃󿐐󿐚	Sa·raˡ	5	A	邪入 13 / 沙石 4
+cheeteey	󿐌󿐏󿐆󿐆󿐣󿐆󿐆󿐗	HE·tEⁿ	4	A	耳中 13 / 有定 4
+airal	󿐐󿐀󿐃󿐐󿐚	ya·raˡ	3	Z	邪入 13
+cheolchey	󿐌󿐏󿐆󿐔󿐚󿐌󿐏󿐆󿐗	Ho·lʰəⁿ	2	T	後廉 13
+cheety	󿐌󿐏󿐆󿐆󿐣󿐗	HE·tiⁿ	3	B	耳中 13 / 有定 4 / 氣騰 3
+shekaiin	󿐊󿐏󿐆󿐢󿐐󿐀󿐀󿐁	Šə·Kian	3	T	所見 13
+qokeedal	󿐝󿐔󿐢󿐆󿐆󿐉󿐐󿐚	(qo)KE·Naˡ	3	S	其末 13
+sheokaiin	󿐊󿐏󿐆󿐔󿐢󿐐󿐀󿐀󿐁	Šo·Kian	2	T	所見 13
+sokeey	󿐊󿐔󿐢󿐆󿐆󿐗	SU·KEⁿ	2	H	所見 13 / 須其 9 / 鬚者 3
+keedal	󿐢󿐆󿐆󿐉󿐐󿐚	KE·Naˡ	2	S	其末 13
+checkhol	󿐌󿐏󿐆󿐌󿐢󿐏󿐔󿐚	Hə·kʰUˡ	2	S	五穀 13
+yodaiin	󿐗󿐔󿐉󿐐󿐀󿐀󿐁	ŋU·Nian	2	H	於面 12
+sheetey	󿐊󿐏󿐆󿐆󿐣󿐆󿐗	ŠE·təⁿ	2	A	是動 12
+rodaiin	󿐃󿐔󿐉󿐐󿐀󿐀󿐁	rU·Nian	3	S	於面 12
+ety	󿐆󿐣󿐗	ə·tiⁿ	6	H	余知 11
+cheokeey	󿐌󿐏󿐆󿐔󿐢󿐆󿐆󿐗	Ho·KEⁿ	6	C	可見 11 / 且至 6
+qokeedar	󿐝󿐔󿐢󿐆󿐆󿐉󿐐󿐃	(qo)KE·Naʳ	6	T	子乃 11
+cheokey	󿐌󿐏󿐆󿐔󿐢󿐆󿐗	Ho·Kəⁿ	3	Z	可見 11
+cheokaiin	󿐌󿐏󿐆󿐔󿐢󿐐󿐀󿐀󿐁	Ho·Kian	3	T	可見 11
+okeedar	󿐔󿐢󿐆󿐆󿐉󿐐󿐃	ᴵKE·Naʳ	2	S	子乃 11
+chokeo	󿐌󿐏󿐔󿐢󿐆󿐔	HU·Ko	4	C	取左 10 / 苦走 4
+kechy	󿐢󿐆󿐌󿐏󿐗	Kə·Hiⁿ	7	A	俱虛 10 / 自還 3
+daror	󿐉󿐐󿐃󿐔󿐃	Na·rUʳ	3	T	但欲 10 / 乃愈 3
+qokeochy	󿐝󿐔󿐢󿐆󿐔󿐌󿐏󿐗	(qo)Ko·Hiⁿ	2	A	左取 10 / 早起 3
+darol	󿐉󿐐󿐃󿐔󿐚	Na·rUˡ	3	C	但欲 10
+okechy	󿐔󿐢󿐆󿐌󿐏󿐗	ᴵKə·Hiⁿ	5	C	俱虛 10 / 自還 3
+rorol	󿐃󿐔󿐃󿐔󿐚	rU·rUˡ	3	T	與肉 10 / 如瘧 9
+orarol	󿐔󿐃󿐐󿐃󿐔󿐚	ᴵra·rUˡ	2	C	但欲 10
+oraro	󿐔󿐃󿐐󿐃󿐔	ᴵra·rU	2	P	但欲 10 / 乃愈 3
+chotchey	󿐌󿐏󿐔󿐣󿐌󿐏󿐆󿐗	HU·tʰəⁿ	4	H	膚痛 9 / 火土 6
+shokchy	󿐊󿐏󿐔󿐢󿐌󿐏󿐗	ŠU·Kʰiⁿ	8	A	須其 9 / 輸刺 6 / 疏取 4
+ctholy	󿐌󿐣󿐏󿐔󿐚󿐗	tʰU·liⁿ	4	H	吐利 9
+shockhy	󿐊󿐏󿐔󿐌󿐢󿐏󿐗	ŠU·kʰiⁿ	5	P	須其 9
+cholchedy	󿐌󿐏󿐔󿐚󿐌󿐏󿐆󿐉󿐗	HU·lʰeng	2	H	五苓 9
+otoly	󿐔󿐣󿐔󿐚󿐗	ᴵtU·liⁿ	9	C	吐利 9 / 道理 3
+cheokor	󿐌󿐏󿐆󿐔󿐢󿐔󿐃	Ho·KUʳ	2	H	可作 9 / 化作 7
+chepar	󿐌󿐏󿐆󿐡󿐐󿐃	Hə·paʳ	3	C	取法 9
+toly	󿐣󿐔󿐚󿐗	tU·liⁿ	2	Z	吐利 9 / 道理 3
+qokolchedy	󿐝󿐔󿐢󿐔󿐚󿐌󿐏󿐆󿐉󿐗	(qo)KU·lʰeng	2	B	五苓 9
+cheokeol	󿐌󿐏󿐆󿐔󿐢󿐆󿐔󿐚	Ho·Koˡ	2	P	可作 9 / 化作 7 / 邪結 6
+chekain	󿐌󿐏󿐆󿐢󿐐󿐀󿐁	Hə·Kuan	8	T	化源 8 / 五官 8
+dalchy	󿐉󿐐󿐚󿐌󿐏󿐗	Na·lʰiⁿ	4	P	乃能 8
+shese	󿐊󿐏󿐆󿐊󿐆	Šə·Sə	2	H	洗洗 8 / 所舍 6 / 使邪 5 / 細數 4
+oraly	󿐔󿐃󿐐󿐚󿐗	ᴵra·liⁿ	2	H	乃能 8
+dokal	󿐉󿐔󿐢󿐐󿐚	NU·Kaˡ	2	H	毛折 8
+cheokain	󿐌󿐏󿐆󿐔󿐢󿐐󿐀󿐁	Ho·Kuan	3	S	化源 8
+raly	󿐃󿐐󿐚󿐗	ra·liⁿ	3	S	乃能 8
+shokol	󿐊󿐏󿐔󿐢󿐔󿐚	ŠU·KUˡ	3	P	十月 8
+odaly	󿐔󿐉󿐐󿐚󿐗	ᴵNa·liⁿ	2	H	乃能 8
+cheekain	󿐌󿐏󿐆󿐆󿐢󿐐󿐀󿐁	HE·Kuan	3	S	化源 8 / 刺關 4 / 下貫 4 / 下脘 4
+dolchey	󿐉󿐔󿐚󿐌󿐏󿐆󿐗	NU·lʰəⁿ	2	H	目煉 7
+fcholdy	󿐠󿐌󿐏󿐔󿐚󿐉󿐗	fʰU·liang	2	H	伏梁 7
+cholody	󿐌󿐏󿐔󿐚󿐔󿐉󿐗	HU·lUng	4	P	五癃 7
+cheda	󿐌󿐏󿐆󿐉󿐐	Hə·Na	2	H	和乃 7
+cheodal	󿐌󿐏󿐆󿐔󿐉󿐐󿐚	Ho·Naˡ	7	P	嘔逆 7
+eeckhy	󿐆󿐆󿐌󿐢󿐏󿐗	E·kʰiⁿ	2	H	食輕 7 / 與期 6
+cheodar	󿐌󿐏󿐆󿐔󿐉󿐐󿐃	Ho·Naʳ	4	H	和乃 7
+cheoly	󿐌󿐏󿐆󿐔󿐚󿐗	Ho·liⁿ	5	Z	和利 7
+okechdy	󿐔󿐢󿐆󿐌󿐏󿐉󿐗	ᴵKə·Hiang	4	Z	俱行 7
+qokechdy	󿐝󿐔󿐢󿐆󿐌󿐏󿐉󿐗	(qo)Kə·Hiang	3	S	俱行 7
+cholchey	󿐌󿐏󿐔󿐚󿐌󿐏󿐆󿐗	HU·lʰəⁿ	2	B	五癃 7 / 五類 3
+polchdy	󿐡󿐔󿐚󿐌󿐏󿐉󿐗	pU·lʰiang	2	B	伏梁 7
+cheokal	󿐌󿐏󿐆󿐔󿐢󿐐󿐚	Ho·Kaˡ	2	P	嘔逆 7 / 邪結 6 / 尺澤 4
+podar	󿐡󿐔󿐉󿐐󿐃	pU·Naʳ	2	H	和乃 7
+chokchedy	󿐌󿐏󿐔󿐢󿐌󿐏󿐆󿐉󿐗	HU·Kʰeng	2	S	化成 7
+chotey	󿐌󿐏󿐔󿐣󿐆󿐗	HU·təⁿ	8	C	火土 6
+cholo	󿐌󿐏󿐔󿐚󿐔	HU·lU	2	H	五勞 6
+cholor	󿐌󿐏󿐔󿐚󿐔󿐃	HU·lUʳ	5	H	五勞 6
+toldy	󿐣󿐔󿐚󿐉󿐗	tU·liang	2	H	大膿 6 / 大涼 6
+chocthey	󿐌󿐏󿐔󿐌󿐣󿐏󿐆󿐗	HU·tʰəⁿ	4	P	火土 6
+shekal	󿐊󿐏󿐆󿐢󿐐󿐚	Šə·Kaˡ	5	Z	邪結 6
+shotol	󿐊󿐏󿐔󿐣󿐔󿐚	ŠU·tUˡ	3	H	十度 6
+oteoly	󿐔󿐣󿐆󿐔󿐚󿐗	ᴵto·liⁿ	3	Z	地理 6 / 道理 3
+chorol	󿐌󿐏󿐔󿐃󿐔󿐚	HU·rUˡ	3	S	化疫 6 / 火欲 5 / 此屬 5 / 夫瘧 4
+cheotey	󿐌󿐏󿐆󿐔󿐣󿐆󿐗	Ho·təⁿ	3	C	火土 6
+otaldy	󿐔󿐣󿐐󿐚󿐉󿐗	ᴵta·liang	8	A	大膿 6 / 大涼 6
+polal	󿐡󿐔󿐚󿐐󿐚	pU·laˡ	2	S	浮絡 6
+rary	󿐃󿐐󿐃󿐗	ra·riⁿ	5	Z	坐而 6
+oteesy	󿐔󿐣󿐆󿐆󿐊󿐗	ᴵtE·Siⁿ	2	A	第四 6
+cheorol	󿐌󿐏󿐆󿐔󿐃󿐔󿐚	Ho·rUˡ	2	A	化疫 6 / 火欲 5
+okochey	󿐔󿐢󿐔󿐌󿐏󿐆󿐗	ᴵKU·Həⁿ	2	Z	自和 6
+orary	󿐔󿐃󿐐󿐃󿐗	ᴵra·riⁿ	3	Z	坐而 6
+chokeedy	󿐌󿐏󿐔󿐢󿐆󿐆󿐉󿐗	HU·KEng	3	Z	可更 6 / 取井 5
+checthey	󿐌󿐏󿐆󿐌󿐣󿐏󿐆󿐗	Hə·tʰəⁿ	3	S	火土 6
+okolo	󿐔󿐢󿐔󿐚󿐔	ᴵKU·lU	2	B	五勞 6
+kechey	󿐢󿐆󿐌󿐏󿐆󿐗	Kə·Həⁿ	2	B	諸分 6 / 節後 4
+toky	󿐣󿐔󿐢󿐗	tU·Kiⁿ	2	H	大驚 6
+cheokedy	󿐌󿐏󿐆󿐔󿐢󿐆󿐉󿐗	Ho·Keng	2	S	可更 6 / 化政 4
+dardy	󿐉󿐐󿐃󿐉󿐗	Na·riang	2	H	乃成 5
+qokorar	󿐝󿐔󿐢󿐔󿐃󿐐󿐃	(qo)KU·raʳ	2	H	逐邪 5
+chekedy	󿐌󿐏󿐆󿐢󿐆󿐉󿐗	Hə·Keng	5	H	取井 5
+chekeedy	󿐌󿐏󿐆󿐢󿐆󿐆󿐉󿐗	Hə·KEng	4	H	取井 5
+tedo	󿐣󿐆󿐉󿐔	tə·NU	2	H	大怒 5 / 多怒 3
+sheoty	󿐊󿐏󿐆󿐔󿐣󿐗	Šo·tiⁿ	2	H	所致 5
+korchy	󿐢󿐔󿐃󿐌󿐏󿐗	KU·rʰiⁿ	3	B	自乘 5
+cheockhey	󿐌󿐏󿐆󿐔󿐌󿐢󿐏󿐆󿐗	Ho·kʰəⁿ	2	S	草乾 5
+otochedy	󿐔󿐣󿐔󿐌󿐏󿐆󿐉󿐗	ᴵtU·Heng	3	A	多青 5
+sheety	󿐊󿐏󿐆󿐆󿐣󿐗	ŠE·tiⁿ	8	B	所致 5
+chedor	󿐌󿐏󿐆󿐉󿐔󿐃	Hə·NUʳ	3	T	父母 5
+otedor	󿐔󿐣󿐆󿐉󿐔󿐃	ᴵtə·NUʳ	2	B	大怒 5 / 多怒 3
+qotedor	󿐝󿐔󿐣󿐆󿐉󿐔󿐃	(qo)tə·NUʳ	2	B	大怒 5 / 多怒 3
+chokcho	󿐌󿐏󿐔󿐢󿐌󿐏󿐔	HU·KʰU	2	H	苦泄 4
+cthodal	󿐌󿐣󿐏󿐔󿐉󿐐󿐚	tʰU·Naˡ	2	H	吐逆 4
+tcheodal	󿐣󿐌󿐏󿐆󿐔󿐉󿐐󿐚	tʰo·Naˡ	2	H	吐逆 4
+dory	󿐉󿐔󿐃󿐗	NU·riⁿ	4	P	麻子 4
+tchodar	󿐣󿐌󿐏󿐔󿐉󿐐󿐃	tʰU·Naʳ	2	H	吐若 4
+okedor	󿐔󿐢󿐆󿐉󿐔󿐃	ᴵKə·NUʳ	3	T	下乳 4 / 自冒 3
+lodaiin	󿐚󿐔󿐉󿐐󿐀󿐀󿐁	lU·Nian	4	C	長年 4
+kechdy	󿐢󿐆󿐌󿐏󿐉󿐗	Kə·Hiang	4	H	主養 4
+todar	󿐣󿐔󿐉󿐐󿐃	tU·Naʳ	3	C	吐若 4
+otedol	󿐔󿐣󿐆󿐉󿐔󿐚	ᴵtə·NUˡ	2	H	大疫 4
+podaiin	󿐡󿐔󿐉󿐐󿐀󿐀󿐁	pU·Nian	5	T	不免 4
+otchodar	󿐔󿐣󿐌󿐏󿐔󿐉󿐐󿐃	ᴵtʰU·Naʳ	2	H	吐若 4
+shodol	󿐊󿐏󿐔󿐉󿐔󿐚	ŠU·NUˡ	3	P	樹木 4
+tchedar	󿐣󿐌󿐏󿐆󿐉󿐐󿐃	tʰə·Naʳ	2	H	吐若 4
+otodal	󿐔󿐣󿐔󿐉󿐐󿐚	ᴵtU·Naˡ	3	Z	吐逆 4
+todal	󿐣󿐔󿐉󿐐󿐚	tU·Naˡ	3	S	吐逆 4
+qotedal	󿐝󿐔󿐣󿐆󿐉󿐐󿐚	(qo)tə·Naˡ	3	T	吐逆 4
+tolchedy	󿐣󿐔󿐚󿐌󿐏󿐆󿐉󿐗	tU·lʰeng	2	T	大陵 4
+sheckhey	󿐊󿐏󿐆󿐌󿐢󿐏󿐆󿐗	Šə·kʰəⁿ	4	T	數欠 4
+okaral	󿐔󿐢󿐐󿐃󿐐󿐚	ᴵKa·raˡ	4	S	加入 4
+otedal	󿐔󿐣󿐆󿐉󿐐󿐚	ᴵtə·Naˡ	5	C	吐逆 4
+cheedar	󿐌󿐏󿐆󿐆󿐉󿐐󿐃	HE·Naʳ	5	S	去麻 4
+qotedar	󿐝󿐔󿐣󿐆󿐉󿐐󿐃	(qo)tə·Naʳ	3	C	吐若 4
+tedair	󿐣󿐆󿐉󿐐󿐀󿐃	tə·Niaʳ	2	T	大陵 4
+otodar	󿐔󿐣󿐔󿐉󿐐󿐃	ᴵtU·Naʳ	6	C	吐若 4
+qotchedar	󿐝󿐔󿐣󿐌󿐏󿐆󿐉󿐐󿐃	(qo)tʰə·Naʳ	2	C	吐若 4
+cheedaiin	󿐌󿐏󿐆󿐆󿐉󿐐󿐀󿐀󿐁	HE·Nian	5	C	去面 4
+opary	󿐔󿐡󿐐󿐃󿐗	ᴵpa·riⁿ	3	S	麻子 4 / 拜而 3
+okeedain	󿐔󿐢󿐆󿐆󿐉󿐐󿐀󿐁	ᴵKE·Nuan	2	S	之暖 4
+tarol	󿐣󿐐󿐃󿐔󿐚	ta·rUˡ	2	S	大疫 4
+qokeedain	󿐝󿐔󿐢󿐆󿐆󿐉󿐐󿐀󿐁	(qo)KE·Nuan	2	S	之暖 4
+pchocthy	󿐡󿐌󿐏󿐔󿐌󿐣󿐏󿐗	pʰU·tʰiⁿ	3	H	部天 3 / 部地 3
+otolchey	󿐔󿐣󿐔󿐚󿐌󿐏󿐆󿐗	ᴵtU·lʰəⁿ	2	H	道路 3
+chokchaiin	󿐌󿐏󿐔󿐢󿐌󿐏󿐐󿐀󿐀󿐁	HU·Kʰian	2	H	可千 3
+sheockhy	󿐊󿐏󿐆󿐔󿐌󿐢󿐏󿐗	Šo·kʰiⁿ	2	H	洗去 3
+karody	󿐢󿐐󿐃󿐔󿐉󿐗	Ka·rUng	2	C	早榮 3
+otolor	󿐔󿐣󿐔󿐚󿐔󿐃	ᴵtU·lUʳ	2	A	道路 3
+dcheoky	󿐉󿐌󿐏󿐆󿐔󿐢󿐗	Nʰo·Kiⁿ	2	C	摩之 3
+shekedy	󿐊󿐏󿐆󿐢󿐆󿐉󿐗	Šə·Keng	2	B	數驚 3
+tockhy	󿐣󿐔󿐌󿐢󿐏󿐗	tU·kʰiⁿ	3	H	度奇 3
