@@ -33,3 +33,16 @@ North shares its spellings with 不, 佛 and 白, so it can't be told apart by s
 - Control: 45 random pairs of frequent words (expected ≥ 5). Observed/expected has a median of 0.69, because word pairs across a line break don't count but the expected count includes them. Only 7 % land within ±10 % of expected; 29 % fall below half of it and 11 % reach double. Word order in the Voynich is far from random.  
 - So 朱雀 ky chol at 15 against 16 (0.94) is a 1-in-14 coincidence. Measured against the typical 0.69, it is even slightly above normal (×1.36), which is too little to mean much.  
 - The small pairs (1 against 1.1, 2 against 2.4) are integers next to a small expectation. That says nothing either way.  
+
+## Do languages pair words by their frequencies? (C, 2026-12-23; probes/pair_attraction.py → .out)  
+Random pairs of frequent units, observed/expected for "A directly before B":  
+| text | median | within ±10 % | below half | above double |  
+|---|---|---|---|---|  
+| Voynich (words, prefixes stripped) | 0.81 | 7 % | 30 % | 17 % |  
+| 黃帝內經 | 0.48 | 3 % | 52 % | 12 % |  
+| 西遊記 | 0.32 | 2 % | 63 % | 10 % |  
+| 紅樓夢 | 0.32 | 4 % | 60 % | 11 % |  
+(傷寒論 and 本草 have too few frequent pairs.)  
+- **No.** In real Chinese most pairs fall far below their frequency product, because grammar and meaning rule most combinations out. A few fixed compounds sit hundreds of times above it: 白虎 15 against 0.03 in 傷寒論 (the 白虎湯 decoction), 青龍 6 against 0.00 (小青龍湯), 北風 7 against 0.14 in 黃帝內經, 東風 13 against 0.53 in 紅樓夢.  
+- **The Voynich is flatter:** median 0.81 and fewer pairs below half (30 % against 52–63 %). Its words combine more freely than Chinese characters do. This fits known findings on weak word order in the Voynich.  
+- **For our compounds:** a real 北風 or 青龍 would stand 25–500× above expected. 北風 qopar qopchedy at 2 against 0.4 (5×) is far too weak to be a fixed compound.  

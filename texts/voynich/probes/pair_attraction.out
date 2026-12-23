@@ -1,0 +1,11 @@
+Voynich pairs 300  median 0.81  within ±10 %   7%  below half  30%  above double  17%
+黃帝內經   pairs 300  median 0.48  within ±10 %   3%  below half  52%  above double  12%
+        白虎 0 vs 0.00  朱雀 0 vs 0.00  北風 7 vs 0.14  東風 1 vs 0.11  南風 1 vs 0.13  西風 2 vs 0.11
+傷寒論    pairs  61  median 0.16  within ±10 %   2%  below half  62%  above double   8%
+        青龍 6 vs 0.00  白虎 15 vs 0.03  玄武 0 vs 0.00  南風 0 vs 0.01
+本草     pairs  23  median 0.00  within ±10 %   0%  below half  96%  above double   4%
+        青龍 0 vs 0.03  白虎 0 vs 0.03  東風 0 vs 0.02  南風 0 vs 0.01
+西遊記    pairs 300  median 0.32  within ±10 %   2%  below half  63%  above double  10%
+        青龍 8 vs 0.41  白虎 8 vs 0.30  朱雀 1 vs 0.00  玄武 0 vs 0.06  北風 3 vs 0.21  東風 3 vs 1.14  南風 5 vs 0.75  西風 4 vs 1.60
+紅樓夢    pairs 300  median 0.32  within ±10 %   4%  below half  60%  above double  11%
+        青龍 0 vs 0.02  白虎 3 vs 0.04  朱雀 0 vs 0.00  玄武 0 vs 0.00  北風 4 vs 0.07  東風 13 vs 0.53  南風 0 vs 0.11  西風 8 vs 0.52
