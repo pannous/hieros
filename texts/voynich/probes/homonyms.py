@@ -43,6 +43,9 @@ WORDS = {
     "無": (["dor", "do", "dol"], "not have, without; 無毒 'not poisonous' 40 times in the 本草; dor and dol lean to herbal and pharma pages", "user's question, theories/small_negations.md"),
     "未": (["dy"], "not yet; dy = m + i if final y is open", "user's question, theories/small_negations.md"),
     "雨": (["oy", "qoy", "or"], "rain; 0.1–0.7 per 1000 characters, so about 4–27 Voynich words", "user's question, theories/small_negations.md"),
+    "一": (["or", "ol"], "one; the second commonest character (14 per 1000); Dunhuang ʔir", "frequency idea, theories/frequent_words.md"),
+    "人": (["daiin", "dain"], "man, person (7 per 1000); d = n, aiin = in", "frequency idea, theories/frequent_words.md"),
+    "上": (["shdy", "chdy"], "up, on (6 per 1000); shdy = ʂiaŋ by our key", "frequency idea, theories/frequent_words.md"),
     "元": (["yaiin", "ain", "oain", "qoain"], "origin, first; the Yuan dynasty; also 原 圓 園 遠 願", "user's question; y- = ŋ, ain = uan, aiin = ian"),
 }
 READING_FIXES = {("Tang", "湯"): "tʰaŋ"}

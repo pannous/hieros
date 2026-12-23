@@ -49,6 +49,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [16 rhyme groups](theories/rhyme_groups.md): not the 17 ring signs (those are letters, the groups are endings), but about the size of our set of common word endings; tested: first sounds don't fit the groups (weakened); the vowel follows the first sound, the last letter doesn't  
 - [p and f words](theories/p_words.md): 74 % stand on paragraph-first lines; 風 = pchedy/pchody (Dunhuang pʰuŋ), 佛 = pol/por (Dunhuang bur); 不 too rare  
 - [negations and rain](theories/small_negations.md): 無 = dor (herbal and pharma, like 無毒 in drug books), 未 = dy, 雨 = oy; 不 has no p-word of its size  
+- [commonest characters](theories/frequent_words.md): 一 = or (Dunhuang ʔir) or ol, 人 = daiin, 上 = shdy, 也/下 = ar by size; 不 missing  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
 ## Structure  
