@@ -24,7 +24,6 @@ Inline counts (ZL 3b) and homonyms.py (+ notes/homonyms.md).
 - Combinations: pol/par next to ar/al (不也?) and shedy (不水? 2 times): too few to mean anything  
 - Caution: pchedy is chedy 󿐌󿐏󿐆󿐉󿐗 with p in front; it may be p + chedy (星?) rather than one syllable  
 
-## 本 root is a p-word, not kaiin (user's question, 2026-12-23) (U)  
-- 本 starts with p in every dialect: Min, Hakka pun, Wu pen, Cantonese bun, Tang pən, Dunhuang pon. By our key: paiin 󿐡󿐐󿐀󿐀󿐁 7, opaiin 16, qopaiin 7 (15 of 30 at paragraph starts). The earlier 本 = kaiin was a slip; homonyms.py now has 本 = paiin  
-- **kaiin 󿐢󿐐󿐀󿐀󿐁 can be 根 "root (of a plant)"**: Min, Hakka, Dunhuang kin, Wu ken, Cantonese gan. In the 本草 根 is 1.12 per 1000, 本 only 0.24  
+## kaiin 󿐢󿐐󿐀󿐀󿐁 = 根 root? (2026-12-23) (U)  
+- 根 "root (of a plant)": Min, Hakka, Dunhuang kin, Wu ken, Cantonese gan. 1.12 per 1000 in the 本草  
 - Its homophone **斤 "catty", the weight unit of recipes**, is the same kin/gan. kaiin, okaiin, qokaiin lean to the recipe pages (S 36 of 79, 98 of 216, 125 of 265). Not tested  
