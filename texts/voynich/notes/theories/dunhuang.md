@@ -49,3 +49,21 @@ Real Chinese written by ear in a foreign alphabet, without tones: the situation 
 - it explains why both letters exist and both are common; it is the "south" option of beliefs.md with -r closed as well  
 - **against:** -r and -l together end 30 % of words, old -t, -k and -p only 14 % of syllables. A related dialect does not cure that, since every Chinese dialect has about this share. So some -r and -l must be something else, for instance 兒 or open syllables  
 - **test to come:** -r words should behave like 一 日 月 八 七 出 說, -l words like 六 國 北 百 浴 藥  
+
+## Original spellings as varieties (2026-12-23)  
+User: "rather use original material with unknown phonetics" than reconstructions. So the Tibetan-letter table (Zhou & Xie, 1435 characters, the most-cited spelling each) and the Old-Uyghur-letter table (886 characters) are now varieties D and U in freq_candidates.py, read letter by letter (`letters()`):  
+- prefix and superscript letters drop out of the onset (brtan 旦 → tan, bzaŋ 藏 → zaŋ); a root with subscript r/l counts as the liquid (klu 樓 → lu, kʰri 立 → ri)  
+- the a-chung ɦ inside a rhyme only separates vowels  
+- final -r/-l is its own ending class, "liquid", which fits our -r and -l at full value: 一 ʔir = ol 󿐔󿐚 1.0, 月 ɦgwar = okar 󿐔󿐢󿐐󿐃 1.0  
+- final -g -b -d -s (Tibetan) and -q -h (Uyghur) mark a stopped syllable  
+
+| test | Dunhuang letters | Uyghur letters | best other |  
+|---|---|---|---|  
+| graded match (best character per syllable) | 0.91, 79 % coverage | 0.80, 49 % coverage | Hakka 0.95, Min today 0.92 |  
+| overlap / ρ against shuffled readings | 0.336 / +0.19 vs 0.341 / +0.20 | 0.353 / +0.21 vs 0.335 / +0.18 | all flat |  
+| sequence test z (inside words, along lines) | +0.4, −0.2 | −1.9, −2.6 | Hakka text at 60 % noise: +6.0 |  
+| held-out topics, automatic | fails (ratios 0.90–0.97) for the pooled varieties | | |  
+
+- Dunhuang gaps both ways are the same as before: its labial syllables are missing in the Voynich (聞 bun, 方 bwaŋ, 萬 ban, 凡 bam). We have no word for m/b-, and the old reading is m written b.  
+- The held-out hand list (semi-blind) gave recipes A 2.83, but on 102 tokens, beating 80 % of shuffled controls. Herbal A 1.11 was already there before. Neither is evidence.  
+- (U) Verdict: the original spellings do not rescue the sequence signal. Either the key misreads more than about 60 % of syllables, or the text is not Chinese read this way.  
