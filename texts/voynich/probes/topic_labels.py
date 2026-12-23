@@ -13,7 +13,9 @@ label aligned with a name at the best offset (isomorph_cribs.units: prefixes and
 --strict (coordinator 2026-12-23, after the power problem): each variety on its own, and ranks instead of raw similarity
 (a word's rank among all characters; a name's best label fit ranked among all names of its length), with planted matches
 written through our key at 30 % noise to show the score has power. Appends its section to topic_labels.out.
-usage: PYTHONPATH=. python3 topic_labels.py [--strict]   (writes topic_labels.out)"""
+--inventory (coordinator 2026-12-23): is the pharma labels' syllable inventory that of the herb names, against other labels, running text
+of the same pages and random medical words, per variety, with manuscript frequency and generic Chinese as baselines. Appends its section.
+usage: PYTHONPATH=. python3 topic_labels.py [--strict | --inventory]   (writes topic_labels.out)"""
 import random
 import statistics
 import sys
@@ -45,6 +47,13 @@ INVENTED_DRAWS = 30
 SHOWN_PAIRS = 10
 OUT = Path(__file__).with_suffix(".out")
 STRICT_FLAG, STRICT_HEADER = "--strict", "# strict: one variety at a time, ranks instead of raw similarity"
+INVENTORY_FLAG, INVENTORY_HEADER = "--inventory", "# inventory: pharma label syllables against herb-name syllables"
+SMOOTHING = .5
+MIN_SYLLABLE = 30
+INVENTORY_DRAWS = 200
+RANDOM_SETS = 50
+RANDOM_POOL = 6000  # most frequent medical bigrams the random word sets are drawn from
+MIN_DRIVER_COUNT, SHOWN_DRIVERS, SHOWN_CHARACTERS = 3, 8, 8
 POOL_CHARACTERS = 1500  # rank pool for single characters: the most frequent medical characters
 POOL_NAMES = {2: 3000, 3: 1000}  # rank pools for longer names: the most frequent medical n-grams
 PLANT_NOISE = .3
@@ -492,23 +501,154 @@ def strict_labels(varieties, rng):
     return out
 
 
-def strict():
-    rng = random.Random(SEED)
+def varieties_for_strict():
     subjects()
     counts, _ = medical_ngrams()
     characters = [c for c, _ in counts.most_common()]
     extra = {c for names in [*CALENDAR.values(), herb_names(), *SUBJECTS.values()] for n in names for c in n}
     found = inventory()
-    varieties = {v: Variety(v, found, characters[:POOL_CHARACTERS] + sorted(extra - set(characters[:POOL_CHARACTERS]))) for v in FUZZY_VARIETIES}
-    section = [STRICT_HEADER, "", *strict_topics(varieties, rng), *strict_labels(varieties, rng)]
-    kept = OUT.read_text().split(STRICT_HEADER)[0].rstrip("\n") if OUT.exists() else ""
-    OUT.write_text(kept + "\n\n" + "\n".join(section) + "\n")
+    return {v: Variety(v, found, characters[:POOL_CHARACTERS] + sorted(extra - set(characters[:POOL_CHARACTERS]))) for v in FUZZY_VARIETIES}
+
+
+def replace_section(header, lines):
+    """topic_labels.out is a list of top-level '# ' blocks: replace the block with this header, or append it"""
+    blocks, current = [], []
+    for line in (OUT.read_text().splitlines() if OUT.exists() else []):
+        if line.startswith("# ") and current:
+            blocks.append(current)
+            current = []
+        current.append(line)
+    if current:
+        blocks.append(current)
+    section = [header, "", *lines]
+    blocks = [section if b[0] == header else b for b in blocks] + ([] if any(b[0] == header for b in blocks) else [section])
+    OUT.write_text("\n".join("\n".join(b).rstrip("\n") for b in blocks) + "\n")
     print("\n".join(section))
+
+
+def strict():
+    rng = random.Random(SEED)
+    varieties = varieties_for_strict()
+    replace_section(STRICT_HEADER, [*strict_topics(varieties, rng), *strict_labels(varieties, rng)])
+
+
+# ---------------------------------------------------------------- inventory: do pharma labels use the syllables herb names would give?
+
+def jensen_shannon(p, q):
+    m = (p + q) / 2
+    return float((np.sum(p * np.log2(p / m)) + np.sum(q * np.log2(q / m))) / 2)
+
+
+COMMON = None  # mask of the syllables compared: frequent in the manuscript and reachable from Chinese, set per variety
+
+
+def adjusted(counts, baseline):
+    """a syllable distribution divided by its baseline (manuscript frequency, or what generic Chinese gives), renormalised,
+    over the common syllables only (a rare syllable's tiny baseline would blow up its smoothed share)"""
+    counts, baseline = counts[COMMON], baseline[COMMON]
+    p = (counts + SMOOTHING) / (counts + SMOOTHING).sum()
+    b = baseline / baseline.sum()
+    q = p / b
+    return q / q.sum()
+
+
+def syllable_counts(variety, groups):
+    counts = np.zeros(len(variety.syllables))
+    for sounds in groups:
+        for s in sounds:
+            counts[variety.syllable_id[s]] += 1
+    return counts
+
+
+def chinese_counts(variety, characters):
+    """each character spread equally over the syllables that fit it best in this variety (our key read backwards)"""
+    counts = np.zeros(len(variety.syllables))
+    for c, n in characters.items():
+        if c in variety.character_id:
+            column = variety.similar[:, variety.character_id[c]]
+            best = np.flatnonzero(column == column.max())
+            counts[best] += n / len(best)
+    return counts
+
+
+def matched_groups(labels, candidates, rng):
+    by_length = defaultdict(list)
+    for sounds in candidates:
+        by_length[len(sounds)].append(sounds)
+    return [rng.choice(by_length[min(by_length, key=lambda m: (abs(m - len(s)), m))]) for s in labels]
+
+
+def inventory_test(rng):
+    varieties = varieties_for_strict()
+    groups = label_groups()
+    pharma = [x for k in PLANT_KINDS for x in groups[k]]
+    pharma_sounds = [syllables(words) for *_, words in pharma]
+    other_sounds = [syllables(words) for k, xs in groups.items() if k not in PLANT_KINDS for *_, words in xs]
+    pharma_pages = {folio for folio, *_ in pharma}
+    text_words = [syllables((t.word,)) for t in tokens() if t.locus == "P" and t.folio in pharma_pages]
+    text_words = [w for w in text_words if w]
+    manuscript = inventory()
+    herbs = herb_names()
+    counts, grams = medical_ngrams()
+    eva_of = defaultdict(Counter)
+    for *_, words in pharma:
+        for w in words:
+            for s in syllables((w,)):
+                eva_of[s][w] += 1
+    out = ["Labels on the pharma pages (root and jar labels, Lf Lc Lp) against the syllables the 本草 herb names give through our key read backwards "
+           "(each character spread over its best-fitting syllables in the variety). Both sides are divided by their baseline before comparing: "
+           "label syllables by their frequency in the whole manuscript, herb syllables by what all medical characters (by frequency) give. "
+           f"Statistic: Jensen–Shannon divergence of the two adjusted distributions (smaller = closer), smoothing {SMOOTHING}.",
+           f"z other labels / z running text: against {INVENTORY_DRAWS} sets of zodiac, star and other labels, and of words from the running text of the same pharma pages, "
+           "one per label with the same syllable count (positive = the pharma labels are closer to the herb names). "
+           f"z random words: the herb names against {RANDOM_SETS} sets of {len(herbs)} random two-character words of the medical corpus (herb names left out), "
+           "with the same pharma labels (positive = herb names closer than random words); the last column does the same for all other labels, to see whether a herb advantage is specific to the pharma labels. "
+           f"Only syllables seen at least {MIN_SYLLABLE} times in the manuscript and reachable from some character are compared.", "",
+           "| variety | syllables compared | JSD pharma × herbs | z other labels | z running text | JSD with random words | z random words | z random words, other labels |", "|---|---|---|---|---|---|---|---|"]
+    drivers_out = []
+    global COMMON
+    for v, variety in varieties.items():
+        baseline = np.array([manuscript[s] for s in variety.syllables], float)
+        generic = chinese_counts(variety, counts)
+        COMMON = (baseline >= MIN_SYLLABLE) & (generic > 0)
+        common_ids = np.flatnonzero(COMMON)
+        herb_characters = Counter(c for n in herbs for c in n)
+        herb_side = adjusted(chinese_counts(variety, herb_characters), generic)
+
+        def closeness(label_groups_, chinese_side):
+            return jensen_shannon(adjusted(syllable_counts(variety, label_groups_), baseline), chinese_side)
+        real = closeness(pharma_sounds, herb_side)
+        other_null = [closeness(matched_groups(pharma_sounds, other_sounds, rng), herb_side) for _ in range(INVENTORY_DRAWS)]
+        text_null = [closeness(matched_groups(pharma_sounds, text_words, rng), herb_side) for _ in range(INVENTORY_DRAWS)]
+        pool = [g for g, _ in grams[2].most_common(RANDOM_POOL) if variety.readable(g) and g not in set(herbs)]
+        random_sides = [adjusted(chinese_counts(variety, Counter(c for n in rng.sample(pool, len(herbs)) for c in n)), generic) for _ in range(RANDOM_SETS)]
+        random_side = [closeness(pharma_sounds, side) for side in random_sides]
+        others_real = closeness(other_sounds, herb_side)
+        others_random = [closeness(other_sounds, side) for side in random_sides]
+        out.append(f"| {FUZZY_VARIETIES[v]} | {int(COMMON.sum())} | {real:.4f} | {-z_of(real, other_null):+.1f} | {-z_of(real, text_null):+.1f} | "
+                   f"{statistics.mean(random_side):.4f} | {-z_of(real, random_side):+.1f} | {-z_of(others_real, others_random):+.1f} |")
+        label_side = adjusted(syllable_counts(variety, pharma_sounds), baseline)
+        n = len(label_side)
+        label_count = syllable_counts(variety, pharma_sounds)[COMMON]
+        scores = [(label_side[i] * n * herb_side[i] * n, i) for i in range(n) if label_side[i] * n > 1 and herb_side[i] * n > 1 and label_count[i] >= MIN_DRIVER_COUNT]
+        rows = [f"**{FUZZY_VARIETIES[v]}**", "", "| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |", "|---|---|---|---|---|---|---|"]
+        for _, i in sorted(scores, reverse=True)[:SHOWN_DRIVERS]:
+            s = variety.syllables[common_ids[i]]
+            word = eva_of[s].most_common(1)[0][0]
+            eva, glyphs, reading = triple([word], GLYPH)
+            mapped = [c for c, _ in herb_characters.most_common() if c in variety.character_id
+                      and variety.similar[common_ids[i], variety.character_id[c]] == variety.similar[:, variety.character_id[c]].max()][:SHOWN_CHARACTERS]
+            rows.append(f"| {s} | {eva} ({reading}) | {glyphs} | {int(label_count[i])} | {label_side[i] * n:.1f} | {herb_side[i] * n:.1f} | {''.join(mapped)} |")
+        drivers_out += rows + [""]
+    out += ["", "### Syllables that drive it: enriched both in the pharma labels (against the manuscript) and in the herb names (against generic Chinese)", "", *drivers_out]
+    replace_section(INVENTORY_HEADER, out)
 
 
 def main():
     if STRICT_FLAG in sys.argv:
         return strict()
+    if INVENTORY_FLAG in sys.argv:
+        return inventory_test(random.Random(SEED))
     rng = random.Random(SEED)
     subjects()
     out = [f"# {__doc__.splitlines()[0]}", "", *topic_words(rng), *labels_section(rng)]

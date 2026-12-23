@@ -194,7 +194,6 @@ Score = mean over the names of the best-fitting label. Null 1: labels of other k
 | dakocth | 󿐉󿐐󿐢󿐔󿐌󿐣󿐏 | Na·KU·tʰ | 鬼桃 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku · Hakka tʰau Min tʰo Wu dɔ Cantonese tou Tang dɑw Dunhuang tʰiɦu |
 | okockhy | 󿐔󿐢󿐔󿐌󿐢󿐏󿐗 | ᴵKU·kʰiⁿ | 鬼卿 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku · Hakka kʰin Min kʰiŋ Cantonese hiŋ Tang kˠʰaŋ Dunhuang keŋ |
 | opaldaiin | 󿐔󿐡󿐐󿐚󿐉󿐐󿐀󿐀󿐁 | ᴵpa·l·Nian | 馬陸 | 1.00 | Hakka ma Min bɛ Wu mo Cantonese maa Tang ma Dunhuang ɦbaɦ · Hakka liuk Min liɔk Cantonese luk Tang lˠɨwk |
-
 # strict: one variety at a time, ranks instead of raw similarity
 
 ## A strict  section topic words, one variety at a time, rank among all characters
@@ -235,4 +234,76 @@ Calibration (plant/root/jar × herb names, planted names):
 | Cantonese | 0.729 | 32% | 0.502 | +1.6 | -0.6 |
 | Tang | 0.748 | 35% | 0.515 | +4.4 | +2.0 |
 | Dunhuang letters | 0.764 | 52% | 0.573 | +5.7 | +2.6 |
+# inventory: pharma label syllables against herb-name syllables
 
+Labels on the pharma pages (root and jar labels, Lf Lc Lp) against the syllables the 本草 herb names give through our key read backwards (each character spread over its best-fitting syllables in the variety). Both sides are divided by their baseline before comparing: label syllables by their frequency in the whole manuscript, herb syllables by what all medical characters (by frequency) give. Statistic: Jensen–Shannon divergence of the two adjusted distributions (smaller = closer), smoothing 0.5.
+z other labels / z running text: against 200 sets of zodiac, star and other labels, and of words from the running text of the same pharma pages, one per label with the same syllable count (positive = the pharma labels are closer to the herb names). z random words: the herb names against 50 sets of 535 random two-character words of the medical corpus (herb names left out), with the same pharma labels (positive = herb names closer than random words); the last column does the same for all other labels, to see whether a herb advantage is specific to the pharma labels. Only syllables seen at least 30 times in the manuscript and reachable from some character are compared.
+
+| variety | syllables compared | JSD pharma × herbs | z other labels | z running text | JSD with random words | z random words | z random words, other labels |
+|---|---|---|---|---|---|---|---|
+| Hakka | 171 | 0.3437 | -0.4 | -0.1 | 0.3256 | -3.4 | -1.8 |
+| Min 1604 | 158 | 0.4936 | +0.7 | -1.1 | 0.4458 | -10.7 | -8.8 |
+| Wu 1853 | 168 | 0.6061 | -1.5 | -2.1 | 0.5920 | -3.8 | -7.1 |
+| Cantonese | 148 | 0.4044 | +1.1 | +0.9 | 0.3987 | -1.2 | +1.7 |
+| Tang | 162 | 0.4178 | +0.5 | +0.9 | 0.4201 | +0.3 | -2.1 |
+| Dunhuang letters | 164 | 0.3861 | +0.8 | +3.0 | 0.3105 | -19.1 | -21.4 |
+
+### Syllables that drive it: enriched both in the pharma labels (against the manuscript) and in the herb names (against generic Chinese)
+
+**Hakka**
+
+| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
+|---|---|---|---|---|---|---|
+| rUˡ | otolarol (ᴵtU·la·rUˡ) | 󿐔󿐣󿐔󿐚󿐐󿐃󿐔󿐚 | 5 | 3.7 | 5.9 |  |
+| la | darolaly (Na·rU·la·liⁿ) | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 6 | 6.3 | 1.2 | 藜蓼蠟 |
+| rU | darolaly (Na·rU·la·liⁿ) | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 9 | 3.8 | 1.9 |  |
+| NUʳ | okeodor (ᴵKo·NUʳ) | 󿐔󿐢󿐆󿐔󿐉󿐔󿐃 | 3 | 1.6 | 3.5 | 母 |
+| ram | otoram (ᴵtU·ram) | 󿐔󿐣󿐔󿐃󿐐󿐄 | 5 | 3.3 | 1.4 |  |
+| pʰU | opchosam (ᴵpʰU·Sam) | 󿐔󿐡󿐌󿐏󿐔󿐊󿐐󿐄 | 3 | 2.6 | 1.7 | 蒲朴輔瓠符勃 |
+| NU | odory (ᴵNU·riⁿ) | 󿐔󿐉󿐔󿐃󿐗 | 7 | 3.0 | 1.3 | 木母幕莫目鶩 |
+| Nam | dam (Nam) | 󿐉󿐐󿐄 | 5 | 1.5 | 1.4 |  |
+
+**Min 1604**
+
+| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
+|---|---|---|---|---|---|---|
+| NU | odory (ᴵNU·riⁿ) | 󿐔󿐉󿐔󿐃󿐗 | 7 | 2.9 | 4.8 |  |
+| NUʳ | okeodor (ᴵKo·NUʳ) | 󿐔󿐢󿐆󿐔󿐉󿐔󿐃 | 3 | 1.5 | 4.8 |  |
+
+**Wu 1853**
+
+| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
+|---|---|---|---|---|---|---|
+| pʰiⁿ | ykocfhy (ŋ·KU·pʰiⁿ) | 󿐗󿐢󿐔󿐌󿐠󿐏󿐗 | 3 | 1.4 | 4.7 |  |
+
+**Cantonese**
+
+| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
+|---|---|---|---|---|---|---|
+| rUˡ | otolarol (ᴵtU·la·rUˡ) | 󿐔󿐣󿐔󿐚󿐐󿐃󿐔󿐚 | 5 | 3.4 | 4.4 |  |
+| rU | darolaly (Na·rU·la·liⁿ) | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 9 | 3.5 | 3.9 |  |
+| pʰU | opchosam (ᴵpʰU·Sam) | 󿐔󿐡󿐌󿐏󿐔󿐊󿐐󿐄 | 3 | 2.4 | 2.2 | 朴瓢 |
+| r | ddardsh (N·Na·r·N·Š) | 󿐉󿐉󿐐󿐃󿐉󿐊󿐏 | 7 | 1.4 | 2.7 | 涅 |
+| ram | otoram (ᴵtU·ram) | 󿐔󿐣󿐔󿐃󿐐󿐄 | 5 | 3.0 | 1.0 |  |
+| Nam | dam (Nam) | 󿐉󿐐󿐄 | 5 | 1.4 | 1.0 |  |
+
+**Tang**
+
+| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
+|---|---|---|---|---|---|---|
+| rUˡ | otolarol (ᴵtU·la·rUˡ) | 󿐔󿐣󿐔󿐚󿐐󿐃󿐔󿐚 | 5 | 3.6 | 6.8 | 蜀續 |
+| ra | okoraldy (ᴵKU·ra·liang) | 󿐔󿐢󿐔󿐃󿐐󿐚󿐉󿐗 | 15 | 7.6 | 1.7 | 石夕若酢麝 |
+| lU | salo (Sa·lU) | 󿐊󿐐󿐚󿐔 | 4 | 1.4 | 2.7 | 蔞鹵 |
+| ram | otoram (ᴵtU·ram) | 󿐔󿐣󿐔󿐃󿐐󿐄 | 5 | 3.2 | 1.1 | 蠶 |
+
+**Dunhuang letters**
+
+| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
+|---|---|---|---|---|---|---|
+| Na | dararda (Na·ra·r·Na) | 󿐉󿐐󿐃󿐐󿐃󿐉󿐐 | 21 | 2.5 | 7.5 | 麥 |
+| pʰiⁿ | ykocfhy (ŋ·KU·pʰiⁿ) | 󿐗󿐢󿐔󿐌󿐠󿐏󿐗 | 3 | 1.3 | 10.8 |  |
+| la | darolaly (Na·rU·la·liⁿ) | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 6 | 5.6 | 2.1 | 落蘿 |
+| ruan | yorain (ŋU·ruan) | 󿐗󿐔󿐃󿐐󿐀󿐁 | 4 | 3.0 | 2.1 |  |
+| NU | odory (ᴵNU·riⁿ) | 󿐔󿐉󿐔󿐃󿐗 | 7 | 2.7 | 2.3 | 木 |
+| ram | otoram (ᴵtU·ram) | 󿐔󿐣󿐔󿐃󿐐󿐄 | 5 | 2.9 | 1.7 | 湛 |
+| NUʳ | okeodor (ᴵKo·NUʳ) | 󿐔󿐢󿐆󿐔󿐉󿐔󿐃 | 3 | 1.4 | 2.3 | 木 |

@@ -113,3 +113,55 @@ Calibration: 40 planted herb names replace 40 root and jar labels.
 - The negative now holds per variety and with rank scores. No section and no label set prefers its own subject in any variety beyond the noise.  
 - The label test can see about 40 planted names among 224 labels against other labels, but hardly against scrambled labels.  
 - The one standing pattern: pharma labels share their syllable inventory with herb names. That is a lead worth a direct test: compare the syllable distribution of the pharma labels with that of the herb names, against the other labels.  
+
+## The lead tested directly: pharma label syllables against herb-name syllables (2026-12-23)  
+Asked for by the coordinator.  
+Command: `topic_labels.py --inventory`; the section is appended to topic_labels.out.  
+
+### Method  
+- Two sides are compared:  
+  - the 224 root and jar labels (Lf, Lc, Lp);  
+  - the syllables the 535 本草 herb names give when our key is read backwards: each character is spread over the syllables that fit it best in the variety.  
+- Each side is divided by its own baseline:  
+  - label syllables by their frequency in the whole manuscript (controls plain frequency);  
+  - herb syllables by what all medical characters give, weighted by frequency (controls what generic Chinese does through the key).  
+- Statistic: Jensen–Shannon divergence of the two adjusted distributions, over the 148–171 syllables seen at least 30 times in the manuscript.  
+  - A first run included the rare syllables. Their tiny baselines blew up the smoothed shares, so that run was discarded.  
+- Three controls:  
+  - other labels: zodiac, star and other labels, one per pharma label with the same syllable count (200 draws);  
+  - running text: words from the running text of the same pharma pages, matched the same way (200 draws);  
+  - random words: the herb names replaced by 50 sets of 535 random two-character words from the medical corpus, herb names left out. The last column does the same for all other labels.  
+
+### Results  
+Positive z = closer to the herb names.  
+
+| variety | JSD pharma × herbs | z other labels | z running text | z random words (pharma labels) | z random words (other labels) |  
+|---|---|---|---|---|---|  
+| Hakka | 0.344 | −0.4 | −0.1 | −3.4 | −1.8 |  
+| Min 1604 | 0.494 | +0.7 | −1.1 | −10.7 | −8.8 |  
+| Wu 1853 | 0.606 | −1.5 | −2.1 | −3.8 | −7.1 |  
+| Cantonese | 0.404 | +1.1 | +0.9 | −1.2 | +1.7 |  
+| Tang | 0.418 | +0.5 | +0.9 | +0.3 | −2.1 |  
+| Dunhuang letters | 0.386 | +0.8 | +3.0 | −19.1 | −21.4 |  
+
+- (C) Once manuscript frequency is controlled, the pharma labels' syllables are no closer to the herb names than other labels' are (z −1.5 to +1.1), nor than the running text of their own pages (−2.1 to +0.9).  
+  - The one exception, Dunhuang against running text (+3.0), is a single cell among 12.  
+- (C) It is not specific to herb names. Random medical words are as close or closer, for the pharma labels and for every other label alike (mostly strongly negative z in both columns).  
+- The herb advantage in the strict B test (pharma labels beat other labels, e.g. Tang +3.2) therefore came from plain syllable frequency, which that test did not control.  
+- Driving syllables (enriched on both sides, seen at least 3 times in the labels): few and rare, mostly r/l syllables. Herb characters are the ones whose best-fitting syllable this is; a blank cell means no herb character has it as its best.  
+
+| variety | our syllable | example EVA | glyphs | in labels | herb characters |  
+|---|---|---|---|---|---|  
+| Tang | rUˡ | otolarol | 󿐔󿐣󿐔󿐚󿐐󿐃󿐔󿐚 | 5 | 蜀 續 |  
+| Tang | ra | okoraldy | 󿐔󿐢󿐔󿐃󿐐󿐚󿐉󿐗 | 15 | 石 夕 若 酢 麝 |  
+| Hakka | la | darolaly | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 6 | 藜 蓼 蠟 |  
+| Hakka | NU | odory | 󿐔󿐉󿐔󿐃󿐗 | 7 | 木 母 幕 莫 目 鶩 |  
+| Hakka | pʰU | opchosam | 󿐔󿐡󿐌󿐏󿐔󿐊󿐐󿐄 | 3 | 蒲 朴 輔 瓠 符 勃 |  
+| Dunhuang | Na | dararda | 󿐉󿐐󿐃󿐐󿐃󿐉󿐐 | 21 | 麥 |  
+| Dunhuang | ruan | yorain | 󿐗󿐔󿐃󿐐󿐀󿐁 | 4 | (none) |  
+| Cantonese | rU | darolaly | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 9 | (none) |  
+
+- These counts are too small to carry anything. The full per-variety lists are in topic_labels.out.  
+
+### Verdict  
+The lead is closed. The pharma labels do not share a syllable inventory with herb names beyond what plain frequency explains, and herb names are not special against random medical words.  
