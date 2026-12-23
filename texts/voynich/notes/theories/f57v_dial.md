@@ -97,3 +97,10 @@ Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/sl
 - Very old: Qin bamboo slips from Liye (about 220 BC) already carry the table. Early versions start at 九九八十一, hence the name. It was learned by heart for over 1,500 years before the Voynich.  
 - Its lines name products as "factor factor result": 二五一十 (2·5 = 10), 三五十五 (3·5 = 15). It uses 二, not 兩.  
 - To check: do the other composite ring signs (󿑪 at 13, 󿑫 at 14, @172 at 17) contain parts we can read as factors? A writer who knew the chant might build numbers as products and spell the factors out.  
+
+## Slots 13, 14, 17 and the chant (C by eye, all four copies, 2026-12-23; probes/data/yale/slot13_14_top.png, slot14_{right,bottom,left}.png)  
+- **Arithmetic first:** 13 and 17 are prime, so the 九九歌 has no line for them. Only 14 = 二七 "two sevens" could be a product. 12 is already r, the unit "2" alone, so the ring isn't built from products throughout.  
+- **13 (@170):** a short bent stroke with a dot beside it, the same in all four copies. No Λ, no gallows. Nothing we can read as factors.  
+- **14 (@171):** a tall upright with a hook on top, a loop, a dark blob, and a "6"-like tail. The user reads it as two signs joined later, and the darker ink of the blob and the joining stroke supports that in all four copies. So don't read it as one composite. If it is two signs, each quarter has 18 units (beliefs.md: 󿑫 split), and the parts would be letters, not factors. The upright + loop looks like a gallows, and k (󿐢) = 7 would give 二七. That rests only on the shape, and the split already counts the parts as two slots.  
+- **17 (@172):** a short ⊥/T-like sign, clearly darker than its neighbours in every copy. It may also be added or retouched later.  
+- **Result:** the chant explains 10 only. 13 and 17 can't be products. 14 is better taken as two signs joined later than as 二七.  
