@@ -633,4 +633,5 @@ Marco claims long stays in the south: Hangzhou (Quinsai), Yangzhou, Fujian. Thes
 
 dary is 4 to 10 times more frequent on the astronomical pages than anywhere else. On f68v2 it labels a cluster of stars (choteey dary). The sound fits too. If d is read as t, dary reads "tari", close to Sanskrit and Hindi tārā "star", Middle Persian stārag and Persian sitāra. However, given the entropy, these can only be loans.  
 
-CURRENT STATUS: magic.md  - f57v ring, all four copies: the last sign @172 (slot 17) and the blob/joining stroke of @171 (slot 14) are in darker ink than their neighbours, so they are probably later work (by eye, Yale scan, 2026-12-23; notes/theories/f57v_dial.md)  
+CURRENT STATUS: magic.md  
+- f57v ring 2, measured (probes/ring_gaps.py, 2026-12-23): @172 (slot 17) is darker than its neighbours in only two of the four copies (quarters 2 and 3), and fainter in the other two. The dark blob of @171 (slot 14) is strong in quarters 1 and 2 only. @172 is not squeezed in: its gaps match the other gaps of the ring, so the first hand left room for it. The darker strokes look like re-inking or a fresh dip of the pen, not like later additions.  

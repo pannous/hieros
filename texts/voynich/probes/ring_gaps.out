@@ -1,0 +1,8 @@
+Q1 ink core (lower = darker): r 122  s13 150  s14 93  y 136  c 132  s17 146  o 140  l 138  d 130
+   gaps: r→s13 46  s13→s14 28  s14→y 23  y→c 36  c→s17 33  s17→o 44  o→l 37  l→d 46
+Q2 ink core (lower = darker): r 121  s13 141  s14 84  y 118  c 124  s17 86  o 99  l 116  d 84
+   gaps: r→s13 21  s13→s14 42  s14→y 22  y→c 36  c→s17 23  s17→o 21  o→l 9  l→d 36
+Q3 ink core (lower = darker): r 123  s13 150  s14 112  y 140  c 144  s17 66  o 119  l 122  d 114
+   gaps: r→s13 16  s13→s14 10  s14→y 12  y→c 21  c→s17 26  s17→o 9  o→l 1  l→d 6
+Q4 ink core (lower = darker): r 120  s13 149  s14 108  y 145  c 158  s17 158  o 115  l 133  d 108
+   gaps: r→s13 36  s13→s14 21  s14→y 29  y→c 21  c→s17 51  s17→o 132  o→l 34  l→d 54

@@ -101,8 +101,8 @@ Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/sl
 ## Slots 13, 14, 17 and the chant (C by eye, all four copies, 2026-12-23; probes/data/yale/slot13_14_top.png, slot14_{right,bottom,left}.png)  
 - **Arithmetic first:** 13 and 17 are prime, so the 九九歌 has no line for them. Only 14 = 二七 "two sevens" could be a product. 12 is already r, the unit "2" alone, so the ring isn't built from products throughout.  
 - **13 (@170):** a short bent stroke with a dot beside it, the same in all four copies. No Λ, no gallows. Nothing we can read as factors.  
-- **14 (@171):** a tall upright with a hook on top, a loop, a dark blob, and a "6"-like tail. The user reads it as two signs joined later, and the darker ink of the blob and the joining stroke supports that in all four copies. So don't read it as one composite. If it is two signs, each quarter has 18 units (beliefs.md: 󿑫 split), and the parts would be letters, not factors. The upright + loop looks like a gallows, and k (󿐢) = 7 would give 二七. That rests only on the shape, and the split already counts the parts as two slots.  
-- **17 (@172):** a short ⊥/T-like sign, clearly darker than its neighbours in every copy. It may also be added or retouched later.  
+- **14 (@171):** a tall upright with a hook on top, a loop, a dark blob, and a "6"-like tail. The user reads it as two signs joined later, The blob is dark in quarters 1 and 2 only (measured, see below), so the ink alone doesn't show a later join. So don't read it as one composite. If it is two signs, each quarter has 18 units (beliefs.md: 󿑫 split), and the parts would be letters, not factors. The upright + loop looks like a gallows, and k (󿐢) = 7 would give 二七. That rests only on the shape, and the split already counts the parts as two slots.  
+- **17 (@172):** a short ⊥/T-like sign. My first look said it was darker in every copy; measured, it is darker in quarters 2 and 3 only (see below).  
 - **Result:** the chant explains 10 only. 13 and 17 can't be products. 14 is better taken as two signs joined later than as 二七.  
 
 ## Why join two signs and add one at the end? (U theories, 2026-12-23)  
@@ -110,5 +110,18 @@ Count: today 17 units per quarter. Take away the later @172 and undo the join at
 1. **Alphabet reform (preferred).** Two letters seen as one sound become one letter (a digraph, as ch, aiin or Latin I/J, U/V), and a missing sign goes at the end. New letters always go at the end of an alphabet: Latin added Y and Z there, and Greek added Υ Φ Χ Ψ Ω.  
 2. **Medieval abecedary tail.** Latin alphabet lists of the time end "… x y z & ꝯ ꝫ": et, con and est signs after the letters ("and per se and"). The Tironian et ⁊ is a short 7/⊤-shaped stroke, close to the dark ⊥/T of @172, and it comes right after y in those lists (y z ⁊). If so, @172 = ⁊ "and" was added by someone who knew Latin abecedaries. Check by eye: compare @172 with ⁊ in a 15th-century hand.  
 3. **Aligning with another list.** The reviser made the ring agree with a second order (the f49v column or the inner ring) so that y lands on 15 and c on 16. Weak: the f49v column has y = 3.  
-4. **Retouching only.** The darker ink is a later re-inking of faded strokes, with no change to the content. Against: it hits exactly the two odd signs, in all four copies.  
+4. **Retouching only.** The darker ink is a later re-inking of faded strokes, with no change to the content. Measured (below), this now fits best.  
 5. **(U, user) Add to 18, then back to 17.** A reviser first added @172 to reach 18, for the reasons we had (18 hou per season). Then they saw another list with only 17 entries, and joined two signs to get back to 17. The innermost ring is a candidate for that list: o v l r m aiin d @170 c f s y l k x l r @171 is 17 single letters plus aiin. Tests: is @172 squeezed into space the first hand didn't leave for it? Are the join and @172 the same ink? The ink alone can't show which came first.  
+
+## Measured: spacing and ink of slots 12–17 (C, 2026-12-23; probes/ring_gaps.py → .out, picture probes/data/yale/ring/slots12_17_four_quarters.png)  
+The ring was unrolled into a flat band; ink core = darkest 6 % of each sign (lower = darker).  
+| quarter | s14 | y | c | s17 | o | gap c→s17 | gap s17→o |  
+|---|---|---|---|---|---|---|---|  
+| 1 (top) | 93 | 136 | 132 | 146 | 140 | 33 | 44 |  
+| 2 (right) | 84 | 118 | 124 | **86** | 99 | 23 | 21 |  
+| 3 (bottom) | 112 | 140 | 144 | **66** | 119 | 26 | 9 |  
+| 4 (left) | 108 | 145 | 158 | 158 | 115 | 51 | (ring start) |  
+- **@172 is dark in two copies, faint in two.** A later hand adding the sign would have done all four. More likely the first hand wrote it, and two copies were re-inked, or the pen had just been dipped.  
+- **No squeeze.** The gaps around @172 match the rest of the ring (9–51 px, depending on the quarter). Room for it was planned.  
+- **Slot 14:** the dark blob is strong in quarters 1 and 2 only. A filled blob always measures darker than a line, so ink can't show a join here.  
+- **Consequence:** neither "joined later" nor "added later" is supported by ink or spacing. Theories 1, 2 and 5 above lose their main fact. Theory 4 (re-inking) fits.  
