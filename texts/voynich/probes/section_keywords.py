@@ -2,15 +2,19 @@
 """Words typical of each section, compared only with other sections of the same Currier language, so that A/B does not pass for subject.
 Score = log-odds of the word against the rest of its language, shrunk by the overall frequency, in standard deviations (Monroe's 'fighting words');
 a word must stand on several pages. Then qol: pages, hands, neighbours, place in the line.
+First, simpler lists per section in page order (user 2026-12-23): plain counts, and tf-idf with pages as documents.
 usage: PYTHONPATH=. python3 section_keywords.py"""
 import math
 import re
 from collections import Counter, defaultdict
 
+from homonyms import glyphs
+from read_aloud import shown
 from voynich_corpus import tokens
 
 SECTIONS = {"H": "herbal", "P": "pharma", "S": "stars", "B": "bath", "T": "text", "C": "cosmological", "A": "sky", "Z": "zodiac"}
 MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
+PLAIN_TOP = 12  # words per section in the page-order lists
 PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
 
 
@@ -24,8 +28,30 @@ def log_odds(own, rest):
     return scores
 
 
+def labelled(w, n):
+    return f"{w} {glyphs(w)} {shown(w)} {n}"
+
+
+def page_order_lists(words):
+    """each section where it first appears in the manuscript: its most frequent words, then its tf-idf words (idf over all pages)"""
+    counts, word_pages, all_pages, section_pages = defaultdict(Counter), defaultdict(set), set(), defaultdict(set)
+    for t in words:
+        counts[t.I][t.word] += 1
+        word_pages[t.word].add(t.folio)
+        all_pages.add(t.folio)
+        section_pages[t.I, t.word].add(t.folio)
+    for section, own in counts.items():  # dicts keep first-seen order = page order
+        idf = {w: math.log(len(all_pages) / len(word_pages[w])) for w in own}
+        tfidf = sorted((w for w in own if len(section_pages[section, w]) >= MIN_PAGES), key=lambda w: -own[w] * idf[w])
+        print(f"{SECTIONS[section]} ({own.total()} words, {len({p for (s, _), ps in section_pages.items() if s == section for p in ps})} pages)")
+        print("   count:  " + "  ".join(labelled(w, n) for w, n in own.most_common(PLAIN_TOP)))
+        print("   tf-idf: " + "  ".join(labelled(w, own[w]) for w in tfidf[:PLAIN_TOP]))
+    print()
+
+
 def main():
     words = [t for t in tokens() if re.fullmatch("[a-z]+", t.word)]
+    page_order_lists(words)
     groups, pages = defaultdict(Counter), defaultdict(set)
     for t in words:
         groups[t.L, t.I][t.word] += 1
