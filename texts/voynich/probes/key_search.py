@@ -12,9 +12,10 @@ a calibration: half B of the old texts written as Hakka, read through a random w
 --dialect (v2, user 2026-12-23: "create our own theory of a now lost dialect"): the key stays fixed and the dialect is searched.
 A lost dialect = the original letter spellings (Dunhuang Tibetan letters, else Old Uyghur letters, else Late Tang 中唐) plus
 sound changes: many-to-one rules on their onsets, medials, nuclei, codas and endings. The score is the gain OVER SHUFFLED
-READINGS (the same rules on characters whose readings are shuffled), so merging classes no longer pays. Controls: the Voynich
-with syllables shuffled within lines, a text written through a random wrong dialect (must be recovered), and half B of the old
-texts written as Hakka (a real dialect, reached from the Dunhuang spellings by sound changes).
+READINGS (the same rules on characters whose readings are shuffled), so merging classes no longer pays. v3: the shuffles are
+drawn afresh every round and a rule must also raise the raw gain, so the search cannot win by lowering one fixed baseline.
+Controls: the Voynich with syllables shuffled within lines (12 runs, for a z), a text written through a random wrong dialect
+(its planted rules must be recovered), and half B of the old texts written as Hakka.
 usage: PYTHONPATH=. python3 key_search.py [--dialect]   (writes key_search.out; about half an hour each)"""
 import multiprocessing
 import random
@@ -39,12 +40,14 @@ BLOCK_LINES = 40  # Voynich lines alternate between the fit and the test half in
 SEED = 7
 OUT = Path(__file__).with_suffix(".out")
 DIALECT_FLAG = "--dialect"
-DIALECT_HEADER = "# v2: a lost dialect searched against shuffled readings"
+DIALECT_HEADER = "# v3: a lost dialect against fresh shuffled readings each round; the raw gain must rise too"
+DIALECT_SHUFFLED_STREAMS = 12  # shuffled-line controls, enough for a z
 SOURCES = ("D", "U", "Late Tang")  # first spelling found wins: original letters before the reconstruction
 SOURCE_VARIETY = "D"  # the variety label passed to similarity (no southern onset extras)
 DIALECT_PARTS = ("onset", "medial", "nucleus", "coda", "stop")
 MIN_VALUE_SHARE = .002  # a source value must cover this share of the text's characters to get its own rule
-READING_SHUFFLES = 3
+READING_SHUFFLES = 3  # drawn afresh every round, so no rule can be tuned to one permutation
+TEST_READING_SHUFFLES = 10  # a separate fixed set, used only to report the test score
 DIALECT_ROUNDS = 20
 WRONG_DIALECT_MOVES = 6
 MEDIAL_SPELLING = {"": "", "i": "j", "u": "w", "y": "jw"}
@@ -217,7 +220,8 @@ class DialectFitter:
         self.pa = np.array([a for run in runs for a in run[:-1]])
         self.pb = np.array([b for run in runs for b in run[1:]])
         real = np.array([index[source[c][0]] for c in chars])
-        self.assignments = [real] + [rng.permutation(real) for _ in range(READING_SHUFFLES)]
+        self.real = real
+        self.test_shuffles = self.shuffles(rng, TEST_READING_SHUFFLES)
         mass = np.bincount(real[self.uni], minlength=len(self.tuples))
         self.values = {}
         for k, part in enumerate(DIALECT_PARTS):
@@ -260,36 +264,46 @@ class DialectFitter:
         return [float(np.log2((pairs[a * size + b] + CONTEXT_PRIOR * unigram[b]) / ((rows[a] + CONTEXT_PRIOR) * unigram[b])).mean())
                 for a, b in streams]
 
-    def scores(self, best, streams):
-        """per stream: (gain under the real readings, mean gain under shuffled readings)"""
-        gains = [self.gains(best[p], streams) for p in self.assignments]
-        return [(gains[0][s], sum(g[s] for g in gains[1:]) / READING_SHUFFLES) for s in range(len(streams))]
+    def shuffles(self, rng, count):
+        return [rng.permutation(self.real) for _ in range(count)]
+
+    def scores(self, best, streams, shuffles):
+        """per stream: (gain under the real readings, mean gain under the shuffled readings)"""
+        real = self.gains(best[self.real], streams)
+        shuffled = [self.gains(best[p], streams) for p in shuffles]
+        return [(real[s], sum(g[s] for g in shuffled) / max(len(shuffles), 1)) for s in range(len(streams))]
 
     def moves(self, rules):
         return [(part, a, b) for part in DIALECT_PARTS for a in self.values[part] for b in self.values[part]
                 if b != rules.get((part, a), a)]
 
 
-def dialect_search(fitter, fit, test, start, log):
-    """greedy over single rules, scored on the fit half by gain over shuffled readings"""
+def dialect_search(fitter, fit, test, start, log, rng):
+    """greedy over single rules on the fit half: a rule must raise the gain over this round's fresh shuffled readings
+    and the raw gain as well"""
     rules = dict(start)
     fitter.base = fitter.best_under(rules)
-    (real, base), (test_real, test_base) = fitter.scores(fitter.base, [fit, test])
-    history = [("start", real - base, test_real - test_base, test_real)]
-    current = real - base
+    (real, _), = fitter.scores(fitter.base, [fit], [])
+    (test_real, test_base), = fitter.scores(fitter.base, [test], fitter.test_shuffles)
+    history = [("start", float("nan"), test_real - test_base, test_real)]
     for _ in range(DIALECT_ROUNDS):
-        scored = []
+        shuffles = fitter.shuffles(rng, READING_SHUFFLES)
+        (_, base), = fitter.scores(fitter.base, [fit], shuffles)
+        current, scored = real - base, []
         for part, a, b in fitter.moves(rules):
             trial = rules | {(part, a): b}
-            (r, s), = fitter.scores(fitter.best_under(trial, (part, a)), [fit])
-            scored.append((r - s, (part, a, b)))
-        value, (part, a, b) = max(scored)
+            (r, s), = fitter.scores(fitter.best_under(trial, (part, a)), [fit], shuffles)
+            if r - real >= MIN_IMPROVEMENT:
+                scored.append((r - s, r, (part, a, b)))
+        if not scored:
+            break
+        value, raw, (part, a, b) = max(scored)
         if value - current < MIN_IMPROVEMENT:
             break
         rules[(part, a)] = b
         fitter.base = fitter.best_under(rules)
-        current = value
-        (test_real, test_base), = fitter.scores(fitter.base, [test])
+        real = raw
+        (test_real, test_base), = fitter.scores(fitter.base, [test], fitter.test_shuffles)
         shown = (lambda v: ENDING_NAMES[v]) if part == "stop" else (lambda v: v or "∅")
         history.append((f"{part} {shown(a)} → {shown(b)}", value, test_real - test_base, test_real))
         print(f"  {log}: {history[-1][0]} fit {value:+.4f} test {history[-1][2]:+.4f}", file=sys.stderr, flush=True)
@@ -302,7 +316,7 @@ SHARED = None  # (fitter, streams), set before the worker processes fork
 def stream_search(index):
     fitter, streams = SHARED
     name, (fit, test) = streams[index]
-    return dialect_search(fitter, fit, test, {}, name)[1]
+    return dialect_search(fitter, fit, test, {}, name, np.random.default_rng(SEED + index))
 
 
 def dialect_main():
@@ -316,7 +330,7 @@ def dialect_main():
     rng = random.Random(SEED)
     fitter = DialectFitter(source, ordered, half_a, np.random.default_rng(SEED))
     real = [pair_arrays(h, position) for h in voynich_runs(vocabulary)]
-    shuffled = [[pair_arrays(h, position) for h in voynich_runs(vocabulary, rng)] for _ in range(SHUFFLED_STREAMS)]
+    shuffled = [[pair_arrays(h, position) for h in voynich_runs(vocabulary, rng)] for _ in range(DIALECT_SHUFFLED_STREAMS)]
     length = len(real[0][0]) + len(real[1][0])
     chars = sorted(source)
 
@@ -336,19 +350,30 @@ def dialect_main():
     streams += [("calibration: text through a wrong dialect", fake_halves(wrong_map)), ("calibration: text as Hakka", fake_halves(hakka_map))]
     lines = [DIALECT_HEADER, f"source spellings: {len(source)} characters (Dunhuang letters, else Uyghur letters, else Late Tang); "
              f"{len(fitter.tuples)} distinct spellings; rule values per part: " + ", ".join(f"{p} {len(v)}" for p, v in fitter.values.items()),
-             "score = gain under the real readings − mean gain under shuffled readings (bits per syllable); test gain = raw gain on the test half", "",
-             f"{'stream':44} | {'fit before':>10} | {'fit after':>9} | {'test before':>11} | {'test after':>10} | {'test Δ':>7} | {'raw test after':>14}"]
+             f"test score = gain under the real readings − mean gain under {TEST_READING_SHUFFLES} fixed shuffled readings on the test half "
+             "(bits per syllable); raw = gain under the real readings alone", "",
+             f"{'stream':44} | {'rules':>5} | {'test before':>11} | {'test after':>10} | {'test Δ':>7} | {'raw before':>10} | {'raw after':>9}"]
     global SHARED
     SHARED = fitter, streams
-    with multiprocessing.get_context("fork").Pool(len(streams)) as pool:
+    with multiprocessing.get_context("fork").Pool(min(len(streams), multiprocessing.cpu_count())) as pool:
         results = pool.map(stream_search, range(len(streams)))
-    report = []
-    for (name, _), history in zip(streams, results):
-        lines.append(f"{name:44} | {history[0][1]:+10.4f} | {history[-1][1]:+9.4f} | {history[0][2]:+11.4f} | {history[-1][2]:+10.4f} | "
-                     f"{history[-1][2] - history[0][2]:+7.4f} | {history[-1][3]:+14.4f}")
-        report += [f"## {name}: rules found (fit score, test score, raw test gain)"] + [f"  {n}: {f:+.4f} {t:+.4f} {r:+.4f}" for n, f, t, r in history] + [""]
+    report, deltas = [], []
+    for (name, _), (rules, history) in zip(streams, results):
+        delta = history[-1][2] - history[0][2]
+        deltas.append(delta)
+        lines.append(f"{name:44} | {len(rules):5} | {history[0][2]:+11.4f} | {history[-1][2]:+10.4f} | {delta:+7.4f} | "
+                     f"{history[0][3]:+10.4f} | {history[-1][3]:+9.4f}")
+        report += [f"## {name}: rules found (fit score over this round's shuffles, test score, raw test gain)"]
         if name.startswith("calibration: text through"):
-            report.insert(len(report) - len(history) - 1, "  wrong dialect used: " + ", ".join(f"{p} {a or '∅'} → {b or '∅'}" for (p, a), b in wrong.items()))
+            found = [f"{p} {a or '∅'} → {b or '∅'}" for (p, a), b in wrong.items() if rules.get((p, a)) == b]
+            report += ["  wrong dialect used: " + ", ".join(f"{p} {a or '∅'} → {b or '∅'}" for (p, a), b in wrong.items()),
+                       f"  recovered: {len(found)} of {len(wrong)}: " + ", ".join(found)]
+        report += [f"  {n}: {f:+.4f} {t:+.4f} {r:+.4f}" for n, f, t, r in history] + [""]
+    controls = deltas[1:1 + DIALECT_SHUFFLED_STREAMS]
+    mean = sum(controls) / len(controls)
+    spread = (sum((d - mean) ** 2 for d in controls) / (len(controls) - 1)) ** .5
+    lines.append(f"Voynich test Δ {deltas[0]:+.4f} vs shuffled-line controls {mean:+.4f} ± {spread:.4f} (max {max(controls):+.4f}): "
+                 f"margin {deltas[0] - mean:+.4f}, z {(deltas[0] - mean) / spread:+.1f}, rank {1 + sum(c >= deltas[0] for c in controls)} of {len(controls) + 1}")
     old = OUT.read_text().split(DIALECT_HEADER)[0].rstrip() if OUT.exists() else ""
     OUT.write_text(old + "\n\n" + "\n".join(lines + [""] + report) + "\n")
     print(OUT.read_text().split(DIALECT_HEADER)[1])

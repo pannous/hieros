@@ -75,3 +75,35 @@ Here the key stays fixed and the dialect is searched.
   - The margin over shuffled lines is small, the raw gain stays far below zero, and the rules show no phonetic sense.  
   - Weakened, not rejected: the search only tries single substitutions, with a bigram model trained on medical prose.  
 - **Open:** score against fresh shuffles in each round, and require the raw gain to rise as well, so the baseline cannot be gamed.  
+
+# v3: fresh shuffles each round, raw gain must rise, 12 controls (2026-12-23)  
+Changes from v2:  
+- Every round draws 3 new shuffled readings to score the moves.  
+- A rule is only taken if the raw gain on the fit half rises as well.  
+- The reported test score uses a separate fixed set of 10 shuffled readings.  
+- There are 12 shuffled-line controls.  
+
+## Result (test score = gain over shuffled readings on half B, bits per syllable)  
+| stream | rules | test Δ | raw gain before → after |  
+|---|---|---|---|  
+| Voynich | 17 | +0.26 | −2.41 → −2.14 |  
+| shuffled within lines (12 runs) | 15–20 | +0.16 to +0.46 (mean +0.30 ± 0.11) | −2.55 → −2.32 typical; 3 runs reach −1.1 to −1.35 |  
+| calibration: wrong dialect | 7 | +0.20 | +0.02 → +0.10 |  
+| calibration: Hakka | 17 | +0.94 | −1.21 → −0.59 |  
+
+## Reading  
+- **The v2 margin was an artifact.**  
+  - With fresh shuffles the Voynich sits in the middle of its controls: margin −0.05, z −0.4, rank 7 of 13.  
+  - Three shuffled runs beat the real text clearly, in raw gain too.  
+- **No rule survives as Voynich-specific.**  
+  - The rules that recur from v2 are ɑ→ɨ (again the first rule), pʰ→n, b→z, dz→z and ŋ→l.  
+  - ɑ→ɨ is also the first rule in 6 of the 12 controls. "Open → stopped" from v2 did not come back.  
+  - The rest are onset mergers without direction: r→tsʰ, g→dz, f→tʰ, m→l/ts/∅, p→l, f→l, z→pʰ, l→ɖ, t→tsʰ, d→h.  
+- **The calibration recovers fewer planted rules: 1 of 6 (a→ɑ).**  
+  - The planted rules were n→f, g→ts, ɨ→o, l→d, a→ɑ, b→s.  
+  - Many-to-one rules are not identifiable: other merges reach the same Voynich syllable (the search took g→f instead of g→ts).  
+  - The calibration also starts near its ceiling (raw +0.02), so there is little room to show recovery.  
+  - The Hakka calibration shows the power of the search: Δ +0.94, three times the Voynich and twice the best control.  
+- **(U) Verdict:** no lost dialect reached by free sound changes from the Dunhuang or Uyghur letter spellings reads the Voynich better than its own line-shuffled versions.  
+  - Weakened: single substitutions with a bigram model trained on medical prose.  
+- **Oddity:** shuffled runs 1, 10 and 11 reach raw gains near −1.2, far above the real text. The search seems to find rules that suit within-line shuffled order. Not investigated.  
