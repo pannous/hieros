@@ -35,7 +35,7 @@ WORDS = {
     "東": (["oteody", "oteeody"], "east; or 冬 winter, the same sound in all six dialects", "sound fits well, meaning not shown, theories/planet_labels.md"),
     "青": (["chedy", "cheedy"], "blue-green (青龍 east dragon); ch = tsʰ/tɕʰ, cheedy = HEng ≈ qing", "user's question 四象, theories/directions.md"),
     "白": (["pal", "par", "qopal"], "white (白虎 west tiger); stopped -k = -l; same spellings as 北", "user's question 四象, theories/directions.md"),
-    "虎": (["cho", "chy", "chol"], "tiger; ch alone = h, Hakka/Cantonese fu", "user's question 四象, theories/directions.md"),
+    "虎": (["cho", "chy", "chor"], "tiger; ch alone = h, Hakka/Cantonese fu; open syllable, so -r not -l", "user's question 四象, theories/directions.md"),
     "朱": (["ky", "oky", "qoky"], "vermilion (朱雀 south bird); k = plain ts", "user's question 四象, theories/directions.md"),
     "雀": (["chal", "chol"], "sparrow, bird; ch = tsʰ, -l = stopped -k", "user's question 四象, theories/directions.md"),
     "玄": (["chaiin", "chain"], "dark (玄武 north tortoise); ch = h, aiin = ian", "user's question 四象, theories/directions.md"),

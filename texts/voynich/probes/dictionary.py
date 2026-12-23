@@ -4,6 +4,8 @@ Each row: EVA, glyphs, our reading, count, sections, candidate characters with c
 usage: PYTHONPATH=. python3 dictionary.py   (writes notes/dictionary.md; add words and certainty in homonyms.py)"""
 from collections import Counter, defaultdict
 
+from chinese_varieties import readings
+
 from homonyms import CERTAINTY, NOTE, SPECULATIVE, WORDS, glyphs
 from read_aloud import shown
 from voynich_corpus import tokens
@@ -18,15 +20,29 @@ NUMERALS = [(1, "o", "o", "一", "alone o = ᴵ = y + i = yī; first letter = 1 
             (11, "t", "", "十一", "one-one"), (12, "r", "", "十二", "the unit 2 alone"), (13, "@170", "", "十三", ""), (14, "@171", "", "十四", "two signs joined?"),
             (15, "y", "", "十五", "column 3, offset 12"), (16, "c", "", "十六", "column 4, offset 12"), (17, "@172", "", "十七", "darker in two of four copies")]
 RING_ONLY_GLYPHS = {"@169": "\U000ff469", "@170": "\U000ff46a", "@171": "\U000ff46b"}  # as written in theories/f57v_dial.md; @172 has no font glyph yet
+# -l = stopped syllable (-p/-t/-k), -r = open (user 2026-12-23); a candidate whose old/southern reading disagrees is flagged and ranked last
+STOPPED_READINGS = ("db:ct", "盛唐.tsv")  # Cantonese, Tang: stopped if either ends in a stop
+STOP_FINALS = tuple("ptk")
+ENDING_WANTS_STOP = {"l": True, "r": False}
+ENDING_MISMATCH = "✗"
 SECTION_NAMES = {"H": "herbal", "P": "pharma", "S": "recipes", "B": "baths", "T": "text", "C": "cosmo", "A": "astro", "Z": "zodiac"}
+
+
+def is_stopped(character, tables=tuple(readings(t) for t in STOPPED_READINGS)):
+    return any(table.get(character, "").endswith(STOP_FINALS) for table in tables)
+
+
+def ending_fits(word, character):
+    wants = ENDING_WANTS_STOP.get(word[-1:])
+    return wants is None or is_stopped(character) == wants
 
 
 def senses():
     out = defaultdict(list)
     for character, (words, english, standing) in WORDS.items():
         for w in words:
-            out[w].append(f"{CERTAINTY.get(character, SPECULATIVE)}{character} {english.split(';')[0]} ({standing.split(',')[0]})")
-    return out
+            out[w].append((not ending_fits(w, character), f"{'' if ending_fits(w, character) else ENDING_MISMATCH}{CERTAINTY.get(character, SPECULATIVE)}{character} {english.split(';')[0]} ({standing.split(',')[0]})"))
+    return {w: [gloss for _, gloss in sorted(glosses, key=lambda g: g[0])] for w, glosses in out.items()}
 
 
 def sign(eva):
@@ -47,14 +63,14 @@ def main():
     meaning = senses()
     words = sorted(set(meaning) | {w for w, _ in counts.most_common(MOST_FREQUENT)}, key=lambda w: -counts[w])
     rows = ["# Voynich dictionary (tentative)",
-            "Written by probes/dictionary.py from homonyms.py WORDS and CERTAINTY; edit there and rerun. Everything here is speculative. Marks per gloss: no mark = best lead, **~** possible, **?** long shot. — = no candidate yet.  ",
+            "Written by probes/dictionary.py from homonyms.py WORDS and CERTAINTY; edit there and rerun. Everything here is speculative. Marks per gloss: no mark = best lead, **~** possible, **?** long shot. — = no candidate yet. **✗** = the ending disagrees: -l wants a stopped syllable (-p/-t/-k in Cantonese or Tang), -r an open one; listed last.  ",
             "Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/ʂ/ɕ, E = e/i, N = n or m), rhymes in pinyin.", "",
             "| EVA | glyphs | reading | count | where | candidates |", "|---|---|---|---|---|---|"]
     for w in words:
         where = ", ".join(SECTION_NAMES.get(s, s) for s, _ in sections[w].most_common(SECTIONS_SHOWN))
-        rows.append(f"| {w} | {glyphs(w)} | {shown(w)} | {counts[w]} | {where} | {'<br>'.join(meaning[w]) or '—'} |")
+        rows.append(f"| {w} | {glyphs(w)} | {shown(w)} | {counts[w]} | {where} | {'<br>'.join(meaning.get(w, [])) or '—'} |")
     OUT.write_text("\n".join(rows + numeral_rows()) + "\n")
-    print(f"{len(words)} words, {sum(1 for w in words if meaning[w])} with candidates -> {OUT}")
+    print(f"{len(words)} words, {sum(1 for w in words if meaning.get(w))} with candidates -> {OUT}")
 
 
 if __name__ == "__main__":
