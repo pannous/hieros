@@ -36,7 +36,13 @@ CODA_SIMILARITY = {"n": {"n": 1, "ŋ": .7, "~": .8, "m": .6}, "ŋ": {"ŋ": 1, "n
                    "i": {"i": 1, "": .6, "u": .4}, "u": {"u": 1, "": .6, "i": .4}}
 MISSING = .05  # any pair no table names
 MIN_SIMILARITY = .35  # a character below this is no candidate
-STOPPED_SIMILARITY = {(True, True): 1, (False, False): 1, (True, False): .1, (False, True): .1}
+# -l stopped / -r open is a hint, not a law (user 2026-12-23: "way too harsh … just an idea, a hint"):
+# a marked ending that disagrees costs a little, an unmarked syllable says nothing about a stop
+STOP_HINT = .7
+def stop_similarity(ending, stopped):
+    if ending is None or ending == "nasal":
+        return 1
+    return 1 if (ending == "stop") == stopped else STOP_HINT
 ENDING_MARKS = {"ˡ": "stop", "ᵗ": "stop", "ʳ": "open", "ⁿ": "nasal"}
 # their onset (plain spelling, aspiration as h) by our onset class
 ONSET_SIMILARITY = {
@@ -165,7 +171,7 @@ def parts(sound, variety, reading, stopped):
     found.append(("vowel", vowel or "∅", nucleus or "∅", vowel_similarity(vowel, nucleus, medial, their_medial)))
     expected = coda or glide or (ending if ending in ("nasal", "open") else "open" if ending != "stop" else "")
     found.append(("coda", expected or "stop", their_coda or "∅", CODA_SIMILARITY[expected or "open"].get(their_coda, MISSING)))
-    found.append(("stop", "stop" if ending == "stop" else "no stop", "stop" if stopped else "no stop", STOPPED_SIMILARITY[ending == "stop", stopped]))
+    found.append(("stop", ending or "unmarked", "stop" if stopped else "no stop", stop_similarity(ending, stopped)))
     return tuple(found)
 
 
