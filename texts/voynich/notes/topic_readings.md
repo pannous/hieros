@@ -38,10 +38,16 @@ All uncertain; none of this is in beliefs.md.
 | daiin | 󿐉󿐐󿐀󿐀󿐁 | Nian | 年 year | ☆ Cantonese nin, Wu ɲieŋ |  
 | kchy, qokchy | 󿐢󿐌󿐏󿐗 | Kʰiⁿ | 芹 celery / 輕 light | ★ Min kʰin |  
 | shy | 󿐊󿐏󿐗 | Šiⁿ | 辛 pungent | ★ Min, Hakka sin |  
-| chaiin | 󿐌󿐏󿐐󿐀󿐀󿐁 | Hian | 莧 amaranth / 鮮 fresh | ☆ Hakka han |  
+| chaiin | 󿐌󿐏󿐐󿐀󿐀󿐁 | Hian | 莧 amaranth / 羶 rank smell | ☆ 莧 Hakka han; ★ 羶 Min today hian |  
 | dain | 󿐉󿐐󿐀󿐁 | Nuan | 暖 warm | ★ Tang nwɑn |  
 
 輕身延年 (the 本草 stock phrase) as kchy … shey … daiin: not supported. daiin follows kchy within 3 words 12 times in 81, about chance, and shey never does.  
+
+## Herbal B  
+
+| EVA | glyphs | reading | character | dialect fit |  
+|---|---|---|---|---|  
+| chdy | 󿐌󿐏󿐉󿐗 | Hiang | 香 fragrant, smell (classical: 本草 lists 香/臭) | ★ Min 1604 hiɔŋ, Hakka hioŋ, Wu ɕiɑŋ |  
 
 ## Pharma A: preparing drugs (the -eo- family)  
 
