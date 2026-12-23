@@ -1,42 +1,42 @@
 clean endings (-ng, -ian, -uan): ending the same in Mandarin, Old Mandarin 1324, Tang, Cantonese
-EVA	glyphs	reading	count	section	candidates
-daiin	󿐉󿐐󿐀󿐀󿐁	Nian	849	herbal	年 nian / 面 mian / 麵 mian / 免 mian / 眠 mian / 綿 mian
-chedy	󿐌󿐏󿐆󿐉󿐗	Heng	507	bath	成 cheng / 形 xing (ONTKn) / 清 qing / 盛 sheng (O) / 情 qing / 請 qing / 青 qing / 承 cheng
-aiin	󿐐󿐀󿐀󿐁	yan	505	zodiac	眼 yan / 言 yan / 研 yan / 演 yan / 煙 yan / 延 yan / 緣 yuan (OKn) / 顏 yan
-shedy	󿐊󿐏󿐆󿐉󿐗	Šeng	435	bath	生 sheng / 行 xing / 形 xing / 勝 sheng / 升 sheng / 盛 sheng / 聲 sheng / 性 xing
-qokeedy	󿐝󿐔󿐢󿐆󿐆󿐉󿐗	KEng	307	bath	經 jing / 正 zheng / 政 zheng / 更 geng / 精 jing / 證 zheng / 靜 jing / 驚 jing
-qokedy	󿐝󿐔󿐢󿐆󿐉󿐗	Keng	276	bath	經 jing / 正 zheng / 政 zheng / 更 geng / 精 jing / 證 zheng / 靜 jing / 驚 jing
-qokaiin	󿐝󿐔󿐢󿐐󿐀󿐀󿐁	Kian	265	bath	間 jian / 見 jian / 堅 jian / 戰 zhan (ONn) / 建 jian / 肩 jian / 簡 jian / 健 jian
-okaiin	󿐔󿐢󿐐󿐀󿐀󿐁	ᴵKian	216	stars	間 jian / 見 jian / 堅 jian / 戰 zhan (ONn) / 建 jian / 肩 jian / 簡 jian / 健 jian
-otedy	󿐔󿐣󿐆󿐉󿐗	ᴵteng	165	cosmological	定 ding / 聽 ting / 停 ting / 登 deng / 庭 ting / 頂 ding / 丁 ding / 挺 ting
-otaiin	󿐔󿐣󿐐󿐀󿐀󿐁	ᴵtian	155	zodiac	天 tian / 電 dian / 田 tian / 殿 dian / 填 tian / 顛 dian / 癲 dian / 巔 dian
-chdy	󿐌󿐏󿐉󿐗	Hiang	146	text	行 xing (OWTCKn) / 長 zhang (O) / 常 chang / 藏 cang / 強 qiang / 項 xiang (ONWn) / 降 jiang (On) / 嚮 xiang (ONT)
-saiin	󿐊󿐐󿐀󿐀󿐁	Sian	127	bath	先 xian / 善 shan (ONn) / 顯 xian / 弦 xian / 鮮 xian / 仙 xian / 賢 xian / 閑 xian
-okedy	󿐔󿐢󿐆󿐉󿐗	ᴵKeng	120	bath	經 jing / 正 zheng / 政 zheng / 更 geng / 精 jing / 證 zheng / 靜 jing / 驚 jing
-lchedy	󿐚󿐌󿐏󿐆󿐉󿐗	lʰeng	116	bath	領 ling / 靈 ling / 陵 ling / 苓 ling / 凌 ling / 羚 ling
-okeedy	󿐔󿐢󿐆󿐆󿐉󿐗	ᴵKEng	111	bath	經 jing / 正 zheng / 政 zheng / 更 geng / 精 jing / 證 zheng / 靜 jing / 驚 jing
-oteedy	󿐔󿐣󿐆󿐆󿐉󿐗	ᴵtEng	106	stars	定 ding / 聽 ting / 丁 ding / 疼 teng / 停 ting / 庭 ting / 登 deng / 頂 ding
-chody	󿐌󿐏󿐔󿐉󿐗	HUng	92	pharma	重 zhong (OCK) / 從 cong / 蟲 chong / 衝 chong / 聰 cong / 充 chong / 洪 hong / 紅 hong
-cheody	󿐌󿐏󿐆󿐔󿐉󿐗	Hong	91	pharma	重 zhong (OCK) / 從 cong / 蟲 chong / 衝 chong / 聰 cong / 充 chong / 洪 hong / 紅 hong
-sheedy	󿐊󿐏󿐆󿐆󿐉󿐗	ŠEng	83	bath	生 sheng / 行 xing / 形 xing / 勝 sheng / 升 sheng / 盛 sheng / 聲 sheng / 性 xing
-kaiin	󿐢󿐐󿐀󿐀󿐁	Kian	79	text	間 jian / 見 jian / 堅 jian / 戰 zhan (ONn) / 建 jian / 肩 jian / 簡 jian / 健 jian
-qotaiin	󿐝󿐔󿐣󿐐󿐀󿐀󿐁	tian	79	stars	天 tian / 電 dian / 田 tian / 癲 dian / 巔 dian / 殿 dian / 填 tian / 顛 dian
-raiin	󿐃󿐐󿐀󿐀󿐁	rian	64	stars	然 ran (ONn) / 年 nian
-keedy	󿐢󿐆󿐆󿐉󿐗	KEng	62	stars	經 jing / 正 zheng / 政 zheng / 精 jing / 更 geng / 證 zheng / 驚 jing / 靜 jing
-cheedy	󿐌󿐏󿐆󿐆󿐉󿐗	HEng	59	bath	成 cheng / 形 xing (ONTKn) / 清 qing / 盛 sheng (O) / 情 qing / 請 qing / 青 qing / 承 cheng
-shody	󿐊󿐏󿐔󿐉󿐗	ŠUng	53	text	送 song / 松 song / 宋 song / 訟 song / 誦 song / 聳 song / 頌 song
-chaiin	󿐌󿐏󿐐󿐀󿐀󿐁	Hian	48	herbal	前 qian / 乾 qian / 千 qian / 顯 xian (ONKn) / 懸 xuan (ONK) / 錢 qian / 鉛 qian / 閑 xian (O)
-shdy	󿐊󿐏󿐉󿐗	Šiang	45	text	上 shang / 相 xiang / 傷 shang / 商 shang / 想 xiang / 項 xiang / 象 xiang / 嚮 xiang
-oteody	󿐔󿐣󿐆󿐔󿐉󿐗	ᴵtong	41	zodiac	同 tong / 動 dong / 通 tong / 東 dong / 統 tong / 痛 tong / 洞 dong / 童 tong
-okeody	󿐔󿐢󿐆󿐔󿐉󿐗	ᴵKong	37	zodiac	中 zhong / 種 zhong / 公 gong / 工 gong / 重 zhong / 總 zong / 共 gong / 功 gong
-pchedy	󿐡󿐌󿐏󿐆󿐉󿐗	pʰeng	36	bath	憑 ping / 屏 ping / 膨 peng / 蓬 peng / 萍 ping / 捧 peng
-qokeody	󿐝󿐔󿐢󿐆󿐔󿐉󿐗	Kong	33	pharma	中 zhong / 重 zhong / 種 zhong / 公 gong / 工 gong / 攻 gong / 腫 zhong / 共 gong
-ldy	󿐚󿐉󿐗	liang	25	bath	兩 liang / 量 liang / 涼 liang / 良 liang / 梁 liang / 糧 liang / 朗 lang / 郎 lang
-lchdy	󿐚󿐌󿐏󿐉󿐗	lʰiang	18	bath	兩 liang / 量 liang / 涼 liang / 良 liang / 梁 liang / 糧 liang / 朗 lang / 郎 lang
-opaiin	󿐔󿐡󿐐󿐀󿐀󿐁	ᴵpian	16	cosmological	變 bian / 便 bian / 邊 bian / 片 pian / 編 bian / 篇 pian / 遍 bian / 偏 pian
-fchedy	󿐠󿐌󿐏󿐆󿐉󿐗	fʰeng	9	stars	風 feng / 封 feng / 奉 feng / 鋒 feng / 逢 feng / 豐 feng / 憑 ping / 蜂 feng
-dchdy	󿐉󿐌󿐏󿐉󿐗	Nʰiang	9	bath	芒 mang / 囊 nang / 盲 mang
-dody	󿐉󿐔󿐉󿐗	NUng	7	cosmological	農 nong / 夢 meng (OWCK) / 蒙 meng (OWCK) / 矇 meng (OWCK) / 弄 nong / 猛 meng (O) / 孟 meng (O) / 盲 mang (O)
-paiin	󿐡󿐐󿐀󿐀󿐁	pian	7	text	變 bian / 便 bian / 偏 pian / 邊 bian / 片 pian / 篇 pian / 遍 bian / 編 bian
-qopaiin	󿐝󿐔󿐡󿐐󿐀󿐀󿐁	pian	7	text	變 bian / 便 bian / 偏 pian / 邊 bian / 片 pian / 篇 pian / 遍 bian / 編 bian
-yaiin	󿐗󿐐󿐀󿐀󿐁	ŋian	5	pharma	言 yan / 延 yan / 眼 yan / 咽 yan / 研 yan / 顏 yan / 緣 yuan (OKn) / 演 yan
+EVA	glyphs	reading	count	section	Old Mandarin 1324 (IPA)	Tang (IPA)	Cantonese (jyutping)	modern Mandarin (pinyin)
+daiin	󿐉󿐐󿐀󿐀󿐁	Nian	849	herbal	年 njɛn / 面 mjɛn / 免 mjɛn / 綿 mjɛn / 眠 mjɛn / 麵 mjɛn / 撚 njɛn / 勉 mjɛn	—	—	年 nian / 面 mian / 麵 mian / 免 mian / 眠 mian / 勉 mian / 綿 mian / 冕 mian
+chedy	󿐌󿐏󿐆󿐉󿐗	Heng	507	bath	盛 tʂʰjɨŋ / 形 xjɨŋ / 清 tsʰjɨŋ / 成 tʂʰjɨŋ / 請 tsʰjɨŋ / 青 tsʰjɨŋ / 承 tʂʰjɨŋ / 情 tsʰjɨŋ	形 ʁeŋ / 青 tsʰeŋ / 脛 ʁeŋ / 稱 tɕʰɨŋ / 興 xˠɨŋ / 刑 ʁeŋ / 秤 tɕʰɨŋ / 恆 ʁɨŋ	清 cing / 請 cing / 青 cing / 輕 hing / 情 cing / 兄 hing / 稱 cing / 興 hing	成 cheng / 清 qing / 情 qing / 請 qing / 青 qing / 承 cheng / 輕 qing / 乘 cheng
+aiin	󿐐󿐀󿐀󿐁	yan	505	zodiac	言 jɛn / 眼 jan / 煙 jɛn / 緣 jɛn / 宴 jɛn / 焉 jɛn / 咽 jɛn / 延 jɛn	延 jen / 筵 jen / 演 jen / 衍 jen	人 jan / 因 jan / 引 jan / 恩 jan / 忍 jan / 隱 jan / 仁 jan / 欣 jan	眼 yan / 言 yan / 研 yan / 演 yan / 煙 yan / 延 yan / 沿 yan / 顏 yan
+shedy	󿐊󿐏󿐆󿐉󿐗	Šeng	435	bath	生 ʂɨŋ / 勝 ʂjɨŋ / 升 ʂjɨŋ / 聖 ʂjɨŋ / 僧 sɨŋ / 聲 ʂjɨŋ / 星 sjɨŋ / 性 sjɨŋ	勝 ɕɨŋ / 升 ɕɨŋ / 僧 sɨŋ / 星 seŋ / 醒 seŋ / 腥 seŋ / 昇 ɕɨŋ / 陞 ɕɨŋ	勝 sing / 升 sing / 盛 sing / 聖 sing / 成 sing / 聲 sing / 星 sing / 承 sing	生 sheng / 行 xing / 形 xing / 勝 sheng / 升 sheng / 盛 sheng / 聲 sheng / 性 xing
+qokeedy	󿐝󿐔󿐢󿐆󿐆󿐉󿐗	KEng	307	bath	經 kjɨŋ / 正 tʂjɨŋ / 精 tsjɨŋ / 更 kjɨŋ / 驚 kjɨŋ / 證 tʂjɨŋ / 曾 tsɨŋ / 政 tʂjɨŋ	經 qeŋ / 證 tɕɨŋ / 曾 tsɨŋ / 徑 qeŋ / 蒸 tɕɨŋ / 兢 kˠɨŋ / 增 tsɨŋ / 涇 qeŋ	經 ging / 正 zing / 精 zing / 驚 ging / 靜 zing / 證 zing / 政 zing / 徑 ging	經 jing / 正 zheng / 政 zheng / 更 geng / 精 jing / 證 zheng / 靜 jing / 驚 jing
+qokedy	󿐝󿐔󿐢󿐆󿐉󿐗	Keng	276	bath	經 kjɨŋ / 正 tʂjɨŋ / 精 tsjɨŋ / 更 kjɨŋ / 驚 kjɨŋ / 證 tʂjɨŋ / 曾 tsɨŋ / 政 tʂjɨŋ	經 qeŋ / 證 tɕɨŋ / 曾 tsɨŋ / 徑 qeŋ / 蒸 tɕɨŋ / 兢 kˠɨŋ / 增 tsɨŋ / 涇 qeŋ	經 ging / 正 zing / 精 zing / 驚 ging / 靜 zing / 證 zing / 政 zing / 徑 ging	經 jing / 正 zheng / 政 zheng / 更 geng / 精 jing / 證 zheng / 靜 jing / 驚 jing
+qokaiin	󿐝󿐔󿐢󿐐󿐀󿐀󿐁	Kian	265	bath	見 kjɛn / 間 kjan / 堅 kjɛn / 肩 kjɛn / 戰 tʂjɛn / 件 kjɛn / 煎 tsjɛn / 澗 kjan	—	—	間 jian / 見 jian / 堅 jian / 建 jian / 肩 jian / 件 jian / 簡 jian / 健 jian
+okaiin	󿐔󿐢󿐐󿐀󿐀󿐁	ᴵKian	216	stars	見 kjɛn / 間 kjan / 堅 kjɛn / 肩 kjɛn / 戰 tʂjɛn / 件 kjɛn / 煎 tsjɛn / 澗 kjan	—	—	間 jian / 見 jian / 堅 jian / 建 jian / 件 jian / 肩 jian / 簡 jian / 健 jian
+otedy	󿐔󿐣󿐆󿐉󿐗	ᴵteng	165	cosmological	聽 tʰjɨŋ / 定 tjɨŋ / 頂 tjɨŋ / 燈 tɨŋ / 疼 tʰɨŋ / 釘 tjɨŋ / 騰 tʰɨŋ / 停 tʰjɨŋ	聽 tʰeŋ / 定 deŋ / 頂 teŋ / 燈 tɨŋ / 釘 teŋ / 騰 dɨŋ / 停 deŋ / 登 tɨŋ	聽 ting / 定 ding / 頂 ding / 釘 ding / 停 ting / 丁 ding / 亭 ting / 挺 ting	定 ding / 聽 ting / 停 ting / 登 deng / 庭 ting / 頂 ding / 燈 deng / 丁 ding
+otaiin	󿐔󿐣󿐐󿐀󿐀󿐁	ᴵtian	155	zodiac	天 tʰjɛn / 殿 tjɛn / 田 tʰjɛn / 電 tjɛn / 巔 tjɛn / 顛 tjɛn / 典 tjɛn / 填 tʰjɛn	—	—	天 tian / 電 dian / 田 tian / 典 dian / 殿 dian / 填 tian / 顛 dian / 奠 dian
+chdy	󿐌󿐏󿐉󿐗	Hiang	146	text	行 xaŋ / 藏 tsʰaŋ / 長 tʂʰjaŋ / 常 tʂʰjaŋ / 降 xjaŋ / 項 xjaŋ / 蒼 tsʰaŋ / 香 xjaŋ	行 ʁɑŋ / 清 tsʲʰaŋ / 蒼 tsʰɑŋ / 香 xˠɑŋ / 響 xˠɑŋ / 瘡 tʂʰɑŋ / 槍 tsʲʰɑŋ / 幸 ʁaŋ	行 hang / 曾 cang / 幸 hang / 層 cang / 杏 hang / 衡 hang / 恒 hang / 夯 haang	常 chang / 藏 cang / 強 qiang / 腸 chang / 場 chang / 蒼 cang / 航 hang / 槍 qiang
+saiin	󿐊󿐐󿐀󿐀󿐁	Sian	127	bath	先 sjɛn / 善 ʂjɛn / 仙 sjɛn / 扇 ʂjɛn / 涎 sjɛn / 鮮 sjɛn / 擅 ʂjɛn / 線 sjɛn	—	—	先 xian / 現 xian / 顯 xian / 弦 xian / 限 xian / 鮮 xian / 縣 xian / 仙 xian
+okedy	󿐔󿐢󿐆󿐉󿐗	ᴵKeng	120	bath	經 kjɨŋ / 正 tʂjɨŋ / 精 tsjɨŋ / 更 kjɨŋ / 驚 kjɨŋ / 證 tʂjɨŋ / 曾 tsɨŋ / 政 tʂjɨŋ	經 qeŋ / 證 tɕɨŋ / 曾 tsɨŋ / 徑 qeŋ / 蒸 tɕɨŋ / 兢 kˠɨŋ / 增 tsɨŋ / 涇 qeŋ	經 ging / 正 zing / 精 zing / 驚 ging / 靜 zing / 證 zing / 政 zing / 徑 ging	經 jing / 正 zheng / 政 zheng / 更 geng / 精 jing / 證 zheng / 靜 jing / 驚 jing
+lchedy	󿐚󿐌󿐏󿐆󿐉󿐗	lʰeng	116	bath	冷 lɨŋ / 靈 ljɨŋ / 苓 ljɨŋ / 領 ljɨŋ / 陵 ljɨŋ / 嶺 ljɨŋ / 鈴 ljɨŋ / 凌 ljɨŋ	冷 leŋ / 靈 leŋ / 苓 leŋ / 陵 lˠɨŋ / 鈴 leŋ / 凌 lˠɨŋ / 伶 leŋ / 玲 leŋ	靈 ling / 苓 ling / 領 ling / 陵 ling / 嶺 ling / 鈴 ling / 凌 ling / 伶 ling	領 ling / 另 ling / 靈 ling / 陵 ling / 苓 ling / 凌 ling / 齡 ling / 玲 ling
+okeedy	󿐔󿐢󿐆󿐆󿐉󿐗	ᴵKEng	111	bath	經 kjɨŋ / 正 tʂjɨŋ / 精 tsjɨŋ / 更 kjɨŋ / 驚 kjɨŋ / 證 tʂjɨŋ / 曾 tsɨŋ / 政 tʂjɨŋ	經 qeŋ / 證 tɕɨŋ / 曾 tsɨŋ / 徑 qeŋ / 蒸 tɕɨŋ / 兢 kˠɨŋ / 增 tsɨŋ / 涇 qeŋ	經 ging / 正 zing / 精 zing / 驚 ging / 靜 zing / 證 zing / 政 zing / 徑 ging	經 jing / 正 zheng / 政 zheng / 更 geng / 精 jing / 證 zheng / 靜 jing / 驚 jing
+oteedy	󿐔󿐣󿐆󿐆󿐉󿐗	ᴵtEng	106	stars	定 tjɨŋ / 聽 tʰjɨŋ / 疼 tʰɨŋ / 丁 tjɨŋ / 頂 tjɨŋ / 騰 tʰɨŋ / 燈 tɨŋ / 停 tʰjɨŋ	定 deŋ / 聽 tʰeŋ / 頂 teŋ / 騰 dɨŋ / 燈 tɨŋ / 癥 ʈˠɨŋ / 停 deŋ / 登 tɨŋ	定 ding / 聽 ting / 丁 ding / 頂 ding / 停 ting / 釘 ding / 亭 ting / 庭 ting	定 ding / 聽 ting / 丁 ding / 疼 teng / 停 ting / 庭 ting / 登 deng / 頂 ding
+chody	󿐌󿐏󿐔󿐉󿐗	HUng	92	pharma	重 tʂʰuŋ / 蟲 tʂʰuŋ / 從 tsʰjuŋ / 兄 xjuŋ / 衝 tʂʰuŋ / 洪 xuŋ / 紅 xuŋ / 雄 xjuŋ	衝 tɕʰuŋ / 兇 xˠuŋ / 凶 xˠuŋ / 洶 xˠuŋ	風 fung / 方 fong / 藏 cong / 長 coeng / 胸 hung / 重 cung / 蟲 cung / 從 cung	從 cong / 蟲 chong / 衝 chong / 聰 cong / 充 chong / 洪 hong / 紅 hong / 沖 chong
+cheody	󿐌󿐏󿐆󿐔󿐉󿐗	Hong	91	pharma	重 tʂʰuŋ / 蟲 tʂʰuŋ / 從 tsʰjuŋ / 兄 xjuŋ / 衝 tʂʰuŋ / 洪 xuŋ / 紅 xuŋ / 雄 xjuŋ	衝 tɕʰuŋ / 兇 xˠuŋ / 凶 xˠuŋ / 洶 xˠuŋ	風 fung / 方 fong / 藏 cong / 長 coeng / 胸 hung / 重 cung / 蟲 cung / 從 cung	從 cong / 蟲 chong / 衝 chong / 聰 cong / 充 chong / 洪 hong / 紅 hong / 沖 chong
+sheedy	󿐊󿐏󿐆󿐆󿐉󿐗	ŠEng	83	bath	生 ʂɨŋ / 勝 ʂjɨŋ / 升 ʂjɨŋ / 聖 ʂjɨŋ / 僧 sɨŋ / 聲 ʂjɨŋ / 星 sjɨŋ / 性 sjɨŋ	勝 ɕɨŋ / 升 ɕɨŋ / 僧 sɨŋ / 星 seŋ / 醒 seŋ / 腥 seŋ / 昇 ɕɨŋ / 陞 ɕɨŋ	勝 sing / 升 sing / 盛 sing / 聖 sing / 成 sing / 聲 sing / 星 sing / 承 sing	生 sheng / 行 xing / 形 xing / 勝 sheng / 升 sheng / 盛 sheng / 聲 sheng / 性 xing
+kaiin	󿐢󿐐󿐀󿐀󿐁	Kian	79	text	見 kjɛn / 間 kjan / 堅 kjɛn / 肩 kjɛn / 戰 tʂjɛn / 件 kjɛn / 澗 kjan / 賤 tsjɛn	—	—	間 jian / 見 jian / 堅 jian / 建 jian / 肩 jian / 件 jian / 簡 jian / 健 jian
+qotaiin	󿐝󿐔󿐣󿐐󿐀󿐀󿐁	tian	79	stars	天 tʰjɛn / 殿 tjɛn / 巔 tjɛn / 田 tʰjɛn / 電 tjɛn / 顛 tjɛn / 填 tʰjɛn / 典 tjɛn	—	—	天 tian / 電 dian / 田 tian / 典 dian / 癲 dian / 巔 dian / 殿 dian / 填 tian
+raiin	󿐃󿐐󿐀󿐀󿐁	rian	64	stars	然 ɻjɛn / 年 njɛn / 撚 njɛn / 碾 njɛn / 燃 ɻjɛn	—	—	年 nian / 碾 nian
+keedy	󿐢󿐆󿐆󿐉󿐗	KEng	62	stars	經 kjɨŋ / 正 tʂjɨŋ / 精 tsjɨŋ / 驚 kjɨŋ / 更 kjɨŋ / 證 tʂjɨŋ / 曾 tsɨŋ / 徑 kjɨŋ	經 qeŋ / 證 tɕɨŋ / 曾 tsɨŋ / 徑 qeŋ / 蒸 tɕɨŋ / 兢 kˠɨŋ / 增 tsɨŋ / 涇 qeŋ	經 ging / 正 zing / 精 zing / 驚 ging / 靜 zing / 證 zing / 徑 ging / 政 zing	經 jing / 正 zheng / 政 zheng / 精 jing / 更 geng / 證 zheng / 驚 jing / 靜 jing
+cheedy	󿐌󿐏󿐆󿐆󿐉󿐗	HEng	59	bath	盛 tʂʰjɨŋ / 形 xjɨŋ / 清 tsʰjɨŋ / 成 tʂʰjɨŋ / 請 tsʰjɨŋ / 青 tsʰjɨŋ / 承 tʂʰjɨŋ / 情 tsʰjɨŋ	形 ʁeŋ / 青 tsʰeŋ / 脛 ʁeŋ / 稱 tɕʰɨŋ / 興 xˠɨŋ / 刑 ʁeŋ / 秤 tɕʰɨŋ / 恆 ʁɨŋ	清 cing / 請 cing / 青 cing / 輕 hing / 情 cing / 兄 hing / 稱 cing / 興 hing	成 cheng / 清 qing / 情 qing / 請 qing / 青 qing / 承 cheng / 輕 qing / 乘 cheng
+shody	󿐊󿐏󿐔󿐉󿐗	ŠUng	53	text	送 suŋ / 松 sjuŋ / 誦 sjuŋ / 鬆 suŋ / 聳 sjuŋ / 頌 sjuŋ / 宋 suŋ / 訟 sjuŋ	松 zʲuŋ / 誦 zʲuŋ / 鬆 suŋ / 悚 sʲuŋ / 聳 sʲuŋ / 舂 ɕuŋ / 宋 suŋ / 訟 zʲuŋ	上 soeng / 相 soeng / 傷 soeng / 常 soeng / 尚 soeng / 商 soeng / 想 soeng / 送 sung	送 song / 松 song / 鬆 song / 宋 song / 訟 song / 誦 song / 聳 song / 頌 song
+chaiin	󿐌󿐏󿐐󿐀󿐀󿐁	Hian	48	herbal	前 tsʰjɛn / 千 tsʰjɛn / 懸 xjɛn / 現 xjɛn / 賢 xjɛn / 顯 xjɛn / 錢 tsʰjɛn / 閑 xjan	—	—	前 qian / 乾 qian / 千 qian / 韆 qian / 錢 qian / 鉛 qian / 遷 qian / 牽 qian
+shdy	󿐊󿐏󿐉󿐗	Šiang	45	text	上 ʂjaŋ / 相 sjaŋ / 傷 ʂjaŋ / 尚 ʂjaŋ / 商 ʂjaŋ / 湯 ʂjaŋ / 想 sjaŋ / 象 sjaŋ	生 ʂaŋ / 相 sʲɑŋ / 傷 ɕɑŋ / 聖 ɕaŋ / 聲 ɕaŋ / 商 ɕɑŋ / 湯 ɕɑŋ / 性 sʲaŋ	生 saang / 眚 saang / 省 saang / 笙 saang / 甥 saang / 牲 saang / 蹭 sang	上 shang / 相 xiang / 傷 shang / 商 shang / 想 xiang / 項 xiang / 象 xiang / 嚮 xiang
+oteody	󿐔󿐣󿐆󿐔󿐉󿐗	ᴵtong	41	zodiac	痛 tʰuŋ / 洞 tuŋ / 同 tʰuŋ / 動 tuŋ / 通 tʰuŋ / 東 tuŋ / 童 tʰuŋ / 冬 tuŋ	冬 tuŋ / 疼 duŋ / 統 tʰuŋ / 彤 duŋ / 鼕 duŋ / 寵 ʈˠʰuŋ / 塚 ʈˠuŋ	唐 tong / 當 dong / 痛 tung / 洞 dung / 同 tung / 動 dung / 通 tung / 東 dung	衕 tong / 同 tong / 動 dong / 通 tong / 東 dong / 統 tong / 痛 tong / 洞 dong
+okeody	󿐔󿐢󿐆󿐔󿐉󿐗	ᴵKong	37	zodiac	中 tʂuŋ / 公 kuŋ / 功 kuŋ / 縱 tsjuŋ / 宗 tsuŋ / 腫 tʂuŋ / 終 tʂuŋ / 供 kuŋ	縱 tsʲuŋ / 宗 tsuŋ / 腫 tɕuŋ / 供 kˠuŋ / 共 kˠuŋ / 種 tɕuŋ / 鐘 tɕuŋ / 蹤 tsʲuŋ	中 zung / 將 zoeng / 眾 zung / 光 gwong / 宮 gung / 公 gung / 降 gong / 功 gung	中 zhong / 種 zhong / 公 gong / 工 gong / 重 zhong / 總 zong / 共 gong / 功 gong
+pchedy	󿐡󿐌󿐏󿐆󿐉󿐗	pʰeng	36	bath	瓶 pʰjɨŋ / 憑 pʰjɨŋ / 屏 pʰjɨŋ / 朋 pʰɨŋ / 娉 pʰjɨŋ / 萍 pʰjɨŋ / 枰 pʰjɨŋ / 評 pʰjɨŋ	—	瓶 ping / 屏 ping / 乒 ping / 娉 ping / 萍 ping / 枰 ping / 評 ping	評 ping / 朋 peng / 憑 ping / 彭 peng / 屏 ping / 瓶 ping / 鵬 peng / 膨 peng
+qokeody	󿐝󿐔󿐢󿐆󿐔󿐉󿐗	Kong	33	pharma	中 tʂuŋ / 腫 tʂuŋ / 公 kuŋ / 攻 kuŋ / 縱 tsjuŋ / 宗 tsuŋ / 終 tʂuŋ / 功 kuŋ	腫 tɕuŋ / 縱 tsʲuŋ / 宗 tsuŋ / 共 kˠuŋ / 種 tɕuŋ / 供 kˠuŋ / 鐘 tɕuŋ / 蹤 tsʲuŋ	中 zung / 將 zoeng / 薑 goeng / 腫 zung / 光 gwong / 眾 zung / 公 gung / 臟 zong	中 zhong / 重 zhong / 種 zhong / 公 gong / 工 gong / 攻 gong / 腫 zhong / 共 gong
+ldy	󿐚󿐉󿐗	liang	25	bath	兩 ljaŋ / 涼 ljaŋ / 良 ljaŋ / 量 ljaŋ / 梁 ljaŋ / 郎 laŋ / 狼 laŋ / 浪 laŋ	兩 lˠɑŋ / 涼 lˠɑŋ / 領 lˠaŋ / 良 lˠɑŋ / 量 lˠɑŋ / 梁 lˠɑŋ / 郎 lɑŋ / 嶺 lˠaŋ	冷 laang	兩 liang / 量 liang / 涼 liang / 良 liang / 亮 liang / 梁 liang / 糧 liang / 浪 lang
+lchdy	󿐚󿐌󿐏󿐉󿐗	lʰiang	18	bath	兩 ljaŋ / 涼 ljaŋ / 良 ljaŋ / 量 ljaŋ / 梁 ljaŋ / 郎 laŋ / 狼 laŋ / 浪 laŋ	兩 lˠɑŋ / 涼 lˠɑŋ / 領 lˠaŋ / 良 lˠɑŋ / 量 lˠɑŋ / 梁 lˠɑŋ / 郎 lɑŋ / 嶺 lˠaŋ	冷 laang	兩 liang / 量 liang / 涼 liang / 良 liang / 亮 liang / 梁 liang / 糧 liang / 浪 lang
+opaiin	󿐔󿐡󿐐󿐀󿐀󿐁	ᴵpian	16	cosmological	變 pjɛn / 便 pʰjɛn / 邊 pjɛn / 遍 pjɛn / 偏 pʰjɛn / 片 pʰjɛn / 辨 pjɛn / 鞭 pjɛn	—	—	變 bian / 便 bian / 邊 bian / 片 pian / 編 bian / 篇 pian / 遍 bian / 偏 pian
+fchedy	󿐠󿐌󿐏󿐆󿐉󿐗	fʰeng	9	stars	瓶 pʰjɨŋ / 憑 pʰjɨŋ / 屏 pʰjɨŋ / 朋 pʰɨŋ / 娉 pʰjɨŋ / 萍 pʰjɨŋ / 枰 pʰjɨŋ / 評 pʰjɨŋ	—	瓶 ping / 屏 ping / 乒 ping / 娉 ping / 萍 ping / 枰 ping / 評 ping	風 feng / 封 feng / 奉 feng / 評 ping / 鋒 feng / 朋 peng / 逢 feng / 豐 feng
+dchdy	󿐉󿐌󿐏󿐉󿐗	Nʰiang	9	bath	娘 njaŋ / 忙 maŋ / 芒 maŋ / 囊 naŋ / 茫 maŋ / 蟒 maŋ / 釀 njaŋ	明 mˠaŋ / 名 mʲaŋ / 命 mˠaŋ / 鳴 mˠaŋ / 娘 ɳˠɑŋ / 忙 mɑŋ / 讓 ɲɑŋ / 囊 nɑŋ	猛 maang / 盲 maang / 孟 maang / 萌 mang / 盟 mang / 蜢 maang / 繃 maang	忙 mang / 娘 niang / 芒 mang / 囊 nang / 盲 mang / 茫 mang / 釀 niang / 蟒 mang
+dody	󿐉󿐔󿐉󿐗	NUng	7	cosmological	夢 muŋ / 蒙 muŋ / 猛 muŋ / 膿 nuŋ / 濃 njuŋ / 朦 muŋ / 盲 muŋ / 濛 muŋ	膿 nuŋ / 濃 ɳˠuŋ / 噥 nuŋ / 農 nuŋ / 茸 ɲuŋ / 穠 ɳˠuŋ	望 mong / 娘 noeng / 忙 mong / 夢 mung / 蒙 mung / 亡 mong / 忘 mong / 膿 nung	農 nong / 弄 nong / 濃 nong / 膿 nong / 噥 nong
+paiin	󿐡󿐐󿐀󿐀󿐁	pian	7	text	變 pjɛn / 便 pʰjɛn / 邊 pjɛn / 偏 pʰjɛn / 遍 pjɛn / 辨 pjɛn / 篇 pʰjɛn / 片 pʰjɛn	—	—	變 bian / 便 bian / 偏 pian / 邊 bian / 片 pian / 篇 pian / 遍 bian / 編 bian
+qopaiin	󿐝󿐔󿐡󿐐󿐀󿐀󿐁	pian	7	text	變 pjɛn / 便 pʰjɛn / 邊 pjɛn / 偏 pʰjɛn / 遍 pjɛn / 辨 pjɛn / 篇 pʰjɛn / 片 pʰjɛn	—	—	變 bian / 便 bian / 偏 pian / 邊 bian / 片 pian / 篇 pian / 遍 bian / 編 bian
+yaiin	󿐗󿐐󿐀󿐀󿐁	ŋian	5	pharma	言 jɛn / 咽 jɛn / 延 jɛn / 眼 jan / 緣 jɛn / 焉 jɛn / 煙 jɛn / 宴 jɛn	延 jen / 演 jen / 筵 jen / 衍 jen	人 jan / 因 jan / 引 jan / 仁 jan / 忍 jan / 恩 jan / 隱 jan / 茵 jan	言 yan / 延 yan / 眼 yan / 咽 yan / 研 yan / 顏 yan / 演 yan / 煙 yan

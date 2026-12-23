@@ -3,7 +3,8 @@
 Our reading of each syllable becomes a pattern (onset class, rhyme, ending class) and is matched against the common
 characters of dicts/chinese.freq.tsv in modern Mandarin and in varieties near 1400 (Old Mandarin 1324, Min 1604, Wu 1853,
 Tang) plus the southern varieties that keep old endings (Cantonese, Hakka, Min, Wu). -l needs a stopped syllable, -r an open one.
-Only characters found in the old medical texts; ranked by frequency and by the medical text that fits the word's typical section (tf-idf outlier); the best eight are kept.
+Only characters found in the old medical texts; one column per old variety, ranked by frequency in the old texts (OLD_TEXTS) and by the medical text that fits the word's typical section
+(tf-idf outlier); the last column gives modern Mandarin by the modern frequency list, for recognition. The best eight are kept.
 usage: PYTHONPATH=. python3 freq_candidates.py   (writes the last column of dictionary.tsv, prints a summary)"""
 import math
 import re
@@ -22,8 +23,15 @@ ROOT = Path(__file__).resolve().parent.parent
 DICTIONARY = ROOT / "dictionary.tsv"
 FREQUENCY = ROOT.parent.parent / "dicts" / "chinese.freq.tsv"
 COLUMN_PREFIX = "by sound"
-COLUMN = (COLUMN_PREFIX + " (frequency; no tag = modern Mandarin, else the variety that fits: O Old Mandarin 1324, N Min 1604, W Wu 1853, "
-          "T Tang, C Cantonese, K Hakka, n Min today)")
+MODERN = "modern Mandarin (pinyin)"  # for recognition only, ranked by the modern frequency list (user 2026-12-23)
+# old frequency: the medical classics plus 西遊記 (c. 1590), the vernacular Ming text nearest to speech around 1400;
+# writing was Classical or northern vernacular, so there is no separate frequency list per dialect: one old ranking, read in each dialect
+OLD_TEXTS = ["黃帝內經", "傷寒論", "本草", "西遊記"]
+# each column in the spelling its source uses (user 2026-12-23: pinyin only for Mandarin), toneless
+VARIETY_NAMES = {"O": "Old Mandarin 1324 (IPA)", "N": "Min 1604 (IPA)", "W": "Wu 1853 (IPA)", "T": "Tang (IPA)", "C": "Cantonese (jyutping)",
+                 "K": "Hakka (IPA)", "n": "Min today (Tâi-lô)"}
+ROMANIZED = ("C", "n")  # their tables write ng as ŋ; shown again as the romanization spells it
+FOCUS_COLUMNS = [VARIETY_NAMES["O"], VARIETY_NAMES["T"], VARIETY_NAMES["C"], MODERN]
 BEST, PER_SYLLABLE = 8, 3  # four missed likely homonyms (chaiin: 前 千 錢 乾 先 鮮 閑 鹹; user 2026-12-23)
 VARIETIES = {"O": HISTORICAL["Old Mandarin 1324"], "N": HISTORICAL["Min (Manila) 1604"], "W": HISTORICAL["Wu (Shanghai) 1853"],
              "T": CORE["Tang"], "C": CORE["Cantonese"], "K": CORE["Hakka (Meixian, 1900s)"], "n": CORE["Min (Taiwan)"]}
@@ -51,9 +59,6 @@ SOUTHERN_VARIETIES = ("C", "K")
 # nasal in every judge variety; Hakka, Min and Wu are no judges, they merge -n and -ŋ
 CLEAN_CODAS = {**dict.fromkeys(["ian", "yan", "uan", "yuan", "an"], "n"), **dict.fromkeys(["eng", "Eng", "Ung", "ong", "iang", "yang", "uang", "wang"], "ŋ")}  # dy alone: no -ŋ in Mandarin 五
 CODA_JUDGES = ("M", "O", "T", "C")
-# a clean word's candidate must fit entirely in Mandarin or in Old Mandarin 1324 (閑 xjan = Hian before pinyin x- merged it with 先 sjɛn);
-# the other varieties judge only the ending
-WHOLE_SYLLABLE_JUDGES = ("M", "O")
 # (their vowels moved: Mandarin -ian is Tang -en, Cantonese -in, so they cannot judge the vowel without letting everything in)
 MIN_CLEAN_COUNT = 5  # words shown in the focus list
 FOCUS = Path(__file__).with_suffix(".out")
@@ -151,42 +156,66 @@ def text_shares():
     return out
 
 
-def candidates(sound, section, chars, sounds, shares):
+def candidates(sound, section, variety, ranks, sounds, shares):
+    """characters whose reading in this variety fits our syllable, best first (frequency in the ranking list + section fit)"""
     found = pattern(sound)
     if not found:
         return []
     regexes, ending, coda = found
+    regex = regexes.get(variety, regexes[None])
     scored = []
-    for c, (rank, mandarin) in chars.items():
-        if coda and not coda_agrees(sounds[c], coda):
+    for c, rank in ranks.items():
+        if variety not in sounds[c] or (coda and not coda_agrees(sounds[c], coda)):
             continue
-        tags = [v for v, (s, stopped) in sounds[c].items() if matches(regexes.get(v, regexes[None]), ending, s, stopped)]
-        if coda and not any(judge in tags for judge in WHOLE_SYLLABLE_JUDGES):
-            continue
-        if tags:
+        if matches(regex, ending, *sounds[c][variety]):
             fit = shares.get(section, {}).get(c, 0)
-            scored.append((math.log10(len(chars) / rank) + math.log10(1 + fit), c, mandarin, tags))
-    return sorted(scored, reverse=True)
+            scored.append((math.log10(len(ranks) / rank) + math.log10(1 + fit), c))
+    return [c for _, c in sorted(scored, reverse=True)]
 
 
-def shown(found, n):
-    return " / ".join(f"{c} {pinyin}" + ("" if "M" in tags else f" ({''.join(t for t in tags if t != 'M')})") for _, c, pinyin, tags in found[:n])
+def shown(found, spelled, n):
+    return " / ".join(f"{c} {spelled[c]}" for c in found[:n])
+
+
+def ranked(counts):
+    return {c: k for k, (c, _) in enumerate(counts.most_common(), 1)}
+
+
+def cell_text(word, column, section, sounds, shares):
+    """the candidates of one column for one word; several syllables get their own short lists"""
+    variety, ranks, spelled = column
+    if is_foreign(word):
+        return "‹loan›"
+    syllables = [s for _, s in syllable_split(word) if not (s == O_SOUND or s.startswith("("))] or [s for _, s in syllable_split(word)]
+    if len(syllables) == 1:
+        return shown(candidates(syllables[0], section, variety, ranks, sounds, shares), spelled, BEST) or "—"
+    return " · ".join(f"{s}: {shown(candidates(s, section, variety, ranks, sounds, shares), spelled, PER_SYLLABLE) or '—'}" for s in syllables)
 
 
 def main():
     shares = text_shares()
-    classical = set().union(*shares.values())
-    chars = {c: v for c, v in frequency_list().items() if c in classical}  # modern-only words (的 们 她) are not in the old medical texts
+    old_counts = Counter("".join(HAN.findall("".join(body(TEXTS[n]) for n in OLD_TEXTS))))
+    modern = frequency_list()
     tables = {v: readings(t) for v, t in VARIETIES.items()}
-    sounds = {c: {"M": plain(p.split("/")[0], "M")} | {v: plain(table[c], v) for v, table in tables.items() if table.get(c)} for c, (_, p) in chars.items()}
+    mandarin = pinyin()
+    pool = set(old_counts) | set(modern)
+    sounds = {c: ({"M": plain(mandarin[c].split("/")[0], "M")} if c in mandarin else {})
+              | {v: plain(table[c], v) for v, table in tables.items() if table.get(c)} for c in pool}
+    old_ranks = ranked(old_counts)
+    classical = set(old_counts)
+    columns = {name: (v, old_ranks, {c: s.replace("ŋ", "ng") for c, s in tables[v].items()} if v in ROMANIZED else tables[v])
+               for v, name in VARIETY_NAMES.items()}
+    # modern Mandarin only for recognition: the frequency list, restricted to characters the old texts use (no 的 们 她)
+    columns[MODERN] = ("M", {c: rank for c, (rank, _) in modern.items() if c in classical}, {c: p.split("/")[0] for c, (_, p) in modern.items()})
     sections, totals = defaultdict(Counter), Counter()
     for t in tokens():
         sections[t.word][t.I] += 1
         totals[t.I] += 1
     lines = DICTIONARY.read_text().split("\n")
     header = lines[0].split("|")
-    column = next((k for k, name in enumerate(header) if name.startswith(COLUMN_PREFIX)), len(header))
-    header[column:column + 1] = [COLUMN]
+    ours = [k for k, name in enumerate(header) if name.startswith(COLUMN_PREFIX)]
+    first = ours[0] if ours else len(header)
+    header[first:first + len(ours)] = [f"{COLUMN_PREFIX}: {name}" for name in columns]
     lines[0] = "|".join(header)
     filled, focus = 0, []
     for k, line in enumerate(lines[1:], 1):
@@ -194,25 +223,20 @@ def main():
         word = cells[0]
         if not re.fullmatch("[a-z]+", word) or len(cells) < 4 or not cells[3].isdigit() or int(cells[3]) != sections[word].total():
             continue  # key and numeral rows: their count is a sign count, not a word count
+        cells += [""] * (first - len(cells))
         section = section_of(word, sections, totals)
-        if is_foreign(word):
-            text = "‹loan›"
-        else:
-            syllables = [s for e, s in syllable_split(word) if not (s == O_SOUND or s.startswith("("))] or [s for _, s in syllable_split(word)]
-            if len(syllables) == 1:
-                text = shown(candidates(syllables[0], section, chars, sounds, shares), BEST)
-                if clean_coda(syllables[0]) and int(cells[3]) >= MIN_CLEAN_COUNT:
-                    focus.append(f"{word}\t{cells[1]}\t{cells[2]}\t{cells[3]}\t{section and SECTION_NAMES.get(section, section)}\t{text}")
-            else:
-                text = " · ".join(f"{s}: {shown(candidates(s, section, chars, sounds, shares), PER_SYLLABLE) or '—'}" for s in syllables)
-        cells += [""] * (column + 1 - len(cells))
-        cells[column] = text or "—"
+        texts = {name: cell_text(word, column, section, sounds, shares) for name, column in columns.items()}
+        cells[first:first + len(ours)] = texts.values()
         lines[k] = "|".join(cells)
         filled += 1
+        found = pattern(syllable_split(word)[-1][1].strip("·")) if not is_foreign(word) else None
+        if found and found[2] and int(cells[3]) >= MIN_CLEAN_COUNT and len([s for e, s in syllable_split(word) if s != O_SOUND and not s.startswith("(")]) == 1:
+            focus.append("\t".join([word, cells[1], cells[2], cells[3], str(section and SECTION_NAMES.get(section, section))]
+                                   + [texts[name] for name in FOCUS_COLUMNS]))
     DICTIONARY.write_text("\n".join(lines))
     FOCUS.write_text("clean endings (-ng, -ian, -uan): ending the same in Mandarin, Old Mandarin 1324, Tang, Cantonese\n"
-                     "EVA\tglyphs\treading\tcount\tsection\tcandidates\n" + "\n".join(focus) + "\n")
-    print(f"{filled} words filled in {DICTIONARY.name}, column '{COLUMN}'")
+                     + "\t".join(["EVA", "glyphs", "reading", "count", "section", *FOCUS_COLUMNS]) + "\n" + "\n".join(focus) + "\n")
+    print(f"{filled} words filled in {DICTIONARY.name}")
 
 
 if __name__ == "__main__":
