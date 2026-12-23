@@ -89,7 +89,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   | 󿐀󿐀󿐁 󿐀󿐁 | -iin, -in | -n | fits (15.4 % vs 15.3–18.5 %) |  
   | 󿐆󿐉󿐗 | -edy | -əng/-eng | onset leaning eng 0.48 (S, TS over) |  
   | 󿐌󿐏󿐉󿐗 󿐊󿐏󿐉󿐗 | -dy after a consonant (chdy, shdy) | -iang (jiang qiang xiang) | iang 0.39 (TS +31) |  
-  | 󿐆󿐆󿐉󿐗 | -eedy | -uang/-ong | uang 0.51, ong 0.36 (K +25); caveat: 73 % prefixed (qokeedy), the k-lean may be the prefix habit |  
+  | 󿐆󿐆󿐉󿐗 | -eedy | -Eng: E (e/i) + ng, so eng/ing/ieng (user 2026-12-23; earlier -uang/-ong) | onset test uang 0.53, ong 0.39, ing −0.08, eng −0.43, but uang is only 0–12 % of Chinese -ng syllables against eedy's 23 %, so dropped; Eng keeps ee = e/i everywhere (the aspirates avoid ee, a palatal sign) |  
   | 󿐔󿐉󿐗 | -ody | -eng | eng 0.39 |  
   | 󿐋 | -g | -uang (line-end form) | weak, 153 words |  
   | 󿐐󿐀󿐁 | -ain | -uan | uan 0.39 (K +15, 58 % prefixed) |  

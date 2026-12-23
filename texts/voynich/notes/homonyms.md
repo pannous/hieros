@@ -145,7 +145,7 @@ Standing: sound fits well, meaning not shown, theories/planet_labels.md
 | Tang | tɨwŋ | 凍 freeze | 中 central, 眾 masses, 風 wind, 鳳 male phoenix, 同 same, 送 see off, 動 move, 痛 pain, 公 fair |  
 | Dunhuang | toŋ | 冬 winter, 凍 freeze | 等 rank, 鳳 male phoenix, 當 bear, 用 use, 同 same, 送 see off, 公 fair, 紅 red, 通 pass through |  
 
-## chedy 󿐌󿐏󿐆󿐉󿐗, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 = 青 blue-green (青龍 east dragon); ch = tsʰ, edy = əŋ?  
+## chedy 󿐌󿐏󿐆󿐉󿐗, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 = 青 blue-green (青龍 east dragon); ch = tsʰ/tɕʰ, cheedy = HEng ≈ qing?  
 Standing: user's question 四象, theories/directions.md  
 | Dialect | Sound | Same sound | Nearly the same |  
 |---|---|---|---|  
@@ -706,16 +706,27 @@ Standing: eyeball 2026-12-23
 | Tang | qaŋ | 剛 hard, 鋼 steel, 庚 7th heavenly stem | 個 numerary adjunct, 行 go, 家 house, 兩 two, 生 life, 打 strike, 病 illness, 陽 the active, 方 a square |  
 | Dunhuang | geɦu | 叫 cry, 教 teach, 高 high, 告 tell, 交 mix, 牛 cow, 轎 sedan-chair, 嬌 seductive and loveable, 咬 bite | 了 to finish, 道 path, 寶 treasure, 老 old, 好 good, 笑 smile, 要 necessary, 手 hand, 妖 strange |  
 
-## qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 = 光 light?  
+## qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗, keedy 󿐢󿐆󿐆󿐉󿐗 = 經 meridian, classic; jing (eedy = E + ng)?  
 Standing: eyeball 2026-12-23  
 | Dialect | Sound | Same sound | Nearly the same |  
 |---|---|---|---|  
-| Min (Taiwan) | kŋ | 管 pipe, 卷 scroll, 鋼 steel, 貫 a string of 1000 coins, 捲 curl, 缸 earthenware jug, 扛 carry on shoulders | 個 numerary adjunct, 家 house, 賈 merchant, 王 king, 其 his, 過 pass, 問 ask, 方 a square, 當 bear |  
-| Wu (Shanghai) | kuaon | 廣 broad, 狂 insane, 逛 ramble, 胱 bladder, 誑 deceive | 行 go, 往 go, 降 descend, 剛 hard, 慌 nervous, 況 condition, 項 neck, 幌 curtain, 炕 the brick-bed in north |  
-| Hakka (Meixian, 1900s) | kʰuoŋ | 況 condition, 廣 broad, 狂 insane, 逛 ramble, 胱 bladder, 誑 deceive | 過 pass, 果 fruit, 空 empty, 強 strong, 寬 broad, 炕 the brick-bed in north, 孔 opening, 裹 wrap, 夯 heavy load |  
-| Cantonese | gwoŋ | 廣 broad, 狂 insane, 胱 bladder, 誑 deceive | 王 king, 過 pass, 往 go, 果 fruit, 黃 yellow, 國 nation, 降 descend, 剛 hard, 講 explain |  
-| Tang | qwɑŋ | 橫 across, 廣 broad, 恍 seemingly, 胱 bladder | 王 king, 過 pass, 怪 strange, 往 go, 官 official, 果 fruit, 黃 yellow, 管 pipe, 更 more |  
-| Dunhuang | kwaŋ | 廣 broad, 恍 seemingly, 胱 bladder | 王 king, 過 pass, 方 a square, 往 go, 官 official, 果 fruit, 月 moon, 黃 yellow, 管 pipe |  
+| Min (Taiwan) | kenn | 更 more, 庚 7th heavenly stem | 生 life, 病 illness, 平 flat, 姓 one's family name, 監 supervise, 柄 handle, 蹬 step on, 坑 pit, 嬰 baby |  
+| Wu (Shanghai) | cin | 今 now, 進 advance, 金 gold, 精 essence, 盡 exhaust, 竟 finally, 徑 narrow path, 驚 frighten, 緊 tense | 見 see, 家 house, 姐 elder sister, 將 will, 病 illness, 因 cause, 明 bright, 陰 the passive, 已 already |  
+| Hakka (Meixian, 1900s) | kaŋ | 徑 narrow path, 庚 7th heavenly stem | 個 numerary adjunct, 行 go, 家 house, 生 life, 聲 sound, 戒 warn, 間 interval, 敢 to dare, 教 teach |  
+| Cantonese | giŋ | 竟 finally, 徑 narrow path, 驚 frighten, 景 scenery, 兢 fearful, 敬 respect, 惊 frighten, 京 capital city, 境 boundary | 見 see, 叫 cry, 正 right, 病 illness, 明 bright, 請 ask, 聲 sound, 名 name, 命 life |  
+| Tang | qeŋ | 徑 narrow path | 見 see, 叫 cry, 定 decide, 更 more, 跟 heel, 該 should, 星 a star, 靈 spirit, 結 knot |  
+| Dunhuang | kji | 記 record | 去 go away, 氣 air, 其 his, 起 rise, 以 by means of, 與 and, 罷 cease, 已 already, 几 small table |  
+
+## qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗, keedy 󿐢󿐆󿐆󿐉󿐗 = 精 essence; jing?  
+Standing: eyeball 2026-12-23  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | tsiann | 正 right, 誠 sincere, 掙 to strive | 前 in front, 怎 what, 請 ask, 聲 sound, 且 moreover, 聖 holy, 成 completed, 定 decide, 聽 hear |  
+| Wu (Shanghai) | cin | 今 now, 進 advance, 金 gold, 經 classic works, 盡 exhaust, 竟 finally, 徑 narrow path, 驚 frighten, 緊 tense | 見 see, 家 house, 姐 elder sister, 將 will, 病 illness, 因 cause, 明 bright, 陰 the passive, 已 already |  
+| Hakka (Meixian, 1900s) | tsin | 正 right, 進 advance, 政 government, 珍 precious, 整 orderly, 證 proof, 睛 eyeball, 蒸 steam, 徵 summon | 之 marks preceding phrase, 子 offspring, 只 only, 知 know, 姐 elder sister, 身 body, 怎 what, 至 reach, 神 spirit |  
+| Cantonese | ziŋ | 正 right, 政 government, 靜 quiet, 淨 pure, 整 orderly, 證 proof, 睛 eyeball, 井 well, 蒸 steam | 之 marks preceding phrase, 子 offspring, 只 only, 知 know, 中 central, 自 self, 僧 Buddhist priest, 病 illness, 明 bright |  
+| Tang | tsʲaŋ | 將 will, 正 right, 政 government, 裝 dress, 整 orderly, 爭 to dispute, 掌 palm of hand, 睛 eyeball, 井 well | 者 that which, 生 life, 姐 elder sister, 打 strike, 想 think, 聲 sound, 當 bear, 聖 holy, 相 mutual |  
+| Dunhuang | tseŋ | 正 right, 政 government, 清 clear, 整 orderly, 登 rise, 睛 eyeball, 井 well, 怔 a disease resembling n, 晶 crystal | 子 offspring, 中 central, 生 life, 將 will, 聲 sound, 聖 holy, 成 completed, 情 feeling, 曾 already |  
 
 ## qokain 󿐝󿐔󿐢󿐐󿐀󿐁, okain 󿐔󿐢󿐐󿐀󿐁 = 灌 pour, irrigate; bath pages?  
 Standing: eyeball 2026-12-23  
@@ -827,7 +838,7 @@ Standing: eyeball 2026-12-23
 | Tang | duŋ | – | 用 use, 從 from, 唐 Tang dynasty, 定 decide, 龍 dragon, 徒 disciple, 重 heavy, 容 looks, 奉 offer |  
 | Dunhuang | duŋ | 動 move, 噥 whisper | 從 from, 龍 dragon, 洞 cave, 徒 disciple, 重 heavy, 奉 offer, 堂 hall, 怒 anger, 胸 breast |  
 
-## oteedy 󿐔󿐣󿐆󿐆󿐉󿐗, otedy 󿐔󿐣󿐆󿐉󿐗 = 湯 decoction, soup (麻黃湯)?  
+## otedy 󿐔󿐣󿐆󿐉󿐗 = 湯 decoction, soup (麻黃湯)?  
 Standing: eyeball 2026-12-23  
 | Dialect | Sound | Same sound | Nearly the same |  
 |---|---|---|---|  
@@ -1080,17 +1091,6 @@ Standing: eyeball 2026-12-23, round 2
 | Tang | ɖa | – | 我 our, 那 that, 也 also, 個 numerary adjunct, 著 manifest, 下 under, 家 house, 何 what, 些 little |  
 | Dunhuang | dʑa | 者 that which | 那 that, 打 strike, 娘 mother, 住 reside, 長 long, 呢 interrogative or empha, 女 woman, 常 common, 左 left |  
 
-## sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 = 霜 frost; also a fine powder in pharmacy?  
-Standing: eyeball 2026-12-23, round 2  
-| Dialect | Sound | Same sound | Nearly the same |  
-|---|---|---|---|  
-| Min (Taiwan) | sŋ | 算 count, 床 bed, 酸 tart, 耍 frolic, 喪 mourning, 損 diminish | 是 indeed, 王 king, 時 time, 事 affair, 問 ask, 僧 Buddhist priest, 方 a square, 四 four, 死 die |  
-| Wu (Shanghai) | saon | 傷 wound, 商 commerce, 雙 set of two, 賞 reward, 喪 mourning, 爽 happy | 上 top, 王 king, 方 a square, 忙 busy, 當 bear, 往 go, 放 put, 唐 Tang dynasty, 黃 yellow |  
-| Hakka (Meixian, 1900s) | soŋ | 上 top, 傷 wound, 常 common, 商 commerce, 賞 reward, 嘗 taste, 喪 mourning, 裳 clothes, 爽 happy | 說 speak, 王 king, 生 life, 陽 the active, 方 a square, 想 think, 所 place, 忙 busy, 長 long |  
-| Cantonese | soeŋ | 上 top, 想 think, 相 mutual, 尚 still, 傷 wound, 常 common, 湘 alternate name for Hun, 商 commerce, 雙 set of two | 兩 two, 將 will, 陽 the active, 娘 mother, 長 long, 樣 shape, 香 fragrant, 向 toward, 張 stretch |  
-| Tang | ʂɑŋ | 生 life, 想 think, 聲 sound, 聖 holy, 相 mutual, 傷 wound, 向 toward, 性 nature, 湘 alternate name for Hun | 行 go, 三 three, 兩 two, 打 strike, 些 little, 將 will, 正 right, 僧 Buddhist priest, 病 illness |  
-| Dunhuang | ɕjwaŋ | – | 想 think, 相 mutual, 雪 snow, 像 a picture |  
-
 ## otol 󿐔󿐣󿐔󿐚, qotol 󿐝󿐔󿐣󿐔󿐚 = 毒 poison; MC duk; 無毒 dor/dol otol never occurs (0 vs 0.6)?  
 Standing: eyeball 2026-12-23, round 2  
 | Dialect | Sound | Same sound | Nearly the same |  
@@ -1168,7 +1168,7 @@ Standing: eyeball 2026-12-23, round 2
 | Tang | lˠi | 里 unit of distance, 裏 inside, 理 reason, 李 plum, 蘆 rushes, 慮 be concerned, 履 footwear, 梨 pear, 吏 government official | 著 manifest, 二 two, 如 if, 其 his, 而 and, 以 by means of, 師 teacher, 與 and, 四 four |  
 | Dunhuang | li | 理 reason, 李 plum, 淚 tears, 離 leave, 類 class, 离 rare beast, 璃 glass, 麗 beautiful, 履 footwear | 來 come, 是 indeed, 里 unit of distance, 二 two, 如 if, 時 time, 氣 air, 為 do, 其 his |  
 
-## shody 󿐊󿐏󿐔󿐉󿐗 = 生 raw, fresh (生薑); grow?  
+## shody 󿐊󿐏󿐔󿐉󿐗, sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 = 生 raw, fresh (生薑); grow?  
 Standing: eyeball 2026-12-23, round 2  
 | Dialect | Sound | Same sound | Nearly the same |  
 |---|---|---|---|  
@@ -1190,6 +1190,28 @@ Standing: eyeball 2026-12-23, round 2
 | Tang | ɕɨŋ | 僧 Buddhist priest, 勝 victory, 昇 rise | 心 heart, 生 life, 身 body, 手 hand, 師 teacher, 四 four, 想 think, 所 place, 死 die |  
 | Dunhuang | ɕiŋ | 僧 Buddhist priest, 勝 victory, 城 castle, 繩 rope, 乘 ride, 剩 leftovers, 丞 assist | 是 indeed, 心 heart, 時 time, 生 life, 等 rank, 身 body, 十 ten, 師 teacher, 四 four |  
 
+## oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 = 鼎 cauldron, tripod; ding (oteedy = ᴵtEng)?  
+Standing: eyeball 2026-12-23  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | tiann | 定 decide, 庭 courtyard | 他 other, 今 now, 打 strike, 正 right, 聲 sound, 聖 holy, 精 essence, 成 completed, 聽 hear |  
+| Wu (Shanghai) | tin | 頂 top, 釘 nail, 丁 male adult, 叮 exhort or enjoin repea | 的 possessive, 等 rank, 今 now, 听 hear, 打 strike, 病 illness, 因 cause, 明 bright, 陰 the passive |  
+| Hakka (Meixian, 1900s) | tin | – | 的 possessive, 人 man, 等 rank, 身 body, 正 right, 因 cause, 進 advance, 神 spirit, 聖 holy |  
+| Cantonese | diŋ | 定 decide, 頂 top, 釘 nail, 丁 male adult, 叮 exhort or enjoin repea | 的 possessive, 等 rank, 正 right, 病 illness, 明 bright, 請 ask, 聲 sound, 經 classic works, 當 bear |  
+| Tang | teŋ | 頂 top, 釘 nail, 叮 exhort or enjoin repea | 的 possessive, 等 rank, 打 strike, 經 classic works, 當 bear, 帝 supreme ruler, 定 decide, 點 dot, 聽 hear |  
+| Dunhuang | teŋ | 丁 male adult | 行 go, 生 life, 等 rank, 正 right, 病 illness, 明 bright, 聲 sound, 當 bear, 命 life |  
+
+## oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 = 定 settle, fix; ding?  
+Standing: eyeball 2026-12-23  
+| Dialect | Sound | Same sound | Nearly the same |  
+|---|---|---|---|  
+| Min (Taiwan) | tiann | 庭 courtyard, 鼎 large | 他 other, 今 now, 打 strike, 正 right, 聲 sound, 聖 holy, 精 essence, 成 completed, 聽 hear |  
+| Wu (Shanghai) | din | 停 stop, 亭 pavilion, 庭 courtyard, 廷 court | 今 now, 病 illness, 因 cause, 明 bright, 陰 the passive, 進 advance, 金 gold, 地 earth, 經 classic works |  
+| Hakka (Meixian, 1900s) | tʰin | 停 stop, 亭 pavilion, 挺 to stand upright, 庭 courtyard, 廷 court | 天 sky, 正 right, 進 advance, 地 earth, 弟 young brother, 精 essence, 親 relatives, 平 flat, 政 government |  
+| Cantonese | diŋ | 頂 top, 釘 nail, 丁 male adult, 叮 exhort or enjoin repea, 鼎 large | 的 possessive, 等 rank, 正 right, 病 illness, 明 bright, 請 ask, 聲 sound, 經 classic works, 當 bear |  
+| Tang | deŋ | 停 stop, 亭 pavilion, 挺 to stand upright, 庭 courtyard, 廷 court | 經 classic works, 弟 young brother, 唐 Tang dynasty, 黛 blacken eyebrows, 待 treat, 星 a star, 徑 narrow path, 靈 spirit, 第 sequence |  
+| Dunhuang | de | 大 big, 弟 young brother, 黛 blacken eyebrows, 待 treat, 第 sequence, 奈 but, 題 forehead, 遞 hand over, 停 stop | 來 come, 那 that, 在 be at, 事 affair, 打 strike, 才 talent, 所 place, 地 earth, 內 inside |  
+
 ## Combinations  
 Two candidate words side by side in the running text (4 times or more, or written together), and the pairs of exact homonyms that are real neighbours in the Chinese texts (3 times or more, more often than chance; number = uses).  
 Almost any two groups of homonyms give some real pair, so a pair here is only an idea.  
@@ -1203,6 +1225,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 周 冷 | 1 (0.1) | cholchedy 󿐌󿐏󿐔󿐚󿐌󿐏󿐆󿐉󿐗 2, cho 󿐌󿐏󿐔 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 1 | 酒令 wine + command (8), 周奶 Zhou dynasty + milk (4) |  
 | 是 夜 | 5 (0.4) | sair 󿐊󿐐󿐀󿐃 26, s 󿐊 air 󿐐󿐀󿐃 5 | 事也 affair + also (88), 時也 time + also (75), 死也 die + also (60), 數也 number + also (20), 氏也 clan + also (12), 始也 begin + also (11) |  
 | 四 夜 | 5 (0.4) | sair 󿐊󿐐󿐀󿐃 26, s 󿐊 air 󿐐󿐀󿐃 5 | 事也 affair + also (88), 時也 time + also (75), 死也 die + also (60), 數也 number + also (20), 氏也 clan + also (12), 始也 begin + also (11) |  
+| 佛 生 | 1 (0.1) | pol 󿐡󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1, folshody 󿐠󿐔󿐚󿐊󿐏󿐔󿐉󿐗 1 | 物生 thing + life (9), 佛僧 Buddha + Buddhist priest (4), 物盛 thing + abundant (3) |  
 | 雨 夜 | 7 (0.6) | or 󿐔󿐃 air 󿐐󿐀󿐃 7, orair 󿐔󿐃󿐐󿐀󿐃 3 | 兒也 son + also (40), 位也 throne + also (19), 異也 different + also (14), 愈也 more and more + also (11), 餘也 surplus + also (8), 移也 change place + also (7) |  
 | 雨 焉 | 54 (4.9) | or 󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 54, oraiin 󿐔󿐃󿐐󿐀󿐀󿐁 31 | 依然 rely on + yes (51), 以然 by means of + yes (25), 餘依 surplus + rely on (16), 醫院 medicine + courtyard (16), 語言 language + words (16), 羽衣 feather + clothes (5) |  
 | 白 雨 | 1 (0.1) | par 󿐡󿐐󿐃 or 󿐔󿐃 1, paror 󿐡󿐐󿐃󿐔󿐃 1, qopalor 󿐝󿐔󿐡󿐐󿐚󿐔󿐃 1 | 百餘 one hundred + surplus (33), 白虎 white + tiger (26), 白衣 white + clothes (9), 白狐 white + fox (4), 百余 one hundred + I (3) |  
@@ -1229,6 +1252,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 茶 暗 | 1 (0.1) | charam 󿐌󿐏󿐐󿐃󿐐󿐄 2, char 󿐌󿐏󿐐󿐃 am 󿐐󿐄 1 | 者暗 that which + dark (40), 地暗 earth + dark (11), 茶因 tea + cause (8), 蛇影 snake + shadow (3) |  
 | 本 一 | 4 (0.6) | ofaiin 󿐔󿐠󿐐󿐀󿐀󿐁 ol 󿐔󿐚 2, qopaiin 󿐝󿐔󿐡󿐐󿐀󿐀󿐁 or 󿐔󿐃 1, opaiin 󿐔󿐡󿐐󿐀󿐀󿐁 ol 󿐔󿐚 1 | 半日 half + sun (200), 匾一 flat + one (3) |  
 | 度 人 | 2 (0.3) | oteodaiin 󿐔󿐣󿐆󿐔󿐉󿐐󿐀󿐀󿐁 4, oteo 󿐔󿐣󿐆󿐔 daiin 󿐉󿐐󿐀󿐀󿐁 2, oteodain 󿐔󿐣󿐆󿐔󿐉󿐐󿐀󿐁 1 | 托人 to hold up with palm + man (11), 導引 direct + to pull (10), 涂人 name of certain rivers + man (8), 渡人 cross + man (5), 馱人 carry on back + man (4), 道甄 path + to examine (4) |  
+| 斷 鼎 | 4 (0.6) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4 | none |  
+| 斷 定 | 4 (0.6) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4 | 段大 section + big (3) |  
+| 短 鼎 | 4 (0.6) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4 | none |  
+| 短 定 | 4 (0.6) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4 | 段大 section + big (3) |  
 | 穀 青 | 11 (1.6) | qokol 󿐝󿐔󿐢󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 6, okol 󿐔󿐢󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 2, qokol 󿐝󿐔󿐢󿐔󿐚 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 谷青 valley + blue (5), 國傾 nation + upset (4), 各寢 each + sleep (3) |  
 | 少 蒂 | 4 (0.6) | shor 󿐊󿐏󿐔󿐃 cthy 󿐌󿐣󿐏󿐗 4 | 小弟 small + young brother (30) |  
 | 少 熟 | 5 (0.8) | shor 󿐊󿐏󿐔󿐃 shol 󿐊󿐏󿐔󿐚 5 | 小叔 small + father's younger broth (8) |  
@@ -1251,7 +1278,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 花 焉 | 5 (0.8) | char 󿐌󿐏󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 5, charaiin 󿐌󿐏󿐐󿐃󿐐󿐀󿐀󿐁 1 | 花園 flower + garden (56), 化以 change + by means of (10), 花言 flower + words (10), 化緣 change + hem (6) |  
 | 茶 焉 | 5 (0.8) | char 󿐌󿐏󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 5, charaiin 󿐌󿐏󿐐󿐃󿐐󿐀󿐀󿐁 1 | 者焉 that which + thereupon (3) |  
 | 骨 上 | 4 (0.7) | qokol 󿐝󿐔󿐢󿐔󿐚 chdy 󿐌󿐏󿐉󿐗 2, okol 󿐔󿐢󿐔󿐚 chdy 󿐌󿐏󿐉󿐗 1, okeol 󿐔󿐢󿐆󿐔󿐚 chdy 󿐌󿐏󿐉󿐗 1 | 骨上 bone + top (13), 骨傷 bone + wound (4) |  
-| 霜 光 | 9 (1.5) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9 | 生光 life + light (8), 傷況 wound + condition (3) |  
 | 白 下 | 1 (0.2) | par 󿐡󿐐󿐃 ar 󿐐󿐃 1, palar 󿐡󿐐󿐚󿐐󿐃 1 | 拔下 uproot + under (27) |  
 | 佛 一 | 3 (0.5) | pol 󿐡󿐔󿐚 ol 󿐔󿐚 2, polor 󿐡󿐔󿐚󿐔󿐃 2, pol 󿐡󿐔󿐚 or 󿐔󿐃 1 | 罰一 penalty + one (10), 惚一 absent-minded + one (3) |  
 | 毒 無 | 4 (0.7) | qotol 󿐝󿐔󿐣󿐔󿐚 dol 󿐉󿐔󿐚 2, qotol 󿐝󿐔󿐣󿐔󿐚 dor 󿐉󿐔󿐃 1, otol 󿐔󿐣󿐔󿐚 dol 󿐉󿐔󿐚 1 | 毒無 poison + negative (5), 獨無 alone + negative (4) |  
@@ -1282,12 +1308,18 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 天 大 | 14 (2.7) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otal 󿐔󿐣󿐐󿐚 5, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otar 󿐔󿐣󿐐󿐃 3, oteey 󿐔󿐣󿐆󿐆󿐗 otal 󿐔󿐣󿐐󿐚 2 | 天大 sky + big (143), 天庭 sky + courtyard (5), 田帶 field + belt (3) |  
 | 一 元 | 15 (3.0) | orain 󿐔󿐃󿐐󿐀󿐁 15, or 󿐔󿐃 ain 󿐐󿐀󿐁 12, olain 󿐔󿐚󿐐󿐀󿐁 12 | 一年 one + year (128), 一丸 one + small round object (14), 日原 sun + source (14), 一摜 one + throw ground (11), 一串 one + string (10), 日園 sun + garden (7) |  
 | 蒸 疼 | 11 (2.2) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 7, okedy 󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 4 | 進洞 advance + cave (20), 精通 essence + pass through (4), 徵同 summon + same (4), 精洞 essence + cave (3), 旌幢 banner or flag adorned + carriage curtain (3), 曾動 already + move (3) |  
+| 蒸 湯 | 11 (2.2) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 7, okedy 󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 4 | 正堂 right + hall (10) |  
 | 更 疼 | 11 (2.2) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 7, okedy 󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 4 | 筋痛 muscles + pain (6) |  
+| 更 湯 | 11 (2.2) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 7, okedy 󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 4 | 見唐 see + Tang dynasty (30), 根湯 root + hot water (8), 經傳 classic works + summon (7), 跟唐 heel + Tang dynasty (5), 膏湯 grease + hot water (5) |  
 | 疼 蒸 | 11 (2.2) | otedy 󿐔󿐣󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, otedy 󿐔󿐣󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 5 | 同正 same + right (15), 同進 same + advance (7), 聽從 hear + from (6), 同證 same + proof (4), 洞正 cave + right (4), 通津 pass through + ferry (3) |  
 | 疼 更 | 11 (2.2) | otedy 󿐔󿐣󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, otedy 󿐔󿐣󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 5 | none |  
+| 湯 蒸 | 11 (2.2) | otedy 󿐔󿐣󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, otedy 󿐔󿐣󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 5 | 湯證 hot water + proof (3), 傳情 summon + feeling (3), 唐貞 Tang dynasty + virtuous (3), 堂正 hall + right (3) |  
+| 湯 更 | 11 (2.2) | otedy 󿐔󿐣󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, otedy 󿐔󿐣󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 5 | 傳經 summon + classic works (16) |  
 | 一 起 | 20 (4.1) | ol 󿐔󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 11, olcheey 󿐔󿐚󿐌󿐏󿐆󿐆󿐗 11, or 󿐔󿐃 cheey 󿐌󿐏󿐆󿐆󿐗 9 | 一千 one + thousand (68), 益氣 profit + air (67), 日起 sun + rise (33), 亦系 also + system (12), 咽起 throat + rise (6), 日豈 sun + how (5) |  
 | 雨 暗 | 4 (0.8) | oram 󿐔󿐃󿐐󿐄 9, or 󿐔󿐃 am 󿐐󿐄 4 | 於陰 in + the passive (80), 雨陰 rain + the passive (3), 於隱 in + hide (3), 於膺 in + breast (3), 与鶯 and + oriole (3) |  
 | 風 雞 | 4 (0.8) | pchedy 󿐡󿐌󿐏󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 3, pchedy 󿐡󿐌󿐏󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 1 | none |  
+| 鼎 天 | 6 (1.2) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 1 | 頂天 top + sky (4) |  
+| 定 天 | 6 (1.2) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 1 | 待天 treat + sky (11), 頂天 top + sky (4) |  
 | 北 也 | 3 (0.6) | polar 󿐡󿐔󿐚󿐐󿐃 2, polal 󿐡󿐔󿐚󿐐󿐚 2, por 󿐡󿐔󿐃 ar 󿐐󿐃 1 | none |  
 | 酸 也 | 5 (1.1) | sain 󿐊󿐐󿐀󿐁 al 󿐐󿐚 2, sain 󿐊󿐐󿐀󿐁 ar 󿐐󿐃 2, sain 󿐊󿐐󿐀󿐁 air 󿐐󿐀󿐃 1 | 山野 mountain + open country (6) |  
 | 散 也 | 5 (1.1) | sain 󿐊󿐐󿐀󿐁 al 󿐐󿐚 2, sain 󿐊󿐐󿐀󿐁 ar 󿐐󿐃 2, sain 󿐊󿐐󿐀󿐁 air 󿐐󿐀󿐃 1 | 衰也 decline + also (7), 山野 mountain + open country (6) |  
@@ -1306,13 +1338,13 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 乃 下 | 6 (1.3) | dair 󿐉󿐐󿐀󿐃 al 󿐐󿐚 5, dairal 󿐉󿐐󿐀󿐃󿐐󿐚 3, dairar 󿐉󿐐󿐀󿐃󿐐󿐃 2 | none |  
 | 內 下 | 6 (1.3) | dair 󿐉󿐐󿐀󿐃 al 󿐐󿐚 5, dairal 󿐉󿐐󿐀󿐃󿐐󿐚 3, dairar 󿐉󿐐󿐀󿐃󿐐󿐃 2 | 來的 come + possessive (660) |  
 | 不 下 | 2 (0.4) | polar 󿐡󿐔󿐚󿐐󿐃 2, polal 󿐡󿐔󿐚󿐐󿐚 2, par 󿐡󿐐󿐃 ar 󿐐󿐃 1 | 不會 no + to assemble (116), 拔下 uproot + under (27) |  
-| 湯 蒸 | 15 (3.4) | otedy 󿐔󿐣󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, otedy 󿐔󿐣󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 5, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3 | 湯證 hot water + proof (3), 傳情 summon + feeling (3), 唐貞 Tang dynasty + virtuous (3), 堂正 hall + right (3) |  
-| 湯 更 | 15 (3.4) | otedy 󿐔󿐣󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, otedy 󿐔󿐣󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 5, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3 | 傳經 summon + classic works (16) |  
 | 下 暗 | 6 (1.4) | alam 󿐐󿐚󿐐󿐄 10, aram 󿐐󿐃󿐐󿐄 8, ar 󿐐󿐃 am 󿐐󿐄 6 | 下暗 under + dark (10), 寫陰 write + the passive (3) |  
 | 也 夜 | 7 (1.6) | ar 󿐐󿐃 air 󿐐󿐀󿐃 6, air 󿐐󿐀󿐃 air 󿐐󿐀󿐃 1, alair 󿐐󿐚󿐐󿐀󿐃 1 | 爺爺 father + father (196), 爺也 father + also (46), 夜夜 night + night (8) |  
 | 粟 水 | 9 (2.1) | sol 󿐊󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 4, solshedy 󿐊󿐔󿐚󿐊󿐏󿐆󿐉󿐗 4, sol 󿐊󿐔󿐚 shey 󿐊󿐏󿐆󿐗 3 | 宿水 stop + water (7) |  
 | 下 夜 | 6 (1.4) | ar 󿐐󿐃 air 󿐐󿐀󿐃 6, alair 󿐐󿐚󿐐󿐀󿐃 1 | 何也 what + also (175), 下崖 under + cliff (5), 會厭 to assemble + dislike (4), 夏爺 summer + father (3) |  
 | 毒 雀 | 7 (1.6) | otol 󿐔󿐣󿐔󿐚 chol 󿐌󿐏󿐔󿐚 7 | none |  
+| 生 經 | 9 (2.1) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9 | 身進 body + advance (15), 勝境 victory + boundary (12), 僧徑 Buddhist priest + narrow path (7), 身盡 body + exhaust (6), 盛經 abundant + classic works (6), 聖徑 holy + narrow path (4) |  
+| 生 精 | 9 (2.1) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9 | 成精 completed + essence (47), 身進 body + advance (15), 成正 completed + right (15), 聲振 sound + raise (13), 勝境 victory + boundary (12), 聖正 holy + right (12) |  
 | 是 周 | 4 (0.9) | s 󿐊 cho 󿐌󿐏󿐔 4, scho 󿐊󿐌󿐏󿐔 2 | 時就 time + just (41), 事就 affair + just (35), 蘇州 revive + administrative divisio (12), 素酒 white + wine (10), 時周 time + Zhou dynasty (5), 事周 affair + Zhou dynasty (5) |  
 | 四 周 | 4 (0.9) | s 󿐊 cho 󿐌󿐏󿐔 4, scho 󿐊󿐌󿐏󿐔 2 | 蘇州 revive + administrative divisio (12), 素酒 white + wine (10), 所奏 place + memorialize emperor (9), 時周 time + Zhou dynasty (5), 事周 affair + Zhou dynasty (5), 師奏 teacher + memorialize emperor (3) |  
 | 粟 星 | 8 (1.8) | solchedy 󿐊󿐔󿐚󿐌󿐏󿐆󿐉󿐗 6, sol 󿐊󿐔󿐚 chey 󿐌󿐏󿐆󿐗 4, sol 󿐊󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 3 | 索性 large rope + nature (64), 宿星 stop + a star (5) |  
@@ -1330,7 +1362,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 熟 食 | 6 (1.4) | shol 󿐊󿐏󿐔󿐚 shol 󿐊󿐏󿐔󿐚 6 | 昨日 yesterday + sun (181), 宿食 stop + eat (11), 逐日 chase + sun (9), 速死 quick + die (3) |  
 | 食 熟 | 6 (1.4) | shol 󿐊󿐏󿐔󿐚 shol 󿐊󿐏󿐔󿐚 6 | 失色 lose + color (34), 是熟 indeed + well-cooked (8), 日逐 sun + chase (5), 尸叔 corpse + father's younger broth (3) |  
 | 食 食 | 6 (1.4) | shol 󿐊󿐏󿐔󿐚 shol 󿐊󿐏󿐔󿐚 6 | 四時 four + time (145), 十日 ten + sun (58), 是死 indeed + die (48), 須是 must + indeed (43), 實實 real + real (25), 色色 color + color (22) |  
-| 浴 霜 | 10 (2.4) | qol 󿐝󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 6, ol 󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 4, qolsheedy 󿐝󿐔󿐚󿐊󿐏󿐆󿐆󿐉󿐗 2 | 玉想 jade + think (22), 玉湘 jade + alternate name for Hun (15) |  
 | 元 浴 | 9 (2.1) | ain 󿐐󿐀󿐁 ol 󿐔󿐚 6, yaiin 󿐗󿐐󿐀󿐀󿐁 ol 󿐔󿐚 1, qoain 󿐝󿐔󿐐󿐀󿐁 ol 󿐔󿐚 1 | none |  
 | 月 大 | 10 (2.4) | okar 󿐔󿐢󿐐󿐃 otar 󿐔󿐣󿐐󿐃 5, qokar 󿐝󿐔󿐢󿐐󿐃 otal 󿐔󿐣󿐐󿐚 2, qokar 󿐝󿐔󿐢󿐐󿐃 otar 󿐔󿐣󿐐󿐃 2 | 穴大 cave + big (3) |  
 | 各 紅 | 4 (1.0) | okal 󿐔󿐢󿐐󿐚 chody 󿐌󿐏󿐔󿐉󿐗 2, okal 󿐔󿐢󿐐󿐚 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 1, qokal 󿐝󿐔󿐢󿐐󿐚 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 1 | 覺紅 to wake up from sleep + red (12) |  
@@ -1341,8 +1372,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 天 短 | 8 (1.9) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otain 󿐔󿐣󿐐󿐀󿐁 3, oteey 󿐔󿐣󿐆󿐆󿐗 otain 󿐔󿐣󿐐󿐀󿐁 3, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 qotain 󿐝󿐔󿐣󿐐󿐀󿐁 2 | 天地 sky + earth (237), 天袋 sky + pocket (3) |  
 | 酸 下 | 4 (1.0) | sain 󿐊󿐐󿐀󿐁 al 󿐐󿐚 2, sain 󿐊󿐐󿐀󿐁 ar 󿐐󿐃 2 | 水下 water + under (43), 山河 mountain + river (9), 床下 bed + under (5), 涎下 saliva + under (5), 酸瀉 tart + drain off (4), 拴下 bind with rope + under (4) |  
 | 散 下 | 4 (1.0) | sain 󿐊󿐐󿐀󿐁 al 󿐐󿐚 2, sain 󿐊󿐐󿐀󿐁 ar 󿐐󿐃 2 | 疝瘕 hernia + asthma (15), 山河 mountain + river (9), 瘦的 thin + possessive (6), 涎下 saliva + under (5), 拴下 bind with rope + under (4) |  
-| 蒸 湯 | 14 (3.4) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 7, okedy 󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 4, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 3 | 正堂 right + hall (10) |  
-| 更 湯 | 14 (3.4) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 7, okedy 󿐔󿐢󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 4, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 3 | 見唐 see + Tang dynasty (30), 根湯 root + hot water (8), 經傳 classic works + summon (7), 跟唐 heel + Tang dynasty (5), 膏湯 grease + hot water (5) |  
 | 各 麻 | 19 (4.6) | qokal 󿐝󿐔󿐢󿐐󿐚 dar 󿐉󿐐󿐃 7, qokal 󿐝󿐔󿐢󿐐󿐚 dal 󿐉󿐐󿐚 5, okal 󿐔󿐢󿐐󿐚 dal 󿐉󿐐󿐚 4 | 穀麻 corn + hemp (4) |  
 | 葛 麻 | 19 (4.6) | qokal 󿐝󿐔󿐢󿐐󿐚 dar 󿐉󿐐󿐃 7, qokal 󿐝󿐔󿐢󿐐󿐚 dal 󿐉󿐐󿐚 5, okal 󿐔󿐢󿐐󿐚 dal 󿐉󿐐󿐚 4 | 個嬤 numerary adjunct + mother (5), 個麻 numerary adjunct + hemp (3) |  
 | 雨 玄 | 2 (0.5) | or 󿐔󿐃 chaiin 󿐌󿐏󿐐󿐀󿐀󿐁 1, or 󿐔󿐃 chain 󿐌󿐏󿐐󿐀󿐁 1, orchaiin 󿐔󿐃󿐌󿐏󿐐󿐀󿐀󿐁 1 | 余願 I + desire (14), 胃緩 stomach + slow (6), 如懸 if + hang (5), 如弦 if + string (4), 而弦 and + string (4), 位還 throne + still (4) |  
@@ -1369,18 +1398,17 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 虎 然 | 2 (0.5) | choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 3, cho 󿐌󿐏󿐔 raiin 󿐃󿐐󿐀󿐀󿐁 1, chol 󿐌󿐏󿐔󿐚 raiin 󿐃󿐐󿐀󿐀󿐁 1 | 赴宴 go to + to entertain (10), 敷演 spread + perform (5), 府園 prefecture + garden (3) |  
 | 米 地 | 4 (1.0) | dar 󿐉󿐐󿐃 oty 󿐔󿐣󿐗 4 | 面遞 face + hand over (5), 美短 beautiful + short (3) |  
 | 米 體 | 4 (1.0) | dar 󿐉󿐐󿐃 oty 󿐔󿐣󿐗 4 | 未退 not yet + step back (12), 妹替 younger sister + change (3) |  
-| 湯 天 | 11 (2.8) | otedy 󿐔󿐣󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2 | 蕩天 pond + sky (3) |  
 | 蒸 蒸 | 30 (7.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 16, okedy 󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, okedy 󿐔󿐢󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 4 | 真真 real + real (66), 整整 orderly + orderly (21), 真正 real + right (19), 怔怔 a disease resembling n + a disease resembling n (18), 靜靜 quiet + quiet (16), 政進 government + advance (12) |  
 | 蒸 更 | 30 (7.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 16, okedy 󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, okedy 󿐔󿐢󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 4 | 政見 government + see (16), 證見 proof + see (8), 癥堅 obstruction of bowels + hard (7), 精更 essence + more (5), 情更 feeling + more (4), 曾告 already + tell (4) |  
 | 更 蒸 | 30 (7.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 16, okedy 󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, okedy 󿐔󿐢󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 4 | 跟進 heel + advance (8), 鵑正 cuckoo + right (6), 鵑進 cuckoo + advance (5), 見證 see + proof (4), 肩貞 shoulders + virtuous (3) |  
 | 更 更 | 30 (7.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 16, okedy 󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, okedy 󿐔󿐢󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 4 | 高叫 high + cry (140), 剛剛 hard + hard (12), 筋筋 muscles + muscles (8), 高高 high + high (8), 鵑見 cuckoo + see (7), 堅筋 hard + muscles (7) |  
-| 各 霜 | 4 (1.0) | okal 󿐔󿐢󿐐󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 2, qokal 󿐝󿐔󿐢󿐐󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 2 | 角上 horn + top (18), 閣上 chamber + top (7), 各省 each + province (7), 覺傷 to wake up from sleep + wound (4), 各相 each + mutual (4) |  
-| 葛 霜 | 4 (1.0) | okal 󿐔󿐢󿐐󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 2, qokal 󿐝󿐔󿐢󿐐󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 2 | 個雙 numerary adjunct + set of two (5), 個賞 numerary adjunct + reward (5) |  
 | 無 上 | 2 (0.5) | dol 󿐉󿐔󿐚 shdy 󿐊󿐏󿐉󿐗 1, dol 󿐉󿐔󿐚 chdy 󿐌󿐏󿐉󿐗 1, dorchdy 󿐉󿐔󿐃󿐌󿐏󿐉󿐗 1 | 和尚 harmony + still (906), 無常 negative + common (37), 無傷 negative + wound (35), 何嘗 what + taste (34), 無狀 negative + form (12), 無雙 negative + set of two (8) |  
 | 是 雨 | 12 (3.1) | sor 󿐊󿐔󿐃 50, s 󿐊 or 󿐔󿐃 12, soy 󿐊󿐔󿐗 2 | 須臾 must + moment (86), 是以 indeed + by means of (81), 事如 affair + if (45), 死矣 die + particle of completed  (34), 時已 time + already (31), 時而 time + and (29) |  
 | 四 雨 | 12 (3.1) | sor 󿐊󿐔󿐃 50, s 󿐊 or 󿐔󿐃 12, soy 󿐊󿐔󿐗 2 | 須臾 must + moment (86), 是以 indeed + by means of (81), 始於 begin + in (52), 事如 affair + if (45), 死矣 die + particle of completed  (34), 時已 time + already (31) |  
 | 夜 錢 | 4 (1.0) | air 󿐐󿐀󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, air 󿐐󿐀󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1, air 󿐐󿐀󿐃 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 崖前 cliff + in front (22) |  
 | 夜 根 | 4 (1.0) | air 󿐐󿐀󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, air 󿐐󿐀󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1, air 󿐐󿐀󿐃 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 也跟 also + heel (21), 爺跟 father + heel (12), 夜听 night + hear (5), 也謹 also + prudent (4), 爺竟 father + finally (4), 牙根 tooth + root (3) |  
+| 生 各 | 5 (1.3) | shody 󿐊󿐏󿐔󿐉󿐗 okal 󿐔󿐢󿐐󿐚 2, sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 2, shody 󿐊󿐏󿐔󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 1 | 性格 nature + pattern (13), 僧各 Buddhist priest + each (7), 聖國 holy + nation (3), 孫各 grandchild + each (3) |  
+| 生 葛 | 5 (1.3) | shody 󿐊󿐏󿐔󿐉󿐗 okal 󿐔󿐢󿐐󿐚 2, sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 2, shody 󿐊󿐏󿐔󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 1 | 生結 life + knot (3) |  
 | 佛 下 | 1 (0.3) | polar 󿐡󿐔󿐚󿐐󿐃 2, polal 󿐡󿐔󿐚󿐐󿐚 2, pol 󿐡󿐔󿐚 ar 󿐐󿐃 1 | 物何 thing + what (9) |  
 | 米 下 | 19 (4.9) | dar 󿐉󿐐󿐃 ar 󿐐󿐃 8, dar 󿐉󿐐󿐃 al 󿐐󿐚 5, dair 󿐉󿐐󿐀󿐃 al 󿐐󿐚 5 | 微的 small + possessive (19), 面寫 face + write (15), 敗下 be defeated + under (7), 米的 hulled or husked uncoo + possessive (6), 米下 hulled or husked uncoo + under (5), 昧下 obscure + under (3) |  
 | 各 達 | 5 (1.3) | qokal 󿐝󿐔󿐢󿐐󿐚 otal 󿐔󿐣󿐐󿐚 3, okal 󿐔󿐢󿐐󿐚 otal 󿐔󿐣󿐐󿐚 2 | none |  
@@ -1388,7 +1416,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雨 也 | 23 (5.9) | oral 󿐔󿐃󿐐󿐚 10, or 󿐔󿐃 al 󿐐󿐚 8, or 󿐔󿐃 ar 󿐐󿐃 8 | 兒也 son + also (40), 位也 throne + also (19), 異也 different + also (14), 愈也 more and more + also (11), 俞也 consent + also (11), 餘也 surplus + also (8) |  
 | 米 也 | 21 (5.5) | dar 󿐉󿐐󿐃 ar 󿐐󿐃 8, dar 󿐉󿐐󿐃 al 󿐐󿐚 5, dair 󿐉󿐐󿐀󿐃 al 󿐐󿐚 5 | 茗也 tea + also (4), 每夜 every + night (3) |  
 | 之 雞 | 36 (9.4) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 7 | 之間 marks preceding phrase + interval (217), 之際 marks preceding phrase + border (46), 之紀 marks preceding phrase + record (35), 之期 marks preceding phrase + period of time (26), 子已 offspring + already (24), 著几 manifest + small table (22) |  
-| 光 光 | 30 (7.8) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 18, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 7, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 逛逛 ramble + ramble (47), 恍恍 seemingly + seemingly (11), 管管 pipe + pipe (5), 扛扛 carry on shoulders + carry on shoulders (3) |  
 | 馬 暗 | 2 (0.5) | daram 󿐉󿐐󿐃󿐐󿐄 7, dar 󿐉󿐐󿐃 am 󿐐󿐄 2 | 媽因 mother + cause (4) |  
 | 五 起 | 7 (1.9) | ycheey 󿐗󿐌󿐏󿐆󿐆󿐗 20, y 󿐗 cheey 󿐌󿐏󿐆󿐆󿐗 7 | 五千 five + thousand (41), 舉起 raise + rise (28), 故氣 ancient + air (24), 五氣 five + air (23), 五虛 five + false (4) |  
 | 達 南 | 1 (0.3) | otal 󿐔󿐣󿐐󿐚 dam 󿐉󿐐󿐄 1, otaldam 󿐔󿐣󿐐󿐚󿐉󿐐󿐄 1 | none |  
@@ -1400,8 +1427,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 木 水 | 8 (2.2) | dol 󿐉󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 4, dol 󿐉󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 2, dol 󿐉󿐔󿐚 shey 󿐊󿐏󿐆󿐗 2 | 目銳 eye + sharp (9), 木水 tree + water (6) |  
 | 雞 雞 | 42 (11.4) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 7 | 姐姐 elder sister + elder sister (590), 個個 numerary adjunct + numerary adjunct (245), 姐已 elder sister + already (15), 解解 loosen + loosen (12), 見幾 see + how many (8), 几間 small table + interval (8) |  
 | 也 元 | 10 (2.7) | ar 󿐐󿐃 ain 󿐐󿐀󿐁 7, arain 󿐐󿐃󿐐󿐀󿐁 4, air 󿐐󿐀󿐃 ain 󿐐󿐀󿐁 3 | 也願 also + desire (16), 也愿 also + sincere (9), 爺原 father + source (8), 也怨 also + hatred (7), 夜觀 night + see (5) |  
-| 斷 湯 | 5 (1.4) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4, otain 󿐔󿐣󿐐󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 當湯 bear + hot water (5), 當傳 bear + summon (3), 堂傳 hall + summon (3) |  
-| 短 湯 | 5 (1.4) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4, otain 󿐔󿐣󿐐󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 帝傳 supreme ruler + summon (10), 茶湯 tea + hot water (10) |  
 | 木 米 | 4 (1.1) | dol 󿐉󿐔󿐚 dar 󿐉󿐐󿐃 2, dol 󿐉󿐔󿐚 dair 󿐉󿐐󿐀󿐃 2 | none |  
 | 各 米 | 11 (3.0) | qokal 󿐝󿐔󿐢󿐐󿐚 dar 󿐉󿐐󿐃 7, okal 󿐔󿐢󿐐󿐚 dar 󿐉󿐐󿐃 3, qokal 󿐝󿐔󿐢󿐐󿐚 dair 󿐉󿐐󿐀󿐃 1 | 玉每 jade + every (5), 覺迷 to wake up from sleep + bewitch (4) |  
 | 葛 米 | 11 (3.0) | qokal 󿐝󿐔󿐢󿐐󿐚 dar 󿐉󿐐󿐃 7, okal 󿐔󿐢󿐐󿐚 dar 󿐉󿐐󿐃 3, qokal 󿐝󿐔󿐢󿐐󿐚 dair 󿐉󿐐󿐀󿐃 1 | none |  
@@ -1441,8 +1466,13 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 酸 一 | 6 (1.7) | sain 󿐊󿐐󿐀󿐁 ol 󿐔󿐚 5, sain 󿐊󿐐󿐀󿐁 or 󿐔󿐃 1 | 產一 give birth + one (6), 損一 diminish + one (5), 閃一 flash + one (5), 選一 choose + one (4), 線一 thread + one (4) |  
 | 散 一 | 6 (1.7) | sain 󿐊󿐐󿐀󿐁 ol 󿐔󿐚 5, sain 󿐊󿐐󿐀󿐁 or 󿐔󿐃 1 | 產一 give birth + one (6), 線一 thread + one (4), 選一 choose + one (4), 散亦 scatter + also (3) |  
 | 人 南 | 10 (2.9) | daiin 󿐉󿐐󿐀󿐀󿐁 dam 󿐉󿐐󿐄 8, daiin 󿐉󿐐󿐀󿐀󿐁 odam 󿐔󿐉󿐐󿐄 1, dain 󿐉󿐐󿐀󿐁 dam 󿐉󿐐󿐄 1 | 城南 castle + south (4) |  
+| 鼎 蒸 | 4 (1.2) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 1 | 定睛 decide + eyeball (9), 頂針 top + needle (4) |  
+| 鼎 更 | 4 (1.2) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 1 | none |  
+| 定 蒸 | 4 (1.2) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 1 | 定睛 decide + eyeball (9) |  
+| 定 更 | 4 (1.2) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 1 | 大轎 big + sedan-chair (11), 定叫 decide + cry (6), 臺高 tower + high (4), 定教 decide + teach (3), 挺硬 to stand upright + hard (3) |  
 | 灌 勺 | 4 (1.2) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 sheol 󿐊󿐏󿐆󿐔󿐚 4 | 官爵 official + feudal title or rank (7) |  
 | 月 上 | 7 (2.0) | okar 󿐔󿐢󿐐󿐃 chdy 󿐌󿐏󿐉󿐗 5, qokar 󿐝󿐔󿐢󿐐󿐃 chdy 󿐌󿐏󿐉󿐗 1, qokar 󿐝󿐔󿐢󿐐󿐃 shdy 󿐊󿐏󿐉󿐗 1 | 越想 exceed + think (12), 熱傷 hot + wound (5) |  
+| 浴 生 | 10 (2.9) | qol 󿐝󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 6, ol 󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 4, qolsheedy 󿐝󿐔󿐚󿐊󿐏󿐆󿐆󿐉󿐗 2 | 曰升 say + arise (9), 欲升 desire + arise (9), 曰聖 say + holy (8), 曰勝 say + victory (7), 月生 moon + life (7), 曰審 say + examine (5) |  
 | 火 焉 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 5, choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 3 | 和鴛 harmony + male mandarin duck (12), 虎倚 tiger + rely on (3) |  
 | 和 焉 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 5, choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 3 | 何以 what + by means of (128), 何意 what + thought (19), 和鴛 harmony + male mandarin duck (12), 無依 negative + rely on (7), 和衣 harmony + clothes (5), 無倚 negative + rely on (4) |  
 | 先 雨 | 4 (1.2) | saiin 󿐊󿐐󿐀󿐀󿐁 or 󿐔󿐃 4 | 僧與 Buddhist priest + and (30), 先與 first + and (11), 善余 good + I (8), 善噫 good + belch (6), 星與 a star + and (6), 仙與 Taoist super-being + and (5) |  
@@ -1477,8 +1507,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 酸 浴 | 5 (1.5) | sain 󿐊󿐐󿐀󿐁 ol 󿐔󿐚 5 | 山谷 mountain + valley (132), 水月 water + moon (26), 水欲 water + desire (4), 歲月 year + moon (4), 水疫 water + epidemic (3) |  
 | 散 浴 | 5 (1.5) | sain 󿐊󿐐󿐀󿐁 ol 󿐔󿐚 5 | 山谷 mountain + valley (132), 三月 three + moon (36), 散亦 scatter + also (3) |  
 | 五 合 | 6 (1.8) | ycheol 󿐗󿐌󿐏󿐆󿐔󿐚 11, y 󿐗 cheol 󿐌󿐏󿐆󿐔󿐚 5, dy 󿐉󿐗 cheol 󿐌󿐏󿐆󿐔󿐚 1 | 五合 five + combine (13), 五刻 five + carve (10) |  
-| 霜 蒸 | 5 (1.5) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 5 | 上徵 top + summon (6), 傷精 wound + essence (3), 雙睛 set of two + eyeball (3) |  
-| 霜 更 | 5 (1.5) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 5 | 常見 common + see (21), 傷筋 wound + muscles (17), 上更 top + more (15), 上肩 top + shoulders (5), 性剛 nature + hard (5), 常更 common + more (4) |  
 | 佛 也 | 1 (0.3) | polar 󿐡󿐔󿐚󿐐󿐃 2, polal 󿐡󿐔󿐚󿐐󿐚 2, pol 󿐡󿐔󿐚 ar 󿐐󿐃 1 | 佛爺 Buddha + father (15) |  
 | 所 蒂 | 3 (0.9) | shocthy 󿐊󿐏󿐔󿐌󿐣󿐏󿐗 11, sho 󿐊󿐏󿐔 cthy 󿐌󿐣󿐏󿐗 3 | 素知 white + know (16), 所致 place + send (15), 所治 place + govern (4), 數帝 number + supreme ruler (3), 數點 number + dot (3) |  
 | 馬 也 | 13 (4.0) | dar 󿐉󿐐󿐃 ar 󿐐󿐃 8, dar 󿐉󿐐󿐃 al 󿐐󿐚 5, daral 󿐉󿐐󿐃󿐐󿐚 3 | 媽也 mother + also (29), 馬斜 horse + slanting (3) |  
@@ -1487,8 +1515,11 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 周 是 | 3 (0.9) | chos 󿐌󿐏󿐔󿐊 37, cho 󿐌󿐏󿐔 s 󿐊 3 | 就是 just + indeed (820), 周瑞 Zhou dynasty + felicitous omen (212), 走時 walk + time (17), 就使 just + cause (17), 周時 Zhou dynasty + time (3), 奏事 memorialize emperor + affair (3) |  
 | 周 四 | 3 (0.9) | chos 󿐌󿐏󿐔󿐊 37, cho 󿐌󿐏󿐔 s 󿐊 3 | 周瑞 Zhou dynasty + felicitous omen (212), 就死 just + die (31), 周時 Zhou dynasty + time (3), 酒食 wine + eat (3) |  
 | 疼 天 | 5 (1.5) | otedy 󿐔󿐣󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 2, otedy 󿐔󿐣󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, otedy 󿐔󿐣󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1 | 通天 pass through + sky (31), 洞天 cave + sky (24), 同天 same + sky (17) |  
+| 湯 天 | 5 (1.5) | otedy 󿐔󿐣󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 2, otedy 󿐔󿐣󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, otedy 󿐔󿐣󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1 | 蕩天 pond + sky (3) |  
 | 之 冷 | 6 (1.9) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 4, okeey 󿐔󿐢󿐆󿐆󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 2 | 之令 marks preceding phrase + command (25), 之禮 marks preceding phrase + social custom (24), 致令 send + command (22), 之靈 marks preceding phrase + spirit (17), 至靈 reach + spirit (14), 知禮 know + social custom (12) |  
 | 粟 青 | 4 (1.2) | solchedy 󿐊󿐔󿐚󿐌󿐏󿐆󿐉󿐗 6, sol 󿐊󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 3, sol 󿐊󿐔󿐚 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 1 | none |  
+| 鼎 雞 | 6 (1.9) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2 | 定計 decide + plan (7) |  
+| 定 雞 | 6 (1.9) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2 | 定計 decide + plan (7), 大鏡 big + mirror (3) |  
 | 度 星 | 1 (0.3) | oteeo 󿐔󿐣󿐆󿐆󿐔 chedy 󿐌󿐏󿐆󿐉󿐗 1, oteochey 󿐔󿐣󿐆󿐔󿐌󿐏󿐆󿐗 1, oteeochey 󿐔󿐣󿐆󿐆󿐔󿐌󿐏󿐆󿐗 1 | 到城 go to + castle (20), 道承 path + inherit (11), 道姓 path + one's family name (9), 賭勝 bet + victory (5), 都城 metropolis + castle (5) |  
 | 錢 邪 | 7 (2.2) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 6, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 1 | 錢也 money + also (24), 前扯 in front + rip up (20), 前夜 in front + night (5), 前謝 in front + thank (4) |  
 | 根 邪 | 7 (2.2) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 6, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 1 | 堅也 hard + also (6), 緊些 tense + little (4) |  
@@ -1497,6 +1528,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 一 玄 | 3 (1.0) | or 󿐔󿐃 chaiin 󿐌󿐏󿐐󿐀󿐀󿐁 1, ol 󿐔󿐚 chaiin 󿐌󿐏󿐐󿐀󿐀󿐁 1, or 󿐔󿐃 chain 󿐌󿐏󿐐󿐀󿐁 1 | 一棍 one + stick (29), 一丸 one + small round object (14), 日原 sun + source (14), 日園 sun + garden (7), 一員 one + member (6), 日鴛 sun + male mandarin duck (3) |  
 | 末 米 | 7 (2.2) | dal 󿐉󿐐󿐚 dar 󿐉󿐐󿐃 4, dal 󿐉󿐐󿐚 dair 󿐉󿐐󿐀󿐃 3, daldar 󿐉󿐐󿐚󿐉󿐐󿐃 1 | 沒米 not + hulled or husked uncoo (3) |  
 | 麥 米 | 7 (2.2) | dal 󿐉󿐐󿐚 dar 󿐉󿐐󿐃 4, dal 󿐉󿐐󿐚 dair 󿐉󿐐󿐀󿐃 3, daldar 󿐉󿐐󿐚󿐉󿐐󿐃 1 | 脈微 blood vessels + small (37) |  
+| 各 生 | 4 (1.3) | okal 󿐔󿐢󿐐󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 2, qokal 󿐝󿐔󿐢󿐐󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 2 | 各省 each + province (7), 覺生 to wake up from sleep + life (5), 各相 each + mutual (4) |  
+| 葛 生 | 4 (1.3) | okal 󿐔󿐢󿐐󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 2, qokal 󿐝󿐔󿐢󿐐󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 2 | 竭誠 put forth great effort + sincere (5) |  
 | 木 一 | 8 (2.6) | dol 󿐉󿐔󿐚 ol 󿐔󿐚 5, dol 󿐉󿐔󿐚 or 󿐔󿐃 3, dolor 󿐉󿐔󿐚󿐔󿐃 3 | 摸一 gently touch with hand + one (7), 目益 eye + profit (4) |  
 | 穀 錢 | 5 (1.6) | okol 󿐔󿐢󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, qokol 󿐝󿐔󿐢󿐔󿐚 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, qokol 󿐝󿐔󿐢󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | none |  
 | 穀 根 | 5 (1.6) | okol 󿐔󿐢󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, qokol 󿐝󿐔󿐢󿐔󿐚 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, qokol 󿐝󿐔󿐢󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | none |  
@@ -1511,6 +1544,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 唔 武 | 10 (3.2) | dy 󿐉󿐗 dy 󿐉󿐗 8, dydy 󿐉󿐗󿐉󿐗 3, dy 󿐉󿐗 dol 󿐉󿐔󿐚 2 | none |  
 | 午 武 | 10 (3.2) | dy 󿐉󿐗 dy 󿐉󿐗 8, dydy 󿐉󿐗󿐉󿐗 3, dy 󿐉󿐗 dol 󿐉󿐔󿐚 2 | 戶戶 door + door (9), 糊糊 paste + paste (7), 舞舞 dance + dance (5), 鼓舞 drum + dance (4), 何禍 what + misfortune (4), 婦和 married women + harmony (4) |  
 | 黃 武 | 10 (3.2) | dy 󿐉󿐗 dy 󿐉󿐗 8, dydy 󿐉󿐗󿐉󿐗 3, dy 󿐉󿐗 dol 󿐉󿐔󿐚 2 | 王母 king + mother (40), 王禍 king + misfortune (11), 黃河 yellow + river (7), 黃毛 yellow + hair (7), 望無 to look at + negative (4), 亡無 death + negative (4) |  
+| 經 經 | 31 (10.0) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 18, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 7, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 兢兢 fearful + fearful (111), 金睛 gold + eyeball (51), 進京 advance + capital city (41), 緊緊 tense + tense (34), 今竟 now + finally (11), 精精 essence + essence (9) |  
+| 經 精 | 31 (10.0) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 18, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 7, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 兢兢 fearful + fearful (111), 金睛 gold + eyeball (51), 進京 advance + capital city (41), 緊緊 tense + tense (34), 今竟 now + finally (11), 精精 essence + essence (9) |  
+| 精 經 | 31 (10.0) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 18, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 7, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 正經 right + classic works (117), 兢兢 fearful + fearful (111), 金睛 gold + eyeball (51), 進京 advance + capital city (41), 緊緊 tense + tense (34), 今竟 now + finally (11) |  
+| 精 精 | 31 (10.0) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 18, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 7, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 兢兢 fearful + fearful (111), 金睛 gold + eyeball (51), 進京 advance + capital city (41), 緊緊 tense + tense (34), 清清 clear + clear (22), 整整 orderly + orderly (21) |  
 | 周 濕 | 1 (0.3) | choshy 󿐌󿐏󿐔󿐊󿐏󿐗 2, cho 󿐌󿐏󿐔 shy 󿐊󿐏󿐗 1 | none |  
 | 周 時 | 1 (0.3) | choshy 󿐌󿐏󿐔󿐊󿐏󿐗 2, cho 󿐌󿐏󿐔 shy 󿐊󿐏󿐗 1 | 就是 just + indeed (820), 周瑞 Zhou dynasty + felicitous omen (212), 走時 walk + time (17), 就使 just + cause (17), 周時 Zhou dynasty + time (3), 奏事 memorialize emperor + affair (3) |  
 | 青 之 | 25 (8.1) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 19, chedy 󿐌󿐏󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 情知 feeling + know (21), 請旨 ask + purpose (16), 請諸 ask + several (7), 親姊 relatives + elder sister (6), 醒只 wake up + only (3), 程子 journey + offspring (3) |  
@@ -1543,6 +1580,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 葛 南 | 2 (0.7) | okal 󿐔󿐢󿐐󿐚 dam 󿐉󿐐󿐄 1, qokal 󿐝󿐔󿐢󿐐󿐚 dam 󿐉󿐐󿐄 1, okaldam 󿐔󿐢󿐐󿐚󿐉󿐐󿐄 1 | 個男 numerary adjunct + male (29) |  
 | 下 焉 | 25 (8.4) | ar 󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 25, araiin 󿐐󿐃󿐐󿐀󿐀󿐁 9, alaiin 󿐐󿐚󿐐󿐀󿐀󿐁 5 | 瀉以 drain off + by means of (5), 下倚 under + rely on (3), 下弦 under + string (3) |  
 | 水 雞 | 43 (14.5) | shedy 󿐊󿐏󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 13, shey 󿐊󿐏󿐆󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 8, shedy 󿐊󿐏󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 6 | 算計 count + plan (43), 雖已 although + already (5), 歲已 year + already (3) |  
+| 經 鼎 | 5 (1.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 金頂 gold + top (7), 金釘 gold + nail (4) |  
+| 經 定 | 5 (1.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 金亭 gold + pavilion (6) |  
+| 精 鼎 | 5 (1.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 金頂 gold + top (7), 金釘 gold + nail (4) |  
+| 精 定 | 5 (1.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 金亭 gold + pavilion (6), 政奈 government + but (6), 政迺 government + then (3) |  
 | 是 利 | 1 (0.3) | soly 󿐊󿐔󿐚󿐗 2, s 󿐊 oly 󿐔󿐚󿐗 1 | 施禮 grant + social custom (63), 寺裏 court + inside (49), 垂淚 let down + tears (37), 自利 self + gains (14), 氏李 clan + plum (13), 數里 number + unit of distance (13) |  
 | 四 利 | 1 (0.3) | soly 󿐊󿐔󿐚󿐗 2, s 󿐊 oly 󿐔󿐚󿐗 1 | 施禮 grant + social custom (63), 寺裏 court + inside (49), 垂淚 let down + tears (37), 數里 number + unit of distance (13), 氏李 clan + plum (13), 世裏 generation + inside (12) |  
 | 合 濕 | 1 (0.3) | cheol 󿐌󿐏󿐆󿐔󿐚 shy 󿐊󿐏󿐗 1, cheolshy 󿐌󿐏󿐆󿐔󿐚󿐊󿐏󿐗 1 | none |  
@@ -1551,8 +1592,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雨 火 | 5 (1.7) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, orchor 󿐔󿐃󿐌󿐏󿐔󿐃 1 | 雨化 rain + change (23), 如火 if + fire (17), 以火 by means of + fire (10), 於火 in + fire (6), 雨呼 rain + breathe sigh (5), 與火 and + fire (5) |  
 | 雨 和 | 5 (1.7) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, orchor 󿐔󿐃󿐌󿐏󿐔󿐃 1 | 雨化 rain + change (23), 如火 if + fire (17), 於何 in + what (14), 以火 by means of + fire (10), 於火 in + fire (6), 雨無 rain + negative (5) |  
 | 一 利 | 5 (1.7) | or 󿐔󿐃 oly 󿐔󿐚󿐗 3, ol 󿐔󿐚 oly 󿐔󿐚󿐗 2, ololy 󿐔󿐚󿐔󿐚󿐗 1 | 一聯 one + connect (12), 一例 one + precedent (3), 日離 sun + leave (3) |  
-| 光 湯 | 11 (3.8) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3 | 光蕩 light + pond (3) |  
-| 年 生 | 4 (1.4) | daiin 󿐉󿐐󿐀󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 4 | 然想 yes + think (39), 念聲 think of + sound (26), 年深 year + deep (12), 年生 year + life (11), 你嬸 you + wife of father's young (5), 念生 think of + life (5) |  
 | 年 升 | 4 (1.4) | daiin 󿐉󿐐󿐀󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 4 | 原身 source + body (46), 念聲 think of + sound (26), 元神 first + spirit (17), 年深 year + deep (12), 年生 year + life (11), 元聖 first + holy (11) |  
 | 蒸 達 | 4 (1.4) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otal 󿐔󿐣󿐐󿐚 3, okedy 󿐔󿐢󿐆󿐉󿐗 otal 󿐔󿐣󿐐󿐚 1 | none |  
 | 更 達 | 4 (1.4) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otal 󿐔󿐣󿐐󿐚 3, okedy 󿐔󿐢󿐆󿐉󿐗 otal 󿐔󿐣󿐐󿐚 1 | none |  
@@ -1566,7 +1605,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 紅 根 | 6 (2.1) | cheody 󿐌󿐏󿐆󿐔󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, chody 󿐌󿐏󿐔󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, chody 󿐌󿐏󿐔󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 風緊 wind + tense (5), 風景 wind + scenery (4) |  
 | 錢 紅 | 6 (2.1) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chody 󿐌󿐏󿐔󿐉󿐗 1, kaiin 󿐢󿐐󿐀󿐀󿐁 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 1 | 千峰 thousand + peak (4), 淺紅 shallow + red (3) |  
 | 根 紅 | 6 (2.1) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chody 󿐌󿐏󿐔󿐉󿐗 1, kaiin 󿐢󿐐󿐀󿐀󿐁 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 1 | 銀紅 silver + red (9) |  
-| 人 生 | 5 (1.7) | daiin 󿐉󿐐󿐀󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 4, dain 󿐉󿐐󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 1 | 神僧 spirit + Buddhist priest (63), 人商 man + commerce (13), 神聖 spirit + holy (10), 存身 exist + body (6), 臣僧 minister + Buddhist priest (4), 任身 trust to + body (3) |  
 | 人 升 | 5 (1.7) | daiin 󿐉󿐐󿐀󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 4, dain 󿐉󿐐󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 1 | 神僧 spirit + Buddhist priest (63), 神聖 spirit + holy (10), 存身 exist + body (6), 隱姓 hide + one's family name (5), 殷丞 many + assist (5), 臣僧 minister + Buddhist priest (4) |  
 | 下 元 | 7 (2.4) | ar 󿐐󿐃 ain 󿐐󿐀󿐁 7, arain 󿐐󿐃󿐐󿐀󿐁 4, alain 󿐐󿐚󿐐󿐀󿐁 3 | 的原 possessive + source (46), 下官 under + official (20), 下貫 under + a string of 1000 coins (5), 的棺 possessive + coffin (4), 會元 to assemble + first (3), 下凝 under + coagulate (3) |  
 | 下 下 | 33 (11.5) | ar 󿐐󿐃 al 󿐐󿐚 16, aral 󿐐󿐃󿐐󿐚 16, al 󿐐󿐚 ar 󿐐󿐃 8 | 呵呵 scold + scold (65), 哈哈 sound of laughter + sound of laughter (34), 會會 to assemble + to assemble (7), 挨挨 near + near (7), 禍的 misfortune + possessive (6), 夏夏 summer + summer (5) |  
@@ -1580,8 +1618,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 各 大 | 7 (2.5) | qokal 󿐝󿐔󿐢󿐐󿐚 otal 󿐔󿐣󿐐󿐚 3, okal 󿐔󿐢󿐐󿐚 otal 󿐔󿐣󿐐󿐚 2, qokal 󿐝󿐔󿐢󿐐󿐚 otar 󿐔󿐣󿐐󿐃 1 | 角太 horn + very (17), 玉黛 jade + blacken eyebrows (13), 角大 horn + big (6), 各帶 each + belt (6), 玉遞 jade + hand over (3) |  
 | 葛 大 | 7 (2.5) | qokal 󿐝󿐔󿐢󿐐󿐚 otal 󿐔󿐣󿐐󿐚 3, okal 󿐔󿐢󿐐󿐚 otal 󿐔󿐣󿐐󿐚 2, qokal 󿐝󿐔󿐢󿐐󿐚 otar 󿐔󿐣󿐐󿐃 1 | 個大 numerary adjunct + big (220) |  
 | 月 水 | 20 (7.1) | qokar 󿐝󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 11, okar 󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 4, qokar 󿐝󿐔󿐢󿐐󿐃 shey 󿐊󿐏󿐆󿐗 3 | 曰水 say + water (15), 吃水 eat + water (9), 活水 live + water (8), 曰歲 say + year (7), 熱水 hot + water (5), 熱雖 hot + although (4) |  
-| 霜 錢 | 4 (1.4) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 4 | 上前 top + in front (299), 向前 toward + in front (52), 上拴 top + bind with rope (7), 雙全 set of two + maintain (6), 耍錢 frolic + money (5), 賞錢 reward + money (4) |  
-| 霜 根 | 4 (1.4) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 4 | 相見 mutual + see (98), 聖見 holy + see (23), 相近 mutual + near (20), 傷筋 wound + muscles (17), 上京 top + capital city (15), 生根 life + root (6) |  
 | 星 雞 | 44 (15.7) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 19, chey 󿐌󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 7, chedy 󿐌󿐏󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 6 | 星劍 a star + sword (11), 心計 heart + plan (7), 先解 first + loosen (7), 僧解 Buddhist priest + loosen (6), 心堅 heart + hard (4), 心機 heart + machine (4) |  
 | 虎 南 | 5 (1.8) | chol 󿐌󿐏󿐔󿐚 dam 󿐉󿐐󿐄 3, chy 󿐌󿐏󿐗 dam 󿐉󿐐󿐄 2, chodam 󿐌󿐏󿐔󿐉󿐐󿐄 1 | 雨淋 rain + drip (5) |  
 | 雀 無 | 8 (2.9) | chol 󿐌󿐏󿐔󿐚 dol 󿐉󿐔󿐚 6, chol 󿐌󿐏󿐔󿐚 dor 󿐉󿐔󿐃 2 | 雀無 sparrow + negative (9), 雀毛 sparrow + hair (3), 隻無 single + negative (3) |  
@@ -1623,8 +1659,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 大 青 | 12 (4.4) | otal 󿐔󿐣󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 6, otar 󿐔󿐣󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 5, otar 󿐔󿐣󿐐󿐃 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 1 | none |  
 | 年 達 | 5 (1.8) | daiin 󿐉󿐐󿐀󿐀󿐁 otal 󿐔󿐣󿐐󿐚 5 | none |  
 | 也 下 | 35 (12.9) | ar 󿐐󿐃 al 󿐐󿐚 16, aral 󿐐󿐃󿐐󿐚 16, al 󿐐󿐚 ar 󿐐󿐃 8 | 爺的 father + possessive (118), 夜的 night + possessive (48), 也寫 also + write (10), 厭的 dislike + possessive (5), 也唬 also + to intimidate (4), 也嚇 also + scare (3) |  
+| 生 蒸 | 5 (1.8) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 5 | 僧正 Buddhist priest + right (13), 聲振 sound + raise (13), 聖正 holy + right (12), 聖真 holy + real (7), 生情 life + feeling (5), 身整 body + orderly (4) |  
+| 生 更 | 5 (1.8) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 5 | 聲高 sound + high (77), 聲叫 sound + cry (51), 生根 life + root (6), 性剛 nature + hard (5), 性高 nature + high (5), 聖更 holy + more (4) |  
 | 骨 水 | 11 (4.1) | qokol 󿐝󿐔󿐢󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 5, okol 󿐔󿐢󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 2, okol 󿐔󿐢󿐔󿐚 shey 󿐊󿐏󿐆󿐗 1 | 骨髓 bone + bone marrow (34), 骨碎 bone + break (3) |  
-| 光 雞 | 22 (8.1) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 3 | none |  
 | 星 之 | 34 (12.6) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 19, chey 󿐌󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 7, chedy 󿐌󿐏󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5 | 扇子 fan + offspring (116), 生之 life + marks preceding phrase (52), 勝之 victory + marks preceding phrase (38), 心主 heart + master (36), 性子 nature + offspring (32), 繩子 rope + offspring (28) |  
 | 灌 星 | 37 (13.7) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 13, okain 󿐔󿐢󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 7, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 7 | 元聖 first + holy (11), 官先 official + first (6) |  
 | 浴 水 | 58 (21.5) | ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 24, olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 22, olshey 󿐔󿐚󿐊󿐏󿐆󿐗 13 | 玉雖 jade + although (36), 曰水 say + water (15), 玉睡 jade + sleep (13), 曰歲 say + year (7), 浴水 bathe + water (3), 亦隨 also + follow (3) |  
@@ -1653,7 +1690,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 酸 水 | 5 (1.9) | sain 󿐊󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 3, sain 󿐊󿐐󿐀󿐁 sheey 󿐊󿐏󿐆󿐆󿐗 1, sain 󿐊󿐐󿐀󿐁 shey 󿐊󿐏󿐆󿐗 1 | 山水 mountain + water (37), 祟祟 evil spirit + evil spirit (14), 水水 water + water (13), 歲歲 year + year (8), 孫雖 grandchild + although (7), 歲雖 year + although (6) |  
 | 散 水 | 5 (1.9) | sain 󿐊󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 3, sain 󿐊󿐐󿐀󿐁 sheey 󿐊󿐏󿐆󿐆󿐗 1, sain 󿐊󿐐󿐀󿐁 shey 󿐊󿐏󿐆󿐗 1 | 山水 mountain + water (37), 三歲 three + year (25), 散碎 scatter + break (6), 三扇 three + fan (5), 散疏 scatter + neglect (5) |  
 | 木 五 | 4 (1.5) | dol 󿐉󿐔󿐚 y 󿐗 3, doly 󿐉󿐔󿐚󿐗 3, doldy 󿐉󿐔󿐚󿐉󿐗 2 | 木魚 tree + fish (9), 目故 eye + ancient (6) |  
-| 湯 光 | 10 (3.8) | otedy 󿐔󿐣󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 5, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, otedy 󿐔󿐣󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | none |  
 | 火 火 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 呼呼 breathe sigh + breathe sigh (40), 火化 fire + change (18), 花花 flower + flower (11), 歲歲 year + year (8), 化化 change + change (7), 火火 fire + fire (5) |  
 | 火 和 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 火化 fire + change (18), 花花 flower + flower (11), 化化 change + change (7), 火火 fire + fire (5), 乎無 interrogative or excla + negative (4), 乎何 interrogative or excla + what (4) |  
 | 和 火 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 火化 fire + change (18), 無火 negative + fire (14), 花花 flower + flower (11), 化化 change + change (7), 火火 fire + fire (5) |  
@@ -1675,22 +1711,24 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雨 千 | 1 (0.4) | or 󿐔󿐃 chaiin 󿐌󿐏󿐐󿐀󿐀󿐁 1, orchaiin 󿐔󿐃󿐌󿐏󿐐󿐀󿐀󿐁 1 | 與氣 and + air (21), 於氣 in + air (19), 依前 rely on + in front (19), 御前 drive + in front (14), 戶千 door + thousand (6), 以全 by means of + maintain (6) |  
 | 各 虎 | 7 (2.7) | okal 󿐔󿐢󿐐󿐚 chol 󿐌󿐏󿐔󿐚 3, okal 󿐔󿐢󿐐󿐚 chy 󿐌󿐏󿐗 2, okalchy 󿐔󿐢󿐐󿐚󿐌󿐏󿐗 2 | 各府 each + prefecture (3) |  
 | 葛 虎 | 7 (2.7) | okal 󿐔󿐢󿐐󿐚 chol 󿐌󿐏󿐔󿐚 3, okal 󿐔󿐢󿐐󿐚 chy 󿐌󿐏󿐗 2, okalchy 󿐔󿐢󿐐󿐚󿐌󿐏󿐗 2 | 個虎 numerary adjunct + tiger (8), 個伙 numerary adjunct + companion (4) |  
-| 光 疼 | 6 (2.3) | okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3 | none |  
-| 疼 光 | 6 (2.3) | otedy 󿐔󿐣󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 5, otedy 󿐔󿐣󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 通廣 pass through + broad (67), 通光 pass through + light (3) |  
 | 朱 未 | 5 (1.9) | qoky 󿐝󿐔󿐢󿐗 dy 󿐉󿐗 3, qokydy 󿐝󿐔󿐢󿐗󿐉󿐗 2, ky 󿐢󿐗 dy 󿐉󿐗 1 | 祖母 ancestor + mother (25), 子味 offspring + taste (21), 滋味 grow + taste (14), 之微 marks preceding phrase + small (12), 至尾 reach + tail (8), 諸位 several + throne (7) |  
 | 朱 唔 | 5 (1.9) | qoky 󿐝󿐔󿐢󿐗 dy 󿐉󿐗 3, qokydy 󿐝󿐔󿐢󿐗󿐉󿐗 2, ky 󿐢󿐗 dy 󿐉󿐗 1 | none |  
 | 朱 午 | 5 (1.9) | qoky 󿐝󿐔󿐢󿐗 dy 󿐉󿐗 3, qokydy 󿐝󿐔󿐢󿐗󿐉󿐗 2, ky 󿐢󿐗 dy 󿐉󿐗 1 | 知何 know + what (68), 自古 self + old (48), 豬悟 pig + to apprehend (16), 子午 offspring + seventh earthly branch (11), 註蠱 explain + poison (8), 著葫 manifest + bottle-gourd (7) |  
 | 朱 黃 | 5 (1.9) | qoky 󿐝󿐔󿐢󿐗 dy 󿐉󿐗 3, qokydy 󿐝󿐔󿐢󿐗󿐉󿐗 2, ky 󿐢󿐗 dy 󿐉󿐗 1 | 指望 finger + to look at (27), 之黃 marks preceding phrase + yellow (22), 子望 offspring + to look at (9), 子忘 offspring + forget (6) |  
 | 上 大 | 4 (1.5) | chdy 󿐌󿐏󿐉󿐗 otal 󿐔󿐣󿐐󿐚 2, shdy 󿐊󿐏󿐉󿐗 otal 󿐔󿐣󿐐󿐚 1, chdy 󿐌󿐏󿐉󿐗 otar 󿐔󿐣󿐐󿐃 1 | 上焦 top + burned (23), 上戴 top + wear on top (19), 商太 commerce + very (14), 上罩 top + basket for catching fi (6), 常帶 common + belt (5), 尚帶 still + belt (4) |  
-| 光 之 | 17 (6.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 3 | 光寺 light + court (16), 廣智 broad + wisdom (4) |  
 | 浴 夜 | 2 (0.8) | ol 󿐔󿐚 air 󿐐󿐀󿐃 2, olair 󿐔󿐚󿐐󿐀󿐃 1, qolair 󿐝󿐔󿐚󿐐󿐀󿐃 1 | 月夜 moon + night (7), 月牙 moon + tooth (5) |  
+| 鼎 之 | 4 (1.5) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2 | 頂著 top + manifest (9), 釘子 nail + offspring (8), 庭之 courtyard + marks preceding phrase (3), 丁巳 male adult + sixth earthly branch (3) |  
+| 定 之 | 4 (1.5) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2 | 大指 big + finger (51), 亭子 pavilion + offspring (28), 臺之 tower + marks preceding phrase (11), 定主 decide + master (10), 釘子 nail + offspring (8), 大智 big + wisdom (6) |  
 | 天 疼 | 4 (1.5) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 天同 sky + same (11), 體疼 body + aches (4) |  
+| 天 湯 | 4 (1.5) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 天堂 sky + hall (11) |  
 | 虎 龍 | 1 (0.4) | choldy 󿐌󿐏󿐔󿐚󿐉󿐗 10, cholody 󿐌󿐏󿐔󿐚󿐔󿐉󿐗 4, chol 󿐌󿐏󿐔󿐚 ldy 󿐚󿐉󿐗 1 | 火龍 fire + dragon (12) |  
 | 北 水 | 3 (1.2) | por 󿐡󿐔󿐃 shey 󿐊󿐏󿐆󿐗 1, pol 󿐡󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 1, par 󿐡󿐐󿐃 shey 󿐊󿐏󿐆󿐗 1 | 腹水 stomach + water (7) |  
 | 雀 武 | 13 (5.0) | choldy 󿐌󿐏󿐔󿐚󿐉󿐗 10, chol 󿐌󿐏󿐔󿐚 dol 󿐉󿐔󿐚 6, chol 󿐌󿐏󿐔󿐚 dy 󿐉󿐗 6 | 雀無 sparrow + negative (9), 雀毛 sparrow + hair (3), 隻無 single + negative (3) |  
 | 雞 冷 | 6 (2.3) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 4, okeey 󿐔󿐢󿐆󿐆󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 2 | 個伶 numerary adjunct + lonely (10), 個鈴 numerary adjunct + bell (8), 姐冷 elder sister + cold (7) |  
 | 起 之 | 7 (2.7) | cheey 󿐌󿐏󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 5, cheey 󿐌󿐏󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2 | 氣之 air + marks preceding phrase (183), 去只 go away + only (129), 去滓 go away + sediment (114), 豈知 how + know (74), 牽著 drag + manifest (35), 氣至 air + reach (30) |  
 | 雀 人 | 40 (15.5) | chol 󿐌󿐏󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 33, chol 󿐌󿐏󿐔󿐚 dain 󿐉󿐐󿐀󿐁 5, choldaiin 󿐌󿐏󿐔󿐚󿐉󿐐󿐀󿐀󿐁 3 | 雀儿 sparrow + son (24) |  
+| 經 雞 | 24 (9.3) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 3 | 今見 now + see (57), 今已 now + already (43), 今既 now + already (25), 經紀 classic works + record (8), 經濟 classic works + to help (8), 錦雞 brocade + chickens (6) |  
+| 精 雞 | 24 (9.3) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 3 | 今見 now + see (57), 今已 now + already (43), 今既 now + already (25), 正該 right + should (16), 經紀 classic works + record (8), 經濟 classic works + to help (8) |  
 | 那 火 | 7 (2.7) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, da 󿐉󿐐 chor 󿐌󿐏󿐔󿐃 1 | 那和 that + harmony (113), 那夥 that + companion (28), 那火 that + fire (24), 那虎 that + tiger (23), 拿回 take + return (15), 惹禍 irritate + misfortune (9) |  
 | 那 和 | 7 (2.7) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, da 󿐉󿐐 chor 󿐌󿐏󿐔󿐃 1 | 那和 that + harmony (113), 那婦 that + married women (43), 那夥 that + companion (28), 那火 that + fire (24), 那葫 that + bottle-gourd (9), 惹禍 irritate + misfortune (9) |  
 | 斷 星 | 12 (4.7) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 7, otain 󿐔󿐣󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 3, qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 1 | 唐僧 Tang dynasty + Buddhist priest (1002) |  
@@ -1705,13 +1743,13 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 大 下 | 12 (4.7) | otar 󿐔󿐣󿐐󿐃 ar 󿐐󿐃 8, otarar 󿐔󿐣󿐐󿐃󿐐󿐃 4, otar 󿐔󿐣󿐐󿐃 al 󿐐󿐚 2 | 奈何 but + what (371), 弟呵 young brother + scold (53), 大會 big + to assemble (37), 臺下 tower + under (18), 帶下 belt + under (11), 待下 treat + under (9) |  
 | 各 星 | 23 (9.1) | qokal 󿐝󿐔󿐢󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 11, okal 󿐔󿐢󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 7, qokal 󿐝󿐔󿐢󿐐󿐚 chey 󿐌󿐏󿐆󿐗 3 | 各省 each + province (7), 覺生 to wake up from sleep + life (5) |  
 | 葛 星 | 23 (9.1) | qokal 󿐝󿐔󿐢󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 11, okal 󿐔󿐢󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 7, qokal 󿐝󿐔󿐢󿐐󿐚 chey 󿐌󿐏󿐆󿐗 3 | 個信 numerary adjunct + trust (24), 個新 numerary adjunct + new (18), 個姓 numerary adjunct + one's family name (14), 竭誠 put forth great effort + sincere (5) |  
+| 經 之 | 19 (7.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 3 | 徑至 narrow path + reach (100), 經之 classic works + marks preceding phrase (45), 筋之 muscles + marks preceding phrase (26), 鏡子 mirror + offspring (25), 經事 classic works + affair (22), 景致 scenery + send (21) |  
+| 精 之 | 19 (7.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 3 | 徑至 narrow path + reach (100), 正自 right + self (52), 經之 classic works + marks preceding phrase (45), 筋之 muscles + marks preceding phrase (26), 鏡子 mirror + offspring (25), 景致 scenery + send (21) |  
 | 斷 青 | 8 (3.2) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 7, otain 󿐔󿐣󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 1 | none |  
 | 短 青 | 8 (3.2) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 7, otain 󿐔󿐣󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 1 | none |  
 | 青 斷 | 8 (3.2) | chedy 󿐌󿐏󿐆󿐉󿐗 qotain 󿐝󿐔󿐣󿐐󿐀󿐁 6, chedy 󿐌󿐏󿐆󿐉󿐗 otain 󿐔󿐣󿐐󿐀󿐁 1, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 otain 󿐔󿐣󿐐󿐀󿐁 1 | 青緞 blue + satin (11), 青當 blue + bear (3), 醒轉 wake up + shift (3) |  
 | 青 短 | 8 (3.2) | chedy 󿐌󿐏󿐆󿐉󿐗 qotain 󿐝󿐔󿐣󿐐󿐀󿐁 6, chedy 󿐌󿐏󿐆󿐉󿐗 otain 󿐔󿐣󿐐󿐀󿐁 1, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 otain 󿐔󿐣󿐐󿐀󿐁 1 | 青緞 blue + satin (11) |  
 | 毒 星 | 5 (2.0) | otol 󿐔󿐣󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 5, otolchey 󿐔󿐣󿐔󿐚󿐌󿐏󿐆󿐗 2, qotolchedy 󿐝󿐔󿐣󿐔󿐚󿐌󿐏󿐆󿐉󿐗 1 | 毒心 poison + heart (4) |  
-| 蒸 光 | 18 (7.2) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, okedy 󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, okedy 󿐔󿐢󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 精光 essence + light (10), 增光 increase + light (3) |  
-| 更 光 | 18 (7.2) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, okedy 󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, okedy 󿐔󿐢󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 經卷 classic works + scroll (14), 敖廣 ramble + broad (13), 教光 teach + light (8), 經管 classic works + pipe (4) |  
 | 蒸 麻 | 14 (5.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dal 󿐉󿐐󿐚 7, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, okedy 󿐔󿐢󿐆󿐉󿐗 dar 󿐉󿐐󿐃 2 | 曾罵 already + accuse (5) |  
 | 更 麻 | 14 (5.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dal 󿐉󿐐󿐚 7, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, okedy 󿐔󿐢󿐆󿐉󿐗 dar 󿐉󿐐󿐃 2 | 筋麻 muscles + hemp (10), 叫罵 cry + accuse (6), 叫婆 cry + old woman (4) |  
 | 未 無 | 4 (1.6) | dy 󿐉󿐗 dol 󿐉󿐔󿐚 2, dy 󿐉󿐗 dor 󿐉󿐔󿐃 2 | 姥姥 maternal grandmother + maternal grandmother (314), 媽媽 mother + mother (167), 摸摸 gently touch with hand + gently touch with hand (18), 步步 step + step (10), 未和 not yet + harmony (5), 浮無 to float + negative (5) |  
@@ -1743,8 +1781,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 是 玄 | 2 (0.8) | s 󿐊 chain 󿐌󿐏󿐐󿐀󿐁 2, schaiin 󿐊󿐌󿐏󿐐󿐀󿐀󿐁 1 | 時原 time + source (39), 是混 indeed + to mix (19), 是歡 indeed + happy (19), 是鴛 indeed + male mandarin duck (14), 事原 affair + source (14), 是現 indeed + appear (13) |  
 | 四 玄 | 2 (0.8) | s 󿐊 chain 󿐌󿐏󿐐󿐀󿐁 2, schaiin 󿐊󿐌󿐏󿐐󿐀󿐀󿐁 1 | 死矣 die + particle of completed  (34), 是歡 indeed + happy (19), 是混 indeed + to mix (19), 是現 indeed + appear (13), 廝混 servant + to mix (7), 時眩 time + to confuse (6) |  
 | 大 也 | 13 (5.3) | otar 󿐔󿐣󿐐󿐃 ar 󿐐󿐃 8, otarar 󿐔󿐣󿐐󿐃󿐐󿐃 4, otar 󿐔󿐣󿐐󿐃 al 󿐐󿐚 2 | 大爺 big + father (159), 太爺 very + father (81), 歹也 bad + also (6), 大限 big + boundary (3) |  
-| 之 光 | 16 (6.5) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9, okeey 󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 只管 only + pipe (424), 至橫 reach + across (3) |  
 | 上 月 | 5 (2.0) | chdy 󿐌󿐏󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 3, chdy 󿐌󿐏󿐉󿐗 okar 󿐔󿐢󿐐󿐃 2 | 賞月 reward + moon (15), 想越 think + exceed (10), 上厥 top + she (8), 尚欲 still + desire (4) |  
+| 經 冷 | 6 (2.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 5, keedy 󿐢󿐆󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 1 | none |  
+| 精 冷 | 6 (2.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 5, keedy 󿐢󿐆󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 1 | 精靈 essence + spirit (20), 清冷 clear + cold (8), 政令 government + command (5), 政冷 government + cold (4) |  
 | 蒸 大 | 7 (2.9) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otal 󿐔󿐣󿐐󿐚 3, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otar 󿐔󿐣󿐐󿐃 2, okedy 󿐔󿐢󿐆󿐉󿐗 otar 󿐔󿐣󿐐󿐃 1 | 珍大 precious + big (62), 徵太 summon + very (17), 政帶 government + belt (8), 尊大 respect + big (4), 曾題 already + forehead (4), 證大 proof + big (3) |  
 | 更 大 | 7 (2.9) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otal 󿐔󿐣󿐐󿐚 3, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 otar 󿐔󿐣󿐐󿐃 2, okedy 󿐔󿐢󿐆󿐉󿐗 otar 󿐔󿐣󿐐󿐃 1 | 咬定 bite + decide (11), 高臺 high + tower (10), 根大 root + big (9), 堅大 hard + big (6), 交代 mix + replace (6), 教弟 teach + young brother (5) |  
 | 也 加 | 3 (1.2) | alkar 󿐐󿐚󿐢󿐐󿐃 5, al 󿐐󿐚 kar 󿐢󿐐󿐃 3 | 也假 also + falsehood (12) |  
@@ -1769,8 +1808,11 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 一 花 | 3 (1.3) | ol 󿐔󿐚 char 󿐌󿐏󿐐󿐃 2, olchar 󿐔󿐚󿐌󿐏󿐐󿐃 2, or 󿐔󿐃 char 󿐌󿐏󿐐󿐃 1 | none |  
 | 一 茶 | 3 (1.3) | ol 󿐔󿐚 char 󿐌󿐏󿐐󿐃 2, olchar 󿐔󿐚󿐌󿐏󿐐󿐃 2, or 󿐔󿐃 char 󿐌󿐏󿐐󿐃 1 | 一塊 one + piece (144), 一查 one + investigate (15), 一社 one + god of the soil and al (10) |  
 | 青 天 | 14 (5.9) | chedy 󿐌󿐏󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 6, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 3, chedy 󿐌󿐏󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 2 | 青天 blue + sky (14), 情天 feeling + sky (7), 輕體 light + body (5), 欽天 respect + sky (5) |  
+| 鼎 經 | 4 (1.7) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4 | 頂金 top + gold (5) |  
+| 鼎 精 | 4 (1.7) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4 | 定睛 decide + eyeball (9), 頂金 top + gold (5) |  
+| 定 經 | 4 (1.7) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4 | 定睛 decide + eyeball (9) |  
+| 定 精 | 4 (1.7) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4 | 定睛 decide + eyeball (9), 弟正 young brother + right (6) |  
 | 骨 骨 | 6 (2.5) | qokol 󿐝󿐔󿐢󿐔󿐚 qokol 󿐝󿐔󿐢󿐔󿐚 2, okeol 󿐔󿐢󿐆󿐔󿐚 okeol 󿐔󿐢󿐆󿐔󿐚 2, okol 󿐔󿐢󿐔󿐚 okeol 󿐔󿐢󿐆󿐔󿐚 1 | 骨骨 bone + bone (6) |  
-| 光 朱 | 7 (3.0) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oky 󿐔󿐢󿐗 1 | 捲住 curl + reside (4), 廣智 broad + wisdom (4) |  
 | 先 一 | 7 (3.0) | saiin 󿐊󿐐󿐀󿐀󿐁 or 󿐔󿐃 4, saiin 󿐊󿐐󿐀󿐀󿐁 ol 󿐔󿐚 3 | 身一 body + one (177), 僧亦 Buddhist priest + also (6), 線一 thread + one (4), 選一 choose + one (4) |  
 | 山 一 | 7 (3.0) | saiin 󿐊󿐐󿐀󿐀󿐁 or 󿐔󿐃 4, saiin 󿐊󿐐󿐀󿐀󿐁 ol 󿐔󿐚 3 | 產一 give birth + one (6), 線一 thread + one (4), 選一 choose + one (4), 散亦 scatter + also (3) |  
 | 穀 年 | 10 (4.2) | qokol 󿐝󿐔󿐢󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 7, okol 󿐔󿐢󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 3 | none |  
@@ -1806,7 +1848,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 那 也 | 16 (7.0) | dar 󿐉󿐐󿐃 ar 󿐐󿐃 8, dar 󿐉󿐐󿐃 al 󿐐󿐚 5, dalar 󿐉󿐐󿐚󿐐󿐃 5 | none |  
 | 一 合 | 9 (3.9) | ol 󿐔󿐚 cheol 󿐌󿐏󿐆󿐔󿐚 7, olcheol 󿐔󿐚󿐌󿐏󿐆󿐔󿐚 7, or 󿐔󿐃 cheol 󿐌󿐏󿐆󿐔󿐚 2 | 一刻 one + carve (29), 一盒 one + small box or case (5), 日恰 sun + just (4) |  
 | 人 星 | 39 (17.0) | daiin 󿐉󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 12, daiin 󿐉󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 10, dain 󿐉󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 8 | 誠心 sincere + heart (17), 辰星 early morning + a star (12), 陣心 column + heart (7), 存心 exist + heart (7), 隱姓 hide + one's family name (5), 殷丞 many + assist (5) |  
-| 光 冷 | 5 (2.2) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 5 | none |  
 | 麻 火 | 6 (2.6) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 媽和 mother + harmony (20) |  
 | 麻 和 | 6 (2.6) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 媽和 mother + harmony (20) |  
 | 五 未 | 9 (4.0) | dy 󿐉󿐗 dy 󿐉󿐗 8, ydy 󿐗󿐉󿐗 6, dydy 󿐉󿐗󿐉󿐗 3 | 賈母 merchant + mother (1669), 五味 five + taste (59), 語未 language + not yet (48), 舉步 raise + step (18), 俱無 all + negative (17), 句未 sentence + not yet (6) |  
@@ -1815,8 +1856,19 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 五 黃 | 9 (4.0) | dy 󿐉󿐗 dy 󿐉󿐗 8, ydy 󿐗󿐉󿐗 6, dydy 󿐉󿐗󿐉󿐗 3 | 鬼慌 ghost + nervous (3) |  
 | 武 五 | 13 (5.7) | dy 󿐉󿐗 dy 󿐉󿐗 8, dody 󿐉󿐔󿐉󿐗 7, dol 󿐉󿐔󿐚 y 󿐗 3 | 於五 in + five (30), 於魚 in + fish (5), 武衙 military + public office (5), 武俱 military + all (4), 戊午 5th heavenly stem + seventh earthly branch (3) |  
 | 那 暗 | 2 (0.9) | daram 󿐉󿐐󿐃󿐐󿐄 7, dalam 󿐉󿐐󿐚󿐐󿐄 5, dar 󿐉󿐐󿐃 am 󿐐󿐄 2 | none |  
+| 經 疼 | 6 (2.6) | okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3 | 盡疼 exhaust + aches (3) |  
+| 經 湯 | 6 (2.6) | okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3 | 經傳 classic works + summon (7), 經堂 classic works + hall (6) |  
+| 精 疼 | 6 (2.6) | okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3 | 進洞 advance + cave (20), 正廳 right + hall (8), 精聽 essence + hear (4), 精通 essence + pass through (4), 徵同 summon + same (4), 盡疼 exhaust + aches (3) |  
+| 精 湯 | 6 (2.6) | okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 3 | 正當 right + bear (35), 正堂 right + hall (10), 將湯 will + hot water (4) |  
+| 疼 經 | 6 (2.6) | otedy 󿐔󿐣󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 5, otedy 󿐔󿐣󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 同庚 same + 7th heavenly stem (4) |  
+| 疼 精 | 6 (2.6) | otedy 󿐔󿐣󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 5, otedy 󿐔󿐣󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 同正 same + right (15), 同進 same + advance (7), 同證 same + proof (4), 洞正 cave + right (4), 通津 pass through + ferry (3), 童進 child + advance (3) |  
+| 湯 經 | 6 (2.6) | otedy 󿐔󿐣󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 5, otedy 󿐔󿐣󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 傳經 summon + classic works (16), 堂徑 hall + narrow path (3) |  
+| 湯 精 | 6 (2.6) | otedy 󿐔󿐣󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 5, otedy 󿐔󿐣󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 湯證 hot water + proof (3), 唐貞 Tang dynasty + virtuous (3), 堂正 hall + right (3) |  
 | 浴 加 | 2 (0.9) | olkar 󿐔󿐚󿐢󿐐󿐃 17, ol 󿐔󿐚 kar 󿐢󿐐󿐃 2 | 欲解 desire + loosen (19), 越加 exceed + add to (7), 曰假 say + falsehood (6), 育介 produce + forerunner (4) |  
 | 所 雨 | 2 (0.9) | sho 󿐊󿐏󿐔 or 󿐔󿐃 2, shoor 󿐊󿐏󿐔󿐔󿐃 1 | 所以 place + by means of (679), 漱盂 gargle + basin (12), 訴与 accuse + and (5), 疏而 neglect + and (5), 事雨 affair + rain (5), 細雨 fine + rain (4) |  
+| 人 生 | 7 (3.1) | daiin 󿐉󿐐󿐀󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 4, dain 󿐉󿐐󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 1, dain 󿐉󿐐󿐀󿐁 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1 | 神僧 spirit + Buddhist priest (63), 人商 man + commerce (13), 神聖 spirit + holy (10), 存身 exist + body (6), 臣僧 minister + Buddhist priest (4), 任身 trust to + body (3) |  
+| 之 經 | 17 (7.5) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9, okeey 󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 至今 reach + now (51), 之精 marks preceding phrase + essence (39), 之經 marks preceding phrase + classic works (30), 著金 manifest + gold (30), 紫金 purple + gold (24), 之筋 marks preceding phrase + muscles (20) |  
+| 之 精 | 17 (7.5) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9, okeey 󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 至今 reach + now (51), 之精 marks preceding phrase + essence (39), 之經 marks preceding phrase + classic works (30), 著金 manifest + gold (30), 紫金 purple + gold (24), 之筋 marks preceding phrase + muscles (20) |  
 | 水 蒸 | 29 (12.9) | shedy 󿐊󿐏󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 21, shey 󿐊󿐏󿐆󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 4, shedy 󿐊󿐏󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 2 | 水晶 water + crystal (30), 水腫 water + swell (9), 歲正 year + right (8), 遂進 comply with + advance (5), 隨從 follow + from (4), 遂從 comply with + from (4) |  
 | 水 更 | 29 (12.9) | shedy 󿐊󿐏󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 21, shey 󿐊󿐏󿐆󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 4, shedy 󿐊󿐏󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 2 | 誰叫 who + cry (26), 水牛 water + cow (6), 誰教 who + teach (5), 訴告 accuse + tell (5), 隨經 follow + classic works (4), 水高 water + high (4) |  
 | 末 武 | 5 (2.2) | daldy 󿐉󿐐󿐚󿐉󿐗 18, dal 󿐉󿐐󿐚 dy 󿐉󿐗 3, dal 󿐉󿐐󿐚 dol 󿐉󿐔󿐚 2 | 默無 silent + negative (7) |  
@@ -1828,19 +1880,26 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 各 雀 | 5 (2.2) | okal 󿐔󿐢󿐐󿐚 chol 󿐌󿐏󿐔󿐚 3, qokal 󿐝󿐔󿐢󿐐󿐚 chol 󿐌󿐏󿐔󿐚 1, qokal 󿐝󿐔󿐢󿐐󿐚 chal 󿐌󿐏󿐐󿐚 1 | none |  
 | 葛 雀 | 5 (2.2) | okal 󿐔󿐢󿐐󿐚 chol 󿐌󿐏󿐔󿐚 3, qokal 󿐝󿐔󿐢󿐐󿐚 chol 󿐌󿐏󿐔󿐚 1, qokal 󿐝󿐔󿐢󿐐󿐚 chal 󿐌󿐏󿐐󿐚 1 | 個雀 numerary adjunct + sparrow (8) |  
 | 上 上 | 4 (1.8) | chdy 󿐌󿐏󿐉󿐗 chdy 󿐌󿐏󿐉󿐗 4, chdyshdy 󿐌󿐏󿐉󿐗󿐊󿐏󿐉󿐗 1 | 床上 bed + top (79), 想想 think + think (25), 常常 common + common (21), 嘗嘗 taste + taste (21), 雙雙 set of two + set of two (21), 上床 top + bed (11) |  
-| 光 蒸 | 16 (7.2) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 12, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 1 | 管情 pipe + feeling (14) |  
-| 光 更 | 16 (7.2) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 12, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 1 | 卷經 scroll + classic works (7) |  
+| 經 蒸 | 18 (8.1) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 12, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, keedy 󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 2 | 今怎 now + what (12), 謹遵 prudent + obey (9), 精怎 essence + what (5), 經准 classic works + approve (3), 徑正 narrow path + right (3), 驚正 frighten + right (3) |  
+| 經 更 | 18 (8.1) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 12, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, keedy 󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 2 | 精更 essence + more (5), 緊跟 tense + heel (4), 經告 classic works + tell (3), 經交 classic works + mix (3) |  
+| 精 蒸 | 18 (8.1) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 12, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, keedy 󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 2 | 整整 orderly + orderly (21), 怔怔 a disease resembling n + a disease resembling n (18), 靜靜 quiet + quiet (16), 今怎 now + what (12), 政進 government + advance (12), 淨淨 pure + pure (11) |  
+| 精 更 | 18 (8.1) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 12, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 3, keedy 󿐢󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 2 | 正經 right + classic works (117), 政見 government + see (16), 證見 proof + see (8), 政叫 government + cry (8), 癥堅 obstruction of bowels + hard (7), 登高 rise + high (6) |  
+| 蒸 經 | 18 (8.1) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, okedy 󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, okedy 󿐔󿐢󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 正經 right + classic works (117), 真經 real + classic works (49), 睜睛 to open the eyes + eyeball (19), 曾經 already + classic works (13), 政進 government + advance (12), 曾記 already + record (8) |  
+| 蒸 精 | 18 (8.1) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, okedy 󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, okedy 󿐔󿐢󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 正經 right + classic works (117), 真經 real + classic works (49), 整整 orderly + orderly (21), 睜睛 to open the eyes + eyeball (19), 怔怔 a disease resembling n + a disease resembling n (18), 靜靜 quiet + quiet (16) |  
+| 更 經 | 18 (8.1) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, okedy 󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, okedy 󿐔󿐢󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 跟進 heel + advance (8), 剛經 hard + classic works (8), 根金 root + gold (6) |  
+| 更 精 | 18 (8.1) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, okedy 󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, okedy 󿐔󿐢󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 牛精 cow + essence (13), 跟進 heel + advance (8), 高登 high + rise (8), 根金 root + gold (6), 鵑正 cuckoo + right (6), 鵑進 cuckoo + advance (5) |  
 | 虎 年 | 43 (19.3) | chodaiin 󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 45, chol 󿐌󿐏󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 33, chy 󿐌󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 父原 father + source (8), 貨你 goods + you (6), 胡言 recklessly + words (6) |  
 | 骨 虎 | 9 (4.0) | qokol 󿐝󿐔󿐢󿐔󿐚 chol 󿐌󿐏󿐔󿐚 4, okol 󿐔󿐢󿐔󿐚 chol 󿐌󿐏󿐔󿐚 2, okolchy 󿐔󿐢󿐔󿐚󿐌󿐏󿐗 2 | 骨枯 bone + dried out (9) |  
 | 人 勺 | 6 (2.7) | daiin 󿐉󿐐󿐀󿐀󿐁 sheol 󿐊󿐏󿐆󿐔󿐚 4, dain 󿐉󿐐󿐀󿐁 sheol 󿐊󿐏󿐆󿐔󿐚 2 | 人跡 man + search (11), 人俗 man + social customs (6), 成熟 completed + well-cooked (5), 忍辱 endure + humiliate (4), 塵俗 dust + social customs (3) |  
 | 一 水 | 53 (23.9) | ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 24, olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 22, olshey 󿐔󿐚󿐊󿐏󿐆󿐗 13 | 一歲 one + year (19), 一扇 one + fan (14), 日雖 sun + although (10), 一閃 one + flash (9), 一敘 one + express (6), 一搧 one + fan (4) |  
-| 雞 光 | 18 (8.1) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9, okeey 󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 個光 numerary adjunct + light (18) |  
 | 錢 月 | 10 (4.5) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokar 󿐝󿐔󿐢󿐐󿐃 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 2 | 錢吃 money + eat (9) |  
 | 根 月 | 10 (4.5) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokar 󿐝󿐔󿐢󿐐󿐃 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 2 | none |  
 | 雀 合 | 4 (1.8) | chol 󿐌󿐏󿐔󿐚 cheol 󿐌󿐏󿐆󿐔󿐚 4 | none |  
 | 粟 焉 | 1 (0.5) | solaiin 󿐊󿐔󿐚󿐐󿐀󿐀󿐁 2, sol 󿐊󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 1 | 俗緣 social customs + hem (4) |  
 | 武 暖 | 5 (2.3) | dy 󿐉󿐗 dain 󿐉󿐐󿐀󿐁 3, dol 󿐉󿐔󿐚 dain 󿐉󿐐󿐀󿐁 2 | 和暖 harmony + warm (6), 無愛 negative + love (3) |  
 | 合 五 | 4 (1.8) | cheoldy 󿐌󿐏󿐆󿐔󿐚󿐉󿐗 4, cheoly 󿐌󿐏󿐆󿐔󿐚󿐗 4, cheol 󿐌󿐏󿐆󿐔󿐚 dy 󿐉󿐗 3 | 合故 combine + ancient (4), 刻五 carve + five (4), 狹鬼 narrow + ghost (4), 合吾 combine + i (3) |  
+| 上 經 | 5 (2.3) | chdy 󿐌󿐏󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 3, shdy 󿐊󿐏󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1, chdy 󿐌󿐏󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 1 | 上更 top + more (15), 上京 top + capital city (15), 誦經 recite + classic works (10), 常經 common + classic works (6), 尚進 still + advance (6), 相傾 mutual + upset (6) |  
+| 上 精 | 5 (2.3) | chdy 󿐌󿐏󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 3, shdy 󿐊󿐏󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1, chdy 󿐌󿐏󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 1 | 成精 completed + essence (47), 上京 top + capital city (15), 成正 completed + right (15), 尚進 still + advance (6), 上徵 top + summon (6), 撞進 knock against + advance (5) |  
 | 水 之 | 25 (11.4) | shedy 󿐊󿐏󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 13, shey 󿐊󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 5, sheey 󿐊󿐏󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 3 | 誰知 who + know (219), 扇子 fan + offspring (116), 拴著 bind with rope + manifest (11), 衰之 decline + marks preceding phrase (10), 隨至 follow + reach (9), 雖知 although + know (9) |  
 | 雀 蒂 | 5 (2.3) | chol 󿐌󿐏󿐔󿐚 cthy 󿐌󿐣󿐏󿐗 5 | none |  
 | 各 未 | 4 (1.8) | qokaldy 󿐝󿐔󿐢󿐐󿐚󿐉󿐗 10, okaldy 󿐔󿐢󿐐󿐚󿐉󿐗 7, okal 󿐔󿐢󿐐󿐚 dy 󿐉󿐗 4 | 覺無 to wake up from sleep + negative (12), 各位 each + throne (9), 穀味 corn + taste (6), 岳母 mountain peak + mother (4), 角味 horn + taste (3) |  
@@ -1865,7 +1924,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雀 午 | 7 (3.2) | choldy 󿐌󿐏󿐔󿐚󿐉󿐗 10, chol 󿐌󿐏󿐔󿐚 dy 󿐉󿐗 6, chal 󿐌󿐏󿐐󿐚 dy 󿐉󿐗 1 | 著賈 manifest + merchant (119), 雀無 sparrow + negative (9), 著御 manifest + drive (4), 著魏 manifest + kingdom of Wei (4), 著漁 manifest + to fish (3), 作鬼 make + ghost (3) |  
 | 雀 黃 | 7 (3.2) | choldy 󿐌󿐏󿐔󿐚󿐉󿐗 10, chol 󿐌󿐏󿐔󿐚 dy 󿐉󿐗 6, chal 󿐌󿐏󿐐󿐚 dy 󿐉󿐗 1 | 隻黃 single + yellow (3) |  
 | 馬 焉 | 7 (3.2) | dar 󿐉󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 7, daraiin 󿐉󿐐󿐃󿐐󿐀󿐀󿐁 2 | none |  
-| 天 湯 | 6 (2.8) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 天堂 sky + hall (11) |  
 | 濕 錢 | 2 (0.9) | shy 󿐊󿐏󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, shykaiin 󿐊󿐏󿐗󿐢󿐐󿐀󿐀󿐁 1 | 十全 ten + maintain (12), 拾前 pick up + in front (3) |  
 | 濕 根 | 2 (0.9) | shy 󿐊󿐏󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, shykaiin 󿐊󿐏󿐗󿐢󿐐󿐀󿐀󿐁 1 | 十斤 ten + a catty (14), 十根 ten + root (4) |  
 | 時 錢 | 2 (0.9) | shy 󿐊󿐏󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, shykaiin 󿐊󿐏󿐗󿐢󿐐󿐀󿐀󿐁 1 | 是齊 indeed + even (19), 似前 resemble + in front (10), 如泉 if + spring (8), 事全 affair + maintain (8), 思前 think + in front (8), 四千 four + thousand (7) |  
@@ -1881,11 +1939,14 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 焉 紅 | 5 (2.3) | aiin 󿐐󿐀󿐀󿐁 chody 󿐌󿐏󿐔󿐉󿐗 3, aiin 󿐐󿐀󿐀󿐁 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 2 | 言恐 words + fear (6), 怨鳳 hatred + male phoenix (5), 衣紅 clothes + red (3), 然逢 yes + come upon (3), 然兇 yes + atrocious (3) |  
 | 是 虎 | 16 (7.4) | s 󿐊 chol 󿐌󿐏󿐔󿐚 8, s 󿐊 chy 󿐌󿐏󿐗 4, s 󿐊 cho 󿐌󿐏󿐔 4 | 師父 teacher + father (1680), 似乎 resemble + interrogative or excla (20), 如火 if + fire (17), 時雨 time + rain (13), 西府 west + prefecture (13), 是虎 indeed + tiger (10) |  
 | 四 虎 | 16 (7.4) | s 󿐊 chol 󿐌󿐏󿐔󿐚 8, s 󿐊 chy 󿐌󿐏󿐗 4, s 󿐊 cho 󿐌󿐏󿐔 4 | 師父 teacher + father (1680), 似乎 resemble + interrogative or excla (20), 時雨 time + rain (13), 西府 west + prefecture (13), 是虎 indeed + tiger (10), 數乎 number + interrogative or excla (8) |  
+| 雞 經 | 20 (9.3) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9, okeey 󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 已經 already + classic works (211), 見金 see + gold (31), 已進 already + advance (14), 已盡 already + exhaust (10), 堅筋 hard + muscles (7), 姐竟 elder sister + finally (5) |  
+| 雞 精 | 20 (9.3) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9, okeey 󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 已經 already + classic works (211), 見金 see + gold (31), 已進 already + advance (14), 已盡 already + exhaust (10), 堅筋 hard + muscles (7), 姐竟 elder sister + finally (5) |  
 | 麻 熟 | 5 (2.3) | dar 󿐉󿐐󿐃 shol 󿐊󿐏󿐔󿐚 3, dal 󿐉󿐐󿐚 shol 󿐊󿐏󿐔󿐚 2 | none |  
 | 麻 食 | 5 (2.3) | dar 󿐉󿐐󿐃 shol 󿐊󿐏󿐔󿐚 3, dal 󿐉󿐐󿐚 shol 󿐊󿐏󿐔󿐚 2 | 馬與 horse + and (11), 麼與 interrogative final pa + and (8), 馬四 horse + four (7), 魔與 demon + and (5), 媽使 mother + cause (3), 媽素 mother + white (3) |  
 | 穀 人 | 11 (5.2) | qokol 󿐝󿐔󿐢󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 7, okol 󿐔󿐢󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 3, qokol 󿐝󿐔󿐢󿐔󿐚 dain 󿐉󿐐󿐀󿐁 1 | 各人 each + man (81), 曲儿 crooked + son (9) |  
 | 焉 天 | 11 (5.2) | aiin 󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 6, aiin 󿐐󿐀󿐀󿐁 oteey 󿐔󿐣󿐆󿐆󿐗 3, aiin 󿐐󿐀󿐀󿐁 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 1 | 員天 member + sky (5), 怨天 hatred + sky (4) |  
 | 虎 人 | 50 (23.5) | chodaiin 󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 45, chol 󿐌󿐏󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 33, chy 󿐌󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 夫人 man + man (1485), 婦人 married women + man (116), 婦儿 married women + son (11), 戶人 door + man (7), 唬人 to intimidate + man (5), 婦听 married women + hear (5) |  
+| 年 生 | 5 (2.4) | daiin 󿐉󿐐󿐀󿐀󿐁 shody 󿐊󿐏󿐔󿐉󿐗 4, daiin 󿐉󿐐󿐀󿐀󿐁 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1 | 然想 yes + think (39), 念聲 think of + sound (26), 年深 year + deep (12), 年生 year + life (11), 你嬸 you + wife of father's young (5), 念生 think of + life (5) |  
 | 先 青 | 4 (1.9) | saiin 󿐊󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 3, saiin 󿐊󿐐󿐀󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 1 | 先請 first + ask (13), 仙卿 Taoist super-being + noble (10), 些親 little + relatives (8), 些青 little + blue (5), 戲請 theatrical play + ask (5), 喜慶 like + congratulate (4) |  
 | 山 青 | 4 (1.9) | saiin 󿐊󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 3, saiin 󿐊󿐐󿐀󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 1 | 三清 three + clear (25), 山青 mountain + blue (11), 山稱 mountain + call (3), 山程 mountain + journey (3) |  
 | 火 虎 | 14 (6.6) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8, chor 󿐌󿐏󿐔󿐃 chy 󿐌󿐏󿐗 5, chorchy 󿐌󿐏󿐔󿐃󿐌󿐏󿐗 2 | 呼呼 breathe sigh + breathe sigh (40), 火火 fire + fire (5) |  
@@ -1906,7 +1967,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 加 虎 | 1 (0.5) | kar 󿐢󿐐󿐃 chol 󿐌󿐏󿐔󿐚 1, karchy 󿐢󿐐󿐃󿐌󿐏󿐗 1 | 家火 house + fire (24), 家伙 house + companion (23), 賈雨 merchant + rain (21), 家父 house + father (19), 加附 add to + adhere to (13), 個糊 numerary adjunct + paste (11) |  
 | 灌 末 | 5 (2.4) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 4, okain 󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 1 | none |  
 | 灌 麥 | 5 (2.4) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 4, okain 󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 1 | 關脈 frontier pass + blood vessels (6) |  
-| 上 光 | 4 (1.9) | chdy 󿐌󿐏󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 3, shdy 󿐊󿐏󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 祥光 good luck + light (59), 上橫 top + across (14), 上貫 top + a string of 1000 coins (6), 傷況 wound + condition (3) |  
+| 經 朱 | 7 (3.4) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oky 󿐔󿐢󿐗 1 | 徑至 narrow path + reach (100), 經之 classic works + marks preceding phrase (45), 筋之 muscles + marks preceding phrase (26), 鏡子 mirror + offspring (25), 景致 scenery + send (21), 精致 essence + send (19) |  
+| 精 朱 | 7 (3.4) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oky 󿐔󿐢󿐗 1 | 徑至 narrow path + reach (100), 正自 right + self (52), 經之 classic works + marks preceding phrase (45), 珍珠 precious + precious stone (28), 筋之 muscles + marks preceding phrase (26), 鏡子 mirror + offspring (25) |  
 | 浴 焉 | 14 (6.7) | olaiin 󿐔󿐚󿐐󿐀󿐀󿐁 43, ol 󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 12, qolaiin 󿐝󿐔󿐚󿐐󿐀󿐀󿐁 4 | 曰以 say + by means of (22), 欲言 desire + words (5), 肉延 flesh + delay (4), 穴依 cave + rely on (3) |  
 | 周 蒂 | 1 (0.5) | chocthy 󿐌󿐏󿐔󿐌󿐣󿐏󿐗 18, cho 󿐌󿐏󿐔 cthy 󿐌󿐣󿐏󿐗 1 | 酒底 wine + bottom (9), 酒遞 wine + hand over (4) |  
 | 達 一 | 6 (2.9) | otal 󿐔󿐣󿐐󿐚 ol 󿐔󿐚 4, otalor 󿐔󿐣󿐐󿐚󿐔󿐃 4, otal 󿐔󿐣󿐐󿐚 or 󿐔󿐃 2 | 踏一 step on + one (16) |  
@@ -1962,8 +2024,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 根 各 | 10 (5.0) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okal 󿐔󿐢󿐐󿐚 5, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okal 󿐔󿐢󿐐󿐚 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 qokal 󿐝󿐔󿐢󿐐󿐚 1 | 根各 root + each (3) |  
 | 根 葛 | 10 (5.0) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okal 󿐔󿐢󿐐󿐚 5, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okal 󿐔󿐢󿐐󿐚 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 qokal 󿐝󿐔󿐢󿐐󿐚 1 | none |  
 | 錢 疼 | 5 (2.5) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 2 | none |  
+| 錢 湯 | 5 (2.5) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 2 | none |  
 | 根 疼 | 5 (2.5) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 2 | none |  
-| 一 霜 | 5 (2.5) | ol 󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 4, or 󿐔󿐃 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1, olsheedy 󿐔󿐚󿐊󿐏󿐆󿐆󿐉󿐗 1 | 一聲 one + sound (608), 一想 one + think (113), 一雙 one + set of two (65), 一向 one + toward (63), 一嘗 one + taste (7), 一箱 one + case (6) |  
+| 根 湯 | 5 (2.5) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 2 | 根湯 root + hot water (8), 跟唐 heel + Tang dynasty (5), 近唐 near + Tang dynasty (3) |  
 | 那 元 | 3 (1.5) | dar 󿐉󿐐󿐃 ain 󿐐󿐀󿐁 2, dar 󿐉󿐐󿐃 qoain 󿐝󿐔󿐐󿐀󿐁 1, dalain 󿐉󿐐󿐚󿐐󿐀󿐁 1 | 那年 that + year (40), 那員 that + member (11), 那院 that + courtyard (10), 但願 only + desire (3) |  
 | 上 米 | 4 (2.0) | chdy 󿐌󿐏󿐉󿐗 dair 󿐉󿐐󿐀󿐃 3, chdy 󿐌󿐏󿐉󿐗 dar 󿐉󿐐󿐃 1 | 上面 top + face (124), 尚未 still + not yet (80), 上沫 top + froth (15), 上微 top + small (13), 尚微 still + small (4) |  
 | 青 蒸 | 18 (9.1) | chedy 󿐌󿐏󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 14, chedy 󿐌󿐏󿐆󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 4 | 清淨 clear + pure (36), 清靜 clear + quiet (11), 欽遵 respect + obey (4), 請甄 ask + to examine (3), 清真 clear + real (3) |  
@@ -1979,6 +2042,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 食 唔 | 3 (1.5) | sholdy 󿐊󿐏󿐔󿐚󿐉󿐗 8, shol 󿐊󿐏󿐔󿐚 dy 󿐉󿐗 3 | none |  
 | 食 午 | 3 (1.5) | sholdy 󿐊󿐏󿐔󿐚󿐉󿐗 8, shol 󿐊󿐏󿐔󿐚 dy 󿐉󿐗 3 | 四五 four + five (87), 實無 real + negative (17), 與五 and + five (15), 日午 sun + seventh earthly branch (11), 已五 already + five (11), 食無 eat + negative (9) |  
 | 食 黃 | 3 (1.5) | sholdy 󿐊󿐏󿐔󿐚󿐉󿐗 8, shol 󿐊󿐏󿐔󿐚 dy 󿐉󿐗 3 | 十王 ten + king (22), 色黃 color + yellow (22), 似往 resemble + go (12), 與黃 and + yellow (5), 與皇 and + royal (5), 訴王 accuse + king (4) |  
+| 虎 經 | 5 (2.5) | cholkeedy 󿐌󿐏󿐔󿐚󿐢󿐆󿐆󿐉󿐗 4, chy 󿐌󿐏󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, chol 󿐌󿐏󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 2 | 夫經 man + classic works (7), 虎精 tiger + essence (4), 負荊 load + thorns (4), 虛經 false + classic works (4) |  
+| 虎 精 | 5 (2.5) | cholkeedy 󿐌󿐏󿐔󿐚󿐢󿐆󿐆󿐉󿐗 4, chy 󿐌󿐏󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, chol 󿐌󿐏󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 2 | 父進 father + advance (9), 胡證 recklessly + proof (6), 婦進 married women + advance (5), 虎將 tiger + will (5), 虎精 tiger + essence (4), 府珍 prefecture + precious (4) |  
 | 下 朱 | 6 (3.1) | ar 󿐐󿐃 oky 󿐔󿐢󿐗 3, alky 󿐐󿐚󿐢󿐗 3, al 󿐐󿐚 ky 󿐢󿐗 2 | 下之 under + marks preceding phrase (168), 寫著 write + manifest (69), 的主 possessive + master (65), 寫之 write + marks preceding phrase (59), 下至 under + reach (58), 瀉之 drain off + marks preceding phrase (29) |  
 | 馬 火 | 3 (1.5) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 媽和 mother + harmony (20) |  
 | 馬 和 | 3 (1.5) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 媽和 mother + harmony (20) |  
@@ -1992,9 +2057,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 灌 麻 | 10 (5.1) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dar 󿐉󿐐󿐃 5, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 4, okain 󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 1 | none |  
 | 錢 水 | 26 (13.4) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 9, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 6, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 4 | 千歲 thousand + year (11), 泉水 spring + water (10), 淺水 shallow + water (3) |  
 | 根 水 | 26 (13.4) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 9, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 6, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 4 | 跟隨 heel + follow (27), 緊隨 tense + follow (15), 根水 root + water (10), 近水 near + water (9), 斤碎 a catty + break (5) |  
-| 湯 湯 | 4 (2.1) | otedy 󿐔󿐣󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 蕩蕩 pond + pond (38), 堂堂 hall + hall (12), 當當 bear + bear (9), 當湯 bear + hot water (5), 躺躺 lie down + lie down (4) |  
 | 麻 水 | 22 (11.3) | dal 󿐉󿐐󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 8, dar 󿐉󿐐󿐃 shey 󿐊󿐏󿐆󿐗 6, dar 󿐉󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 5 | 馬隨 horse + follow (6), 魔帥 demon + commander (3) |  
 | 星 天 | 18 (9.3) | chedy 󿐌󿐏󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 6, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 3, chedy 󿐌󿐏󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 2 | 先天 first + sky (23), 升天 arise + sky (18), 昇天 rise + sky (5), 承天 inherit + sky (3) |  
+| 生 錢 | 4 (2.1) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 4 | 向前 toward + in front (52), 僧齊 Buddhist priest + even (5), 聲齊 sound + even (4), 省錢 province + money (4), 賞錢 reward + money (4), 深潛 deep + hide (3) |  
+| 生 根 | 4 (2.1) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 4 | 相見 mutual + see (98), 聖見 holy + see (23), 生根 life + root (6), 聖更 holy + more (4), 生筋 life + muscles (3), 聲更 sound + more (3) |  
 | 大 元 | 2 (1.0) | otar 󿐔󿐣󿐐󿐃 ain 󿐐󿐀󿐁 2, otarain 󿐔󿐣󿐐󿐃󿐐󿐀󿐁 2, otalain 󿐔󿐣󿐐󿐚󿐐󿐀󿐁 1 | 大觀 big + see (57), 大年 big + year (27), 大元 big + first (7), 亭館 pavilion + public building (7), 大願 big + desire (5), 大緣 big + hem (3) |  
 | 虎 朱 | 8 (4.2) | choky 󿐌󿐏󿐔󿐢󿐗 35, chyky 󿐌󿐏󿐗󿐢󿐗 4, cholky 󿐌󿐏󿐔󿐚󿐢󿐗 4 | 扶著 support + manifest (57), 火之 fire + marks preceding phrase (24), 護著 protect + manifest (11), 唬著 to intimidate + manifest (8), 護住 protect + reside (6), 火諸 fire + several (5) |  
 | 朱 虎 | 8 (4.2) | ky 󿐢󿐗 chol 󿐌󿐏󿐔󿐚 3, qoky 󿐝󿐔󿐢󿐗 chol 󿐌󿐏󿐔󿐚 2, oky 󿐔󿐢󿐗 cho 󿐌󿐏󿐔 1 | 著火 manifest + fire (17), 主仆 master + fall forward (13), 之乎 marks preceding phrase + interrogative or excla (11), 著虎 manifest + tiger (7), 著葫 manifest + bottle-gourd (7), 著褲 manifest + trousers (5) |  
@@ -2010,13 +2076,20 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 大 暗 | 1 (0.5) | otaram 󿐔󿐣󿐐󿐃󿐐󿐄 3, otar 󿐔󿐣󿐐󿐃 am 󿐐󿐄 1, otalam 󿐔󿐣󿐐󿐚󿐐󿐄 1 | 大英 big + petal (3) |  
 | 灌 水 | 26 (13.6) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 9, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 shey 󿐊󿐏󿐆󿐗 6, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 sheey 󿐊󿐏󿐆󿐆󿐗 4 | 官隨 official + follow (6), 管睡 pipe + sleep (6), 管誰 pipe + who (5), 願隨 desire + follow (4), 灌水 pour + water (3), 管隨 pipe + follow (3) |  
 | 合 麻 | 4 (2.1) | cheol 󿐌󿐏󿐆󿐔󿐚 dar 󿐉󿐐󿐃 2, cheol 󿐌󿐏󿐆󿐔󿐚 dal 󿐉󿐐󿐚 2 | none |  
+| 未 經 | 4 (2.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | 未經 not yet + classic works (8), 未盡 not yet + exhaust (6), 尾金 tail + gold (3), 美景 beautiful + scenery (3) |  
+| 未 精 | 4 (2.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | 無精 negative + essence (15), 母正 mother + right (14), 謂正 say + right (11), 未經 not yet + classic works (8), 未正 not yet + right (6), 未盡 not yet + exhaust (6) |  
+| 唔 經 | 4 (2.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | none |  
+| 唔 精 | 4 (2.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | none |  
+| 午 經 | 4 (2.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | 五更 five + more (47), 無精 negative + essence (15), 何禁 what + restrict (7), 婦進 married women + advance (5), 胡敬 recklessly + respect (5), 霧徑 fog + narrow path (4) |  
+| 午 精 | 4 (2.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | 賈政 merchant + government (943), 悟淨 to apprehend + pure (68), 五莊 five + village (23), 歸正 return + right (19), 無精 negative + essence (15), 魚精 fish + essence (13) |  
+| 黃 經 | 4 (2.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | 黃金 yellow + gold (40), 黃精 yellow + essence (6), 亡津 death + ferry (5), 王徑 king + narrow path (4), 王驚 king + frighten (4) |  
+| 黃 精 | 4 (2.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | 黃金 yellow + gold (40), 黃精 yellow + essence (6), 亡津 death + ferry (5), 王整 king + orderly (5), 王徑 king + narrow path (4), 王驚 king + frighten (4) |  
 | 朱 馬 | 4 (2.1) | qoky 󿐝󿐔󿐢󿐗 dar 󿐉󿐐󿐃 3, ky 󿐢󿐗 dar 󿐉󿐐󿐃 1 | 著馬 manifest + horse (38), 煮麻 cook + hemp (16), 子買 offspring + buy (14), 住馬 reside + horse (10), 紙馬 paper + horse (10), 著罵 manifest + accuse (8) |  
 | 灌 那 | 10 (5.3) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dar 󿐉󿐐󿐃 5, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 4, okain 󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 1 | 管拿 pipe + take (11), 官拿 official + take (6), 玩那 play with + that (3), 鵑打 cuckoo + strike (3), 黿馱 large turtle + carry on back (3) |  
 | 那 水 | 22 (11.6) | dal 󿐉󿐐󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 8, dar 󿐉󿐐󿐃 shey 󿐊󿐏󿐆󿐗 6, dar 󿐉󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 5 | 打水 strike + water (12), 那樹 that + tree (10), 拿扇 take + fan (4) |  
 | 灌 下 | 11 (5.8) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 ar 󿐐󿐃 6, okain 󿐔󿐢󿐐󿐀󿐁 ar 󿐐󿐃 3, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 al 󿐐󿐚 1 | 頑的 obstinate + possessive (30), 慣的 habit + possessive (13), 慣會 habit + to assemble (4), 灌下 pour + under (3), 灌的 pour + possessive (3), 縣的 county + possessive (3) |  
 | 錢 暖 | 5 (2.6) | kaiin 󿐢󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 1, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 1 | none |  
 | 根 暖 | 5 (2.6) | kaiin 󿐢󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 1, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 1 | none |  
-| 青 光 | 18 (9.5) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 10, chedy 󿐌󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4 | 輕狂 light + insane (9), 清光 clear + light (5) |  
 | 年 星 | 24 (12.7) | daiin 󿐉󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 12, daiin 󿐉󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 10, daiin 󿐉󿐐󿐀󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 你性 you + nature (28), 疑心 doubt + heart (26), 年生 year + life (11), 呢興 interrogative or empha + thrive (8), 你姓 you + one's family name (7), 年成 year + completed (5) |  
 | 夜 也 | 3 (1.6) | airal 󿐐󿐀󿐃󿐐󿐚 2, air 󿐐󿐀󿐃 air 󿐐󿐀󿐃 1, air 󿐐󿐀󿐃 al 󿐐󿐚 1 | 爺爺 father + father (196), 爺也 father + also (46), 夜夜 night + night (8) |  
 | 名 星 | 3 (1.6) | dair 󿐉󿐐󿐀󿐃 chey 󿐌󿐏󿐆󿐗 2, dair 󿐉󿐐󿐀󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 1, dairchey 󿐉󿐐󿐀󿐃󿐌󿐏󿐆󿐗 1 | 名聲 name + sound (20), 名姓 name + one's family name (17), 明星 bright + a star (7), 命勝 life + victory (4), 明性 bright + nature (3), 明善 bright + good (3) |  
@@ -2113,7 +2186,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 更 午 | 4 (2.3) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dy 󿐉󿐗 4 | 更無 more + negative (84), 叫賈 cry + merchant (28), 經五 classic works + five (15), 轎賈 sedan-chair + merchant (5), 高貴 high + expensive (4), 更糊 more + paste (3) |  
 | 更 黃 | 4 (2.3) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dy 󿐉󿐗 4 | 見王 see + king (70), 牛黃 cow + yellow (10), 庚黃 7th heavenly stem + yellow (4) |  
 | 雀 一 | 13 (7.4) | chol 󿐌󿐏󿐔󿐚 ol 󿐔󿐚 9, cholor 󿐌󿐏󿐔󿐚󿐔󿐃 5, chol 󿐌󿐏󿐔󿐚 or 󿐔󿐃 4 | 著一 manifest + one (440), 作一 make + one (115), 灼一 burn + one (5) |  
-| 星 光 | 24 (13.7) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 10, chey 󿐌󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 6, chedy 󿐌󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 星光 a star + light (9), 生光 life + light (8) |  
 | 雀 暖 | 5 (2.8) | chol 󿐌󿐏󿐔󿐚 dain 󿐉󿐐󿐀󿐁 5 | none |  
 | 下 花 | 2 (1.1) | al 󿐐󿐚 char 󿐌󿐏󿐐󿐃 2, alchar 󿐐󿐚󿐌󿐏󿐐󿐃 1 | 荷花 lotus + flower (5), 何禍 what + misfortune (4), 下禍 under + misfortune (3) |  
 | 下 茶 | 2 (1.1) | al 󿐐󿐚 char 󿐌󿐏󿐐󿐃 2, alchar 󿐐󿐚󿐌󿐏󿐐󿐃 1 | 的茶 possessive + tea (25), 下差 under + to differ (10), 下第 under + sequence (6), 下車 under + cart (6), 下抵 under + resist (3) |  
@@ -2128,6 +2200,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 根 星 | 26 (14.9) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 9, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 6, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 5 | 更新 more + new (5), 近城 near + castle (5), 根生 root + life (4), 竟先 finally + first (3), 敬僧 respect + Buddhist priest (3), 根繩 root + rope (3) |  
 | 骨 濕 | 1 (0.6) | okeol 󿐔󿐢󿐆󿐔󿐚 shy 󿐊󿐏󿐗 1, okeolshy 󿐔󿐢󿐆󿐔󿐚󿐊󿐏󿐗 1 | none |  
 | 骨 時 | 1 (0.6) | okeol 󿐔󿐢󿐆󿐔󿐚 shy 󿐊󿐏󿐗 1, okeolshy 󿐔󿐢󿐆󿐔󿐚󿐊󿐏󿐗 1 | none |  
+| 星 經 | 27 (15.6) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 10, chey 󿐌󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 6, chedy 󿐌󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 心驚 heart + frighten (68), 心經 heart + classic works (19), 勝境 victory + boundary (12), 僧徑 Buddhist priest + narrow path (7), 盛經 abundant + classic works (6), 心惊 heart + frighten (4) |  
+| 星 精 | 27 (15.6) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 10, chey 󿐌󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 6, chedy 󿐌󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 心驚 heart + frighten (68), 成精 completed + essence (47), 心經 heart + classic works (19), 成正 completed + right (15), 僧正 Buddhist priest + right (13), 先進 first + advance (13) |  
 | 年 暖 | 9 (5.2) | daiin 󿐉󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 9 | 你愛 you + love (9), 你挨 you + near (3) |  
 | 粟 雨 | 1 (0.6) | sol 󿐊󿐔󿐚 or 󿐔󿐃 1, solor 󿐊󿐔󿐚󿐔󿐃 1 | 屬於 class + in (49) |  
 | 麻 青 | 12 (7.0) | dar 󿐉󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 7, dalchedy 󿐉󿐐󿐚󿐌󿐏󿐆󿐉󿐗 5, dal 󿐉󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 4 | 馬請 horse + ask (5), 媽請 mother + ask (5) |  
@@ -2136,7 +2210,11 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 麻 星 | 19 (11.1) | dar 󿐉󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 7, dar 󿐉󿐐󿐃 chey 󿐌󿐏󿐆󿐗 5, dalchedy 󿐉󿐐󿐚󿐌󿐏󿐆󿐉󿐗 5 | 麻繩 hemp + rope (11), 媽先 mother + first (6) |  
 | 合 之 | 4 (2.3) | cheol 󿐌󿐏󿐆󿐔󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 3, cheol 󿐌󿐏󿐆󿐔󿐚 okeey 󿐔󿐢󿐆󿐆󿐗 1 | 合之 combine + marks preceding phrase (34), 匣子 small box + offspring (30), 盒子 small box or case + offspring (25), 合著 combine + manifest (14), 核子 seed + offspring (7), 匣之 small box + marks preceding phrase (6) |  
 | 五 邪 | 3 (1.8) | dy 󿐉󿐗 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 3, ychckhy 󿐗󿐌󿐏󿐌󿐢󿐏󿐗 1 | 故邪 ancient + wrong (16), 五邪 five + wrong (10), 五夜 five + night (5), 故寫 ancient + write (3), 鬼邪 ghost + wrong (3) |  
+| 粟 經 | 2 (1.2) | solkeedy 󿐊󿐔󿐚󿐢󿐆󿐆󿐉󿐗 3, sol 󿐊󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 2 | 雀經 sparrow + classic works (5), 縮頸 contract + neck (4), 束緊 bind + tense (3) |  
+| 粟 精 | 2 (1.2) | solkeedy 󿐊󿐔󿐚󿐢󿐆󿐆󿐉󿐗 3, sol 󿐊󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 2 | 束整 bind + orderly (8), 縮頸 contract + neck (4), 束緊 bind + tense (3) |  
 | 灌 也 | 11 (6.5) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 ar 󿐐󿐃 6, okain 󿐔󿐢󿐐󿐀󿐁 ar 󿐐󿐃 3, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 al 󿐐󿐚 1 | 官也 official + also (28), 鵑也 cuckoo + also (8), 元夜 first + night (3), 源也 spring + also (3) |  
+| 經 月 | 7 (4.1) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 6, keedy 󿐢󿐆󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 1 | 金欲 gold + desire (4), 今越 now + exceed (3), 金疫 gold + epidemic (3) |  
+| 精 月 | 7 (4.1) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 6, keedy 󿐢󿐆󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 1 | 正月 right + moon (47), 蒸吃 steam + eat (14), 正吃 right + eat (11), 金欲 gold + desire (4), 靜月 quiet + moon (4), 清月 clear + moon (4) |  
 | 星 穀 | 5 (2.9) | chey 󿐌󿐏󿐆󿐗 qokol 󿐝󿐔󿐢󿐔󿐚 2, chedy 󿐌󿐏󿐆󿐉󿐗 qokol 󿐝󿐔󿐢󿐔󿐚 2, chedy 󿐌󿐏󿐆󿐉󿐗 okol 󿐔󿐢󿐔󿐚 1 | 聖國 holy + nation (3) |  
 | 先 星 | 5 (2.9) | saiin 󿐊󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 3, saiin 󿐊󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 1, saiin 󿐊󿐐󿐀󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 1 | 先生 first + life (165), 猩猩 species of orangutan + species of orangutan (17), 禪僧 meditation + Buddhist priest (11), 細心 fine + heart (9), 細辛 fine + bitter (9), 禪性 meditation + nature (8) |  
 | 山 星 | 5 (2.9) | saiin 󿐊󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 3, saiin 󿐊󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 1, saiin 󿐊󿐐󿐀󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 1 | 三星 three + a star (16), 散心 scatter + heart (11), 產成 give birth + completed (4) |  
@@ -2148,28 +2226,27 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 所 時 | 1 (0.6) | shoshy 󿐊󿐏󿐔󿐊󿐏󿐗 2, sho 󿐊󿐏󿐔 shy 󿐊󿐏󿐗 1 | 四時 four + time (145), 事雖 affair + although (15), 西施 west + grant (9), 歲死 year + die (9), 所始 place + begin (7), 四野 four + open country (7) |  
 | 蒸 上 | 4 (2.4) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 chdy 󿐌󿐏󿐉󿐗 2, okedy 󿐔󿐢󿐆󿐉󿐗 chdy 󿐌󿐏󿐉󿐗 2 | 正想 right + think (25), 斟上 to pour wine or tea in + top (15), 枕上 pillow + top (15), 正商 right + commerce (12), 井上 well + top (7), 情常 feeling + common (6) |  
 | 更 上 | 4 (2.4) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 chdy 󿐌󿐏󿐉󿐗 2, okedy 󿐔󿐢󿐆󿐉󿐗 chdy 󿐌󿐏󿐉󿐗 2 | 肩上 shoulders + top (18), 更傷 more + wound (4), 筋傷 muscles + wound (4), 更相 more + mutual (3), 轎上 sedan-chair + top (3) |  
-| 霜 浴 | 4 (2.4) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qol 󿐝󿐔󿐚 3, sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1 | 賞月 reward + moon (15), 傷肉 wound + flesh (14), 尚欲 still + desire (4) |  
 | 麻 米 | 9 (5.3) | dal 󿐉󿐐󿐚 dar 󿐉󿐐󿐃 4, dal 󿐉󿐐󿐚 dair 󿐉󿐐󿐀󿐃 3, dar 󿐉󿐐󿐃 dar 󿐉󿐐󿐃 2 | none |  
 | 灌 一 | 20 (11.8) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 ol 󿐔󿐚 13, okain 󿐔󿐢󿐐󿐀󿐁 ol 󿐔󿐚 5, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 or 󿐔󿐃 2 | 館驛 public building + relay station (22), 頑一 obstinate + one (14), 懸一 hang + one (5) |  
 | 一 上 | 8 (4.7) | olchdy 󿐔󿐚󿐌󿐏󿐉󿐗 9, ol 󿐔󿐚 chdy 󿐌󿐏󿐉󿐗 4, olshdy 󿐔󿐚󿐊󿐏󿐉󿐗 4 | 一想 one + think (113), 一雙 one + set of two (65), 一撞 one + knock against (10), 一嘗 one + taste (7), 一箱 one + case (6), 亦常 also + common (4) |  
 | 水 月 | 12 (7.1) | shey 󿐊󿐏󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 5, shedy 󿐊󿐏󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 4, shedy 󿐊󿐏󿐆󿐉󿐗 okar 󿐔󿐢󿐐󿐃 3 | 水月 water + moon (26), 水訣 water + take leave of (4), 水欲 water + desire (4), 歲月 year + moon (4), 水疫 water + epidemic (3), 樹活 tree + live (3) |  
 | 下 一 | 19 (11.3) | alor 󿐐󿐚󿐔󿐃 9, ar 󿐐󿐃 or 󿐔󿐃 8, alol 󿐐󿐚󿐔󿐚 8 | 挨一 near + one (6), 下腋 under + armpit (5), 鞋一 shoes + one (4), 下抑 under + press down (4), 賀一 congratulate + one (3) |  
-| 光 月 | 6 (3.6) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 6 | 光月 light + moon (4) |  
 | 達 人 | 4 (2.4) | otal 󿐔󿐣󿐐󿐚 dain 󿐉󿐐󿐀󿐁 3, otal 󿐔󿐣󿐐󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 1 | none |  
 | 年 起 | 5 (3.0) | daiin 󿐉󿐐󿐀󿐀󿐁 cheey 󿐌󿐏󿐆󿐆󿐗 5 | 你且 you + moreover (152), 念起 think of + rise (14), 原系 source + system (13), 你豈 you + how (12), 愿去 sincere + go away (6), 言喜 words + like (5) |  
 | 下 雨 | 9 (5.4) | alor 󿐐󿐚󿐔󿐃 9, ar 󿐐󿐃 or 󿐔󿐃 8, aror 󿐐󿐃󿐔󿐃 6 | 下雨 under + rain (34), 下俞 under + consent (6), 的葫 possessive + bottle-gourd (5), 下乳 under + breast (5), 下泄 under + leak (4), 下御 under + drive (4) |  
 | 那 星 | 19 (11.3) | dar 󿐉󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 7, dar 󿐉󿐐󿐃 chey 󿐌󿐏󿐆󿐗 5, dalchedy 󿐉󿐐󿐚󿐌󿐏󿐆󿐉󿐗 5 | 那城 that + castle (24), 那星 that + a star (11), 那禪 that + meditation (8), 拿繩 take + rope (7), 拿扇 take + fan (4), 那繩 that + rope (4) |  
 | 年 麻 | 18 (10.7) | daiin 󿐉󿐐󿐀󿐀󿐁 dal 󿐉󿐐󿐚 11, daiin 󿐉󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 7 | 言罵 words + accuse (7), 宜麻 suitable + hemp (4) |  
+| 水 經 | 25 (14.9) | shedy 󿐊󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, shey 󿐊󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, shey 󿐊󿐏󿐆󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2 | 水晶 water + crystal (30), 水金 water + gold (9), 水浸 water + soak (7), 隨經 follow + classic works (4), 歲今 year + now (3), 歲金 year + gold (3) |  
+| 水 精 | 25 (14.9) | shedy 󿐊󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, shey 󿐊󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, shey 󿐊󿐏󿐆󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2 | 水晶 water + crystal (30), 水漿 water + any thick fluid (11), 水金 water + gold (9), 歲正 year + right (8), 水浸 water + soak (7), 遂進 comply with + advance (5) |  
 | 先 浴 | 4 (2.4) | saiin 󿐊󿐐󿐀󿐀󿐁 ol 󿐔󿐚 3, saiin 󿐊󿐐󿐀󿐀󿐁 qol 󿐝󿐔󿐚 1 | 喜悅 like + pleased (20), 洗浴 wash + bathe (9), 喜欲 like + desire (4), 先越 first + exceed (3) |  
 | 山 浴 | 4 (2.4) | saiin 󿐊󿐐󿐀󿐀󿐁 ol 󿐔󿐚 3, saiin 󿐊󿐐󿐀󿐀󿐁 qol 󿐝󿐔󿐚 1 | 山谷 mountain + valley (132), 三月 three + moon (36), 散亦 scatter + also (3) |  
 | 人 暖 | 11 (6.6) | daiin 󿐉󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 9, dain 󿐉󿐐󿐀󿐁 dain 󿐉󿐐󿐀󿐁 2 | 塵埃 dust + fine dust (34) |  
 | 虎 合 | 4 (2.4) | chol 󿐌󿐏󿐔󿐚 cheol 󿐌󿐏󿐆󿐔󿐚 4 | none |  
+| 青 經 | 18 (10.8) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 10, chedy 󿐌󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4 | 請進 ask + advance (30), 青錦 blue + brocade (5), 清俊 clear + talented (5), 請盡 ask + exhaust (4), 青金 blue + gold (3), 親敬 relatives + respect (3) |  
+| 青 精 | 18 (10.8) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 10, chedy 󿐌󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4 | 清淨 clear + pure (36), 請進 ask + advance (30), 清靜 clear + quiet (11), 青錦 blue + brocade (5), 清俊 clear + talented (5), 請盡 ask + exhaust (4) |  
 | 米 各 | 5 (3.0) | dair 󿐉󿐐󿐀󿐃 okal 󿐔󿐢󿐐󿐚 2, dar 󿐉󿐐󿐃 okal 󿐔󿐢󿐐󿐚 2, dair 󿐉󿐐󿐀󿐃 qokal 󿐝󿐔󿐢󿐐󿐚 1 | 味各 taste + each (4), 妹各 younger sister + each (3), 茗玉 tea + jade (3) |  
 | 米 葛 | 5 (3.0) | dair 󿐉󿐐󿐀󿐃 okal 󿐔󿐢󿐐󿐚 2, dar 󿐉󿐐󿐃 okal 󿐔󿐢󿐐󿐚 2, dair 󿐉󿐐󿐀󿐃 qokal 󿐝󿐔󿐢󿐐󿐚 1 | none |  
 | 焉 骨 | 4 (2.4) | aiin 󿐐󿐀󿐀󿐁 okol 󿐔󿐢󿐔󿐚 2, aiin 󿐐󿐀󿐀󿐁 okeol 󿐔󿐢󿐆󿐔󿐚 2 | 然骨 yes + bone (6) |  
-| 錢 湯 | 7 (4.2) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 2, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 2 | none |  
-| 根 湯 | 7 (4.2) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 2, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 2 | 根湯 root + hot water (8), 跟唐 heel + Tang dynasty (5), 近唐 near + Tang dynasty (3) |  
-| 水 光 | 22 (13.3) | shedy 󿐊󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 15, shey 󿐊󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 4, shedy 󿐊󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 瑞光 felicitous omen + light (3) |  
 | 雀 火 | 7 (4.2) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | 著火 manifest + fire (17), 隻花 single + flower (3), 作禍 make + misfortune (3) |  
 | 雀 和 | 7 (4.2) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | 著火 manifest + fire (17), 雀無 sparrow + negative (9), 隻花 single + flower (3), 作禍 make + misfortune (3) |  
 | 虎 暖 | 7 (4.2) | chodain 󿐌󿐏󿐔󿐉󿐐󿐀󿐁 8, chol 󿐌󿐏󿐔󿐚 dain 󿐉󿐐󿐀󿐁 5, chy 󿐌󿐏󿐗 dain 󿐉󿐐󿐀󿐁 2 | 胡亂 recklessly + confusion (25), 吁短 interjection 'Alas!' + short (4) |  
@@ -2184,8 +2261,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 更 青 | 15 (9.1) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 11, okedy 󿐔󿐢󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4 | 叫青 cry + blue (3), 高情 high + feeling (3) |  
 | 骨 武 | 4 (2.4) | okoldy 󿐔󿐢󿐔󿐚󿐉󿐗 6, qokol 󿐝󿐔󿐢󿐔󿐚 dy 󿐉󿐗 2, qokoldy 󿐝󿐔󿐢󿐔󿐚󿐉󿐗 2 | 骨無 bone + negative (4) |  
 | 周 下 | 1 (0.6) | choar 󿐌󿐏󿐔󿐐󿐃 3, cho 󿐌󿐏󿐔 al 󿐐󿐚 1, choal 󿐌󿐏󿐔󿐐󿐚 1 | 走呵 walk + scold (3) |  
-| 光 各 | 8 (4.9) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 1 | 管各 pipe + each (5) |  
-| 光 葛 | 8 (4.9) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 1 | none |  
 | 雞 人 | 18 (11.0) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 10, okeey 󿐔󿐢󿐆󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 4, qokey 󿐝󿐔󿐢󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 3 | 個人 numerary adjunct + man (587), 已成 already + completed (25), 幾層 how many + story (10), 見城 see + castle (7), 間甚 interval + great extent (7), 既認 already + recognize (7) |  
 | 熟 雀 | 5 (3.1) | shol 󿐊󿐏󿐔󿐚 chol 󿐌󿐏󿐔󿐚 4, shol 󿐊󿐏󿐔󿐚 chal 󿐌󿐏󿐐󿐚 1 | 叔作 father's younger broth + make (3) |  
 | 食 雀 | 5 (3.1) | shol 󿐊󿐏󿐔󿐚 chol 󿐌󿐏󿐔󿐚 4, shol 󿐊󿐏󿐔󿐚 chal 󿐌󿐏󿐐󿐚 1 | 日恰 sun + just (4) |  
@@ -2193,6 +2268,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 下 四 | 5 (3.1) | als 󿐐󿐚󿐊 5, al 󿐐󿐚 s 󿐊 4, ar 󿐐󿐃 s 󿐊 1 | 的時 possessive + time (128), 的詩 possessive + poetry (30), 何使 what + cause (17), 的屍 possessive + corpse (10), 的示 possessive + show (10), 下世 under + generation (10) |  
 | 濕 人 | 6 (3.7) | shy 󿐊󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 6 | 襲人 raid + man (1146), 殺人 kill + man (33), 十儿 ten + son (26) |  
 | 時 人 | 6 (3.7) | shy 󿐊󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 6 | 是甚 indeed + great extent (152), 士隱 scholar + hide (76), 時辰 time + early morning (70), 使人 cause + man (65), 四人 four + man (61), 事因 affair + cause (21) |  
+| 經 各 | 9 (5.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 1, keedy 󿐢󿐆󿐆󿐉󿐗 okal 󿐔󿐢󿐐󿐚 1 | 金角 gold + horn (8), 錦閣 brocade + chamber (4), 井角 well + horn (4), 驚覺 frighten + to wake up from sleep (4) |  
+| 經 葛 | 9 (5.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 1, keedy 󿐢󿐆󿐆󿐉󿐗 okal 󿐔󿐢󿐐󿐚 1 | none |  
+| 精 各 | 9 (5.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 1, keedy 󿐢󿐆󿐆󿐉󿐗 okal 󿐔󿐢󿐐󿐚 1 | 將各 will + each (11), 金角 gold + horn (8), 正角 right + horn (6), 錦閣 brocade + chamber (4), 井角 well + horn (4), 津覺 ferry + to wake up from sleep (3) |  
+| 精 葛 | 9 (5.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 1, keedy 󿐢󿐆󿐆󿐉󿐗 okal 󿐔󿐢󿐐󿐚 1 | 精結 essence + knot (3) |  
 | 達 雨 | 2 (1.2) | otalor 󿐔󿐣󿐐󿐚󿐔󿐃 4, otal 󿐔󿐣󿐐󿐚 or 󿐔󿐃 2 | none |  
 | 穀 武 | 3 (1.8) | okoldy 󿐔󿐢󿐔󿐚󿐉󿐗 6, qokol 󿐝󿐔󿐢󿐔󿐚 dy 󿐉󿐗 2, qokoldy 󿐝󿐔󿐢󿐔󿐚󿐉󿐗 2 | none |  
 | 是 雀 | 8 (4.9) | s 󿐊 chol 󿐌󿐏󿐔󿐚 8, schol 󿐊󿐌󿐏󿐔󿐚 3 | 是隻 indeed + single (5), 詩作 poetry + make (5), 事恰 affair + just (3) |  
@@ -2245,10 +2324,13 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 一 虎 | 16 (10.1) | olchy 󿐔󿐚󿐌󿐏󿐗 10, or 󿐔󿐃 chol 󿐌󿐏󿐔󿐚 7, ol 󿐔󿐚 chy 󿐌󿐏󿐗 4 | 一副 one + assist (53), 一夥 one + companion (26), 一壺 one + jar (11), 一伙 one + companion (6), 一庫 one + armory (6), 一揮 one + direct (5) |  
 | 虎 一 | 16 (10.1) | chol 󿐌󿐏󿐔󿐚 ol 󿐔󿐚 9, cholor 󿐌󿐏󿐔󿐚󿐔󿐃 5, chol 󿐌󿐏󿐔󿐚 or 󿐔󿐃 4 | 府亦 prefecture + also (7), 膚亦 skin + also (6), 狐腋 fox + armpit (4), 仆一 fall forward + one (4) |  
 | 雞 疼 | 4 (2.5) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 2, qokey 󿐝󿐔󿐢󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1, okeey 󿐔󿐢󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 個童 numerary adjunct + child (13), 皆痛 all + pain (8), 個銅 numerary adjunct + copper (5), 個僮 numerary adjunct + page (4), 戒動 warn + move (4), 皆同 all + same (4) |  
+| 雞 湯 | 4 (2.5) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 2, qokey 󿐝󿐔󿐢󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1, okeey 󿐔󿐢󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 個唐 numerary adjunct + Tang dynasty (24), 煎湯 fry in fat or oil + hot water (6) |  
 | 花 一 | 2 (1.3) | char 󿐌󿐏󿐐󿐃 or 󿐔󿐃 2, charor 󿐌󿐏󿐐󿐃󿐔󿐃 1 | 化日 change + sun (20), 畫一 delineate + one (8), 話益 speech + profit (3) |  
 | 茶 一 | 2 (1.3) | char 󿐌󿐏󿐐󿐃 or 󿐔󿐃 2, charor 󿐌󿐏󿐐󿐃󿐔󿐃 1 | 第一 sequence + one (115), 查一 investigate + one (8) |  
 | 虎 濕 | 4 (2.5) | chy 󿐌󿐏󿐗 shy 󿐊󿐏󿐗 2, choshy 󿐌󿐏󿐔󿐊󿐏󿐗 2, chol 󿐌󿐏󿐔󿐚 shy 󿐊󿐏󿐗 1 | 府濕 prefecture + wet (3), 膚濕 skin + wet (3) |  
 | 虎 時 | 4 (2.5) | chy 󿐌󿐏󿐗 shy 󿐊󿐏󿐗 2, choshy 󿐌󿐏󿐔󿐊󿐏󿐗 2, chol 󿐌󿐏󿐔󿐚 shy 󿐊󿐏󿐗 1 | 父師 father + teacher (31), 胡思 recklessly + think (18), 雨時 rain + time (10), 唬死 to intimidate + die (7), 符使 i.d. tag + cause (7), 護師 protect + teacher (6) |  
+| 勺 經 | 2 (1.3) | sheol 󿐊󿐏󿐆󿐔󿐚 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, sheolkeedy 󿐊󿐏󿐆󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 雀經 sparrow + classic works (5) |  
+| 勺 精 | 2 (1.3) | sheol 󿐊󿐏󿐆󿐔󿐚 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, sheolkeedy 󿐊󿐏󿐆󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | none |  
 | 錢 一 | 20 (12.7) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 8, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 or 󿐔󿐃 4, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 4 | 前日 in front + sun (131), 箭一 arrow + one (3) |  
 | 根 一 | 20 (12.7) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 8, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 or 󿐔󿐃 4, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 4 | 見一 see + one (320), 近日 near + sun (65), 景亦 scenery + also (4) |  
 | 一 錢 | 20 (12.7) | olkaiin 󿐔󿐚󿐢󿐐󿐀󿐀󿐁 28, ol 󿐔󿐚 kaiin 󿐢󿐐󿐀󿐀󿐁 10, ol 󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 6 | 一齊 one + even (263), 一千 one + thousand (68), 一箭 one + arrow (5) |  
@@ -2291,6 +2373,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 一 勺 | 4 (2.7) | ol 󿐔󿐚 sheol 󿐊󿐏󿐆󿐔󿐚 3, olsheol 󿐔󿐚󿐊󿐏󿐆󿐔󿐚 3, or 󿐔󿐃 sheol 󿐊󿐏󿐆󿐔󿐚 1 | 一隻 one + single (99), 一桌 one + table (21), 一族 one + a family clan (3), 一射 one + shoot (3) |  
 | 雨 浴 | 10 (6.7) | or 󿐔󿐃 ol 󿐔󿐚 10, orol 󿐔󿐃󿐔󿐚 10 | 意欲 thought + desire (49), 俞曰 consent + say (22), 與肉 and + flesh (10), 於肉 in + flesh (10), 而欲 and + desire (7), 余欲 I + desire (6) |  
 | 水 疼 | 6 (4.0) | shedy 󿐊󿐏󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 5, sheey 󿐊󿐏󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 酸疼 tart + aches (7), 遂同 comply with + same (4), 水通 water + pass through (3), 隨同 follow + same (3), 須動 must + move (3) |  
+| 水 湯 | 6 (4.0) | shedy 󿐊󿐏󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 5, sheey 󿐊󿐏󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 遂傳 comply with + summon (4), 須當 must + bear (4) |  
 | 焉 浴 | 10 (6.7) | aiin 󿐐󿐀󿐀󿐁 ol 󿐔󿐚 10 | 意欲 thought + desire (49), 以月 by means of + moon (7), 以越 by means of + exceed (4) |  
 | 周 也 | 1 (0.7) | choar 󿐌󿐏󿐔󿐐󿐃 3, cho 󿐌󿐏󿐔 al 󿐐󿐚 1, choal 󿐌󿐏󿐔󿐐󿐚 1 | 晝夜 daytime + night (50), 酒也 wine + also (16) |  
 | 未 人 | 12 (8.1) | dy 󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9, dy 󿐉󿐗 dain 󿐉󿐐󿐀󿐁 3 | 無人 negative + man (182), 美人 beautiful + man (50), 微臣 small + minister (13), 微甚 small + great extent (11), 某人 certain thing or perso + man (11), 味儿 taste + son (10) |  
@@ -2310,6 +2393,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 五 人 | 22 (15.0) | ydaiin 󿐗󿐉󿐐󿐀󿐀󿐁 17, dy 󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9, y 󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 8 | 古人 old + man (98), 五儿 five + son (83), 貴人 expensive + man (19), 愚人 stupid + man (10), 舉人 raise + man (9), 漁人 to fish + man (7) |  
 | 虎 錢 | 8 (5.5) | chokaiin 󿐌󿐏󿐔󿐢󿐐󿐀󿐀󿐁 15, cholkaiin 󿐌󿐏󿐔󿐚󿐢󿐐󿐀󿐀󿐁 5, chol 󿐌󿐏󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2 | 火齊 fire + even (3), 苦千 bitter + thousand (3) |  
 | 虎 根 | 8 (5.5) | chokaiin 󿐌󿐏󿐔󿐢󿐐󿐀󿐀󿐁 15, cholkaiin 󿐌󿐏󿐔󿐚󿐢󿐐󿐀󿐀󿐁 5, chol 󿐌󿐏󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2 | 胡敬 recklessly + respect (5), 負荊 load + thorns (4), 糊听 paste + hear (3) |  
+| 星 鼎 | 4 (2.7) | chedy 󿐌󿐏󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 3, chey 󿐌󿐏󿐆󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 性定 nature + decide (4) |  
+| 星 定 | 4 (2.7) | chedy 󿐌󿐏󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 3, chey 󿐌󿐏󿐆󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 聲大 sound + big (57), 生奈 life + but (6), 性定 nature + decide (4), 先定 first + decide (4), 星臺 a star + tower (3) |  
 | 大 天 | 4 (2.7) | otar 󿐔󿐣󿐐󿐃 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 2, otal 󿐔󿐣󿐐󿐚 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 2 | 大展 big + open (13), 待天 treat + sky (11), 大体 big + body (6) |  
 | 雀 五 | 9 (6.1) | choly 󿐌󿐏󿐔󿐚󿐗 13, choldy 󿐌󿐏󿐔󿐚󿐉󿐗 10, chol 󿐌󿐏󿐔󿐚 dy 󿐉󿐗 6 | 著賈 manifest + merchant (119), 著御 manifest + drive (4), 著魏 manifest + kingdom of Wei (4), 著漁 manifest + to fish (3), 作鬼 make + ghost (3) |  
 | 木 武 | 2 (1.4) | doldy 󿐉󿐔󿐚󿐉󿐗 2, dol 󿐉󿐔󿐚 dol 󿐉󿐔󿐚 1, dol 󿐉󿐔󿐚 dy 󿐉󿐗 1 | 木母 tree + mother (19), 莫胡 do not + recklessly (15), 目無 eye + negative (9), 木無 tree + negative (4) |  
@@ -2358,6 +2443,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 那 馬 | 6 (4.3) | dal 󿐉󿐐󿐚 dar 󿐉󿐐󿐃 4, dar 󿐉󿐐󿐃 dar 󿐉󿐐󿐃 2, daldar 󿐉󿐐󿐚󿐉󿐐󿐃 1 | 那魔 that + demon (89), 那賣 that + sell (5), 那摩 that + rub (3) |  
 | 焉 五 | 7 (5.0) | aiin 󿐐󿐀󿐀󿐁 y 󿐗 5, aiin 󿐐󿐀󿐀󿐁 dy 󿐉󿐗 2, aiiny 󿐐󿐀󿐀󿐁󿐗 2 | 燕窩 swallow + nest (16), 焉五 thereupon + five (3) |  
 | 達 上 | 1 (0.7) | otalshdy 󿐔󿐣󿐐󿐚󿐊󿐏󿐉󿐗 2, otal 󿐔󿐣󿐐󿐚 chdy 󿐌󿐏󿐉󿐗 1, otalchdy 󿐔󿐣󿐐󿐚󿐌󿐏󿐉󿐗 1 | 踏上 step on + top (3) |  
+| 一 生 | 5 (3.6) | ol 󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 4, or 󿐔󿐃 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1, olsheedy 󿐔󿐚󿐊󿐏󿐆󿐆󿐉󿐗 1 | 一聲 one + sound (608), 一想 one + think (113), 一升 one + arise (106), 一向 one + toward (63), 一伸 one + extend (10), 一箱 one + case (6) |  
 | 勺 浴 | 3 (2.1) | sheol 󿐊󿐏󿐆󿐔󿐚 ol 󿐔󿐚 3, sheolol 󿐊󿐏󿐆󿐔󿐚󿐔󿐚 1 | none |  
 | 浴 勺 | 3 (2.1) | ol 󿐔󿐚 sheol 󿐊󿐏󿐆󿐔󿐚 3, olsheol 󿐔󿐚󿐊󿐏󿐆󿐔󿐚 3, qolsheol 󿐝󿐔󿐚󿐊󿐏󿐆󿐔󿐚 1 | none |  
 | 之 灌 | 9 (6.4) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okain 󿐔󿐢󿐐󿐀󿐁 4, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 4, okeey 󿐔󿐢󿐆󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 1 | 紫鵑 purple + cuckoo (433), 只管 only + pipe (424), 之官 marks preceding phrase + official (34), 做官 work + official (17), 之源 marks preceding phrase + spring (14), 至館 reach + public building (8) |  
@@ -2365,7 +2451,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 人 水 | 23 (16.4) | daiin 󿐉󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 10, daiin 󿐉󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 5, dain 󿐉󿐐󿐀󿐁 shey 󿐊󿐏󿐆󿐗 3 | 人雖 man + although (26), 儿誰 son + who (16), 儿雖 son + although (9), 順水 obey + water (7), 盛水 abundant + water (6), 成雖 completed + although (4) |  
 | 下 馬 | 5 (3.6) | al 󿐐󿐚 dar 󿐉󿐐󿐃 5, aldar 󿐐󿐚󿐉󿐐󿐃 2 | 下馬 under + horse (89), 的買 possessive + buy (16) |  
 | 麻 一 | 18 (12.9) | dar 󿐉󿐐󿐃 ol 󿐔󿐚 8, dalor 󿐉󿐐󿐚󿐔󿐃 7, dalol 󿐉󿐐󿐚󿐔󿐚 6 | 磨一 grind + one (4), 馬亦 horse + also (3) |  
-| 之 湯 | 5 (3.6) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 2, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1, okeey 󿐔󿐢󿐆󿐆󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 枝湯 branches + hot water (48), 子湯 offspring + hot water (24), 知當 know + bear (13), 至堂 reach + hall (8), 做當 work + bear (4), 做湯 work + hot water (3) |  
 | 加 五 | 1 (0.7) | kary 󿐢󿐐󿐃󿐗 4, kar 󿐢󿐐󿐃 y 󿐗 1, kardy 󿐢󿐐󿐃󿐉󿐗 1 | 個箍 numerary adjunct + hoop (11), 個魚 numerary adjunct + fish (9), 個舉 numerary adjunct + raise (7), 個衙 numerary adjunct + public office (5), 餓鬼 hungry + ghost (5), 加五 add to + five (4) |  
 | 蒸 米 | 5 (3.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, okedy 󿐔󿐢󿐆󿐉󿐗 dar 󿐉󿐐󿐃 2 | 正面 right + face (19), 從未 from + not yet (11), 精微 essence + small (6), 證未 proof + not yet (5), 政未 government + not yet (4) |  
 | 更 米 | 5 (3.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, okedy 󿐔󿐢󿐆󿐉󿐗 dar 󿐉󿐐󿐃 2 | 叫茗 cry + tea (4) |  
@@ -2381,20 +2466,16 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 那 唔 | 5 (3.6) | daldy 󿐉󿐐󿐚󿐉󿐗 18, dal 󿐉󿐐󿐚 dy 󿐉󿐗 3, dar 󿐉󿐐󿐃 dy 󿐉󿐗 2 | none |  
 | 那 午 | 5 (3.6) | daldy 󿐉󿐐󿐚󿐉󿐗 18, dal 󿐉󿐐󿐚 dy 󿐉󿐗 3, dar 󿐉󿐐󿐃 dy 󿐉󿐗 2 | 那和 that + harmony (113), 那婦 that + married women (43), 那姑 that + father's sister (24), 若遇 if + meet (10), 那葫 that + bottle-gourd (9), 打鼓 strike + drum (7) |  
 | 那 黃 | 5 (3.6) | daldy 󿐉󿐐󿐚󿐉󿐗 18, dal 󿐉󿐐󿐚 dy 󿐉󿐗 3, dar 󿐉󿐐󿐃 dy 󿐉󿐗 2 | 那皇 that + royal (32), 那黃 that + yellow (24) |  
-| 是 光 | 2 (1.4) | s 󿐊 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, sokeedy 󿐊󿐔󿐢󿐆󿐆󿐉󿐗 2 | 事況 affair + condition (8), 是捲 indeed + curl (5), 如狂 if + insane (5), 四卷 four + scroll (4), 瑞光 felicitous omen + light (3) |  
-| 四 光 | 2 (1.4) | s 󿐊 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, sokeedy 󿐊󿐔󿐢󿐆󿐆󿐉󿐗 2 | 事況 affair + condition (8), 是捲 indeed + curl (5), 四卷 four + scroll (4), 瑞光 felicitous omen + light (3) |  
 | 武 人 | 17 (12.3) | dy 󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9, dy 󿐉󿐗 dain 󿐉󿐐󿐀󿐁 3, dol 󿐉󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 2 | 無人 negative + man (182), 婦人 married women + man (116), 母听 mother + hear (83), 母因 mother + cause (56), 無甚 negative + great extent (33), 河神 river + spirit (14) |  
 | 青 浴 | 19 (13.8) | chedy 󿐌󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 13, chedy 󿐌󿐏󿐆󿐉󿐗 ol 󿐔󿐚 5, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qol 󿐝󿐔󿐚 1 | 清月 clear + moon (4), 青欲 blue + desire (3), 情欲 feeling + desire (3) |  
 | 焉 星 | 15 (10.9) | aiin 󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 10, aiin 󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 3, aiin 󿐐󿐀󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 現成 appear + completed (41), 以辛 by means of + bitter (21), 然先 yes + first (7), 然省 yes + province (5), 以新 by means of + new (4), 煙先 smoke + first (3) |  
 | 暖 五 | 4 (2.9) | dain 󿐉󿐐󿐀󿐁 dy 󿐉󿐗 3, dain 󿐉󿐐󿐀󿐁 y 󿐗 1, dainy 󿐉󿐐󿐀󿐁󿐗 1 | 亂五 confusion + five (3) |  
 | 無 馬 | 2 (1.5) | dol 󿐉󿐔󿐚 dar 󿐉󿐐󿐃 2, dodar 󿐉󿐔󿐉󿐐󿐃 1 | 駙馬 extra horse + horse (67), 和馬 harmony + horse (5), 和媽 harmony + mother (4) |  
-| 雞 湯 | 6 (4.4) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 2, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1, okeey 󿐔󿐢󿐆󿐆󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 個唐 numerary adjunct + Tang dynasty (24), 煎湯 fry in fat or oil + hot water (6) |  
-| 湯 雞 | 6 (4.4) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2 | 杖架 cane + rack (4), 湯已 hot water + already (4) |  
+| 生 浴 | 4 (2.9) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qol 󿐝󿐔󿐚 3, sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1, shodyol 󿐊󿐏󿐔󿐉󿐗󿐔󿐚 1 | 生肉 life + flesh (5), 深欲 deep + desire (3) |  
 | 未 年 | 9 (6.6) | dy 󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 某年 certain thing or perso + year (6), 遺言 lose + words (4), 暮年 evening + year (4), 位言 throne + words (3) |  
 | 唔 年 | 9 (6.6) | dy 󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9 | none |  
 | 午 年 | 9 (6.6) | dy 󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 和你 harmony + you (201), 武藝 military + art (42), 五年 five + year (17), 無疑 negative + doubt (14), 狐疑 fox + doubt (12), 五言 five + words (12) |  
 | 黃 年 | 9 (6.6) | dy 󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 黃連 yellow + join (30), 往年 go + year (17), 望你 to look at + you (16), 王閻 king + village gate (5), 王願 king + desire (4), 妄擬 absurd + draft (3) |  
-| 光 青 | 13 (9.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | none |  
 | 蒸 灌 | 10 (7.3) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 6, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 okain 󿐔󿐢󿐐󿐀󿐁 4 | 眾官 masses + official (49), 情願 feeling + desire (25), 睛觀 eyeball + see (18), 貞觀 virtuous + see (12), 真觀 real + see (7), 從願 from + desire (3) |  
 | 更 灌 | 10 (7.3) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 6, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 okain 󿐔󿐢󿐐󿐀󿐁 4 | 教管 teach + pipe (4), 經觀 classic works + see (3) |  
 | 錢 浴 | 14 (10.2) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 8, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 4, kaiin 󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 2 | none |  
@@ -2425,6 +2506,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 各 月 | 4 (3.0) | qokal 󿐝󿐔󿐢󿐐󿐚 okar 󿐔󿐢󿐐󿐃 2, okal 󿐔󿐢󿐐󿐚 qokar 󿐝󿐔󿐢󿐐󿐃 1, okal 󿐔󿐢󿐐󿐚 okar 󿐔󿐢󿐐󿐃 1 | 各吃 each + eat (8) |  
 | 葛 月 | 4 (3.0) | qokal 󿐝󿐔󿐢󿐐󿐚 okar 󿐔󿐢󿐐󿐃 2, okal 󿐔󿐢󿐐󿐚 qokar 󿐝󿐔󿐢󿐐󿐃 1, okal 󿐔󿐢󿐐󿐚 okar 󿐔󿐢󿐐󿐃 1 | 個月 numerary adjunct + moon (86) |  
 | 武 冷 | 1 (0.7) | dy 󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 1, dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 1 | none |  
+| 雀 經 | 3 (2.2) | cholkeedy 󿐌󿐏󿐔󿐚󿐢󿐆󿐆󿐉󿐗 4, chol 󿐌󿐏󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 2, chol 󿐌󿐏󿐔󿐚 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 雀金 sparrow + gold (6), 雀經 sparrow + classic works (5) |  
+| 雀 精 | 3 (2.2) | cholkeedy 󿐌󿐏󿐔󿐚󿐢󿐆󿐆󿐉󿐗 4, chol 󿐌󿐏󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 2, chol 󿐌󿐏󿐔󿐚 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 雀金 sparrow + gold (6), 雀經 sparrow + classic works (5), 著井 manifest + well (3) |  
 | 雨 雨 | 6 (4.5) | or 󿐔󿐃 or 󿐔󿐃 6, oror 󿐔󿐃󿐔󿐃 5 | 而已 and + already (93), 如意 if + thought (79), 於胃 in + stomach (54), 呼呼 breathe sigh + breathe sigh (40), 余已 I + already (22), 如雨 if + rain (19) |  
 | 灌 五 | 6 (4.5) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dy 󿐉󿐗 3, okain 󿐔󿐢󿐐󿐀󿐁 y 󿐗 3, okainy 󿐔󿐢󿐐󿐀󿐁󿐗 1 | 原故 source + ancient (117), 官俱 official + all (6), 官魏 official + kingdom of Wei (6), 官五 official + five (5), 觀五 see + five (3), 鵑姑 cuckoo + father's sister (3) |  
 | 雀 麻 | 7 (5.2) | chol 󿐌󿐏󿐔󿐚 dal 󿐉󿐐󿐚 3, chol 󿐌󿐏󿐔󿐚 dar 󿐉󿐐󿐃 2, chal 󿐌󿐏󿐐󿐚 dal 󿐉󿐐󿐚 1 | 著罵 manifest + accuse (8) |  
@@ -2479,6 +2562,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雨 星 | 11 (8.6) | or 󿐔󿐃 chey 󿐌󿐏󿐆󿐗 7, or 󿐔󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 4, orchey 󿐔󿐃󿐌󿐏󿐆󿐗 3 | 於心 in + heart (49), 預先 prepare + first (20), 于心 in + heart (7), 而善 and + good (6), 依善 rely on + good (6), 移星 change place + a star (6) |  
 | 麻 加 | 1 (0.8) | dalkar 󿐉󿐐󿐚󿐢󿐐󿐃 2, dar 󿐉󿐐󿐃 kar 󿐢󿐐󿐃 1 | 罵我 accuse + our (36), 媽家 mother + house (10), 婆家 old woman + house (6), 馬加 horse + add to (3) |  
 | 麻 雨 | 7 (5.5) | dalor 󿐉󿐐󿐚󿐔󿐃 7, dal 󿐉󿐐󿐚 or 󿐔󿐃 4, dar 󿐉󿐐󿐃 or 󿐔󿐃 3 | 馬與 horse + and (11), 媽兒 mother + son (9), 馬而 horse + and (8), 馬兒 horse + son (5), 媽已 mother + already (4), 媽与 mother + and (3) |  
+| 武 經 | 4 (3.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | 於經 in + classic works (46), 無精 negative + essence (15), 何禁 what + restrict (7), 婦進 married women + advance (5), 胡敬 recklessly + respect (5), 霧徑 fog + narrow path (4) |  
+| 武 精 | 4 (3.1) | dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2, dykeedy 󿐉󿐗󿐢󿐆󿐆󿐉󿐗 1 | 無精 negative + essence (15), 母正 mother + right (14), 武將 military + will (11), 烏進 crow + advance (9), 何禁 what + restrict (7), 無葬 negative + bury (6) |  
 | 天 一 | 10 (7.8) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 ol 󿐔󿐚 4, oteey 󿐔󿐣󿐆󿐆󿐗 ol 󿐔󿐚 3, qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 or 󿐔󿐃 2 | 添一 append + one (14) |  
 | 下 那 | 8 (6.3) | al 󿐐󿐚 dar 󿐉󿐐󿐃 5, al 󿐐󿐚 dal 󿐉󿐐󿐚 2, aldar 󿐐󿐚󿐉󿐐󿐃 2 | 的但 possessive + only (31), 會拿 to assemble + take (6), 河若 river + if (3) |  
 | 人 也 | 14 (11.0) | daiin 󿐉󿐐󿐀󿐀󿐁 al 󿐐󿐚 5, dain 󿐉󿐐󿐀󿐁 ar 󿐐󿐃 4, daiin 󿐉󿐐󿐀󿐀󿐁 ar 󿐐󿐃 3 | 人也 man + also (319), 儿也 son + also (181), 恩也 kindness + also (12), 順也 obey + also (11), 腎也 kidneys + also (11), 存也 exist + also (6) |  
@@ -2497,7 +2582,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雨 合 | 2 (1.6) | or 󿐔󿐃 cheol 󿐌󿐏󿐆󿐔󿐚 2, orcheol 󿐔󿐃󿐌󿐏󿐆󿐔󿐚 1 | 意合 thought + combine (11), 餘合 surplus + combine (7), 而合 and + combine (6), 以合 by means of + combine (6), 於合 in + combine (5), 與合 and + combine (4) |  
 | 蒸 星 | 16 (12.8) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 11, okedy 󿐔󿐢󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 1 | 眾僧 masses + Buddhist priest (157), 真心 real + heart (34), 情性 feeling + nature (16), 真性 real + nature (10), 鎮星 town + a star (10), 政先 government + first (6) |  
 | 更 星 | 16 (12.8) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 11, okedy 󿐔󿐢󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 1 | 叫聲 cry + sound (122), 高聲 high + sound (30), 經僧 classic works + Buddhist priest (14), 更勝 more + victory (7), 更新 more + new (5), 高姓 high + one's family name (5) |  
-| 焉 湯 | 4 (3.2) | aiin 󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, aiin 󿐐󿐀󿐀󿐁 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 圓湯 circle + hot water (3) |  
 | 末 星 | 6 (4.8) | dalchedy 󿐉󿐐󿐚󿐌󿐏󿐆󿐉󿐗 5, dal 󿐉󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 4, dal 󿐉󿐐󿐚 chey 󿐌󿐏󿐆󿐗 2 | 沒興 not + thrive (6) |  
 | 麥 星 | 6 (4.8) | dalchedy 󿐉󿐐󿐚󿐌󿐏󿐆󿐉󿐗 5, dal 󿐉󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 4, dal 󿐉󿐐󿐚 chey 󿐌󿐏󿐆󿐗 2 | 脈盛 blood vessels + abundant (14), 欲升 desire + arise (9), 脈先 blood vessels + first (4) |  
 | 星 末 | 6 (4.8) | chedy 󿐌󿐏󿐆󿐉󿐗 dal 󿐉󿐐󿐚 4, chey 󿐌󿐏󿐆󿐗 dal 󿐉󿐐󿐚 2 | 信沒 trust + not (3) |  
@@ -2532,7 +2616,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 起 一 | 5 (4.1) | cheey 󿐌󿐏󿐆󿐆󿐗 or 󿐔󿐃 4, cheey 󿐌󿐏󿐆󿐆󿐗 ol 󿐔󿐚 1 | 繫一 attach + one (10), 氣溢 air + overflow (6), 氣亦 air + also (6), 去驛 go away + relay station (5), 氣益 air + profit (4) |  
 | 人 武 | 15 (12.3) | daiin 󿐉󿐐󿐀󿐀󿐁 dy 󿐉󿐗 7, daiin 󿐉󿐐󿐀󿐀󿐁 dol 󿐉󿐔󿐚 4, dain 󿐉󿐐󿐀󿐁 dy 󿐉󿐗 3 | 甚禍 great extent + misfortune (9), 成何 completed + what (6), 壬午 ninth heavenly stem + seventh earthly branch (6), 乘無 ride + negative (5), 人模 man + model (5), 恩無 kindness + negative (4) |  
 | 一 雀 | 9 (7.4) | or 󿐔󿐃 chol 󿐌󿐏󿐔󿐚 7, ol 󿐔󿐚 chol 󿐌󿐏󿐔󿐚 2, olchal 󿐔󿐚󿐌󿐏󿐐󿐚 1 | 一隻 one + single (99), 一桌 one + table (21) |  
-| 雨 霜 | 1 (0.8) | or 󿐔󿐃 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1, orsheedy 󿐔󿐃󿐊󿐏󿐆󿐆󿐉󿐗 1 | 衣裳 clothes + clothes (107), 於上 in + top (56), 异常 different + common (22), 易傷 change + wound (10), 椅上 chair + top (10), 語相 language + mutual (6) |  
 | 虎 星 | 9 (7.4) | chol 󿐌󿐏󿐔󿐚 chey 󿐌󿐏󿐆󿐗 6, chol 󿐌󿐏󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 3, cholchedy 󿐌󿐏󿐔󿐚󿐌󿐏󿐆󿐉󿐗 2 | 虎先 tiger + first (6), 父先 father + first (6), 父性 father + nature (6), 府城 prefecture + castle (6), 雨勝 rain + victory (3), 火星 fire + a star (3) |  
 | 暖 人 | 8 (6.6) | dain 󿐉󿐐󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 6, dain 󿐉󿐐󿐀󿐁 dain 󿐉󿐐󿐀󿐁 2 | none |  
 | 下 星 | 16 (13.2) | al 󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 6, alchey 󿐐󿐚󿐌󿐏󿐆󿐗 6, ar 󿐐󿐃 chey 󿐌󿐏󿐆󿐗 4 | 的性 possessive + nature (52), 瀉心 drain off + heart (20), 下剩 under + leftovers (10), 下辛 under + bitter (5) |  
@@ -2550,6 +2633,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 之 葛 | 5 (4.2) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 3, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okal 󿐔󿐢󿐐󿐚 1, okeey 󿐔󿐢󿐆󿐆󿐗 okal 󿐔󿐢󿐐󿐚 1 | 之葛 marks preceding phrase + edible bean (3) |  
 | 也 水 | 15 (12.5) | ar 󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 3, ar 󿐐󿐃 shey 󿐊󿐏󿐆󿐗 3, air 󿐐󿐀󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 2 | 也算 also + count (50), 也須 also + must (24), 也睡 also + sleep (20), 也隨 also + follow (14), 邪祟 wrong + evil spirit (13), 爺雖 father + although (9) |  
 | 武 一 | 10 (8.3) | dol 󿐉󿐔󿐚 ol 󿐔󿐚 5, dol 󿐉󿐔󿐚 or 󿐔󿐃 3, dolor 󿐉󿐔󿐚󿐔󿐃 3 | 無益 negative + profit (27), 務一 affairs + one (5), 何益 what + profit (4), 於嗌 in + the throat (4), 賀一 congratulate + one (3), 務日 affairs + sun (3) |  
+| 經 青 | 13 (10.8) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 荊請 thorns + ask (4) |  
+| 精 青 | 13 (10.8) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 清淨 clear + pure (36), 荊請 thorns + ask (4) |  
 | 人 五 | 18 (15.0) | daiin 󿐉󿐐󿐀󿐀󿐁 y 󿐗 7, daiin 󿐉󿐐󿐀󿐀󿐁 dy 󿐉󿐗 7, dain 󿐉󿐐󿐀󿐁 dy 󿐉󿐗 3 | 人俱 man + all (12), 人固 man + to become solid (5), 仁五 humaneness + five (5), 辰五 early morning + five (4) |  
 | 雞 雨 | 6 (5.0) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 or 󿐔󿐃 3, qokey 󿐝󿐔󿐢󿐆󿐗 or 󿐔󿐃 2, okeey 󿐔󿐢󿐆󿐆󿐗 or 󿐔󿐃 1 | 個兒 numerary adjunct + son (31), 戒與 warn + and (24), 解而 loosen + and (10), 皆如 all + if (10), 介意 forerunner + thought (9), 姐与 elder sister + and (8) |  
 | 下 五 | 7 (5.8) | aly 󿐐󿐚󿐗 19, ary 󿐐󿐃󿐗 18, aldy 󿐐󿐚󿐉󿐗 11 | 的姑 possessive + father's sister (60), 何悟 what + to apprehend (4), 下御 under + drive (4), 蝦魚 shrimp + fish (3), 下愚 under + stupid (3) |  
@@ -2565,6 +2650,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 焉 下 | 10 (8.4) | aiin 󿐐󿐀󿐀󿐁 al 󿐐󿐚 8, aiin 󿐐󿐀󿐀󿐁 ar 󿐐󿐃 2, aiinal 󿐐󿐀󿐀󿐁󿐐󿐚 2 | 以下 by means of + under (76), 煙霞 smoke + rosy clouds (23), 以寫 by means of + write (6), 以瀉 by means of + drain off (5), 涎下 saliva + under (5), 以夏 by means of + summer (4) |  
 | 錢 雨 | 6 (5.1) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 or 󿐔󿐃 4, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 or 󿐔󿐃 2 | 千餘 thousand + surplus (12), 錢如 money + if (7), 淺而 shallow + and (7), 錢与 money + and (4), 前遇 in front + meet (4), 錢與 money + and (3) |  
 | 根 雨 | 6 (5.1) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 or 󿐔󿐃 4, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 or 󿐔󿐃 2 | 根於 root + in (16), 近於 near + in (5), 緊如 tense + if (4), 緊而 tense + and (4), 竟与 finally + and (3), 景而 scenery + and (3) |  
+| 是 經 | 2 (1.7) | s 󿐊 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, sokeedy 󿐊󿐔󿐢󿐆󿐆󿐉󿐗 2 | 如今 if + now (1262), 是金 indeed + gold (50), 四更 four + more (32), 事今 affair + now (16), 自盡 self + exhaust (12), 自禁 self + restrict (10) |  
+| 是 精 | 2 (1.7) | s 󿐊 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, sokeedy 󿐊󿐔󿐢󿐆󿐆󿐉󿐗 2 | 如今 if + now (1262), 是正 indeed + right (95), 是金 indeed + gold (50), 時正 time + right (21), 事今 affair + now (16), 獅精 lion + essence (13) |  
+| 四 經 | 2 (1.7) | s 󿐊 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, sokeedy 󿐊󿐔󿐢󿐆󿐆󿐉󿐗 2 | 四更 four + more (32), 獅精 lion + essence (13), 使金 cause + gold (12), 使盡 cause + exhaust (5), 詩經 poetry + classic works (4), 絲金 silk + gold (4) |  
+| 四 精 | 2 (1.7) | s 󿐊 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, sokeedy 󿐊󿐔󿐢󿐆󿐆󿐉󿐗 2 | 是正 indeed + right (95), 時正 time + right (21), 獅精 lion + essence (13), 使金 cause + gold (12), 西進 west + advance (12), 四將 four + will (11) |  
 | 年 米 | 10 (8.5) | daiin 󿐉󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 7, daiin 󿐉󿐐󿐀󿐀󿐁 dair 󿐉󿐐󿐀󿐃 3 | 年未 year + not yet (6), 言微 words + small (4) |  
 | 人 月 | 6 (5.1) | daiin 󿐉󿐐󿐀󿐀󿐁 okar 󿐔󿐢󿐐󿐃 4, daiin 󿐉󿐐󿐀󿐀󿐁 qokar 󿐝󿐔󿐢󿐐󿐃 2 | 儿越 son + exceed (10), 人越 man + exceed (9), 甚曰 great extent + say (8), 人役 man + service (5) |  
 | 大 水 | 7 (6.0) | otar 󿐔󿐣󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 3, otal 󿐔󿐣󿐐󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 3, otal 󿐔󿐣󿐐󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 1 | 待書 treat + book (17), 大書 big + book (13), 大樹 big + tree (8), 大暑 big + hot (8), 帶水 belt + water (4), 泥水 mud + water (4) |  
@@ -2598,7 +2687,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 元 馬 | 1 (0.9) | ain 󿐐󿐀󿐁 dar 󿐉󿐐󿐃 1, aindar 󿐐󿐀󿐁󿐉󿐐󿐃 1 | 言罵 words + accuse (7), 猿馬 ape + horse (5) |  
 | 火 浴 | 2 (1.8) | chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, chor 󿐌󿐏󿐔󿐃 ol 󿐔󿐚 2 | 火欲 fire + desire (5), 虎穴 tiger + cave (4) |  
 | 和 浴 | 2 (1.8) | chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, chor 󿐌󿐏󿐔󿐃 ol 󿐔󿐚 2 | 火欲 fire + desire (5) |  
-| 光 灌 | 9 (7.9) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 5, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okain 󿐔󿐢󿐐󿐀󿐁 1 | none |  
 | 雞 雀 | 5 (4.4) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 chal 󿐌󿐏󿐐󿐚 2, okeey 󿐔󿐢󿐆󿐆󿐗 chol 󿐌󿐏󿐔󿐚 1, qokey 󿐝󿐔󿐢󿐆󿐗 chol 󿐌󿐏󿐔󿐚 1 | 計策 plan + scheme (8), 個雀 numerary adjunct + sparrow (8), 竟作 finally + make (3) |  
 | 未 麻 | 4 (3.5) | dy 󿐉󿐗 dal 󿐉󿐐󿐚 2, dy 󿐉󿐗 dar 󿐉󿐐󿐃 2 | none |  
 | 唔 麻 | 4 (3.5) | dy 󿐉󿐗 dal 󿐉󿐐󿐚 2, dy 󿐉󿐗 dar 󿐉󿐐󿐃 2 | none |  
@@ -2616,13 +2704,14 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 年 馬 | 7 (6.2) | daiin 󿐉󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 7 | 連馬 join + horse (18), 言罵 words + accuse (7), 呢馬 interrogative or empha + horse (5) |  
 | 武 浴 | 7 (6.2) | dol 󿐉󿐔󿐚 ol 󿐔󿐚 5, dy 󿐉󿐗 qol 󿐝󿐔󿐚 1, dy 󿐉󿐗 ol 󿐔󿐚 1 | none |  
 | 無 那 | 3 (2.7) | dol 󿐉󿐔󿐚 dar 󿐉󿐐󿐃 2, dol 󿐉󿐔󿐚 dal 󿐉󿐐󿐚 1, dodar 󿐉󿐔󿐉󿐐󿐃 1 | 媽打 mother + strike (8) |  
+| 經 灌 | 10 (8.9) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 5, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okain 󿐔󿐢󿐐󿐀󿐁 1 | 睛觀 eyeball + see (18), 金冠 gold + cap (16), 京官 capital city + official (6), 經管 classic works + pipe (4), 經觀 classic works + see (3), 晶館 crystal + public building (3) |  
+| 精 灌 | 10 (8.9) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 5, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okain 󿐔󿐢󿐐󿐀󿐁 1 | 莊觀 village + see (23), 睛觀 eyeball + see (18), 金冠 gold + cap (16), 貞觀 virtuous + see (12), 掌管 palm of hand + pipe (12), 將關 will + frontier pass (8) |  
 | 合 年 | 4 (3.6) | cheol 󿐌󿐏󿐆󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 4 | 合元 combine + first (6) |  
 | 年 合 | 4 (3.6) | daiin 󿐉󿐐󿐀󿐀󿐁 cheol 󿐌󿐏󿐆󿐔󿐚 4 | 言合 words + combine (7) |  
 | 灌 月 | 4 (3.6) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 okar 󿐔󿐢󿐐󿐃 2, okain 󿐔󿐢󿐐󿐀󿐁 okar 󿐔󿐢󿐐󿐃 2 | 玩月 play with + moon (4), 管吃 pipe + eat (4) |  
 | 月 灌 | 4 (3.6) | qokar 󿐝󿐔󿐢󿐐󿐃 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 3, okar 󿐔󿐢󿐐󿐃 okain 󿐔󿐢󿐐󿐀󿐁 1 | 獄官 prison + official (3), 活觀 live + see (3) |  
 | 那 是 | 5 (4.5) | dals 󿐉󿐐󿐚󿐊 8, dal 󿐉󿐐󿐚 s 󿐊 3, das 󿐉󿐐󿐊 3 | 若是 if + indeed (273), 打死 strike + die (171), 那時 that + time (169), 拿住 take + reside (128), 但是 only + indeed (78), 那廝 that + servant (66) |  
 | 那 四 | 5 (4.5) | dals 󿐉󿐐󿐚󿐊 8, dal 󿐉󿐐󿐚 s 󿐊 3, das 󿐉󿐐󿐊 3 | 若是 if + indeed (273), 打死 strike + die (171), 那時 that + time (169), 但是 only + indeed (78), 那廝 that + servant (66), 那師 that + teacher (53) |  
-| 湯 之 | 4 (3.6) | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2 | 湯主 hot water + master (133), 傳旨 summon + purpose (73), 傳之 summon + marks preceding phrase (23), 躺著 lie down + manifest (17), 傳至 summon + reach (7), 堂之 hall + marks preceding phrase (6) |  
 | 火 人 | 10 (9.0) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9, chor 󿐌󿐏󿐔󿐃 dain 󿐉󿐐󿐀󿐁 1 | 伙儿 companion + son (8), 夥人 companion + man (3), 火盛 fire + abundant (3) |  
 | 和 人 | 10 (9.0) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9, chor 󿐌󿐏󿐔󿐃 dain 󿐉󿐐󿐀󿐁 1 | 無人 negative + man (182), 婦人 married women + man (116), 無甚 negative + great extent (33), 河神 river + spirit (14), 窩儿 nest + son (9), 戶人 door + man (7) |  
 | 末 浴 | 5 (4.5) | dalol 󿐉󿐐󿐚󿐔󿐚 6, dal 󿐉󿐐󿐚 ol 󿐔󿐚 3, dal 󿐉󿐐󿐚 qol 󿐝󿐔󿐚 2 | none |  
@@ -2645,26 +2734,20 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 人 毒 | 4 (3.6) | daiin 󿐉󿐐󿐀󿐀󿐁 qotol 󿐝󿐔󿐣󿐔󿐚 2, dain 󿐉󿐐󿐀󿐁 otol 󿐔󿐣󿐔󿐚 1, daiin 󿐉󿐐󿐀󿐀󿐁 otol 󿐔󿐣󿐔󿐚 1 | 人偷 man + to steal (8) |  
 | 木 人 | 4 (3.6) | dol 󿐉󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 2, dol 󿐉󿐔󿐚 dain 󿐉󿐐󿐀󿐁 2, doldaiin 󿐉󿐔󿐚󿐉󿐐󿐀󿐀󿐁 1 | 莫成 do not + completed (10), 莫認 do not + recognize (4) |  
 | 人 木 | 4 (3.6) | daiin 󿐉󿐐󿐀󿐀󿐁 dol 󿐉󿐔󿐚 4 | none |  
-| 光 星 | 15 (13.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 光生 light + life (8) |  
 | 馬 錢 | 4 (3.7) | dar 󿐉󿐐󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, dar 󿐉󿐐󿐃 kaiin 󿐢󿐐󿐀󿐀󿐁 1, dar 󿐉󿐐󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 馬前 horse + in front (20), 馬拴 horse + bind with rope (15), 賣錢 sell + money (4), 媽千 mother + thousand (3) |  
 | 馬 根 | 4 (3.7) | dar 󿐉󿐐󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, dar 󿐉󿐐󿐃 kaiin 󿐢󿐐󿐀󿐀󿐁 1, dar 󿐉󿐐󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 媽跟 mother + heel (4), 馬更 horse + more (3), 媽更 mother + more (3) |  
 | 大 人 | 5 (4.6) | otal 󿐔󿐣󿐐󿐚 dain 󿐉󿐐󿐀󿐁 3, otal 󿐔󿐣󿐐󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 1, otar 󿐔󿐣󿐐󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 1 | 大承 big + inherit (29), 大神 big + spirit (27), 歹人 bad + man (15), 大乘 big + ride (12), 大臣 big + minister (9), 替人 change + man (8) |  
-| 光 天 | 5 (4.6) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 1 | 況天 condition + sky (3) |  
-| 天 光 | 5 (4.6) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, oteey 󿐔󿐣󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 天光 sky + light (20) |  
 | 各 是 | 2 (1.8) | okal 󿐔󿐢󿐐󿐚 s 󿐊 1, qokal 󿐝󿐔󿐢󿐐󿐚 s 󿐊 1, qokals 󿐝󿐔󿐢󿐐󿐚󿐊 1 | 各自 each + self (143), 玉雖 jade + although (36), 各持 each + sustain (8), 各使 each + cause (5), 各司 each + take charge of (4), 各敘 each + express (4) |  
 | 各 四 | 2 (1.8) | okal 󿐔󿐢󿐐󿐚 s 󿐊 1, qokal 󿐝󿐔󿐢󿐐󿐚 s 󿐊 1, qokals 󿐝󿐔󿐢󿐐󿐚󿐊 1 | 國師 nation + teacher (43), 玉雖 jade + although (36), 各使 each + cause (5), 各司 each + take charge of (4), 各敘 each + express (4), 玉辭 jade + words (3) |  
 | 葛 是 | 2 (1.8) | okal 󿐔󿐢󿐐󿐚 s 󿐊 1, qokal 󿐝󿐔󿐢󿐐󿐚 s 󿐊 1, qokals 󿐝󿐔󿐢󿐐󿐚󿐊 1 | 個是 numerary adjunct + indeed (287), 個字 numerary adjunct + letter (111), 個侍 numerary adjunct + serve (9), 個慈 numerary adjunct + kind (7), 個示 numerary adjunct + show (4), 個誓 numerary adjunct + swear (3) |  
 | 葛 四 | 2 (1.8) | okal 󿐔󿐢󿐐󿐚 s 󿐊 1, qokal 󿐝󿐔󿐢󿐐󿐚 s 󿐊 1, qokals 󿐝󿐔󿐢󿐐󿐚󿐊 1 | 個獅 numerary adjunct + lion (8), 個私 numerary adjunct + private (3), 個斯 numerary adjunct + this (3) |  
 | 也 星 | 16 (14.7) | al 󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 6, alchey 󿐐󿐚󿐌󿐏󿐆󿐗 6, ar 󿐐󿐃 chey 󿐌󿐏󿐆󿐗 4 | 也省 also + province (22), 爺升 father + arise (6) |  
-| 水 湯 | 7 (6.4) | shedy 󿐊󿐏󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 5, sheey 󿐊󿐏󿐆󿐆󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1, shedy 󿐊󿐏󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1 | 遂傳 comply with + summon (4), 須當 must + bear (4) |  
 | 虎 五 | 10 (9.2) | chody 󿐌󿐏󿐔󿐉󿐗 87, choly 󿐌󿐏󿐔󿐚󿐗 13, choldy 󿐌󿐏󿐔󿐚󿐉󿐗 10 | 夫五 man + five (8) |  
-| 五 霜 | 1 (0.9) | ysheedy 󿐗󿐊󿐏󿐆󿐆󿐉󿐗 5, y 󿐗 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1 | 誤傷 err + wound (6), 五傷 five + wound (5), 遇聖 meet + holy (3), 遇相 meet + mutual (3) |  
 | 星 麻 | 12 (11.1) | chedy 󿐌󿐏󿐆󿐉󿐗 dal 󿐉󿐐󿐚 4, chedy 󿐌󿐏󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, chey 󿐌󿐏󿐆󿐗 dar 󿐉󿐐󿐃 3 | 聲罵 sound + accuse (6), 升麻 arise + hemp (5), 僧罵 Buddhist priest + accuse (5), 乘馬 ride + horse (5), 聖罵 holy + accuse (3), 聖爬 holy + crawl (3) |  
 | 麻 麻 | 8 (7.4) | dal 󿐉󿐐󿐚 dar 󿐉󿐐󿐃 4, dar 󿐉󿐐󿐃 dar 󿐉󿐐󿐃 2, dar 󿐉󿐐󿐃 dal 󿐉󿐐󿐚 1 | 媽媽 mother + mother (167), 嬤嬤 mother + mother (144), 婆婆 old woman + old woman (97), 爬爬 crawl + crawl (9) |  
 | 所 錢 | 1 (0.9) | shokaiin 󿐊󿐏󿐔󿐢󿐐󿐀󿐀󿐁 4, sho 󿐊󿐏󿐔 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 思前 think + in front (8), 使錢 cause + money (6), 四錢 four + money (4), 訴前 accuse + in front (3) |  
 | 所 根 | 1 (0.9) | shokaiin 󿐊󿐏󿐔󿐢󿐐󿐀󿐀󿐁 4, sho 󿐊󿐏󿐔 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 所見 place + see (30), 細听 fine + hear (6), 數更 number + more (5) |  
 | 年 無 | 6 (5.6) | daiin 󿐉󿐐󿐀󿐀󿐁 dol 󿐉󿐔󿐚 4, daiin 󿐉󿐐󿐀󿐀󿐁 do 󿐉󿐔 1, daiin 󿐉󿐐󿐀󿐀󿐁 dor 󿐉󿐔󿐃 1 | 然無 yes + negative (28), 言無 words + negative (15), 原無 source + negative (13), 年未 year + not yet (6), 煉無 smelt + negative (4), 宜無 suitable + negative (3) |  
-| 湯 灌 | 4 (3.7) | otedy 󿐔󿐣󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 3, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 1 | 堂官 hall + official (17), 杖原 cane + source (3) |  
 | 錢 灌 | 8 (7.4) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okain 󿐔󿐢󿐐󿐀󿐁 5, kaiin 󿐢󿐐󿐀󿐀󿐁 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 1, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okain 󿐔󿐢󿐐󿐀󿐁 1 | 前觀 in front + see (14), 錢原 money + source (3) |  
 | 根 灌 | 8 (7.4) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okain 󿐔󿐢󿐐󿐀󿐁 5, kaiin 󿐢󿐐󿐀󿐀󿐁 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 1, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 okain 󿐔󿐢󿐐󿐀󿐁 1 | 根源 root + spring (11), 京官 capital city + official (6), 近觀 near + see (4) |  
 | 灌 錢 | 8 (7.4) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 4, okain 󿐔󿐢󿐐󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, okain 󿐔󿐢󿐐󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2 | 官齊 official + even (4), 串錢 string + money (4), 貫錢 a string of 1000 coins + money (3) |  
@@ -2672,6 +2755,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 天 麻 | 4 (3.7) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 2, oteey 󿐔󿐣󿐆󿐆󿐗 dar 󿐉󿐐󿐃 2 | none |  
 | 米 之 | 4 (3.7) | dar 󿐉󿐐󿐃 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2, dar 󿐉󿐐󿐃 okeey 󿐔󿐢󿐆󿐆󿐗 1, dair 󿐉󿐐󿐀󿐃 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 妹子 younger sister + offspring (52), 敗之 be defeated + marks preceding phrase (8), 媚子 charming + offspring (6), 未至 not yet + reach (5), 米煮 hulled or husked uncoo + cook (4), 每至 every + reach (4) |  
 | 之 米 | 4 (3.7) | okeey 󿐔󿐢󿐆󿐆󿐗 dar 󿐉󿐐󿐃 2, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 dar 󿐉󿐐󿐃 2 | 姊妹 elder sister + younger sister (264), 之微 marks preceding phrase + small (12), 之美 marks preceding phrase + beautiful (7), 芝味 sesame + taste (6), 做媒 work + go-between (6), 至未 reach + not yet (5) |  
+| 經 麻 | 6 (5.6) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 2, keedy 󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 1 | 筋麻 muscles + hemp (10) |  
+| 精 麻 | 6 (5.6) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 2, keedy 󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 1 | 將馬 will + horse (18), 筋麻 muscles + hemp (10), 精麼 essence + interrogative final pa (3) |  
 | 浴 一 | 22 (20.6) | olor 󿐔󿐚󿐔󿐃 27, olol 󿐔󿐚󿐔󿐚 16, ol 󿐔󿐚 ol 󿐔󿐚 9 | 曰溢 say + overflow (3) |  
 | 熟 虎 | 5 (4.7) | shol 󿐊󿐏󿐔󿐚 chol 󿐌󿐏󿐔󿐚 4, shol 󿐊󿐏󿐔󿐚 chy 󿐌󿐏󿐗 1 | 叔父 father's younger broth + father (4), 俗呼 social customs + breathe sigh (3) |  
 | 食 虎 | 5 (4.7) | shol 󿐊󿐏󿐔󿐚 chol 󿐌󿐏󿐔󿐚 4, shol 󿐊󿐏󿐔󿐚 chy 󿐌󿐏󿐗 1 | 師父 teacher + father (1680), 媳婦 daughter-in-law + married women (332), 似乎 resemble + interrogative or excla (20), 悉乎 know + interrogative or excla (16), 西府 west + prefecture (13), 是虎 indeed + tiger (10) |  
@@ -2704,6 +2789,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 天 五 | 4 (3.8) | qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 y 󿐗 2, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 y 󿐗 1, oteey 󿐔󿐣󿐆󿐆󿐗 dy 󿐉󿐗 1 | none |  
 | 人 雨 | 10 (9.5) | daiin 󿐉󿐐󿐀󿐀󿐁 or 󿐔󿐃 8, dain 󿐉󿐐󿐀󿐁 or 󿐔󿐃 2 | 听如 hear + if (34), 因於 cause + in (12), 人圍 man + surround (11), 盛於 abundant + in (10), 儿与 son + and (10), 人唬 man + to intimidate (8) |  
 | 紅 人 | 5 (4.8) | chody 󿐌󿐏󿐔󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 4, chody 󿐌󿐏󿐔󿐉󿐗 dain 󿐉󿐐󿐀󿐁 1 | 空儿 empty + son (50), 紅塵 red + dust (18), 哄人 coax + man (8) |  
+| 經 那 | 6 (5.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 2, keedy 󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 1 | 精那 essence + that (25), 盡那 exhaust + that (22), 經打 classic works + strike (10), 精拿 essence + take (9), 傾那 upset + that (3), 記打 record + strike (3) |  
+| 精 那 | 6 (5.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 2, keedy 󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 1 | 將那 will + that (88), 精那 essence + that (25), 盡那 exhaust + that (22), 精打 essence + strike (19), 精拿 essence + take (9), 莊那 village + that (3) |  
 | 年 雨 | 8 (7.7) | daiin 󿐉󿐐󿐀󿐀󿐁 or 󿐔󿐃 8 | 愿意 sincere + thought (105), 年矣 year + particle of completed  (11), 呢于 interrogative or empha + in (8), 年已 year + already (6), 願與 desire + and (6), 驗於 test + in (5) |  
 | 月 星 | 8 (7.7) | qokar 󿐝󿐔󿐢󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokar 󿐝󿐔󿐢󿐐󿐃 chey 󿐌󿐏󿐆󿐗 3, okar 󿐔󿐢󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 越性 exceed + nature (34), 曰升 say + arise (9), 曰聖 say + holy (8), 曰勝 say + victory (7), 月生 moon + life (7), 月星 moon + a star (6) |  
 | 水 米 | 8 (7.7) | shey 󿐊󿐏󿐆󿐗 dar 󿐉󿐐󿐃 2, shedy 󿐊󿐏󿐆󿐉󿐗 dar 󿐉󿐐󿐃 2, sheey 󿐊󿐏󿐆󿐆󿐗 dar 󿐉󿐐󿐃 2 | 水面 water + face (32), 雖未 although + not yet (13), 睡未 sleep + not yet (4), 雖微 although + small (3), 睡迷 sleep + bewitch (3), 書並 book + equal to (3) |  
@@ -2715,9 +2802,12 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 浴 紅 | 2 (1.9) | olcheody 󿐔󿐚󿐌󿐏󿐆󿐔󿐉󿐗 2, ol 󿐔󿐚 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 1, ol 󿐔󿐚 chody 󿐌󿐏󿐔󿐉󿐗 1 | none |  
 | 年 下 | 8 (7.7) | daiin 󿐉󿐐󿐀󿐀󿐁 al 󿐐󿐚 5, daiin 󿐉󿐐󿐀󿐀󿐁 ar 󿐐󿐃 3, daiinar 󿐉󿐐󿐀󿐀󿐁󿐐󿐃 1 | 年下 year + under (21), 蓮的 lotus + possessive (7), 宜下 suitable + under (6), 然呵 yes + scold (4), 年夏 year + summer (3) |  
 | 年 之 | 7 (6.8) | daiin 󿐉󿐐󿐀󿐀󿐁 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 4, daiin 󿐉󿐐󿐀󿐀󿐁 okeey 󿐔󿐢󿐆󿐆󿐗 3 | 捻著 to twist or nip with t + manifest (52), 年之 year + marks preceding phrase (32), 念著 think of + manifest (13), 元子 first + offspring (13), 呢紫 interrogative or empha + purple (9), 驗之 test + marks preceding phrase (9) |  
+| 經 錢 | 9 (8.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 進前 advance + in front (18), 金錢 gold + money (6), 精全 essence + maintain (3) |  
+| 經 根 | 9 (8.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 精更 essence + more (5), 緊跟 tense + heel (4), 敬謹 respect + prudent (3) |  
+| 精 錢 | 9 (8.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 將前 will + in front (27), 進前 advance + in front (18), 金錢 gold + money (6), 莊前 village + in front (4), 精全 essence + maintain (3) |  
+| 精 根 | 9 (8.7) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 政听 government + hear (59), 進京 advance + capital city (41), 政見 government + see (16), 精更 essence + more (5), 緊跟 tense + heel (4) |  
 | 那 那 | 8 (7.8) | dal 󿐉󿐐󿐚 dar 󿐉󿐐󿐃 4, dar 󿐉󿐐󿐃 dar 󿐉󿐐󿐃 2, dar 󿐉󿐐󿐃 dal 󿐉󿐐󿐚 1 | 打那 strike + that (57), 若拿 if + take (8), 但若 only + if (4), 那哪 that + which (3) |  
 | 無 人 | 7 (6.8) | dol 󿐉󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 2, dor 󿐉󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 2, dol 󿐉󿐔󿐚 dain 󿐉󿐐󿐀󿐁 2 | 無人 negative + man (182), 婦人 married women + man (116), 母听 mother + hear (83), 母因 mother + cause (56), 無甚 negative + great extent (33), 河神 river + spirit (14) |  
-| 青 湯 | 5 (4.9) | chedy 󿐌󿐏󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 3, chedy 󿐌󿐏󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 請唐 ask + Tang dynasty (31), 青當 blue + bear (3), 淨當 pure + bear (3) |  
 | 雨 五 | 5 (4.9) | ory 󿐔󿐃󿐗 14, or 󿐔󿐃 y 󿐗 5, ordy 󿐔󿐃󿐉󿐗 1 | 於五 in + five (30), 與五 and + five (15), 已五 already + five (11), 俞五 consent + five (6), 畏懼 fear + fear (6), 如魚 if + fish (5) |  
 | 火 未 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 化無 change + negative (13), 華味 flowery + taste (6), 和媽 harmony + mother (4), 華無 flowery + negative (4), 和胃 harmony + stomach (3), 化霧 change + fog (3) |  
 | 火 唔 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | none |  
@@ -2727,6 +2817,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 和 唔 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | none |  
 | 和 午 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 和賈 harmony + merchant (31), 和姑 harmony + father's sister (24), 化五 change + five (18), 戶戶 door + door (9), 糊糊 paste + paste (7), 火俱 fire + all (6) |  
 | 和 黃 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 和王 harmony + king (23), 何黃 what + yellow (7), 無妄 negative + absurd (3) |  
+| 合 經 | 2 (1.9) | cheolkeedy 󿐌󿐏󿐆󿐔󿐚󿐢󿐆󿐆󿐉󿐗 2, cheol 󿐌󿐏󿐆󿐔󿐚 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1, cheol 󿐌󿐏󿐆󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 1 | none |  
+| 合 精 | 2 (1.9) | cheolkeedy 󿐌󿐏󿐆󿐔󿐚󿐢󿐆󿐆󿐉󿐗 2, cheol 󿐌󿐏󿐆󿐔󿐚 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1, cheol 󿐌󿐏󿐆󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 1 | 合掌 combine + palm of hand (80) |  
 | 虎 起 | 2 (2.0) | chol 󿐌󿐏󿐔󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 2, cholcheey 󿐌󿐏󿐔󿐚󿐌󿐏󿐆󿐆󿐗 1 | 父去 father + go away (33), 火氣 fire + air (24), 扶起 support + rise (22), 火起 fire + rise (10), 撈去 scoop out of water + go away (4) |  
 | 馬 五 | 4 (3.9) | dary 󿐉󿐐󿐃󿐗 17, dar 󿐉󿐐󿐃 dy 󿐉󿐗 2, dar 󿐉󿐐󿐃 y 󿐗 2 | 馬五 horse + five (6), 麼悟 interrogative final pa + to apprehend (5), 馬俱 horse + all (5), 魔鬼 demon + ghost (5), 魔舉 demon + raise (5), 魔歸 demon + return (3) |  
 | 所 無 | 1 (1.0) | shodol 󿐊󿐏󿐔󿐉󿐔󿐚 3, sho 󿐊󿐏󿐔 do 󿐉󿐔 1 | 事無 affair + negative (22), 事務 affair + affairs (21), 事未 affair + not yet (12), 世無 generation + negative (12), 思無 think + negative (7), 事菩 affair + herb (6) |  
@@ -2735,7 +2827,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 虎 所 | 4 (4.0) | chol 󿐌󿐏󿐔󿐚 sho 󿐊󿐏󿐔 3, cho 󿐌󿐏󿐔 sho 󿐊󿐏󿐔 1, cholsho 󿐌󿐏󿐔󿐚󿐊󿐏󿐔 1 | 胡思 recklessly + think (18), 護師 protect + teacher (6), 胡柴 recklessly + firewood (4), 胡四 recklessly + four (3), 乎使 interrogative or excla + cause (3) |  
 | 年 紅 | 4 (4.0) | daiin 󿐉󿐐󿐀󿐀󿐁 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 2, daiin 󿐉󿐐󿐀󿐀󿐁 chody 󿐌󿐏󿐔󿐉󿐗 2 | 呢紅 interrogative or empha + red (6), 輪紅 wheel + red (3), 年奉 year + offer (3) |  
 | 紅 年 | 4 (4.0) | chody 󿐌󿐏󿐔󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 4 | 空你 empty + you (48), 恐你 fear + you (12), 哄然 coax + yes (6), 紅輪 red + wheel (3), 紅原 red + source (3) |  
-| 光 麻 | 5 (4.9) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 2 | none |  
 | 雞 是 | 3 (3.0) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 s 󿐊 3, qokeys 󿐝󿐔󿐢󿐆󿐗󿐊 1 | 個是 numerary adjunct + indeed (287), 既是 already + indeed (108), 竟是 finally + indeed (95), 既如 already + if (82), 已是 already + indeed (76), 皆是 all + indeed (68) |  
 | 雞 四 | 3 (3.0) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 s 󿐊 3, qokeys 󿐝󿐔󿐢󿐆󿐗󿐊 1 | 個是 numerary adjunct + indeed (287), 竟是 finally + indeed (95), 皆是 all + indeed (68), 該死 should + die (43), 已死 already + die (35), 解數 loosen + number (30) |  
 | 五 花 | 1 (1.0) | y 󿐗 char 󿐌󿐏󿐐󿐃 1, ychar 󿐗󿐌󿐏󿐐󿐃 1 | 御花 drive + flower (19), 五化 five + change (5), 遇火 meet + fire (5), 語花 language + flower (5), 貴和 expensive + harmony (3), 具花 tool + flower (3) |  
@@ -2755,14 +2846,15 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 根 也 | 10 (10.0) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ar 󿐐󿐃 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ar 󿐐󿐃 2, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 al 󿐐󿐚 2 | 堅也 hard + also (6), 斤也 a catty + also (5), 京也 capital city + also (3) |  
 | 虎 青 | 3 (3.0) | chol 󿐌󿐏󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 3, cholchedy 󿐌󿐏󿐔󿐚󿐌󿐏󿐆󿐉󿐗 2 | 父請 father + ask (13), 虛情 false + feeling (8) |  
 | 疼 水 | 4 (4.0) | otedy 󿐔󿐣󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 4 | 痛雖 pain + although (5), 疼酸 aches + tart (4), 桶水 pail + water (4), 同誰 same + who (3), 同隨 same + follow (3), 通水 pass through + water (3) |  
-| 浴 湯 | 5 (5.0) | ol 󿐔󿐚 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 2, qol 󿐝󿐔󿐚 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 1, ol 󿐔󿐚 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 玉堂 jade + hall (5), 玉躺 jade + lie down (4), 浴湯 bathe + hot water (3) |  
+| 湯 水 | 4 (4.0) | otedy 󿐔󿐣󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 4 | 湯水 hot water + water (9), 當須 bear + must (8), 當隨 bear + follow (3) |  
+| 五 經 | 5 (5.0) | ykeedy 󿐗󿐢󿐆󿐆󿐉󿐗 29, dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2 | 五更 five + more (47), 烏進 crow + advance (9), 五禁 five + restrict (6), 烏金 crow + gold (6), 五斤 five + a catty (4) |  
+| 五 精 | 5 (5.0) | ykeedy 󿐗󿐢󿐆󿐆󿐉󿐗 29, dy 󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, dy 󿐉󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 2 | 賈政 merchant + government (943), 悟淨 to apprehend + pure (68), 五莊 five + village (23), 歸正 return + right (19), 魚精 fish + essence (13), 烏進 crow + advance (9) |  
 | 各 錢 | 5 (5.0) | okal 󿐔󿐢󿐐󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, qokal 󿐝󿐔󿐢󿐐󿐚 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1, qokal 󿐝󿐔󿐢󿐐󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | none |  
 | 各 根 | 5 (5.0) | okal 󿐔󿐢󿐐󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, qokal 󿐝󿐔󿐢󿐐󿐚 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1, qokal 󿐝󿐔󿐢󿐐󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 玉听 jade + hear (366) |  
 | 葛 錢 | 5 (5.0) | okal 󿐔󿐢󿐐󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, qokal 󿐝󿐔󿐢󿐐󿐚 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1, qokal 󿐝󿐔󿐢󿐐󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 個錢 numerary adjunct + money (49), 個齊 numerary adjunct + even (15) |  
 | 葛 根 | 5 (5.0) | okal 󿐔󿐢󿐐󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, qokal 󿐝󿐔󿐢󿐐󿐚 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1, qokal 󿐝󿐔󿐢󿐐󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 葛根 edible bean + root (24), 葛巾 edible bean + kerchief (3) |  
 | 蒸 之 | 5 (5.0) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 1, okedy 󿐔󿐢󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 正自 right + self (52), 從之 from + marks preceding phrase (42), 珍珠 precious + precious stone (28), 怎知 what + know (20), 精致 essence + send (19), 整治 orderly + govern (18) |  
 | 更 之 | 5 (5.0) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 1, okedy 󿐔󿐢󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 叫做 cry + work (181), 跟著 heel + manifest (171), 經之 classic works + marks preceding phrase (45), 見紫 see + purple (32), 筋之 muscles + marks preceding phrase (26), 剛至 hard + reach (19) |  
-| 光 那 | 5 (5.0) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 dal 󿐉󿐐󿐚 2 | 管拿 pipe + take (11), 恍若 seemingly + if (4) |  
 | 米 濕 | 1 (1.0) | dair 󿐉󿐐󿐀󿐃 shy 󿐊󿐏󿐗 1, darshy 󿐉󿐐󿐃󿐊󿐏󿐗 1 | none |  
 | 米 時 | 1 (1.0) | dair 󿐉󿐐󿐀󿐃 shy 󿐊󿐏󿐗 1, darshy 󿐉󿐐󿐃󿐊󿐏󿐗 1 | 面如 face + if (24), 微似 small + resemble (10), 面似 face + resemble (6), 妹死 younger sister + die (5), 妹雖 younger sister + although (5), 面樹 face + tree (3) |  
 | 大 麻 | 3 (3.0) | otar 󿐔󿐣󿐐󿐃 dal 󿐉󿐐󿐚 2, otaldal 󿐔󿐣󿐐󿐚󿐉󿐐󿐚 2, otar 󿐔󿐣󿐐󿐃 dar 󿐉󿐐󿐃 1 | none |  
@@ -2789,6 +2881,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雞 一 | 13 (13.4) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 ol 󿐔󿐚 5, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 or 󿐔󿐃 3, qokey 󿐝󿐔󿐢󿐆󿐗 or 󿐔󿐃 2 | 見一 see + one (320), 繫一 attach + one (10), 饑一 starve + one (4), 揀一 choose + one (4), 嫁一 to marry + one (3), 箭一 arrow + one (3) |  
 | 水 暖 | 4 (4.1) | shey 󿐊󿐏󿐆󿐗 dain 󿐉󿐐󿐀󿐁 2, shedy 󿐊󿐏󿐆󿐉󿐗 dain 󿐉󿐐󿐀󿐁 1, sheey 󿐊󿐏󿐆󿐆󿐗 dain 󿐉󿐐󿐀󿐁 1 | none |  
 | 勺 雨 | 1 (1.0) | sheol 󿐊󿐏󿐆󿐔󿐚 or 󿐔󿐃 1, sheolor 󿐊󿐏󿐆󿐔󿐚󿐔󿐃 1 | 屬於 class + in (49), 屬胃 class + stomach (4) |  
+| 經 星 | 15 (15.6) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 金星 gold + a star (86), 盡心 exhaust + heart (31), 經僧 classic works + Buddhist priest (14), 驚醒 frighten + wake up (14), 景心 scenery + heart (10), 惊醒 frighten + wake up (10) |  
+| 精 星 | 15 (15.6) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 7, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 4, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 金星 gold + a star (86), 盡心 exhaust + heart (31), 驚醒 frighten + wake up (14), 景心 scenery + heart (10), 惊醒 frighten + wake up (10), 政先 government + first (6) |  
 | 各 之 | 4 (4.2) | qokal 󿐝󿐔󿐢󿐐󿐚 okeey 󿐔󿐢󿐆󿐆󿐗 2, qokal 󿐝󿐔󿐢󿐐󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1, okal 󿐔󿐢󿐐󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 各自 each + self (143), 國之 nation + marks preceding phrase (27), 穀之 corn + marks preceding phrase (23), 格子 pattern + offspring (16), 角之 horn + marks preceding phrase (11), 擱著 place + manifest (7) |  
 | 葛 之 | 4 (4.2) | qokal 󿐝󿐔󿐢󿐐󿐚 okeey 󿐔󿐢󿐆󿐆󿐗 2, qokal 󿐝󿐔󿐢󿐐󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1, okal 󿐔󿐢󿐐󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 個主 numerary adjunct + master (46), 個豬 numerary adjunct + pig (12), 個姊 numerary adjunct + elder sister (12), 個紙 numerary adjunct + paper (11) |  
 | 人 一 | 20 (20.8) | daiin 󿐉󿐐󿐀󿐀󿐁 or 󿐔󿐃 8, daiin 󿐉󿐐󿐀󿐀󿐁 ol 󿐔󿐚 6, dain 󿐉󿐐󿐀󿐁 ol 󿐔󿐚 4 | 成一 completed + one (40), 人亦 man + also (18), 程一 journey + one (5), 人役 man + service (5) |  
@@ -2808,8 +2902,11 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 那 錢 | 6 (6.4) | dar 󿐉󿐐󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, dar 󿐉󿐐󿐃 kaiin 󿐢󿐐󿐀󿐀󿐁 1, dar 󿐉󿐐󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 拿錢 take + money (7) |  
 | 那 根 | 6 (6.4) | dar 󿐉󿐐󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, dar 󿐉󿐐󿐃 kaiin 󿐢󿐐󿐀󿐀󿐁 1, dar 󿐉󿐐󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 打听 strike + hear (133), 那荊 that + thorns (4), 那絹 that + kind of thick stiff si (3), 拿銀 take + silver (3) |  
 | 雀 米 | 4 (4.3) | chol 󿐌󿐏󿐔󿐚 dar 󿐉󿐐󿐃 2, chol 󿐌󿐏󿐔󿐚 dair 󿐉󿐐󿐀󿐃 1, chal 󿐌󿐏󿐐󿐚 dar 󿐉󿐐󿐃 1 | 作媒 make + go-between (12), 著茗 manifest + tea (3) |  
+| 經 天 | 5 (5.3) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 1 | 更天 more + sky (25), 驚天 frighten + sky (7), 擎天 lift up + sky (7) |  
+| 精 天 | 5 (5.3) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 1 | 正殿 right + hall (23), 裝天 dress + sky (14), 驚天 frighten + sky (7), 振天 raise + sky (5) |  
+| 天 經 | 5 (5.3) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, oteey 󿐔󿐣󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 天井 sky + well (22), 天竟 sky + finally (5), 殿徑 hall + narrow path (4) |  
+| 天 精 | 5 (5.3) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, oteey 󿐔󿐣󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 2, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 天將 sky + will (33), 天井 sky + well (22), 天清 sky + clear (9), 天竟 sky + finally (5), 展掙 open + to strive (4), 天振 sky + raise (3) |  
 | 馬 雨 | 3 (3.2) | dar 󿐉󿐐󿐃 or 󿐔󿐃 3, daror 󿐉󿐐󿐃󿐔󿐃 3 | 馬與 horse + and (11), 媽兒 mother + son (9), 馬而 horse + and (8), 賣与 sell + and (6), 馬兒 horse + son (5), 媽已 mother + already (4) |  
-| 湯 水 | 6 (6.4) | otedy 󿐔󿐣󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 4, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 2 | 湯水 hot water + water (9), 當須 bear + must (8), 當隨 bear + follow (3) |  
 | 一 周 | 1 (1.1) | olcho 󿐔󿐚󿐌󿐏󿐔 2, or 󿐔󿐃 cho 󿐌󿐏󿐔 1, orcho 󿐔󿐃󿐌󿐏󿐔 1 | 日就 sun + just (64), 一扭 one + turn (13), 一皺 one + wrinkles (5), 一袖 one + sleeve (5), 一晝 one + daytime (4), 一肘 one + the elbow (3) |  
 | 周 一 | 1 (1.1) | chool 󿐌󿐏󿐔󿐔󿐚 2, choor 󿐌󿐏󿐔󿐔󿐃 2, cho 󿐌󿐏󿐔 ol 󿐔󿐚 1 | 晝日 daytime + sun (8), 皺一 wrinkles + one (3), 扭一 turn + one (3) |  
 | 年 也 | 8 (8.6) | daiin 󿐉󿐐󿐀󿐀󿐁 al 󿐐󿐚 5, daiin 󿐉󿐐󿐀󿐀󿐁 ar 󿐐󿐃 3, daiinar 󿐉󿐐󿐀󿐀󿐁󿐐󿐃 1 | 你也 you + also (262), 然也 yes + also (52), 年也 year + also (40), 宜也 suitable + also (34), 連夜 join + night (31), 元夜 first + night (3) |  
@@ -2817,8 +2914,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 焉 唔 | 2 (2.1) | aiin 󿐐󿐀󿐀󿐁 dy 󿐉󿐗 2, aiindy 󿐐󿐀󿐀󿐁󿐉󿐗 1 | none |  
 | 焉 午 | 2 (2.1) | aiin 󿐐󿐀󿐀󿐁 dy 󿐉󿐗 2, aiindy 󿐐󿐀󿐀󿐁󿐉󿐗 1 | 依無 rely on + negative (5), 演武 perform + military (4), 煙霧 smoke + fog (3), 焉五 thereupon + five (3) |  
 | 焉 黃 | 2 (2.1) | aiin 󿐐󿐀󿐀󿐁 dy 󿐉󿐗 2, aiindy 󿐐󿐀󿐀󿐁󿐉󿐗 1 | 焉黃 thereupon + yellow (14), 賢王 virtuous + king (6), 以忘 by means of + forget (4), 冤枉 grievance + useless (3), 丸王 small round object + king (3) |  
-| 光 錢 | 7 (7.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 光前 light + in front (5), 光千 light + thousand (4), 貫錢 a string of 1000 coins + money (3) |  
-| 光 根 | 7 (7.5) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 kaiin 󿐢󿐐󿐀󿐀󿐁 1 | 光景 light + scenery (111), 管跟 pipe + heel (4) |  
 | 月 雞 | 4 (4.3) | qokar 󿐝󿐔󿐢󿐐󿐃 qokey 󿐝󿐔󿐢󿐆󿐗 2, qokar 󿐝󿐔󿐢󿐐󿐃 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1, qokar 󿐝󿐔󿐢󿐐󿐃 okeey 󿐔󿐢󿐆󿐆󿐗 1 | 活計 live + plan (18), 月間 moon + interval (10), 月已 moon + already (4), 曰季 say + quarter of year (4), 月竟 moon + finally (4) |  
 | 五 玄 | 1 (1.1) | ychain 󿐗󿐌󿐏󿐐󿐀󿐁 3, dy 󿐉󿐗 chain 󿐌󿐏󿐐󿐀󿐁 1 | 賈環 merchant + jade ring or bracelet (153), 五言 five + words (12), 鬼混 ghost + to mix (5), 拘喚 restrain + call (4), 拘緩 restrain + slow (4), 俱完 all + complete (3) |  
 | 人 錢 | 10 (10.9) | daiin 󿐉󿐐󿐀󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 8, dain 󿐉󿐐󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2 | 陣旋 column + revolve (11), 成全 completed + maintain (3), 仍前 yet + in front (3) |  
@@ -2910,10 +3005,11 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 也 天 | 6 (7.0) | ar 󿐐󿐃 oteey 󿐔󿐣󿐆󿐆󿐗 2, ar 󿐐󿐃 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 1, ar 󿐐󿐃 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 1 | 也替 also + change (10) |  
 | 年 各 | 4 (4.7) | daiin 󿐉󿐐󿐀󿐀󿐁 okal 󿐔󿐢󿐐󿐚 2, daiin 󿐉󿐐󿐀󿐀󿐁 qokal 󿐝󿐔󿐢󿐐󿐚 2 | 你擱 you + place (3), 宜各 suitable + each (3) |  
 | 年 葛 | 4 (4.7) | daiin 󿐉󿐐󿐀󿐀󿐁 okal 󿐔󿐢󿐐󿐚 2, daiin 󿐉󿐐󿐀󿐀󿐁 qokal 󿐝󿐔󿐢󿐐󿐚 2 | 念個 think of + numerary adjunct (30), 捻個 to twist or nip with t + numerary adjunct (4) |  
+| 下 經 | 6 (7.0) | al 󿐐󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 4, alkeedy 󿐐󿐚󿐢󿐆󿐆󿐉󿐗 2, ar 󿐐󿐃 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 下井 under + well (5), 寫經 write + classic works (5), 夏金 summer + gold (3), 夏景 summer + scenery (3) |  
+| 下 精 | 6 (7.0) | al 󿐐󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 4, alkeedy 󿐐󿐚󿐢󿐆󿐆󿐉󿐗 2, ar 󿐐󿐃 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 河清 river + clear (9), 下井 under + well (5), 寫經 write + classic works (5), 唬怔 to intimidate + a disease resembling n (4), 下登 under + rise (4), 夏金 summer + gold (3) |  
 | 人 虎 | 20 (23.5) | daiin 󿐉󿐐󿐀󿐀󿐁 chy 󿐌󿐏󿐗 7, daiin 󿐉󿐐󿐀󿐀󿐁 chol 󿐌󿐏󿐔󿐚 7, dain 󿐉󿐐󿐀󿐁 chol 󿐌󿐏󿐔󿐚 2 | 人扶 man + support (12), 甄府 to examine + prefecture (9), 人唬 man + to intimidate (8), 甄夫 to examine + man (7), 神火 spirit + fire (4), 神乎 spirit + interrogative or excla (3) |  
 | 達 下 | 2 (2.4) | otalar 󿐔󿐣󿐐󿐚󿐐󿐃 2, otalal 󿐔󿐣󿐐󿐚󿐐󿐚 2, otal 󿐔󿐣󿐐󿐚 ar 󿐐󿐃 1 | none |  
 | 米 雞 | 4 (4.7) | dar 󿐉󿐐󿐃 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2, dar 󿐉󿐐󿐃 okeey 󿐔󿐢󿐆󿐆󿐗 1, dair 󿐉󿐐󿐀󿐃 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 眉間 eyebrows + interval (4), 未嫁 not yet + to marry (3) |  
-| 星 湯 | 6 (7.1) | chedy 󿐌󿐏󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 3, chedy 󿐌󿐏󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 1 | 禪堂 meditation + hall (32), 心湯 heart + hot water (21), 僧唐 Buddhist priest + Tang dynasty (14), 升堂 arise + hall (3) |  
 | 元 米 | 1 (1.2) | ain 󿐐󿐀󿐁 dar 󿐉󿐐󿐃 1, aindar 󿐐󿐀󿐁󿐉󿐐󿐃 1 | 官並 official + equal to (6), 言微 words + small (4), 官媒 official + go-between (4) |  
 | 錢 米 | 4 (4.7) | kaiin 󿐢󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 1, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 1, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 1 | 前面 in front + face (76), 齊眉 even + eyebrows (4) |  
 | 根 米 | 4 (4.7) | kaiin 󿐢󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 1, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 1, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 1 | 根味 root + taste (5) |  
@@ -2925,7 +3021,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 大 月 | 2 (2.4) | otar 󿐔󿐣󿐐󿐃 qokar 󿐝󿐔󿐢󿐐󿐃 1, otar 󿐔󿐣󿐐󿐃 okar 󿐔󿐢󿐐󿐃 1, otarokar 󿐔󿐣󿐐󿐃󿐔󿐢󿐐󿐃 1 | 大熱 big + hot (35), 待吃 treat + eat (5), 大疫 big + epidemic (4) |  
 | 年 雞 | 7 (8.4) | daiin 󿐉󿐐󿐀󿐀󿐁 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 4, daiin 󿐉󿐐󿐀󿐀󿐁 okeey 󿐔󿐢󿐆󿐆󿐗 3 | 年紀 year + record (151), 你既 you + already (100), 年間 year + interval (19), 年已 year + already (6), 議已 consult + already (6), 言解 words + loosen (6) |  
 | 浴 年 | 9 (10.8) | oldaiin 󿐔󿐚󿐉󿐐󿐀󿐀󿐁 10, ol 󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 欲言 desire + words (5) |  
-| 焉 光 | 4 (4.8) | aiin 󿐐󿐀󿐀󿐁 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 煙光 smoke + light (5) |  
 | 年 虎 | 16 (19.3) | daiin 󿐉󿐐󿐀󿐀󿐁 chy 󿐌󿐏󿐗 7, daiin 󿐉󿐐󿐀󿐀󿐁 chol 󿐌󿐏󿐔󿐚 7, daiin 󿐉󿐐󿐀󿐀󿐁 cho 󿐌󿐏󿐔 2 | 願夫 desire + man (4) |  
 | 雞 星 | 13 (15.7) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 5, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 chey 󿐌󿐏󿐆󿐗 3, okeey 󿐔󿐢󿐆󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 2 | 見性 see + nature (10), 已醒 already + wake up (10), 竟成 finally + completed (8), 記性 record + nature (4), 堅心 hard + heart (4), 雞聲 chickens + sound (4) |  
 | 錢 人 | 9 (10.9) | kaiin 󿐢󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 3, kaiin 󿐢󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 2, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 2 | 前儿 in front + son (135), 前程 in front + journey (14), 前因 in front + cause (14), 前引 in front + to pull (14), 千儿 thousand + son (10), 千恩 thousand + kindness (7) |  
@@ -2955,7 +3050,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 浴 武 | 5 (6.2) | oldy 󿐔󿐚󿐉󿐗 28, ol 󿐔󿐚 dy 󿐉󿐗 2, ol 󿐔󿐚 dol 󿐉󿐔󿐚 2 | 曰何 say + what (74), 肉無 flesh + negative (8), 月無 moon + negative (7) |  
 | 無 武 | 2 (2.5) | dody 󿐉󿐔󿐉󿐗 7, doldy 󿐉󿐔󿐚󿐉󿐗 2, dol 󿐉󿐔󿐚 dol 󿐉󿐔󿐚 1 | 冒冒 risk + risk (11), 戶戶 door + door (9), 糊糊 paste + paste (7), 舞舞 dance + dance (5), 何禍 what + misfortune (4), 婦和 married women + harmony (4) |  
 | 也 上 | 3 (3.8) | alchdy 󿐐󿐚󿐌󿐏󿐉󿐗 2, ar 󿐐󿐃 chdy 󿐌󿐏󿐉󿐗 1, air 󿐐󿐀󿐃 shdy 󿐊󿐏󿐉󿐗 1 | 也常 also + common (16), 爺賞 father + reward (5), 也嘗 also + taste (4), 爺常 father + common (4) |  
-| 湯 浴 | 4 (5.0) | otedy 󿐔󿐣󿐆󿐉󿐗 qol 󿐝󿐔󿐚 2, otedy 󿐔󿐣󿐆󿐉󿐗 ol 󿐔󿐚 1, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1 | none |  
 | 五 星 | 8 (10.1) | ychey 󿐗󿐌󿐏󿐆󿐗 15, ychedy 󿐗󿐌󿐏󿐆󿐉󿐗 11, ycheedy 󿐗󿐌󿐏󿐆󿐆󿐉󿐗 7 | 五升 five + arise (23), 俱盛 all + abundant (9), 顧性 look back + nature (6), 歸省 return + province (5), 五城 five + castle (4), 語聲 language + sound (4) |  
 | 未 虎 | 4 (5.0) | dy 󿐉󿐗 chol 󿐌󿐏󿐔󿐚 2, dy 󿐉󿐗 chy 󿐌󿐏󿐗 1, dy 󿐉󿐗 cho 󿐌󿐏󿐔 1 | 味苦 taste + bitter (147), 無虛 negative + false (12), 模糊 model + paste (12), 位護 throne + protect (7), 微火 small + fire (6), 圍護 surround + protect (5) |  
 | 唔 虎 | 4 (5.0) | dy 󿐉󿐗 chol 󿐌󿐏󿐔󿐚 2, dy 󿐉󿐗 chy 󿐌󿐏󿐗 1, dy 󿐉󿐗 cho 󿐌󿐏󿐔 1 | 嗚呼 sound of crying + breathe sigh (10) |  
@@ -2996,6 +3090,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 末 下 | 2 (2.6) | dalar 󿐉󿐐󿐚󿐐󿐃 5, dalal 󿐉󿐐󿐚󿐐󿐚 4, dal 󿐉󿐐󿐚 ar 󿐐󿐃 2 | none |  
 | 麥 下 | 2 (2.6) | dalar 󿐉󿐐󿐚󿐐󿐃 5, dalal 󿐉󿐐󿐚󿐐󿐚 4, dal 󿐉󿐐󿐚 ar 󿐐󿐃 2 | 欲下 desire + under (10), 脈夏 blood vessels + summer (5) |  
 | 少 武 | 1 (1.3) | shor 󿐊󿐏󿐔󿐃 dol 󿐉󿐔󿐚 1, shordy 󿐊󿐏󿐔󿐃󿐉󿐗 1 | 少胡 few + recklessly (3), 小毛 small + hair (3) |  
+| 也 經 | 6 (7.9) | al 󿐐󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 4, alkeedy 󿐐󿐚󿐢󿐆󿐆󿐉󿐗 2, ar 󿐐󿐃 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 也禁 also + restrict (8), 也謹 also + prudent (4), 也庚 also + 7th heavenly stem (3) |  
+| 也 精 | 6 (7.9) | al 󿐐󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 4, alkeedy 󿐐󿐚󿐢󿐆󿐆󿐉󿐗 2, ar 󿐐󿐃 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 1 | 爺進 father + advance (22), 邪正 wrong + right (20), 也禁 also + restrict (8), 邪將 wrong + will (6), 也掌 also + palm of hand (5), 夜將 night + will (5) |  
 | 星 米 | 6 (7.9) | chedy 󿐌󿐏󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, chey 󿐌󿐏󿐆󿐗 dar 󿐉󿐐󿐃 3 | 升米 arise + hulled or husked uncoo (8), 心迷 heart + bewitch (6), 成敗 completed + be defeated (6) |  
 | 各 雞 | 4 (5.3) | qokal 󿐝󿐔󿐢󿐐󿐚 okeey 󿐔󿐢󿐆󿐆󿐗 2, qokal 󿐝󿐔󿐢󿐐󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1, okal 󿐔󿐢󿐐󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 玉竟 jade + finally (10), 各衙 each + public office (6), 角尖 horn + sharp (4), 玉鏡 jade + mirror (3) |  
 | 葛 雞 | 4 (5.3) | qokal 󿐝󿐔󿐢󿐐󿐚 okeey 󿐔󿐢󿐆󿐆󿐗 2, qokal 󿐝󿐔󿐢󿐐󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1, okal 󿐔󿐢󿐐󿐚 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 個机 numerary adjunct + desk (5), 個尖 numerary adjunct + sharp (4), 個簡 numerary adjunct + simple (3) |  
@@ -3004,7 +3100,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 更 錢 | 5 (6.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, okedy 󿐔󿐢󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 跟前 heel + in front (219) |  
 | 更 根 | 5 (6.6) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1, okedy 󿐔󿐢󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 見景 see + scenery (4), 叫芹 cry + celery (4), 根根 root + root (3), 堅緊 hard + tense (3) |  
 | 也 大 | 4 (5.3) | ar 󿐐󿐃 otar 󿐔󿐣󿐐󿐃 3, al 󿐐󿐚 otar 󿐔󿐣󿐐󿐃 1 | 爺太 father + very (37), 也替 also + change (10), 夜啼 night + weep (5), 夜第 night + sequence (3) |  
-| 光 水 | 10 (13.3) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 6, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 1 | 管睡 pipe + sleep (6), 光閃 light + flash (6), 光瑞 light + felicitous omen (4), 管隨 pipe + follow (3) |  
 | 也 南 | 1 (1.3) | aldam 󿐐󿐚󿐉󿐐󿐄 2, al 󿐐󿐚 dam 󿐉󿐐󿐄 1, arodam 󿐐󿐃󿐔󿐉󿐐󿐄 1 | none |  
 | 那 南 | 1 (1.3) | dal 󿐉󿐐󿐚 dam 󿐉󿐐󿐄 1, dardam 󿐉󿐐󿐃󿐉󿐐󿐄 1, dadam 󿐉󿐐󿐉󿐐󿐄 1 | 那南 that + south (14) |  
 | 一 風 | 1 (1.3) | olpchedy 󿐔󿐚󿐡󿐌󿐏󿐆󿐉󿐗 4, olfchedy 󿐔󿐚󿐠󿐌󿐏󿐆󿐉󿐗 4, ol 󿐔󿐚 pchedy 󿐡󿐌󿐏󿐆󿐉󿐗 1 | 一封 one + letter (25), 日奉 sun + offer (3) |  
@@ -3025,6 +3120,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 人 雞 | 8 (11.0) | daiin 󿐉󿐐󿐀󿐀󿐁 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 4, daiin 󿐉󿐐󿐀󿐀󿐁 okeey 󿐔󿐢󿐆󿐆󿐗 3, dain 󿐉󿐐󿐀󿐁 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1 | 人間 man + interval (55), 人皆 man + all (49), 人竟 man + finally (17), 神機 spirit + machine (5), 忍見 endure + see (5), 乘機 ride + machine (5) |  
 | 浴 邪 | 2 (2.7) | ol 󿐔󿐚 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 2, olchckhy 󿐔󿐚󿐌󿐏󿐌󿐢󿐏󿐗 1 | 曰邪 say + wrong (14) |  
 | 浴 麻 | 7 (9.7) | oldar 󿐔󿐚󿐉󿐐󿐃 6, ol 󿐔󿐚 dal 󿐉󿐐󿐚 4, ol 󿐔󿐚 dar 󿐉󿐐󿐃 3 | 辱罵 humiliate + accuse (3) |  
+| 浴 經 | 9 (12.4) | olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗 43, qolkeedy 󿐝󿐔󿐚󿐢󿐆󿐆󿐉󿐗 8, ol 󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 6 | 曰經 say + classic works (22), 曰今 say + now (15), 玉竟 jade + finally (10), 欲進 desire + advance (6), 月竟 moon + finally (4), 曰筋 say + muscles (3) |  
+| 浴 精 | 9 (12.4) | olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗 43, qolkeedy 󿐝󿐔󿐚󿐢󿐆󿐆󿐉󿐗 8, ol 󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 6 | 玉正 jade + right (45), 曰經 say + classic works (22), 曰今 say + now (15), 欲將 desire + will (9), 欲進 desire + advance (6), 月竟 moon + finally (4) |  
 | 雀 水 | 4 (5.5) | chal 󿐌󿐏󿐐󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 1, chol 󿐌󿐏󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 1, chol 󿐌󿐏󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 1 | 著書 manifest + book (12), 嚼碎 prattle + break (7) |  
 | 五 那 | 5 (6.9) | ydar 󿐗󿐉󿐐󿐃 5, dy 󿐉󿐗 dal 󿐉󿐐󿐚 2, dy 󿐉󿐗 dar 󿐉󿐐󿐃 2 | 故但 ancient + only (3) |  
 | 一 五 | 8 (11.1) | oly 󿐔󿐚󿐗 56, oldy 󿐔󿐚󿐉󿐗 28, ory 󿐔󿐃󿐗 14 | 一句 one + sentence (272), 一語 one + language (60), 一股 one + thighs (35), 一窩 one + nest (17), 日午 sun + seventh earthly branch (11) |  
@@ -3032,7 +3129,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 也 無 | 1 (1.4) | al 󿐐󿐚 dol 󿐉󿐔󿐚 1, aldor 󿐐󿐚󿐉󿐔󿐃 1 | 也無 also + negative (115), 也未 also + not yet (69), 夜無 night + negative (19), 也菩 also + herb (16), 也摸 also + gently touch with hand (9), 也糊 also + paste (8) |  
 | 無 也 | 1 (1.4) | dol 󿐉󿐔󿐚 ar 󿐐󿐃 1, doal 󿐉󿐔󿐐󿐚 1, dorar 󿐉󿐔󿐃󿐐󿐃 1 | 何也 what + also (175), 媽也 mother + also (29), 無限 negative + boundary (14), 婦也 married women + also (11), 無邪 negative + wrong (7), 戶也 door + also (6) |  
 | 五 雞 | 4 (5.6) | y 󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2, dy 󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1, y 󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 1 | 五個 five + numerary adjunct (56), 烏雞 crow + chickens (17), 五間 five + interval (11), 句竟 sentence + finally (3) |  
+| 雨 生 | 1 (1.4) | or 󿐔󿐃 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1, orsheedy 󿐔󿐃󿐊󿐏󿐆󿐆󿐉󿐗 1 | 而生 and + life (35), 於身 in + body (27), 以生 by means of + life (22), 醫生 medicine + life (16), 與孫 and + grandchild (8), 愚僧 stupid + Buddhist priest (5) |  
 | 焉 青 | 5 (7.0) | aiin 󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 3, aiin 󿐐󿐀󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | 以清 by means of + clear (5), 宴請 to entertain + ask (5), 依卿 rely on + noble (4), 言情 words + feeling (4), 衣衾 clothes + coverlet (3), 宴慶 to entertain + congratulate (3) |  
+| 麻 經 | 4 (5.6) | dar 󿐉󿐐󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, dal 󿐉󿐐󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 1, dal 󿐉󿐐󿐚 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 嬤進 mother + advance (4) |  
+| 麻 精 | 4 (5.6) | dar 󿐉󿐐󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, dal 󿐉󿐐󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 1, dal 󿐉󿐐󿐚 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 魔障 demon + separate (12), 馬進 horse + advance (7), 嬤進 mother + advance (4) |  
 | 天 也 | 5 (7.0) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 al 󿐐󿐚 3, qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 al 󿐐󿐚 1, oteey 󿐔󿐣󿐆󿐆󿐗 ar 󿐐󿐃 1 | 體也 body + also (4), 田野 field + open country (3) |  
 | 人 是 | 8 (11.3) | daiin 󿐉󿐐󿐀󿐀󿐁 s 󿐊 6, dain 󿐉󿐐󿐀󿐁 s 󿐊 2, daiins 󿐉󿐐󿐀󿐀󿐁󿐊 1 | 仍是 yet + indeed (49), 甚是 great extent + indeed (44), 城池 castle + pool (34), 人氏 man + clan (27), 人雖 man + although (26), 甚事 great extent + affair (24) |  
 | 人 四 | 8 (11.3) | daiin 󿐉󿐐󿐀󿐀󿐁 s 󿐊 6, dain 󿐉󿐐󿐀󿐁 s 󿐊 2, daiins 󿐉󿐐󿐀󿐀󿐁󿐊 1 | 人氏 man + clan (27), 人雖 man + although (26), 神思 spirit + think (21), 陣勢 column + power (15), 沉思 sink + think (12), 神師 spirit + teacher (11) |  
@@ -3041,16 +3141,19 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 麥 人 | 4 (5.7) | dal 󿐉󿐐󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 4, daldaiin 󿐉󿐐󿐚󿐉󿐐󿐀󿐀󿐁 3 | 脈沉 blood vessels + sink (27), 脈盛 blood vessels + abundant (14), 莫認 do not + recognize (4) |  
 | 一 末 | 4 (5.7) | ol 󿐔󿐚 dal 󿐉󿐐󿐚 4, oldal 󿐔󿐚󿐉󿐐󿐚 2 | 一抹 one + smear (13) |  
 | 一 麥 | 4 (5.7) | ol 󿐔󿐚 dal 󿐉󿐐󿐚 4, oldal 󿐔󿐚󿐉󿐐󿐚 2 | none |  
-| 湯 星 | 5 (7.1) | otedy 󿐔󿐣󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 2, oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 唐僧 Tang dynasty + Buddhist priest (1002), 唐聖 Tang dynasty + holy (12), 湯成 hot water + completed (3) |  
 | 人 骨 | 5 (7.1) | daiin 󿐉󿐐󿐀󿐀󿐁 okeol 󿐔󿐢󿐆󿐔󿐚 2, daiin 󿐉󿐐󿐀󿐀󿐁 qokol 󿐝󿐔󿐢󿐔󿐚 1, dain 󿐉󿐐󿐀󿐁 okol 󿐔󿐢󿐔󿐚 1 | none |  
 | 合 是 | 1 (1.4) | cheols 󿐌󿐏󿐆󿐔󿐚󿐊 2, cheol 󿐌󿐏󿐆󿐔󿐚 s 󿐊 1 | 恰是 just + indeed (10), 合治 combine + govern (4), 渴時 thirsty + time (3) |  
 | 合 四 | 1 (1.4) | cheols 󿐌󿐏󿐆󿐔󿐚󿐊 2, cheol 󿐌󿐏󿐆󿐔󿐚 s 󿐊 1 | 刻絲 carve + silk (5) |  
 | 大 五 | 2 (2.8) | otaly 󿐔󿐣󿐐󿐚󿐗 9, otary 󿐔󿐣󿐐󿐃󿐗 5, otaldy 󿐔󿐣󿐐󿐚󿐉󿐗 4 | 第五 sequence + five (32), 大姑 big + father's sister (19), 奈賈 but + merchant (9), 定五 decide + five (5), 待賈 treat + merchant (5), 焦枯 burned + dried out (3) |  
+| 焉 經 | 4 (5.7) | aiin 󿐐󿐀󿐀󿐁 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 以經 by means of + classic works (22), 意金 thought + gold (14), 以盡 by means of + exhaust (7), 然驚 yes + frighten (7), 衣錦 clothes + brocade (6), 焉今 thereupon + now (4) |  
+| 焉 精 | 4 (5.7) | aiin 󿐐󿐀󿐀󿐁 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 以經 by means of + classic works (22), 意金 thought + gold (14), 以盡 by means of + exhaust (7), 衣錦 clothes + brocade (6), 焉今 thereupon + now (4), 宴今 to entertain + now (4) |  
 | 達 五 | 1 (1.4) | otaly 󿐔󿐣󿐐󿐚󿐗 9, otaldy 󿐔󿐣󿐐󿐚󿐉󿐗 4, otal 󿐔󿐣󿐐󿐚 y 󿐗 1 | 踏烏 step on + crow (3) |  
 | 之 水 | 8 (11.4) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 2, okeey 󿐔󿐢󿐆󿐆󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 2, okeey 󿐔󿐢󿐆󿐆󿐗 shey 󿐊󿐏󿐆󿐗 1 | 之歲 marks preceding phrase + year (40), 事雖 affair + although (15), 子雖 offspring + although (14), 之序 marks preceding phrase + series (11), 知誰 know + who (10), 至水 reach + water (9) |  
 | 熟 焉 | 1 (1.4) | shol 󿐊󿐏󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 1, sholaiin 󿐊󿐏󿐔󿐚󿐐󿐀󿐀󿐁 1 | 屬員 class + member (5), 屬意 class + thought (3) |  
 | 食 焉 | 1 (1.4) | shol 󿐊󿐏󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 1, sholaiin 󿐊󿐏󿐔󿐚󿐐󿐀󿐀󿐁 1 | 使然 cause + yes (39), 寺院 court + courtyard (26), 是鴛 indeed + male mandarin duck (14), 是甄 indeed + to examine (10), 素宴 white + to entertain (9), 司員 take charge of + member (7) |  
 | 無 朱 | 1 (1.4) | dol 󿐉󿐔󿐚 ky 󿐢󿐗 1, doky 󿐉󿐔󿐢󿐗 1, dolky 󿐉󿐔󿐚󿐢󿐗 1 | 無知 negative + know (40), 無主 negative + master (14), 婦子 married women + offspring (12), 護著 protect + manifest (11), 無珠 negative + precious stone (8), 和姊 harmony + elder sister (8) |  
+| 那 經 | 4 (5.7) | dar 󿐉󿐐󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, dal 󿐉󿐐󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 1, dal 󿐉󿐐󿐚 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 那金 that + gold (37), 拿進 take + advance (21), 那井 that + well (7), 挪進 move + advance (6), 那荊 that + thorns (4), 那旌 that + banner or flag adorned (3) |  
+| 那 精 | 4 (5.7) | dar 󿐉󿐐󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, dal 󿐉󿐐󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 1, dal 󿐉󿐐󿐚 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 1 | 那金 that + gold (37), 拿進 take + advance (21), 那井 that + well (7), 挪進 move + advance (6), 那莊 that + village (5), 那荊 that + thorns (4) |  
 | 星 加 | 1 (1.4) | chey 󿐌󿐏󿐆󿐗 kar 󿐢󿐐󿐃 1, chedykar 󿐌󿐏󿐆󿐉󿐗󿐢󿐐󿐃 1 | 成個 completed + numerary adjunct (32), 僧教 Buddhist priest + teach (6), 乘教 ride + teach (6), 僧假 Buddhist priest + falsehood (4), 興家 thrive + house (4), 聖駕 holy + to drive (4) |  
 | 馬 虎 | 3 (4.3) | dar 󿐉󿐐󿐃 cho 󿐌󿐏󿐔 2, dar 󿐉󿐐󿐃 chy 󿐌󿐏󿐗 1, darchy 󿐉󿐐󿐃󿐌󿐏󿐗 1 | 麼虎 interrogative final pa + tiger (3) |  
 | 虎 馬 | 3 (4.3) | chodar 󿐌󿐏󿐔󿐉󿐐󿐃 12, chol 󿐌󿐏󿐔󿐚 dar 󿐉󿐐󿐃 2, chy 󿐌󿐏󿐗 dar 󿐉󿐐󿐃 1 | 駙馬 extra horse + horse (67), 火馬 fire + horse (6), 胡麻 recklessly + hemp (3) |  
@@ -3059,6 +3162,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雞 水 | 10 (14.5) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 2, okeey 󿐔󿐢󿐆󿐆󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 2, okeey 󿐔󿐢󿐆󿐆󿐗 shey 󿐊󿐏󿐆󿐗 1 | 几歲 small table + year (24), 姐雖 elder sister + although (10), 澗水 brook + water (9), 計算 plan + count (5), 間雖 interval + although (4), 幾歲 how many + year (4) |  
 | 年 人 | 20 (29.0) | daiin 󿐉󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 11, daiin 󿐉󿐐󿐀󿐀󿐁 dain 󿐉󿐐󿐀󿐁 9, daiindaiin 󿐉󿐐󿐀󿐀󿐁󿐉󿐐󿐀󿐀󿐁 1 | 你認 you + recognize (21), 年神 year + spirit (8), 年因 year + cause (7), 年成 year + completed (5), 然認 yes + recognize (5), 念甚 think of + great extent (3) |  
 | 人 朱 | 5 (7.3) | daiin 󿐉󿐐󿐀󿐀󿐁 oky 󿐔󿐢󿐗 3, daiin 󿐉󿐐󿐀󿐀󿐁 qoky 󿐝󿐔󿐢󿐗 2 | 听著 hear + manifest (53), 人作 man + make (41), 甚至 great extent + reach (30), 繩子 rope + offspring (28), 引著 to pull + manifest (26), 順著 obey + manifest (25) |  
+| 一 經 | 9 (13.1) | olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗 43, ol 󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 6, or 󿐔󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 一徑 one + narrow path (69), 一斤 one + a catty (21), 一惊 one + frighten (18), 益精 profit + essence (16), 日竟 sun + finally (10), 乙庚 second + 7th heavenly stem (5) |  
+| 一 精 | 9 (13.1) | olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗 43, ol 󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 6, or 󿐔󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2 | 一徑 one + narrow path (69), 日正 sun + right (35), 一斤 one + a catty (21), 一惊 one + frighten (18), 益精 profit + essence (16), 一莊 one + village (10) |  
 | 是 水 | 3 (4.4) | sshey 󿐊󿐊󿐏󿐆󿐗 7, sshedy 󿐊󿐊󿐏󿐆󿐉󿐗 6, s 󿐊 shey 󿐊󿐏󿐆󿐗 2 | 是誰 indeed + who (218), 事雖 affair + although (15), 四書 four + book (10), 事誰 affair + who (9), 詩書 poetry + book (8), 時雖 time + although (7) |  
 | 四 水 | 3 (4.4) | sshey 󿐊󿐊󿐏󿐆󿐗 7, sshedy 󿐊󿐊󿐏󿐆󿐉󿐗 6, s 󿐊 shey 󿐊󿐏󿐆󿐗 2 | 是誰 indeed + who (218), 事雖 affair + although (15), 四歲 four + year (11), 四書 four + book (10), 事誰 affair + who (9), 詩書 poetry + book (8) |  
 | 末 也 | 2 (2.9) | dalar 󿐉󿐐󿐚󿐐󿐃 5, dalal 󿐉󿐐󿐚󿐐󿐚 4, dal 󿐉󿐐󿐚 ar 󿐐󿐃 2 | 墨也 ink + also (3) |  
@@ -3080,6 +3185,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 星 黃 | 3 (4.5) | chedy 󿐌󿐏󿐆󿐉󿐗 dy 󿐉󿐗 3, chedydy 󿐌󿐏󿐆󿐉󿐗󿐉󿐗 1 | 善黃 good + yellow (22), 僧往 Buddhist priest + go (19), 生黃 life + yellow (7), 姓王 one's family name + king (5), 先往 first + go (4), 城王 castle + king (4) |  
 | 水 大 | 4 (6.0) | shedy 󿐊󿐏󿐆󿐉󿐗 otal 󿐔󿐣󿐐󿐚 2, sheey 󿐊󿐏󿐆󿐆󿐗 otar 󿐔󿐣󿐐󿐃 1, shedy 󿐊󿐏󿐆󿐉󿐗 otar 󿐔󿐣󿐐󿐃 1 | 須待 must + treat (9), 瑞大 felicitous omen + big (8), 歲大 year + big (7), 扇大 fan + big (6), 水迺 water + then (6), 暑大 hot + big (6) |  
 | 元 麻 | 1 (1.5) | ain 󿐐󿐀󿐁 dar 󿐉󿐐󿐃 1, aindar 󿐐󿐀󿐁󿐉󿐐󿐃 1 | 言罵 words + accuse (7), 猿馬 ape + horse (5) |  
+| 經 水 | 10 (14.9) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 6, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 1 | 經水 classic works + water (23), 今雖 now + although (19), 今歲 now + year (9), 竟算 finally + count (5), 精銳 essence + sharp (4), 經睡 classic works + sleep (3) |  
+| 精 水 | 10 (14.9) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 6, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 2, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 1 | 經水 classic works + water (23), 清水 clear + water (22), 今雖 now + although (19), 正睡 right + sleep (9), 今歲 now + year (9), 淨水 pure + water (8) |  
 | 末 末 | 1 (1.5) | dal 󿐉󿐐󿐚 dal 󿐉󿐐󿐚 1, daldal 󿐉󿐐󿐚󿐉󿐐󿐚 1 | 默默 silent + silent (36), 抹抹 smear + smear (6) |  
 | 末 麥 | 1 (1.5) | dal 󿐉󿐐󿐚 dal 󿐉󿐐󿐚 1, daldal 󿐉󿐐󿐚󿐉󿐐󿐚 1 | none |  
 | 麥 末 | 1 (1.5) | dal 󿐉󿐐󿐚 dal 󿐉󿐐󿐚 1, daldal 󿐉󿐐󿐚󿐉󿐐󿐚 1 | none |  
@@ -3131,6 +3238,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 穀 焉 | 1 (1.7) | okolaiin 󿐔󿐢󿐔󿐚󿐐󿐀󿐀󿐁 2, okol 󿐔󿐢󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 1 | 各以 each + by means of (13), 穀以 corn + by means of (8), 各依 each + rely on (6) |  
 | 星 一 | 14 (23.5) | chey 󿐌󿐏󿐆󿐗 ol 󿐔󿐚 5, chedy 󿐌󿐏󿐆󿐉󿐗 ol 󿐔󿐚 5, chey 󿐌󿐏󿐆󿐗 or 󿐔󿐃 2 | 成一 completed + one (40), 升日 arise + sun (29), 成日 completed + sun (24), 僧亦 Buddhist priest + also (6), 心益 heart + profit (3) |  
 | 下 上 | 2 (3.4) | alchdy 󿐐󿐚󿐌󿐏󿐉󿐗 2, ar 󿐐󿐃 chdy 󿐌󿐏󿐉󿐗 1, al 󿐐󿐚 chdy 󿐌󿐏󿐉󿐗 1 | 何嘗 what + taste (34), 下相 under + mutual (20), 下祥 under + good luck (9), 寫上 write + top (9), 下床 under + bed (8), 呵常 scold + common (8) |  
+| 五 生 | 1 (1.7) | ysheedy 󿐗󿐊󿐏󿐆󿐆󿐉󿐗 5, y 󿐗 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 1 | 五升 five + arise (23), 故生 ancient + life (10), 俱盛 all + abundant (9), 誤傷 err + wound (6), 顧性 look back + nature (6), 五傷 five + wound (5) |  
 | 五 米 | 3 (5.1) | ydar 󿐗󿐉󿐐󿐃 5, ydair 󿐗󿐉󿐐󿐀󿐃 3, dy 󿐉󿐗 dar 󿐉󿐐󿐃 2 | 五味 five + taste (59), 御妹 drive + younger sister (13), 五枚 five + stalk of shrub (7), 故未 ancient + not yet (4), 愚迷 stupid + bewitch (4) |  
 | 毒 浴 | 1 (1.7) | otol 󿐔󿐣󿐔󿐚 ol 󿐔󿐚 1, otolol 󿐔󿐣󿐔󿐚󿐔󿐚 1, qotolol 󿐝󿐔󿐣󿐔󿐚󿐔󿐚 1 | none |  
 | 人 年 | 17 (29.0) | daiin 󿐉󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 11, dain 󿐉󿐐󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 6, daiindaiin 󿐉󿐐󿐀󿐀󿐁󿐉󿐐󿐀󿐀󿐁 1 | 人呢 man + interrogative or empha (37), 人連 man + join (35), 人原 man + source (33), 任你 trust to + you (9), 仁義 humaneness + right conduct (7), 因年 cause + year (7) |  
@@ -3145,6 +3253,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 穀 是 | 1 (1.8) | qokol 󿐝󿐔󿐢󿐔󿐚 s 󿐊 1, okols 󿐔󿐢󿐔󿐚󿐊 1 | 各自 each + self (143), 國師 nation + teacher (43), 各持 each + sustain (8) |  
 | 穀 四 | 1 (1.8) | qokol 󿐝󿐔󿐢󿐔󿐚 s 󿐊 1, okols 󿐔󿐢󿐔󿐚󿐊 1 | 國師 nation + teacher (43), 各使 each + cause (5), 各司 each + take charge of (4) |  
 | 水 星 | 14 (24.9) | shedy 󿐊󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 8, shedy 󿐊󿐏󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 4, shey 󿐊󿐏󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 水性 water + nature (12), 歲星 year + a star (10), 睡醒 sleep + wake up (7), 水聲 water + sound (6), 酸辛 tart + bitter (5), 誰先 who + first (5) |  
+| 生 一 | 2 (3.6) | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1, sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 or 󿐔󿐃 1, shodyol 󿐊󿐏󿐔󿐉󿐗󿐔󿐚 1 | 身一 body + one (177), 生日 life + sun (90), 成一 completed + one (40), 身益 body + profit (12), 損一 diminish + one (5), 損益 diminish + profit (3) |  
 | 浴 朱 | 3 (5.3) | olky 󿐔󿐚󿐢󿐗 20, qolky 󿐝󿐔󿐚󿐢󿐗 4, ol 󿐔󿐚 qoky 󿐝󿐔󿐢󿐗 2 | 月之 moon + marks preceding phrase (46), 欲知 desire + know (19), 曰諸 say + several (15), 月主 moon + master (10), 欲作 desire + make (10), 育之 produce + marks preceding phrase (7) |  
 | 虎 名 | 1 (1.8) | chodair 󿐌󿐏󿐔󿐉󿐐󿐀󿐃 2, chol 󿐌󿐏󿐔󿐚 dair 󿐉󿐐󿐀󿐃 1 | 虛名 false + name (15), 苦命 bitter + life (6) |  
 | 虎 命 | 1 (1.8) | chodair 󿐌󿐏󿐔󿐉󿐐󿐀󿐃 2, chol 󿐌󿐏󿐔󿐚 dair 󿐉󿐐󿐀󿐃 1 | 苦命 bitter + life (6) |  
@@ -3189,7 +3298,11 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 錢 年 | 4 (8.2) | kaiin 󿐢󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 2, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 2 | 千年 thousand + year (52), 前年 in front + year (38), 錢你 money + you (12), 前言 in front + words (10), 錢呢 money + interrogative or empha (6), 錢連 money + join (3) |  
 | 根 年 | 4 (8.2) | kaiin 󿐢󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 2, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 2 | 根源 root + spring (11), 近年 near + year (7), 根捻 root + to twist or nip with t (3), 京原 capital city + source (3) |  
 | 一 無 | 2 (4.1) | ol 󿐔󿐚 dol 󿐉󿐔󿐚 2, oldor 󿐔󿐚󿐉󿐔󿐃 2 | 一步 one + step (68), 亦無 also + negative (29), 一摸 one + gently touch with hand (23), 一壺 one + jar (11), 日戊 sun + 5th heavenly stem (6), 日暮 sun + evening (6) |  
+| 經 浴 | 6 (12.4) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qol 󿐝󿐔󿐚 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1, keedy 󿐢󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1 | 擎玉 lift up + jade (5), 金欲 gold + desire (4), 今越 now + exceed (3), 金疫 gold + epidemic (3) |  
+| 精 浴 | 6 (12.4) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qol 󿐝󿐔󿐚 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1, keedy 󿐢󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1 | 正欲 right + desire (42), 金欲 gold + desire (4), 今越 now + exceed (3), 金疫 gold + epidemic (3) |  
 | 一 武 | 4 (8.3) | oldy 󿐔󿐚󿐉󿐗 28, ol 󿐔󿐚 dy 󿐉󿐗 2, ol 󿐔󿐚 dol 󿐉󿐔󿐚 2 | 一壺 one + jar (11), 溢於 overflow + in (8), 日戊 sun + 5th heavenly stem (6), 日暮 sun + evening (6) |  
+| 雨 經 | 2 (4.2) | or 󿐔󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, oykeedy 󿐔󿐗󿐢󿐆󿐆󿐉󿐗 1 | 已經 already + classic works (211), 於經 in + classic works (46), 以經 by means of + classic works (22), 魚精 fish + essence (13), 於筋 in + muscles (10), 于今 in + now (5) |  
+| 雨 精 | 2 (4.2) | or 󿐔󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 2, oykeedy 󿐔󿐗󿐢󿐆󿐆󿐉󿐗 1 | 於經 in + classic works (46), 已進 already + advance (14), 魚精 fish + essence (13), 與正 and + right (13), 於筋 in + muscles (10), 如珍 if + precious (7) |  
 | 熟 是 | 1 (2.1) | shol 󿐊󿐏󿐔󿐚 s 󿐊 1, shols 󿐊󿐏󿐔󿐚󿐊 1 | 識時 recognize + time (5), 速死 quick + die (3) |  
 | 熟 四 | 1 (2.1) | shol 󿐊󿐏󿐔󿐚 s 󿐊 1, shols 󿐊󿐏󿐔󿐚󿐊 1 | 識時 recognize + time (5), 速死 quick + die (3) |  
 | 食 是 | 1 (2.1) | shol 󿐊󿐏󿐔󿐚 s 󿐊 1, shols 󿐊󿐏󿐔󿐚󿐊 1 | 四時 four + time (145), 已是 already + indeed (76), 是死 indeed + die (48), 須是 must + indeed (43), 實是 real + indeed (33), 是素 indeed + white (15) |  
@@ -3215,13 +3328,13 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雞 唔 | 1 (2.2) | qokey 󿐝󿐔󿐢󿐆󿐗 dy 󿐉󿐗 1, okeeydy 󿐔󿐢󿐆󿐆󿐗󿐉󿐗 1 | none |  
 | 雞 午 | 1 (2.2) | qokey 󿐝󿐔󿐢󿐆󿐗 dy 󿐉󿐗 1, okeeydy 󿐔󿐢󿐆󿐆󿐗󿐉󿐗 1 | 姐和 elder sister + harmony (23), 幾何 how many + what (21), 既無 already + negative (11), 個魚 numerary adjunct + fish (9), 個漁 numerary adjunct + to fish (4), 既和 already + harmony (3) |  
 | 雞 黃 | 1 (2.2) | qokey 󿐝󿐔󿐢󿐆󿐗 dy 󿐉󿐗 1, okeeydy 󿐔󿐢󿐆󿐆󿐗󿐉󿐗 1 | 見王 see + king (70), 已黃 already + yellow (4) |  
-| 光 浴 | 5 (11.2) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qol 󿐝󿐔󿐚 4, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 ol 󿐔󿐚 1, okeedyqol 󿐔󿐢󿐆󿐆󿐉󿐗󿐝󿐔󿐚 1 | 光月 light + moon (4) |  
 | 是 那 | 2 (4.5) | s 󿐊 dal 󿐉󿐐󿐚 1, s 󿐊 dar 󿐉󿐐󿐃 1, sdal 󿐊󿐉󿐐󿐚 1 | 是那 indeed + that (592), 住那 reside + that (45), 時拿 time + take (17), 是哪 indeed + which (7), 廝打 servant + strike (7), 住拿 reside + take (6) |  
 | 四 那 | 2 (4.5) | s 󿐊 dal 󿐉󿐐󿐚 1, s 󿐊 dar 󿐉󿐐󿐃 1, sdal 󿐊󿐉󿐐󿐚 1 | 是那 indeed + that (592), 時拿 time + take (17), 是哪 indeed + which (7), 廝打 servant + strike (7), 士打 scholar + strike (5), 試那 test + that (4) |  
 | 浴 雀 | 2 (4.5) | ol 󿐔󿐚 chol 󿐌󿐏󿐔󿐚 2, olchal 󿐔󿐚󿐌󿐏󿐐󿐚 1 | 欲作 desire + make (10) |  
 | 一 米 | 4 (9.1) | oldar 󿐔󿐚󿐉󿐐󿐃 6, ol 󿐔󿐚 dar 󿐉󿐐󿐃 3, ol 󿐔󿐚 dair 󿐉󿐐󿐀󿐃 1 | 一面 one + face (849), 一味 one + taste (43), 一枚 one + stalk of shrub (27), 一瓶 one + jug (9), 乙未 second + not yet (5), 亦微 also + small (3) |  
 | 毒 一 | 1 (2.3) | otol 󿐔󿐣󿐔󿐚 ol 󿐔󿐚 1, otolol 󿐔󿐣󿐔󿐚󿐔󿐚 1, qotolol 󿐝󿐔󿐣󿐔󿐚󿐔󿐚 1 | 頭一 head + one (196), 毒日 poison + sun (3) |  
 | 疼 下 | 1 (2.3) | otedy 󿐔󿐣󿐆󿐉󿐗 ar 󿐐󿐃 1, otedyar 󿐔󿐣󿐆󿐉󿐗󿐐󿐃 1 | 聽下 hear + under (99), 疼的 aches + possessive (34), 程的 journey + possessive (4) |  
+| 湯 下 | 1 (2.3) | otedy 󿐔󿐣󿐆󿐉󿐗 ar 󿐐󿐃 1, otedyar 󿐔󿐣󿐆󿐉󿐗󿐐󿐃 1 | 當下 bear + under (74), 躺下 lie down + under (17), 湯下 hot water + under (8), 燙的 scald + possessive (7), 堂下 hall + under (4) |  
 | 下 未 | 1 (2.3) | aldy 󿐐󿐚󿐉󿐗 11, al 󿐐󿐚 dy 󿐉󿐗 1 | 下無 under + negative (39), 的美 possessive + beautiful (10), 何菩 what + herb (8), 的米 possessive + hulled or husked uncoo (6), 下圍 under + surround (3) |  
 | 下 唔 | 1 (2.3) | aldy 󿐐󿐚󿐉󿐗 11, al 󿐐󿐚 dy 󿐉󿐗 1 | none |  
 | 下 午 | 1 (2.3) | aldy 󿐐󿐚󿐉󿐗 11, al 󿐐󿐚 dy 󿐉󿐗 1 | 的姑 possessive + father's sister (60), 下無 under + negative (39), 何悟 what + to apprehend (4), 下御 under + drive (4), 下禍 under + misfortune (3), 寫無 write + negative (3) |  
@@ -3240,6 +3353,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 下 紅 | 1 (2.5) | al 󿐐󿐚 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 1, archeody 󿐐󿐃󿐌󿐏󿐆󿐔󿐉󿐗 1 | 下胸 under + breast (8), 的洪 possessive + vast (7), 下峰 under + peak (3) |  
 | 星 五 | 4 (10.1) | chedy 󿐌󿐏󿐆󿐉󿐗 dy 󿐉󿐗 3, chedy 󿐌󿐏󿐆󿐉󿐗 y 󿐗 1, chedydy 󿐌󿐏󿐆󿐉󿐗󿐉󿐗 1 | 醒悟 wake up + to apprehend (10), 成賈 completed + merchant (10), 姓賈 one's family name + merchant (8), 勝故 victory + ancient (7), 盛故 abundant + ancient (6), 心窩 heart + nest (5) |  
 | 疼 也 | 1 (2.6) | otedy 󿐔󿐣󿐆󿐉󿐗 ar 󿐐󿐃 1, otedyar 󿐔󿐣󿐆󿐉󿐗󿐐󿐃 1 | 痛也 pain + also (22) |  
+| 湯 也 | 1 (2.6) | otedy 󿐔󿐣󿐆󿐉󿐗 ar 󿐐󿐃 1, otedyar 󿐔󿐣󿐆󿐉󿐗󿐐󿐃 1 | 當夜 bear + night (14) |  
 | 未 錢 | 1 (2.6) | dykaiin 󿐉󿐗󿐢󿐐󿐀󿐀󿐁 3, dy 󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 無錢 negative + money (6), 未遷 not yet + move (4), 未全 not yet + maintain (3) |  
 | 未 根 | 1 (2.6) | dykaiin 󿐉󿐗󿐢󿐐󿐀󿐀󿐁 3, dy 󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | 母听 mother + hear (83), 媽听 mother + hear (36), 未見 not yet + see (27), 無根 negative + root (15), 姥听 maternal grandmother + hear (12), 未听 not yet + hear (8) |  
 | 唔 錢 | 1 (2.6) | dykaiin 󿐉󿐗󿐢󿐐󿐀󿐀󿐁 3, dy 󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 1 | none |  
@@ -3285,9 +3399,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 一 月 | 2 (7.5) | ol 󿐔󿐚 qokar 󿐝󿐔󿐢󿐐󿐃 2, olokar 󿐔󿐚󿐔󿐢󿐐󿐃 1 | 日月 sun + moon (78), 一月 one + moon (43), 一穴 one + cave (5), 日越 sun + exceed (3) |  
 | 五 天 | 1 (3.8) | y 󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 1, yotaiin 󿐗󿐔󿐣󿐐󿐀󿐀󿐁 1 | 歸天 return + sky (7) |  
 | 雨 年 | 2 (7.7) | or 󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 2, ordaiin 󿐔󿐃󿐉󿐐󿐀󿐀󿐁 1 | 與你 and + you (295), 依言 rely on + words (58), 与你 and + you (34), 以言 by means of + words (29), 余願 I + desire (14), 餘年 surplus + year (11) |  
-| 湯 下 | 1 (3.9) | otedy 󿐔󿐣󿐆󿐉󿐗 ar 󿐐󿐃 1, otedyar 󿐔󿐣󿐆󿐉󿐗󿐐󿐃 1 | 當下 bear + under (74), 躺下 lie down + under (17), 湯下 hot water + under (8), 燙的 scald + possessive (7), 堂下 hall + under (4) |  
 | 所 年 | 1 (4.3) | shodaiin 󿐊󿐏󿐔󿐉󿐐󿐀󿐀󿐁 24, sho 󿐊󿐏󿐔 daiin 󿐉󿐐󿐀󿐀󿐁 1 | 訴你 accuse + you (89), 使然 cause + yes (39), 所宜 place + suitable (15), 所言 place + words (14), 四年 four + year (12), 數年 number + year (11) |  
-| 湯 也 | 1 (4.4) | otedy 󿐔󿐣󿐆󿐉󿐗 ar 󿐐󿐃 1, otedyar 󿐔󿐣󿐆󿐉󿐗󿐐󿐃 1 | 當夜 bear + night (14) |  
 | 未 星 | 1 (4.5) | dychedy 󿐉󿐗󿐌󿐏󿐆󿐉󿐗 2, dy 󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 味辛 taste + bitter (104), 無聲 negative + sound (23), 母生 mother + life (13), 未成 not yet + completed (9), 未醒 not yet + wake up (8), 母姓 mother + one's family name (5) |  
 | 唔 星 | 1 (4.5) | dychedy 󿐉󿐗󿐌󿐏󿐆󿐉󿐗 2, dy 󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 1 | none |  
 | 午 星 | 1 (4.5) | dychedy 󿐉󿐗󿐌󿐏󿐆󿐉󿐗 2, dy 󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 1 | 無心 negative + heart (43), 五升 five + arise (23), 俱盛 all + abundant (9), 顧性 look back + nature (6), 無信 negative + trust (6), 歸省 return + province (5) |  
@@ -3383,6 +3495,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 周 風 | 0 (0.0) | chopchedy 󿐌󿐏󿐔󿐡󿐌󿐏󿐆󿐉󿐗 1 | 走鳳 walk + male phoenix (10), 就封 just + letter (5), 就瘋 just + crazy (4), 酒風 wine + wind (3), 酒放 wine + put (3), 咒慌 curse + nervous (3) |  
 | 周 雨 | 0 (0.6) | choor 󿐌󿐏󿐔󿐔󿐃 2 | 咒語 curse + language (77), 就如 just + if (64), 就與 just + and (25), 周姨 Zhou dynasty + mother/wife's sister (12), 周圍 Zhou dynasty + surround (10), 走於 walk + in (9) |  
 | 周 暖 | 0 (0.5) | chodain 󿐌󿐏󿐔󿐉󿐐󿐀󿐁 8 | 綢緞 silk cloth + satin (5) |  
+| 周 經 | 0 (0.3) | chokeedy 󿐌󿐏󿐔󿐢󿐆󿐆󿐉󿐗 2 | 走進 walk + advance (53), 走筋 walk + muscles (4) |  
+| 周 精 | 0 (0.3) | chokeedy 󿐌󿐏󿐔󿐢󿐆󿐆󿐉󿐗 2 | 走進 walk + advance (53), 走將 walk + will (24), 周正 Zhou dynasty + right (4), 走筋 walk + muscles (4) |  
 | 周 火 | 0 (0.9) | chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | none |  
 | 周 和 | 0 (0.9) | chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 就和 just + harmony (29), 洲無 continent + negative (3) |  
 | 虎 先 | 0 (1.7) | chosaiin 󿐌󿐏󿐔󿐊󿐐󿐀󿐀󿐁 2 | 護身 protect + body (10), 虎先 tiger + first (6), 父先 father + first (6), 苦先 bitter + first (3), 苦善 bitter + good (3) |  
@@ -3430,6 +3544,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 武 風 | 0 (0.3) | dolfchedy 󿐉󿐔󿐚󿐠󿐌󿐏󿐆󿐉󿐗 1 | 惡風 evil + wind (36), 於風 in + wind (33), 冒風 risk + wind (3) |  
 | 木 風 | 0 (0.1) | dolfchedy 󿐉󿐔󿐚󿐠󿐌󿐏󿐆󿐉󿐗 1 | none |  
 | 無 風 | 0 (0.1) | dolfchedy 󿐉󿐔󿐚󿐠󿐌󿐏󿐆󿐉󿐗 1 | 無妨 negative + interfere with (22), 無防 negative + defend (3), 冒風 risk + wind (3) |  
+| 木 經 | 0 (1.0) | dolkeedy 󿐉󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 目今 eye + now (21), 莫驚 do not + frighten (3) |  
+| 木 精 | 0 (1.0) | dolkeedy 󿐉󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 目今 eye + now (21), 莫驚 do not + frighten (3) |  
+| 無 經 | 0 (1.4) | dolkeedy 󿐉󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 無精 negative + essence (15), 未經 not yet + classic works (8), 何禁 what + restrict (7), 婦進 married women + advance (5), 胡敬 recklessly + respect (5), 霧徑 fog + narrow path (4) |  
+| 無 精 | 0 (1.4) | dolkeedy 󿐉󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 無精 negative + essence (15), 母正 mother + right (14), 武將 military + will (11), 何禁 what + restrict (7), 卯正 fourth earthly branch + right (6), 無葬 negative + bury (6) |  
 | 武 起 | 0 (1.3) | dolcheey 󿐉󿐔󿐚󿐌󿐏󿐆󿐆󿐗 1 | 何氣 what + air (37), 何且 what + moreover (33), 惡氣 evil + air (22), 於氣 in + air (19), 和气 harmony + steam (17), 母喜 mother + like (12) |  
 | 木 起 | 0 (0.4) | dolcheey 󿐉󿐔󿐚󿐌󿐏󿐆󿐆󿐗 1 | 目系 eye + system (12), 木氣 tree + air (4), 木器 tree + receptacle (4) |  
 | 武 勺 | 0 (1.0) | dolsheol 󿐉󿐔󿐚󿐊󿐏󿐆󿐔󿐚 1 | 無跡 negative + search (6), 無俗 negative + social customs (4) |  
@@ -3479,6 +3597,12 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 不 人 | 0 (0.6) | poldaiin 󿐡󿐔󿐚󿐉󿐐󿐀󿐀󿐁 1 | 不成 no + completed (319), 婦人 married women + man (116), 不認 no + recognize (103), 不忍 no + endure (57), 不仁 no + humaneness (39), 不盛 no + abundant (24) |  
 | 不 年 | 0 (0.5) | poldaiin 󿐡󿐔󿐚󿐉󿐐󿐀󿐀󿐁 1 | 不然 no + yes (166), 不言 no + words (141), 不愿 no + sincere (51), 不宜 no + suitable (12), 不嚴 no + strict (10) |  
 | 佛 上 | 0 (0.1) | polchdy 󿐡󿐔󿐚󿐌󿐏󿐉󿐗 2, polshdy 󿐡󿐔󿐚󿐊󿐏󿐉󿐗 1 | 佛像 Buddha + a picture (21), 忽想 suddenly + think (11) |  
+| 北 經 | 0 (0.7) | polkeedy 󿐡󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | none |  
+| 北 精 | 0 (0.7) | polkeedy 󿐡󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 北靜 north + quiet (52) |  
+| 佛 經 | 0 (0.4) | polkeedy 󿐡󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 物盡 thing + exhaust (8) |  
+| 佛 精 | 0 (0.4) | polkeedy 󿐡󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 物盡 thing + exhaust (8) |  
+| 不 經 | 0 (0.6) | polkeedy 󿐡󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 不盡 no + exhaust (170), 畢竟 end + finally (104), 不禁 no + restrict (65), 不記 no + record (19), 不敬 no + respect (11), 不謹 no + prudent (8) |  
+| 不 精 | 0 (0.6) | polkeedy 󿐡󿐔󿐚󿐢󿐆󿐆󿐉󿐗 1 | 不盡 no + exhaust (170), 不禁 no + restrict (65), 不清 no + clear (35), 不爭 no + to dispute (12), 不敬 no + respect (11), 不謹 no + prudent (8) |  
 | 佛 火 | 0 (0.1) | polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 物化 thing + change (4) |  
 | 佛 和 | 0 (0.1) | polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 物何 thing + what (9), 物化 thing + change (4) |  
 | 北 熟 | 0 (0.1) | polshol 󿐡󿐔󿐚󿐊󿐏󿐔󿐚 1 | none |  
@@ -3535,13 +3659,13 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 度 西 | 0 (0.0) | oteeosy 󿐔󿐣󿐆󿐆󿐔󿐊󿐗 1 | 到西 go to + west (38), 度使 degree + cause (10), 賭賽 bet + compete (8), 度四 degree + four (4), 度數 degree + number (3), 都洗 metropolis + wash (3) |  
 | 馬 南 | 0 (0.7) | dardam 󿐉󿐐󿐃󿐉󿐐󿐄 1 | none |  
 | 麻 疼 | 0 (1.7) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | 馬同 horse + same (8), 媽同 mother + same (5) |  
-| 麻 湯 | 0 (2.6) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | none |  
+| 麻 湯 | 0 (1.7) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | none |  
 | 米 疼 | 0 (1.2) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | 微動 small + move (3) |  
-| 米 湯 | 0 (1.9) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | 米湯 hulled or husked uncoo + hot water (4) |  
+| 米 湯 | 0 (1.2) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | 米湯 hulled or husked uncoo + hot water (4) |  
 | 馬 疼 | 0 (1.0) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | 馬同 horse + same (8), 媽同 mother + same (5) |  
-| 馬 湯 | 0 (1.5) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | none |  
+| 馬 湯 | 0 (1.0) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | none |  
 | 那 疼 | 0 (1.8) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | 那洞 that + cave (43), 那童 that + child (25), 那廳 that + hall (3), 那銅 that + copper (3) |  
-| 那 湯 | 0 (2.7) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | 那唐 that + Tang dynasty (53) |  
+| 那 湯 | 0 (1.8) | darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗 1 | 那唐 that + Tang dynasty (53) |  
 | 馬 濕 | 0 (0.8) | darshy 󿐉󿐐󿐃󿐊󿐏󿐗 1 | 魔十 demon + ten (4) |  
 | 馬 時 | 0 (0.8) | darshy 󿐉󿐐󿐃󿐊󿐏󿐗 1 | 馬四 horse + four (7), 媽使 mother + cause (3), 媽素 mother + white (3) |  
 | 麻 朱 | 0 (3.7) | dalky 󿐉󿐐󿐚󿐢󿐗 2, daloky 󿐉󿐐󿐚󿐔󿐢󿐗 1 | 罵著 accuse + manifest (12), 麼祖 interrogative final pa + ancestor (5), 麻子 hemp + offspring (4), 魔作 demon + make (4), 魔主 demon + master (3) |  
@@ -3582,7 +3706,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 土 四 | 0 (0.0) | otos 󿐔󿐣󿐔󿐊 2 | 徒四 disciple + four (24), 兔死 rabbit + die (5) |  
 | 土 然 | 0 (0.0) | otoraiin 󿐔󿐣󿐔󿐃󿐐󿐀󿐀󿐁 1 | 吐涎 vomit + saliva (4), 桃宴 peach + to entertain (4), 土遠 soil + distant (3) |  
 | 風 本 | 0 (0.0) | fchedypaiin 󿐠󿐌󿐏󿐆󿐉󿐗󿐡󿐐󿐀󿐀󿐁 1 | none |  
-| 佛 生 | 0 (0.0) | folshody 󿐠󿐔󿐚󿐊󿐏󿐔󿐉󿐗 1 | 物生 thing + life (9), 佛僧 Buddha + Buddhist priest (4), 物盛 thing + abundant (3) |  
 | 佛 升 | 0 (0.0) | folshody 󿐠󿐔󿐚󿐊󿐏󿐔󿐉󿐗 1 | 物生 thing + life (9), 佛僧 Buddha + Buddhist priest (4) |  
 | 不 暗 | 0 (0.1) | oparam 󿐔󿐡󿐐󿐃󿐐󿐄 1 | 不應 no + should (53) |  
 | 無 元 | 0 (0.4) | dorain 󿐉󿐔󿐃󿐐󿐀󿐁 1 | 無言 negative + words (36), 無緣 negative + hem (21), 蕪苑 luxurious growth of we + pasture (20), 無觀 negative + see (4), 無關 negative + frontier pass (4), 未關 not yet + frontier pass (4) |  
@@ -3608,7 +3731,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 五 風 | 0 (0.5) | ypchedy 󿐗󿐡󿐌󿐏󿐆󿐉󿐗 12, yfchedy 󿐗󿐠󿐌󿐏󿐆󿐉󿐗 1 | 五鳳 five + male phoenix (15), 故風 ancient + wind (8), 古風 old + wind (6), 吾奉 i + offer (5), 遇風 meet + wind (4) |  
 | 五 所 | 0 (2.0) | ysho 󿐗󿐊󿐏󿐔 4 | 鬼使 ghost + cause (33), 五歲 five + year (22), 吾師 i + teacher (13), 姑蘇 father's sister + revive (9), 歸西 return + west (8), 語使 language + cause (4) |  
 | 五 疼 | 0 (1.5) | yotedy 󿐗󿐔󿐣󿐆󿐉󿐗 1 | 舉動 raise + move (8) |  
-| 五 湯 | 0 (2.4) | yotedy 󿐗󿐔󿐣󿐆󿐉󿐗 1 | 古傳 old + summon (4), 窩湯 nest + hot water (3) |  
+| 五 湯 | 0 (1.5) | yotedy 󿐗󿐔󿐣󿐆󿐉󿐗 1 | 古傳 old + summon (4), 窩湯 nest + hot water (3) |  
 | 五 蒂 | 0 (1.9) | ycthy 󿐗󿐌󿐣󿐏󿐗 1 | 故知 ancient + know (29), 故治 ancient + govern (7) |  
 | 五 濕 | 0 (1.6) | yshy 󿐗󿐊󿐏󿐗 1 | 五十 five + ten (160), 語襲 language + raid (4) |  
 | 五 時 | 0 (1.6) | yshy 󿐗󿐊󿐏󿐗 1 | 賈瑞 merchant + felicitous omen (73), 俱是 all + indeed (42), 鬼祟 ghost + evil spirit (20), 吾師 i + teacher (13), 午時 seventh earthly branch + time (12), 固是 to become solid + indeed (9) |  
@@ -3648,6 +3771,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 所 加 | 0 (0.1) | shokar 󿐊󿐏󿐔󿐢󿐐󿐃 3 | 四個 four + numerary adjunct (183), 事我 affair + our (111), 使個 cause + numerary adjunct (72), 訴賈 accuse + merchant (19), 世家 generation + house (11), 書架 book + rack (7) |  
 | 熟 浴 | 0 (2.0) | sholol 󿐊󿐏󿐔󿐚󿐔󿐚 1 | none |  
 | 食 浴 | 0 (2.0) | sholol 󿐊󿐏󿐔󿐚󿐔󿐚 1 | 日月 sun + moon (78), 十月 ten + moon (21), 余欲 I + desire (6), 息肉 rest + flesh (5), 食亦 eat + also (4), 惜玉 pity + jade (4) |  
+| 熟 經 | 0 (1.0) | sholkeedy 󿐊󿐏󿐔󿐚󿐢󿐆󿐆󿐉󿐗 2 | 色更 color + more (5) |  
+| 熟 精 | 0 (1.0) | sholkeedy 󿐊󿐏󿐔󿐚󿐢󿐆󿐆󿐉󿐗 2 | none |  
+| 食 經 | 0 (1.0) | sholkeedy 󿐊󿐏󿐔󿐚󿐢󿐆󿐆󿐉󿐗 2 | 已經 already + classic works (211), 日進 sun + advance (23), 以經 by means of + classic works (22), 十斤 ten + a catty (14), 日竟 sun + finally (10), 食頃 eat + a moment (9) |  
+| 食 精 | 0 (1.0) | sholkeedy 󿐊󿐏󿐔󿐚󿐢󿐆󿐆󿐉󿐗 2 | 是正 indeed + right (95), 日進 sun + advance (23), 已將 already + will (22), 時正 time + right (21), 十斤 ten + a catty (14), 獅精 lion + essence (13) |  
 | 熟 加 | 0 (0.2) | sholkar 󿐊󿐏󿐔󿐚󿐢󿐐󿐃 1 | 釋教 interpret + teach (5), 俗家 social customs + house (5) |  
 | 食 加 | 0 (0.2) | sholkar 󿐊󿐏󿐔󿐚󿐢󿐐󿐃 1 | 日家 sun + house (46), 是假 indeed + falsehood (45), 識我 recognize + our (9), 以假 by means of + falsehood (5), 是佳 indeed + good (4), 日加 sun + add to (3) |  
 | 勺 南 | 0 (0.2) | sheoldam 󿐊󿐏󿐆󿐔󿐚󿐉󿐐󿐄 1 | none |  
@@ -3796,18 +3923,16 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 加 唔 | 0 (0.3) | kardy 󿐢󿐐󿐃󿐉󿐗 1 | none |  
 | 加 午 | 0 (0.3) | kardy 󿐢󿐐󿐃󿐉󿐗 1 | 家務 house + affairs (26), 皆無 all + negative (14), 駕霧 to drive + fog (14), 皆何 all + what (11), 個箍 numerary adjunct + hoop (11), 解何 loosen + what (9) |  
 | 加 黃 | 0 (0.3) | kardy 󿐢󿐐󿐃󿐉󿐗 1 | 鵝黃 goose + yellow (11), 家兄 house + elder brother (10), 個幌 numerary adjunct + curtain (5), 我荒 our + wasteland (5), 戒望 warn + to look at (3), 個荒 numerary adjunct + wasteland (3) |  
-| 生 浴 | 0 (0.6) | shodyol 󿐊󿐏󿐔󿐉󿐗󿐔󿐚 1 | 生肉 life + flesh (5), 深欲 deep + desire (3) |  
-| 生 一 | 0 (1.0) | shodyol 󿐊󿐏󿐔󿐉󿐗󿐔󿐚 1 | 身一 body + one (177), 生日 life + sun (90), 成一 completed + one (40), 身益 body + profit (12), 損一 diminish + one (5), 損益 diminish + profit (3) |  
 | 升 浴 | 0 (0.6) | shodyol 󿐊󿐏󿐔󿐉󿐗󿐔󿐚 1 | 僧亦 Buddhist priest + also (6), 深欲 deep + desire (3), 成郁 completed + sweet smelling (3) |  
 | 升 一 | 0 (1.0) | shodyol 󿐊󿐏󿐔󿐉󿐗󿐔󿐚 1 | 身一 body + one (177), 成一 completed + one (40), 升日 arise + sun (29), 成日 completed + sun (24), 身益 body + profit (12), 損一 diminish + one (5) |  
 
 ## Do the pairs agree as a whole?  
-Attraction between the 95 words in Voynich against attraction between their homonym groups in Chinese; p = share of 2000 random ways to deal the characters to the words that agree at least as well.  
+Attraction between the 97 words in Voynich against attraction between their homonym groups in Chinese; p = share of 2000 random ways to deal the characters to the words that agree at least as well.  
 | Dialect | Correlation | p |  
 |---|---|---|  
-| Min (Taiwan) | -0.00 | 0.84 |  
-| Wu (Shanghai) | -0.01 | 0.96 |  
-| Hakka (Meixian, 1900s) | +0.01 | 0.26 |  
-| Cantonese | -0.01 | 0.95 |  
-| Tang | -0.00 | 0.74 |  
-| Dunhuang | -0.00 | 0.84 |  
+| Min (Taiwan) | -0.01 | 0.87 |  
+| Wu (Shanghai) | -0.02 | 0.97 |  
+| Hakka (Meixian, 1900s) | +0.02 | 0.20 |  
+| Cantonese | -0.01 | 0.89 |  
+| Tang | +0.00 | 0.67 |  
+| Dunhuang | -0.00 | 0.81 |  

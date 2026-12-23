@@ -38,8 +38,8 @@ INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in 
 VOWELS = {"a": "a", "ai": "ia", "o": O_SOUND, "e": "ə", "ee": E_OR_I, "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps); ai = ia, the a/i flip as in aiin = ian (user 2026-12-23)
 SYLLABLE_BREAK = "·"
 # word endings read as one rhyme (sound_classes.py coda_rhymes, consolidated with the user 2026-12-21); longest first
-RHYME_ENDINGS = [(("ee", "dy"), "uang"), (("e", "dy"), "eng"), (("o", "dy"), "eng"), (("a", "iin"), "ian"),
-                 (("a", "in"), "uan"), (("g",), "uang")]  # pinyin spelling (user 2026-12-23)
+RHYME_ENDINGS = [(("ee", "dy"), E_OR_I + "ng"), (("e", "dy"), "eng"), (("o", "dy"), "eng"), (("a", "iin"), "ian"),
+                 (("a", "in"), "uan"), (("g",), "uang")]  # pinyin spelling (user 2026-12-23); eedy = E + ng, uang dropped as too rare (user 2026-12-23)
 BARE_NG = "iang"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
 ZERO_ONSET = {"ia": "ya", "ian": "yan", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
