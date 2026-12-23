@@ -92,3 +92,8 @@ Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/sl
 - This explains all three parts. ∟ would be a foreign (Latin) letter, which fits its hapax status. It also explains why the sign has no 󿐃, the f49v "2": the word is written out, not the numeral.  
 - Against: the script's own l is 󿐚 (EVA l), so the writer would have used a foreign letter in this one place. As speech, 二五 (from the multiplication chant) is more idiomatic than 兩五.  
 - Status: (U) best reading so far. It replaces 偶/二 above, because those leave ∟ unexplained.  
+
+## The multiplication chant 九九歌 as a source (C from memory, 2026-12-23)  
+- Very old: Qin bamboo slips from Liye (about 220 BC) already carry the table. Early versions start at 九九八十一, hence the name. It was learned by heart for over 1,500 years before the Voynich.  
+- Its lines name products as "factor factor result": 二五一十 (2·5 = 10), 三五十五 (3·5 = 15). It uses 二, not 兩.  
+- To check: do the other composite ring signs (󿑪 at 13, 󿑫 at 14, @172 at 17) contain parts we can read as factors? A writer who knew the chant might build numbers as products and spell the factors out.  
