@@ -34,14 +34,14 @@ FINAL_LR = {"normal": {"l": "ˡ", "r": "ʳ"}, "south": {"l": "ᵗ", "r": "ʳ"}}
 CODAS = {"dy": "ng", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", **FINAL_LR["normal"], "y": FINAL_Y}
 MEDIAL = {"dy": "nᵑ", "iin": "n", "in": "n", "y": "ᵑ"}
 INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in feng) unless a vowel follows (p, f: 60 %, 51 % before a consonant)
-VOWELS = {"a": "a", "o": O_SOUND, "e": "ə", "ee": E_OR_I, "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps)
+VOWELS = {"a": "a", "ai": "ia", "o": O_SOUND, "e": "ə", "ee": E_OR_I, "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps); ai = ia, the a/i flip as in aiin = ian (user 2026-12-23)
 SYLLABLE_BREAK = "·"
 # word endings read as one rhyme (sound_classes.py coda_rhymes, consolidated with the user 2026-12-21); longest first
 RHYME_ENDINGS = [(("ee", "dy"), "uang"), (("e", "dy"), "eng"), (("o", "dy"), "eng"), (("a", "iin"), "ian"),
                  (("a", "in"), "uan"), (("g",), "uang")]  # pinyin spelling (user 2026-12-23)
 BARE_NG = "iang"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
-ZERO_ONSET = {"ian": "yan", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
+ZERO_ONSET = {"ia": "ya", "ian": "yan", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
 FOREIGN_MIN_SYLLABLES = 3  # user 2026-12-21: such words are foreign to Chinese (names, loanwords)
 FOREIGN_MARKS = "‹›"
 # rare signs read as variants of common ones (substitution + position test, 2026-12-21; facts.md → Rare signs as variants)
@@ -66,8 +66,19 @@ def with_rhyme(units):
     return units
 
 
+def flipped(units):
+    """a + i (not the aiin/ain rhymes) is one vowel, read ia: the a/i flip"""
+    out = []
+    for unit in units:
+        if unit == "i" and out and out[-1] == "a":
+            out[-1] = "ai"
+        else:
+            out.append(unit)
+    return out
+
+
 def read(word):
-    units = with_rhyme(UNITS.findall(word.translate(VARIANT_SIGNS)))
+    units = with_rhyme(flipped(UNITS.findall(word.translate(VARIANT_SIGNS))))
     sounds, start = [], 0
     if (len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS) or (len(units) == 2 and units[0] in PREFIXES and units[1].startswith(RHYME_MARK)):  # o + final r is a vowel and coda; o + ain = article + yuan
         sounds, start = [PREFIX_SOUNDS.get(units[0], f"({units[0]})")], 1
@@ -87,7 +98,8 @@ def read(word):
         elif unit in ONSETS and unit not in WORD_INITIAL_ONLY:  # a new syllable inside the word (Chinese has no clusters)
             sounds.append(SYLLABLE_BREAK + ONSETS[unit] + inherent)
         else:
-            sounds.append(MEDIAL.get(unit, VOWELS.get(unit, unit)))
+            sound = MEDIAL.get(unit, VOWELS.get(unit, unit))
+            sounds.append(ZERO_ONSET.get(sound, sound) if i == start else sound)
     return "".join(sounds)
 
 
