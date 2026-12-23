@@ -3,16 +3,26 @@ A window becomes its repetition pattern (each word → index of its first occurr
 so no sound key is involved. One Voynich word is compared with one Chinese character (as in genre_patterns.py).
 Voynich windows run along a paragraph; Chinese windows along each text with punctuation removed.
 Nulls: Voynich words shuffled within the paragraph, line order shuffled within the paragraph, and the Chinese characters shuffled within each text.
-usage: PYTHONPATH=. python3 isomorph_cribs.py   (writes isomorph_cribs.out)"""
+--fuzzy (user 2026-12-23: "Did you try it with fuzzy phonetic matching? we only nail down specifics once we start to converge"):
+local alignment by sound instead of identity. Each Voynich syllable (or word) is scored against each character with the graded
+similarity (sound_similarity), best of six varieties; gaps allowed on both sides; nulls, a planted noisy Hakka passage, and a
+convergence loop that learns key changes on half the text and tests them on the other half.
+usage: PYTHONPATH=. python3 isomorph_cribs.py [--fuzzy]   (writes isomorph_cribs.out; --fuzzy replaces its fuzzy section)"""
+import math
 import random
 import statistics
-from collections import defaultdict
+import sys
+from collections import Counter, defaultdict
+from multiprocessing import get_context
 from pathlib import Path
+
+import numpy as np
 
 import grammar as g
 from chinese_varieties import CORE, readings
-from freq_candidates import VARIETIES
-from read_aloud import eva_to_unicode, shown
+from freq_candidates import VARIETIES, plain
+from read_aloud import O_SOUND, eva_to_unicode, shown, syllable_split
+from sound_similarity import ours, parts
 from sequence_fit import HAN, DEFAULT_GENRE, GENRES, genre_text
 
 LENGTHS = range(8, 17)
@@ -21,6 +31,30 @@ SHUFFLES = 10
 SHOWN_MATCHES = 12
 SOUND_TABLES = {"Hakka": readings(CORE["Hakka (Meixian, 1900s)"]), "Min": readings(VARIETIES["N"]), "Dunhuang": readings(VARIETIES["D"])}
 OUT = Path(__file__).with_suffix(".out")
+FUZZY_FLAG = "--fuzzy"
+FUZZY_HEADER = "# fuzzy phonetic alignment"
+FUZZY_VARIETIES = {"K": "Hakka", "N": "Min 1604", "W": "Wu 1853", "C": "Cantonese", "T": "Tang", "D": "Dunhuang letters"}
+MODES = ("syllable", "word")  # syllable: a word may hold several characters; word: its first readable syllable stands for it
+QUERIES = ("line", "paragraph")
+MEDICAL_SAMPLE = 60_000  # characters of the medical corpus (100x the others), sampled by phrase
+# tuned on planted passages (dharani, verse): gaps of 4 find 5/5 Hakka paragraphs at 30 % noise and 4/5 at 60 %;
+# gaps of 1 let long paragraphs drift upward by chance and find none. Line-length plants (10 syllables) are rarely found.
+SCORE_BIAS = .5  # a pair adds to an alignment only when its similarity beats the average by half a standard deviation
+DROP_VOYNICH = 4.  # a Voynich syllable with no character
+SKIP_CHINESE = 4.  # one character with no Voynich syllable
+FUZZY_SHUFFLES = 6
+PLANT_LENGTH = 40
+PLANT_NOISE = (.3, .6)
+PLANTS = 5  # planted passages per noise level and genre
+FAMILY_Z = 2.73  # one-sided p .05 over 16 tests (2 modes x 2 query sets x 4 genres)
+PARTS = ("onset", "vowel", "coda")  # parts of the similarity the convergence loop may reweight
+ITERATIONS = 5
+TOP_SHARE = .03  # the best-scoring queries whose alignments vote for key changes
+BOOST_STEP = (2 / 3, 1.5)
+BOOST_RANGE = (.25, 4.)
+LEARN_SHUFFLES = 3
+SHOWN_FUZZY = 8
+SHOWN_BOOSTS = 10
 random.seed(5)
 
 
@@ -172,5 +206,337 @@ def main():
     print("\n".join(out[:20]))
 
 
+# ---------------------------------------------------------------- fuzzy phonetic alignment
+
+def units(words, mode):
+    """[(our syllable, word index)]: prefixes and unreadable pieces left out"""
+    found = []
+    for k, word in enumerate(words):
+        syllables = [s.strip("·") for _, s in syllable_split(word) if s != O_SOUND and not s.startswith("(") and ours(s)]
+        found += [(s, k) for s in syllables[:1 if mode == "word" else None]]
+    return found
+
+
+def chinese_sample(genre, rng):
+    if genre != DEFAULT_GENRE:
+        return chinese(genre)[0]
+    runs = HAN.findall(genre_text(genre))
+    rng.shuffle(runs)
+    picked, total = [], 0
+    for run in runs:
+        if total >= MEDICAL_SAMPLE:
+            break
+        picked.append(run)
+        total += len(run)
+    return "".join(picked)
+
+
+class Sounds:
+    """similarity of every Voynich syllable class to every character, as numpy matrices per variety, with the part pairs
+    (our onset, their onset) … behind each score so the convergence loop can reweight them"""
+
+    def __init__(self, classes, characters):
+        self.classes, self.characters = classes, characters
+        self.pair_ids = {p: {None: 0} for p in PARTS}
+        self.tables, self.varieties = {}, {}
+        for v in FUZZY_VARIETIES:
+            table = self.tables[v] = readings(VARIETIES[v])
+            read = {c: plain(table[c], v) for c in characters if table.get(c)}
+            distinct = sorted(set(read.values()))
+            column = {r: k for k, r in enumerate(distinct)}
+            base = np.zeros((len(classes), len(distinct)), np.float32)
+            index = np.zeros((len(PARTS), len(classes), len(distinct)), np.int32)
+            for i, s in enumerate(classes):
+                for k, r in enumerate(distinct):
+                    found = parts(s, v, *r)
+                    base[i, k] = math.prod(score for *_, score in found) if found else 0
+                    for name, ours_, theirs_, _ in found:
+                        if name in PARTS:
+                            index[PARTS.index(name), i, k] = self.pair_ids[name].setdefault((ours_, theirs_), len(self.pair_ids[name]))
+            char_column = np.array([column.get(read.get(c), -1) for c in characters])
+            self.varieties[v] = (base, index, char_column)
+
+    def fresh_boosts(self):
+        return {p: np.ones(len(ids), np.float32) for p, ids in self.pair_ids.items()}
+
+    def per_variety(self, boosts):
+        """variety → (classes x characters) similarity under the boosts, 0 where the variety has no reading"""
+        out = {}
+        for v, (base, index, char_column) in self.varieties.items():
+            scored = base * np.prod([boosts[p][index[k]] for k, p in enumerate(PARTS)], axis=0)
+            full = np.zeros((len(self.classes), len(self.characters)), np.float32)
+            has = char_column >= 0
+            full[:, has] = scored[:, char_column[has]]
+            out[v] = full
+        return out
+
+    def scores(self, boosts, class_weights, char_weights):
+        """alignment scores: best similarity over the varieties, standardised over the weighted pairs, minus SCORE_BIAS"""
+        best = np.max(np.stack(list(self.per_variety(boosts).values())), axis=0)
+        u, c = class_weights / class_weights.sum(), char_weights / char_weights.sum()
+        mean = u @ best @ c
+        spread = np.sqrt(u @ (best - mean) ** 2 @ c)
+        return ((best - mean) / spread - SCORE_BIAS).astype(np.float32)
+
+
+STOP, DIAGONAL, SKIP, DROP = range(4)
+
+
+def align(query, text, score, keep=False):
+    """local alignment of a query (class ids) along a text (character ids): (best score, end query row, end character,
+    choice rows when keep). A step pairs a syllable with a character, may skip one character, or drops a syllable."""
+    n = len(text)
+    previous = np.zeros(n, np.float32)
+    best, end, choices = 0., (-1, -1), []
+    for i, q in enumerate(query):
+        s = score[q][text]
+        diagonal = s.copy()
+        diagonal[1:] += previous[:-1]
+        skip = np.full(n, -np.inf, np.float32)
+        skip[2:] = previous[:-2] + s[2:] - SKIP_CHINESE
+        drop = previous - DROP_VOYNICH
+        current = np.maximum(np.maximum(diagonal, skip), np.maximum(drop, 0))
+        if keep:
+            choice = np.full(n, STOP, np.int8)
+            choice[drop == current] = DROP
+            choice[skip == current] = SKIP
+            choice[diagonal == current] = DIAGONAL
+            choice[current <= 0] = STOP
+            choices.append(choice)
+        j = int(current.argmax())
+        if current[j] > best:
+            best, end = float(current[j]), (i, j)
+        previous = current
+    return best, end, choices
+
+
+def traceback(end, choices):
+    """[(query row, character position)] paired along the best alignment"""
+    i, j = end
+    pairs = []
+    while i >= 0 and j >= 0 and choices[i][j] != STOP:
+        step = choices[i][j]
+        if step in (DIAGONAL, SKIP):
+            pairs.append((i, j))
+        j -= {DIAGONAL: 1, SKIP: 2, DROP: 0}[step]
+        i -= 1
+    return pairs[::-1]
+
+
+_JOB = {}  # matrices shared with the worker processes by fork
+
+
+def best_scores(job):
+    """per query, the best local alignment score along one text"""
+    queries, text_key = job
+    text, score = _JOB["texts"][text_key], _JOB["score"]
+    return [align(q, text, score)[0] for q in queries]
+
+
+def run_all(jobs, score, texts):
+    _JOB.update(score=score, texts=texts)
+    with get_context("fork").Pool() as pool:  # fork shares the matrices; the default start method no longer does
+        return pool.map(best_scores, jobs)
+
+
+def query_sets(paras, mode, kind, class_id, rng=None):
+    """[(class ids, word of each unit, all words)] per line or paragraph; rng shuffles the words within each line first"""
+    lines = [[random.Random(rng.random()).sample(line, len(line)) if rng else line for line in para] for para in paras]
+    groups = [line for para in lines for line in para] if kind == "line" else [[w for line in para for w in line] for para in lines]
+    out = []
+    for words in groups:
+        found = [(class_id[s], k) for s, k in units(words, mode) if s in class_id]
+        if len(found) >= 2:
+            out.append((np.array([c for c, _ in found]), [words[k] for _, k in found], words))
+    return out
+
+
+def planted(passage, sounds, class_id, voynich_pool, noise, rng):
+    """a Chinese passage as our key would write it in Hakka, with a share `noise` of its syllables replaced at random"""
+    base, _, char_column = sounds.varieties["K"]
+    out = []
+    for c in passage:
+        k = char_column[sounds.characters.index(c)]
+        if k < 0:
+            continue
+        out.append(rng.choice(voynich_pool) if rng.random() < noise else class_id[sounds.classes[int(base[:, k].argmax())]])
+    return np.array(out)
+
+
+def summary(real, nulls):
+    """mean best score and maximum: real against each null's runs"""
+    cells = [f"mean {statistics.mean(real):.2f}, max {max(real):.1f}"]
+    for name, runs in nulls.items():
+        means, maxima = [statistics.mean(r) for r in runs], [max(r) for r in runs]
+        cells.append(f"{name}: mean z {z(statistics.mean(real), means):+.1f}, max z {z(max(real), maxima):+.1f}")
+    return " | ".join(cells)
+
+
+def shown_alignment(query, words, text, end, choices, sounds, class_names, table):
+    rows = []
+    for i, j in traceback(end, choices):
+        c = text_char(text, j, sounds)
+        word = words[i]
+        heard = " / ".join(sounds.tables[v].get(c, "–") for v in FUZZY_VARIETIES)
+        rows.append(f"{word} {glyphs(word, table)} {shown(word)} [{class_names[query[i]]}] = {c} ({heard})")
+    return rows
+
+
+def text_char(text, j, sounds):
+    return sounds.characters[text[j]]
+
+
+def part_votes(pairs, sounds, per_variety):
+    """(part, pair id) counts behind the aligned (class, character) pairs, each in its best variety"""
+    votes = Counter()
+    for q, c in pairs:
+        v = max(per_variety, key=lambda name: per_variety[name][q, c])
+        base, index, char_column = sounds.varieties[v]
+        k = char_column[c]
+        if k >= 0:
+            votes.update((p, int(index[n, q, k])) for n, p in enumerate(PARTS))
+    return votes
+
+
+def top_pairs(queries, text, score, share):
+    """aligned (class, character) pairs of the best-scoring share of the queries"""
+    scored = sorted(((align(q, text, score)[0], n) for n, (q, *_) in enumerate(queries)), reverse=True)
+    pairs, picked = [], [n for _, n in scored[:max(1, int(len(scored) * share))]]
+    for n in picked:
+        q = queries[n][0]
+        _, end, choices = align(q, text, score, keep=True)
+        pairs += [(int(q[i]), int(text[j])) for i, j in traceback(end, choices)]
+    return pairs, set(picked)
+
+
+def learned(boosts, real_votes, null_votes):
+    """multiply each part pair by its observed/expected ratio (square root, clipped), so a pair the real alignments use more
+    than the shuffled ones gains weight"""
+    new = {p: b.copy() for p, b in boosts.items()}
+    real_total, null_total = sum(real_votes.values()) or 1, sum(null_votes.values()) or 1
+    for p in PARTS:
+        for k in range(1, len(new[p])):
+            ratio = (real_votes[p, k] + 1) / (null_votes[p, k] * real_total / null_total + 1)  # unseen in both: 1
+            new[p][k] = np.clip(new[p][k] * np.clip(ratio ** .5, *BOOST_STEP), *BOOST_RANGE)
+    return new
+
+
+def shown_boosts(rows):
+    return ", ".join(f"{p} {a}~{b} ×{w:.2f}" for w, p, (a, b) in rows)
+
+
+def boost_names(boosts, sounds):
+    names = {p: {k: pair for pair, k in ids.items()} for p, ids in sounds.pair_ids.items()}
+    ranked_ = sorted(((float(b[k]), p, names[p][k]) for p, b in boosts.items() for k in range(1, len(b)) if b[k] != 1), reverse=True)
+    return shown_boosts(ranked_[:SHOWN_BOOSTS]), shown_boosts(ranked_[-SHOWN_BOOSTS:]), {(p, pair) for _, p, pair in ranked_[:SHOWN_BOOSTS]}
+
+
+def fuzzy():
+    rng = random.Random(7)
+    paras = paragraphs()
+    table = eva_to_unicode()
+    texts_by_genre = {genre: chinese_sample(genre, rng) for genre in [DEFAULT_GENRE, *GENRES] if genre != "all"}
+    characters = sorted(set("".join(texts_by_genre.values())))
+    char_id = {c: k for k, c in enumerate(characters)}
+    unit_counts = Counter(s for para in paras for line in para for s, _ in units(line, "syllable"))
+    classes = sorted(unit_counts)
+    class_id = {s: k for k, s in enumerate(classes)}
+    sounds = Sounds(classes, characters)
+    print(f"matrices: {len(classes)} classes x {len(characters)} characters", file=sys.stderr)
+    class_weights = np.array([unit_counts[s] for s in classes], np.float64)
+    char_counts = Counter("".join(texts_by_genre.values()))
+    char_weights = np.array([char_counts[c] for c in characters], np.float64)
+    boosts = sounds.fresh_boosts()
+    score = sounds.scores(boosts, class_weights, char_weights)
+    texts = {g: np.array([char_id[c] for c in t]) for g, t in texts_by_genre.items()}
+    texts |= {f"{g} shuffled {k}": rng.sample(list(t), len(t)) for g, t in texts.items() for k in range(FUZZY_SHUFFLES)}
+    texts = {k: np.array(v) for k, v in texts.items()}
+    voynich_pool = [class_id[s] for s, n in unit_counts.items() for _ in range(n)]
+    out = [FUZZY_HEADER, "", f"{len(classes)} Voynich syllable classes x {len(characters)} characters; similarity = best of "
+           f"{', '.join(FUZZY_VARIETIES.values())}; pair score = standardised similarity − {SCORE_BIAS}; drop a syllable −{DROP_VOYNICH}, "
+           f"skip a character −{SKIP_CHINESE}; medical sampled to {MEDICAL_SAMPLE} characters. z of the mean best score per query and of "
+           f"the single best query against {FUZZY_SHUFFLES} runs of each null; family threshold z {FAMILY_Z}. planted = {PLANT_LENGTH} "
+           f"characters of the genre ({PLANTS} per noise level; a line's length for line queries) written in Hakka through our key with {'/'.join(f'{n:.0%}' for n in PLANT_NOISE)} noise.", ""]
+    best_rows = []
+    for mode in MODES:
+        for kind in QUERIES:
+            real_queries = query_sets(paras, mode, kind, class_id)
+            shuffled_queries = [query_sets(paras, mode, kind, class_id, random.Random(k)) for k in range(FUZZY_SHUFFLES)]
+            plant_length = PLANT_LENGTH if kind == "paragraph" else round(statistics.mean(len(q) for q, *_ in real_queries))
+            plants = {}
+            for genre, text in texts_by_genre.items():
+                for noise in PLANT_NOISE:
+                    starts = [rng.randrange(len(text) - plant_length) for _ in range(PLANTS)]
+                    plants[genre, noise] = [planted(text[s:s + plant_length], sounds, class_id, voynich_pool, noise, rng) for s in starts]
+            jobs, keys = [], []
+            for genre in texts_by_genre:
+                jobs.append(([q for q, *_ in real_queries] + [q for n in PLANT_NOISE for q in plants[genre, n]], genre))
+                keys.append((genre, "real"))
+                for k in range(FUZZY_SHUFFLES):
+                    jobs += [([q for q, *_ in shuffled_queries[k]], genre), ([q for q, *_ in real_queries], f"{genre} shuffled {k}")]
+                    keys += [(genre, "words shuffled"), (genre, "Chinese shuffled")]
+            results = defaultdict(list)
+            for key, scores_ in zip(keys, run_all(jobs, score, texts)):
+                results[key].append(scores_)
+            out.append(f"## {mode} units, {kind} queries")
+            for genre in texts_by_genre:
+                real_all = results[genre, "real"][0]
+                real, plant_scores = real_all[:len(real_queries)], real_all[len(real_queries):]
+                nulls = {name: results[genre, name] for name in ("words shuffled", "Chinese shuffled")}
+                pooled_max = max(max(r) for runs in nulls.values() for r in runs)
+                above = [n for n, s in enumerate(real) if s > pooled_max]
+                planted_text = ", ".join(f"{noise:.0%} {sum(s > pooled_max for s in plant_scores[k * PLANTS:(k + 1) * PLANTS])}/{PLANTS}"
+                                         for k, noise in enumerate(PLANT_NOISE))
+                out.append(f"{genre}: {summary(real, nulls)} | queries above every null query ({pooled_max:.1f}): {len(above)} | planted found {planted_text}")
+                best_rows += [(s - pooled_max, mode, kind, genre, real_queries[n]) for n, s in enumerate(real)]
+            out.append("")
+    out += ["## best real alignments (score minus the best null query of their test)"]
+    for margin, mode, kind, genre, (query, words, line_words) in sorted(best_rows, key=lambda row: -row[0])[:SHOWN_FUZZY]:
+        text = texts[genre]
+        s, end, choices = align(query, text, score, keep=True)
+        out += ["", f"### {genre}, {mode}/{kind}: score {s:.1f}, margin {margin:+.1f}: {' '.join(line_words)}",
+                *shown_alignment(query, words, text, end, choices, sounds, classes, table)]
+    out += ["", *convergence(paras, sounds, class_id, class_weights, char_weights, texts_by_genre, char_id, rng)]
+    previous = OUT.read_text().split(FUZZY_HEADER)[0].rstrip() if OUT.exists() else ""
+    OUT.write_text(previous + "\n\n" + "\n".join(out) + "\n")
+    print("\n".join(out))
+
+
+def convergence(paras, sounds, class_id, class_weights, char_weights, texts_by_genre, char_id, rng):
+    """learn part reweightings from the best alignments of half A (against the same on word-shuffled A), test on half B
+    against word-shuffled B and against B aligned with shuffled Chinese"""
+    joined = np.array([char_id[c] for c in "".join(texts_by_genre.values())])
+    texts = {"joined": joined} | {f"shuffled {k}": np.array(rng.sample(list(joined), len(joined))) for k in range(LEARN_SHUFFLES)}
+    halves = {"A": paras[::2], "B": paras[1::2]}
+    queries = {h: query_sets(p, "syllable", "paragraph", class_id) for h, p in halves.items()}
+    boosts = sounds.fresh_boosts()
+    out = ["## convergence loop (syllable units, paragraph queries, all genres joined; learn on A, test on B)",
+           "iteration | A real vs words shuffled | B held out vs words shuffled | B held out vs Chinese shuffled | top A queries kept | "
+           "boosted pairs kept | strongest boosts | strongest cuts"]
+    previous_top, previous_boosts = set(), set()
+    for iteration in range(ITERATIONS + 1):
+        score = sounds.scores(boosts, class_weights, char_weights)
+        nulls = {h: [query_sets(p, "syllable", "paragraph", class_id, random.Random(100 * iteration + k)) for k in range(LEARN_SHUFFLES)]
+                 for h, p in halves.items()}
+        jobs = ([([q for q, *_ in queries[h]], "joined") for h in halves] + [([q for q, *_ in n], "joined") for h in halves for n in nulls[h]]
+                + [([q for q, *_ in queries["B"]], f"shuffled {k}") for k in range(LEARN_SHUFFLES)])
+        results = run_all(jobs, score, texts)
+        real = dict(zip(halves, results[:2]))
+        word_nulls = {"A": results[2:2 + LEARN_SHUFFLES], "B": results[2 + LEARN_SHUFFLES:2 + 2 * LEARN_SHUFFLES]}
+        cells = [summary(real["A"], {"": word_nulls["A"]}), summary(real["B"], {"": word_nulls["B"]}),
+                 summary(real["B"], {"": results[2 + 2 * LEARN_SHUFFLES:]})]
+        cells = [c.split(" | ")[1].removeprefix(": ") for c in cells]
+        pairs, top = top_pairs(queries["A"], joined, score, TOP_SHARE)
+        null_pairs = [p for n in nulls["A"] for p in top_pairs(n, joined, score, TOP_SHARE)[0]]
+        per_variety = sounds.per_variety(boosts)
+        boosts_new = learned(boosts, part_votes(pairs, sounds, per_variety), part_votes(null_pairs, sounds, per_variety))
+        strongest, weakest, kept = boost_names(boosts, sounds)
+        out.append(f"{iteration} | {' | '.join(cells)} | {len(top & previous_top)}/{len(top)} | {len(kept & previous_boosts)}/{len(kept)} | "
+                   f"{strongest or '–'} | {weakest or '–'}")
+        print(out[-1], file=sys.stderr)
+        previous_top, previous_boosts, boosts = top, kept, boosts_new
+    return out
+
+
 if __name__ == "__main__":
-    main()
+    fuzzy() if FUZZY_FLAG in sys.argv else main()

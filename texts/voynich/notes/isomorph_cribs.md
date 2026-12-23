@@ -46,3 +46,73 @@ The test found no crib, so it yields no sound equations for a lost dialect.
 - This says nothing about texts not in the corpora (a lost text, a different genre).  
 - It also leaves open a unit other than one word per character, for example syllables split inside words.  
 - Entry in theories/weakened_ideas.md.  
+
+## Fuzzy phonetic alignment (2026-12-23)  
+The user objected: "Did you try it with fuzzy phonetic matching? we only nail down specifics once we start to converge".  
+Script: probes/isomorph_cribs.py --fuzzy, which writes the fuzzy section of isomorph_cribs.out.  
+
+Method  
+- Each Voynich syllable (canonical reading) is scored against each character with the graded similarity of sound_similarity.  
+- A character's score is the best of six varieties: Hakka, Min 1604, Wu 1853, Cantonese, Tang and Dunhuang Tibetan letters.  
+- Local alignment (Smith–Waterman-like) runs along the medical (60,000-character sample), Buddhist, dharani and verse corpora.  
+  - A step pairs a syllable with a character, skips one character, or drops one syllable.  
+- Two unit types:  
+  - syllable: a word can hold several characters, which tests the open condition from weakened_ideas.md;  
+  - word: one character per word, from its first readable syllable.  
+- Two query types: each line, and each paragraph (which also covers windows of 8–20 words).  
+- Nulls, 6 runs each:  
+  - words shuffled within every line;  
+  - the Chinese text shuffled.  
+- Multiple testing: 16 tests, so the family threshold is z 2.73. A match must also beat the best query of every null run.  
+
+Calibration first  
+- The gap penalties were tuned on planted passages: 40 characters of each genre, written in Hakka through our key, with part of the syllables replaced at random.  
+- With gaps of 1, long paragraphs drift upward by chance and no planted passage is found. With gaps of 4 (the setting used), the search finds:  
+
+| query | planted at 30 % noise | planted at 60 % noise |  
+|---|---|---|  
+| paragraph, syllable units | 5/5 in every genre | 0–3/5 |  
+| paragraph, word units | 5/5 in every genre | 2–5/5 |  
+| line (≈ 10 syllables) | 0/5 | 0/5 |  
+
+- So the search would find a known passage of paragraph length even at 30–60 % misreadings. A crib of one line is too short to stand out at any setting tried.  
+
+Results  
+- No real paragraph beats every null query in any genre.  
+- One verse line (f68v2) beats every null query: max z +2.7 against word-shuffled text (just under 2.73) and +3.5 against shuffled Chinese.  
+  - It must beat both nulls, and it does not.  
+  - Its alignment pairs 或 with four different Voynich syllables, from the 或…或 repeats of the verse corpus.  
+- Paragraphs, mean best score:  
+  - against words shuffled: z −1.4 … +1.4 everywhere;  
+  - against Chinese shuffled: up to +9.5 (Buddhist), +5.4 (verse).  
+  - The second is not a crib. The Voynich's own local repeats align with any text that repeats phrases (或…或, 婆…婆), and shuffling the Chinese destroys those repeats. The word-shuffle null, which keeps that structure, shows nothing.  
+- Lines show the reverse: against words shuffled z +3.6 … +12.6, against Chinese shuffled ≤ 0. Again the same local repetition, not a shared text.  
+- The best alignments read as chance pairings. Examples:  
+  - dharani: opos 󿐔󿐡󿐔󿐊 ᴵpU·S = 婆, os 󿐔󿐊 = 娑, pchar 󿐡󿐌󿐏󿐐󿐃 pʰaʳ = 婆, odsheo 󿐔󿐉󿐊󿐏󿐆󿐔 ᴵN·Šo = 摩;  
+  - verse: chedady 󿐌󿐏󿐆󿐉󿐐󿐉󿐗 Hə·Nang = 或 不, dor 󿐉󿐔󿐃 NUʳ = 勞.  
+  - Both are below the best null query of their test.  
+
+Convergence loop (syllable units, paragraph queries, all corpora joined)  
+- Per round, the best 3 % of half-A paragraphs vote for reweighting part pairs (onset, vowel, coda) against the same on word-shuffled A. Half B is the test.  
+
+| round | A (trained) vs words shuffled | B held out vs words shuffled | B held out vs Chinese shuffled |  
+|---|---|---|---|  
+| 0 | −1.8 | +0.6 | +2.9 |  
+| 1 | +3.3 | −1.7 | +1.9 |  
+| 2 | +10.6 | +1.0 | +4.1 |  
+| 3 | +3.8 | +0.1 | +4.7 |  
+| 4 | +34.3 | +3.1 | +5.0 |  
+| 5 | +17.7 | +0.3 | +3.7 |  
+
+- The trained half rises, as overfitting does. The held-out half does not: its mean stays at chance against word-shuffled text.  
+  - The single best held-out paragraph spikes in some rounds (max z +5.5 in round 4, +7.5 against shuffled Chinese in round 5).  
+  - The spikes do not persist into the next round.  
+- Against shuffled Chinese it was already +2.9 before any learning, from the repetition effect above.  
+- The chosen paragraphs stay put (32–36 of 42 kept), but the key changes drift with no direction:  
+  - boosted: l~ŋ, N~v, ŋ~b, Kʰ~th, tʰ~g, r~kh, pʰ~∅;  
+  - cut: H~t, kʰ~h, N~dz, S~n.  
+  - That is the signature of fitting noise, not of converging on a dialect.  
+
+## Verdict (fuzzy)  
+Fuzzy sound matching does not find a known text either. The search is sensitive enough to recover a planted paragraph with 30–60 % misreadings, but no Voynich paragraph aligns with these corpora better than shuffled text. The key does not converge: learned changes help the half they were trained on and not the other half.  
+- What it does not exclude: cribs shorter than about 15 syllables, a text outside these corpora, a key wrong by more than the similarity tables allow, or units other than our syllables.  
