@@ -83,5 +83,5 @@ Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/sl
   The other "double" words don't fit 󿐗: 雙 s-, 倍 b/p-, 兩 l-, 再 ts-, 重 d/tʂ-, 對 t-.  
 - **Precedent for "two five" = ten:** the Chinese multiplication chant 九九歌 says 二五一十 "two fives, ten". The phrase 2·5 for ten was common knowledge, but as a chanted phrase, not as a numeral.  
 - So 󿐗󿐛 can be read 偶/二 + 五 "pair of fives" or "two (times) five". This brings back the 2 × 5 reading that seemed lost when the middle turned out to be 󿐗 and not 󿐃.  
-- Still open: ∟. It might be a frame or mark for "this is a number", or a part of the word.  
+- ∟ is a hapax (only in this ring sign): not pursued further (user, 2026-12-23).  
 - Status: (U) attractive. It explains two of the three parts with readings we already use.  
