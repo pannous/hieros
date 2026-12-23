@@ -6,7 +6,7 @@ Written by probes/section_keywords.py; sections in page order, words ranked by t
 | EVA | glyphs | reading | count | candidates |  
 |---|---|---|---|---|  
 | shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 43 | 水 water |  
-| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 40 | 星 star, 青 blue-green (青龍 east dragon), 行 go, act |  
+| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 40 | 星 star, 青 blue-green in 青龍, 行 go, act |  
 | qo·kar | 󿐝󿐔·󿐢󿐐󿐃 | (qo)Kaʳ | 24 | ✗月 moon, month |  
 | ar | 󿐐󿐃 | aʳ | 38 | 也 also, 下 under, down |  
 | ykaiin | 󿐗󿐢󿐐󿐀󿐀󿐁 | ŋ·Kian | 12 | — |  
@@ -63,7 +63,7 @@ most frequent overall: ar 󿐐󿐃 51 · ol 󿐔󿐚 38 · or 󿐔󿐃 35 · aii
 | EVA | glyphs | reading | count | candidates |  
 |---|---|---|---|---|  
 | qo·keedy | 󿐝󿐔·󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 136 | 經 meridian, classic, 精 essence |  
-| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 198 | 星 star, 青 blue-green (青龍 east dragon), 行 go, act |  
+| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 198 | 星 star, 青 blue-green in 青龍, 行 go, act |  
 | qo·keey | 󿐝󿐔·󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 165 | 之 of, it, 雞 chicken, 治 treat (an illness) |  
 | qo·kain | 󿐝󿐔·󿐢󿐐󿐀󿐁 | (qo)Kuan | 102 | 灌 pour, irrigate |  
 | qo·kaiin | 󿐝󿐔·󿐢󿐐󿐀󿐀󿐁 | (qo)Kian | 125 | 錢 coin, 根 root (of a plant), 見 see, 間 between, 堅 hard, 煎 boil down (a decoction) |  
@@ -124,7 +124,7 @@ most frequent overall: ar 󿐐󿐃 28 · aiin 󿐐󿐀󿐀󿐁 25 · al 󿐐󿐚
 | qo·keedy | 󿐝󿐔·󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 148 | 經 meridian, classic, 精 essence |  
 | qo·kedy | 󿐝󿐔·󿐢󿐆󿐉󿐗 | (qo)Keng | 158 | 蒸 steam, 更 again, further |  
 | qol | 󿐝󿐔󿐚 | qoˡ | 104 | 浴 bathe |  
-| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 184 | 星 star, 青 blue-green (青龍 east dragon), 行 go, act |  
+| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 184 | 星 star, 青 blue-green in 青龍, 行 go, act |  
 | qo·kal | 󿐝󿐔·󿐢󿐐󿐚 | (qo)Kaˡ | 103 | 各 each, 葛 kudzu (葛根) |  
 | ol | 󿐔󿐚 | ᴵˡ | 222 | 一 one, 浴 bathe |  
 | qo·kaiin | 󿐝󿐔·󿐢󿐐󿐀󿐀󿐁 | (qo)Kian | 81 | 錢 coin, 根 root (of a plant), 見 see, 間 between, 堅 hard, 煎 boil down (a decoction) |  
