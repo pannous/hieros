@@ -237,6 +237,10 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - Davis 2020, Manuscript Studies 5(1) doi:10.1353/mns.2020.0011  
 - arXiv 2612.17262 (line-wrap effects, preprint)  
 - https://github.com/alxbouchard/voynich-research (Round 7 SUMMARY_EN.md; checked with probes/voynich_corpus.py)  
+
+
+
+
 ## Zodiac ring labels: t 󿐣 or k 󿐢 after o- 󿐔 (2026-12-21)  
 The first word of a zodiac ring label is o+t… or o+k… in most labels (e.g. otar 󿐔󿐣󿐐󿐃, okal 󿐔󿐢󿐐󿐚). Counted in ZL order, the share flips between the pages:  
 - Pisces to Taurus (f70v2 to f72r1) lean to t: 51 t against 19 k.  
@@ -282,6 +286,18 @@ Labels take o- more than running text does, and almost never take qo-.
 
 # ENTROPY  
 The H1 and H2 entropy rule out all non-tonal languages for good. (Stop trying them!)  
+
+H1 and H2 entropy fit known Chinese dialects well, but other structure does NOT:  
+
+Word boundaries are strongly linked, more than in any control. The number is how much the last letter of a word predicts the first letter of the next, above shuffled order:  
+
+text	excess (bits)  
+Voynich words	+0.178  
+Tibetan syllables	+0.123  
+Latin words	+0.037  
+Chinese read in Hakka	+0.011  
+
+
 
 ## alef and shar/char on the Taurus pages (2026-12-21)  
 - f72r1 is the second Taurus page. Its ring labels at 03:00 and 07:00 read char.alif 󿐌󿐏󿐐󿐃 󿐐󿐚󿐀󿐠 and otalef,ys.ainam 󿐔󿐣󿐐󿐚󿐆󿐠 …  
