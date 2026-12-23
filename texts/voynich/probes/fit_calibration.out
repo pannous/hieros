@@ -1,0 +1,12 @@
+Calibration (freq_candidates.py --calibrate): the old texts read in Hakka (IPA) and written with our key, a share of tokens randomised; then the same dialect test. Δρ / Δov = rank correlation / overlap minus the shuffled control.
+
+variety                      |     noise 0%     |    noise 30%     |    noise 60%     |    noise 90%     |     Voynich     
+                             |    Δov    Δρ     |    Δov    Δρ     |    Δov    Δρ     |    Δov    Δρ     |    Δov    Δρ    
+Mandarin today (control)     |  +0.011 +0.060   |  +0.001 +0.001   |  +0.001 +0.003   |  +0.001 +0.005   |  -0.000 -0.003  
+Old Mandarin 1324 (IPA)      |  +0.014 +0.055   |  +0.005 +0.005   |  +0.009 +0.009   |  +0.009 +0.010   |  +0.005 +0.006  
+Min 1604 (IPA)               |  -0.002 +0.001   |  +0.002 -0.005   |  -0.002 -0.007   |  +0.000 -0.004   |  -0.001 -0.006  
+Wu 1853 (IPA)                |  +0.003 +0.053   |  +0.004 +0.013   |  +0.000 +0.014   |  -0.000 +0.011   |  -0.000 +0.009  
+Tang (IPA)                   |  -0.008 +0.018   |  -0.005 -0.016   |  -0.008 -0.015   |  -0.003 -0.015   |  -0.003 -0.013  
+Cantonese (jyutping)         |  +0.025 +0.079   |  +0.002 -0.005   |  +0.002 -0.001   |  +0.002 -0.000   |  -0.001 -0.000  
+Hakka (IPA)                  |  +0.035 +0.100   |  +0.011 +0.023   |  +0.012 +0.026   |  +0.012 +0.025   |  +0.008 +0.016  
+Min today (Tâi-lô)           |  +0.013 +0.035   |  +0.003 +0.006   |  -0.001 +0.003   |  -0.003 +0.001   |  -0.005 -0.007  

@@ -37,3 +37,9 @@ Readings:
 - 一箇 "a, one" → okar 󿐔󿐢󿐐󿐃 ᴵ·Kaʳ (Hakka it kai) ×140, okor ×35, okeor ×20. That is 563 tokens, above every one of 200 random phrases.  
 - okar is spread like a function word, at about the corpus share in each section, which argues against 月 "moon".  
 - 那裡 (daly), 一般 and 一樣 reach 92 %. 如何 and 何處 reach 86 %.  
+
+## Variants and the calibration of the dialect test (freq_candidates.py --compare-variants, --calibrate)  
+
+- All 23 other gallows assignments and the four wiggles: match 0.877–0.889, Δρ within ±0.01 of the shuffled control. Best match: d also b-, l also n- (0.889 against 0.882). No variant brings out any frequency signal.  
+- The calibration shows the test is nearly blind. The old texts read in Hakka and written with our key give, against Hakka: Δρ +0.100 with no noise; +0.023 with 30 % of the tokens randomised; +0.025 with 90 % randomised. The Voynich itself gives +0.016 against Hakka.  
+- So Δρ cannot tell "Hakka with 30 % errors" from "not Hakka at all". The flat Δρ is no evidence against a Chinese reading, and the variant ranking means nothing. A stronger test has to use sequences (which syllables follow which, compounds, held-out prediction), not the syllable inventory.  
