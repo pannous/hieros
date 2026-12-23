@@ -10,3 +10,36 @@ Tang (IPA)                        97% | 0.323 +0.12  14%  0.321 +0.13 | 0.297 +0
 Cantonese (jyutping)             100% | 0.323 +0.14  11%  0.315 +0.14 | 0.327 +0.21  11%  0.323 +0.21 | 0.289 +0.09  11%  0.281 +0.09
 Hakka (IPA)                       99% | 0.340 +0.17   0%  0.329 +0.17 | 0.337 +0.21   0%  0.329 +0.22 | 0.308 +0.10   0%  0.296 +0.10
 Min today (Tâi-lô)                97% | 0.342 +0.19   0%  0.347 +0.20 | 0.336 +0.22   0%  0.346 +0.25 | 0.308 +0.15   0%  0.310 +0.14
+
+## Mandarin today (control): Voynich matched at 0.80 on average (best character per syllable, by tokens); 16% of Voynich syllables below 0.6; 1% of the variety's text unwritten
+   Voynich syllables it lacks: ŋ 1442×→ueŋ 0.30  ᴵˡ 562×→uo 0.10  Naˡ 465×→niao 0.10  Kaˡ 413×→tsua 0.10  HUˡ 408×→tshuo 0.10  ng 278×→ueŋ 0.30  aˡ 261×→ua 0.10  KUˡ 241×→tsuo 0.10  taˡ 234×→tiao 0.10  ŠUˡ 216×→suo 0.10
+   its syllables Voynich lacks: fan 反凡煩 0.3%  pan 半般班 0.2%  paŋ 棒傍綁 0.2%
+
+## Old Mandarin 1324 (IPA): Voynich matched at 0.80 on average (best character per syllable, by tokens); 22% of Voynich syllables below 0.6; 1% of the variety's text unwritten
+   Voynich syllables it lacks: ŋ 1442×→waŋ 0.30  ᴵˡ 562×→u 0.10  Naˡ 465×→na 0.10  Kaˡ 413×→tswa 0.10  HUˡ 408×→tshu 0.10  Nuan 366×→nwʌn 0.50  Ho 288×→tshu 0.55  ng 278×→waŋ 0.30  aˡ 261×→wa 0.10  KUˡ 241×→tsu 0.10
+   its syllables Voynich lacks: vwɨn 聞問文 0.4%  fan 反凡煩 0.3%  van 萬晚挽 0.1%  pan 般班辦 0.1%  paŋ 棒榜邦 0.1%  vaŋ 望亡忘 0.1%  rjwɛn 軟 0.0%  puŋ 迸崩繃 0.0%
+
+## Min 1604 (IPA): Voynich matched at 0.82 on average (best character per syllable, by tokens); 13% of Voynich syllables below 0.6; 6% of the variety's text unwritten
+   Voynich syllables it lacks: ŋ 1442×→ŋɛŋ 0.18  yan 594×→hian 0.30  ᴵˡ 562×→hu 0.30  aʳ 403×→ŋaŋu 0.48  ᴵʳ 391×→hui 0.30  a 340×→ŋaŋu 0.48  ng 278×→ŋɛŋ 0.18  aˡ 261×→hua 0.30  Niaʳ 153×→liau 0.48  Kong 121×→tsɔŋ 0.55
+   its syllables Voynich lacks: tiˀ 的得直 1.7%  peˀ 八拔 0.4%  pɛˀ 伯白百 0.4%  tŋ 唐腸撞 0.3%  pun 分本糞 0.3%  paŋ 放棒房 0.3%  bun 聞文悶 0.3%  puaŋ 半般盤 0.2%  meŋˀ 脈 0.2%  baˀ 肉目木 0.2%
+
+## Wu 1853 (IPA): Voynich matched at 0.83 on average (best character per syllable, by tokens); 12% of Voynich syllables below 0.6; 9% of the variety's text unwritten
+   Voynich syllables it lacks: Kian 722×→ciʌn 0.50  Kuan 552×→kuʌn 0.50  kʰiⁿ 422×→khueŋ 0.55  Nuan 366×→noŋ 0.28  tian 317×→tieŋ 0.50  tuan 177×→toŋ 0.28  Nam 167×→niɑŋ 0.35  Sian 159×→ziɑŋ 0.50  Niaʳ 153×→niɔ 0.35  lian 113×→liɑŋ 0.50
+   its syllables Voynich lacks: pəˀ 不撥鵓 1.7%  hɑŋ 行項杏 0.9%  tiˀ 的跌滴 0.8%  sɑŋ 生聲省 0.5%  vʌn 聞問文 0.4%  søˀ 說設刷 0.4%  pæˀ 八叭 0.3%  dzɒŋ 藏撞償 0.3%  fæˀ 發法髮 0.3%  væŋ 萬凡煩 0.3%
+
+## Tang (IPA): Voynich matched at 0.86 on average (best character per syllable, by tokens); 19% of Voynich syllables below 0.6; 9% of the variety's text unwritten
+   Voynich syllables it lacks: ŋ 1442×→ɰɨwŋ 0.30  Nian 1346×→man 0.30  Kian 722×→tsan 0.30  tian 317×→ɖan 0.30  Ho 288×→tshu 0.55  ng 278×→ɰɨwŋ 0.30  liang 220×→laŋ 0.30  Hoˡ 176×→tshu 0.55  Hiang 163×→tshaŋ 0.30  rian 160×→dzan 0.30
+   its syllables Voynich lacks: hɑŋ 行香響 0.9%  teˀ 的滴輒 0.7%  tɨˀ 得德陟 0.6%  sɑm 三糝 0.6%  paˀ 八伯百 0.6%  sɑŋ 相傷湯 0.5%  tsɨˀ 則即側 0.5%  ɱun 聞問文 0.4%  hɑn 寒汗漢 0.3%  baŋ 病榜膨 0.3%
+
+## Cantonese (jyutping): Voynich matched at 0.86 on average (best character per syllable, by tokens); 13% of Voynich syllables below 0.6; 4% of the variety's text unwritten
+   Voynich syllables it lacks: Nian 1346×→nan 0.30  Kian 722×→tsan 0.30  Nuan 366×→nan 0.40  tian 317×→than 0.30  liang 220×→laŋ 0.30  tuan 177×→ton 0.40  Hiang 163×→tshaŋ 0.30  rian 160×→nan 0.30  Sian 159×→san 0.30  Niaʳ 153×→na 0.30
+   its syllables Voynich lacks: paˀ 不八伯 2.3%  tiˀ 的跌敵 0.8%  syˀ 說雪 0.3%  pun 本半般 0.3%  piˀ 必別壁 0.2%  pan 奔班品 0.1%  thiˀ 鐵忒帖 0.1%  seˀ 石碩 0.1%  poŋ 傍綁膀 0.1%  thyˀ 脫 0.0%
+
+## Hakka (IPA): Voynich matched at 0.90 on average (best character per syllable, by tokens); 9% of Voynich syllables below 0.6; 4% of the variety's text unwritten
+   Voynich syllables it lacks: Šeng 602×→siuŋ 0.54  Heng 540×→tshiuŋ 0.54  Keng 498×→tsiuŋ 0.54  Nuan 366×→non 0.40  teng 304×→thiaŋ 0.54  lʰeng 200×→liuŋ 0.54  tuan 177×→ton 0.40  rian 160×→lien 0.42  pʰeng 152×→phiaŋ 0.54  tʰeng 128×→thiaŋ 0.54
+   its syllables Voynich lacks: tiˀ 的滴嫡 0.7%  voŋ 王黃往 0.6%  teˀ 得德 0.6%  paˀ 八伯百 0.6%  van 還萬晚 0.3%  vun 聞溫文 0.3%  pan 半般班 0.2%  phaˀ 白潑拔 0.2%  piˀ 必畢碧 0.2%  seˀ 色設舌 0.1%
+
+## Min today (Tâi-lô): Voynich matched at 0.92 on average (best character per syllable, by tokens); 0% of Voynich syllables below 0.6; 6% of the variety's text unwritten
+   Voynich syllables it lacks: Nʰeng 30×→liŋ 0.41  Nʰəⁿ 25×→ni 0.54  rʰəⁿ 18×→liŋ 0.41  rʰeng 15×→liŋ 0.41  rUm 15×→lun 0.36  Nəⁿ 13×→ni 0.54  NUm 9×→lun 0.36  rʰə 8×→lui 0.41  Kom 7×→tsoŋ 0.50  Neng 6×→liŋ 0.41
+   its syllables Voynich lacks: tiˀ 得直澤 0.8%  tŋ 唐當轉 0.6%  paˀ 八百腹 0.6%  bun 門聞文 0.5%  hŋ 方遠園 0.3%  peˀ 伯白柏 0.2%  baˀ 肉目木 0.2%  mŋ 問毛 0.2%  kŋ 光管卷 0.2%  thŋ 湯傳杖 0.2%
+

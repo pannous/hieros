@@ -69,6 +69,9 @@ RARE = ROOT / "rare.tsv"
 RARE_MIN_COUNT = 2
 # what this script last wrote into the user's column: a cell is overwritten only while it still holds exactly that (or is empty)
 FIT_FLAG, FIT_OUT, FIT_SHUFFLES, FIT_SEED = "--dialect-fit", Path(__file__).with_name("dialect_fit.out"), 5, 1
+GOOD_FIT = .6  # a Voynich syllable whose best character stays below this is poorly matched in that variety
+GAP_SHOWN = 10  # gaps listed per variety and direction
+REVERSE_MIN_TOKENS = 20  # only Voynich syllables this frequent can account for a variety's syllable
 WRITTEN = Path(__file__).with_suffix(".written.json")
 EMPTY_CELLS = ("", "—")
 ENDINGS = {"ˡ": "stop", "ʳ": "open", "ⁿ": "nasal"}
@@ -373,12 +376,35 @@ def agreement(shares, voynich):
     return sum(map(min, p, q)), rank_correlation(p, q), sum(qs for ps, qs in zip(p, q) if not ps)
 
 
+def variety_gaps(name, scores, by_reading, counts, voynich):
+    """both directions of what a variety lacks: frequent Voynich syllables without a good character, frequent syllables
+    of the variety's texts that no frequent Voynich syllable writes"""
+    best = {s: max((row[s], r) for r, row in scores.items()) for s in voynich}
+    total = voynich.total()
+    graded = sum(n * best[s][0] for s, n in voynich.items()) / total
+    poor = [(n, s) for s, n in voynich.items() if best[s][0] < GOOD_FIT]
+    mass = {r: sum(counts[c] for c in chars) for r, chars in by_reading.items()}
+    frequent = [s for s, n in voynich.items() if n >= REVERSE_MIN_TOKENS]
+    heard = {r: max(scores[r][s] for s in frequent) for r in mass}
+    unheard = sorted(((m, r) for r, m in mass.items() if heard[r] < MIN_SIMILARITY), reverse=True)
+    text = sum(mass.values())
+
+    def example(r):
+        return "".join(sorted(by_reading[r], key=counts.get, reverse=True)[:3])
+    return "\n".join([
+        f"## {name}: Voynich matched at {graded:.2f} on average (best character per syllable, by tokens); "
+        f"{sum(n for n, _ in poor) / total:.0%} of Voynich syllables below {GOOD_FIT}; {sum(m for m, _ in unheard) / text:.0%} of the variety's text unwritten",
+        "   Voynich syllables it lacks: " + "  ".join(f"{s} {round(n)}×→{best[s][1][0]} {best[s][0]:.2f}" for n, s in sorted(poor, reverse=True)[:GAP_SHOWN]),
+        "   its syllables Voynich lacks: " + "  ".join(f"{r[0]}{'ˀ' if r[1] else ''} {example(r)} {m / text:.1%}" for m, r in unheard[:GAP_SHOWN]), ""])
+
+
 def dialect_fit():
     import random
     _, sounds, _, _, _, old_counts = setup()
     voynich = {"all": voynich_classes(), "A": voynich_classes("A"), "B": voynich_classes("B")}
     classes = set().union(*voynich.values())
     rng = random.Random(FIT_SEED)
+    gaps = []
     lines = ["Which variety fits under our key: old texts (" + ", ".join(OLD_TEXTS) + ") read in each variety → share of each of our "
              f"{len(classes)} syllable classes, against the Voynich shares. overlap = summed minimum (1 = same), ρ = rank correlation, "
              f"none = Voynich share with no fitting character; shuffled = readings shuffled over the variety's characters, mean of {FIT_SHUFFLES}.", ""]
@@ -389,7 +415,8 @@ def dialect_fit():
         by_reading = defaultdict(list)
         for c, r in readable.items():
             by_reading[r].append(c)
-        reading_fits = {r: {s: w for s in classes if (w := similarity(s, v, *r)) >= MIN_SIMILARITY} for r in by_reading}
+        scores = {r: {s: similarity(s, v, *r) for s in classes} for r in by_reading}
+        reading_fits = {r: {s: w for s, w in row.items() if w >= MIN_SIMILARITY} for r, row in scores.items()}
         fits = {c: reading_fits[r] for c, r in readable.items()}
         counts = {c: old_counts[c] for c in readable}
         real = class_distribution(fits, counts)
@@ -406,7 +433,8 @@ def dialect_fit():
             cells.append(f"{ov:.3f} {rho:+.2f} {none:4.0%}  {sum(c[0] for c in controls) / FIT_SHUFFLES:.3f} {sum(c[1] for c in controls) / FIT_SHUFFLES:+.2f}")
         lines.append(f"{name:28} {coverage:8.0%} | " + " | ".join(cells))
         print(lines[-1], flush=True)
-    FIT_OUT.write_text("\n".join(lines) + "\n")
+        gaps.append(variety_gaps(name, scores, by_reading, counts, voynich["all"]))
+    FIT_OUT.write_text("\n".join(lines + [""] + gaps) + "\n")
     report_unknown()
 
 

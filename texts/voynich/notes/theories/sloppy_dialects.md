@@ -77,3 +77,12 @@ The old texts were read in each variety and every character was scored against e
 - Every variety scores the same with its readings shuffled over its characters (±0.01). Under our key the frequency of words carries no dialect signal; only the syllable inventory does. With graded matching Hakka and Min today leave no Voynich syllable without a candidate (0 %), so the 'none' share no longer separates them.  
 - The earlier yes/no-pattern run put Hakka and Min today first by a small margin; that edge disappears with graded vowels.  
 - The key-free letter test above, where Tang led, is still the only dialect result that is not shaped by our own key.  
+
+## What each variety lacks, in both directions (dialect_fit.out, gap lists, 2026-12-23)  
+Voynich side: the best character per frequent Voynich syllable, averaged over tokens.  
+- Min today 0.92, nothing frequent below 0.6. Hakka 0.90, which lacks ə + ŋ (Šeng, Heng, Keng; best siuŋ 0.54). Tang and Cantonese 0.86, which lack -ian (Nian, Kian), because 年 見 are Tang nen ken and Cantonese nin gin, with no i medial. Wu 0.83, which merged -n into -ŋ (Kian, Kuan). Old Mandarin and Mandarin lack every -l (stop) syllable.  
+Variety side: frequent syllables of the old texts that no Voynich syllable written at least 20 times comes near.  
+- The same two holes in every variety:  
+  - stopped p- and t- syllables: 八 百 伯 paˀ, 得 的 直 tiˀ, 不 pəˀ (1.5–3 % of text);  
+  - labial syllables with -n or -ŋ: 聞 文 問 bun/vun/ɱun, 半 般 pan, 方 房 paŋ/hŋ, 萬 晚 van.  
+- Either a labial onset hides behind another glyph, or the stopped ti/pa syllables are written in a way our key reads otherwise. Matches the known rarity of p/f.  
