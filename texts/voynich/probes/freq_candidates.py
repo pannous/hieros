@@ -15,6 +15,7 @@ from bath_homophones import TEXTS
 from chinese_varieties import CORE, HISTORICAL, european_ear, readings, simplified
 from entropy_languages import HAN, body
 from recipe_syllables import pinyin
+from homonyms import WORDS
 from read_aloud import O_SOUND, is_foreign, syllable_split
 from section_keywords import SECTIONS as SECTION_NAMES
 from voynich_corpus import tokens
@@ -31,6 +32,13 @@ OLD_TEXTS = ["黃帝內經", "傷寒論", "本草", "西遊記"]
 VARIETY_NAMES = {"O": "Old Mandarin 1324 (IPA)", "N": "Min 1604 (IPA)", "W": "Wu 1853 (IPA)", "T": "Tang (IPA)", "C": "Cantonese (jyutping)",
                  "K": "Hakka (IPA)", "n": "Min today (Tâi-lô)"}
 ROMANIZED = ("C", "n")  # their tables write ng as ŋ; shown again as the romanization spells it
+# the user's column of candidate homonyms keeps only characters most old dialects agree on, or that the context argues for
+# (user 2026-12-23): listed in homonyms.py under this spelling with a standing (section, picture or theory note)
+HOMONYMS = "comment / candidate homonyms"
+MIN_AGREEING = 4  # of the seven old varieties
+# or the context: fits in a few old varieties and is far more frequent in the word's section texts than in general text
+MIN_CONTEXT_AGREEING, MIN_SECTION_LIFT, MIN_SECTION_SHARE = 2, 5, 1.0  # share per 10k
+GENERAL_TEXT = "西遊記"
 FOCUS_COLUMNS = [VARIETY_NAMES["O"], VARIETY_NAMES["T"], VARIETY_NAMES["C"], MODERN]
 BEST, PER_SYLLABLE = 8, 3  # four missed likely homonyms (chaiin: 前 千 錢 乾 先 鮮 閑 鹹; user 2026-12-23)
 VARIETIES = {"O": HISTORICAL["Old Mandarin 1324"], "N": HISTORICAL["Min (Manila) 1604"], "W": HISTORICAL["Wu (Shanghai) 1853"],
@@ -45,7 +53,7 @@ ROMANIZED_STOP = "h"  # Min and Wu romanizations write the glottal stop as final
 ONSETS = {"K": "(?:k|g|ts)(?!h)", "H": "(?:h|tsh)", "S": "(?:s|z)(?!h)", "Š": "(?:s|z)(?!h)", "N": "[nm]", "ŋ": "(?:ŋ|g|[jw])?",
           "t": "(?:[td]h?)(?!s)", "tʰ": "th", "kʰ": "kh", "pʰ": "ph", "Kʰ": "(?:kh|tsh)", "fʰ": "(?:ph|f)", "lʰ": "l", "Nʰ": "[nm]", "rʰ": "r",
           "p": "[pbf]h?", "f": "[fpbh](?!h)", "l": "l", "r": "(?:r|j|n|z|dz)", "k": "k(?!h)", "": "[jw]?"}
-RHYMES = {"ian": "[ij][ae]n", "yan": "[ij][ae]n",  # Old Mandarin 賢 xjɛn "uan": "[uw][ao]n", "yuan": "[uw][ao]n", "an": "an",  # 干 kan never had the i of 見 kjɛn (user 2026-12-23)
+RHYMES = {"ian": "[ij][ae]n", "yan": "[ij][ae]n", "uan": "[uw][ao]n", "yuan": "[uw][ao]n", "an": "an",  # Old Mandarin 賢 xjɛn fits ian; 干 kan never had the i of 見 kjɛn (user 2026-12-23)
           "iang": "[ij]?a[ŋn]",
           "yang": "[ij]?a[ŋn]", "eng": "[jiu]?[eiə]{1,2}[ŋn]", "Eng": "[jiu]?[eiə]{1,2}[ŋn]", "Ung": "[uwj]?[uo]{1,2}ŋ", "ong": "[uwj]?[uo]{1,2}ŋ",
           "uang": "[uw]a[ŋn]", "wang": "[uw]a[ŋn]", "ng": "(?:ŋ|m)", "a": "[ijw]?a", "ia": "[ij]a", "ya": "[ij]a", "ə": "(?:[jw]?e|u)",
@@ -190,6 +198,40 @@ def is_generated(cell):
     return cell.strip() in ("", "—", "‹loan›") or all(GENERATED_ITEM.fullmatch(item) or item == "—" for part in lists for item in part.split(" / "))
 
 
+def votes(word, columns, section, sounds, shares):
+    """how many old varieties each character fits the word's single syllable in; None for longer or unreadable words"""
+    if is_foreign(word):
+        return None
+    syllables = [s for _, s in syllable_split(word) if not (s == O_SOUND or s.startswith("("))]
+    if len(syllables) != 1 or not pattern(syllables[0]):
+        return None
+    return Counter(c for variety, ranks, _ in columns.values() for c in candidates(syllables[0], section, variety, ranks, sounds, shares))
+
+
+def supported_by(word, section, fits, shares, general):
+    """character → True when most old varieties agree, homonyms.py argues for it, or its section's texts single it out"""
+    def supported(c):
+        share = shares.get(section, {}).get(c, 0)
+        stands_out = share >= MIN_SECTION_SHARE and share >= MIN_SECTION_LIFT * general.get(c, 0)
+        return fits[c] >= MIN_AGREEING or by_context(word, c) or (fits[c] >= MIN_CONTEXT_AGREEING and stands_out)
+    return supported
+
+
+def by_context(word, character):
+    spellings, _, standing = WORDS.get(character, ([], "", ""))
+    return word in spellings and bool(standing)
+
+
+def filtered_homonyms(cell, supported):
+    """(the user's entries that most dialects or the context support, dropped entries); new characters go only to the dialect columns"""
+    entries = [e for e in cell.split(" / ") if e.strip()]
+    def entry_stays(entry):
+        characters = "".join(HAN.findall(entry))
+        return not characters or any(supported(c) for c in characters)
+    kept = [e for e in entries if entry_stays(e)]
+    return " / ".join(kept), [e.strip() for e in entries if e not in kept]
+
+
 def cell_text(word, column, section, sounds, shares):
     """the candidates of one column for one word; several syllables get their own short lists"""
     variety, ranks, spelled = column
@@ -226,7 +268,10 @@ def main():
     first = ours[0] if ours else len(header)
     modern_column = columns.pop(MODERN)
     header[first:first + len(ours)] = [f"{COLUMN_PREFIX}: {name}" for name in columns]
-    modern_position = header.index(MODERN)
+    modern_position, homonyms_position = header.index(MODERN), header.index(HOMONYMS)
+    dropped = []
+    general_counts = Counter("".join(HAN.findall(body(TEXTS[GENERAL_TEXT]))))
+    general = {c: 10_000 * n / general_counts.total() for c, n in general_counts.items()}
     lines[0] = "|".join(header)
     filled, kept, focus = 0, 0, []
     for k, line in enumerate(lines[1:], 1):
@@ -239,6 +284,10 @@ def main():
         texts = {name: cell_text(word, column, section, sounds, shares) for name, column in columns.items()}
         cells[first:first + len(ours)] = texts.values()
         texts[MODERN] = cell_text(word, modern_column, section, sounds, shares)
+        fits = votes(word, columns, section, sounds, shares)
+        if fits is not None:
+            cells[homonyms_position], lost = filtered_homonyms(cells[homonyms_position], supported_by(word, section, fits, shares, general))
+            dropped += [f"{word}\t{cells[2]}\t{e}" for e in lost]
         if is_generated(cells[modern_position]):
             cells[modern_position] = texts[MODERN]
         else:
@@ -251,7 +300,9 @@ def main():
                                    + [texts[name] for name in FOCUS_COLUMNS]))
     DICTIONARY.write_text("\n".join(lines))
     FOCUS.write_text("clean endings (-ng, -ian, -uan): ending the same in Mandarin, Old Mandarin 1324, Tang, Cantonese\n"
-                     + "\t".join(["EVA", "glyphs", "reading", "count", "section", *FOCUS_COLUMNS]) + "\n" + "\n".join(focus) + "\n")
+                     + "\t".join(["EVA", "glyphs", "reading", "count", "section", *FOCUS_COLUMNS]) + "\n" + "\n".join(focus) + "\n"
+                     + f"\ndropped from '{HOMONYMS}': fewer than {MIN_AGREEING} old dialects agree, no argument in homonyms.py, not {MIN_SECTION_LIFT}× more frequent in the section's texts than in {GENERAL_TEXT}\n"
+                     + "\n".join(dropped) + "\n")
     print(f"{filled} words filled in {DICTIONARY.name}; {kept} cells the user typed in '{MODERN}' kept")
 
 
