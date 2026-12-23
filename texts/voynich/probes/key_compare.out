@@ -1,0 +1,12 @@
+Keys compared (freq_candidates.py --compare-keys). Per key and variety: match = best character per Voynich syllable, averaged over tokens (rises by construction for the variety a key was made for); Δρ = rank correlation of syllable frequencies minus the shuffled control (frequency agreement beyond the inventory).
+
+variety                      |   canonical    |      min       |     hakka      |      tang      |     south     
+                             |   match  Δρ    |   match  Δρ    |   match  Δρ    |   match  Δρ    |   match  Δρ   
+Mandarin today (control)     |  0.80 -0.001   |  0.84 +0.004   |  0.79 -0.004   |  0.77 -0.001   |  0.80 -0.001  
+Old Mandarin 1324 (IPA)      |  0.80 +0.006   |  0.77 +0.010   |  0.78 +0.004   |  0.80 +0.000   |  0.80 +0.006  
+Min 1604 (IPA)               |  0.82 -0.002   |  0.90 +0.005   |  0.82 -0.006   |  0.80 -0.002   |  0.82 -0.002  
+Wu 1853 (IPA)                |  0.84 -0.004   |  0.87 +0.002   |  0.87 -0.007   |  0.84 -0.006   |  0.84 -0.004  
+Tang (IPA)                   |  0.87 -0.009   |  0.83 -0.000   |  0.85 -0.015   |  0.91 -0.007   |  0.87 -0.009  
+Cantonese (jyutping)         |  0.86 -0.001   |  0.90 +0.004   |  0.89 -0.000   |  0.88 -0.003   |  0.86 -0.001  
+Hakka (IPA)                  |  0.93 -0.001   |  0.96 -0.004   |  0.97 +0.003   |  0.90 -0.004   |  0.93 -0.001  
+Min today (Tâi-lô)           |  0.92 -0.005   |  0.99 +0.001   |  0.92 -0.008   |  0.90 -0.009   |  0.92 -0.005  
