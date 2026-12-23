@@ -78,11 +78,39 @@ WORDS = {
     "午": (["dy"], "noon, the 7th earthly branch (horse); Cantonese ng5, the same vowel-less syllable as 五", "user's lead 2026-12-23; fits the f67 branch lists"),
     "黃": (["dy"], "yellow; Hokkien n̂g, a syllable with no vowel; plant colours on herbal pages (147 of 276 dy)", "user's lead 2026-12-23"),
     "五": (["dy", "y"], "five; Cantonese ng5, a syllable with no vowel", "new idea 2026-12-23; y = 二/五 among the f67r2 measures"),
+    "各": (["okal", "qokal"], "each; MC kak, -l = stopped; recipes: 各一兩 one tael of each", "eyeball 2026-12-23"),
+    "葛": (["okal", "qokal"], "kudzu (葛根); MC kat", "eyeball 2026-12-23"),
+    "之": (["okeey", "qokeey"], "of, it; the commonest classical particle, k = plain tʂ", "eyeball 2026-12-23"),
+    "雞": (["okeey", "qokeey", "qokey"], "chicken; 雞子 eggs in recipes", "eyeball 2026-12-23"),
+    "蒸": (["qokedy", "okedy"], "steam; bath pages", "eyeball 2026-12-23"),
+    "更": (["qokedy", "okedy"], "again, further", "eyeball 2026-12-23"),
+    "光": (["qokeedy", "okeedy"], "light", "eyeball 2026-12-23"),
+    "灌": (["qokain", "okain"], "pour, irrigate; bath pages", "eyeball 2026-12-23"),
+    "火": (["chor"], "fire; Hakka/Cantonese fo", "eyeball 2026-12-23"),
+    "和": (["chor"], "mix, and", "eyeball 2026-12-23"),
+    "合": (["cheol"], "combine; MC hap, -l = stopped", "eyeball 2026-12-23"),
+    "起": (["cheey"], "rise", "eyeball 2026-12-23"),
+    "所": (["sho"], "that which", "eyeball 2026-12-23"),
+    "熟": (["shol"], "cooked; MC dʑjuk, -l = stopped", "eyeball 2026-12-23"),
+    "食": (["shol"], "eat; MC dʑik", "eyeball 2026-12-23"),
+    "勺": (["sheol"], "spoon, a measure; MC dʑjak", "eyeball 2026-12-23"),
+    "疼": (["otedy"], "pain", "eyeball 2026-12-23"),
+    "湯": (["oteedy", "otedy"], "decoction, soup (麻黃湯)", "eyeball 2026-12-23"),
+    "大": (["otar", "otal"], "big; with a true t (Min tōa, Hakka tʰai); the d spellings were dropped", "eyeball 2026-12-23"),
+    "達": (["otal"], "reach; MC dat", "eyeball 2026-12-23"),
+    "地": (["oty"], "earth; 天地 with oteey; Min tē, Hakka tʰi", "eyeball 2026-12-23"),
+    "體": (["oty"], "body", "eyeball 2026-12-23"),
+    "先": (["saiin"], "first; 先煎 boil first", "eyeball 2026-12-23"),
+    "山": (["saiin"], "mountain", "eyeball 2026-12-23"),
+    "冷": (["lchedy"], "cold", "eyeball 2026-12-23"),
+    "邪": (["chckhy"], "evil (邪氣 evil qi): H + kʰi", "eyeball 2026-12-23"),
+    "是": (["s"], "is", "eyeball 2026-12-23"),
+    "四": (["s"], "four", "eyeball 2026-12-23"),
 }
 # how sure we are of each character, as dictionaries of half-read scripts mark a gloss. The whole dictionary is speculative,
 # so the marks start one step lighter (user 2026-12-23): no mark = best lead, ~ possible, ? long shot
 PROBABLE, POSSIBLE, SPECULATIVE = "", "~", "?"
-CERTAINTY = {c: PROBABLE for c in "天東風元年"} | {c: POSSIBLE for c in "月兩水星本錢根宮也一唔五午黃南北西無"}
+CERTAINTY = {c: PROBABLE for c in "天東風元年"} | {c: POSSIBLE for c in "各之月兩水星本錢根宮也一唔五午黃南北西無"}
 READING_FIXES = {("Tang", "湯"): "tʰaŋ"}
 SHOWN_SAME, SHOWN_NEAR, SHOWN_PAIRS, MIN_PAIR, MIN_CHINESE, GLOSS_LENGTH = 9, 9, 6, 4, 3, 22
 SEED, RANDOM_DEALS = 1, 2000
