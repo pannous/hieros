@@ -41,3 +41,11 @@ Inline counts (ZL 3b) and homonyms.py (+ notes/homonyms.md).
 - Expected for 本: 0.2–1.0 per 1000, so 10–40 words. The size fits  
 - The 9 on cosmological and zodiac pages could be 本 "origin" or 本宮 "own house" of a planet; not checked  
 - Same caution as all p-words: half stand at paragraph starts, where p may be a marker  
+
+### Compounds with paiin 󿐡󿐐󿐀󿐀󿐁 / faiin 󿐠󿐐󿐀󿐀󿐁 (2026-12-23) (U)  
+30 words, 28 kinds. **The root stands last in 27 of them**; only paiinody, ypaiinal, opaiinam, ofaiino run on.  
+- **Page and paragraph openers (17 of 30):** cheepaiin 󿐌󿐏󿐆󿐆󿐡󿐐󿐀󿐀󿐁 (f39r.1), chefaiin 󿐌󿐏󿐆󿐠󿐐󿐀󿐀󿐁 (f40v.1), ohepaiin (f55r.1), spaiin (f34v.1), dchepain (f65v.1), epaiin (f67r1.1), chepaiin (f85r2.1) … Mostly the first word of a herbal page, where p and f gallows are normal anyway. Read as Chinese, ch(e) + 本 would suit **草本 "herb, herbaceous plant"** (草 tsʰau; ch = tsʰ/hʰ) at the head of a plant entry, beside 木本 "woody plant". But che is a poor spelling of tsʰau (cho would fit), and the gallows-at-the-start habit explains these words without Chinese  
+- **In running text (13):** mostly zodiac and sky pages, with y 󿐗 (ŋ) in front: ypaiin 󿐗󿐡󿐐󿐀󿐀󿐁 (f72r3, f73v), yfaiin (f73v), yfain (f67r2), yefaiin (f79v), cyofaiin (f72v3), otolopaiin (f72v1), opaiinam (f72v2). On the zodiac pages these are nymph labels; no Chinese word of the form ŋ- + 本 comes to mind (元本 "originally" is weak)  
+- Also olfaiin 󿐔󿐚󿐠󿐐󿐀󿐀󿐁, sholfaiin (recipes), fchedypaiin 󿐠󿐌󿐏󿐆󿐉󿐗󿐡󿐐󿐀󿐀󿐁 (風本? not a Chinese word)  
+- Free opaiin/paiin is followed by ol 󿐔󿐚 3 times; nothing else repeats  
+- Result: no compound that reads as a known Chinese word with 本. The zodiac y-paiin group is the one pattern worth a look  
