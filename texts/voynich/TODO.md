@@ -13,3 +13,4 @@
 - DONE (6ba8170c, under 0.5% left) sound_similarity: readings with symbols no table knows (h j p r w ŋ η left inside the rhyme) are scored as mismatches: parse or clean them (probes/sound_similarity.py report_unknown)  
 - probes/chinese_varieties.py: ruff E741 (ambiguous variable name l) on old lines; rename (found 2026-12-23)  
 - Dunhuang Tibetan-letter table: some spellings are Tibetan names written in Chinese (論 = blon 'minister', 旦 = brtan 'firm'), not Chinese sounds; mark them (source notes / manuscript) and leave them out of the D variety  
+- probes/grammar.py: fold in the internal tests run inline on 2026-12-23 (ending position per stem, line-opening alternation by section, A B A frames, line template) so notes/grammar.md 'Internal logic' is reproducible  
