@@ -20,8 +20,8 @@ from bath_homophones import TEXTS
 from chinese_varieties import CORE, HISTORICAL, european_ear, readings, simplified
 from entropy_languages import HAN, body
 from recipe_syllables import pinyin
-from homonyms import WORDS
-from read_aloud import O_SOUND, is_foreign, syllable_split
+from homonyms import WORDS, glyphs
+from read_aloud import O_SOUND, is_foreign, read, syllable_split
 from section_keywords import SECTIONS as SECTION_NAMES
 from voynich_corpus import tokens
 
@@ -74,6 +74,10 @@ CODA_JUDGES = ("M", "O", "T", "C")
 # (their vowels moved: Mandarin -ian is Tang -en, Cantonese -in, so they cannot judge the vowel without letting everything in)
 MIN_CLEAN_COUNT = 5  # words shown in the focus list
 FOCUS = Path(__file__).with_suffix(".out")
+# the long tail (user 2026-12-23: rare words are our friends): every word seen at least RARE_MIN_COUNT times that dictionary.tsv
+# lacks, in a generated file of its own (nobody edits it; rewritten on every run)
+RARE = ROOT / "rare.tsv"
+RARE_MIN_COUNT = 2
 # what this script last wrote into the user's column: a cell is overwritten only while it still holds exactly that (or is empty)
 WRITTEN = Path(__file__).with_suffix(".written.json")
 EMPTY_CELLS = ("", "—")
@@ -171,7 +175,18 @@ def text_shares():
     return out
 
 
+_FOUND = {}
+
+
 def candidates(sound, section, variety, ranks, sounds, shares):
+    """cached: many words share their syllables"""
+    key = (sound, section, variety, id(ranks))
+    if key not in _FOUND:
+        _FOUND[key] = fresh_candidates(sound, section, variety, ranks, sounds, shares)
+    return _FOUND[key]
+
+
+def fresh_candidates(sound, section, variety, ranks, sounds, shares):
     """characters whose reading in this variety fits our syllable, best first (frequency in the ranking list + section fit)"""
     found = pattern(sound)
     if not found:
@@ -328,6 +343,25 @@ def main():
                      + f"\ndropped from '{HOMONYMS}': fits fewer than {MIN_AGREEING} old dialects, no argument in homonyms.py\n"
                      + "\n".join(dropped) + "\n")
     print(f"{filled} words filled in {DICTIONARY.name}; {kept} cells the user typed in '{MODERN}' kept")
+    in_dictionary = {line.split("|")[0] for line in lines}
+    rare = sorted((w for w, where in sections.items() if where.total() >= RARE_MIN_COUNT and w not in in_dictionary),
+                  key=lambda w: (-sections[w].total(), w))
+    rows = ["|".join(["EVA", "glyphs", "reading", "count", "section", *VARIETY_NAMES.values(), MODERN])]
+    unglyphed = []
+    for word in rare:
+        section = section_of(word, sections, totals) or sections[word].most_common(1)[0][0]  # too rare to stand out: where it occurs
+        try:
+            drawn = glyphs(word)
+        except StopIteration:  # a sign the glyph table lacks (homonyms.glyphs): shown as ? and reported below
+            drawn = "?"
+            unglyphed.append(word)
+        rows.append("|".join([word, drawn, read(word), str(sections[word].total()), str(section and SECTION_NAMES.get(section, section))]
+                             + [cell_text(word, column, section, sounds, shares) for name, column in columns.items() if name != MODERN]
+                             + [cell_text(word, modern_column, section, sounds, shares)]))
+    RARE.write_text("\n".join(rows) + "\n")
+    print(f"{len(rare)} long-tail words written to {RARE.name}")
+    if unglyphed:
+        print(f"{len(unglyphed)} words with signs missing from the glyph table (homonyms.glyphs): {' '.join(unglyphed)}")
 
 
 if __name__ == "__main__":
