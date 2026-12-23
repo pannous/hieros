@@ -251,7 +251,8 @@ def cell_text(word, column, section, sounds, shares):
     return " · ".join(f"{s}: {shown(candidates(s, section, variety, ranks, sounds, shares), spelled, PER_SYLLABLE) or '—'}" for s in syllables)
 
 
-def main():
+def setup():
+    """frequencies, readings of every character in every variety, the candidate columns, and where each Voynich word occurs"""
     shares = text_shares()
     old_counts = Counter("".join(HAN.findall("".join(body(TEXTS[n]) for n in OLD_TEXTS))))
     modern = frequency_list()
@@ -270,6 +271,11 @@ def main():
     for t in tokens():
         sections[t.word][t.I] += 1
         totals[t.I] += 1
+    return shares, sounds, columns, sections, totals, old_counts
+
+
+def main():
+    shares, sounds, columns, sections, totals, old_counts = setup()
     if subprocess.run(["git", "diff", "--quiet", "HEAD", "--", DICTIONARY], cwd=ROOT).returncode:
         sys.exit(f"{DICTIONARY} has uncommitted changes (the user's?): commit them first, then rerun")
     filter_homonyms = FILTER_FLAG in sys.argv[1:]
