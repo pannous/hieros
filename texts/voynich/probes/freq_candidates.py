@@ -72,6 +72,8 @@ RARE_MIN_COUNT = 2
 # what this script last wrote into the user's column: a cell is overwritten only while it still holds exactly that (or is empty)
 FIT_FLAG, FIT_OUT, FIT_SHUFFLES, FIT_SEED = "--dialect-fit", Path(__file__).with_name("dialect_fit.out"), 5, 1
 COMPARE_FLAG, COMPARE_OUT = "--compare-keys", Path(__file__).with_name("key_compare.out")
+CALIBRATE_FLAG, CALIBRATE_OUT = "--calibrate", Path(__file__).with_name("fit_calibration.out")
+CALIBRATION_VARIETY, CALIBRATION_NOISE, CALIBRATION_SEED = "K", (0, .3, .6, .9), 2  # positive control: Hakka read through our key
 VARIANT_FLAG, VARIANT_OUT = "--compare-variants", Path(__file__).with_name("variant_compare.out")
 GALLOWS = ("k", "t", "p", "f")
 ASPIRATED = {"K": "kʰ", "t": "tʰ", "p": "pʰ", "f": "pʰ"}  # the benched gallows follow their letter
@@ -439,10 +441,11 @@ def orphans(best, voynich):
                      + [f"   {s} {round(voynich[s])}×: best {best[top[s]][s]:.2f} in {top[s]}" for s in rows])
 
 
-def fit_key(sounds, old_counts):
-    """the dialect test under the key in use: (table lines, gap texts, best fit per variety and syllable, summary per variety)"""
+def fit_key(sounds, old_counts, voynich=None):
+    """the dialect test under the key in use: (table lines, gap texts, best fit per variety and syllable, summary per variety);
+    `voynich` replaces the Voynich syllable counts (calibration)"""
     import random
-    voynich = {"all": voynich_classes(), "A": voynich_classes("A"), "B": voynich_classes("B")}
+    voynich = voynich or {"all": voynich_classes(), "A": voynich_classes("A"), "B": voynich_classes("B")}
     classes = set().union(*voynich.values())
     rng = random.Random(FIT_SEED)
     gaps, best, summary = [], {}, {}
@@ -549,6 +552,44 @@ def compare_variants():
             "Variants compared (freq_candidates.py --compare-variants): the four wiggles from sound_shares.py and every other gallows assignment")
 
 
+def encoded_classes(variety, sounds, old_counts, classes, noise, rng):
+    """the old texts as our key would write them if the language were `variety`: each character → our best-matching syllable;
+    a share `noise` of the tokens goes to a random syllable drawn from the real Voynich distribution"""
+    real = voynich_classes()
+    pool, weights = list(real), list(real.values())
+    counts = Counter()
+    for c, n in old_counts.items():
+        if variety in sounds.get(c, {}):
+            best = max(classes, key=lambda s: similarity(s, variety, *sounds[c][variety]))
+            kept = round(n * (1 - noise))
+            counts[best] += kept
+            counts.update(rng.choices(pool, weights, k=n - kept))
+    return counts
+
+
+def calibrate():
+    """positive control for the dialect test (user 2026-12-23 verdict question): does Δρ rise when the text really is the variety?"""
+    import random
+    _, sounds, _, _, _, old_counts = setup()
+    classes = list(voynich_classes())
+    rng = random.Random(CALIBRATION_SEED)
+    results = {}
+    for noise in CALIBRATION_NOISE:
+        print(f"noise {noise}", flush=True)
+        fake = encoded_classes(CALIBRATION_VARIETY, sounds, old_counts, classes, noise, rng)
+        results[noise] = fit_key(sounds, old_counts, {"all": fake})[3]
+    results["Voynich"] = fit_key(sounds, old_counts, {"all": voynich_classes()})[3]
+    names = list(results["Voynich"])
+    lines = [f"Calibration (freq_candidates.py --calibrate): the old texts read in {VARIETY_NAMES[CALIBRATION_VARIETY]} and written with our key, "
+             "a share of tokens randomised; then the same dialect test. Δρ / Δov = rank correlation / overlap minus the shuffled control.", "",
+             f"{'variety':28} | " + " | ".join(f"{('noise ' + format(k, '.0%')) if k != 'Voynich' else k:^16}" for k in results),
+             f"{'':28} | " + " | ".join(f"{'Δov    Δρ':^16}" for _ in results)]
+    for name in names:
+        lines.append(f"{name:28} | " + " | ".join(f"{r[name][1] - r[name][2]:+.3f} {r[name][3] - r[name][4]:+.3f}".center(16) for r in results.values()))
+    CALIBRATE_OUT.write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
+
 def chosen_key():
     """--key NAME from the command line, canonical otherwise"""
     args = sys.argv[1:]
@@ -559,6 +600,8 @@ if __name__ == "__main__":
     use_key(chosen_key())
     if COMPARE_FLAG in sys.argv[1:]:
         compare_keys()
+    elif CALIBRATE_FLAG in sys.argv[1:]:
+        calibrate()
     elif VARIANT_FLAG in sys.argv[1:]:
         compare_variants()
     elif FIT_FLAG in sys.argv[1:]:
