@@ -150,3 +150,15 @@ f67r2 has 12 sectors, 12 moon or planet faces and a red outer ring of 12 word gr
 - Single-word labels behave like line ends (-ry 5.6 %, -ly 6.5 %, -m 5.9 %), radial lines too. Astronomical pages have many short lines, which explains the high rate of dary there.  
 - **For all label matching:** a label's final -ry / -ly may just be -r / -l, and -m may stand for either; compare otary as otar, dary as dar.  
 - The link to tārā "star" loses its main support (the section rates).  
+
+## Chinese 12-name sets with the current key and the wider dialects (C, 2026-12-23; probes/branch_labels.py → .out)  
+Each character spelled from CORE + Dunhuang with our key; edit similarity of bare forms; best of 24 alignments. Two controls: random label lines from other pages (p), and random common characters on the same labels (rank).  
+- Against random label lines every Chinese set looks good (p 0.001–0.10). Against random Chinese characters they all vanish (rank 0.16–0.81 on f67r1). The labels are just "Chinese-looking" in general (k/ch/s-heavy), and no list fits better than any other.  
+- Only exception: seasonal months 孟春 … 季冬 on the f67r2 red ring, rank 0.010. Not significant with 16 tests.  
+
+## By eye (U, 2026-12-23; world knowledge, no test)  
+- **The f67r1 labels look two-syllable** (o-ta-l-dy, se-aiir, so-saiir, sheo-sam, ykee-ody), not like single branch names 子丑寅卯 or single numbers.  
+- **oteey dar:** oteey = 天, so 天 + nar/mar. Two-character 天- terms of a 12-circle: 天馬 (horse sign?), 天南, 天河.  
+- **sheosam** ends in sam = 三 sam (MC, Min, Cantonese saam): 初三 "third day", 十三, or a 三-term.  
+- **otaldy ≈ 大梁 tai-liaŋ**, one of the 12 Jupiter stations (12次; Dunhuang-like ta + l + dy = liaŋ). Its neighbours don't follow the station order, though: otoky ≠ 實沈, dalary ≈ 降婁 kaŋ-lau only in -lar-.  
+- **The f67r2 red ring is full of kchy** (kch = aspirated kʰ/tsʰ): kchy, okchy, ykchy, kchey, ykchys, chykchs, ykchos. kʰi is 氣 qi in Min, Tang and Middle Chinese (khjɨjH). Each month carries a 節氣 and a 中氣 in the calendar, so a ring of 12 month entries repeating 氣 fits. With y- = 月 (see above), ykchy would read 月氣 "month qi". Guess only: kchy is also 起, 器, 七 or 妻.  

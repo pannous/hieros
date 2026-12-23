@@ -1,0 +1,25 @@
+
+## f67r1 sector labels: summed similarity, best of 24 alignments (Bonferroni p < 0.0063)
+   p = against random label lines; rank = against random common-character sets on these labels
+  earthly branches      5.94   null  5.02   p 0.090   random characters  6.24  rank 0.797
+  12 animals            6.56   null  5.52   p 0.058   random characters  6.24  rank 0.163
+  month numbers         6.41   null  5.41   p 0.058   random characters  6.24  rank 0.296
+  month numbers + 月     5.92   null  5.07   p 0.095   random characters  5.94  rank 0.548
+  seasonal months       6.27   null  5.11   p 0.039   random characters  5.94  rank 0.060
+     孟春=seeaiir  仲春=kees ary  季春=sosaiir  孟夏=teey dar  仲夏=to daiir  季夏=sheosam  孟秋=keeody  仲秋=keol sal  季秋=keey sar  孟冬=dalary  仲冬=taldy  季冬=toky
+  pitch pipes           5.79   null  5.07   p 0.099   random characters  5.94  rank 0.771
+  Jupiter stations      6.02   null  5.05   p 0.046   random characters  5.94  rank 0.362
+  Tang zodiac signs     5.86   null  5.04   p 0.071   random characters  5.94  rank 0.635
+
+## f67r2 red ring: summed similarity, best of 24 alignments (Bonferroni p < 0.0063)
+   p = against random label lines; rank = against random common-character sets on these labels
+  earthly branches      6.11   null  5.02   p 0.052   random characters  6.54  rank 0.814
+  12 animals            6.74   null  5.53   p 0.034   random characters  6.54  rank 0.339
+  month numbers         6.47   null  5.44   p 0.040   random characters  6.54  rank 0.551
+  month numbers + 月     6.00   null  5.08   p 0.063   random characters  6.33  rank 0.804
+  seasonal months       7.07   null  5.11   p 0.001   random characters  6.33  rank 0.010
+     孟春=keody kchy  仲春=dchetay  季春=kchy kchey kchys  孟夏=chkchdar  仲夏=kar kaly  季夏=lkshy kchy kar  孟秋=chky chykchs chy  仲秋=kees kchos  季秋=kshy s aram  孟冬=kecho ls eesydy  仲冬=cey shs kar  季冬=shekchy sykos
+  pitch pipes           6.55   null  5.09   p 0.005   random characters  6.33  rank 0.296
+  Jupiter stations      6.33   null  5.07   p 0.009   random characters  6.33  rank 0.518
+  Tang zodiac signs     6.81   null  5.05   p 0.001   random characters  6.33  rank 0.060
+     白羊=kees kchos  金牛=kshy s aram  陰陽=kecho ls eesydy  巨蟹=cey shs kar  獅子=shekchy sykos  雙女=keody kchy  天秤=dchetay  天蝎=kchy kchey kchys  人馬=chkchdar  磨羯=kar kaly  寶瓶=lkshy kchy kar  雙魚=chky chykchs chy
