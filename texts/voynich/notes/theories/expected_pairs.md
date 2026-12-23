@@ -22,3 +22,11 @@ The most attracted neighbour pairs (at least 6×, up to 62× above expected) are
   | qotain chedy, qotal chedy, qotal shedy | 6–7 | ×8–9 | baths/recipes |  
   These are the candidates for fixed two-word terms. The bath ones pair a sh-/ch- word with a qo-k/t- word. The herbal ones pair ch-/d- words with benched cth- (aspirated tʰ).  
 - (U) Next: give each real pair a dialect homonym table and look for two-character terms of baths (water, hot, wash) and herbals (root, leaf, taste) that fit.  
+
+## Pairs as constraints on the eyeballed words (2026-12-23)  
+Like Sudoku cells: two guesses should meet more often than chance where Chinese puts the words together. Observed vs expected by frequency:  
+- 各一 "one of each": okal/qokal 󿐔󿐢󿐐󿐚 + ol/or 󿐔󿐚/󿐔󿐃: 14 vs 8.6, ×1.6, mild support  
+- 天地: oteey/qoteey 󿐔󿐣󿐆󿐆󿐗 + oty/qoty 󿐔󿐣󿐗: 3 vs 1.0; the reverse order 0  
+- 無毒 "not poisonous" (40× in the 本草): dor/dol/do + otol 󿐔󿐣󿐔󿐚: 0 vs 0.6, so not both  
+- 紅花 safflower: chody/cheody + char 󿐌󿐏󿐐󿐃: 0 vs 0.4  
+Small numbers; none is proof.  
