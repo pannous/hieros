@@ -37,11 +37,12 @@ def ending_fits(word, character):
     return wants is None or is_stopped(character) == wants
 
 
-def senses():
+def senses(with_source=True):
     out = defaultdict(list)
     for character, (words, english, standing) in WORDS.items():
+        source = f" ({standing.split(',')[0]})" if with_source else ""
         for w in words:
-            out[w].append((not ending_fits(w, character), f"{'' if ending_fits(w, character) else ENDING_MISMATCH}{CERTAINTY.get(character, SPECULATIVE)}{character} {english.split(';')[0]} ({standing.split(',')[0]})"))
+            out[w].append((not ending_fits(w, character), f"{'' if ending_fits(w, character) else ENDING_MISMATCH}{CERTAINTY.get(character, SPECULATIVE)}{character} {english.split(';')[0]}{source}"))
     return {w: [gloss for _, gloss in sorted(glosses, key=lambda g: g[0])] for w, glosses in out.items()}
 
 

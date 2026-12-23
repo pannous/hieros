@@ -8,13 +8,15 @@ import math
 import re
 from collections import Counter, defaultdict
 
-from homonyms import glyphs
+from dictionary import senses
+from homonyms import NOTE, glyphs
 from read_aloud import shown
 from voynich_corpus import tokens
 
 SECTIONS = {"H": "herbal", "P": "pharma", "S": "stars", "B": "bath", "T": "text", "C": "cosmological", "A": "sky", "Z": "zodiac"}
 MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
 PLAIN_TOP = 12  # words per section in the page-order lists
+SECTION_PAGE = NOTE.parent.parent / "sections.md"  # our own words per section, with dictionary candidates (paper's clusters: topic-clusters.md)
 PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
 
 
@@ -40,12 +42,22 @@ def page_order_lists(words):
         word_pages[t.word].add(t.folio)
         all_pages.add(t.folio)
         section_pages[t.I, t.word].add(t.folio)
+    meaning = senses(with_source=False)
+    page = ["# Voynich sections: words typical of each section",
+            "Written by probes/section_keywords.py; sections in page order, words ranked by tf-idf (count in the section × log(all pages / pages with the word)), at least "
+            f"{MIN_PAGES} pages in the section. Candidates from probes/homonyms.py (no mark = best lead, ~ possible, ? long shot, ✗ ending disagrees). "
+            "The paper's topic clusters: topic-clusters.md.", ""]
     for section, own in counts.items():  # dicts keep first-seen order = page order
         idf = {w: math.log(len(all_pages) / len(word_pages[w])) for w in own}
         tfidf = sorted((w for w in own if len(section_pages[section, w]) >= MIN_PAGES), key=lambda w: -own[w] * idf[w])
-        print(f"{SECTIONS[section]} ({own.total()} words, {len({p for (s, _), ps in section_pages.items() if s == section for p in ps})} pages)")
+        pages = len({p for (s, _), ps in section_pages.items() if s == section for p in ps})
+        print(f"{SECTIONS[section]} ({own.total()} words, {pages} pages)")
         print("   count:  " + "  ".join(labelled(w, n) for w, n in own.most_common(PLAIN_TOP)))
         print("   tf-idf: " + "  ".join(labelled(w, own[w]) for w in tfidf[:PLAIN_TOP]))
+        page += [f"## {SECTIONS[section]} ({pages} pages, {own.total()} words)", "", "| EVA | glyphs | reading | count | candidates |", "|---|---|---|---|---|"]
+        page += [f"| {w} | {glyphs(w)} | {shown(w)} | {own[w]} | {', '.join(meaning.get(w, [])) or '—'} |" for w in tfidf[:PLAIN_TOP]]
+        page += ["", "most frequent overall: " + " · ".join(f"{w} {glyphs(w)} {own[w]}" for w, _ in own.most_common(PLAIN_TOP)), ""]
+    SECTION_PAGE.write_text("\n".join(page))
     print()
 
 
