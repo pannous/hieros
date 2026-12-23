@@ -6,6 +6,7 @@ usage: PYTHONPATH=. python3 sound_similarity.py SOUND CHARACTERS   (prints the s
 import math
 import re
 import sys
+from contextlib import contextmanager
 from functools import cache
 
 from chinese_varieties import EAR
@@ -179,6 +180,26 @@ def similarity(sound, variety, reading, stopped):
     """how well a character read `reading` (plain, stopped?) in `variety` fits our syllable `sound`; 0 when ours cannot be parsed"""
     found = parts(sound, variety, reading, stopped)
     return math.prod(score for *_, score in found) if found else 0
+
+
+TABLES = {"onsets": ONSET_SIMILARITY, "vowels": VOWEL_CLASSES, "codas": CODA_SIMILARITY}
+
+
+@contextmanager
+def patched(changes):
+    """{table: {key: entries}} in force for the duration (a dict merges into the row, anything else replaces it); for testing wiggles"""
+    saved = {name: {k: dict(v) if isinstance(v, dict) else v for k, v in TABLES[name].items()} for name in changes}
+    for name, rows in changes.items():
+        for key, value in rows.items():
+            TABLES[name][key] = TABLES[name][key] | value if isinstance(value, dict) else value
+    parts.cache_clear()
+    try:
+        yield
+    finally:
+        for name, table in saved.items():
+            TABLES[name].clear()
+            TABLES[name].update(table)
+        parts.cache_clear()
 
 
 def prefix_confidence(syllables):

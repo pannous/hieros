@@ -11,6 +11,7 @@ Refuses to write while dictionary.tsv has uncommitted changes (the user edits it
 --dialect-fit: which variety fits the data best under our key (user 2026-12-23), free of hand-picked readings: the old texts read
 in each variety give a frequency for each of our syllable classes, compared with the Voynich frequencies (all, A, B); control: the
 variety's readings shuffled over its characters (same sound inventory, frequency link broken). Writes dialect_fit.out."""
+import itertools
 import json
 import math
 import re
@@ -24,9 +25,10 @@ from chinese_varieties import CORE, HISTORICAL, readings, simplified
 from entropy_languages import HAN, body
 from recipe_syllables import pinyin
 from homonyms import WORDS, glyphs
+import read_aloud
 from read_aloud import CANONICAL, KEYS, O_SOUND, is_foreign, read, syllable_split, use_key
 from section_keywords import SECTIONS as SECTION_NAMES
-from sound_similarity import MIN_SIMILARITY, ours, parts, plain_ipa, prefix_confidence, report_unknown, similarity
+from sound_similarity import MIN_SIMILARITY, ours, parts, patched, plain_ipa, prefix_confidence, report_unknown, similarity
 from voynich_corpus import tokens
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -70,6 +72,16 @@ RARE_MIN_COUNT = 2
 # what this script last wrote into the user's column: a cell is overwritten only while it still holds exactly that (or is empty)
 FIT_FLAG, FIT_OUT, FIT_SHUFFLES, FIT_SEED = "--dialect-fit", Path(__file__).with_name("dialect_fit.out"), 5, 1
 COMPARE_FLAG, COMPARE_OUT = "--compare-keys", Path(__file__).with_name("key_compare.out")
+VARIANT_FLAG, VARIANT_OUT = "--compare-variants", Path(__file__).with_name("variant_compare.out")
+GALLOWS = ("k", "t", "p", "f")
+ASPIRATED = {"K": "kʰ", "t": "tʰ", "p": "pʰ", "f": "pʰ"}  # the benched gallows follow their letter
+# wiggles the share comparison asks for (sound_shares.py, user 2026-12-23: test all four)
+WIGGLES = {"d also b-, l also n- (Min m > b, n > l)": {"similarity": {"onsets": {"N": {"b": 1}, "l": {"n": 1}}}},
+           "bare consonant carries i/ɨ": {"similarity": {"vowels": {"": ("iɨ", 1.3)}}},
+           "final y nasal or open": {"similarity": {"codas": {"nasal": {"": 1, "i": .8, "u": .8}}}},
+           "first-line p/f an opener": {"openers": True}}
+OPENER = re.compile(r"(?<!c)[pf](?!h)")
+openers_stripped = False  # set by a variant: the first p/f of a paragraph-first-line word is an opening sign, not a sound
 KEY_FLAG = "--key"
 GOOD_FIT = .6  # a Voynich syllable whose best character stays below this is poorly matched in that variety
 GAP_SHOWN = 10  # gaps listed per variety and direction
@@ -340,7 +352,10 @@ def voynich_classes(language=None):
     for t in tokens():
         if (language and t.L != language) or not re.fullmatch("[a-z]+", t.word) or is_foreign(t.word):
             continue
-        split = [s for _, s in syllable_split(t.word)]
+        word = OPENER.sub("", t.word, count=1) if openers_stripped and t.para_start else t.word
+        if not word:
+            continue
+        split = [s for _, s in syllable_split(word)]
         for s in split:
             if s != O_SOUND and not s.startswith("(") and ours(s):
                 counts[s.strip("·")] += prefix_confidence(split)
@@ -476,26 +491,62 @@ def dialect_fit():
     report_unknown()
 
 
-def compare_keys():
-    """every key of read_aloud against every variety (user 2026-12-23: compare before adopting). A key built for one variety
-    raises that variety's match by construction; the frequency agreement against the shuffled control is the fairer measure"""
+def gallows_variants():
+    """every other assignment of the four gallows sounds to the four letters (stop_permutations.py did this by meaning)"""
+    canonical = [read_aloud.ONSETS[g] for g in GALLOWS]
+    for order in itertools.permutations(canonical):
+        if list(order) != canonical:
+            onsets = dict(zip(GALLOWS, order)) | {f"c{g}h": ASPIRATED[s] for g, s in zip(GALLOWS, order)}
+            yield "gallows " + " ".join(f"{g}={s}" for g, s, c in zip(GALLOWS, order, canonical) if s != c), {"key": {"onsets": onsets}}
+
+
+def run_variant(name, spec, sounds, old_counts):
+    global openers_stripped
+    KEYS.setdefault(name, spec.get("key", {}))
+    use_key(name)
+    openers_stripped = spec.get("openers", False)
+    _FOUND.clear()
+    try:
+        with patched(spec.get("similarity", {})):
+            return fit_key(sounds, old_counts)[3]
+    finally:
+        use_key(CANONICAL)
+        openers_stripped = False
+
+
+def compare(specs, out, title):
+    """the dialect test under each variant; a variant built for one variety raises that variety's match by construction,
+    the frequency agreement against the shuffled control is the fairer measure"""
     _, sounds, _, _, _, old_counts = setup()
     results = {}
-    for key in KEYS:
-        use_key(key)
-        print(f"key {key}", flush=True)
-        results[key] = fit_key(sounds, old_counts)[3]
-    use_key(CANONICAL)
+    for name, spec in specs.items():
+        print(f"variant {name}", flush=True)
+        results[name] = run_variant(name, spec, sounds, old_counts)
     names = list(results[CANONICAL])
-    out = ["Keys compared (freq_candidates.py --compare-keys). Per key and variety: match = best character per Voynich syllable, averaged over "
-           "tokens (rises by construction for the variety a key was made for); Δρ = rank correlation of syllable frequencies minus the shuffled "
-           "control (frequency agreement beyond the inventory).", "",
-           f"{'variety':28} | " + " | ".join(f"{key:^14}" for key in results), f"{'':28} | " + " | ".join(f"{'match  Δρ':^14}" for _ in results)]
-    for name in names:
-        out.append(f"{name:28} | " + " | ".join(f"{results[k][name][0]:.2f} {results[k][name][3] - results[k][name][4]:+.3f}".center(14) for k in results))
-    COMPARE_OUT.write_text("\n".join(out) + "\n")
-    print("\n".join(out))
+    old = [n for n in names if n not in (VARIETY_NAMES["O"], "Mandarin today (control)")]
+
+    def mean(name, value):
+        return sum(value(results[name][v]) for v in old) / len(old)
+
+    ranked_names = sorted(results, key=lambda k: -mean(k, lambda r: r[0]))
+    lines = [title, "match = best character per Voynich syllable, averaged over tokens; Δov / Δρ = overlap / rank correlation minus the "
+             f"shuffled control; means over the {len(old)} old varieties without Old Mandarin", "",
+             f"{'variant':44} {'match':>6} {'Δov':>7} {'Δρ':>7} | " + " ".join(f"{n.split()[0][:9]:>9}" for n in old)]
+    for k in ranked_names:
+        lines.append(f"{k:44} {mean(k, lambda r: r[0]):6.3f} {mean(k, lambda r: r[1] - r[2]):+7.3f} {mean(k, lambda r: r[3] - r[4]):+7.3f} | "
+                     + " ".join(f"{results[k][n][0]:9.3f}" for n in old))
+    out.write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
     report_unknown()
+
+
+def compare_keys():
+    compare({key: {} for key in KEYS}, COMPARE_OUT, "Keys compared (freq_candidates.py --compare-keys)")
+
+
+def compare_variants():
+    compare({CANONICAL: {}} | WIGGLES | dict(gallows_variants()), VARIANT_OUT,
+            "Variants compared (freq_candidates.py --compare-variants): the four wiggles from sound_shares.py and every other gallows assignment")
 
 
 def chosen_key():
@@ -508,6 +559,8 @@ if __name__ == "__main__":
     use_key(chosen_key())
     if COMPARE_FLAG in sys.argv[1:]:
         compare_keys()
+    elif VARIANT_FLAG in sys.argv[1:]:
+        compare_variants()
     elif FIT_FLAG in sys.argv[1:]:
         dialect_fit()
     else:
