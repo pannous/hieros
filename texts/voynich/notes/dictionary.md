@@ -13,8 +13,8 @@ Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/ḫ/ch/x/tsʰ, S/�
 | ar | 󿐐󿐃 | aʳ | 403 | recipes, herbal | 也 also / 下 under, down |  
 | chol | 󿐌󿐏󿐔󿐚 | HUˡ | 396 | herbal, recipes | 雀 sparrow, bird / 出 come out |  
 | or | 󿐔󿐃 | ᴵʳ | 391 | herbal, recipes | 雨 rain / ✗一 one |  
-| chey | 󿐌󿐏󿐆󿐗 | Həⁿ | 353 | recipes, herbal | 星 star |  
 | s | 󿐊 | S | 353 | herbal, pharma | 是 is / 四 four |  
+| chey | 󿐌󿐏󿐆󿐗 | Həⁿ | 353 | recipes, herbal | 星 star |  
 | dar | 󿐉󿐐󿐃 | Naʳ | 323 | herbal, baths | 麻 hemp, sesame / 米 rice / 馬 horse / 那 that |  
 | qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | KEⁿ | 307 | recipes, baths | 之 of, it / 雞 chicken / 治 treat (an illness) |  
 | qokeedy | 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | KEng | 307 | baths, recipes | 經 meridian, classic / 精 essence |  
@@ -37,8 +37,8 @@ Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/ḫ/ch/x/tsʰ, S/�
 | okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 184 | recipes, pharma | 之 of, it / 雞 chicken / 治 treat (an illness) |  
 | cheol | 󿐌󿐏󿐆󿐔󿐚 | Hoˡ | 173 | recipes, pharma | 合 combine / ✗何 what, why |  
 | r | 󿐃 | r | 169 | herbal, recipes | — |  
-| chy | 󿐌󿐏󿐗 | Hiⁿ | 165 | herbal, recipes | 虎 tiger |  
 | otedy | 󿐔󿐣󿐆󿐉󿐗 | ᴵteng | 165 | recipes, baths | 疼 pain / 湯 decoction, soup (麻黃湯) |  
+| chy | 󿐌󿐏󿐗 | Hiⁿ | 165 | herbal, recipes | 虎 tiger |  
 | qokar | 󿐝󿐔󿐢󿐐󿐃 | Kaʳ | 159 | recipes, baths | ✗月 moon, month |  
 | okal | 󿐔󿐢󿐐󿐚 | ᴵKaˡ | 156 | recipes, herbal | 各 each / 葛 kudzu (葛根) |  
 | otaiin | 󿐔󿐣󿐐󿐀󿐀󿐁 | ᴵtian | 155 | recipes, herbal | 天 sky, heaven |  
@@ -56,10 +56,10 @@ Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/ḫ/ch/x/tsʰ, S/�
 | sho | 󿐊󿐏󿐔 | ŠU | 125 | herbal, recipes | 所 that which |  
 | okedy | 󿐔󿐢󿐆󿐉󿐗 | ᴵKeng | 120 | baths, recipes | 蒸 steam / 更 again, further |  
 | oty | 󿐔󿐣󿐗 | ᴵtiⁿ | 118 | herbal, recipes | 地 earth / 體 body |  
-| lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 116 | recipes, baths | 冷 cold |  
 | ain | 󿐐󿐀󿐁 | yuan | 116 | recipes, baths | 元 origin, first |  
-| dair | 󿐉󿐐󿐀󿐃 | Niaʳ | 111 | herbal, recipes | 名 name / 命 life, fate / 惹 provoke / 乃 then, that is / 米 rice / 內 inside |  
+| lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 116 | recipes, baths | 冷 cold |  
 | okeedy | 󿐔󿐢󿐆󿐆󿐉󿐗 | ᴵKEng | 111 | recipes, baths | 經 meridian, classic / 精 essence |  
+| dair | 󿐉󿐐󿐀󿐃 | Niaʳ | 111 | herbal, recipes | 名 name / 命 life, fate / 惹 provoke / 乃 then, that is / 米 rice / 內 inside |  
 | dol | 󿐉󿐔󿐚 | NUˡ | 109 | herbal, baths | 木 wood, tree / ✗無 not have, without / ✗武 martial (玄武) |  
 | qokey | 󿐝󿐔󿐢󿐆󿐗 | Kəⁿ | 108 | recipes, baths | 雞 chicken |  
 | sheol | 󿐊󿐏󿐆󿐔󿐚 | Šoˡ | 108 | recipes, baths | 勺 spoon, a measure |  
@@ -79,14 +79,14 @@ Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/ḫ/ch/x/tsʰ, S/�
 | sheedy | 󿐊󿐏󿐆󿐆󿐉󿐗 | ŠEng | 83 | baths, recipes | 生 raw, fresh (生薑) |  
 | otol | 󿐔󿐣󿐔󿐚 | ᴵtUˡ | 82 | herbal, baths | 毒 poison |  
 | cho | 󿐌󿐏󿐔 | HU | 80 | herbal, recipes | 虎 tiger / 周 circuit |  
-| qotaiin | 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 | tian | 79 | recipes, herbal | 天 sky, heaven |  
 | kaiin | 󿐢󿐐󿐀󿐀󿐁 | Kian | 79 | recipes, herbal | 錢 coin / 根 root (of a plant) / 見 see / 間 between / 堅 hard / 煎 boil down (a decoction) |  
+| qotaiin | 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 | tian | 79 | recipes, herbal | 天 sky, heaven |  
 | okol | 󿐔󿐢󿐔󿐚 | ᴵKUˡ | 78 | herbal, pharma | 骨 bone / 穀 grain / ✗故 therefore / ✗主 govern, main (主治 indications) |  
 | dor | 󿐉󿐔󿐃 | NUʳ | 68 | herbal, pharma | 無 not have, without |  
 | sol | 󿐊󿐔󿐚 | SUˡ | 67 | baths, herbal | 粟 millet / ✗水 water |  
 | okeol | 󿐔󿐢󿐆󿐔󿐚 | ᴵKoˡ | 64 | pharma, recipes | 骨 bone / 則 then / ✗者 the one who |  
-| sain | 󿐊󿐐󿐀󿐁 | Suan | 64 | recipes, baths | 酸 sour / 散 powder (a medicine form) |  
 | raiin | 󿐃󿐐󿐀󿐀󿐁 | rian | 64 | recipes, baths | 然 so, thus |  
+| sain | 󿐊󿐐󿐀󿐁 | Suan | 64 | recipes, baths | 酸 sour / 散 powder (a medicine form) |  
 | keedy | 󿐢󿐆󿐆󿐉󿐗 | KEng | 62 | recipes, baths | 經 meridian, classic / 精 essence |  
 | oly | 󿐔󿐚󿐗 | ᴵliⁿ | 61 | baths, herbal | 利 benefit |  
 | qotain | 󿐝󿐔󿐣󿐐󿐀󿐁 | tuan | 60 | recipes, baths | 斷 cut off / 短 short |  
@@ -107,47 +107,52 @@ Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/ḫ/ch/x/tsʰ, S/�
 | qokeody | 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 | Kong | 33 | pharma, herbal | 中 middle, inside |  
 | ky | 󿐢󿐗 | Kiⁿ | 31 | herbal, recipes | 朱 vermilion (朱雀 south bird) |  
 | ldy | 󿐚󿐉󿐗 | liang | 25 | baths, recipes | 龍 dragon |  
+| rain | 󿐃󿐐󿐀󿐁 | ruan | 22 | recipes, baths | 軟 soft |  
 | kchor | 󿐢󿐌󿐏󿐔󿐃 | KʰUʳ | 20 | herbal, pharma | 苦 bitter (味苦 in every 本草 entry) |  
-| pol | 󿐡󿐔󿐚 | pUˡ | 19 | baths, recipes | 北 north / 佛 Buddha / 不 not |  
+| rol | 󿐃󿐔󿐚 | rUˡ | 20 | baths, recipes | 肉 flesh / 日 sun, day / 入 enter, add (an ingredient) |  
 | chain | 󿐌󿐏󿐐󿐀󿐁 | Huan | 19 | herbal, recipes | 玄 dark (玄武 north tortoise) |  
+| pol | 󿐡󿐔󿐚 | pUˡ | 19 | baths, recipes | 北 north / 佛 Buddha / 不 not |  
 | oteo | 󿐔󿐣󿐆󿐔 | ᴵto | 18 | zodiac, recipes | 度 degree |  
-| lchdy | 󿐚󿐌󿐏󿐉󿐗 | lʰiang | 18 | recipes, baths | 兩 two, a pair |  
 | okchor | 󿐔󿐢󿐌󿐏󿐔󿐃 | ᴵKʰUʳ | 18 | herbal, cosmo | 苦 bitter (味苦 in every 本草 entry) |  
+| lchdy | 󿐚󿐌󿐏󿐉󿐗 | lʰiang | 18 | recipes, baths | 兩 two, a pair |  
+| ral | 󿐃󿐐󿐚 | raˡ | 18 | baths, recipes | 熱 hot (the nature of a drug, 熱 vs 寒) / 日 sun, day |  
 | okeeody | 󿐔󿐢󿐆󿐆󿐔󿐉󿐗 | ᴵKEUng | 17 | recipes, astro | 宮 palace |  
-| ykeody | 󿐗󿐢󿐆󿐔󿐉󿐗 | ŋ·Kong | 16 | herbal, pharma | 宮 palace |  
 | do | 󿐉󿐔 | NU | 16 | herbal, astro | 無 not have, without / 武 martial (玄武) |  
 | opaiin | 󿐔󿐡󿐐󿐀󿐀󿐁 | ᴵpian | 16 | cosmo, recipes | 本 root, origin, this |  
-| opar | 󿐔󿐡󿐐󿐃 | ᴵpaʳ | 13 | cosmo, herbal | ✗不 not |  
+| ykeody | 󿐗󿐢󿐆󿐔󿐉󿐗 | ŋ·Kong | 16 | herbal, pharma | 宮 palace |  
+| ror | 󿐃󿐔󿐃 | rUʳ | 15 | recipes, baths | 如 like, as |  
 | ykeeody | 󿐗󿐢󿐆󿐆󿐔󿐉󿐗 | ŋ·KEUng | 13 | herbal, recipes | 宮 palace |  
+| opar | 󿐔󿐡󿐐󿐃 | ᴵpaʳ | 13 | cosmo, herbal | ✗不 not |  
 | oteeody | 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 | ᴵtEUng | 13 | recipes, zodiac | 東 east |  
 | da | 󿐉󿐐 | Na | 12 | herbal, baths | 那 that |  
 | oain | 󿐔󿐐󿐀󿐁 | ᴵyuan | 11 | recipes, herbal | 元 origin, first |  
 | oteeo | 󿐔󿐣󿐆󿐆󿐔 | ᴵtEU | 10 | recipes, cosmo | 度 degree |  
-| ckhor | 󿐌󿐢󿐏󿐔󿐃 | kʰUʳ | 9 | herbal, pharma | 苦 bitter (味苦 in every 本草 entry) |  
-| fchedy | 󿐠󿐌󿐏󿐆󿐉󿐗 | fʰeng | 9 | recipes, herbal | 風 wind |  
+| ro | 󿐃󿐔 | rU | 9 | recipes, herbal | 如 like, as |  
 | oto | 󿐔󿐣󿐔 | ᴵtU | 9 | zodiac, cosmo | 土 earth |  
 | dchdy | 󿐉󿐌󿐏󿐉󿐗 | Nʰiang | 9 | herbal, baths | 兩 two, a pair |  
+| fchedy | 󿐠󿐌󿐏󿐆󿐉󿐗 | fʰeng | 9 | recipes, herbal | 風 wind |  
+| ckhor | 󿐌󿐢󿐏󿐔󿐃 | kʰUʳ | 9 | herbal, pharma | 苦 bitter (味苦 in every 本草 entry) |  
 | por | 󿐡󿐔󿐃 | pUʳ | 8 | recipes, baths | ✗北 north |  
-| qoy | 󿐝󿐔󿐗 | qoiⁿ | 8 | herbal, recipes | 雨 rain |  
 | qokchor | 󿐝󿐔󿐢󿐌󿐏󿐔󿐃 | KʰUʳ | 8 | herbal | 苦 bitter (味苦 in every 本草 entry) |  
+| qoy | 󿐝󿐔󿐗 | qoiⁿ | 8 | herbal, recipes | 雨 rain |  
+| odam | 󿐔󿐉󿐐󿐄 | ᴵNam | 7 | herbal, cosmo | 南 south |  
 | paiin | 󿐡󿐐󿐀󿐀󿐁 | pian | 7 | herbal, recipes | 本 root, origin, this |  
 | dody | 󿐉󿐔󿐉󿐗 | NUng | 7 | herbal, recipes | 龍 dragon |  
-| odam | 󿐔󿐉󿐐󿐄 | ᴵNam | 7 | herbal, cosmo | 南 south |  
 | qopaiin | 󿐝󿐔󿐡󿐐󿐀󿐀󿐁 | pian | 7 | recipes, text | 本 root, origin, this |  
+| par | 󿐡󿐐󿐃 | paʳ | 6 | baths, recipes | ✗北 north / ✗白 white (白虎 west tiger) / ✗不 not |  
 | oy | 󿐔󿐗 | ᴵⁿ | 6 | recipes, herbal | 雨 rain |  
 | qoain | 󿐝󿐔󿐐󿐀󿐁 | yuan | 6 | recipes, herbal | 元 origin, first |  
-| par | 󿐡󿐐󿐃 | paʳ | 6 | baths, recipes | ✗北 north / ✗白 white (白虎 west tiger) / ✗不 not |  
-| qopar | 󿐝󿐔󿐡󿐐󿐃 | paʳ | 5 | text, recipes | ✗北 north |  
 | yaiin | 󿐗󿐐󿐀󿐀󿐁 | ŋian | 5 | pharma, recipes | 元 origin, first |  
+| qopar | 󿐝󿐔󿐡󿐐󿐃 | paʳ | 5 | text, recipes | ✗北 north |  
 | kchaiin | 󿐢󿐌󿐏󿐐󿐀󿐀󿐁 | Kʰian | 4 | herbal | 千 thousand |  
-| fol | 󿐠󿐔󿐚 | fUˡ | 3 | herbal, pharma | 佛 Buddha |  
 | ofaiin | 󿐔󿐠󿐐󿐀󿐀󿐁 | ᴵfian | 3 | herbal, pharma | 本 root, origin, this |  
 | lody | 󿐚󿐔󿐉󿐗 | lUng | 3 | recipes, herbal | 龍 dragon |  
-| lshdy | 󿐚󿐊󿐏󿐉󿐗 | l·Šiang | 3 | baths | 兩 two, a pair |  
+| fol | 󿐠󿐔󿐚 | fUˡ | 3 | herbal, pharma | 佛 Buddha |  
 | opol | 󿐔󿐡󿐔󿐚 | ᴵpUˡ | 3 | baths, pharma | 北 north |  
+| lshdy | 󿐚󿐊󿐏󿐉󿐗 | l·Šiang | 3 | baths | 兩 two, a pair |  
+| pody | 󿐡󿐔󿐉󿐗 | pUng | 2 | herbal | 風 wind |  
 | qopal | 󿐝󿐔󿐡󿐐󿐚 | paˡ | 2 | herbal, recipes | 白 white (白虎 west tiger) |  
 | pal | 󿐡󿐐󿐚 | paˡ | 2 | recipes | 白 white (白虎 west tiger) |  
-| pody | 󿐡󿐔󿐉󿐗 | pUng | 2 | herbal | 風 wind |  
 | osy | 󿐔󿐊󿐗 | ᴵSiⁿ | 1 | cosmo | 西 west |  
 | sey | 󿐊󿐆󿐗 | Səⁿ | 0 |  | 西 west |  
 
