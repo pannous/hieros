@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Read Voynich lines aloud with the current sound mapping (notes/beliefs.md → Current sound mapping).
-Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = 󿐔ᶥ (v or y + small i), e = ə/u, ee = e/i, eo = o (systematic match, beliefs.md).
+Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = ᴵ (v or y + i), e = ə/u, ee = e/i, eo = o (systematic match, beliefs.md).
 Usage: read_aloud.py FOLIO [FOLIO ...] [--lines N]"""
 import argparse
 import ast
@@ -13,8 +13,8 @@ from voynich_corpus import tokens
 UNICODE_TABLE = Path(__file__).resolve().parent.parent / "voynich_to_unicode.py"
 UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|eo|.")
 PREFIXES = {"qo", "q", "o"}  # a- is no prefix: aly, ary are the syllables al, ar (user 2026-12-21)  # stripped only before an onset consonant
-O_SOUND = "󿐔ᶥ"  # the glyph itself + a small i: its consonant (v or y) is decided later; user 2026-12-21
-PREFIX_SOUNDS = {"o": O_SOUND + "-"}  # the others stay unread, in brackets
+O_SOUND = "ᴵ"  # one letter for the o sign (user 2026-12-23, was glyph + small i); its consonant (v or y) is decided later
+PREFIX_SOUNDS = {"o": O_SOUND}  # the others stay unread, in brackets
 ASPIRATION = "ch"  # 󿐌󿐏 is aspiration (user 2026-12-21): after a consonant it aspirates it (pch = pʰ, like the bench of cph);
 # alone it is the breathy onset: h or an aspirated affricate (pinyin h/ch/q/c; earlier tsʰ, tɕ); k holds g/k + j/zh/z
 ASPIRATION_MARK = "ʰ"
