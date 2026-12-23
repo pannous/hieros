@@ -86,3 +86,10 @@ Variety side: frequent syllables of the old texts that no Voynich syllable writt
   - stopped p- and t- syllables: 八 百 伯 paˀ, 得 的 直 tiˀ, 不 pəˀ (1.5–3 % of text);  
   - labial syllables with -n or -ŋ: 聞 文 問 bun/vun/ɱun, 半 般 pan, 方 房 paŋ/hŋ, 萬 晚 van.  
 - Either a labial onset hides behind another glyph, or the stopped ti/pa syllables are written in a way our key reads otherwise. Matches the known rarity of p/f.  
+- Key wiggles per variety: for every Voynich syllable written at least 50 times, the best character, and which part of it misses, weighted by tokens.  
+  - Min today needs only two: e/ee read as i (63 % of what is missing: 生 升 sing for shedy) and d as l (27 %: 年 lian; Min merges n and l).  
+  - Hakka: aiin as -ien (a → e 30 %: 年 ŋien, 見 kien), edy as -uŋ/-in (26 %), uan without the u (12 %).  
+  - Tang and Cantonese: aiin without the i medial (50 %: Tang nen ken, Cantonese nin gin).  
+  - Wu: a as ɑ and -n as -ŋ.  
+  - Old Mandarin and Mandarin: half of what is missing is the stop.  
+- Both ways: no frequent Voynich syllable lacks a good character in every variety; all but three (KEUˡ, Nuan, pᵊ) fit one variety perfectly. The question is therefore one variety, not the union.  

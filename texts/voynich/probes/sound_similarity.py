@@ -138,17 +138,19 @@ def vowel_similarity(vowel, nucleus, medial="", their_medial=""):
     if not nucleus:
         return 1 if vowel == "" else .3
     targets = MEDIAL_TARGETS.get((medial, vowel), targets)
-    near = lambda v: math.exp(-(min(math.dist(VOWEL_FEATURES[t], VOWEL_FEATURES[v]) for t in targets) / width) ** 2)
+
+    def near(v):
+        return math.exp(-(min(math.dist(VOWEL_FEATURES[t], VOWEL_FEATURES[v]) for t in targets) / width) ** 2)
     heard_medial = MEDIAL_AS_VOWEL * near(their_medial) if medial == "free" and their_medial else 0
     return max(near(nucleus), heard_medial)
 
 
 @cache
-def similarity(sound, variety, reading, stopped):
-    """how well a character read `reading` (plain, stopped?) in `variety` fits our syllable `sound`; 0 when ours cannot be parsed"""
+def parts(sound, variety, reading, stopped):
+    """the similarity split by part: ((part, ours, theirs, score), …); empty when ours cannot be parsed"""
     parsed = ours(sound)
     if not parsed:
-        return 0
+        return ()
     onset, medial, vowel, glide, coda, ending, _ = parsed
     their_onset, their_medial, nucleus, their_coda = theirs(reading)
     onset_table = ONSET_SIMILARITY[onset] | SOUTHERN_ONSETS.get(variety, {}).get(onset, {})
@@ -156,16 +158,20 @@ def similarity(sound, variety, reading, stopped):
         their_onset = ""
     if their_onset not in THEIR_ONSETS and their_onset:
         UNKNOWN.add(their_onset)
-    score = onset_table.get(their_onset, MISSING)
+    found = [("onset", onset or "∅", their_onset or "∅", onset_table.get(their_onset, MISSING))]
     if medial != "free":
-        score *= MEDIAL_SIMILARITY[medial].get(their_medial, MISSING)
-    score *= vowel_similarity(vowel, nucleus, medial, their_medial)
+        found.append(("medial", medial, their_medial or "∅", MEDIAL_SIMILARITY[medial].get(their_medial, MISSING)))
+    found.append(("vowel", vowel or "∅", nucleus or "∅", vowel_similarity(vowel, nucleus, medial, their_medial)))
     expected = coda or glide or (ending if ending in ("nasal", "open") else "open" if ending != "stop" else "")
-    if expected:
-        score *= CODA_SIMILARITY[expected].get(their_coda, MISSING)
-    elif their_coda:  # a stopped syllable of ours: their nasal or glide before the stop is a mismatch
-        score *= CODA_SIMILARITY["open"].get(their_coda, MISSING)
-    return score * STOPPED_SIMILARITY[ending == "stop", stopped]
+    found.append(("coda", expected or "stop", their_coda or "∅", CODA_SIMILARITY[expected or "open"].get(their_coda, MISSING)))
+    found.append(("stop", "stop" if ending == "stop" else "no stop", "stop" if stopped else "no stop", STOPPED_SIMILARITY[ending == "stop", stopped]))
+    return tuple(found)
+
+
+def similarity(sound, variety, reading, stopped):
+    """how well a character read `reading` (plain, stopped?) in `variety` fits our syllable `sound`; 0 when ours cannot be parsed"""
+    found = parts(sound, variety, reading, stopped)
+    return math.prod(score for *_, score in found) if found else 0
 
 
 def prefix_confidence(syllables):

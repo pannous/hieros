@@ -26,7 +26,7 @@ from recipe_syllables import pinyin
 from homonyms import WORDS, glyphs
 from read_aloud import O_SOUND, is_foreign, read, syllable_split
 from section_keywords import SECTIONS as SECTION_NAMES
-from sound_similarity import MIN_SIMILARITY, ours, plain_ipa, prefix_confidence, report_unknown, similarity
+from sound_similarity import MIN_SIMILARITY, ours, parts, plain_ipa, prefix_confidence, report_unknown, similarity
 from voynich_corpus import tokens
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -71,6 +71,9 @@ RARE_MIN_COUNT = 2
 FIT_FLAG, FIT_OUT, FIT_SHUFFLES, FIT_SEED = "--dialect-fit", Path(__file__).with_name("dialect_fit.out"), 5, 1
 GOOD_FIT = .6  # a Voynich syllable whose best character stays below this is poorly matched in that variety
 GAP_SHOWN = 10  # gaps listed per variety and direction
+WIGGLE_SHOWN = 8  # key changes proposed per variety
+ORPHANS_SHOWN = 20
+WIGGLE_MIN_COUNT = 50  # Voynich syllables at least this frequent vote for key changes
 REVERSE_MIN_TOKENS = 20  # only Voynich syllables this frequent can account for a variety's syllable
 WRITTEN = Path(__file__).with_suffix(".written.json")
 EMPTY_CELLS = ("", "—")
@@ -376,7 +379,7 @@ def agreement(shares, voynich):
     return sum(map(min, p, q)), rank_correlation(p, q), sum(qs for ps, qs in zip(p, q) if not ps)
 
 
-def variety_gaps(name, scores, by_reading, counts, voynich):
+def variety_gaps(name, variety, scores, by_reading, counts, voynich):
     """both directions of what a variety lacks: frequent Voynich syllables without a good character, frequent syllables
     of the variety's texts that no frequent Voynich syllable writes"""
     best = {s: max((row[s], r) for r, row in scores.items()) for s in voynich}
@@ -391,11 +394,32 @@ def variety_gaps(name, scores, by_reading, counts, voynich):
 
     def example(r):
         return "".join(sorted(by_reading[r], key=counts.get, reverse=True)[:3])
-    return "\n".join([
+    wiggles = Counter()
+    for s, n in voynich.items():
+        if n >= WIGGLE_MIN_COUNT and best[s][0] < 1:
+            for part, ours_, theirs_, score in parts(s, variety, *best[s][1]):
+                if score < 1:
+                    wiggles[part, ours_, theirs_] += n * (1 - score)
+    weight = sum(wiggles.values()) or 1
+    return {s: fit for s, (fit, _) in best.items()}, "\n".join([
         f"## {name}: Voynich matched at {graded:.2f} on average (best character per syllable, by tokens); "
         f"{sum(n for n, _ in poor) / total:.0%} of Voynich syllables below {GOOD_FIT}; {sum(m for m, _ in unheard) / text:.0%} of the variety's text unwritten",
         "   Voynich syllables it lacks: " + "  ".join(f"{s} {round(n)}×→{best[s][1][0]} {best[s][0]:.2f}" for n, s in sorted(poor, reverse=True)[:GAP_SHOWN]),
+        "   key wiggles that would make it fit (part: ours → theirs, share of the missing fit): "
+        + "  ".join(f"{part}: {a} → {b} {w / weight:.0%}" for (part, a, b), w in wiggles.most_common(WIGGLE_SHOWN)),
         "   its syllables Voynich lacks: " + "  ".join(f"{r[0]}{'ˀ' if r[1] else ''} {example(r)} {m / text:.1%}" for m, r in unheard[:GAP_SHOWN]), ""])
+
+
+def orphans(best, voynich):
+    """the frequent Voynich syllables the old varieties match worst, even taking the best variety for each (Mandarin today left out)"""
+    old = [name for name in best if name in VARIETY_NAMES.values()]
+    total = voynich.total()
+    top = {s: max(old, key=lambda name: best[name][s]) for s, n in voynich.items() if n >= WIGGLE_MIN_COUNT}
+    rows = sorted(top, key=lambda s: best[top[s]][s])[:ORPHANS_SHOWN]
+    below = sum(n for s, n in voynich.items() if s in top and best[top[s]][s] < GOOD_FIT)
+    return "\n".join([f"## The {ORPHANS_SHOWN} frequent Voynich syllables (at least {WIGGLE_MIN_COUNT}×) worst matched even by their best old variety "
+                      f"({below / total:.1%} of syllables have no variety at {GOOD_FIT} or better)"]
+                     + [f"   {s} {round(voynich[s])}×: best {best[top[s]][s]:.2f} in {top[s]}" for s in rows])
 
 
 def dialect_fit():
@@ -404,7 +428,7 @@ def dialect_fit():
     voynich = {"all": voynich_classes(), "A": voynich_classes("A"), "B": voynich_classes("B")}
     classes = set().union(*voynich.values())
     rng = random.Random(FIT_SEED)
-    gaps = []
+    gaps, best = [], {}
     lines = ["Which variety fits under our key: old texts (" + ", ".join(OLD_TEXTS) + ") read in each variety → share of each of our "
              f"{len(classes)} syllable classes, against the Voynich shares. overlap = summed minimum (1 = same), ρ = rank correlation, "
              f"none = Voynich share with no fitting character; shuffled = readings shuffled over the variety's characters, mean of {FIT_SHUFFLES}.", ""]
@@ -433,8 +457,9 @@ def dialect_fit():
             cells.append(f"{ov:.3f} {rho:+.2f} {none:4.0%}  {sum(c[0] for c in controls) / FIT_SHUFFLES:.3f} {sum(c[1] for c in controls) / FIT_SHUFFLES:+.2f}")
         lines.append(f"{name:28} {coverage:8.0%} | " + " | ".join(cells))
         print(lines[-1], flush=True)
-        gaps.append(variety_gaps(name, scores, by_reading, counts, voynich["all"]))
-    FIT_OUT.write_text("\n".join(lines + [""] + gaps) + "\n")
+        best[name], text = variety_gaps(name, v, scores, by_reading, counts, voynich["all"])
+        gaps.append(text)
+    FIT_OUT.write_text("\n".join(lines + [""] + gaps + [orphans(best, voynich["all"])]) + "\n")
     report_unknown()
 
 
