@@ -119,3 +119,13 @@ The ring was unrolled into a flat band; ink core = darkest 6 % of each sign (low
 - **No squeeze.** The gaps around @172 match the rest of the ring (9–51 px, depending on the quarter). Room for it was planned.  
 - **Slot 14:** the dark blob is strong in quarters 1 and 2 only. A filled blob always measures darker than a line, so ink can't show a join here.  
 - **Consequence:** neither "joined later" nor "added later" is supported by ink or spacing. Re-inking isn't proven either: a retouch would show double lines (user), and none are visible. Left as an open oddity for later.  
+
+## 兩 and 龍 in running text (U question, C counts, 2026-12-23; tables in notes/homonyms.md)  
+If ∟ is a borrowed L, the text should still spell 兩 "two" (also the weight 一兩 of recipes) some other way. 龍 "dragon" has the same onset.  
+- 兩: MC liangX, Min lioŋ, Wu lian, Hakka lioŋ, Cantonese loeŋ, Tang lˠɑŋ, Dunhuang ljaŋ. 龍: Min liŋ, Wu lon, Hakka liuŋ, Cantonese luŋ, Tang lˠuŋ, Dunhuang luŋ.  
+- With the script's l 󿐚 + our rhymes (chdy = iaŋ, ody = oŋ, dy = ŋ):  
+  - 兩 = lchdy 󿐚󿐌󿐏󿐉󿐗 18 (recipes 9, baths 5, herbal 2), lshdy 3  
+  - 龍 = ldy 󿐚󿐉󿐗 25 (baths 10, recipes 7, herbal 6), lody 3  
+- With d = N covering l (n and l merge in Min, Gan, Sichuan and Nanjing): dchdy 9 (兩), dody 7 (龍).  
+- Against: in our key ch after a consonant marks aspiration, so lchdy may be lʰ + rhyme rather than l + iaŋ. And free l (189×) is too frequent and too short to be a clean onset.  
+- Status: (U) lchdy for 兩 is the best spelling found, at a fitting frequency for a recipe weight. Next: does lchdy stand next to number words or near the 錢 candidates (kaiin)?  
