@@ -4,7 +4,7 @@ Our reading of each syllable becomes a pattern (onset class, rhyme, ending class
 characters of dicts/chinese.freq.tsv in modern Mandarin and in varieties near 1400 (Old Mandarin 1324, Min 1604, Wu 1853,
 Tang) plus the southern varieties that keep old endings (Cantonese, Hakka, Min, Wu). -l needs a stopped syllable, -r an open one.
 Only characters found in the old medical texts; one column per old variety, ranked by frequency in the old texts (OLD_TEXTS) and by the medical text that fits the word's typical section
-(tf-idf outlier); the last column gives modern Mandarin by the modern frequency list, for recognition. The best eight are kept.
+(tf-idf outlier); the user's column "modern" gets modern Mandarin by the modern frequency list, for recognition. The best eight are kept.
 usage: PYTHONPATH=. python3 freq_candidates.py   (writes the last column of dictionary.tsv, prints a summary)"""
 import math
 import re
@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DICTIONARY = ROOT / "dictionary.tsv"
 FREQUENCY = ROOT.parent.parent / "dicts" / "chinese.freq.tsv"
 COLUMN_PREFIX = "by sound"
-MODERN = "modern Mandarin (pinyin)"  # for recognition only, ranked by the modern frequency list (user 2026-12-23)
+MODERN = "modern"  # the user's column: modern Mandarin pinyin, for recognition only; cells the user typed stay (user 2026-12-23)
 # old frequency: the medical classics plus 西遊記 (c. 1590), the vernacular Ming text nearest to speech around 1400;
 # writing was Classical or northern vernacular, so there is no separate frequency list per dialect: one old ranking, read in each dialect
 OLD_TEXTS = ["黃帝內經", "傷寒論", "本草", "西遊記"]
@@ -181,6 +181,15 @@ def ranked(counts):
     return {c: k for k, (c, _) in enumerate(counts.most_common(), 1)}
 
 
+GENERATED_ITEM = re.compile(r"[^\x00-\x7f] [^ /·]+")
+
+
+def is_generated(cell):
+    """empty, or written by this script ('字 reading / …', per syllable 'Sian: … · …', ‹loan›); anything the user typed stays"""
+    lists = [re.sub(r"^\S+: ", "", part) for part in cell.split(" · ")]
+    return cell.strip() in ("", "—", "‹loan›") or all(GENERATED_ITEM.fullmatch(item) or item == "—" for part in lists for item in part.split(" / "))
+
+
 def cell_text(word, column, section, sounds, shares):
     """the candidates of one column for one word; several syllables get their own short lists"""
     variety, ranks, spelled = column
@@ -215,9 +224,11 @@ def main():
     header = lines[0].split("|")
     ours = [k for k, name in enumerate(header) if name.startswith(COLUMN_PREFIX)]
     first = ours[0] if ours else len(header)
+    modern_column = columns.pop(MODERN)
     header[first:first + len(ours)] = [f"{COLUMN_PREFIX}: {name}" for name in columns]
+    modern_position = header.index(MODERN)
     lines[0] = "|".join(header)
-    filled, focus = 0, []
+    filled, kept, focus = 0, 0, []
     for k, line in enumerate(lines[1:], 1):
         cells = line.split("|")
         word = cells[0]
@@ -227,6 +238,11 @@ def main():
         section = section_of(word, sections, totals)
         texts = {name: cell_text(word, column, section, sounds, shares) for name, column in columns.items()}
         cells[first:first + len(ours)] = texts.values()
+        texts[MODERN] = cell_text(word, modern_column, section, sounds, shares)
+        if is_generated(cells[modern_position]):
+            cells[modern_position] = texts[MODERN]
+        else:
+            kept += 1
         lines[k] = "|".join(cells)
         filled += 1
         found = pattern(syllable_split(word)[-1][1].strip("·")) if not is_foreign(word) else None
@@ -236,7 +252,7 @@ def main():
     DICTIONARY.write_text("\n".join(lines))
     FOCUS.write_text("clean endings (-ng, -ian, -uan): ending the same in Mandarin, Old Mandarin 1324, Tang, Cantonese\n"
                      + "\t".join(["EVA", "glyphs", "reading", "count", "section", *FOCUS_COLUMNS]) + "\n" + "\n".join(focus) + "\n")
-    print(f"{filled} words filled in {DICTIONARY.name}")
+    print(f"{filled} words filled in {DICTIONARY.name}; {kept} cells the user typed in '{MODERN}' kept")
 
 
 if __name__ == "__main__":
