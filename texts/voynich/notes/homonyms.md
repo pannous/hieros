@@ -1091,8 +1091,8 @@ Standing: user 2026-12-23 glide question
 | Tang | χwa | 和 harmony, 花 flower, 火 fire, 華 flowery, 禍 misfortune, 貨 goods, 踝 ankle, 靴 boots | 下 under, 還 still, 過 pass, 何 what, 話 speech, 會 to assemble, 果 fruit, 黃 yellow, 兄 elder brother |  
 | Dunhuang | hwa | 和 harmony, 花 flower, 火 fire, 華 flowery, 畫 delineate, 禍 misfortune, 貨 goods, 踝 ankle | 下 under, 回 return, 還 still, 過 pass, 何 what, 話 speech, 果 fruit, 黃 yellow, 歡 happy |  
 
-## chor 󿐌󿐏󿐔󿐃 = 苦 bitter (味苦 in every 本草 entry); Cantonese fu, Wu khu, Min khoo: HU only via Cantonese f-?  
-Standing: user 2026-12-23 herbal top words  
+## kchor 󿐢󿐌󿐏󿐔󿐃, ckhor 󿐌󿐢󿐏󿐔󿐃, okchor 󿐔󿐢󿐌󿐏󿐔󿐃, qokchor 󿐝󿐔󿐢󿐌󿐏󿐔󿐃 = 苦 bitter (味苦 in every 本草 entry); Middle Chinese khuX, Min khó͘, Wu khu: aspirated kʰ + U + open -r, a direct match (45 of 56 tokens herbal)?  
+Standing: user 2026-12-23, direct kʰu spelling  
 | Dialect | Sound | Same sound | Nearly the same |  
 |---|---|---|---|  
 | Min (Taiwan) | khoo | 箍 hoop, 寇 bandits, 庫 armory, 褲 trousers | 可 may, 五 five, 故 ancient, 姑 father's sister, 菩 herb, 雨 rain, 土 soil, 古 old, 虎 tiger |  
@@ -1823,13 +1823,11 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 浴 生 | 10 (2.9) | qol 󿐝󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 6, ol 󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 4, qolsheedy 󿐝󿐔󿐚󿐊󿐏󿐆󿐆󿐉󿐗 2 | 曰升 say + arise (9), 欲升 desire + arise (9), 曰聖 say + holy (8), 曰勝 say + victory (7), 月生 moon + life (7), 曰審 say + examine (5) |  
 | 火 焉 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 5, choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 3 | 和鴛 harmony + male mandarin duck (12), 虎倚 tiger + rely on (3) |  
 | 和 焉 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 5, choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 3 | 何以 what + by means of (128), 何意 what + thought (19), 和鴛 harmony + male mandarin duck (12), 無依 negative + rely on (7), 和衣 harmony + clothes (5), 無倚 negative + rely on (4) |  
-| 苦 焉 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 5, choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 3 | 可以 may + by means of (259), 苦以 bitter + by means of (10), 赴宴 go to + to entertain (10), 敷演 spread + perform (5), 可厭 may + dislike (4), 可醫 may + medicine (3) |  
 | 去 焉 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 5, choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 3 | 取以 take + by means of (15), 去現 go away + appear (11), 去鴛 go away + male mandarin duck (10), 許遠 allow + distant (7), 取衣 take + clothes (6), 虛言 false + words (5) |  
 | 山 雨 | 4 (1.2) | saiin 󿐊󿐐󿐀󿐀󿐁 or 󿐔󿐃 4 | 散而 scatter + and (16), 散於 scatter + in (14), 山虎 mountain + tiger (12), 山呼 mountain + breathe sigh (8), 散与 scatter + and (6), 衰於 decline + in (4) |  
 | 三 雨 | 4 (1.2) | saiin 󿐊󿐐󿐀󿐀󿐁 or 󿐔󿐃 4 | 三位 three + throne (40), 散於 scatter + in (14), 散与 scatter + and (6), 衰於 decline + in (4), 蟾如 toad + if (4) |  
 | 火 下 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 ar 󿐐󿐃 4, chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 1, chorar 󿐌󿐏󿐔󿐃󿐐󿐃 1 | 歲的 year + possessive (31), 恢下 restore + under (24), 歲會 year + to assemble (8), 踝下 ankle + under (6), 伙的 companion + possessive (5), 灰的 ashes + possessive (3) |  
 | 和 下 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 ar 󿐐󿐃 4, chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 1, chorar 󿐌󿐏󿐔󿐃󿐐󿐃 1 | 陷下 submerge + under (29), 踝下 ankle + under (6), 何寫 what + write (3) |  
-| 苦 下 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 ar 󿐐󿐃 4, chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 1, chorar 󿐌󿐏󿐔󿐃󿐐󿐃 1 | 苦呵 bitter + scold (9), 苦瀉 bitter + drain off (3), 可寫 may + write (3) |  
 | 去 下 | 5 (1.5) | chor 󿐌󿐏󿐔󿐃 ar 󿐐󿐃 4, chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 1, chorar 󿐌󿐏󿐔󿐃󿐐󿐃 1 | 虛下 false + under (11), 許下 allow + under (9), 齒的 teeth + possessive (8) |  
 | 浴 青 | 47 (13.8) | olchedy 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 36, ol 󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 22, qol 󿐝󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 15 | 曰請 say + ask (21), 月清 moon + clear (9), 谷青 valley + blue (5), 曰清 say + clear (4), 欲請 desire + ask (4) |  
 | 浴 行 | 47 (13.8) | olchedy 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 36, ol 󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 22, qol 󿐝󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 15 | 欲行 desire + go (10), 欲降 desire + descend (9), 肉杏 flesh + apricot (3) |  
@@ -1930,12 +1928,10 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 主 煎 | 5 (1.6) | okol 󿐔󿐢󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 2, qokol 󿐝󿐔󿐢󿐔󿐚 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 2, qokol 󿐝󿐔󿐢󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 之間 marks preceding phrase + interval (217), 之際 marks preceding phrase + border (46), 之紀 marks preceding phrase + record (35), 子已 offspring + already (24), 著几 manifest + small table (22), 之計 marks preceding phrase + plan (16) |  
 | 火 也 | 5 (1.6) | chor 󿐌󿐏󿐔󿐃 ar 󿐐󿐃 4, chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 1, chorar 󿐌󿐏󿐔󿐃󿐐󿐃 1 | 化也 change + also (22), 歲爺 year + father (6), 悔也 repent + also (5) |  
 | 和 也 | 5 (1.6) | chor 󿐌󿐏󿐔󿐃 ar 󿐐󿐃 4, chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 1, chorar 󿐌󿐏󿐔󿐃󿐐󿐃 1 | 何也 what + also (175), 化也 change + also (22), 無限 negative + boundary (14), 婦也 married women + also (11), 戶也 door + also (6) |  
-| 苦 也 | 5 (1.6) | chor 󿐌󿐏󿐔󿐃 ar 󿐐󿐃 4, chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 1, chorar 󿐌󿐏󿐔󿐃󿐐󿐃 1 | 婦也 married women + also (11) |  
 | 去 也 | 5 (1.6) | chor 󿐌󿐏󿐔󿐃 ar 󿐐󿐃 4, chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 1, chorar 󿐌󿐏󿐔󿐃󿐐󿐃 1 | 去也 go away + also (214), 氣也 air + also (72), 气也 steam + also (28), 虛也 false + also (21), 去耶 go away + used in transliteratio (13) |  
 | 骨 星 | 12 (3.9) | qokol 󿐝󿐔󿐢󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 6, okol 󿐔󿐢󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 2, qokol 󿐝󿐔󿐢󿐔󿐚 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2 | none |  
 | 一 火 | 10 (3.2) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, olchor 󿐔󿐚󿐌󿐏󿐔󿐃 2 | 一回 one + return (380), 一夥 one + companion (26), 一顆 one + grain (22), 一歲 one + year (19), 一伙 one + companion (6), 一課 one + lesson (5) |  
 | 一 和 | 10 (3.2) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, olchor 󿐔󿐚󿐌󿐏󿐔󿐃 2 | 一夥 one + companion (26), 一窩 one + nest (17), 一壺 one + jar (11), 一伙 one + companion (6), 液和 sap + harmony (3) |  
-| 一 苦 | 10 (3.2) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, olchor 󿐔󿐚󿐌󿐏󿐔󿐃 2 | 一副 one + assist (53), 一顆 one + grain (22), 一庫 one + armory (6), 一課 one + lesson (5), 日赴 sun + go to (3) |  
 | 一 去 | 10 (3.2) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, olchor 󿐔󿐚󿐌󿐏󿐔󿐃 2 | 益氣 profit + air (67), 亦系 also + system (12), 日許 sun + allow (5), 益虛 profit + false (3) |  
 | 錢 雀 | 13 (4.2) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chol 󿐌󿐏󿐔󿐚 4, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chol 󿐌󿐏󿐔󿐚 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chal 󿐌󿐏󿐐󿐚 3 | none |  
 | 根 雀 | 13 (4.2) | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chol 󿐌󿐏󿐔󿐚 4, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chol 󿐌󿐏󿐔󿐚 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chal 󿐌󿐏󿐐󿐚 3 | 听著 hear + manifest (53), 見責 see + one's responsibility (6) |  
@@ -2020,7 +2016,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雞 朱 | 10 (3.4) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qoky 󿐝󿐔󿐢󿐗 4, okeey 󿐔󿐢󿐆󿐆󿐗 oky 󿐔󿐢󿐗 2, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 ky 󿐢󿐗 1 | 已知 already + know (50), 個主 numerary adjunct + master (46), 見紫 see + purple (32), 架住 rack + reside (30), 記著 record + manifest (24), 已至 already + reach (15) |  
 | 雨 火 | 5 (1.7) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, orchor 󿐔󿐃󿐌󿐏󿐔󿐃 1 | 雨化 rain + change (23), 如火 if + fire (17), 以火 by means of + fire (10), 於火 in + fire (6), 雨呼 rain + breathe sigh (5), 與火 and + fire (5) |  
 | 雨 和 | 5 (1.7) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, orchor 󿐔󿐃󿐌󿐏󿐔󿐃 1 | 雨化 rain + change (23), 如火 if + fire (17), 於何 in + what (14), 以火 by means of + fire (10), 於火 in + fire (6), 雨無 rain + negative (5) |  
-| 雨 苦 | 5 (1.7) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, orchor 󿐔󿐃󿐌󿐏󿐔󿐃 1 | 以苦 by means of + bitter (56), 於府 in + prefecture (11), 於夫 in + man (10), 雨府 rain + prefecture (6), 雨呼 rain + breathe sigh (5), 如枯 if + dried out (4) |  
 | 雨 去 | 5 (1.7) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, orchor 󿐔󿐃󿐌󿐏󿐔󿐃 1 | 而去 and + go away (182), 而起 and + rise (34), 而氣 and + air (22), 與氣 and + air (21), 臾區 moment + area (12), 而虛 and + false (11) |  
 | 一 利 | 5 (1.7) | or 󿐔󿐃 oly 󿐔󿐚󿐗 3, ol 󿐔󿐚 oly 󿐔󿐚󿐗 2, ololy 󿐔󿐚󿐔󿐚󿐗 1 | 一聯 one + connect (12), 一例 one + precedent (3), 日離 sun + leave (3) |  
 | 出 無 | 8 (2.7) | chol 󿐌󿐏󿐔󿐚 dol 󿐉󿐔󿐚 6, chol 󿐌󿐏󿐔󿐚 dor 󿐉󿐔󿐃 2 | 出禍 go out + misfortune (5), 出河 go out + river (3), 翠霧 color green + fog (3) |  
@@ -2059,7 +2054,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 達 行 | 6 (2.1) | otal 󿐔󿐣󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 6 | none |  
 | 浴 火 | 5 (1.8) | ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, olchor 󿐔󿐚󿐌󿐏󿐔󿐃 2 | none |  
 | 浴 和 | 5 (1.8) | ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, olchor 󿐔󿐚󿐌󿐏󿐔󿐃 2 | 曰何 say + what (74), 玉和 jade + harmony (34), 月無 moon + negative (7) |  
-| 浴 苦 | 5 (1.8) | ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, olchor 󿐔󿐚󿐌󿐏󿐔󿐃 2 | 玉扶 jade + support (6), 玉唬 jade + to intimidate (5), 肉腐 flesh + rot (4) |  
 | 浴 去 | 5 (1.8) | ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, olchor 󿐔󿐚󿐌󿐏󿐔󿐃 2 | 曰取 say + take (12), 欲起 desire + rise (5), 欲取 desire + take (4) |  
 | 星 冷 | 11 (3.9) | chedy 󿐌󿐏󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 6, chey 󿐌󿐏󿐆󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 4, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 1 | 聲令 sound + command (6), 僧領 Buddhist priest + neck (5), 心冷 heart + cold (5), 星領 a star + neck (4), 性靈 nature + spirit (4), 生冷 life + cold (3) |  
 | 焉 大 | 10 (3.5) | aiin 󿐐󿐀󿐀󿐁 otar 󿐔󿐣󿐐󿐃 9, aiin 󿐐󿐀󿐀󿐁 otal 󿐔󿐣󿐐󿐚 1 | 言大 words + big (33), 宴大 to entertain + big (5), 賢大 virtuous + big (4) |  
@@ -2103,11 +2097,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 武 體 | 3 (1.1) | dy 󿐉󿐗 oty 󿐔󿐣󿐗 2, dol 󿐉󿐔󿐚 oty 󿐔󿐣󿐗 1, dyoty 󿐉󿐗󿐔󿐣󿐗 1 | 於地 in + earth (28), 護體 protect + body (4), 於第 in + sequence (3) |  
 | 末 火 | 3 (1.1) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dalchor 󿐉󿐐󿐚󿐌󿐏󿐔󿐃 1 | none |  
 | 末 和 | 3 (1.1) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dalchor 󿐉󿐐󿐚󿐌󿐏󿐔󿐃 1 | 默無 silent + negative (7) |  
-| 末 苦 | 3 (1.1) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dalchor 󿐉󿐐󿐚󿐌󿐏󿐔󿐃 1 | none |  
 | 末 去 | 3 (1.1) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dalchor 󿐉󿐐󿐚󿐌󿐏󿐔󿐃 1 | 沒趣 not + what attracts one's at (39), 抹去 smear + go away (3) |  
 | 麥 火 | 3 (1.1) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dalchor 󿐉󿐐󿐚󿐌󿐏󿐔󿐃 1 | 欲回 desire + return (8) |  
 | 麥 和 | 3 (1.1) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dalchor 󿐉󿐐󿐚󿐌󿐏󿐔󿐃 1 | none |  
-| 麥 苦 | 3 (1.1) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dalchor 󿐉󿐐󿐚󿐌󿐏󿐔󿐃 1 | none |  
 | 麥 去 | 3 (1.1) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dalchor 󿐉󿐐󿐚󿐌󿐏󿐔󿐃 1 | 脈氣 blood vessels + air (24), 脈虛 blood vessels + false (16), 脈起 blood vessels + rise (15), 欲起 desire + rise (5) |  
 | 下 加 | 3 (1.1) | alkar 󿐐󿐚󿐢󿐐󿐃 5, al 󿐐󿐚 kar 󿐢󿐐󿐃 3 | 下界 under + boundary (67), 呵我 scold + our (59), 夏家 summer + house (18), 的袈 possessive + Buddhist cassock (15), 下加 under + add to (12), 唬我 to intimidate + our (10) |  
 | 加 下 | 3 (1.1) | kar 󿐢󿐐󿐃 ar 󿐐󿐃 3, karar 󿐢󿐐󿐃󿐐󿐃 1, karal 󿐢󿐐󿐃󿐐󿐚 1 | 家的 house + possessive (724), 哥呵 elder brother + scold (90), 解下 loosen + under (43), 假的 falsehood + possessive (32), 駕下 to drive + under (28), 階下 stairs + under (26) |  
@@ -2118,7 +2110,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 何 武 | 4 (1.5) | cheoldy 󿐌󿐏󿐆󿐔󿐚󿐉󿐗 4, cheol 󿐌󿐏󿐆󿐔󿐚 dy 󿐉󿐗 3, cheol 󿐌󿐏󿐆󿐔󿐚 dol 󿐉󿐔󿐚 1 | 下無 under + negative (39), 戶戶 door + door (9), 糊糊 paste + paste (7), 舞舞 dance + dance (5), 何禍 what + misfortune (4), 婦和 married women + harmony (4) |  
 | 火 蒂 | 4 (1.5) | chor 󿐌󿐏󿐔󿐃 cthy 󿐌󿐣󿐏󿐗 4 | none |  
 | 和 蒂 | 4 (1.5) | chor 󿐌󿐏󿐔󿐃 cthy 󿐌󿐣󿐏󿐗 4 | 無底 negative + bottom (11), 鍋底 cooking-pot + bottom (7) |  
-| 苦 蒂 | 4 (1.5) | chor 󿐌󿐏󿐔󿐃 cthy 󿐌󿐣󿐏󿐗 4 | 父弟 father + young brother (5), 府第 prefecture + sequence (5) |  
 | 去 蒂 | 4 (1.5) | chor 󿐌󿐏󿐔󿐃 cthy 󿐌󿐣󿐏󿐗 4 | 豈知 how + know (74), 氣治 air + govern (13), 氣除 air + eliminate (11), 虛帝 false + supreme ruler (5), 氣持 air + sustain (3), 起遲 rise + late (3) |  
 | 起 雞 | 9 (3.3) | cheey 󿐌󿐏󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 5, cheey 󿐌󿐏󿐆󿐆󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 2, cheey 󿐌󿐏󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2 | 氣皆 air + all (28), 氣街 air + street (18), 氣已 air + already (18), 氣堅 air + hard (7), 千紀 thousand + record (5), 起建 rise + build (4) |  
 | 其 雞 | 9 (3.3) | cheey 󿐌󿐏󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 5, cheey 󿐌󿐏󿐆󿐆󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 2, cheey 󿐌󿐏󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 2 | 其間 his + interval (24), 其已 his + already (14), 其解 his + loosen (7), 語低 language + low (4), 支架 disperse + rack (4), 其機 his + machine (3) |  
@@ -2162,19 +2153,12 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 木 五 | 4 (1.5) | dol 󿐉󿐔󿐚 y 󿐗 3, doly 󿐉󿐔󿐚󿐗 3, doldy 󿐉󿐔󿐚󿐉󿐗 2 | 木魚 tree + fish (9), 目故 eye + ancient (6) |  
 | 火 火 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 呼呼 breathe sigh + breathe sigh (40), 火化 fire + change (18), 花花 flower + flower (11), 歲歲 year + year (8), 化化 change + change (7), 火火 fire + fire (5) |  
 | 火 和 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 火化 fire + change (18), 花花 flower + flower (11), 化化 change + change (7), 火火 fire + fire (5), 乎無 interrogative or excla + negative (4), 乎何 interrogative or excla + what (4) |  
-| 火 苦 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | none |  
 | 火 去 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 回去 return + go away (370), 賀喜 congratulate + like (25), 火氣 fire + air (24), 和气 harmony + steam (17), 火起 fire + rise (10), 歲氣 year + air (8) |  
 | 和 火 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 火化 fire + change (18), 無火 negative + fire (14), 花花 flower + flower (11), 化化 change + change (7), 火火 fire + fire (5) |  
 | 和 和 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 火化 fire + change (18), 花花 flower + flower (11), 戶戶 door + door (9), 糊糊 paste + paste (7), 化化 change + change (7), 舞舞 dance + dance (5) |  
-| 和 苦 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 何苦 what + bitter (67), 無可 negative + may (51), 賀可 congratulate + may (5), 河枯 river + dried out (3) |  
 | 和 去 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 賀喜 congratulate + like (25), 火氣 fire + air (24), 和气 harmony + steam (17), 無趣 negative + what attracts one's at (15), 火起 fire + rise (10), 霧去 fog + go away (4) |  
-| 苦 火 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 苦和 bitter + harmony (4), 苦化 bitter + change (3) |  
-| 苦 和 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 可賀 may + congratulate (11), 苦無 bitter + negative (6), 苦和 bitter + harmony (4), 婦和 married women + harmony (4), 敷和 spread + harmony (3), 苦化 bitter + change (3) |  
-| 苦 苦 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 呼呼 breathe sigh + breathe sigh (40), 夫婦 man + married women (29), 苦苦 bitter + bitter (22), 府府 prefecture + prefecture (5), 仆婦 fall forward + married women (5), 顆顆 grain + grain (4) |  
-| 苦 去 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 父去 father + go away (33), 可取 may + take (17), 蝌去 tadpole + go away (3) |  
 | 去 火 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 去回 go away + return (78), 氣和 air + harmony (23), 去化 go away + change (19), 起火 rise + fire (16), 去歲 go away + year (10), 去踝 go away + ankle (5) |  
 | 去 和 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 氣和 air + harmony (23), 去化 go away + change (19), 起火 rise + fire (16), 去踝 go away + ankle (5), 虛火 false + fire (3) |  
-| 去 苦 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 去赴 go away + go to (15) |  
 | 去 去 | 7 (2.6) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃 1 | 嘻嘻 mirthful + mirthful (70), 去取 go away + take (58), 氣虛 air + false (45), 喜喜 like + like (43), 取去 take + go away (25), 虛虛 false + false (13) |  
 | 也 焉 | 25 (9.4) | ar 󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 25, araiin 󿐐󿐃󿐐󿐀󿐀󿐁 9, alaiin 󿐐󿐚󿐐󿐀󿐀󿐁 5 | 也怨 also + hatred (7), 夜宴 night + to entertain (3) |  
 | 蒂 是 | 4 (1.5) | cthy 󿐌󿐣󿐏󿐗 s 󿐊 4 | 知是 know + indeed (315), 底是 bottom + indeed (88), 知死 know + die (27), 抵住 resist + reside (15), 諦四 careful + four (13), 除是 eliminate + indeed (10) |  
@@ -2233,12 +2217,12 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 精 雞 | 24 (9.3) | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 5, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 3 | 今見 now + see (57), 今已 now + already (43), 今既 now + already (25), 正該 right + should (16), 經紀 classic works + record (8), 經濟 classic works + to help (8) |  
 | 那 火 | 7 (2.7) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, da 󿐉󿐐 chor 󿐌󿐏󿐔󿐃 1 | 那和 that + harmony (113), 那夥 that + companion (28), 那火 that + fire (24), 那虎 that + tiger (23), 拿回 take + return (15), 惹禍 irritate + misfortune (9) |  
 | 那 和 | 7 (2.7) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, da 󿐉󿐐 chor 󿐌󿐏󿐔󿐃 1 | 那和 that + harmony (113), 那婦 that + married women (43), 那夥 that + companion (28), 那火 that + fire (24), 那葫 that + bottle-gourd (9), 惹禍 irritate + misfortune (9) |  
-| 那 苦 | 7 (2.7) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, da 󿐉󿐐 chor 󿐌󿐏󿐔󿐃 1 | 那婦 that + married women (43), 那府 that + prefecture (30), 那虎 that + tiger (23), 那駙 that + extra horse (8), 那顆 that + grain (3) |  
 | 那 去 | 7 (2.7) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, da 󿐉󿐐 chor 󿐌󿐏󿐔󿐃 1 | 拿去 take + go away (75), 拿起 take + rise (52) |  
 | 骨 出 | 7 (2.7) | qokol 󿐝󿐔󿐢󿐔󿐚 chol 󿐌󿐏󿐔󿐚 4, okol 󿐔󿐢󿐔󿐚 chol 󿐌󿐏󿐔󿐚 2, okeol 󿐔󿐢󿐆󿐔󿐚 chol 󿐌󿐏󿐔󿐚 1 | none |  
 | 浴 虎 | 10 (3.9) | olchy 󿐔󿐚󿐌󿐏󿐗 10, ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5, ol 󿐔󿐚 chy 󿐌󿐏󿐗 4 | 玉扶 jade + support (6), 玉唬 jade + to intimidate (5), 肉腐 flesh + rot (4) |  
 | 斷 星 | 12 (4.7) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 7, otain 󿐔󿐣󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 3, qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 1 | 唐僧 Tang dynasty + Buddhist priest (1002) |  
 | 短 星 | 12 (4.7) | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 7, otain 󿐔󿐣󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 3, qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 1 | none |  
+| 雨 苦 | 1 (0.4) | or 󿐔󿐃 ckhor 󿐌󿐢󿐏󿐔󿐃 1, oykchor 󿐔󿐗󿐢󿐌󿐏󿐔󿐃 1 | 以苦 by means of + bitter (56), 於府 in + prefecture (11), 於夫 in + man (10), 雨府 rain + prefecture (6), 雨呼 rain + breathe sigh (5), 如枯 if + dried out (4) |  
 | 天 天 | 12 (4.7) | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 4, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 2, oteey 󿐔󿐣󿐆󿐆󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 1 | 天天 sky + sky (153), 顛顛 top + top (6), 殿殿 hall + hall (5), 嗔嗔 be angry at + be angry at (3) |  
 | 蒸 朱 | 8 (3.1) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 4, okedy 󿐔󿐢󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 4 | 珍珠 precious + precious stone (28), 怎知 what + know (20), 掙著 to strive + manifest (15), 睜著 to open the eyes + manifest (9), 診之 examine patient + marks preceding phrase (9), 政知 government + know (8) |  
 | 更 朱 | 8 (3.1) | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 4, okedy 󿐔󿐢󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 4 | 跟著 heel + manifest (171), 根子 root + offspring (14), 更作 more + make (9), 更煮 more + cook (6), 見朱 see + cinnabar (5), 見豬 see + pig (5) |  
@@ -2285,7 +2269,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 雀 紅 | 5 (2.0) | chol 󿐌󿐏󿐔󿐚 chody 󿐌󿐏󿐔󿐉󿐗 4, chol 󿐌󿐏󿐔󿐚 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 1 | none |  
 | 火 虎 | 13 (5.2) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chor 󿐌󿐏󿐔󿐃 chy 󿐌󿐏󿐗 5, chorchy 󿐌󿐏󿐔󿐃󿐌󿐏󿐗 2 | 呼呼 breathe sigh + breathe sigh (40), 火火 fire + fire (5) |  
 | 和 虎 | 13 (5.2) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chor 󿐌󿐏󿐔󿐃 chy 󿐌󿐏󿐗 5, chorchy 󿐌󿐏󿐔󿐃󿐌󿐏󿐗 2 | 無火 negative + fire (14) |  
-| 苦 虎 | 13 (5.2) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chor 󿐌󿐏󿐔󿐃 chy 󿐌󿐏󿐗 5, chorchy 󿐌󿐏󿐔󿐃󿐌󿐏󿐗 2 | 呼呼 breathe sigh + breathe sigh (40), 辜負 crime + load (31), 夫婦 man + married women (29), 苦苦 bitter + bitter (22), 府府 prefecture + prefecture (5), 仆婦 fall forward + married women (5) |  
 | 去 虎 | 13 (5.2) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chor 󿐌󿐏󿐔󿐃 chy 󿐌󿐏󿐗 5, chorchy 󿐌󿐏󿐔󿐃󿐌󿐏󿐗 2 | 氣呼 air + breathe sigh (16), 去赴 go away + go to (15), 氣予 air + I (8), 起雨 rise + rain (4), 起壺 rise + jar (4), 氣護 air + protect (3) |  
 | 一 虎 | 17 (6.8) | olchy 󿐔󿐚󿐌󿐏󿐗 10, or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, ol 󿐔󿐚 chor 󿐌󿐏󿐔󿐃 5 | 一副 one + assist (53), 一夥 one + companion (26), 一壺 one + jar (11), 一伙 one + companion (6), 一庫 one + armory (6), 一揮 one + direct (5) |  
 | 人 蒂 | 12 (4.8) | daiin 󿐉󿐐󿐀󿐀󿐁 cthy 󿐌󿐣󿐏󿐗 11, dain 󿐉󿐐󿐀󿐁 cthy 󿐌󿐣󿐏󿐗 1 | 儿遞 son + hand over (4) |  
@@ -2346,7 +2329,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 木 浴 | 5 (2.1) | dol 󿐉󿐔󿐚 ol 󿐔󿐚 5 | 沐浴 bathe + bathe (19), 木欲 tree + desire (4), 木曰 tree + say (3) |  
 | 火 雀 | 10 (4.2) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8, chor 󿐌󿐏󿐔󿐃 chal 󿐌󿐏󿐐󿐚 2 | 化作 change + make (31), 畫著 delineate + manifest (18) |  
 | 和 雀 | 10 (4.2) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8, chor 󿐌󿐏󿐔󿐃 chal 󿐌󿐏󿐐󿐚 2 | 化作 change + make (31), 畫著 delineate + manifest (18) |  
-| 苦 雀 | 10 (4.2) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8, chor 󿐌󿐏󿐔󿐃 chal 󿐌󿐏󿐐󿐚 2 | none |  
 | 去 雀 | 10 (4.2) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8, chor 󿐌󿐏󿐔󿐃 chal 󿐌󿐏󿐐󿐚 2 | 去芍 go away + peony (12), 去囑 go away + order (3) |  
 | 一 花 | 3 (1.3) | ol 󿐔󿐚 char 󿐌󿐏󿐐󿐃 2, olchar 󿐔󿐚󿐌󿐏󿐐󿐃 2, or 󿐔󿐃 char 󿐌󿐏󿐐󿐃 1 | none |  
 | 一 化 | 3 (1.3) | ol 󿐔󿐚 char 󿐌󿐏󿐐󿐃 2, olchar 󿐔󿐚󿐌󿐏󿐐󿐃 2, or 󿐔󿐃 char 󿐌󿐏󿐐󿐃 1 | none |  
@@ -2420,7 +2402,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 人 星 | 39 (17.0) | daiin 󿐉󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 12, daiin 󿐉󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 10, dain 󿐉󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 8 | 誠心 sincere + heart (17), 辰星 early morning + a star (12), 陣心 column + heart (7), 存心 exist + heart (7), 隱姓 hide + one's family name (5), 殷丞 many + assist (5) |  
 | 麻 火 | 6 (2.6) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 媽和 mother + harmony (20) |  
 | 麻 和 | 6 (2.6) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 媽和 mother + harmony (20) |  
-| 麻 苦 | 6 (2.6) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 魔苦 demon + bitter (3) |  
 | 麻 去 | 6 (2.6) | dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 罵起 accuse + rise (4), 魔欺 demon + cheat (4) |  
 | 雨 虎 | 8 (3.5) | or 󿐔󿐃 chor 󿐌󿐏󿐔󿐃 5, or 󿐔󿐃 chy 󿐌󿐏󿐗 2, or 󿐔󿐃 cho 󿐌󿐏󿐔 1 | 呼呼 breathe sigh + breathe sigh (40), 於府 in + prefecture (11), 衣府 clothes + prefecture (10), 於夫 in + man (10), 戶戶 door + door (9), 矣夫 particle of completed  + man (8) |  
 | 五 未 | 9 (4.0) | dy 󿐉󿐗 dy 󿐉󿐗 8, ydy 󿐗󿐉󿐗 6, dydy 󿐉󿐗󿐉󿐗 3 | 賈母 merchant + mother (1669), 五味 five + taste (59), 語未 language + not yet (48), 舉步 raise + step (18), 俱無 all + negative (17), 句未 sentence + not yet (6) |  
@@ -2616,6 +2597,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 食 星 | 5 (2.5) | shol 󿐊󿐏󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 2, shol 󿐊󿐏󿐔󿐚 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 2, shol 󿐊󿐏󿐔󿐚 chey 󿐌󿐏󿐆󿐗 1 | 寺僧 court + Buddhist priest (30), 似先 resemble + first (11), 已醒 already + wake up (10), 日興 sun + thrive (9), 日星 sun + a star (8), 實心 real + heart (8) |  
 | 水 毒 | 4 (2.0) | shedy 󿐊󿐏󿐆󿐉󿐗 otol 󿐔󿐣󿐔󿐚 2, shedy 󿐊󿐏󿐆󿐉󿐗 qotol 󿐝󿐔󿐣󿐔󿐚 2 | 垂頭 let down + head (13) |  
 | 出 一 | 13 (6.5) | chol 󿐌󿐏󿐔󿐚 ol 󿐔󿐚 9, cholor 󿐌󿐏󿐔󿐚󿐔󿐃 5, chol 󿐌󿐏󿐔󿐚 or 󿐔󿐃 4 | 出一 go out + one (219), 出腋 go out + armpit (5) |  
+| 苦 年 | 4 (2.0) | kchor 󿐢󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 2, okchor 󿐔󿐢󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 2 | 苦連 bitter + join (5), 可疑 may + doubt (5), 苦煉 bitter + smelt (3), 苦呢 bitter + interrogative or empha (3) |  
 | 月 一 | 15 (7.5) | okar 󿐔󿐢󿐐󿐃 ol 󿐔󿐚 6, qokar 󿐝󿐔󿐢󿐐󿐃 ol 󿐔󿐚 5, qokar 󿐝󿐔󿐢󿐐󿐃 or 󿐔󿐃 3 | 月日 moon + sun (13), 熱嗌 hot + the throat (5), 熱亦 hot + also (4), 曰溢 say + overflow (3), 熱益 hot + profit (3) |  
 | 濕 年 | 6 (3.0) | shy 󿐊󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 6 | 十年 ten + year (33), 薩你 transliteration of 'sa + you (15), 殺你 kill + you (12) |  
 | 時 年 | 6 (3.0) | shy 󿐊󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 6 | 是你 indeed + you (410), 時原 time + source (39), 事呢 affair + interrogative or empha (21), 遲疑 late + doubt (15), 侍你 serve + you (14), 事原 affair + source (14) |  
@@ -2648,7 +2630,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 煎 湯 | 5 (2.5) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 2 | 煎湯 fry in fat or oil + hot water (6) |  
 | 火 出 | 8 (4.0) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8 | none |  
 | 和 出 | 8 (4.0) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8 | none |  
-| 苦 出 | 8 (4.0) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8 | 父出 father + go out (20), 扶出 support + go out (4) |  
 | 去 出 | 8 (4.0) | chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 8 | 取出 take + go out (135) |  
 | 那 元 | 3 (1.5) | dar 󿐉󿐐󿐃 ain 󿐐󿐀󿐁 2, dar 󿐉󿐐󿐃 qoain 󿐝󿐔󿐐󿐀󿐁 1, dalain 󿐉󿐐󿐚󿐐󿐀󿐁 1 | 那年 that + year (40), 那員 that + member (11), 那院 that + courtyard (10), 但願 only + desire (3) |  
 | 上 米 | 4 (2.0) | chdy 󿐌󿐏󿐉󿐗 dair 󿐉󿐐󿐀󿐃 3, chdy 󿐌󿐏󿐉󿐗 dar 󿐉󿐐󿐃 1 | 上面 top + face (124), 尚未 still + not yet (80), 上沫 top + froth (15), 上微 top + small (13), 尚微 still + small (4) |  
@@ -2677,7 +2658,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 下 朱 | 6 (3.1) | ar 󿐐󿐃 oky 󿐔󿐢󿐗 3, alky 󿐐󿐚󿐢󿐗 3, al 󿐐󿐚 ky 󿐢󿐗 2 | 下之 under + marks preceding phrase (168), 寫著 write + manifest (69), 的主 possessive + master (65), 寫之 write + marks preceding phrase (59), 下至 under + reach (58), 瀉之 drain off + marks preceding phrase (29) |  
 | 馬 火 | 3 (1.5) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 媽和 mother + harmony (20) |  
 | 馬 和 | 3 (1.5) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 媽和 mother + harmony (20) |  
-| 馬 苦 | 3 (1.5) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 魔苦 demon + bitter (3) |  
 | 馬 去 | 3 (1.5) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 買去 buy + go away (5), 罵起 accuse + rise (4), 魔欺 demon + cheat (4) |  
 | 末 濕 | 1 (0.5) | dal 󿐉󿐐󿐚 shy 󿐊󿐏󿐗 1, dalshy 󿐉󿐐󿐚󿐊󿐏󿐗 1 | 沒什 not + file of ten soldiers (35) |  
 | 末 時 | 1 (0.5) | dal 󿐉󿐐󿐚 shy 󿐊󿐏󿐗 1, dalshy 󿐉󿐐󿐚󿐊󿐏󿐗 1 | 沒事 not + affair (56), 末事 final + affair (4) |  
@@ -2833,7 +2813,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 主 朱 | 2 (1.1) | okol 󿐔󿐢󿐔󿐚 oky 󿐔󿐢󿐗 1, qokol 󿐝󿐔󿐢󿐔󿐚 oky 󿐔󿐢󿐗 1, qokolky 󿐝󿐔󿐢󿐔󿐚󿐢󿐗 1 | 主之 master + marks preceding phrase (195), 主子 master + offspring (102), 知之 know + marks preceding phrase (89), 指著 finger + manifest (63), 指之 finger + marks preceding phrase (49), 住著 reside + manifest (48) |  
 | 米 火 | 4 (2.2) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, dair 󿐉󿐐󿐀󿐃 chor 󿐌󿐏󿐔󿐃 1, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 梅花 plums + flower (49), 未回 not yet + return (16), 妹和 younger sister + harmony (7), 微火 small + fire (6), 昧火 obscure + fire (6), 未歲 not yet + year (3) |  
 | 米 和 | 4 (2.2) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, dair 󿐉󿐐󿐀󿐃 chor 󿐌󿐏󿐔󿐃 1, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 梅花 plums + flower (49), 妹和 younger sister + harmony (7), 微火 small + fire (6), 昧火 obscure + fire (6), 未和 not yet + harmony (5), 面狐 face + fox (3) |  
-| 米 苦 | 4 (2.2) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, dair 󿐉󿐐󿐀󿐃 chor 󿐌󿐏󿐔󿐃 1, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 味苦 taste + bitter (147), 眉苦 eyebrows + bitter (3) |  
 | 米 去 | 4 (2.2) | dar 󿐉󿐐󿐃 chor 󿐌󿐏󿐔󿐃 3, dair 󿐉󿐐󿐀󿐃 chor 󿐌󿐏󿐔󿐃 1, darchor 󿐉󿐐󿐃󿐌󿐏󿐔󿐃 1 | 枚去 stalk of shrub + go away (3) |  
 | 米 水 | 14 (7.7) | dar 󿐉󿐐󿐃 shey 󿐊󿐏󿐆󿐗 6, dar 󿐉󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 5, dar 󿐉󿐐󿐃 sheey 󿐊󿐏󿐆󿐆󿐗 2 | 妹雖 younger sister + although (5), 未睡 not yet + sleep (4) |  
 | 末 虎 | 4 (2.2) | dalchy 󿐉󿐐󿐚󿐌󿐏󿐗 4, dal 󿐉󿐐󿐚 chor 󿐌󿐏󿐔󿐃 3, dal 󿐉󿐐󿐚 chy 󿐌󿐏󿐗 1 | none |  
@@ -2882,7 +2861,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 也 朱 | 6 (3.4) | ar 󿐐󿐃 oky 󿐔󿐢󿐗 3, alky 󿐐󿐚󿐢󿐗 3, al 󿐐󿐚 ky 󿐢󿐗 2 | 也足 also + foot (36), 夜住 night + reside (5), 野豬 open country + pig (5), 夜作 night + make (4) |  
 | 火 雨 | 3 (1.7) | chor 󿐌󿐏󿐔󿐃 or 󿐔󿐃 3, choror 󿐌󿐏󿐔󿐃󿐔󿐃 3 | 和姨 harmony + mother/wife's sister (11), 火而 fire + and (8), 化於 change + in (6), 和衣 harmony + clothes (5), 化雨 change + rain (4), 和胃 harmony + stomach (3) |  
 | 和 雨 | 3 (1.7) | chor 󿐌󿐏󿐔󿐃 or 󿐔󿐃 3, choror 󿐌󿐏󿐔󿐃󿐔󿐃 3 | 和姨 harmony + mother/wife's sister (11), 火而 fire + and (8), 無雨 negative + rain (7), 化於 change + in (6), 和衣 harmony + clothes (5), 無餘 negative + surplus (4) |  
-| 苦 雨 | 3 (1.7) | chor 󿐌󿐏󿐔󿐃 or 󿐔󿐃 3, choror 󿐌󿐏󿐔󿐃󿐔󿐃 3 | 箍兒 hoop + son (59), 可與 may + and (43), 父與 father + and (14), 付與 give + and (14), 苦以 bitter + by means of (10), 可与 may + and (6) |  
 | 去 雨 | 3 (1.7) | chor 󿐌󿐏󿐔󿐃 or 󿐔󿐃 3, choror 󿐌󿐏󿐔󿐃󿐔󿐃 3 | 氣以 air + by means of (32), 虛而 false + and (30), 氣而 air + and (27), 虛以 false + by means of (20), 氣已 air + already (18), 氣與 air + and (17) |  
 | 各 虎 | 3 (1.7) | okal 󿐔󿐢󿐐󿐚 chy 󿐌󿐏󿐗 2, okalchy 󿐔󿐢󿐐󿐚󿐌󿐏󿐗 2, okal 󿐔󿐢󿐐󿐚 cho 󿐌󿐏󿐔 1 | 各府 each + prefecture (3) |  
 | 葛 虎 | 3 (1.7) | okal 󿐔󿐢󿐐󿐚 chy 󿐌󿐏󿐗 2, okalchy 󿐔󿐢󿐐󿐚󿐌󿐏󿐗 2, okal 󿐔󿐢󿐐󿐚 cho 󿐌󿐏󿐔 1 | 個虎 numerary adjunct + tiger (8), 個伙 numerary adjunct + companion (4) |  
@@ -2921,7 +2899,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 骨 虎 | 5 (2.9) | qokol 󿐝󿐔󿐢󿐔󿐚 chor 󿐌󿐏󿐔󿐃 2, okolchy 󿐔󿐢󿐔󿐚󿐌󿐏󿐗 2, okol 󿐔󿐢󿐔󿐚 chy 󿐌󿐏󿐗 1 | 骨枯 bone + dried out (9) |  
 | 出 火 | 7 (4.0) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | 出火 go out + fire (13), 出禍 go out + misfortune (5) |  
 | 出 和 | 7 (4.0) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | 出火 go out + fire (13), 出禍 go out + misfortune (5), 出河 go out + river (3) |  
-| 出 苦 | 7 (4.0) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | 出扶 go out + support (3) |  
 | 出 去 | 7 (4.0) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | 出去 go out + go away (693), 出气 go out + steam (25), 出許 go out + allow (16), 出戲 go out + theatrical play (10) |  
 | 星 經 | 27 (15.6) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 10, chey 󿐌󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 6, chedy 󿐌󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 心驚 heart + frighten (68), 心經 heart + classic works (19), 勝境 victory + boundary (12), 僧徑 Buddhist priest + narrow path (7), 盛經 abundant + classic works (6), 心惊 heart + frighten (4) |  
 | 星 精 | 27 (15.6) | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 10, chey 󿐌󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 6, chedy 󿐌󿐏󿐆󿐉󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 4 | 心驚 heart + frighten (68), 成精 completed + essence (47), 心經 heart + classic works (19), 成正 completed + right (15), 僧正 Buddhist priest + right (13), 先進 first + advance (13) |  
@@ -2931,7 +2908,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 粟 雨 | 1 (0.6) | sol 󿐊󿐔󿐚 or 󿐔󿐃 1, solor 󿐊󿐔󿐚󿐔󿐃 1 | 屬於 class + in (49) |  
 | 虎 火 | 9 (5.2) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chy 󿐌󿐏󿐗 chor 󿐌󿐏󿐔󿐃 2, chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 呼呼 breathe sigh + breathe sigh (40), 火火 fire + fire (5), 婦和 married women + harmony (4), 敷和 spread + harmony (3), 虛火 false + fire (3) |  
 | 虎 和 | 9 (5.2) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chy 󿐌󿐏󿐗 chor 󿐌󿐏󿐔󿐃 2, chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 乎無 interrogative or excla + negative (4), 乎何 interrogative or excla + what (4), 婦和 married women + harmony (4), 苦和 bitter + harmony (4), 敷和 spread + harmony (3), 虛火 false + fire (3) |  
-| 虎 苦 | 9 (5.2) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chy 󿐌󿐏󿐗 chor 󿐌󿐏󿐔󿐃 2, chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 呼呼 breathe sigh + breathe sigh (40), 夫婦 man + married women (29), 苦苦 bitter + bitter (22), 府府 prefecture + prefecture (5), 仆婦 fall forward + married women (5), 乎夫 interrogative or excla + man (3) |  
 | 虎 去 | 9 (5.2) | chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 7, chy 󿐌󿐏󿐗 chor 󿐌󿐏󿐔󿐃 2, chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 父去 father + go away (33), 扶起 support + rise (22), 撈去 scoop out of water + go away (4) |  
 | 氣 未 | 2 (1.2) | kchy 󿐢󿐌󿐏󿐗 dy 󿐉󿐗 1, cheey 󿐌󿐏󿐆󿐆󿐗 dy 󿐉󿐗 1, kchydy 󿐢󿐌󿐏󿐗󿐉󿐗 1 | 氣無 air + negative (22), 去未 go away + not yet (20), 氣微 air + small (18), 氣未 air + not yet (14), 氣味 air + taste (10), 幾步 how many + step (9) |  
 | 氣 唔 | 2 (1.2) | kchy 󿐢󿐌󿐏󿐗 dy 󿐉󿐗 1, cheey 󿐌󿐏󿐆󿐆󿐗 dy 󿐉󿐗 1, kchydy 󿐢󿐌󿐏󿐗󿐉󿐗 1 | none |  
@@ -3006,9 +2982,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 米 各 | 5 (3.0) | dair 󿐉󿐐󿐀󿐃 okal 󿐔󿐢󿐐󿐚 2, dar 󿐉󿐐󿐃 okal 󿐔󿐢󿐐󿐚 2, dair 󿐉󿐐󿐀󿐃 qokal 󿐝󿐔󿐢󿐐󿐚 1 | 味各 taste + each (4), 妹各 younger sister + each (3), 茗玉 tea + jade (3) |  
 | 米 葛 | 5 (3.0) | dair 󿐉󿐐󿐀󿐃 okal 󿐔󿐢󿐐󿐚 2, dar 󿐉󿐐󿐃 okal 󿐔󿐢󿐐󿐚 2, dair 󿐉󿐐󿐀󿐃 qokal 󿐝󿐔󿐢󿐐󿐚 1 | none |  
 | 焉 骨 | 4 (2.4) | aiin 󿐐󿐀󿐀󿐁 okol 󿐔󿐢󿐔󿐚 2, aiin 󿐐󿐀󿐀󿐁 okeol 󿐔󿐢󿐆󿐔󿐚 2 | 然骨 yes + bone (6) |  
+| 苦 人 | 4 (2.4) | kchor 󿐢󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 2, okchor 󿐔󿐢󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 2 | 夫人 man + man (1485), 婦人 married women + man (116), 婦儿 married women + son (11), 可認 may + recognize (10), 婦听 married women + hear (5), 唬人 to intimidate + man (5) |  
 | 雀 火 | 7 (4.2) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | 著火 manifest + fire (17), 隻花 single + flower (3), 作禍 make + misfortune (3) |  
 | 雀 和 | 7 (4.2) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | 著火 manifest + fire (17), 雀無 sparrow + negative (9), 隻花 single + flower (3), 作禍 make + misfortune (3) |  
-| 雀 苦 | 7 (4.2) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | none |  
 | 雀 去 | 7 (4.2) | chol 󿐌󿐏󿐔󿐚 chor 󿐌󿐏󿐔󿐃 7 | none |  
 | 熟 年 | 9 (5.4) | shol 󿐊󿐏󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 9, sholdaiin 󿐊󿐏󿐔󿐚󿐉󿐐󿐀󿐀󿐁 2 | 昔年 formerly + year (12) |  
 | 食 年 | 9 (5.4) | shol 󿐊󿐏󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 9, sholdaiin 󿐊󿐏󿐔󿐚󿐉󿐐󿐀󿐀󿐁 2 | 時原 time + source (39), 食宜 eat + suitable (36), 十年 ten + year (33), 以然 by means of + yes (25), 事原 affair + source (14), 四年 four + year (12) |  
@@ -3122,7 +3098,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 出 朱 | 4 (2.6) | cholky 󿐌󿐏󿐔󿐚󿐢󿐗 4, chol 󿐌󿐏󿐔󿐚 oky 󿐔󿐢󿐗 2, chol 󿐌󿐏󿐔󿐚 ky 󿐢󿐗 1 | 出至 go out + reach (21), 敕旨 an imperial order or d + purpose (6), 出旨 go out + purpose (5) |  
 | 火 水 | 3 (1.9) | chor 󿐌󿐏󿐔󿐃 sheey 󿐊󿐏󿐆󿐆󿐗 3, chorshedy 󿐌󿐏󿐔󿐃󿐊󿐏󿐆󿐉󿐗 1 | 和誰 harmony + who (10), 歲雖 year + although (6), 化水 change + water (5), 火樹 fire + tree (5), 花樹 flower + tree (5), 歲水 year + water (3) |  
 | 和 水 | 3 (1.9) | chor 󿐌󿐏󿐔󿐃 sheey 󿐊󿐏󿐆󿐆󿐗 3, chorshedy 󿐌󿐏󿐔󿐃󿐊󿐏󿐆󿐉󿐗 1 | 河水 river + water (16), 和誰 harmony + who (10), 化水 change + water (5), 花樹 flower + tree (5), 火樹 fire + tree (5), 午歲 seventh earthly branch + year (3) |  
-| 苦 水 | 3 (1.9) | chor 󿐌󿐏󿐔󿐃 sheey 󿐊󿐏󿐆󿐆󿐗 3, chorshedy 󿐌󿐏󿐔󿐃󿐊󿐏󿐆󿐉󿐗 1 | 負水 load + water (7), 苦酸 bitter + tart (6), 符水 i.d. tag + water (6), 父雖 father + although (5), 可算 may + count (3), 府雖 prefecture + although (3) |  
 | 去 水 | 3 (1.9) | chor 󿐌󿐏󿐔󿐃 sheey 󿐊󿐏󿐆󿐆󿐗 3, chorshedy 󿐌󿐏󿐔󿐃󿐊󿐏󿐆󿐉󿐗 1 | 去睡 go away + sleep (23), 取水 take + water (23), 去歲 go away + year (10), 喜隨 like + follow (5), 喜遂 like + comply with (5), 气雖 steam + although (4) |  
 | 武 米 | 6 (3.9) | dol 󿐉󿐔󿐚 dar 󿐉󿐐󿐃 2, dol 󿐉󿐔󿐚 dair 󿐉󿐐󿐀󿐃 2, dy 󿐉󿐗 dar 󿐉󿐐󿐃 2 | 無眠 negative + close eyes (10), 狐媚 fox + charming (8), 霧迷 fog + bewitch (4), 腐麵 rot + flour (4) |  
 | 各 雨 | 5 (3.2) | okal 󿐔󿐢󿐐󿐚 or 󿐔󿐃 3, qokalor 󿐝󿐔󿐢󿐐󿐚󿐔󿐃 3, qokal 󿐝󿐔󿐢󿐐󿐚 or 󿐔󿐃 2 | 各以 each + by means of (13), 角與 horn + and (11), 各異 each + different (11), 各位 each + throne (9), 各依 each + rely on (6), 覺已 to wake up from sleep + already (5) |  
@@ -3132,7 +3107,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 灌 浴 | 18 (11.6) | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 ol 󿐔󿐚 13, okain 󿐔󿐢󿐐󿐀󿐁 ol 󿐔󿐚 5 | none |  
 | 火 一 | 5 (3.2) | chor 󿐌󿐏󿐔󿐃 or 󿐔󿐃 3, chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, choror 󿐌󿐏󿐔󿐃󿐔󿐃 3 | 畫一 delineate + one (8), 蝌一 tadpole + one (4), 賀一 congratulate + one (3) |  
 | 和 一 | 5 (3.2) | chor 󿐌󿐏󿐔󿐃 or 󿐔󿐃 3, chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, choror 󿐌󿐏󿐔󿐃󿐔󿐃 3 | 無益 negative + profit (27), 畫一 delineate + one (8), 務一 affairs + one (5), 何益 what + profit (4), 窩一 nest + one (4), 賀一 congratulate + one (3) |  
-| 苦 一 | 5 (3.2) | chor 󿐌󿐏󿐔󿐃 or 󿐔󿐃 3, chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, choror 󿐌󿐏󿐔󿐃󿐔󿐃 3 | 蝌一 tadpole + one (4), 仆一 fall forward + one (4) |  
 | 去 一 | 5 (3.2) | chor 󿐌󿐏󿐔󿐃 or 󿐔󿐃 3, chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, choror 󿐌󿐏󿐔󿐃󿐔󿐃 3 | 繫一 attach + one (10), 氣亦 air + also (6), 氣溢 air + overflow (6), 去驛 go away + relay station (5), 氣益 air + profit (4) |  
 | 馬 浴 | 8 (5.2) | dar 󿐉󿐐󿐃 ol 󿐔󿐚 8, darol 󿐉󿐐󿐃󿐔󿐚 1 | 馬亦 horse + also (3) |  
 | 下 虎 | 5 (3.2) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, ar 󿐐󿐃 chy 󿐌󿐏󿐗 1, al 󿐐󿐚 cho 󿐌󿐏󿐔 1 | 下雨 under + rain (34), 下虛 under + false (15), 的葫 possessive + bottle-gourd (5) |  
@@ -3230,7 +3204,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 那 五 | 10 (6.9) | daly 󿐉󿐐󿐚󿐗 26, daldy 󿐉󿐐󿐚󿐉󿐗 18, dary 󿐉󿐐󿐃󿐗 17 | 那姑 that + father's sister (24), 若遇 if + meet (10), 打鼓 strike + drum (7), 那糊 that + paste (6), 那烏 that + crow (6), 那御 that + drive (6) |  
 | 火 南 | 1 (0.7) | chor 󿐌󿐏󿐔󿐃 dam 󿐉󿐐󿐄 1, chordam 󿐌󿐏󿐔󿐃󿐉󿐐󿐄 1 | 回南 return + south (16) |  
 | 和 南 | 1 (0.7) | chor 󿐌󿐏󿐔󿐃 dam 󿐉󿐐󿐄 1, chordam 󿐌󿐏󿐔󿐃󿐉󿐐󿐄 1 | 河南 river + south (5) |  
-| 苦 南 | 1 (0.7) | chor 󿐌󿐏󿐔󿐃 dam 󿐉󿐐󿐄 1, chordam 󿐌󿐏󿐔󿐃󿐉󿐐󿐄 1 | none |  
 | 去 南 | 1 (0.7) | chor 󿐌󿐏󿐔󿐃 dam 󿐉󿐐󿐄 1, chordam 󿐌󿐏󿐔󿐃󿐉󿐐󿐄 1 | none |  
 | 麻 馬 | 6 (4.2) | dal 󿐉󿐐󿐚 dar 󿐉󿐐󿐃 4, dar 󿐉󿐐󿐃 dar 󿐉󿐐󿐃 2, daldar 󿐉󿐐󿐚󿐉󿐐󿐃 1 | 媽媽 mother + mother (167), 嬤嬤 mother + mother (144) |  
 | 五 無 | 4 (2.8) | dy 󿐉󿐗 dol 󿐉󿐔󿐚 2, dy 󿐉󿐗 dor 󿐉󿐔󿐃 2, ydor 󿐗󿐉󿐔󿐃 1 | 賈母 merchant + mother (1669), 語未 language + not yet (48), 舉步 raise + step (18), 俱無 all + negative (17), 顧無 look back + negative (6), 句未 sentence + not yet (6) |  
@@ -3334,7 +3307,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 那 一 | 18 (13.2) | dar 󿐉󿐐󿐃 ol 󿐔󿐚 8, dalor 󿐉󿐐󿐚󿐔󿐃 7, dalol 󿐉󿐐󿐚󿐔󿐚 6 | 那一 that + one (405), 那日 that + sun (91), 那驛 that + relay station (7) |  
 | 下 火 | 2 (1.5) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, alchor 󿐐󿐚󿐌󿐏󿐔󿐃 1 | 下回 under + return (196), 的貨 possessive + goods (6), 荷花 lotus + flower (5), 的灰 possessive + ashes (4), 何禍 what + misfortune (4), 的伙 possessive + companion (3) |  
 | 下 和 | 2 (1.5) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, alchor 󿐐󿐚󿐌󿐏󿐔󿐃 1 | 的和 possessive + harmony (121), 下無 under + negative (39), 下陷 under + submerge (9), 下鍋 under + cooking-pot (5), 荷花 lotus + flower (5), 何禍 what + misfortune (4) |  
-| 下 苦 | 2 (1.5) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, alchor 󿐐󿐚󿐌󿐏󿐔󿐃 1 | 何苦 what + bitter (67), 河枯 river + dried out (3) |  
 | 下 去 | 2 (1.5) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, alchor 󿐐󿐚󿐌󿐏󿐔󿐃 1 | 下去 under + go away (154), 下虛 under + false (15), 夏氣 summer + air (13), 夏取 summer + take (4), 會豈 to assemble + how (3), 卸去 lay down + go away (3) |  
 | 五 地 | 2 (1.5) | dy 󿐉󿐗 oty 󿐔󿐣󿐗 2, dyoty 󿐉󿐗󿐔󿐣󿐗 1 | 貴地 expensive + earth (8), 歸地 return + earth (4) |  
 | 五 體 | 2 (1.5) | dy 󿐉󿐗 oty 󿐔󿐣󿐗 2, dyoty 󿐉󿐗󿐔󿐣󿐗 1 | 五態 five + manner (8), 鬼胎 ghost + unborn child (3) |  
@@ -3351,6 +3323,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 武 麻 | 7 (5.2) | dol 󿐉󿐔󿐚 dar 󿐉󿐐󿐃 2, dy 󿐉󿐗 dal 󿐉󿐐󿐚 2, dy 󿐉󿐗 dar 󿐉󿐐󿐃 2 | 胡麻 recklessly + hemp (3) |  
 | 麻 武 | 7 (5.2) | daldy 󿐉󿐐󿐚󿐉󿐗 18, dal 󿐉󿐐󿐚 dy 󿐉󿐗 3, dar 󿐉󿐐󿐃 dy 󿐉󿐗 2 | none |  
 | 朱 麻 | 5 (3.7) | qoky 󿐝󿐔󿐢󿐗 dar 󿐉󿐐󿐃 3, ky 󿐢󿐗 dar 󿐉󿐐󿐃 1, qoky 󿐝󿐔󿐢󿐗 dal 󿐉󿐐󿐚 1 | 著馬 manifest + horse (38), 煮麻 cook + hemp (16), 住馬 reside + horse (10), 著罵 manifest + accuse (8), 之麻 marks preceding phrase + hemp (5), 住罵 reside + accuse (5) |  
+| 苦 一 | 1 (0.7) | kchor 󿐢󿐌󿐏󿐔󿐃 ol 󿐔󿐚 1, kchoror 󿐢󿐌󿐏󿐔󿐃󿐔󿐃 1 | 蝌一 tadpole + one (4), 仆一 fall forward + one (4) |  
 | 年 木 | 4 (3.0) | daiin 󿐉󿐐󿐀󿐀󿐁 dol 󿐉󿐔󿐚 4 | 你莫 you + do not (38), 念莫 think of + do not (17) |  
 | 麻 浴 | 13 (9.7) | dar 󿐉󿐐󿐃 ol 󿐔󿐚 8, dalol 󿐉󿐐󿐚󿐔󿐚 6, dal 󿐉󿐐󿐚 ol 󿐔󿐚 3 | none |  
 | 浴 雨 | 9 (6.7) | olor 󿐔󿐚󿐔󿐃 27, ol 󿐔󿐚 or 󿐔󿐃 7, qol 󿐝󿐔󿐚 or 󿐔󿐃 2 | 曰余 say + I (84), 欲如 desire + if (11), 欲愈 desire + more and more (5), 玉宇 jade + house (3) |  
@@ -3498,7 +3471,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 星 麥 | 6 (4.8) | chedy 󿐌󿐏󿐆󿐉󿐗 dal 󿐉󿐐󿐚 4, chey 󿐌󿐏󿐆󿐗 dal 󿐉󿐐󿐚 2 | 心脈 heart + blood vessels (18), 盛脈 abundant + blood vessels (3) |  
 | 也 火 | 2 (1.6) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, alchor 󿐐󿐚󿐌󿐏󿐔󿐃 1 | 爺回 father + return (27), 爺和 father + harmony (23), 野花 open country + flower (14), 邪火 wrong + fire (4) |  
 | 也 和 | 2 (1.6) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, alchor 󿐐󿐚󿐌󿐏󿐔󿐃 1 | 也無 also + negative (115), 爺和 father + harmony (23), 野花 open country + flower (14), 也糊 also + paste (8), 邪火 wrong + fire (4), 也戊 also + 5th heavenly stem (3) |  
-| 也 苦 | 2 (1.6) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, alchor 󿐐󿐚󿐌󿐏󿐔󿐃 1 | 也可 also + may (58), 也夫 also + man (54), 也唬 also + to intimidate (4) |  
 | 也 去 | 2 (1.6) | ar 󿐐󿐃 chor 󿐌󿐏󿐔󿐃 2, alchor 󿐐󿐚󿐌󿐏󿐔󿐃 1 | none |  
 | 雞 那 | 8 (6.4) | okeey 󿐔󿐢󿐆󿐆󿐗 dar 󿐉󿐐󿐃 2, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 dar 󿐉󿐐󿐃 2, okeey 󿐔󿐢󿐆󿐆󿐗 dal 󿐉󿐐󿐚 2 | 見那 see + that (601), 界那 boundary + that (10), 揀那 choose + that (8), 既拿 already + take (5), 計拿 plan + take (3), 澗那 brook + that (3) |  
 | 人 未 | 10 (8.1) | daiin 󿐉󿐐󿐀󿐀󿐁 dy 󿐉󿐗 7, dain 󿐉󿐐󿐀󿐁 dy 󿐉󿐗 3, daiindy 󿐉󿐐󿐀󿐀󿐁󿐉󿐗 2 | 人圍 man + surround (11), 因未 cause + not yet (6), 人模 man + model (5), 人肥 man + fat (4), 恩未 kindness + not yet (4), 甚微 great extent + small (3) |  
@@ -3545,7 +3517,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 下 星 | 16 (13.2) | al 󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 6, alchey 󿐐󿐚󿐌󿐏󿐆󿐗 6, ar 󿐐󿐃 chey 󿐌󿐏󿐆󿐗 4 | 的性 possessive + nature (52), 瀉心 drain off + heart (20), 下剩 under + leftovers (10), 下辛 under + bitter (5) |  
 | 火 年 | 9 (7.4) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 歲年 year + year (7), 貨你 goods + you (6), 火輪 fire + wheel (5) |  
 | 和 年 | 9 (7.4) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 和你 harmony + you (201), 武藝 military + art (42), 無疑 negative + doubt (14), 狐疑 fox + doubt (12), 無義 negative + right conduct (9), 護你 protect + you (8) |  
-| 苦 年 | 9 (7.4) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 苦連 bitter + join (5), 可疑 may + doubt (5), 苦煉 bitter + smelt (3), 苦呢 bitter + interrogative or empha (3) |  
 | 去 年 | 9 (7.4) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9 | 去呢 go away + interrogative or empha (83), 虛言 false + words (5), 許願 allow + desire (5), 趣你 what attracts one's at + you (4), 許愿 allow + sincere (4), 娶你 marry + you (3) |  
 | 骨 是 | 3 (2.5) | okeol 󿐔󿐢󿐆󿐔󿐚 s 󿐊 2, qokol 󿐝󿐔󿐢󿐔󿐚 s 󿐊 1, okols 󿐔󿐢󿐔󿐚󿐊 1 | none |  
 | 骨 四 | 3 (2.5) | okeol 󿐔󿐢󿐆󿐔󿐚 s 󿐊 2, qokol 󿐝󿐔󿐢󿐔󿐚 s 󿐊 1, okols 󿐔󿐢󿐔󿐚󿐊 1 | 骨所 bone + place (3) |  
@@ -3643,7 +3614,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 元 馬 | 1 (0.9) | ain 󿐐󿐀󿐁 dar 󿐉󿐐󿐃 1, aindar 󿐐󿐀󿐁󿐉󿐐󿐃 1 | 言罵 words + accuse (7), 猿馬 ape + horse (5) |  
 | 火 浴 | 2 (1.8) | chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, chor 󿐌󿐏󿐔󿐃 ol 󿐔󿐚 2 | 火欲 fire + desire (5), 虎穴 tiger + cave (4) |  
 | 和 浴 | 2 (1.8) | chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, chor 󿐌󿐏󿐔󿐃 ol 󿐔󿐚 2 | 火欲 fire + desire (5) |  
-| 苦 浴 | 2 (1.8) | chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, chor 󿐌󿐏󿐔󿐃 ol 󿐔󿐚 2 | none |  
 | 去 浴 | 2 (1.8) | chorol 󿐌󿐏󿐔󿐃󿐔󿐚 3, chor 󿐌󿐏󿐔󿐃 ol 󿐔󿐚 2 | 區曰 area + say (10), 去越 go away + exceed (7), 氣亦 air + also (6), 氣溢 air + overflow (6), 喜欲 like + desire (4) |  
 | 錢 虎 | 4 (3.5) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 cho 󿐌󿐏󿐔 1, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 1, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chy 󿐌󿐏󿐗 1 | 前赴 in front + go to (3), 全夫 maintain + man (3), 全副 maintain + assist (3) |  
 | 根 虎 | 4 (3.5) | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 cho 󿐌󿐏󿐔 1, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 1, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chy 󿐌󿐏󿐗 1 | 見琥 see + jewel in shape of tige (6) |  
@@ -3689,7 +3659,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 則 人 | 4 (3.6) | qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 3, okeol 󿐔󿐢󿐆󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 1 | 只剩 only + leftovers (32), 則神 rule + spirit (9), 則順 rule + obey (4), 責任 one's responsibility + trust to (4), 則腎 rule + kidneys (3), 則引 rule + to pull (3) |  
 | 火 人 | 10 (9.0) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9, chor 󿐌󿐏󿐔󿐃 dain 󿐉󿐐󿐀󿐁 1 | 伙儿 companion + son (8), 夥人 companion + man (3), 火盛 fire + abundant (3) |  
 | 和 人 | 10 (9.0) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9, chor 󿐌󿐏󿐔󿐃 dain 󿐉󿐐󿐀󿐁 1 | 無人 negative + man (182), 婦人 married women + man (116), 無甚 negative + great extent (33), 河神 river + spirit (14), 窩儿 nest + son (9), 戶人 door + man (7) |  
-| 苦 人 | 10 (9.0) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9, chor 󿐌󿐏󿐔󿐃 dain 󿐉󿐐󿐀󿐁 1 | 夫人 man + man (1485), 婦人 married women + man (116), 婦儿 married women + son (11), 可認 may + recognize (10), 婦听 married women + hear (5), 唬人 to intimidate + man (5) |  
 | 去 人 | 10 (9.0) | chor 󿐌󿐏󿐔󿐃 daiin 󿐉󿐐󿐀󿐀󿐁 9, chor 󿐌󿐏󿐔󿐃 dain 󿐉󿐐󿐀󿐁 1 | 欺人 cheat + man (8), 去仍 go away + yet (7), 取甚 take + great extent (5), 取繩 take + rope (4), 取盛 take + abundant (3) |  
 | 末 浴 | 5 (4.5) | dalol 󿐉󿐐󿐚󿐔󿐚 6, dal 󿐉󿐐󿐚 ol 󿐔󿐚 3, dal 󿐉󿐐󿐚 qol 󿐝󿐔󿐚 2 | none |  
 | 麥 浴 | 5 (4.5) | dalol 󿐉󿐐󿐚󿐔󿐚 6, dal 󿐉󿐐󿐚 ol 󿐔󿐚 3, dal 󿐉󿐐󿐚 qol 󿐝󿐔󿐚 2 | none |  
@@ -3728,6 +3697,7 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 葛 四 | 2 (1.8) | okal 󿐔󿐢󿐐󿐚 s 󿐊 1, qokal 󿐝󿐔󿐢󿐐󿐚 s 󿐊 1, qokals 󿐝󿐔󿐢󿐐󿐚󿐊 1 | 個獅 numerary adjunct + lion (8), 個私 numerary adjunct + private (3), 個斯 numerary adjunct + this (3) |  
 | 也 星 | 16 (14.7) | al 󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 6, alchey 󿐐󿐚󿐌󿐏󿐆󿐗 6, ar 󿐐󿐃 chey 󿐌󿐏󿐆󿐗 4 | 也省 also + province (22), 爺升 father + arise (6) |  
 | 年 虎 | 16 (14.8) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7, daiin 󿐉󿐐󿐀󿐀󿐁 chy 󿐌󿐏󿐗 7, daiin 󿐉󿐐󿐀󿐀󿐁 cho 󿐌󿐏󿐔 2 | 願夫 desire + man (4) |  
+| 五 苦 | 1 (0.9) | ykchor 󿐗󿐢󿐌󿐏󿐔󿐃 5, dy 󿐉󿐗 ckhor 󿐌󿐢󿐏󿐔󿐃 1 | 孤苦 orphan + bitter (4), 五府 five + prefecture (4), 遇苦 meet + bitter (3) |  
 | 星 麻 | 12 (11.1) | chedy 󿐌󿐏󿐆󿐉󿐗 dal 󿐉󿐐󿐚 4, chedy 󿐌󿐏󿐆󿐉󿐗 dar 󿐉󿐐󿐃 3, chey 󿐌󿐏󿐆󿐗 dar 󿐉󿐐󿐃 3 | 聲罵 sound + accuse (6), 升麻 arise + hemp (5), 僧罵 Buddhist priest + accuse (5), 乘馬 ride + horse (5), 聖罵 holy + accuse (3), 聖爬 holy + crawl (3) |  
 | 麻 麻 | 8 (7.4) | dal 󿐉󿐐󿐚 dar 󿐉󿐐󿐃 4, dar 󿐉󿐐󿐃 dar 󿐉󿐐󿐃 2, dar 󿐉󿐐󿐃 dal 󿐉󿐐󿐚 1 | 媽媽 mother + mother (167), 嬤嬤 mother + mother (144), 婆婆 old woman + old woman (97), 爬爬 crawl + crawl (9) |  
 | 所 錢 | 1 (0.9) | shokaiin 󿐊󿐏󿐔󿐢󿐐󿐀󿐀󿐁 4, sho 󿐊󿐏󿐔 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 1 | 思前 think + in front (8), 使錢 cause + money (6), 四錢 four + money (4), 訴前 accuse + in front (3) |  
@@ -3837,10 +3807,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 和 唔 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | none |  
 | 和 午 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 和賈 harmony + merchant (31), 和姑 harmony + father's sister (24), 化五 change + five (18), 戶戶 door + door (9), 糊糊 paste + paste (7), 火俱 fire + all (6) |  
 | 和 黃 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 和王 harmony + king (23), 何黃 what + yellow (7), 無妄 negative + absurd (3) |  
-| 苦 未 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 苦微 bitter + small (16), 苦無 bitter + negative (6), 膚微 skin + small (4), 可惟 may + but (3) |  
-| 苦 唔 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | none |  
-| 苦 午 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 可賀 may + congratulate (11), 夫五 man + five (8), 苦無 bitter + negative (6), 苦和 bitter + harmony (4) |  
-| 苦 黃 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 父王 father + king (65), 父往 father + go (11), 乎黃 interrogative or excla + yellow (10), 可望 may + to look at (6), 府黃 prefecture + yellow (5) |  
 | 去 未 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 去未 go away + not yet (20), 氣微 air + small (18), 氣未 air + not yet (14), 氣味 air + taste (10), 趣味 what attracts one's at + taste (9), 取微 take + small (7) |  
 | 去 唔 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | none |  
 | 去 午 | 2 (1.9) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 去賈 go away + merchant (97), 氣故 air + ancient (18), 起鼓 rise + drum (3) |  
@@ -3959,7 +3925,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 治 一 | 10 (10.5) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 ol 󿐔󿐚 5, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 or 󿐔󿐃 3, okeey 󿐔󿐢󿐆󿐆󿐗 or 󿐔󿐃 1 | 是一 indeed + one (549), 著一 manifest + one (440), 似一 resemble + one (36), 初一 beginning + one (21), 戴一 wear on top + one (18), 此亦 this + also (16) |  
 | 年 火 | 7 (7.4) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7 | 輪迴 wheel + revolve (17), 年化 year + change (9), 年歲 year + year (6), 言禍 words + misfortune (3) |  
 | 年 和 | 7 (7.4) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7 | 年化 year + change (9), 宜無 suitable + negative (3), 言禍 words + misfortune (3) |  
-| 年 苦 | 7 (7.4) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7 | 你可 you + may (130), 呢可 interrogative or empha + may (12), 疑可 doubt + may (3) |  
 | 年 去 | 7 (7.4) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7 | 你去 you + go away (227), 原系 source + system (13), 愿去 sincere + go away (6), 言喜 words + like (5), 你娶 you + marry (4), 言虛 words + false (4) |  
 | 合 錢 | 2 (2.1) | cheol 󿐌󿐏󿐆󿐔󿐚 kaiin 󿐢󿐐󿐀󿐀󿐁 2, cheolkaiin 󿐌󿐏󿐆󿐔󿐚󿐢󿐐󿐀󿐀󿐁 1 | none |  
 | 合 根 | 2 (2.1) | cheol 󿐌󿐏󿐆󿐔󿐚 kaiin 󿐢󿐐󿐀󿐀󿐁 2, cheolkaiin 󿐌󿐏󿐆󿐔󿐚󿐢󿐐󿐀󿐀󿐁 1 | none |  
@@ -4044,7 +4009,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 天 灌 | 4 (4.5) | oteey 󿐔󿐣󿐆󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 2, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 1, otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 1 | 天元 sky + first (7), 天關 sky + frontier pass (6), 天冠 sky + cap (5), 殿官 hall + official (5) |  
 | 人 火 | 8 (9.0) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7, dain 󿐉󿐐󿐀󿐁 chor 󿐌󿐏󿐔󿐃 1 | 人回 man + return (111), 神火 spirit + fire (4), 神乎 spirit + interrogative or excla (3) |  
 | 人 和 | 8 (9.0) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7, dain 󿐉󿐐󿐀󿐁 chor 󿐌󿐏󿐔󿐃 1 | 儿和 son + harmony (29), 因和 cause + harmony (10), 甚禍 great extent + misfortune (9), 成何 completed + what (6), 壬午 ninth heavenly stem + seventh earthly branch (6), 乘無 ride + negative (5) |  
-| 人 苦 | 8 (9.0) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7, dain 󿐉󿐐󿐀󿐁 chor 󿐌󿐏󿐔󿐃 1 | 人扶 man + support (12), 甄府 to examine + prefecture (9), 人唬 man + to intimidate (8), 甄夫 to examine + man (7), 听呼 hear + breathe sigh (3), 因赴 cause + go to (3) |  
 | 人 去 | 8 (9.0) | daiin 󿐉󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 7, dain 󿐉󿐐󿐀󿐁 chor 󿐌󿐏󿐔󿐃 1 | 人去 man + go away (212), 城去 castle + go away (22), 人豈 man + how (17), 人攜 man + lead by hand (13), 人欺 man + cheat (9), 任去 trust to + go away (8) |  
 | 木 青 | 1 (1.1) | dol 󿐉󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 1, dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 1, dolcheedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐆󿐉󿐗 1 | 目輕 eye + light (5), 目瞪 eye + stare at (4), 目清 eye + clear (3) |  
 | 木 行 | 1 (1.1) | dol 󿐉󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 1, dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 1, dolcheedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐆󿐉󿐗 1 | 木香 tree + fragrant (6) |  
@@ -4086,11 +4050,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 武 食 | 2 (2.3) | dol 󿐉󿐔󿐚 shol 󿐊󿐏󿐔󿐚 2, dolshol 󿐉󿐔󿐚󿐊󿐏󿐔󿐚 1 | 於四 in + four (18), 無已 negative + already (16), 無食 negative + eat (9), 無實 negative + real (7), 於食 in + eat (6), 於西 in + west (6) |  
 | 五 火 | 3 (3.4) | ychor 󿐗󿐌󿐏󿐔󿐃 15, y 󿐗 chor 󿐌󿐏󿐔󿐃 2, dy 󿐉󿐗 chor 󿐌󿐏󿐔󿐃 1 | 五回 five + return (26), 五歲 five + year (22), 御花 drive + flower (19), 嗚呼 sound of crying + breathe sigh (10), 五化 five + change (5), 遇火 meet + fire (5) |  
 | 五 和 | 3 (3.4) | ychor 󿐗󿐌󿐏󿐔󿐃 15, y 󿐗 chor 󿐌󿐏󿐔󿐃 2, dy 󿐉󿐗 chor 󿐌󿐏󿐔󿐃 1 | 御花 drive + flower (19), 五湖 five + a lake (5), 五化 five + change (5), 遇火 meet + fire (5), 語花 language + flower (5), 貴和 expensive + harmony (3) |  
-| 五 苦 | 3 (3.4) | ychor 󿐗󿐌󿐏󿐔󿐃 15, y 󿐗 chor 󿐌󿐏󿐔󿐃 2, dy 󿐉󿐗 chor 󿐌󿐏󿐔󿐃 1 | 孤苦 orphan + bitter (4), 五府 five + prefecture (4), 遇苦 meet + bitter (3) |  
 | 五 去 | 3 (3.4) | ychor 󿐗󿐌󿐏󿐔󿐃 15, y 󿐗 chor 󿐌󿐏󿐔󿐃 2, dy 󿐉󿐗 chor 󿐌󿐏󿐔󿐃 1 | 故氣 ancient + air (24), 五氣 five + air (23), 五虛 five + false (4) |  
 | 火 五 | 3 (3.4) | chory 󿐌󿐏󿐔󿐃󿐗 11, chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 和賈 harmony + merchant (31), 化五 change + five (18), 回顧 return + look back (7), 歲五 year + five (6), 火俱 fire + all (6), 踝五 ankle + five (5) |  
 | 和 五 | 3 (3.4) | chory 󿐌󿐏󿐔󿐃󿐗 11, chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 和賈 harmony + merchant (31), 和姑 harmony + father's sister (24), 化五 change + five (18), 火俱 fire + all (6), 踝五 ankle + five (5), 火具 fire + tool (5) |  
-| 苦 五 | 3 (3.4) | chory 󿐌󿐏󿐔󿐃󿐗 11, chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 夫五 man + five (8) |  
 | 去 五 | 3 (3.4) | chory 󿐌󿐏󿐔󿐃󿐗 11, chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 去賈 go away + merchant (97), 氣故 air + ancient (18), 取五 take + five (9), 起鼓 rise + drum (3) |  
 | 星 虎 | 4 (4.6) | chey 󿐌󿐏󿐆󿐗 chy 󿐌󿐏󿐗 1, chey 󿐌󿐏󿐆󿐗 chor 󿐌󿐏󿐔󿐃 1, chedy 󿐌󿐏󿐆󿐉󿐗 chor 󿐌󿐏󿐔󿐃 1 | 勝負 victory + load (36), 善乎 good + interrogative or excla (7), 生輝 life + brightness (6), 聲苦 sound + bitter (5), 善夫 good + man (4), 聖呼 holy + breathe sigh (4) |  
 | 之 星 | 11 (12.6) | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 5, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 chey 󿐌󿐏󿐆󿐗 3, okeey 󿐔󿐢󿐆󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 2 | 之心 marks preceding phrase + heart (97), 之聲 marks preceding phrase + sound (72), 之盛 marks preceding phrase + abundant (36), 之勝 marks preceding phrase + victory (32), 只剩 only + leftovers (32), 子興 offspring + thrive (29) |  
@@ -4343,11 +4305,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 麥 也 | 2 (2.9) | dalar 󿐉󿐐󿐚󿐐󿐃 5, dalal 󿐉󿐐󿐚󿐐󿐚 4, dal 󿐉󿐐󿐚 ar 󿐐󿐃 2 | 脈也 blood vessels + also (45), 墨也 ink + also (3) |  
 | 是 火 | 2 (2.9) | schor 󿐊󿐌󿐏󿐔󿐃 3, s 󿐊 chor 󿐌󿐏󿐔󿐃 2 | 四回 four + return (27), 似乎 resemble + interrogative or excla (20), 如火 if + fire (17), 四歲 four + year (11), 是虎 indeed + tiger (10), 似火 resemble + fire (8) |  
 | 是 和 | 2 (2.9) | schor 󿐊󿐌󿐏󿐔󿐃 3, s 󿐊 chor 󿐌󿐏󿐔󿐃 2 | 如何 if + what (685), 是何 indeed + what (131), 事無 affair + negative (22), 事務 affair + affairs (21), 似火 resemble + fire (8), 是糊 indeed + paste (6) |  
-| 是 苦 | 2 (2.9) | schor 󿐊󿐌󿐏󿐔󿐃 3, s 󿐊 chor 󿐌󿐏󿐔󿐃 2 | 師父 teacher + father (1680), 時可 time + may (26), 是虎 indeed + tiger (10), 食苦 eat + bitter (8), 字可 letter + may (6), 如枯 if + dried out (4) |  
 | 是 去 | 2 (2.9) | schor 󿐊󿐌󿐏󿐔󿐃 3, s 󿐊 chor 󿐌󿐏󿐔󿐃 2 | 提起 hold in hand + rise (108), 自去 self + go away (92), 西去 west + go away (68), 死去 die + go away (31), 時气 time + steam (13), 司氣 take charge of + air (12) |  
 | 四 火 | 2 (2.9) | schor 󿐊󿐌󿐏󿐔󿐃 3, s 󿐊 chor 󿐌󿐏󿐔󿐃 2 | 四回 four + return (27), 四歲 four + year (11), 似火 resemble + fire (8), 辭回 words + return (5), 是禍 indeed + misfortune (5), 四顆 four + grain (5) |  
 | 四 和 | 2 (2.9) | schor 󿐊󿐌󿐏󿐔󿐃 3, s 󿐊 chor 󿐌󿐏󿐔󿐃 2 | 世無 generation + negative (12), 似火 resemble + fire (8), 思無 think + negative (7), 死狐 die + fox (5), 施武 grant + military (5), 是禍 indeed + misfortune (5) |  
-| 四 苦 | 2 (2.9) | schor 󿐊󿐌󿐏󿐔󿐃 3, s 󿐊 chor 󿐌󿐏󿐔󿐃 2 | 食苦 eat + bitter (8), 所苦 place + bitter (8), 四顆 four + grain (5), 庶可 numerous + may (5), 訴苦 accuse + bitter (4), 是寇 indeed + bandits (3) |  
 | 四 去 | 2 (2.9) | schor 󿐊󿐌󿐏󿐔󿐃 3, s 󿐊 chor 󿐌󿐏󿐔󿐃 2 | 西去 west + go away (68), 死去 die + go away (31), 時气 time + steam (13), 司氣 take charge of + air (12), 思起 think + rise (10), 素喜 white + like (8) |  
 | 青 星 | 12 (17.6) | chedy 󿐌󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 9, chedy 󿐌󿐏󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 1, chedy 󿐌󿐏󿐆󿐉󿐗 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 1 | 情性 feeling + nature (16), 傾心 upset + heart (5), 請聖 ask + holy (5), 請星 ask + a star (3), 清新 clear + new (3) |  
 | 行 星 | 12 (17.6) | chedy 󿐌󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 9, chedy 󿐌󿐏󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 1, chedy 󿐌󿐏󿐆󿐉󿐗 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 1 | 行乘 go + ride (9), 行善 go + good (8), 降生 descend + life (3) |  
@@ -4374,7 +4334,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 水 水 | 17 (25.5) | shedy 󿐊󿐏󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 9, shedy 󿐊󿐏󿐆󿐉󿐗 shey 󿐊󿐏󿐆󿐗 5, shey 󿐊󿐏󿐆󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 1 | 祟祟 evil spirit + evil spirit (14), 水水 water + water (13), 絮絮 waste cotton + waste cotton (10), 歲歲 year + year (8), 睡睡 sleep + sleep (6), 歲雖 year + although (6) |  
 | 火 武 | 2 (3.0) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 化無 change + negative (13), 乎無 interrogative or excla + negative (4), 乎何 interrogative or excla + what (4), 華無 flowery + negative (4), 化霧 change + fog (3) |  
 | 和 武 | 2 (3.0) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 化無 change + negative (13), 戶戶 door + door (9), 糊糊 paste + paste (7), 舞舞 dance + dance (5), 何禍 what + misfortune (4), 婦和 married women + harmony (4) |  
-| 苦 武 | 2 (3.0) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 父母 father + mother (178), 可賀 may + congratulate (11), 苦無 bitter + negative (6), 苦和 bitter + harmony (4), 乎無 interrogative or excla + negative (4) |  
 | 去 武 | 2 (3.0) | chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chordy 󿐌󿐏󿐔󿐃󿐉󿐗 2 | 起於 rise + in (67), 氣於 air + in (23), 氣惡 air + evil (10), 繫於 attach + in (7), 虛無 false + negative (5), 起惡 rise + evil (3) |  
 | 虎 武 | 4 (6.0) | chody 󿐌󿐏󿐔󿐉󿐗 87, chor 󿐌󿐏󿐔󿐃 dy 󿐉󿐗 2, chy 󿐌󿐏󿐗 dy 󿐉󿐗 2 | 父母 father + mother (178), 苦無 bitter + negative (6), 乎無 interrogative or excla + negative (4), 乎何 interrogative or excla + what (4), 戶無 door + negative (3) |  
 | 元 那 | 1 (1.5) | ain 󿐐󿐀󿐁 dar 󿐉󿐐󿐃 1, aindar 󿐐󿐀󿐁󿐉󿐐󿐃 1 | 官拿 official + take (6), 玩那 play with + that (3), 鵑打 cuckoo + strike (3), 黿馱 large turtle + carry on back (3) |  
@@ -4677,17 +4636,14 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 白 虎 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1 | 白虎 white + tiger (26), 脈虛 blood vessels + false (16), 白狐 white + fox (4) |  
 | 白 火 | 0 (0.0) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1 | 白虎 white + tiger (26), 白花 white + flower (8), 辟火 law + fire (4) |  
 | 白 和 | 0 (0.0) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1 | 白花 white + flower (8), 白狐 white + fox (4), 辟火 law + fire (4) |  
-| 白 苦 | 0 (0.0) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1 | 白虎 white + tiger (26) |  
 | 白 去 | 0 (0.0) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1 | 白氣 white + air (8), 拔去 uproot + go away (4), 白气 white + steam (4) |  
 | 北 虎 | 0 (0.2) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchy 󿐡󿐔󿐚󿐌󿐏󿐗 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 北府 north + prefecture (5) |  
 | 北 火 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | none |  
 | 北 和 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | none |  
-| 北 苦 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 北府 north + prefecture (5) |  
 | 北 去 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | none |  
 | 不 虎 | 0 (0.2) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchy 󿐡󿐔󿐚󿐌󿐏󿐗 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 不虛 no + false (36), 不負 no + load (19), 不附 no + adhere to (9), 不敷 no + spread (7), 不予 no + I (3), 撥火 move + fire (3) |  
 | 不 火 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 婦和 married women + harmony (4), 不慧 no + bright (3), 撥火 move + fire (3), 布化 cotton cloth + change (3) |  
 | 不 和 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 婦和 married women + harmony (4), 布化 cotton cloth + change (3) |  
-| 不 苦 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 不可 no + may (580), 不負 no + load (19), 般苦 sort + bitter (10), 不附 no + adhere to (9), 不辜 no + crime (7), 不敷 no + spread (7) |  
 | 不 去 | 0 (0.1) | parchor 󿐡󿐐󿐃󿐌󿐏󿐔󿐃 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 不許 no + allow (168), 不虛 no + false (36), 不棄 no + reject (14), 不希 no + rare (12), 不忌 no + jealous (5), 拔去 uproot + go away (4) |  
 | 白 武 | 0 (0.1) | pardy 󿐡󿐐󿐃󿐉󿐗 1 | 白狐 white + fox (4), 白毛 white + hair (4) |  
 | 白 未 | 0 (0.0) | pardy 󿐡󿐐󿐃󿐉󿐗 1 | 脈浮 blood vessels + to float (93), 百味 one hundred + taste (10), 白米 white + hulled or husked uncoo (8) |  
@@ -4725,7 +4681,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 周 虎 | 0 (1.7) | chochy 󿐌󿐏󿐔󿐌󿐏󿐗 5, chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 就唬 just + to intimidate (5), 酒壺 wine + jar (4) |  
 | 周 火 | 0 (0.9) | chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | none |  
 | 周 和 | 0 (0.9) | chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 就和 just + harmony (29), 洲無 continent + negative (3) |  
-| 周 苦 | 0 (0.9) | chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 就唬 just + to intimidate (5) |  
 | 周 去 | 0 (0.9) | chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 2 | 州去 administrative divisio + go away (7), 酒戲 wine + theatrical play (4) |  
 | 周 武 | 0 (1.0) | chody 󿐌󿐏󿐔󿐉󿐗 87, chodol 󿐌󿐏󿐔󿐉󿐔󿐚 2, chodo 󿐌󿐏󿐔󿐉󿐔 1 | 周於 Zhou dynasty + in (8), 洲無 continent + negative (3) |  
 | 周 未 | 0 (0.6) | chody 󿐌󿐏󿐔󿐉󿐗 87 | 皺眉 wrinkles + eyebrows (12), 周圍 Zhou dynasty + surround (10), 酒未 wine + not yet (4) |  
@@ -4766,11 +4721,12 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 周 花 | 0 (0.2) | chochar 󿐌󿐏󿐔󿐌󿐏󿐐󿐃 1 | none |  
 | 周 化 | 0 (0.2) | chochar 󿐌󿐏󿐔󿐌󿐏󿐐󿐃 1 | none |  
 | 周 茶 | 0 (0.2) | chochar 󿐌󿐏󿐔󿐌󿐏󿐐󿐃 1 | 酒底 wine + bottom (9), 洲地 continent + earth (5), 酒遞 wine + hand over (4), 就差 just + to differ (4) |  
+| 虎 苦 | 0 (1.5) | chokchor 󿐌󿐏󿐔󿐢󿐌󿐏󿐔󿐃 1, chockhor 󿐌󿐏󿐔󿐌󿐢󿐏󿐔󿐃 1 | 呼呼 breathe sigh + breathe sigh (40), 夫婦 man + married women (29), 苦苦 bitter + bitter (22), 府府 prefecture + prefecture (5), 仆婦 fall forward + married women (5), 乎夫 interrogative or excla + man (3) |  
+| 周 苦 | 0 (0.2) | chokchor 󿐌󿐏󿐔󿐢󿐌󿐏󿐔󿐃 1, chockhor 󿐌󿐏󿐔󿐌󿐢󿐏󿐔󿐃 1 | 就唬 just + to intimidate (5) |  
 | 周 加 | 0 (0.0) | chokar 󿐌󿐏󿐔󿐢󿐐󿐃 7 | 咒我 curse + our (15), 酒賈 wine + merchant (9), 周家 Zhou dynasty + house (4), 酒教 wine + teach (3) |  
 | 虎 元 | 0 (0.7) | chorain 󿐌󿐏󿐔󿐃󿐐󿐀󿐁 2 | 府縣 prefecture + county (15), 父原 father + source (8), 胡言 recklessly + words (6), 護官 protect + official (4), 府園 prefecture + garden (3), 虛觀 false + see (3) |  
 | 火 元 | 0 (0.3) | chorain 󿐌󿐏󿐔󿐃󿐐󿐀󿐁 2 | 花觀 flower + see (10), 化源 change + spring (8), 回觀 return + see (6), 火倦 fire + be tired of (5), 回灌 return + pour (4) |  
 | 和 元 | 0 (0.3) | chorain 󿐌󿐏󿐔󿐃󿐐󿐀󿐁 2 | 無緣 negative + hem (21), 和鴛 harmony + male mandarin duck (12), 花觀 flower + see (10), 化源 change + spring (8), 何緣 what + hem (3) |  
-| 苦 元 | 0 (0.3) | chorain 󿐌󿐏󿐔󿐃󿐐󿐀󿐁 2 | 府縣 prefecture + county (15), 父原 father + source (8), 府園 prefecture + garden (3) |  
 | 去 元 | 0 (0.3) | chorain 󿐌󿐏󿐔󿐃󿐐󿐀󿐁 2 | 去鴛 go away + male mandarin duck (10), 去頑 go away + obstinate (8), 許遠 allow + distant (7), 虛言 false + words (5), 許願 allow + desire (5), 許愿 allow + sincere (4) |  
 | 武 夜 | 0 (0.4) | dyair 󿐉󿐗󿐐󿐀󿐃 1 | 無邪 negative + wrong (7), 武衙 military + public office (5), 無涯 negative + shore (3) |  
 | 未 夜 | 0 (0.3) | dyair 󿐉󿐗󿐐󿐀󿐃 1 | 謂也 say + also (77), 媽也 mother + also (29), 位也 throne + also (19), 位爺 throne + father (11) |  
@@ -4846,7 +4802,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 佛 虎 | 0 (0.1) | polchy 󿐡󿐔󿐚󿐌󿐏󿐗 1, polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | none |  
 | 佛 火 | 0 (0.1) | polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 物化 thing + change (4) |  
 | 佛 和 | 0 (0.1) | polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 物何 thing + what (9), 物化 thing + change (4) |  
-| 佛 苦 | 0 (0.1) | polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 物可 thing + may (13) |  
 | 佛 去 | 0 (0.1) | polchor 󿐡󿐔󿐚󿐌󿐏󿐔󿐃 1 | 佛取 Buddha + take (13), 物取 thing + take (4) |  
 | 北 朱 | 0 (0.3) | polky 󿐡󿐔󿐚󿐢󿐗 1 | 逼著 compel + manifest (17) |  
 | 佛 朱 | 0 (0.1) | polky 󿐡󿐔󿐚󿐢󿐗 1 | 佛祖 Buddha + ancestor (92), 物之 thing + marks preceding phrase (30), 佛旨 Buddha + purpose (16), 佛子 Buddha + offspring (13), 佛作 Buddha + make (4), 佛慈 Buddha + kind (3) |  
@@ -4967,7 +4922,6 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 土 虎 | 0 (0.0) | otochor 󿐔󿐣󿐔󿐌󿐏󿐔󿐃 1 | 圖富 diagram + abundant (3) |  
 | 土 火 | 0 (0.0) | otochor 󿐔󿐣󿐔󿐌󿐏󿐔󿐃 1 | none |  
 | 土 和 | 0 (0.0) | otochor 󿐔󿐣󿐔󿐌󿐏󿐔󿐃 1 | 吐霧 vomit + fog (10) |  
-| 土 苦 | 0 (0.0) | otochor 󿐔󿐣󿐔󿐌󿐏󿐔󿐃 1 | 圖富 diagram + abundant (3) |  
 | 土 去 | 0 (0.0) | otochor 󿐔󿐣󿐔󿐌󿐏󿐔󿐃 1 | 肚去 belly + go away (6), 套去 case + go away (6), 土取 soil + take (5), 逃去 escape + go away (3) |  
 | 土 武 | 0 (0.0) | otody 󿐔󿐣󿐔󿐉󿐗 12 | 吐霧 vomit + fog (10) |  
 | 土 未 | 0 (0.0) | otody 󿐔󿐣󿐔󿐉󿐗 12 | none |  
@@ -5178,6 +5132,8 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 四 花 | 0 (0.6) | schar 󿐊󿐌󿐏󿐐󿐃 1 | 敘話 express + speech (11), 似火 resemble + fire (8), 是禍 indeed + misfortune (5), 遂化 comply with + change (3), 垂花 let down + flower (3) |  
 | 四 化 | 0 (0.6) | schar 󿐊󿐌󿐏󿐐󿐃 1 | 敘話 express + speech (11), 似火 resemble + fire (8), 是禍 indeed + misfortune (5), 遂化 comply with + change (3), 垂花 let down + flower (3) |  
 | 四 茶 | 0 (0.6) | schar 󿐊󿐌󿐏󿐐󿐃 1 | 是第 indeed + sequence (22), 死帝 die + supreme ruler (19), 詩社 poetry + god of the soil and al (19), 是塊 indeed + piece (7), 詩題 poetry + forehead (6), 四塊 four + piece (4) |  
+| 是 苦 | 0 (0.8) | sokchor 󿐊󿐔󿐢󿐌󿐏󿐔󿐃 1 | 師父 teacher + father (1680), 時可 time + may (26), 是虎 indeed + tiger (10), 食苦 eat + bitter (8), 字可 letter + may (6), 如枯 if + dried out (4) |  
+| 四 苦 | 0 (0.8) | sokchor 󿐊󿐔󿐢󿐌󿐏󿐔󿐃 1 | 食苦 eat + bitter (8), 所苦 place + bitter (8), 四顆 four + grain (5), 庶可 numerous + may (5), 訴苦 accuse + bitter (4), 是寇 indeed + bandits (3) |  
 | 是 加 | 0 (0.4) | skar 󿐊󿐢󿐐󿐃 1 | 是我 indeed + our (776), 是個 indeed + numerary adjunct (756), 四個 four + numerary adjunct (183), 瑞家 felicitous omen + house (168), 是賈 indeed + merchant (126), 自家 self + house (87) |  
 | 四 加 | 0 (0.4) | skar 󿐊󿐢󿐐󿐃 1 | 是我 indeed + our (776), 是個 indeed + numerary adjunct (756), 四個 four + numerary adjunct (183), 瑞家 felicitous omen + house (168), 是賈 indeed + merchant (126), 使個 cause + numerary adjunct (72) |  
 | 濕 麻 | 0 (1.3) | shydal 󿐊󿐏󿐗󿐉󿐐󿐚 1 | 拾馬 pick up + horse (3) |  
@@ -5226,6 +5182,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 | 暗 虎 | 0 (0.6) | amchy 󿐐󿐄󿐌󿐏󿐗 1 | 陰火 the passive + fire (14) |  
 | 暗 五 | 0 (0.8) | amy 󿐐󿐄󿐗 1 | 應五 should + five (10) |  
 | 暗 暗 | 0 (0.3) | amam 󿐐󿐄󿐐󿐄 1 | 暗暗 dark + dark (56), 陰陰 the passive + the passive (27), 隱隱 hide + hide (26), 影影 shadow + shadow (6), 影映 shadow + project (3) |  
+| 苦 西 | 0 (0.1) | kchorsy 󿐢󿐌󿐏󿐔󿐃󿐊󿐗 1 | 可喜 may + like (9), 苦先 bitter + first (3), 府西 prefecture + west (3) |  
+| 苦 雨 | 0 (0.4) | kchoror 󿐢󿐌󿐏󿐔󿐃󿐔󿐃 1 | 箍兒 hoop + son (59), 可與 may + and (43), 父與 father + and (14), 付與 give + and (14), 苦以 bitter + by means of (10), 可与 may + and (6) |  
+| 苦 五 | 0 (0.9) | ckhory 󿐌󿐢󿐏󿐔󿐃󿐗 1, qokchory 󿐝󿐔󿐢󿐌󿐏󿐔󿐃󿐗 1 | 夫五 man + five (8) |  
 | 毒 未 | 0 (0.8) | otoldy 󿐔󿐣󿐔󿐚󿐉󿐗 6, qotoldy 󿐝󿐔󿐣󿐔󿐚󿐉󿐗 1 | 頭微 head + small (11), 毒無 poison + negative (5) |  
 | 毒 唔 | 0 (0.8) | otoldy 󿐔󿐣󿐔󿐚󿐉󿐗 6, qotoldy 󿐝󿐔󿐣󿐔󿐚󿐉󿐗 1 | none |  
 | 毒 午 | 0 (0.8) | otoldy 󿐔󿐣󿐔󿐚󿐉󿐗 6, qotoldy 󿐝󿐔󿐣󿐔󿐚󿐉󿐗 1 | 毒鬼 poison + ghost (10), 毒蠱 poison + poison (6), 毒無 poison + negative (5), 獨無 alone + negative (4), 頭糊 head + paste (3) |  
@@ -5272,9 +5231,9 @@ Almost any two groups of homonyms give some real pair, so a pair here is only an
 Attraction between the 120 words in Voynich against attraction between their homonym groups in Chinese; p = share of 2000 random ways to deal the characters to the words that agree at least as well.  
 | Dialect | Correlation | p |  
 |---|---|---|  
-| Min (Taiwan) | -0.01 | 0.88 |  
+| Min (Taiwan) | -0.01 | 0.89 |  
 | Wu (Shanghai) | -0.03 | 1.00 |  
-| Hakka (Meixian, 1900s) | +0.00 | 0.73 |  
+| Hakka (Meixian, 1900s) | -0.00 | 0.79 |  
 | Cantonese | -0.02 | 0.99 |  
 | Tang | +0.00 | 0.66 |  
 | Dunhuang | -0.01 | 0.97 |  

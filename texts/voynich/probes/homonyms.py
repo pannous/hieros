@@ -119,7 +119,7 @@ WORDS = {
     "暗": (["am"], "dark; Cantonese am", "eyeball 2026-12-23, round 2"),
     "花": (["char"], "flower; Cantonese faa, Hakka fa; herbal", "eyeball 2026-12-23, round 2"),
     "化": (["char"], "change, transform; same sound as 花 everywhere (Min/Wu hua, Cantonese faa, Tang χwa)", "user 2026-12-23 glide question"),
-    "苦": (["chor"], "bitter (味苦 in every 本草 entry); Cantonese fu, Wu khu, Min khoo: HU only via Cantonese f-", "user 2026-12-23 herbal top words"),
+    "苦": (["kchor", "ckhor", "okchor", "qokchor"], "bitter (味苦 in every 本草 entry); Middle Chinese khuX, Min khó͘, Wu khu: aspirated kʰ + U + open -r, a direct match (45 of 56 tokens herbal)", "user 2026-12-23, direct kʰu spelling"),
     "鮮": (["chaiin"], "fresh; Cantonese sin, Min sian", "user 2026-12-23, chaiin = xian/qian"),
     "閑": (["chaiin"], "idle; Old Mandarin hjan", "user 2026-12-23, chaiin = xian/qian"),
     "鹹": (["chaiin"], "salty (a taste, 味鹹); Cantonese haam", "user 2026-12-23, chaiin = xian/qian"),
