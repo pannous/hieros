@@ -25,6 +25,7 @@ WORDS = {
     "浴": (["ol", "qol"], "bathe", "open, theories/ol_bathe.md"),
     "月": (["okar", "qokar"], "moon, month", "good lead in the Moon rings, theories/dunhuang_labels.md"),
     "天": (["otaiin", "qotaiin", "oteey", "qoteey"], "sky, heaven", "oteey if final y is a weak nasal (tʰẽ, tʰĩ, 29 % of dialects) or open (23 %), otaiin for the full -n (48 %); theories/planet_labels.md"),
+    "本": (["opaiin", "paiin", "qopaiin", "ofaiin"], "root, origin, this; p- in every dialect", "open, theories/p_words.md"),
     "根": (["kaiin", "okaiin", "qokaiin"], "root (of a plant); also 斤 catty, the weight unit of recipes", "open, theories/p_words.md"),
     "宮": (["okeody", "okeeody", "ykeody", "ykeeody"], "palace; the Chinese word for a zodiac sign, 白羊宮 Aries", "new idea, from the zodiac pages"),
     "東": (["oteody", "oteeody"], "east; or 冬 winter, the same sound in all six dialects", "sound fits well, meaning not shown, theories/planet_labels.md"),

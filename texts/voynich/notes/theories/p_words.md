@@ -27,3 +27,17 @@ Inline counts (ZL 3b) and homonyms.py (+ notes/homonyms.md).
 ## kaiin 󿐢󿐐󿐀󿐀󿐁 = 根 root? (2026-12-23) (U)  
 - 根 "root (of a plant)": Min, Hakka, Dunhuang kin, Wu ken, Cantonese gan. 1.12 per 1000 in the 本草  
 - Its homophone **斤 "catty", the weight unit of recipes**, is the same kin/gan. kaiin, okaiin, qokaiin lean to the recipe pages (S 36 of 79, 98 of 216, 125 of 265). Not tested  
+
+## 本 root, origin with p 󿐡 or f 󿐠 (2026-12-23) (U)  
+本: Min, Hakka pun, Wu pen, Cantonese bun, Tang pən, Dunhuang pon. By our key p + ain/aiin:  
+| word | count | paragraph starts | sections |  
+|---|---|---|---|  
+| opaiin 󿐔󿐡󿐐󿐀󿐀󿐁 | 16 | 6 | cosmological 6, recipes 6, zodiac 3 |  
+| paiin 󿐡󿐐󿐀󿐀󿐁 | 7 | 3 | herbal 3, recipes 2 |  
+| qopaiin 󿐝󿐔󿐡󿐐󿐀󿐀󿐁 | 7 | 6 | recipes 5 |  
+| opain 󿐔󿐡󿐐󿐀󿐁 | 3 | 1 | |  
+| ofaiin, ofain, qofain, qofaiin | 3, 1, 1, 1 | 5 | herbal |  
+- 39 together, 20 at paragraph starts; 30 more inside longer words (chefaiin 2, ypaiin 2, otolopaiin …)  
+- Expected for 本: 0.2–1.0 per 1000, so 10–40 words. The size fits  
+- The 9 on cosmological and zodiac pages could be 本 "origin" or 本宮 "own house" of a planet; not checked  
+- Same caution as all p-words: half stand at paragraph starts, where p may be a marker  
