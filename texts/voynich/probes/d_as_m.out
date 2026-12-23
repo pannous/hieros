@@ -1,0 +1,29 @@
+d-words: daiin 󿐉󿐐󿐀󿐀󿐁 849 dain 󿐉󿐐󿐀󿐁 214 dair 󿐉󿐐󿐀󿐃 111 dar 󿐉󿐐󿐃 323 dal 󿐉󿐐󿐚 242 dy 󿐉󿐗 276 do 󿐉󿐔 16 dol 󿐉󿐔󿐚 109 dor 󿐉󿐔󿐃 68 dam 󿐉󿐐󿐄 88 dody 󿐉󿐔󿐉󿐗 7 deedy 󿐉󿐆󿐆󿐉󿐗 5 dchy 󿐉󿐌󿐏󿐗 29 deey 󿐉󿐆󿐆󿐗 6
+
+Spearman correlation of Voynich counts with the Chinese frequency of onset + rhyme (higher = follows better)
+dialect                       m      n     nj      t      p      k      s      l
+Min (Taiwan)              +0.19  +0.54  +0.28  -0.27  +0.03  +0.22  +0.21  +0.14
+Wu (Shanghai)             +0.29  +0.45  +0.41  +0.35  +0.17  +0.14  +0.25  +0.33
+Hakka (Meixian, 1900s)    +0.02  +0.55  -0.08  -0.04  +0.17  +0.02  -0.27  -0.03
+Cantonese                 +0.25  -0.12  +0.22  -0.16  +0.12  +0.19  +0.12  +0.13
+Tang                      -0.21  +0.18  +0.39  +0.07  -0.29  +0.27  -0.04  -0.30
+Dunhuang                  -0.03  +0.10  -0.02  -0.55  -0.38  +0.16  -0.33  -0.51
+mean                      +0.08  +0.28  +0.20  -0.10  -0.03  +0.17  -0.01  -0.04
+
+commonest characters for each d-word (all six dialects pooled)
+  daiin  󿐉󿐐󿐀󿐀󿐁  849   m: 明名面民命鳴眠免   n: 年娘捻撚寧嚀碾釀   nj: 人然仁認忍仍
+  dain   󿐉󿐐󿐀󿐁  214   m: 滿問面萬聞晚慢文   n: 難暖膿農嫩撚碾儂   nj: 人儿然仁忍軟
+  dair   󿐉󿐐󿐀󿐃  111   m: 麻馬麼媽沒罵魔買   n: 那內拿耐乃奈娘奶   nj: 若惹喏艿耏
+  dar    󿐉󿐐󿐃  323   m: 麻馬麼媽沒罵魔摩   n: 那拿哪挪儺娜吶抐   nj: 若惹艿
+  dal    󿐉󿐐󿐚  242   m: 脈麻馬目麼媽沒罵   n: 那拿哪納挪儺衲娜   nj: 若日入弱惹溺
+  dy     󿐉󿐗  276   m: 味微未面眉米美薇   n: 你女呢年念尼泥膩   nj: 二而如兒耳餌
+  do     󿐉󿐔   16   m: 無母未魔麻媽霧木   n: 怒奴努哪挪弩儺娜   nj: 如乳濡儒汝臑
+  dol    󿐉󿐔󿐚  109   m: 無母目沒物木魔莫   n: 怒奴惱腦努弩哪挪   nj: 如肉乳濡衄儒
+  dor    󿐉󿐔󿐃   68   m: 無母魔未姥霧麻媽   n: 怒奴惱腦努弩哪挪   nj: 如乳濡儒汝臑
+  dam    󿐉󿐐󿐄   88   m: 姏厸錽   n: 南男粘拈楠喃賃柟   nj: 任壬染髯苒冉
+  dody   󿐉󿐔󿐉󿐗    7   m: 忙亡忘夢望妄蒙芒   n: 膿囊農憹濃噥儂穠   nj: 茸戎絨冗狨瓤
+  deedy  󿐉󿐆󿐆󿐉󿐗    5   m: 名明忙命望亡忘芒   n: 能娘膿囊釀獰曩薴   nj: 讓蘘鑲穰攘禳
+  dchy   󿐉󿐌󿐏󿐗   29   m: 名明忙命望亡忘芒   n: 能娘膿囊釀獰曩薴   nj: 讓嚷蘘鑲穰攘
+  deey   󿐉󿐆󿐆󿐗    6   m: 味微名未面枚妹米   n: 你內女呢年難耐乃   nj: 二而如兒耳餌
+
+shares: words starting with d (after o-, qo-) 10.4%; Chinese m- 4.0%, n- 3.3%, nj- (日 人 二) 3.7%
