@@ -12,7 +12,7 @@ OUT = NOTE.parent / "dictionary.md"
 MOST_FREQUENT = 60  # frequent words listed even without a candidate
 SECTIONS_SHOWN = 2
 # numeral signs (theories/f57v_dial.md ring 2, theories/f49v_numerals.md column): value, f57v ring sign, f49v column sign, Chinese, remark
-NUMERALS = [(1, "o", "o", "一", ""), (2, "l", "r", "二/兩", "r looks like the medieval 2 ꝛ"), (3, "d", "y", "三", "y = the nasal ending, as in oteey 天 tian (tʰẽ): 三 sã / sam"),
+NUMERALS = [(1, "o", "o", "一", "alone o = ᴵ = y + i = yī; first letter = 1 as α / aleph; inside words o = U"), (2, "l", "r", "二/兩", "r looks like the medieval 2 ꝛ"), (3, "d", "y", "三", "y = the nasal ending, as in oteey 天 tian (tʰẽ): 三 sã / sam"),
             (4, "r", "c", "四", ""), (5, "v", "v", "五", "Roman V"), (6, "x", "k", "六", "column k = the -k of luk"), (7, "k", "s", "七", ""),
             (8, "m", "p", "八", ""), (9, "f/p", "", "九", "f in quarters 1–2, p in 3–4"), (10, "@169", "", "十", "兩五 two fives: ∟ = L + y + v (5)"),
             (11, "t", "", "十一", "one-one"), (12, "r", "", "十二", "the unit 2 alone"), (13, "@170", "", "十三", ""), (14, "@171", "", "十四", "two signs joined?"),
