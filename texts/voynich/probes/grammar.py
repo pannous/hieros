@@ -1,83 +1,304 @@
 #!/usr/bin/env python3
-"""Grammar without a key (user 2026-12-23: "is there anything we can learn from the grammar at all?"):
-1 junction test: does the last letter of a unit predict the first letter of the next, beyond shuffling within the line?
-  Tibetan grammar words change with the preceding final (pa/ba, gyi/kyi/gi), Chinese has no such sandhi
-2 allomorph pairs: one-letter pairs of frequent units whose preceding endings are disjoint (pa/ba: 0.62, gyi/kyi: 0.98)
-3 where okar (一箇, numeral + classifier) stands and what surrounds it
-calibrated on Latin words, Tibetan syllables, Chinese read in Hakka (chunks of 10 units)
+"""Grammar without a key (user 2026-12-23: "is there anything we can learn from the grammar at all? … dig deeper").
+Everything is measured on the Voynich and on three calibration texts: Latin words, classical Tibetan syllables, Chinese
+classics (characters; Hakka readings where sounds matter), cut into chunks of 10 units where they have no lines.
+1 junctions: the last letter of a unit predicts the first of the next (Tibetan sandhi: pa/ba, gyi/kyi), excess over shuffled
+2 allomorph pairs: one-letter pairs whose preceding endings are disjoint (pa/ba 0.62, gyi/kyi 0.98)
+3 word order: how one-sided frequent adjacent pairs are (A B against B A), excess over shuffled lines
+4 repetition: a unit followed by itself, against chance
+5 slots inside the word: does the start of a word predict its ending (agglutinative paradigm vs fused stems)?
+6 word classes from neighbours alone (k-means on left/right context), each class's spread over sections and line positions
+7 class order: which class precedes which, beyond shuffling
+8 positions: words and endings that favour the start or end of a line or paragraph
+9 okar (一箇, numeral + classifier): where it stands
 usage: PYTHONPATH=. python3 grammar.py > grammar.out"""
-import math, random
-from collections import Counter
-from entropy_languages import tibetan, body, HAN, latin
+import math
+import random
+from collections import Counter, defaultdict
+
+import numpy as np
+
 from bath_homophones import TEXTS
 from chinese_varieties import CORE, readings
+from entropy_languages import HAN, body, latin, tibetan
 from voynich_corpus import tokens
-random.seed(1)
-def mi(pairs):
-    n=len(pairs); a=Counter(x for x,_ in pairs); b=Counter(y for _,y in pairs); j=Counter(pairs)
-    return sum(c/n*math.log2(c*n/(a[x]*b[y])) for (x,y),c in j.items())
-def junction(lines, first=lambda w: w[0], last=lambda w: w[-1]):
-    pairs=[(last(p),first(q)) for L in lines for p,q in zip(L,L[1:])]
-    real=mi(pairs); sh=[]
-    for _ in range(5):
-        S=[random.sample(L,len(L)) for L in lines]
-        sh.append(mi([(last(p),first(q)) for L in S for p,q in zip(L,L[1:])]))
-    return real, sum(sh)/5, len(pairs)
-# Tibetan: syllables in chunks of 10
-tib=''.join(tibetan()).replace('_',' ')
-ts=tib.split(); tlines=[ts[i:i+10] for i in range(0,len(ts),10)]
-# Chinese in Hakka readings, lines = clauses
-hak=readings(CORE["Hakka (Meixian, 1900s)"])
-cs=[hak[c] for n in ("黃帝內經","傷寒論","本草") for run in HAN.findall(body(TEXTS[n])) for c in run if c in hak]; clines=[cs[i:i+10] for i in range(0,len(cs),10)]
-by={}
-for t in tokens(): by.setdefault((t.folio,t.line),[]).append(t.word)
-vlines=[l for l in by.values() if len(l)>1]
-lw="".join(latin()).split(); llines=[lw[i:i+10] for i in range(0,len(lw),10)]
-for name,L in [("Latin words",llines),("Tibetan syllables",tlines),("Chinese (Hakka) syllables",clines),("Voynich words",vlines)]:
-    r,s,n=junction(L); print(f"{name:28} junctions {n:6}  MI(last letter → next first letter) {r:.3f} bits, shuffled within line {s:.3f}, excess {r-s:+.3f}")
-# okar context
-prev,nxt,pos=Counter(),Counter(),[]
-for L in by.values():
-    for i,w in enumerate(L):
-        if w=="okar":
-            pos.append(i/(len(L)-1) if len(L)>1 else .5)
-            if i: prev[L[i-1]]+=1
-            if i<len(L)-1: nxt[L[i+1]]+=1
-tot=sum(1 for L in by.values() for w in L if w=="okar")
-print("okar",tot,"× ; mean relative line position",round(sum(pos)/len(pos),2),"(0 start, 1 end); line-final",sum(1 for L in by.values() if L[-1]=="okar"),"line-initial",sum(1 for L in by.values() if L[0]=="okar"))
-print(" before:",prev.most_common(8)," distinct",len(prev))
-print(" after: ",nxt.most_common(8)," distinct",len(nxt))
-def contributions(lines, first, last, k=10):
-    pairs=[(last(p),first(q)) for L in lines for p,q in zip(L,L[1:])]
-    n=len(pairs); a=Counter(x for x,_ in pairs); b=Counter(y for _,y in pairs); j=Counter(pairs)
-    rows=sorted(((c/n*math.log2(c*n/(a[x]*b[y])), x, y, c, c*n/(a[x]*b[y])) for (x,y),c in j.items()), reverse=True)[:k]
-    return [f"-{x}|{y}- ×{c} ({r:.1f}× chance)" for _,x,y,c,r in rows]
-EVA_FIRST=lambda w: "qo" if w.startswith("qo") else w[:2] if w[:2] in ("ch","sh") else w[0]
-print("Voynich:", contributions(vlines, EVA_FIRST, lambda w: w[-1]))
-print("Tibetan:", contributions(tlines, lambda w: w[0], lambda w: w[-1]))
-def preceding(lines):
-    d={}
-    for L in lines:
-        for p,q in zip(L,L[1:]): d.setdefault(q,Counter())[p[-1]]+=1
-    return d
-def jsd(a,b):
-    na,nb=sum(a.values()),sum(b.values()); keys=set(a)|set(b); js=0
-    for k in keys:
-        p,q=a[k]/na,b[k]/nb; m=(p+q)/2
-        js+= (p*math.log2(p/m) if p else 0)/2 + (q*math.log2(q/m) if q else 0)/2
-    return js
-def pairs_report(lines, name, min_count=80, shown=10, given=()):
-    d=preceding(lines); freq={w:sum(c.values()) for w,c in d.items() if sum(c.values())>=min_count}
-    out=[]
-    for a in freq:
-        for b in freq:
-            if a<b and len(a)==len(b) and sum(x!=y for x,y in zip(a,b))==1:
-                out.append((jsd(d[a],d[b]),a,b,freq[a],freq[b]))
-    out.sort(reverse=True)
-    print(f"{name}: one-letter pairs, distance of the preceding endings (JSD bits, 0 same … 1 disjoint)")
-    for g in given:
-        if all(w in d for w in g): print("   calibration", g, round(jsd(d[g[0]],d[g[1]]),2))
-    for r in out[:shown]: print(f"   {r[1]:8} {r[2]:8} {r[0]:.2f}  (×{r[3]}, ×{r[4]})")
-    print("   median over all pairs", round(sorted(o[0] for o in out)[len(out)//2],3) if out else None, "of", len(out))
-pairs_report(tlines,"Tibetan",given=(("pa","ba"),("pa'i","ba'i"),("gyi","kyi"),("gyis","kyis"),("du","tu"),("du","su")))
-pairs_report(vlines,"Voynich")
+
+SEED = 1
+CHUNK = 10  # units per pseudo-line for texts without lines
+SHUFFLES = 5
+CHINESE_TEXTS = ("黃帝內經", "傷寒論", "本草")
+SKIPPED_FOLIOS = ("f57v", "f49v", "f66r")  # the ring, the numeral column, the single-letter column: lists, not running text
+ORDER_MIN_PAIR = 10  # adjacent pairs seen at least this often (both orders together) count for the order test
+ALLOMORPH_MIN = 80
+CLASS_WORDS = 300  # most frequent words clustered
+CONTEXT_WORDS = 150  # neighbours used as features
+CLASSES = 10
+KMEANS_RESTARTS = 20
+POSITION_MIN = 25
+SHOWN = 10
+VOYNICH_ENDINGS = ("aiin", "ain", "iin", "eedy", "edy", "dy", "ey", "y", "ol", "al", "or", "ar", "am", "an", "l", "r", "s", "n", "m", "g", "o")
+VOYNICH_STARTS = ("qo", "q", "o", "y", "d", "s", "ch", "sh", "k", "t", "p", "f", "a", "l", "r", "e")
+LATIN_ENDINGS = ("ibus", "orum", "arum", "ione", "ere", "ari", "unt", "ant", "ent", "um", "us", "is", "es", "em", "am", "it", "at", "ur", "a", "e", "i", "o", "s", "t", "m")
+random.seed(SEED)
+
+
+def chunks(units):
+    return [units[i:i + CHUNK] for i in range(0, len(units), CHUNK)]
+
+
+def shuffled(lines):
+    return [random.sample(line, len(line)) for line in lines]
+
+
+def mutual_information(pairs):
+    n = len(pairs)
+    left, right, joint = Counter(x for x, _ in pairs), Counter(y for _, y in pairs), Counter(pairs)
+    return sum(c / n * math.log2(c * n / (left[x] * right[y])) for (x, y), c in joint.items())
+
+
+def neighbours(lines):
+    return [(a, b) for line in lines for a, b in zip(line, line[1:])]
+
+
+def against_shuffled(measure, lines):
+    """(real, mean over shuffled lines)"""
+    return measure(lines), sum(measure(shuffled(lines)) for _ in range(SHUFFLES)) / SHUFFLES
+
+
+def first_letter(w):
+    return "qo" if w.startswith("qo") else w[:2] if w[:2] in ("ch", "sh") else w[0]
+
+
+def junction(lines, first=lambda w: w[0]):
+    return mutual_information([(a[-1], first(b)) for a, b in neighbours(lines)])
+
+
+def jensen_shannon(a, b):
+    na, nb = sum(a.values()), sum(b.values())
+    total = 0
+    for k in set(a) | set(b):
+        p, q = a[k] / na, b[k] / nb
+        m = (p + q) / 2
+        total += (p * math.log2(p / m) if p else 0) / 2 + (q * math.log2(q / m) if q else 0) / 2
+    return total
+
+
+def allomorph_pairs(lines):
+    before = defaultdict(Counter)
+    for a, b in neighbours(lines):
+        before[b][a[-1]] += 1
+    frequent = [w for w, c in before.items() if sum(c.values()) >= ALLOMORPH_MIN]
+    found = sorted(((jensen_shannon(before[a], before[b]), a, b) for a in frequent for b in frequent
+                    if a < b and len(a) == len(b) and sum(x != y for x, y in zip(a, b)) == 1), reverse=True)
+    return found
+
+
+def one_sidedness(lines):
+    """mean |n(AB) − n(BA)| / (n(AB) + n(BA)) over frequent unordered pairs of different units"""
+    counts = Counter(neighbours(lines))
+    seen, values = set(), []
+    for (a, b), n in counts.items():
+        if a == b or (b, a) in seen:
+            continue
+        seen.add((a, b))
+        m = counts[(b, a)]
+        if n + m >= ORDER_MIN_PAIR:
+            values.append(abs(n - m) / (n + m))
+    return sum(values) / len(values) if values else 0
+
+
+def repetition(lines):
+    pairs = neighbours(lines)
+    return sum(a == b for a, b in pairs) / len(pairs)
+
+
+def segment(word, starts, endings):
+    start = next((s for s in starts if word.startswith(s) and len(word) > len(s)), word[0])
+    ending = next((e for e in endings if word.endswith(e) and len(word) > len(e)), "∅")
+    return start, ending
+
+
+def slot_dependence(words, starts, endings):
+    """MI between a word's start and its ending, against starts and endings paired at random"""
+    parts = [segment(w, starts, endings) for w in words if len(w) > 2]
+    real = mutual_information(parts)
+    ends = [e for _, e in parts]
+    base = sum(mutual_information(list(zip((s for s, _ in parts), random.sample(ends, len(ends))))) for _ in range(SHUFFLES)) / SHUFFLES
+    return real, base, len(parts)
+
+
+def kmeans(x, k):
+    best = None
+    rng = np.random.default_rng(SEED)
+    for _ in range(KMEANS_RESTARTS):
+        centres = x[rng.choice(len(x), k, replace=False)]
+        for _ in range(100):
+            labels = np.argmax(x @ centres.T, axis=1)  # rows are unit vectors: cosine
+            new = np.array([x[labels == j].mean(0) if (labels == j).any() else centres[j] for j in range(k)])
+            new /= np.linalg.norm(new, axis=1, keepdims=True) + 1e-12
+            if np.allclose(new, centres):
+                break
+            centres = new
+        score = (x * centres[labels]).sum()
+        if best is None or score > best[0]:
+            best = (score, labels)
+    return best[1]
+
+
+def word_classes(lines):
+    """frequent words → class, from positive PMI of left and right neighbours (line edges count as neighbours)"""
+    counts = Counter(w for line in lines for w in line)
+    words = [w for w, _ in counts.most_common(CLASS_WORDS)]
+    context = [w for w, _ in counts.most_common(CONTEXT_WORDS)] + ["<edge>"]
+    index, feature = {w: i for i, w in enumerate(words)}, {w: i for i, w in enumerate(context)}
+    m = np.zeros((len(words), 2 * len(context)))
+    for line in lines:
+        padded = ["<edge>"] + line + ["<edge>"]
+        for i in range(1, len(padded) - 1):
+            w = padded[i]
+            if w in index:
+                for side, neighbour in ((0, padded[i - 1]), (1, padded[i + 1])):
+                    if neighbour in feature:
+                        m[index[w], side * len(context) + feature[neighbour]] += 1
+    total = m.sum()
+    pmi = np.log((m * total + 1e-12) / (m.sum(1, keepdims=True) * m.sum(0, keepdims=True) + 1e-12))
+    ppmi = np.where(m > 0, np.maximum(pmi, 0), 0)
+    ppmi /= np.linalg.norm(ppmi, axis=1, keepdims=True) + 1e-12
+    return dict(zip(words, kmeans(ppmi, CLASSES)))
+
+
+def entropy(counter):
+    n = sum(counter.values())
+    return -sum(c / n * math.log2(c / n) for c in counter.values() if c)
+
+
+def class_table(classes, units, sections=None):
+    """per class: tokens, members, section spread (1 = like the whole text), share line-first / line-last"""
+    by_class = defaultdict(list)
+    for u in units:
+        if u["word"] in classes:
+            by_class[classes[u["word"]]].append(u)
+    base = Counter(u["section"] for u in units) if sections else None
+    rows = []
+    for c, us in sorted(by_class.items(), key=lambda kv: -len(kv[1])):
+        members = Counter(u["word"] for u in us).most_common(8)
+        spread = entropy(Counter(u["section"] for u in us)) / entropy(base) if sections else float("nan")
+        first = sum(u["pos"] == "first" for u in us) / len(us)
+        last = sum(u["pos"] == "last" for u in us) / len(us)
+        rows.append((c, len(us), spread, first, last, members))
+    return rows
+
+
+def class_order(classes, lines):
+    """class pairs most one-sided beyond shuffled lines: (ratio of A→B to B→A, real count, A, B)"""
+    def table(ls):
+        return Counter((classes[a], classes[b]) for a, b in neighbours(ls) if a in classes and b in classes)
+    real = table(lines)
+    found = []
+    for (a, b), n in real.items():
+        if a < b:
+            m = real[(b, a)]
+            if n + m >= 50:
+                found.append(((n + 1) / (m + 1), a, b, n, m))
+    return sorted(found, key=lambda r: -abs(math.log(r[0])))
+
+
+def positional(units, key, min_count=POSITION_MIN):
+    """units favouring each position: ratio of the unit's share in that position to its share overall"""
+    overall = Counter(key(u) for u in units)
+    total = len(units)
+    found = {}
+    for place, test in (("line-first", lambda u: u["pos"] == "first"), ("line-last", lambda u: u["pos"] == "last"),
+                        ("paragraph-first", lambda u: u["para_start"] and u["pos"] == "first"),
+                        ("paragraph-last", lambda u: u["para_end"] and u["pos"] == "last")):
+        here = Counter(key(u) for u in units if test(u))
+        n = sum(here.values())
+        rows = sorted(((here[w] / n) / (overall[w] / total), w, here[w]) for w in here if overall[w] >= min_count and here[w] >= 5)
+        found[place] = (n, rows[::-1][:SHOWN], [r for r in rows if r[0] < .5][:5])
+    return found
+
+
+def voynich():
+    units = [{"word": t.word, "section": t.I, "pos": t.line_pos, "para_start": t.para_start, "para_end": t.para_end, "line": (t.folio, t.line)}
+             for t in tokens() if t.folio not in SKIPPED_FOLIOS]
+    lines = defaultdict(list)
+    for u in units:
+        lines[u["line"]].append(u["word"])
+    return units, [line for line in lines.values() if len(line) > 1]
+
+
+def chinese_characters():
+    return [c for name in CHINESE_TEXTS for run in HAN.findall(body(TEXTS[name])) for c in run]
+
+
+def main():
+    units, vlines = voynich()
+    latin_words = "".join(latin()).split()
+    tibetan_syllables = "".join(tibetan()).replace("_", " ").split()
+    characters = chinese_characters()
+    hakka = readings(CORE["Hakka (Meixian, 1900s)"])
+    texts = {"Latin words": chunks(latin_words), "Tibetan syllables": chunks(tibetan_syllables),
+             "Chinese characters": chunks(characters), "Voynich words": vlines}
+    sounds = {**texts, "Chinese characters": chunks([hakka[c] for c in characters if c in hakka])}
+    out = [__doc__.split("\n")[0], ""]
+
+    out += ["## 1 Junctions: MI(last letter → next first letter), bits", "text | real | shuffled | excess", "---|---|---|---"]
+    for name, lines in sounds.items():
+        real, base = against_shuffled(lambda ls: junction(ls, first_letter if name.startswith("Voynich") else lambda w: w[0]), lines)
+        out.append(f"{name}{' (Hakka sounds)' if name.startswith('Chinese') else ''} | {real:.3f} | {base:.3f} | {real - base:+.3f}")
+
+    out += ["", "## 2 Allomorph pairs (JSD of preceding endings: 0 same, 1 disjoint)"]
+    for name in ("Tibetan syllables", "Voynich words"):
+        found = allomorph_pairs(sounds[name])
+        median = sorted(f[0] for f in found)[len(found) // 2]
+        out.append(f"{name}: median {median:.3f} over {len(found)} pairs; top " + ", ".join(f"{a}/{b} {d:.2f}" for d, a, b in found[:6]))
+
+    out += ["", "## 3–4 Word order and repetition", "text | one-sidedness real | shuffled | excess | repeats real | chance | ratio", "---|---|---|---|---|---|---"]
+    for name, lines in texts.items():
+        real, base = against_shuffled(one_sidedness, lines)
+        rep, rep_base = against_shuffled(repetition, lines)
+        out.append(f"{name} | {real:.3f} | {base:.3f} | {real - base:+.3f} | {rep:.4f} | {rep_base:.4f} | {rep / rep_base:.1f}×")
+
+    out += ["", "## 5 Slots inside the word: MI(start, ending) in bits", "text | real | random pairing | excess | words", "---|---|---|---|---"]
+    for name, words, starts, endings in (("Latin", latin_words, (), LATIN_ENDINGS),
+                                         ("Voynich", [u["word"] for u in units], VOYNICH_STARTS, VOYNICH_ENDINGS)):
+        real, base, n = slot_dependence(words, starts, endings)
+        out.append(f"{name} | {real:.3f} | {base:.3f} | {real - base:+.3f} | {n}")
+
+    for name, lines, calibration in (("Latin words", texts["Latin words"], True), ("Voynich words", vlines, False)):
+        classes = word_classes(lines)
+        if calibration:
+            pseudo = [{"word": w, "section": None, "pos": "first" if i == 0 else "last" if i == len(line) - 1 else "mid"} for line in lines for i, w in enumerate(line)]
+            rows = class_table(classes, pseudo)
+        else:
+            rows = class_table(classes, units, sections=True)
+        out += ["", f"## 6 Word classes from neighbours alone: {name}", "class | tokens | section spread | line-first | line-last | members", "---|---|---|---|---|---"]
+        for c, n, spread, first, last, members in rows:
+            out.append(f"{c} | {n} | {spread:.2f} | {first:.0%} | {last:.0%} | " + " ".join(f"{w} {k}" for w, k in members))
+        if not calibration:
+            out += ["", "## 7 Class order (Voynich): most one-sided class pairs", "A → B | count A B | count B A | ratio"]
+            out += [f"{a} → {b} | {n} | {m} | {r:.1f}" if r > 1 else f"{b} → {a} | {m} | {n} | {1 / r:.1f}" for r, a, b, n, m in class_order(classes, vlines)[:SHOWN]]
+
+    for label, key in (("words", lambda u: u["word"]), ("endings", lambda u: segment(u["word"], VOYNICH_STARTS, VOYNICH_ENDINGS)[1] if len(u["word"]) > 2 else u["word"])):
+        out += ["", f"## 8 Positions (Voynich {label}): ratio of the share there to the share overall"]
+        for place, (n, top, avoided) in positional(units, key).items():
+            out.append(f"{place} ({n} tokens): favours " + ", ".join(f"{w} {r:.1f}× ({k})" for r, w, k in top)
+                       + ("; avoids " + ", ".join(f"{w} {r:.2f}×" for r, w, _ in avoided) if avoided else ""))
+
+    by_line = defaultdict(list)
+    for u in units:
+        by_line[u["line"]].append(u["word"])
+    before, after, place = Counter(), Counter(), []
+    for line in by_line.values():
+        for i, w in enumerate(line):
+            if w == "okar":
+                place.append(i / (len(line) - 1) if len(line) > 1 else .5)
+                before.update(line[i - 1:i])
+                after.update(line[i + 1:i + 2])
+    out += ["", f"## 9 okar: {len(place)}×, mean place in the line {sum(place) / len(place):.2f} (0 start, 1 end)",
+            f"before ({len(before)} distinct): {before.most_common(6)}", f"after ({len(after)} distinct): {after.most_common(6)}"]
+    print("\n".join(out))
+
+
+if __name__ == "__main__":
+    main()

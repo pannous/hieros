@@ -1,39 +1,84 @@
-Latin words                  junctions  27792  MI(last letter → next first letter) 0.046 bits, shuffled within line 0.009, excess +0.037
-Tibetan syllables            junctions  29244  MI(last letter → next first letter) 0.134 bits, shuffled within line 0.011, excess +0.123
-Chinese (Hakka) syllables    junctions 177421  MI(last letter → next first letter) 0.013 bits, shuffled within line 0.002, excess +0.011
-Voynich words                junctions  33633  MI(last letter → next first letter) 0.197 bits, shuffled within line 0.019, excess +0.178
-okar 140 × ; mean relative line position 0.53 (0 start, 1 end); line-final 8 line-initial 11
- before: [('qokar', 6), ('chedy', 4), ('daiin', 4), ('qokedy', 3), ('qokaiin', 3), ('shedy', 3), ('otain', 3), ('aiin', 3)]  distinct 101
- after:  [('ar', 12), ('ol', 6), ('chdy', 5), ('otar', 5), ('okedy', 4), ('y', 4), ('shedy', 4), ('al', 3)]  distinct 93
-Voynich: ['-y|qo- ×3436 (1.8× chance)', '-r|a- ×1017 (3.0× chance)', '-s|a- ×368 (4.7× chance)', '-n|o- ×1625 (1.3× chance)', '-n|ch- ×1327 (1.4× chance)', '-y|l- ×806 (1.5× chance)', '-o|l- ×212 (4.1× chance)', '-l|ch- ×1170 (1.2× chance)', '-r|o- ×1439 (1.2× chance)', '-l|d- ×659 (1.4× chance)']
-Tibetan: ['-n|p- ×678 (2.2× chance)', '-s|p- ×1059 (1.6× chance)', '-d|p- ×399 (2.4× chance)', '-s|k- ×423 (2.0× chance)', '-a|l- ×472 (1.6× chance)', '-u|b- ×328 (1.7× chance)', '-e|n- ×183 (2.5× chance)', '-l|b- ×224 (2.1× chance)', '-g|g- ×534 (1.3× chance)', '-i|s- ×334 (1.6× chance)']
-Tibetan: one-letter pairs, distance of the preceding endings (JSD bits, 0 same … 1 disjoint)
-   calibration ('pa', 'ba') 0.62
-   calibration ("pa'i", "ba'i") 0.63
-   calibration ('gyi', 'kyi') 0.98
-   calibration ('gyis', 'kyis') 0.93
-   calibration ('du', 'tu') 0.31
-   calibration ('du', 'su') 0.9
-   gyi      kyi      0.98  (×163, ×211)
-   su       tu       0.97  (×177, ×139)
-   gyis     kyis     0.93  (×89, ×84)
-   du       su       0.90  (×520, ×177)
-   te       tu       0.78  (×89, ×139)
-   bas      pas      0.72  (×131, ×355)
-   gi       ni       0.72  (×175, ×98)
-   bar      par      0.68  (×184, ×264)
-   ba'i     pa'i     0.63  (×140, ×387)
-   sa       su       0.63  (×136, ×177)
-   median over all pairs 0.284 of 52
-Voynich: one-letter pairs, distance of the preceding endings (JSD bits, 0 same … 1 disjoint)
-   l        y        0.43  (×180, ×232)
-   r        y        0.42  (×162, ×232)
-   o        r        0.35  (×166, ×162)
-   l        o        0.33  (×180, ×166)
-   l        s        0.22  (×180, ×324)
-   r        s        0.21  (×162, ×324)
-   s        y        0.19  (×324, ×232)
-   dol      qol      0.12  (×95, ×125)
-   al       ol       0.11  (×260, ×530)
-   o        s        0.10  (×166, ×324)
-   median over all pairs 0.044 of 55
+Grammar without a key (user 2026-12-23: "is there anything we can learn from the grammar at all? … dig deeper").
+
+## 1 Junctions: MI(last letter → next first letter), bits
+text | real | shuffled | excess
+---|---|---|---
+Latin words | 0.046 | 0.009 | +0.037
+Tibetan syllables | 0.134 | 0.011 | +0.123
+Chinese characters (Hakka sounds) | 0.013 | 0.002 | +0.011
+Voynich words | 0.202 | 0.016 | +0.186
+
+## 2 Allomorph pairs (JSD of preceding endings: 0 same, 1 disjoint)
+Tibetan syllables: median 0.284 over 52 pairs; top gyi/kyi 0.98, su/tu 0.97, gyis/kyis 0.93, du/su 0.90, te/tu 0.78, bas/pas 0.72
+Voynich words: median 0.044 over 54 pairs; top l/y 0.43, r/y 0.43, o/r 0.33, l/o 0.32, l/s 0.21, r/s 0.20
+
+## 3–4 Word order and repetition
+text | one-sidedness real | shuffled | excess | repeats real | chance | ratio
+---|---|---|---|---|---|---
+Latin words | 0.859 | 0.262 | +0.597 | 0.0000 | 0.0020 | 0.0×
+Tibetan syllables | 0.875 | 0.204 | +0.671 | 0.0011 | 0.0068 | 0.2×
+Chinese characters | 0.709 | 0.190 | +0.519 | 0.0057 | 0.0165 | 0.3×
+Voynich words | 0.381 | 0.204 | +0.177 | 0.0090 | 0.0087 | 1.0×
+
+## 5 Slots inside the word: MI(start, ending) in bits
+text | real | random pairing | excess | words
+---|---|---|---|---
+Latin | 0.244 | 0.013 | +0.230 | 27087
+Voynich | 0.192 | 0.008 | +0.184 | 34605
+
+## 6 Word classes from neighbours alone: Latin words
+class | tokens | section spread | line-first | line-last | members
+---|---|---|---|---|---
+5 | 4509 | nan | 10% | 10% | in 739 et 508 cum 394 atque 302 ex 301 ut 252 se 242 ab 241
+7 | 1511 | nan | 9% | 11% | quae 158 omnes 109 a 98 castra 84 eius 81 causa 71 hostium 71 eorum 70
+8 | 1425 | nan | 10% | 9% | esse 129 ne 126 est 121 loco 82 tamen 71 per 63 sibi 56 posse 42
+9 | 1306 | nan | 10% | 9% | his 100 castris 79 re 63 quibus 61 tempore 48 suis 47 eis 46 legionibus 45
+1 | 1130 | nan | 10% | 9% | ad 477 si 104 sunt 57 magna 47 iam 43 res 41 belli 33 post 29
+4 | 1118 | nan | 11% | 11% | quod 225 qui 214 neque 133 quam 114 hoc 63 celeriter 45 cuius 36 gallia 32
+0 | 996 | nan | 11% | 10% | non 199 ac 107 eo 105 rebus 69 parte 51 copiis 37 eodem 35 periculo 30
+6 | 753 | nan | 10% | 11% | hostes 63 haec 53 caesarem 52 eum 49 ea 48 die 42 eos 41 nostri 39
+3 | 707 | nan | 9% | 10% | locum 53 erant 46 milites 44 numero 44 rei 42 equites 42 partem 38 copias 38
+2 | 696 | nan | 8% | 10% | galliae 52 quorum 46 militum 44 mittit 38 locis 38 ibi 36 sese 36 suos 36
+
+## 6 Word classes from neighbours alone: Voynich words
+class | tokens | section spread | line-first | line-last | members
+---|---|---|---|---|---
+4 | 5432 | 1.04 | 7% | 10% | ol 555 aiin 501 ar 398 or 391 s 341 dar 318 y 287 al 260
+0 | 4701 | 0.88 | 8% | 7% | qokeey 306 qokeedy 306 qokain 279 qokedy 275 qokaiin 265 dal 235 qokal 194 otedy 165
+6 | 3638 | 0.81 | 13% | 11% | daiin 829 chol 391 dain 212 chor 206 shol 181 sho 123 oty 117 dol 106
+1 | 3432 | 0.90 | 4% | 6% | chedy 503 shedy 427 chey 351 shey 276 cheey 184 cheol 171 sheey 149 chckhy 140
+8 | 2201 | 0.97 | 5% | 10% | okaiin 215 okeey 182 otaiin 155 okal 153 chdy 143 otal 136 oteedy 104 oky 103
+3 | 1175 | 0.88 | 6% | 8% | l 175 kaiin 79 raiin 63 kar 59 keey 56 lkaiin 48 lchey 47 kedy 46
+5 | 871 | 1.00 | 27% | 8% | r 151 saiin 126 sar 80 sol 66 okeol 64 sain 64 sor 51 lkeey 39
+2 | 782 | 0.91 | 7% | 23% | dy 271 chy 164 cheo 76 ody 47 otchy 45 om 22 daiiin 21 daldy 21
+9 | 397 | 0.86 | 24% | 10% | qotchy 61 shody 53 sal 48 otor 40 tchedy 34 otchdy 32 kchol 25 kchey 22
+7 | 294 | 0.94 | 6% | 19% | d 51 chos 39 lol 38 sy 37 otchedy 34 aiir 29 ytedy 24 yty 22
+
+## 7 Class order (Voynich): most one-sided class pairs
+A → B | count A B | count B A | ratio
+5 → 4 | 235 | 68 | 3.4
+8 → 2 | 54 | 17 | 3.1
+4 → 1 | 571 | 243 | 2.3
+9 → 6 | 63 | 28 | 2.2
+0 → 5 | 82 | 39 | 2.1
+4 → 2 | 115 | 56 | 2.0
+0 → 4 | 463 | 261 | 1.8
+5 → 1 | 124 | 71 | 1.7
+0 → 2 | 81 | 49 | 1.6
+6 → 1 | 294 | 186 | 1.6
+
+## 8 Positions (Voynich words): ratio of the share there to the share overall
+line-first (4360 tokens): favours dshedy 7.5× (29), tchedy 6.5× (25), tol 5.5× (28), sor 5.3× (31), dchedy 5.1× (17), sol 4.9× (37), sain 4.8× (35), sair 4.2× (13), dchor 4.2× (13), saiin 3.9× (56); avoids chedy 0.12×, shedy 0.14×, chey 0.15×, shey 0.19×, dal 0.26×
+line-last (4360 tokens): favours ary 7.8× (23), qokam 7.4× (21), am 6.3× (62), oly 5.9× (40), dam 5.5× (54), okam 5.3× (20), otam 5.0× (27), daly 4.7× (15), oldy 4.7× (16), sy 4.5× (19); avoids chol 0.13×, okeey 0.24×, o 0.24×, chor 0.26×, cheol 0.26×
+paragraph-first (732 tokens): favours tchedy 15.4× (10), tol 9.3× (8), pchedy 7.5× (5)
+paragraph-last (721 tokens): favours olor 8.9× (5), cheody 4.1× (7), okain 1.9× (5), daiin 1.7× (27), dy 1.4× (7), shedy 1.4× (11), chey 1.4× (9), okaiin 1.2× (5), qokeey 1.2× (7), chedy 1.2× (11)
+
+## 8 Positions (Voynich endings): ratio of the share there to the share overall
+line-first (4360 tokens): favours qo 2.1× (12), o 1.8× (241), or 1.8× (430), aiin 1.4× (540), r 1.4× (131), ain 1.3× (222), s 1.2× (190), ol 1.2× (455), ar 1.1× (338), ∅ 1.0× (116); avoids am 0.14×, m 0.32×, an 0.45×, l 0.47×
+line-last (4360 tokens): favours am 5.9× (520), g 5.7× (85), m 5.0× (126), sy 4.5× (19), an 3.0× (40), d 1.9× (11), dy 1.5× (453), y 1.5× (810), ∅ 1.2× (144), al 1.1× (262); avoids o 0.29×, ey 0.38×, eedy 0.40×, r 0.47×, ol 0.49×
+paragraph-first (732 tokens): favours or 1.7× (72), ar 1.5× (79), r 1.5× (23), dy 1.4× (67), o 1.3× (30), ∅ 1.3× (25), ol 1.2× (77), s 1.1× (28), aiin 1.0× (63), al 1.0× (39)
+paragraph-last (721 tokens): favours m 4.8× (20), am 3.2× (47), g 2.5× (6), dy 1.4× (69), aiin 1.4× (89), y 1.4× (122), ain 1.3× (38), edy 1.0× (56), or 0.9× (37), iin 0.9× (14); avoids o 0.27×, r 0.32×, ar 0.48×, ol 0.49×
+
+## 9 okar: 139×, mean place in the line 0.53 (0 start, 1 end)
+before (101 distinct): [('qokar', 6), ('chedy', 4), ('daiin', 4), ('qokedy', 3), ('qokaiin', 3), ('otain', 3)]
+after (93 distinct): [('ar', 12), ('ol', 6), ('chdy', 5), ('otar', 5), ('okedy', 4), ('y', 4)]
