@@ -11,6 +11,13 @@ from voynich_corpus import tokens
 OUT = NOTE.parent / "dictionary.md"
 MOST_FREQUENT = 60  # frequent words listed even without a candidate
 SECTIONS_SHOWN = 2
+# numeral signs (theories/f57v_dial.md ring 2, theories/f49v_numerals.md column): value, f57v ring sign, f49v column sign, Chinese, remark
+NUMERALS = [(1, "o", "o", "一", ""), (2, "l", "r", "二/兩", "r looks like the medieval 2 ꝛ"), (3, "d", "y", "三", "y as the -m/nasal ending of sam"),
+            (4, "r", "c", "四", ""), (5, "v", "v", "五", "Roman V"), (6, "x", "k", "六", "column k = the -k of luk"), (7, "k", "s", "七", ""),
+            (8, "m", "p", "八", ""), (9, "f/p", "", "九", "f in quarters 1–2, p in 3–4"), (10, "@169", "", "十", "兩五 two fives: ∟ = L + y + v (5)"),
+            (11, "t", "", "十一", "one-one"), (12, "r", "", "十二", "the unit 2 alone"), (13, "@170", "", "十三", ""), (14, "@171", "", "十四", "two signs joined?"),
+            (15, "y", "", "十五", "column 3, offset 12"), (16, "c", "", "十六", "column 4, offset 12"), (17, "@172", "", "十七", "darker in two of four copies")]
+RING_ONLY_GLYPHS = {"@169": "\U000ff469", "@170": "\U000ff46a", "@171": "\U000ff46b"}  # as written in theories/f57v_dial.md; @172 has no font glyph yet
 SECTION_NAMES = {"H": "herbal", "P": "pharma", "S": "recipes", "B": "baths", "T": "text", "C": "cosmo", "A": "astro", "Z": "zodiac"}
 
 
@@ -20,6 +27,16 @@ def senses():
         for w in words:
             out[w].append(f"{CERTAINTY.get(character, SPECULATIVE)}{character} {english.split(';')[0]} ({standing.split(',')[0]})")
     return out
+
+
+def sign(eva):
+    return " / ".join(f"{s} {RING_ONLY_GLYPHS.get(s) or (glyphs(s) if not s.startswith('@') else '')}".strip() for s in eva.split("/")) if eva else ""
+
+
+def numeral_rows():
+    rows = ["", "## Numeral signs", "Single signs used as numbers: the f57v alphabet ring (17 per quarter) and the f49v column (Arabic 1–5 written beside it). Same caveat: everything is speculative.", "",
+            "| value | f57v ring | f49v column | Chinese | remark |", "|---|---|---|---|---|"]
+    return rows + [f"| {n} | {sign(ring)} | {sign(column)} | {chinese} | {remark} |" for n, ring, column, chinese, remark in NUMERALS]
 
 
 def main():
@@ -36,7 +53,7 @@ def main():
     for w in words:
         where = ", ".join(SECTION_NAMES.get(s, s) for s, _ in sections[w].most_common(SECTIONS_SHOWN))
         rows.append(f"| {w} | {glyphs(w)} | {shown(w)} | {counts[w]} | {where} | {'<br>'.join(meaning[w]) or '—'} |")
-    OUT.write_text("\n".join(rows) + "\n")
+    OUT.write_text("\n".join(rows + numeral_rows()) + "\n")
     print(f"{len(words)} words, {sum(1 for w in words if meaning[w])} with candidates -> {OUT}")
 
 
