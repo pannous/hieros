@@ -162,3 +162,9 @@ Each character spelled from CORE + Dunhuang with our key; edit similarity of bar
 - **sheosam** ends in sam = 三 sam (MC, Min, Cantonese saam): 初三 "third day", 十三, or a 三-term.  
 - **otaldy ≈ 大梁 tai-liaŋ**, one of the 12 Jupiter stations (12次; Dunhuang-like ta + l + dy = liaŋ). Its neighbours don't follow the station order, though: otoky ≠ 實沈, dalary ≈ 降婁 kaŋ-lau only in -lar-.  
 - **The f67r2 red ring is full of kchy** (kch = aspirated kʰ/tsʰ): kchy, okchy, ykchy, kchey, ykchys, chykchs, ykchos. kʰi is 氣 qi in Min, Tang and Middle Chinese (khjɨjH). Each month carries a 節氣 and a 中氣 in the calendar, so a ring of 12 month entries repeating 氣 fits. With y- = 月 (see above), ykchy would read 月氣 "month qi". Guess only: kchy is also 起, 器, 七 or 妻.  
+
+## kchy: how often, where, and 星期? (U question, C counts, 2026-12-23)  
+- The kchy family (kchy, okchy, qokchy, ykchy, kchey, okchey, qokchey, ykchey) has 245 tokens. It is herbal-heavy: 59 % on herbal pages, which hold 30 % of all words. It isn't a calendar word in general.  
+- **On the f67r2 red ring, 9 of 28 words contain kch (32 %), against 2.7 % of all words: 12×.** The concentration is real, but it is one ring.  
+- 星期: 星 seŋ would be s + edy (sedy/shedy). No s-word stands before kchy; the words before it are chy 8, qotchy 6, daiin 5, dy 4. Also, 星期 meaning "week" is a 19th-century word (before that 七曜 "seven luminaries"). Older 星期 meant the night the Cowherd and Weaver stars meet (七夕). So 星期 is unlikely for a 15th-century text.  
+- 氣 still fits: the Bencao opens every herb with 氣味 "qi and taste". With d = m, 味 = dy: kchy + dy 4×, dy + kchy 4×, against 2.1 expected each. Weak.  
