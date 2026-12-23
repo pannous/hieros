@@ -8,13 +8,15 @@ import math
 import re
 from collections import Counter, defaultdict
 
-from dictionary import senses
+from dictionary import ENDING_MISMATCH, senses
+from homonyms import SPECULATIVE
 from homonyms import NOTE, glyphs
-from read_aloud import shown
+from read_aloud import certain_syllables, shown
 from voynich_corpus import tokens
 
 SECTIONS = {"H": "herbal", "P": "pharma", "S": "stars", "B": "bath", "T": "text", "C": "cosmological", "A": "sky", "Z": "zodiac"}
 MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
+PREFIXED_FORMS = ("o", "qo")  # a bare syllable is also looked up with these prefixes
 PLAIN_TOP = 12  # words per section in the page-order lists
 SECTION_PAGE = NOTE.parent.parent / "sections.md"  # our own words per section, with dictionary candidates (paper's clusters: topic-clusters.md)
 PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
@@ -34,6 +36,22 @@ def labelled(w, n):
     return f"{w} {glyphs(w)} {shown(w)} {n}"
 
 
+def split_cells(w):
+    """EVA and glyphs cut at the syllable breaks we trust"""
+    parts = [eva for eva, _ in certain_syllables(w)]
+    return "·".join(parts), "·".join(glyphs(p) for p in parts)
+
+
+def syllable_candidates(w, meaning):
+    """for a word without candidates: the best-lead and possible candidates of its syllables (long shots left out)"""
+    parts = certain_syllables(w)
+    def known(eva):  # the dictionary lists syllables with or without their prefix (teey as oteey)
+        return next((meaning[f] for f in (eva, *(p + eva for p in PREFIXED_FORMS)) if f in meaning), [])
+    found = [f"{eva}: {', '.join(g for g in known(eva) if not g.lstrip(ENDING_MISMATCH).startswith(SPECULATIVE))}" for eva, _ in parts if len(parts) > 1]
+    found = [f for f in found if not f.endswith(": ")]
+    return f"by syllable — {'; '.join(found)}" if found else "—"
+
+
 def page_order_lists(words):
     """each section where it first appears in the manuscript: its most frequent words, then its tf-idf words (idf over all pages)"""
     counts, word_pages, all_pages, section_pages = defaultdict(Counter), defaultdict(set), set(), defaultdict(set)
@@ -46,6 +64,7 @@ def page_order_lists(words):
     page = ["# Voynich sections: words typical of each section",
             "Written by probes/section_keywords.py; sections in page order, words ranked by tf-idf (count in the section × log(all pages / pages with the word)), at least "
             f"{MIN_PAGES} pages in the section. Candidates from probes/homonyms.py (no mark = best lead, ~ possible, ? long shot, ✗ ending disagrees). "
+            "EVA and glyphs are cut (·) at the o/qo prefix and between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' best-lead and possible ones. "
             "The paper's topic clusters: topic-clusters.md.", ""]
     for section, own in counts.items():  # dicts keep first-seen order = page order
         idf = {w: math.log(len(all_pages) / len(word_pages[w])) for w in own}
@@ -55,7 +74,7 @@ def page_order_lists(words):
         print("   count:  " + "  ".join(labelled(w, n) for w, n in own.most_common(PLAIN_TOP)))
         print("   tf-idf: " + "  ".join(labelled(w, own[w]) for w in tfidf[:PLAIN_TOP]))
         page += [f"## {SECTIONS[section]} ({pages} pages, {own.total()} words)", "", "| EVA | glyphs | reading | count | candidates |", "|---|---|---|---|---|"]
-        page += [f"| {w} | {glyphs(w)} | {shown(w)} | {own[w]} | {', '.join(meaning.get(w, [])) or '—'} |" for w in tfidf[:PLAIN_TOP]]
+        page += [f"| {' | '.join(split_cells(w))} | {shown(w)} | {own[w]} | {', '.join(meaning.get(w, [])) or syllable_candidates(w, meaning)} |" for w in tfidf[:PLAIN_TOP]]
         page += ["", "most frequent overall: " + " · ".join(f"{w} {glyphs(w)} {own[w]}" for w, _ in own.most_common(PLAIN_TOP)), ""]
     SECTION_PAGE.write_text("\n".join(page))
     print()

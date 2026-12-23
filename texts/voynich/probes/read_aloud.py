@@ -79,11 +79,63 @@ def flipped(units):
     return out
 
 
-def read(word):
+PREFIX_PIECE = "prefix"
+
+
+def unit_texts(word, units):
+    """the EVA letters behind each read unit (variant signs kept as written)"""
+    texts, at = [], 0
+    for unit in units:
+        length = len(unit) if not unit.startswith(RHYME_MARK) else len(word) - at
+        texts.append(word[at:at + length])
+        at += length
+    return texts
+
+
+def pieces(word):
+    """[EVA letters, sound] per read unit, an aspiration joined to its consonant"""
+    reading = read(word, keep_pieces := [])
+    return keep_pieces if "".join(p[1] for p in keep_pieces) == reading else [[word, reading]]
+
+
+def syllable_split(word):
+    """[(EVA, reading)] per syllable: our syllable breaks and the o/qo prefix; loans stay whole"""
+    if is_foreign(word):
+        return [(word, shown(word))]
+    out, units = [], pieces(word)
+    for k, (eva, sound, *_) in enumerate(units):
+        if not out or sound.startswith(SYLLABLE_BREAK) or (k == 1 and units[0][2:] == [PREFIX_PIECE]):
+            out.append([eva, sound.removeprefix(SYLLABLE_BREAK)])
+        else:
+            out[-1][0] += eva
+            out[-1][1] += sound
+    return [tuple(s) for s in out]
+
+
+SYLLABLE_NUCLEUS = re.compile(f"[aeiouəEU{O_SOUND}]|ng")
+
+
+def certain_syllables(word):
+    """syllable_split, but a piece without a vowel (a bare l, S or H) is not trusted as a syllable and stays joined to its neighbour"""
+    out = []
+    for eva, sound in syllable_split(word):
+        is_prefix = not out and (sound == O_SOUND or sound.startswith("("))
+        if out and not SYLLABLE_NUCLEUS.search(sound) or out and not out[-1][2] and not SYLLABLE_NUCLEUS.search(out[-1][1]):
+            out[-1][0] += eva
+            out[-1][1] += sound
+        else:
+            out.append([eva, sound, is_prefix])
+    return [(eva, sound) for eva, sound, _ in out]
+
+
+def read(word, keep_pieces=None):
     units = with_rhyme(flipped(UNITS.findall(word.translate(VARIANT_SIGNS))))
+    texts = unit_texts(word, units)
     sounds, start = [], 0
     if (len(units) > 2 and units[0] in PREFIXES and units[1] in ONSETS) or (len(units) == 2 and units[0] in PREFIXES and units[1].startswith(RHYME_MARK)):  # o + final r is a vowel and coda; o + ain = article + yuan
         sounds, start = [PREFIX_SOUNDS.get(units[0], f"({units[0]})")], 1
+        if keep_pieces is not None:
+            keep_pieces.append([texts[0], sounds[0], PREFIX_PIECE])
     for i in range(start, len(units)):
         unit, last = units[i], i == len(units) - 1
         follows_vowel = i + 1 < len(units) and (units[i + 1] in VOWELS or units[i + 1].startswith(RHYME_MARK))
@@ -103,6 +155,11 @@ def read(word):
         else:
             sound = O_AFTER_CONSONANT if unit == "o" and i > start else MEDIAL.get(unit, VOWELS.get(unit, unit))
             sounds.append(ZERO_ONSET.get(sound, sound) if i == start else sound)
+        if keep_pieces is not None:
+            if len(keep_pieces) == len(sounds):  # the unit changed the last sound (aspiration)
+                keep_pieces[-1] = [keep_pieces[-1][0] + texts[i], sounds[-1]]
+            else:
+                keep_pieces.append([texts[i], sounds[-1]])
     return "".join(sounds)
 
 
