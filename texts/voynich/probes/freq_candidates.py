@@ -3,7 +3,7 @@
 Our reading of each syllable becomes a pattern (onset class, rhyme, ending class) and is matched against the common
 characters of dicts/chinese.freq.tsv in modern Mandarin and in varieties near 1400 (Old Mandarin 1324, Min 1604, Wu 1853,
 Tang) plus the southern varieties that keep old endings (Cantonese, Hakka, Min, Wu). -l needs a stopped syllable, -r an open one.
-Only characters found in the old medical texts; ranked by frequency and by the medical text that fits the word's typical section (tf-idf outlier); the best four are kept.
+Only characters found in the old medical texts; ranked by frequency and by the medical text that fits the word's typical section (tf-idf outlier); the best eight are kept.
 usage: PYTHONPATH=. python3 freq_candidates.py   (writes the last column of dictionary.tsv, prints a summary)"""
 import math
 import re
@@ -24,7 +24,7 @@ FREQUENCY = ROOT.parent.parent / "dicts" / "chinese.freq.tsv"
 COLUMN_PREFIX = "by sound"
 COLUMN = (COLUMN_PREFIX + " (frequency; no tag = modern Mandarin, else the variety that fits: O Old Mandarin 1324, N Min 1604, W Wu 1853, "
           "T Tang, C Cantonese, K Hakka, n Min today)")
-BEST, PER_SYLLABLE = 4, 2
+BEST, PER_SYLLABLE = 8, 3  # four missed likely homonyms (chaiin: 前 千 錢 乾 先 鮮 閑 鹹; user 2026-12-23)
 VARIETIES = {"O": HISTORICAL["Old Mandarin 1324"], "N": HISTORICAL["Min (Manila) 1604"], "W": HISTORICAL["Wu (Shanghai) 1853"],
              "T": CORE["Tang"], "C": CORE["Cantonese"], "K": CORE["Hakka (Meixian, 1900s)"], "n": CORE["Min (Taiwan)"]}
 # modern Shanghai Wu is left out: it has merged -ŋ into -n and dropped most codas
@@ -34,20 +34,26 @@ MIN_SECTION_COUNT = 3
 STOPS = ("p", "t", "k", "ʔ")
 ROMANIZED_STOP = "h"  # Min and Wu romanizations write the glottal stop as final h
 # our onset classes as patterns over the plain form (aspiration written h: tsh, kh, th, ph)
-ONSETS = {"K": "(?:k|g|ts)(?!h)", "H": "(?:h|tsh|f)", "S": "(?:s|z)(?!h)", "Š": "(?:s|z)(?!h)", "N": "[nm]", "ŋ": "(?:ŋ|g|[jw])?",
+ONSETS = {"K": "(?:k|g|ts)(?!h)", "H": "(?:h|tsh)", "S": "(?:s|z)(?!h)", "Š": "(?:s|z)(?!h)", "N": "[nm]", "ŋ": "(?:ŋ|g|[jw])?",
           "t": "(?:[td]h?)(?!s)", "tʰ": "th", "kʰ": "kh", "pʰ": "ph", "Kʰ": "(?:kh|tsh)", "fʰ": "(?:ph|f)", "lʰ": "l", "Nʰ": "[nm]", "rʰ": "r",
           "p": "[pbf]h?", "f": "[fpbh](?!h)", "l": "l", "r": "(?:r|j|n|z|dz)", "k": "k(?!h)", "": "[jw]?"}
-RHYMES = {"ian": "[ij]an", "yan": "[ij]an", "uan": "[uw][ao]n", "yuan": "[uw][ao]n", "an": "an",  # 干 kan never had the i of 見 kjɛn (user 2026-12-23) "iang": "[ij]?a[ŋn]",
+RHYMES = {"ian": "[ij][ae]n", "yan": "[ij][ae]n",  # Old Mandarin 賢 xjɛn "uan": "[uw][ao]n", "yuan": "[uw][ao]n", "an": "an",  # 干 kan never had the i of 見 kjɛn (user 2026-12-23)
+          "iang": "[ij]?a[ŋn]",
           "yang": "[ij]?a[ŋn]", "eng": "[jiu]?[eiə]{1,2}[ŋn]", "Eng": "[jiu]?[eiə]{1,2}[ŋn]", "Ung": "[uwj]?[uo]{1,2}ŋ", "ong": "[uwj]?[uo]{1,2}ŋ",
           "uang": "[uw]a[ŋn]", "wang": "[uw]a[ŋn]", "ng": "(?:ŋ|m)", "a": "[ijw]?a", "ia": "[ij]a", "ya": "[ij]a", "ə": "(?:[jw]?e|u)",
           "E": "(?:[ij]?e|i|ie|ia|ei)", "o": "(?:[uw]?o|e)", "U": "(?:[uw]?[ou]|[uw]a)", "i": "(?:[ij]?i|ei)", O_SOUND: "[j]?i", "": "(?:i|e|u|y)?",
           "ᵊ": "[eau]", "Uᵊ": "(?:[uw]?[ou])"}
 NASAL_OPTIONAL = "(?:n|ŋ|m)?"
+# Cantonese and Hakka turned h-/kʰ- before u into f- (花 faa, 苦 fu); elsewhere f- is an old p- (方 pjaŋ, 風 pjuwŋ) and no H
+SOUTHERN_ONSETS = {"H": "(?:h|tsh|f)"}
+SOUTHERN_VARIETIES = ("C", "K")
 # clean endings (user 2026-12-23: "focus on -ng -ian -uang, where it's consistent between dialects"): the character must end in this
 # nasal in every judge variety; Hakka, Min and Wu are no judges, they merge -n and -ŋ
 CLEAN_CODAS = {**dict.fromkeys(["ian", "yan", "uan", "yuan", "an"], "n"), **dict.fromkeys(["eng", "Eng", "Ung", "ong", "iang", "yang", "uang", "wang"], "ŋ")}  # dy alone: no -ŋ in Mandarin 五
 CODA_JUDGES = ("M", "O", "T", "C")
-WHOLE_SYLLABLE_JUDGE = "M"  # a clean word's candidate must fit entirely in Mandarin; the older varieties judge only the ending
+# a clean word's candidate must fit entirely in Mandarin or in Old Mandarin 1324 (閑 xjan = Hian before pinyin x- merged it with 先 sjɛn);
+# the other varieties judge only the ending
+WHOLE_SYLLABLE_JUDGES = ("M", "O")
 # (their vowels moved: Mandarin -ian is Tang -en, Cantonese -in, so they cannot judge the vowel without letting everything in)
 MIN_CLEAN_COUNT = 5  # words shown in the focus list
 FOCUS = Path(__file__).with_suffix(".out")
@@ -83,7 +89,7 @@ def plain(syllable, variety):
 
 
 def pattern(sound):
-    """our syllable (as read_aloud prints it) → (regex, ending class) or None when it cannot be matched"""
+    """our syllable (as read_aloud prints it) → ({variety or None: regex}, ending class, clean coda) or None when it cannot be matched"""
     sound = sound.strip("·")
     ending = ENDINGS.get(sound[-1:]) if sound else None
     core = sound[:-1] if ending else sound
@@ -92,8 +98,11 @@ def pattern(sound):
     if rhyme not in RHYMES:
         return None
     nasal = NASAL_OPTIONAL if ending == "nasal" else ""
-    body_pattern = RHYMES["ng"] if onset == "ŋ" and not rhyme else ONSETS[onset] + RHYMES[rhyme]  # a lone y is a syllabic ŋ like dy
-    return re.compile(f"^{body_pattern}{nasal}$"), ending or ("nasal" if rhyme[-1:] in "nŋg" else "open"), None if ending else CLEAN_CODAS.get(rhyme)
+    def compiled(onsets):
+        body_pattern = RHYMES["ng"] if onset == "ŋ" and not rhyme else onsets[onset] + RHYMES[rhyme]  # a lone y is a syllabic ŋ like dy
+        return re.compile(f"^{body_pattern}{nasal}$")
+    regexes = {v: compiled(ONSETS | SOUTHERN_ONSETS) for v in SOUTHERN_VARIETIES} | {None: compiled(ONSETS)}
+    return regexes, ending or ("nasal" if rhyme[-1:] in "nŋg" else "open"), None if ending else CLEAN_CODAS.get(rhyme)
 
 
 def clean_coda(sound):
@@ -146,13 +155,13 @@ def candidates(sound, section, chars, sounds, shares):
     found = pattern(sound)
     if not found:
         return []
-    regex, ending, coda = found
+    regexes, ending, coda = found
     scored = []
     for c, (rank, mandarin) in chars.items():
         if coda and not coda_agrees(sounds[c], coda):
             continue
-        tags = [v for v, (s, stopped) in sounds[c].items() if matches(regex, ending, s, stopped)]
-        if coda and WHOLE_SYLLABLE_JUDGE not in tags:
+        tags = [v for v, (s, stopped) in sounds[c].items() if matches(regexes.get(v, regexes[None]), ending, s, stopped)]
+        if coda and not any(judge in tags for judge in WHOLE_SYLLABLE_JUDGES):
             continue
         if tags:
             fit = shares.get(section, {}).get(c, 0)
