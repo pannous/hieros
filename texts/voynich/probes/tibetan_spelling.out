@@ -1,0 +1,38 @@
+Does the Voynich word look like a Tibetan-spelled syllable? (user 2026-12-23: test "Tibetan spelling" next to Chinese)
+
+units: Voynich 38859 words; classical Tibetan 32494 syllables; Dunhuang 621876 syllables (old-text characters with a Dunhuang reading: 79% of 789214; table has 1434 characters)
+
+1. slots
+  prefix before the root: Voynich (q/qo/o/y + consonant) 38.5%; classical Tibetan 29.2%; Dunhuang Chinese 10.0%
+  distinct finals ≥ 1%: Voynich 9, Tibetan 11, Dunhuang 8
+  Voynich endings: y 40.4%  n 15.6%  l 15.4%  r 15.1%  open 4.0%  s 3.7%  m 2.6%  d 1.7%  other 1.4%
+  Voynich, y open: open 44.4%  n 15.6%  l 15.4%  r 15.1%  s 3.7%  m 2.6%  d 1.7%  other 1.4%
+  Tibetan finals:  open 34.8%  ng 12.3%  s 11.4%  n 9.2%  g 7.9%  r 5.5%  d 5.0%  m 4.1%  'V 3.5%  l 2.9%  b 2.7%  ' 0.8%
+  Dunhuang finals: open 46.1%  ŋ 13.1%  'V 12.5%  n 11.1%  g 7.4%  r 4.5%  m 2.9%  b 1.5%  ɦ 0.6%  l 0.1%  k 0.1%  d 0.0%
+  rank-matched distance (half L1): Voynich–Tibetan 0.188, Voynich–Dunhuang 0.104, Tibetan–Dunhuang 0.152; with y open: Voynich–Tibetan 0.228, Voynich–Dunhuang 0.093
+  control, Latin last letters (vowel = open): open 35.7%  s 20.2%  m 15.8%  t 14.1%  r 3.9%  n 3.5%  d 3.0%  c 1.4%; Latin–Dunhuang 0.150, Latin–Tibetan 0.181
+
+2. Dunhuang final by Tang coda (old-text tokens)
+  -ŋ     100220  ŋ 76.7%  open 22.1%  'V 1.0%  ng 0.1%  n 0.0%  m 0.0%
+  -n      76889  n 87.6%  open 5.9%  m 4.0%  ŋ 2.3%  ɦ 0.1%  d 0.0%
+  -m      19351  m 68.4%  g 23.3%  b 7.8%  open 0.3%  n 0.1%
+  -p       7324  b 91.8%  open 7.4%  l 0.5%  g 0.2%  d 0.1%
+  -t      32417  r 49.8%  open 42.9%  b 3.1%  l 1.5%  n 1.3%  g 1.2%
+  -k      35111  g 92.1%  open 6.5%  'V 0.7%  r 0.6%
+  open   340494  open 69.5%  'V 22.4%  r 3.4%  g 2.6%  ɦ 1.1%  ŋ 0.8%
+  Dunhuang r final 4.5%, l 0.1%; Voynich -r 15.1%, -l 15.4%
+
+3. letters: h1, h2 = h(next | previous) in bits, alphabet size; unit length in letters
+  Voynich (glyphs)         h1 3.87  h2 2.18  alphabet  26  mean length 4.98  1:4% 2:6% 3:9% 4:18% 5:25% 6:19% 7:12% 8:5% 9:2%
+  Tibetan (Wylie)          h1 4.04  h2 2.85  alphabet  38  mean length 3.62  2:23% 3:23% 4:30% 5:18% 6:5%
+  Dunhuang (IPA letters)   h1 4.16  h2 2.38  alphabet  28  mean length 3.12  2:29% 3:37% 4:26% 5:6% 6:1%
+
+4. EVA final signs (y open) matched by rank to the Dunhuang and Tibetan finals (a reading idea, not a test)
+  open        44.4%  ↔  Dunhuang open   46.1%   Tibetan open   34.8%
+  n     󿐁     15.6%  ↔  Dunhuang ŋ      13.1%   Tibetan ng     12.3%
+  l     󿐚     15.4%  ↔  Dunhuang 'V     12.5%   Tibetan s      11.4%
+  r     󿐃     15.1%  ↔  Dunhuang n      11.1%   Tibetan n       9.2%
+  s     󿐊      3.7%  ↔  Dunhuang g       7.4%   Tibetan g       7.9%
+  m     󿐄      2.6%  ↔  Dunhuang r       4.5%   Tibetan r       5.5%
+  d     󿐉      1.7%  ↔  Dunhuang m       2.9%   Tibetan d       5.0%
+  other        1.4%  ↔  Dunhuang b       1.5%   Tibetan m       4.1%
