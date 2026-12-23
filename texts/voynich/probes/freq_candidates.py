@@ -5,9 +5,14 @@ characters of dicts/chinese.freq.tsv in modern Mandarin and in varieties near 14
 Tang) plus the southern varieties that keep old endings (Cantonese, Hakka, Min, Wu). -l needs a stopped syllable, -r an open one.
 Only characters found in the old medical texts; one column per old variety, ranked by frequency in the old texts (OLD_TEXTS) and by the medical text that fits the word's typical section
 (tf-idf outlier); the user's column "modern" gets modern Mandarin by the modern frequency list, for recognition. The best eight are kept.
-usage: PYTHONPATH=. python3 freq_candidates.py   (writes the last column of dictionary.tsv, prints a summary)"""
+usage: PYTHONPATH=. python3 freq_candidates.py [--filter-homonyms]   (writes the candidate columns of dictionary.tsv, prints a summary)
+Refuses to write while dictionary.tsv has uncommitted changes (the user edits it): commit them first.
+--filter-homonyms: one-off pass over the user's candidate homonyms; later re-additions by the user stand."""
+import json
 import math
 import re
+import subprocess
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -23,7 +28,7 @@ from voynich_corpus import tokens
 ROOT = Path(__file__).resolve().parent.parent
 DICTIONARY = ROOT / "dictionary.tsv"
 FREQUENCY = ROOT.parent.parent / "dicts" / "chinese.freq.tsv"
-COLUMN_PREFIX = "by sound"
+OLD_COLUMN_PREFIX = "by sound"  # earlier header names of these columns; now just the dialect (user 2026-12-23)
 MODERN = "modern"  # the user's column: modern Mandarin pinyin, for recognition only; cells the user typed stay (user 2026-12-23)
 # old frequency: the medical classics plus 西遊記 (c. 1590), the vernacular Ming text nearest to speech around 1400;
 # writing was Classical or northern vernacular, so there is no separate frequency list per dialect: one old ranking, read in each dialect
@@ -39,6 +44,8 @@ MIN_AGREEING = 4  # of the seven old varieties
 # or the context: fits in a few old varieties and is far more frequent in the word's section texts than in general text
 MIN_CONTEXT_AGREEING, MIN_SECTION_LIFT, MIN_SECTION_SHARE = 2, 5, 1.0  # share per 10k
 GENERAL_TEXT = "西遊記"
+NUMERAL_ROW = re.compile(r"\d")
+FILTER_FLAG = "--filter-homonyms"
 FOCUS_COLUMNS = [VARIETY_NAMES["O"], VARIETY_NAMES["T"], VARIETY_NAMES["C"], MODERN]
 BEST, PER_SYLLABLE = 8, 3  # four missed likely homonyms (chaiin: 前 千 錢 乾 先 鮮 閑 鹹; user 2026-12-23)
 VARIETIES = {"O": HISTORICAL["Old Mandarin 1324"], "N": HISTORICAL["Min (Manila) 1604"], "W": HISTORICAL["Wu (Shanghai) 1853"],
@@ -70,6 +77,9 @@ CODA_JUDGES = ("M", "O", "T", "C")
 # (their vowels moved: Mandarin -ian is Tang -en, Cantonese -in, so they cannot judge the vowel without letting everything in)
 MIN_CLEAN_COUNT = 5  # words shown in the focus list
 FOCUS = Path(__file__).with_suffix(".out")
+# what this script last wrote into the user's column: a cell is overwritten only while it still holds exactly that (or is empty)
+WRITTEN = Path(__file__).with_suffix(".written.json")
+EMPTY_CELLS = ("", "—")
 ENDINGS = {"ˡ": "stop", "ʳ": "open", "ⁿ": "nasal"}
 PINYIN_ONSETS = [("zh", "ts"), ("ch", "tsh"), ("sh", "s"), ("x", "s"), ("q", "tsh"), ("j", "ts"), ("c", "tsh"), ("z", "ts"), ("p", "ph"), ("t", "th"),
                  ("k", "kh"), ("b", "p"), ("d", "t"), ("g", "k")]
@@ -182,20 +192,25 @@ def candidates(sound, section, variety, ranks, sounds, shares):
 
 
 def shown(found, spelled, n):
-    return " / ".join(f"{c} {spelled[c]}" for c in found[:n])
+    """the first n distinct entries (simplified forms can merge two characters: 麵 面 → 面 mian)"""
+    return " / ".join(list(dict.fromkeys(spelled[c] for c in found))[:n])
+
+
+def modern_form(character, mandarin, to_simplified=simplified()):
+    """the simplified character when it keeps the reading (乾 qián stays, 乾 → 干 is only gān)"""
+    new = to_simplified.get(character, character)
+    return new if mandarin.get(new, "").split("/")[0] == mandarin.get(character, "").split("/")[0] else character
+
+
+def numeral_text(characters, spelled):
+    """'二/兩' → '二 ɲi / 兩 ljaŋ' in one variety's spelling; ? where the variety has no reading"""
+    def reading(c):
+        return spelled[c].split(" ", 1)[1] if c in spelled else "?"
+    return " / ".join(f"{numeral} {' '.join(reading(c) for c in numeral)}" for numeral in characters.split("/") if numeral)
 
 
 def ranked(counts):
     return {c: k for k, (c, _) in enumerate(counts.most_common(), 1)}
-
-
-GENERATED_ITEM = re.compile(r"[^\x00-\x7f] [^ /·]+")
-
-
-def is_generated(cell):
-    """empty, or written by this script ('字 reading / …', per syllable 'Sian: … · …', ‹loan›); anything the user typed stays"""
-    lists = [re.sub(r"^\S+: ", "", part) for part in cell.split(" · ")]
-    return cell.strip() in ("", "—", "‹loan›") or all(GENERATED_ITEM.fullmatch(item) or item == "—" for part in lists for item in part.split(" / "))
 
 
 def votes(word, columns, section, sounds, shares):
@@ -254,20 +269,25 @@ def main():
               | {v: plain(table[c], v) for v, table in tables.items() if table.get(c)} for c in pool}
     old_ranks = ranked(old_counts)
     classical = set(old_counts)
-    columns = {name: (v, old_ranks, {c: s.replace("ŋ", "ng") for c, s in tables[v].items()} if v in ROMANIZED else tables[v])
+    columns = {name: (v, old_ranks, {c: f"{c} {s.replace('ŋ', 'ng') if v in ROMANIZED else s}" for c, s in tables[v].items()})
                for v, name in VARIETY_NAMES.items()}
     # modern Mandarin only for recognition: the frequency list, restricted to characters the old texts use (no 的 们 她)
-    columns[MODERN] = ("M", {c: rank for c, (rank, _) in modern.items() if c in classical}, {c: p.split("/")[0] for c, (_, p) in modern.items()})
+    columns[MODERN] = ("M", {c: rank for c, (rank, _) in modern.items() if c in classical}, {c: f"{modern_form(c, mandarin)} {p.split('/')[0]}" for c, (_, p) in modern.items()})
     sections, totals = defaultdict(Counter), Counter()
     for t in tokens():
         sections[t.word][t.I] += 1
         totals[t.I] += 1
+    if subprocess.run(["git", "diff", "--quiet", "HEAD", "--", DICTIONARY], cwd=ROOT).returncode:
+        sys.exit(f"{DICTIONARY} has uncommitted changes (the user's?): commit them first, then rerun")
+    filter_homonyms = FILTER_FLAG in sys.argv[1:]
+    written = json.loads(WRITTEN.read_text()) if WRITTEN.exists() else {}
+    written_now = {}
     lines = DICTIONARY.read_text().split("\n")
     header = lines[0].split("|")
-    ours = [k for k, name in enumerate(header) if name.startswith(COLUMN_PREFIX)]
+    ours = [k for k, name in enumerate(header) if name in VARIETY_NAMES.values() or name.startswith(OLD_COLUMN_PREFIX)]
     first = ours[0] if ours else len(header)
     modern_column = columns.pop(MODERN)
-    header[first:first + len(ours)] = [f"{COLUMN_PREFIX}: {name}" for name in columns]
+    header[first:first + len(ours)] = list(columns)
     modern_position, homonyms_position = header.index(MODERN), header.index(HOMONYMS)
     dropped = []
     general_counts = Counter("".join(HAN.findall(body(TEXTS[GENERAL_TEXT]))))
@@ -277,6 +297,11 @@ def main():
     for k, line in enumerate(lines[1:], 1):
         cells = line.split("|")
         word = cells[0]
+        if NUMERAL_ROW.match(word) and len(cells) > 3:  # numerals: their character is known, each dialect's reading of it
+            cells += [""] * (first - len(cells))
+            cells[first:first + len(ours)] = [numeral_text(cells[3], column[2]) for column in columns.values()]
+            lines[k] = "|".join(cells)
+            continue
         if not re.fullmatch("[a-z]+", word) or len(cells) < 4 or not cells[3].isdigit() or int(cells[3]) != sections[word].total():
             continue  # key and numeral rows: their count is a sign count, not a word count
         cells += [""] * (first - len(cells))
@@ -285,11 +310,12 @@ def main():
         cells[first:first + len(ours)] = texts.values()
         texts[MODERN] = cell_text(word, modern_column, section, sounds, shares)
         fits = votes(word, columns, section, sounds, shares)
-        if fits is not None:
+        if filter_homonyms and fits is not None:
             cells[homonyms_position], lost = filtered_homonyms(cells[homonyms_position], supported_by(word, section, fits, shares, general))
             dropped += [f"{word}\t{cells[2]}\t{e}" for e in lost]
-        if is_generated(cells[modern_position]):
-            cells[modern_position] = texts[MODERN]
+        current = cells[modern_position].strip()
+        if current in EMPTY_CELLS or current in (written.get(word), texts[MODERN]):
+            cells[modern_position] = written_now[word] = texts[MODERN]
         else:
             kept += 1
         lines[k] = "|".join(cells)
@@ -299,6 +325,7 @@ def main():
             focus.append("\t".join([word, cells[1], cells[2], cells[3], str(section and SECTION_NAMES.get(section, section))]
                                    + [texts[name] for name in FOCUS_COLUMNS]))
     DICTIONARY.write_text("\n".join(lines))
+    WRITTEN.write_text(json.dumps(written_now, ensure_ascii=False, indent=0))
     FOCUS.write_text("clean endings (-ng, -ian, -uan): ending the same in Mandarin, Old Mandarin 1324, Tang, Cantonese\n"
                      + "\t".join(["EVA", "glyphs", "reading", "count", "section", *FOCUS_COLUMNS]) + "\n" + "\n".join(focus) + "\n"
                      + f"\ndropped from '{HOMONYMS}': fewer than {MIN_AGREEING} old dialects agree, no argument in homonyms.py, not {MIN_SECTION_LIFT}× more frequent in the section's texts than in {GENERAL_TEXT}\n"
