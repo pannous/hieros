@@ -17,6 +17,7 @@ from voynich_corpus import tokens
 SECTIONS = {"H": "herbal", "P": "pharma", "S": "stars", "B": "bath", "T": "text", "C": "cosmological", "A": "sky", "Z": "zodiac"}
 MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
 PREFIXED_FORMS = ("o", "qo")  # a bare syllable is also looked up with these prefixes
+MARKDOWN_BREAK = "  "  # every text line ends in a hard line break, as the repository's md-line-breaks hook writes it
 PLAIN_TOP = 12  # words per section in the page-order lists
 SECTION_PAGE = NOTE.parent.parent / "sections.md"  # our own words per section, with dictionary candidates (paper's clusters: topic-clusters.md)
 PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
@@ -76,7 +77,7 @@ def page_order_lists(words):
         page += [f"## {SECTIONS[section]} ({pages} pages, {own.total()} words)", "", "| EVA | glyphs | reading | count | candidates |", "|---|---|---|---|---|"]
         page += [f"| {' | '.join(split_cells(w))} | {shown(w)} | {own[w]} | {', '.join(meaning.get(w, [])) or syllable_candidates(w, meaning)} |" for w in tfidf[:PLAIN_TOP]]
         page += ["", "most frequent overall: " + " · ".join(f"{w} {glyphs(w)} {own[w]}" for w, _ in own.most_common(PLAIN_TOP)), ""]
-    SECTION_PAGE.write_text("\n".join(page))
+    SECTION_PAGE.write_text("\n".join(line + MARKDOWN_BREAK if line else line for line in page) + "\n")
     print()
 
 
