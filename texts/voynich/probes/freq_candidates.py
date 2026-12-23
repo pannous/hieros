@@ -80,7 +80,6 @@ ASPIRATED = {"K": "kʰ", "t": "tʰ", "p": "pʰ", "f": "pʰ"}  # the benched gall
 # wiggles the share comparison asks for (sound_shares.py, user 2026-12-23: test all four)
 WIGGLES = {"d also b-, l also n- (Min m > b, n > l)": {"similarity": {"onsets": {"N": {"b": 1}, "l": {"n": 1}}}},
            "bare consonant carries i/ɨ": {"similarity": {"vowels": {"": ("iɨ", 1.3)}}},
-           "final y nasal or open": {"similarity": {"codas": {"nasal": {"": 1, "i": .8, "u": .8}}}},
            "first-line p/f an opener": {"openers": True}}
 OPENER = re.compile(r"(?<!c)[pf](?!h)")
 openers_stripped = False  # set by a variant: the first p/f of a paragraph-first-line word is an opening sign, not a sound

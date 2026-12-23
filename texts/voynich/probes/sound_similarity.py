@@ -32,7 +32,7 @@ OUR_CODAS = ("ng", "n", "m")
 NO_MEDIAL_RHYMES = {"an"}  # 干 kan never had the i of 見 kjɛn (user 2026-12-23)
 MEDIAL_SIMILARITY = {"i": {"i": 1, "y": .7, "": .3, "u": .2}, "u": {"u": 1, "y": .5, "": .4, "i": .2}, "none": {"": 1, "i": .4, "u": .5, "y": .4}}
 CODA_SIMILARITY = {"n": {"n": 1, "ŋ": .7, "~": .8, "m": .6}, "ŋ": {"ŋ": 1, "n": .7, "~": .8, "m": .5}, "m": {"m": 1, "n": .6, "ŋ": .5, "~": .6},
-                   "nasal": {"n": 1, "ŋ": 1, "m": 1, "~": 1, "": .8, "i": .5, "u": .5},  # ⁿ: a nasal, or none heard
+                   "nasal": {"n": 1, "ŋ": 1, "m": 1, "~": 1, "": 1, "i": .8, "u": .8},  # ⁿ: a nasal or no ending (Dunhuang open 46 % = Voynich with y open, user 2026-12-23)
                    "open": {"": 1, "i": .8, "u": .8, "~": .4, "n": .2, "ŋ": .2, "m": .2},
                    "i": {"i": 1, "": .6, "u": .4}, "u": {"u": 1, "": .6, "i": .4}}
 MISSING = .05  # any pair no table names
