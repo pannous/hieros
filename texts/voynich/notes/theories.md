@@ -51,6 +51,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [negations and rain](theories/small_negations.md): 無 = dor (herbal and pharma, like 無毒 in drug books), 未 = dy, 雨 = oy; 不 has no p-word of its size  
 - [commonest characters](theories/frequent_words.md): 一 = or (Dunhuang ʔir) or ol, 人 = daiin, 上 = shdy, 也/下 = ar by size; 不 missing  
 - [d = m?](theories/d_as_m.md): m alone unlikely (dam, shares, Dunhuang 'b); d = all nasals m n ɲ fits the 10.4 % share; m gives herbal words 味 名 無 目  
+- [kaiin = qian?](theories/kaiin_qian.md): k = plain affricate, so kaiin = 錢 (recipe weight), 煎 (decoct), 前, 根, 斤; the kaiin family leans to recipes; 千 = chaiin  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
 ## Structure  
