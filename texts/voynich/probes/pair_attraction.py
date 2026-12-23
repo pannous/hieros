@@ -40,11 +40,12 @@ def summary(label, r):
 
 def voynich():
     toks = list(tokens())
-    words = [strip(t.word) for t in toks]
-    pairs = Counter((words[i], words[i + 1]) for i in range(len(toks) - 1)
-                    if (toks[i].folio, toks[i].line) == (toks[i + 1].folio, toks[i + 1].line))
-    r, _, _ = ratios(words, pairs, 50)
-    summary("Voynich", r)
+    for label, form in [("Voynich raw EVA", lambda w: w), ("Voynich prefixes stripped", strip)]:
+        words = [form(t.word) for t in toks]
+        pairs = Counter((words[i], words[i + 1]) for i in range(len(toks) - 1)
+                        if (toks[i].folio, toks[i].line) == (toks[i + 1].folio, toks[i + 1].line))
+        r, _, _ = ratios(words, pairs, 50)
+        summary(label, r)
 
 
 def chinese():

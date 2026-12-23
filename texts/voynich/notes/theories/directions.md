@@ -56,3 +56,4 @@ The user's idea: a listener who simplified or misheard would merge many characte
 | 黃帝內經 | 0.48 | 0.68 | 0.64 | |  
 - (C) Writing by sound closes most of the gap: the median rises from 0.32–0.48 to 0.56–0.68, and pairs below half drop from 52–63 % to 39–47 %. The rest of the way to 0.81 (30 %) fits a coarser ear or spelling than our model.  
 - So the Voynich's flat word order fits Chinese heard and written down by sound. It isn't evidence against Chinese.  
+- **Before or after our mapping? (user)** The 0.81 was raw EVA with only o-/qo-/y- stripped, and that stripping merges words too (8,247 → 6,659 distinct). **Raw EVA, untouched: median 0.60, below half 34 %.** That lies inside the Chinese-by-ear range (0.56–0.68, 39–47 %). So the factor 2 came mostly from our own prefix stripping. The unmapped Voynich text has the pair statistics of Chinese written by sound.  

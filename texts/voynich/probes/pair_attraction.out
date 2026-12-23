@@ -1,4 +1,5 @@
-Voynich pairs 300  median 0.81  within ±10 %   7%  below half  30%  above double  17%
+Voynich raw EVA pairs 178  median 0.60  within ±10 %   8%  below half  34%  above double   7%
+Voynich prefixes stripped pairs 300  median 0.81  within ±10 %   7%  below half  30%  above double  17%
 黃帝內經   pairs 300  median 0.48  within ±10 %   3%  below half  52%  above double  12%
         白虎 0 vs 0.00  朱雀 0 vs 0.00  北風 7 vs 0.14  東風 1 vs 0.11  南風 1 vs 0.13  西風 2 vs 0.11
 傷寒論    pairs  61  median 0.16  within ±10 %   2%  below half  62%  above double   8%
