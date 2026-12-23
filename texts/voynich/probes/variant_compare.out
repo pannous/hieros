@@ -1,0 +1,32 @@
+Variants compared (freq_candidates.py --compare-variants): the four wiggles from sound_shares.py and every other gallows assignment
+match = best character per Voynich syllable, averaged over tokens; Δov / Δρ = overlap / rank correlation minus the shuffled control; means over the 6 old varieties without Old Mandarin
+
+variant                                       match     Δov      Δρ |       Min        Wu      Tang Cantonese     Hakka       Min
+d also b-, l also n- (Min m > b, n > l)       0.889  +0.000  +0.000 |     0.861     0.860     0.873     0.867     0.935     0.939
+final y nasal or open                         0.884  -0.000  +0.000 |     0.835     0.868     0.873     0.867     0.940     0.924
+gallows t=f p=t f=p                           0.883  -0.002  -0.004 |     0.836     0.862     0.875     0.867     0.935     0.923
+gallows t=f f=t                               0.883  -0.004  -0.007 |     0.835     0.862     0.874     0.867     0.935     0.923
+gallows p=f f=p                               0.882  -0.001  -0.002 |     0.835     0.860     0.874     0.867     0.935     0.923
+first-line p/f an opener                      0.882  -0.000  +0.005 |     0.834     0.859     0.873     0.868     0.936     0.923
+canonical                                     0.882  -0.000  -0.000 |     0.835     0.860     0.873     0.867     0.935     0.922
+bare consonant carries i/ɨ                    0.882  +0.000  +0.000 |     0.834     0.860     0.873     0.867     0.935     0.922
+gallows t=p p=f f=t                           0.881  -0.005  -0.007 |     0.834     0.861     0.871     0.867     0.935     0.922
+gallows t=p p=t                               0.881  -0.004  -0.003 |     0.834     0.860     0.871     0.867     0.935     0.922
+gallows k=f t=K p=t f=p                       0.881  -0.004  -0.007 |     0.836     0.863     0.875     0.862     0.929     0.923
+gallows k=f t=K f=t                           0.881  -0.005  -0.009 |     0.836     0.863     0.874     0.862     0.929     0.923
+gallows k=f p=K f=p                           0.880  -0.001  -0.004 |     0.836     0.864     0.873     0.860     0.925     0.923
+gallows k=t t=K p=f f=p                       0.880  -0.001  -0.002 |     0.835     0.858     0.871     0.862     0.929     0.922
+gallows k=f f=K                               0.880  -0.001  -0.000 |     0.835     0.864     0.872     0.860     0.925     0.923
+gallows k=t t=K                               0.879  -0.000  +0.000 |     0.835     0.858     0.870     0.862     0.929     0.922
+gallows k=f t=p p=K f=t                       0.879  -0.006  -0.008 |     0.834     0.865     0.870     0.859     0.925     0.922
+gallows k=t t=f p=K f=p                       0.879  -0.000  -0.000 |     0.835     0.861     0.871     0.860     0.926     0.922
+gallows k=f t=p p=t f=K                       0.879  -0.005  -0.002 |     0.834     0.864     0.870     0.859     0.925     0.922
+gallows k=t t=f f=K                           0.879  -0.000  +0.002 |     0.835     0.861     0.869     0.860     0.925     0.922
+gallows k=p t=K p=f f=t                       0.878  -0.006  -0.010 |     0.833     0.859     0.866     0.861     0.929     0.921
+gallows k=p t=K p=t                           0.878  -0.005  -0.007 |     0.833     0.858     0.866     0.861     0.929     0.921
+gallows k=t t=p p=K                           0.878  -0.001  +0.001 |     0.834     0.860     0.867     0.859     0.926     0.921
+gallows k=p t=f p=K f=t                       0.878  -0.006  -0.010 |     0.834     0.862     0.865     0.859     0.925     0.921
+gallows k=t t=p p=f f=K                       0.878  -0.002  +0.002 |     0.833     0.860     0.866     0.859     0.925     0.921
+gallows k=p t=f p=t f=K                       0.877  -0.005  -0.004 |     0.833     0.861     0.865     0.859     0.925     0.921
+gallows k=p p=K                               0.877  -0.003  -0.003 |     0.833     0.860     0.864     0.859     0.925     0.921
+gallows k=p p=f f=K                           0.877  -0.003  -0.001 |     0.833     0.860     0.864     0.859     0.925     0.921
