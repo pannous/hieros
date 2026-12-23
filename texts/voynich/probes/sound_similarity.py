@@ -21,7 +21,7 @@ CONSONANT_EAR = {k: v for k, v in EAR.items() if k not in VOWEL_FEATURES}  # the
 VOWEL_CLASSES = {"a": ("a", 1.7), "ə": ("əɨ", 1.6), "e": ("əɨ", 1.6), "E": ("ei", 1.3), "o": ("o", 1.3), "U": ("uo", 1.3), "u": ("u", 1.3),
                  "i": ("i", 1.3), O_SOUND: ("iuo", 1.6), "y": ("y", 1.3), "ᵊ": ("ə", 2.2), "Uᵊ": ("uo", 1.6), "": ("iəu", 2.2)}
 # after a medial the ear merges more: u + a/o (ua, uo), i + a/ɛ (ian, iɛn: Old Mandarin 賢 xjɛn)
-MEDIAL_TARGETS = {("u", "a"): "ao", ("i", "a"): "aɛ", ("i", "e"): "eɛ"}  # after i, our e is front: ien = iɛn
+MEDIAL_TARGETS = {("u", "a"): "ao", ("i", "a"): "aɛe", ("i", "e"): "aɛe"}  # pinyin ian is said [iɛn] (Wade-Giles nien): ian = ien
 MEDIAL_AS_VOWEL = .8  # their medial heard as our vowel: 花 hua as hu, 一 jat as i
 PREFIX_CONFIDENCE = {"(qo)": .9, O_SOUND: .8}  # a match found only after stripping a prefix counts less (user 2026-12-23)
 VOWEL_TOKENS = sorted(VOWEL_CLASSES, key=len, reverse=True)

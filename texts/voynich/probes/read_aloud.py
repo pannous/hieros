@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Read Voynich lines aloud with the current sound mapping (notes/beliefs.md → Current sound mapping).
 Prints per line: Voynich Unicode glyphs, EVA, reading. Vowels: a = a, o = ᴵ (v or y + i), e = ə/u, ee = e/i, eo = o (systematic match, beliefs.md).
-Usage: read_aloud.py FOLIO [FOLIO ...] [--lines N]"""
+--ipa adds a line in IPA, where every letter class shows the whole range of sounds it stands for (IPA_WARNING).
+Usage: read_aloud.py FOLIO [FOLIO ...] [--lines N] [--key KEY] [--ipa]"""
 import argparse
 import ast
 import re
@@ -39,12 +40,12 @@ INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in 
 VOWELS = {"a": "a", "ai": "ia", "o": O_SOUND, "e": "ə", "ee": E_OR_I, "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps); ai = ia, the a/i flip as in aiin = ian (user 2026-12-23)
 SYLLABLE_BREAK = "·"
 # word endings read as one rhyme (sound_classes.py coda_rhymes, consolidated with the user 2026-12-21); longest first
-RHYME_ENDINGS = [(("ee", "dy"), E_OR_I + "ng"), (("e", "dy"), "eng"), (("o", "dy"), O_AFTER_CONSONANT + "ng"), (("a", "iin"), "ien"),
+RHYME_ENDINGS = [(("ee", "dy"), E_OR_I + "ng"), (("e", "dy"), "eng"), (("o", "dy"), O_AFTER_CONSONANT + "ng"), (("a", "iin"), "ian"),
                  (("a", "in"), "uan"), (("g",), "uang")]  # pinyin spelling (user 2026-12-23); eedy = E + ng, uang dropped as too rare (user 2026-12-23)
 BARE_NG = "iang"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
-ZERO_ONSET = {"ia": "ya", "ian": "yan", "ien": "yen", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
-# keys (user 2026-12-23): canonical reads the EVA as written (aiin = ien: a and i are both vowel signs); the others are the
+ZERO_ONSET = {"ia": "ya", "ian": "yan", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
+# keys (user 2026-12-23): canonical = aiin as pinyin ian, which is said [iɛn] (Wade-Giles nien): ian and ien are one sound; the others are the
 # wiggles the sound similarity asks for to fit one variety (freq_candidates.py --dialect-fit, notes/theories/sloppy_dialects.md)
 CANONICAL = "canonical"
 LIQUID_OR_NASAL = "L"  # n, l or m: Min merges n- and l-
@@ -66,6 +67,27 @@ def use_key(name):
     RHYME_ENDINGS[:] = [(ending, rhymes.get(ending, sound)) for ending, sound in _CANONICAL_TABLES["rhymes"]]
     ZERO_ONSET.clear()
     ZERO_ONSET.update(_CANONICAL_TABLES["zero"] | {sound: "y" + sound for sound in rhymes.values() if sound.startswith("i")})  # pinyin ing = ying
+
+
+# IPA mode (user 2026-12-23): a range per letter class, never one value; the warning goes with every IPA output
+IPA_WARNING = ("IPA here is a range of sounds per letter class, not a reconstruction: the values are uncertain, and the language "
+               "behind the script may have shifted its sounds consistently over the centuries without anyone noticing.")
+IPA_SOUNDS = {PLAIN_AFFRICATE_OR_K + ASPIRATION_MARK: "kʰ~tsʰ~tɕʰ", PLAIN_AFFRICATE_OR_K: "k~g~ts~tɕ~tʂ", BREATHY: "x~h~tsʰ~tɕʰ",
+              SIBILANT: "s~ʂ~ɕ", SIBILANT_SH: "s~ʂ~ɕ", NASAL_ONSET + ASPIRATION_MARK: "n~m", NASAL_ONSET: "n~m", LIQUID_OR_NASAL: "n~l~m",
+              "ng": "ŋ", E_OR_I: "e~i", O_AFTER_CONSONANT: "u~o", "e": "ə", "ᵊ": "ə", O_SOUND: "(ʋ~j)i", "y": "j", FINAL_Y: "(n~ŋ~m)",
+              "iang": "iaŋ", "yang": "jaŋ", "ian": "i{a~ɛ}n", "yan": "j{a~ɛ}n", "ᵑ": "(ŋ)", "ˡ": "(p~t~k~ʔ)", "ᵗ": "(p~t~k~ʔ)", "ʳ": "", SYLLABLE_BREAK: "."}
+IPA_UNITS = sorted(IPA_SOUNDS, key=len, reverse=True)
+
+
+def ipa(word):
+    """the reading in IPA, ranges in braces"""
+    reading, out = read(word), []
+    while reading:
+        unit = next((u for u in IPA_UNITS if reading.startswith(u)), reading[0])
+        sound = IPA_SOUNDS.get(unit, unit)
+        out.append(f"{{{sound}}}" if "~" in sound and sound[0] not in "(ij" else sound)
+        reading = reading[len(unit):]
+    return "/" + "".join(out) + "/"
 
 
 FOREIGN_MIN_SYLLABLES = 3  # user 2026-12-21: such words are foreign to Chinese (names, loanwords)
@@ -223,8 +245,11 @@ def main():
     parser.add_argument("folios", nargs="+")
     parser.add_argument("--lines", type=int, default=5)
     parser.add_argument("--key", choices=KEYS, default=CANONICAL, help="reading key (canonical, or the wiggles for one variety)")
+    parser.add_argument("--ipa", action="store_true", help="add the reading in IPA, as ranges")
     args = parser.parse_args()
     use_key(args.key)
+    if args.ipa:
+        print(IPA_WARNING)
     glyph = eva_to_unicode()
     lines = defaultdict(list)
     for t in tokens():
@@ -238,6 +263,8 @@ def main():
             print("  " + " ".join("".join(glyph.get(c, c) for c in w) for w in words))
             print("  " + " ".join(words))
             print("  " + " ".join(glossed(w) for w in words))
+            if args.ipa:
+                print("  " + " ".join(ipa(w) for w in words))
 
 
 if __name__ == "__main__":
