@@ -18,7 +18,7 @@ PREFIX_SOUNDS = {"o": O_SOUND}  # the others stay unread, in brackets
 ASPIRATION = "ch"  # 󿐌󿐏 is aspiration (user 2026-12-21): after a consonant it aspirates it (pch = pʰ, like the bench of cph);
 # alone it is the breathy onset: h or an aspirated affricate (pinyin h/ch/q/c; earlier tsʰ, tɕ); k holds g/k + j/zh/z
 ASPIRATION_MARK = "ʰ"
-NASAL_ONSET = "nᵈ"  # d 󿐉: n- or m-, printed as the post-stopped nasal of Late Tang northwestern Chinese (user 2026-12-21; earlier N)
+NASAL_ONSET = "N"  # d 󿐉: n- or m-, the usual capital for an unspecified nasal, like the other collapsed classes (user 2026-12-23; was nᵈ, the Late Tang post-stopped nasal)
 # collapsed sound classes are written as capitals (archiphonemes, user 2026-12-23): one letter, several possible sounds
 PLAIN_AFFRICATE_OR_K = "K"  # k, g, ts, tɕ, tʂ
 BREATHY = "H"  # h, x, tsʰ, tɕʰ

@@ -31,7 +31,7 @@ def main():
     words = sorted(set(meaning) | {w for w, _ in counts.most_common(MOST_FREQUENT)}, key=lambda w: -counts[w])
     rows = ["# Voynich dictionary (tentative)",
             "Written by probes/dictionary.py from homonyms.py WORDS and CERTAINTY; edit there and rerun. Everything here is speculative. Marks per gloss: no mark = best lead, **~** possible, **?** long shot. — = no candidate yet.  ",
-            "Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/ʂ/ɕ, E = e/i, nᵈ = n or m), rhymes in pinyin.", "",
+            "Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/ʂ/ɕ, E = e/i, N = n or m), rhymes in pinyin.", "",
             "| EVA | glyphs | reading | count | where | candidates |", "|---|---|---|---|---|---|"]
     for w in words:
         where = ", ".join(SECTION_NAMES.get(s, s) for s, _ in sections[w].most_common(SECTIONS_SHOWN))
