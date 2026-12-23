@@ -118,6 +118,7 @@ WORDS = {
     "紅": (["chody", "cheody"], "red; Hakka/Cantonese hung; herbal colour", "eyeball 2026-12-23, round 2"),
     "暗": (["am"], "dark; Cantonese am", "eyeball 2026-12-23, round 2"),
     "花": (["char"], "flower; Cantonese faa, Hakka fa; herbal", "eyeball 2026-12-23, round 2"),
+    "化": (["char"], "change, transform; same sound as 花 everywhere (Min/Wu hua, Cantonese faa, Tang χwa)", "user 2026-12-23 glide question"),
     "茶": (["char"], "tea; ch = tsʰ", "eyeball 2026-12-23, round 2"),
     "毒": (["otol", "qotol"], "poison; MC duk; 無毒 dor/dol otol never occurs (0 vs 0.6)", "eyeball 2026-12-23, round 2"),
     "粟": (["sol"], "millet; MC sjowk", "eyeball 2026-12-23, round 2"),
