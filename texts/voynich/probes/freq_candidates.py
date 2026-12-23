@@ -40,10 +40,7 @@ ROMANIZED = ("C", "n")  # their tables write ng as ŋ; shown again as the romani
 # the user's column of candidate homonyms keeps only characters most old dialects agree on, or that the context argues for
 # (user 2026-12-23): listed in homonyms.py under this spelling with a standing (section, picture or theory note)
 HOMONYMS = "comment / candidate homonyms"
-MIN_AGREEING = 4  # of the seven old varieties
-# or the context: fits in a few old varieties and is far more frequent in the word's section texts than in general text
-MIN_CONTEXT_AGREEING, MIN_SECTION_LIFT, MIN_SECTION_SHARE = 2, 5, 1.0  # share per 10k
-GENERAL_TEXT = "西遊記"
+MIN_AGREEING = 1  # of the seven old varieties: one fitting dialect is enough (user 2026-12-23; four dropped 上 under shody)
 NUMERAL_ROW = re.compile(r"\d")
 FILTER_FLAG = "--filter-homonyms"
 FOCUS_COLUMNS = [VARIETY_NAMES["O"], VARIETY_NAMES["T"], VARIETY_NAMES["C"], MODERN]
@@ -223,13 +220,9 @@ def votes(word, columns, section, sounds, shares):
     return Counter(c for variety, ranks, _ in columns.values() for c in candidates(syllables[0], section, variety, ranks, sounds, shares))
 
 
-def supported_by(word, section, fits, shares, general):
-    """character → True when most old varieties agree, homonyms.py argues for it, or its section's texts single it out"""
-    def supported(c):
-        share = shares.get(section, {}).get(c, 0)
-        stands_out = share >= MIN_SECTION_SHARE and share >= MIN_SECTION_LIFT * general.get(c, 0)
-        return fits[c] >= MIN_AGREEING or by_context(word, c) or (fits[c] >= MIN_CONTEXT_AGREEING and stands_out)
-    return supported
+def supported_by(word, fits):
+    """character → True when enough old varieties fit it or homonyms.py argues for it"""
+    return lambda c: fits[c] >= MIN_AGREEING or by_context(word, c)
 
 
 def by_context(word, character):
@@ -290,8 +283,6 @@ def main():
     header[first:first + len(ours)] = list(columns)
     modern_position, homonyms_position = header.index(MODERN), header.index(HOMONYMS)
     dropped = []
-    general_counts = Counter("".join(HAN.findall(body(TEXTS[GENERAL_TEXT]))))
-    general = {c: 10_000 * n / general_counts.total() for c, n in general_counts.items()}
     lines[0] = "|".join(header)
     filled, kept, focus = 0, 0, []
     for k, line in enumerate(lines[1:], 1):
@@ -311,7 +302,7 @@ def main():
         texts[MODERN] = cell_text(word, modern_column, section, sounds, shares)
         fits = votes(word, columns, section, sounds, shares)
         if filter_homonyms and fits is not None:
-            cells[homonyms_position], lost = filtered_homonyms(cells[homonyms_position], supported_by(word, section, fits, shares, general))
+            cells[homonyms_position], lost = filtered_homonyms(cells[homonyms_position], supported_by(word, fits))
             dropped += [f"{word}\t{cells[2]}\t{e}" for e in lost]
         current = cells[modern_position].strip()
         if current in EMPTY_CELLS or current in (written.get(word), texts[MODERN]):
@@ -328,7 +319,7 @@ def main():
     WRITTEN.write_text(json.dumps(written_now, ensure_ascii=False, indent=0))
     FOCUS.write_text("clean endings (-ng, -ian, -uan): ending the same in Mandarin, Old Mandarin 1324, Tang, Cantonese\n"
                      + "\t".join(["EVA", "glyphs", "reading", "count", "section", *FOCUS_COLUMNS]) + "\n" + "\n".join(focus) + "\n"
-                     + f"\ndropped from '{HOMONYMS}': fewer than {MIN_AGREEING} old dialects agree, no argument in homonyms.py, not {MIN_SECTION_LIFT}× more frequent in the section's texts than in {GENERAL_TEXT}\n"
+                     + f"\ndropped from '{HOMONYMS}': fits fewer than {MIN_AGREEING} old dialects, no argument in homonyms.py\n"
                      + "\n".join(dropped) + "\n")
     print(f"{filled} words filled in {DICTIONARY.name}; {kept} cells the user typed in '{MODERN}' kept")
 
