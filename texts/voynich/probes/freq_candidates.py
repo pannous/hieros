@@ -3,7 +3,7 @@
 Our reading of each syllable becomes a pattern (onset class, rhyme, ending class) and is matched against the common
 characters of dicts/chinese.freq.tsv in modern Mandarin and in varieties near 1400 (Old Mandarin 1324, Min 1604, Wu 1853,
 Tang) plus the southern varieties that keep old endings (Cantonese, Hakka, Min, Wu). -l needs a stopped syllable, -r an open one.
-Ranked by frequency and by the medical text that fits the word's typical section (tf-idf outlier); the best four are kept.
+Only characters found in the old medical texts; ranked by frequency and by the medical text that fits the word's typical section (tf-idf outlier); the best four are kept.
 usage: PYTHONPATH=. python3 freq_candidates.py   (writes the last column of dictionary.tsv, prints a summary)"""
 import math
 import re
@@ -135,10 +135,11 @@ def shown(found, n):
 
 
 def main():
-    chars = frequency_list()
+    shares = text_shares()
+    classical = set().union(*shares.values())
+    chars = {c: v for c, v in frequency_list().items() if c in classical}  # modern-only words (的 们 她) are not in the old medical texts
     tables = {v: readings(t) for v, t in VARIETIES.items()}
     sounds = {c: {"M": plain(p.split("/")[0], "M")} | {v: plain(table[c], v) for v, table in tables.items() if table.get(c)} for c, (_, p) in chars.items()}
-    shares = text_shares()
     sections, totals = defaultdict(Counter), Counter()
     for t in tokens():
         sections[t.word][t.I] += 1
