@@ -40,6 +40,9 @@ WORDS = {
     "風": (["pchedy", "fchedy", "pody"], "wind; pchedy = pʰəŋ if ch aspirates, 36 times, mostly baths and recipes", "user's idea, theories/p_words.md"),
     "佛": (["pol", "fol"], "Buddha; pol = pot/pok if final l is an old stop", "user's idea, theories/p_words.md"),
     "不": (["pol", "par", "opar"], "not", "user's idea, theories/p_words.md"),
+    "無": (["dor", "do", "dol"], "not have, without; 無毒 'not poisonous' 40 times in the 本草; dor and dol lean to herbal and pharma pages", "user's question, theories/small_negations.md"),
+    "未": (["dy"], "not yet; dy = m + i if final y is open", "user's question, theories/small_negations.md"),
+    "雨": (["oy", "qoy", "or"], "rain; 0.1–0.7 per 1000 characters, so about 4–27 Voynich words", "user's question, theories/small_negations.md"),
     "元": (["yaiin", "ain", "oain", "qoain"], "origin, first; the Yuan dynasty; also 原 圓 園 遠 願", "user's question; y- = ŋ, ain = uan, aiin = ian"),
 }
 READING_FIXES = {("Tang", "湯"): "tʰaŋ"}
