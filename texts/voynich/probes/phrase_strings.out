@@ -1,0 +1,74 @@
+Spoken multi-syllable strings of 1200–1400 (爲甚麼, 做麼个, 這箇 …) against long Voynich words (user 2026-12-23: loans are
+match: mean similarity ≥ 0.6; tokens = Voynich tokens of matching words; percentile = share of 200 random phrases of the same length (from the 1500 most frequent old characters) that match fewer tokens. Varieties: N Min 1604 (IPA), W Wu 1853 (IPA), T Tang (IPA), C Cantonese (jyutping), K Hakka (IPA), n Min today (Tâi-lô)
+
+control, 2 syllables: median 1 tokens, 90th percentile 98
+control, 3 syllables: median 0 tokens, 90th percentile 0
+
+## why
+phrase   tokens  pct  best words (EVA glyphs, our reading, similarity, variety, count)
+爲甚麼           0   0%  
+做甚麼           0   0%  
+做麼个           0   0%  
+爲甚物           0   0%  
+爲啥            2  52%  chosar 󿐌󿐏󿐔󿐊󿐐󿐃 HU·Saʳ 0.75 W ×2
+點解            0   0%  
+爲乜           51  86%  odar 󿐔󿐉󿐐󿐃 ᴵ·Naʳ 1.00 T ×24; oda 󿐔󿐉󿐐 ᴵ·Na 1.00 T ×1; eeedar 󿐆󿐆󿐆󿐉󿐐󿐃 iː·Naʳ 1.00 T ×1
+
+## what / who
+phrase   tokens  pct  best words (EVA glyphs, our reading, similarity, variety, count)
+甚麼            0   0%  
+甚物            0   0%  
+麼个            0   0%  
+乜嘢         —  no old reading for 嘢
+甚麼人           0   0%  
+甚人            0   0%  
+啥人           11  68%  sary 󿐊󿐐󿐃󿐗 Sa·riⁿ 0.75 W ×10; osary 󿐔󿐊󿐐󿐃󿐗 Sa·riⁿ 0.60 W ×1
+
+## how
+phrase   tokens  pct  best words (EVA glyphs, our reading, similarity, variety, count)
+怎麼            0   0%  
+怎生            0   0%  
+怎地            0   0%  
+如何           58  86%  ochor 󿐔󿐌󿐏󿐔󿐃 ᴵ·HUʳ 1.00 n ×6; ocho 󿐔󿐌󿐏󿐔 ᴵ·HU 1.00 n ×2; ofor 󿐔󿐠󿐔󿐃 ᴵ·fUʳ 1.00 n ×1
+恁地            0   0%  
+這般            0   0%  
+那般            0   0%  
+
+## this / that / one
+phrase   tokens  pct  best words (EVA glyphs, our reading, similarity, variety, count)
+這箇            1  44%  cheekeo 󿐌󿐏󿐆󿐆󿐢󿐆󿐔 HE·Ko 0.63 C ×1
+那箇            0   0%  
+一箇          563 100%  okar 󿐔󿐢󿐐󿐃 ᴵ·Kaʳ 0.89 K ×140; okor 󿐔󿐢󿐔󿐃 ᴵ·KUʳ 0.89 C ×35; okeor 󿐔󿐢󿐆󿐔󿐃 ᴵ·Koʳ 0.89 C ×20
+這裡            3  56%  okeely 󿐔󿐢󿐆󿐆󿐚󿐗 KE·liⁿ 0.72 n ×1; qolkeeoly 󿐝󿐔󿐚󿐢󿐆󿐆󿐔󿐚󿐗 KEU·liⁿ 0.69 n ×1; keedor 󿐢󿐆󿐆󿐉󿐔󿐃 KE·NUʳ 0.69 C ×1
+那裡          103  92%  daly 󿐉󿐐󿐚󿐗 Na·liⁿ 0.89 n ×31; dalor 󿐉󿐐󿐚󿐔󿐃 Na·lUʳ 0.89 C ×7; dalchy 󿐉󿐐󿐚󿐌󿐏󿐗 Na·lʰiⁿ 0.89 n ×4
+甚處            0   0%  
+何處           57  86%  chokcho 󿐌󿐏󿐔󿐢󿐌󿐏󿐔 HU·KʰU 1.00 n ×2; chochor 󿐌󿐏󿐔󿐌󿐏󿐔󿐃 HU·HUʳ 1.00 n ×2; fochor 󿐠󿐔󿐌󿐏󿐔󿐃 fU·HUʳ 1.00 n ×1
+
+## verbs and particles
+phrase   tokens  pct  best words (EVA glyphs, our reading, similarity, variety, count)
+不曾            6  62%  pokeey 󿐡󿐔󿐢󿐆󿐆󿐗 pU·KEⁿ 1.00 N ×1; pochey 󿐡󿐔󿐌󿐏󿐆󿐗 pU·Həⁿ 0.78 K ×1; fchoky 󿐠󿐌󿐏󿐔󿐢󿐗 fʰU·Kiⁿ 0.77 N ×1
+不得            0   0%  
+不是            1  44%  peshy 󿐡󿐆󿐊󿐏󿐗 pə·Šiⁿ 0.67 W ×1
+便是            0   0%  
+只是           18  76%  qokeshe 󿐝󿐔󿐢󿐆󿐊󿐏󿐆 Kə·Šə 0.90 W ×1; keshey 󿐢󿐆󿐊󿐏󿐆󿐗 Kə·Šəⁿ 0.89 W ×1; kesey 󿐢󿐆󿐊󿐆󿐗 Kə·Səⁿ 0.89 W ×1
+卻是           16  74%  qokeshe 󿐝󿐔󿐢󿐆󿐊󿐏󿐆 Kə·Šə 0.74 W ×1; keshey 󿐢󿐆󿐊󿐏󿐆󿐗 Kə·Šəⁿ 0.74 W ×1; kesey 󿐢󿐆󿐊󿐆󿐗 Kə·Səⁿ 0.74 W ×1
+沒有            1  44%  defo 󿐉󿐆󿐠󿐔 Nə·fU 0.74 W ×1
+無有            2  52%  fochor 󿐠󿐔󿐌󿐏󿐔󿐃 fU·HUʳ 0.74 W ×1; pochor 󿐡󿐔󿐌󿐏󿐔󿐃 pU·HUʳ 0.62 W ×1
+曉得           46  84%  chotal 󿐌󿐏󿐔󿐣󿐐󿐚 HU·taˡ 1.00 C ×8; cheeta 󿐌󿐏󿐆󿐆󿐣󿐐 HE·ta 0.89 C ×1; chotar 󿐌󿐏󿐔󿐣󿐐󿐃 HU·taʳ 0.84 C ×11
+知道            0   0%  
+不知            2  52%  pokeey 󿐡󿐔󿐢󿐆󿐆󿐗 pU·KEⁿ 0.89 K ×1; fchoky 󿐠󿐌󿐏󿐔󿐢󿐗 fʰU·Kiⁿ 0.69 K ×1
+
+## people and things
+phrase   tokens  pct  best words (EVA glyphs, our reading, similarity, variety, count)
+自家           43  84%  chekar 󿐌󿐏󿐆󿐢󿐐󿐃 Hə·Kaʳ 1.00 K ×10; shekar 󿐊󿐏󿐆󿐢󿐐󿐃 Šə·Kaʳ 0.84 W ×2; chekal 󿐌󿐏󿐆󿐢󿐐󿐚 Hə·Kaˡ 0.84 K ×12
+我們            1  44%  odchey 󿐔󿐉󿐌󿐏󿐆󿐗 ᴵ·Nʰəⁿ 0.61 W ×1
+你們            0   0%  
+先生            0   0%  
+師父           11  68%  shocho 󿐊󿐏󿐔󿐌󿐏󿐔 ŠU·HU 1.00 N ×1; shofol 󿐊󿐏󿐔󿐠󿐔󿐚 ŠU·fUˡ 0.84 N ×1; shochol 󿐊󿐏󿐔󿐌󿐏󿐔󿐚 ŠU·HUˡ 0.84 N ×1
+東西            0   0%  
+多少           24  78%  tokol 󿐣󿐔󿐢󿐔󿐚 tU·KUˡ 0.84 n ×1; toky 󿐣󿐔󿐢󿐗 tU·Kiⁿ 0.80 n ×2; toshy 󿐣󿐔󿐊󿐏󿐗 tU·Šiⁿ 0.80 C ×1
+幾多            0   0%  
+一般          109  92%  opcheey 󿐔󿐡󿐌󿐏󿐆󿐆󿐗 ᴵ·pʰEⁿ 0.77 W ×5; opcheedy 󿐔󿐡󿐌󿐏󿐆󿐆󿐉󿐗 ᴵ·pʰEng 0.77 W ×3; opam 󿐔󿐡󿐐󿐄 ᴵ·pam 0.77 n ×3
+一樣          122  92%  oeedy 󿐔󿐆󿐆󿐉󿐗 ᴵ·Eng 0.89 T ×8; ochy 󿐔󿐌󿐏󿐗 ᴵ·Hiⁿ 0.89 W ×5; ocheey 󿐔󿐌󿐏󿐆󿐆󿐗 ᴵ·HEⁿ 0.89 W ×3
+
+characters no old table reads: 嘢
