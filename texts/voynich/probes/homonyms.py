@@ -45,7 +45,8 @@ WORDS = {
     "西": (["sy", "osy", "sey"], "west; Min sai, Hakka si, Cantonese sai, Dunhuang se; final y = vowel", "user's question, theories/directions.md"),
     "度": (["oteo", "oteeo"], "degree; 30 to a zodiac sign", "new idea, from the zodiac pages"),
     "周": (["cho"], "circuit; in choteey = 周天, the full circle of the sky", "new idea, only as first part, theories/planet_labels.md"),
-    "大": (["dar", "dal", "dair"], "big; in darchedy = 大星, big star", "user's idea, theories/da_big.md"),
+    "大": (["dar", "dal", "dair"], "big; in darchedy = 大星, big star; needs a true d-, but d = N in our key (no dialect has a nasal 大)", "user's idea, theories/da_big.md"),
+    "麻": (["dar", "dal"], "hemp, sesame; d = m, MC ma, all dialects ma; a recipe and herbal word (麻黃, 麻子仁)", "sound fits the key, 2026-12-23"),
     "那": (["dar", "dal", "da"], "that; the reading of da by our key, d = n", "open, theories/da_big.md"),
     "也": (["ar", "al"], "also; closes a sentence", "best idea for ar, theories/small_words.md"),
     "下": (["ar", "al"], "under, down", "second idea for ar, theories/small_words.md"),
@@ -72,7 +73,7 @@ WORDS = {
 # how sure we are of each character, as dictionaries of half-read scripts mark a gloss. The whole dictionary is speculative,
 # so the marks start one step lighter (user 2026-12-23): no mark = best lead, ~ possible, ? long shot
 PROBABLE, POSSIBLE, SPECULATIVE = "", "~", "?"
-CERTAINTY = {c: PROBABLE for c in "天東風元年"} | {c: POSSIBLE for c in "月兩水星本錢根宮大也一唔五午黃南北西無"}
+CERTAINTY = {c: PROBABLE for c in "天東風元年"} | {c: POSSIBLE for c in "月兩水星本錢根宮也一唔五午黃南北西無"}
 READING_FIXES = {("Tang", "湯"): "tʰaŋ"}
 SHOWN_SAME, SHOWN_NEAR, SHOWN_PAIRS, MIN_PAIR, MIN_CHINESE, GLOSS_LENGTH = 9, 9, 6, 4, 3, 22
 SEED, RANDOM_DEALS = 1, 2000
