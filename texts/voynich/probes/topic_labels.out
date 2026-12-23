@@ -1,0 +1,197 @@
+# Copy-free tests by meaning (user 2026-12-23: "lining up passages would assume one has an identical copy … other ways forward?").
+
+## A  section topic words against Chinese subject characters
+
+Chinese subjects (40 characters each): herbal: 味主名治生谷平毒久一輕苦澤益身服寒除山辛痹鬼瘡老殺溫川瘕蟲石目惡邪破臟甘女熱子腫; recipes: 兩汗升二三湯去服發便利若方一微加半七四浮解草自吐枝愈煩藥八麻當煮欲附桂溫六脈參緊; sky: 天日月星辰宿斗年歲春夏秋冬時晦朔望昏旦夜角亢氐房心尾箕牛女虛危室壁奎婁胃昴畢參井鬼柳; bath: 水浴湯洗沐浸漬淋溫熱寒冷泉池身體骨肉皮膚血氣汗經脈腹胞胎產乳腰足手頭面目口陰子
+
+| section | pages | own subject | herbal | recipes | sky | bath | excess | null mean ± sd | z |
+|---|---|---|---|---|---|---|---|---|---|
+| herbal A | 95 | herbal | 0.730 | 0.641 | 0.794 | 0.853 | -0.033 | +0.026 ± 0.041 | -1.4 |
+| herbal B | 32 | herbal | 0.830 | 0.698 | 0.752 | 0.742 | +0.100 | +0.017 ± 0.051 | +1.6 |
+| pharma A | 16 | herbal | 0.854 | 0.749 | 0.799 | 0.807 | +0.069 | +0.019 ± 0.036 | +1.4 |
+| recipes B | 23 | recipes | 0.798 | 0.802 | 0.909 | 0.762 | -0.021 | -0.045 ± 0.052 | +0.5 |
+| bath B | 19 | bath | 0.754 | 0.764 | 0.769 | 0.747 | -0.015 | -0.010 ± 0.038 | -0.1 |
+| sky (zodiac, astro, cosmo) | 13 | sky | 0.762 | 0.667 | 0.709 | 0.817 | -0.039 | +0.047 ± 0.048 | -1.8 |
+
+Mean z over the 6 sections: +0.01 (rows share pages and words, so not independent)
+
+### Best pairs: each section's enriched words with their best character of the own subject
+
+**herbal A** → herbal
+
+| EVA | glyphs | reading | character | fit | readings |
+|---|---|---|---|---|---|
+| qokchy | 󿐝󿐔󿐢󿐌󿐏󿐗 | (qo)Kʰiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| kchy | 󿐢󿐌󿐏󿐗 | Kʰiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| chor | 󿐌󿐏󿐔󿐃 | HUʳ | 除 | 1.00 | Hakka tʃʰu Min tu Wu dzʮ Cantonese ceoi Tang ɖˠɨ Dunhuang tɕi |
+| cho | 󿐌󿐏󿐔 | HU | 除 | 1.00 | Hakka tʃʰu Min tu Wu dzʮ Cantonese ceoi Tang ɖˠɨ Dunhuang tɕi |
+| shy | 󿐊󿐏󿐗 | Šiⁿ | 辛 | 1.00 | Hakka sin Min sin Wu siŋ Cantonese san Tang sʲin Dunhuang sim |
+| chy | 󿐌󿐏󿐗 | Hiⁿ | 輕 | 1.00 | Hakka kʰiaŋ Min kʰin Wu cʰiʌŋ Cantonese hiŋ Tang kʲʰaŋ Dunhuang kʰjeŋ |
+| d | 󿐉 | N | 目 | 1.00 | Hakka muk Min bak Wu mɑk Cantonese muk Tang mɨwk Dunhuang ɦbog |
+| qoty | 󿐝󿐔󿐣󿐗 | (qo)tiⁿ | 澤 | 1.00 | Hakka tsʰet Min tik Wu dzʌʔ Cantonese zaak Tang ɖak |
+| oty | 󿐔󿐣󿐗 | ᴵtiⁿ | 澤 | 1.00 | Hakka tsʰet Min tik Wu dzʌʔ Cantonese zaak Tang ɖak |
+| cthol | 󿐌󿐣󿐏󿐔󿐚 | tʰUˡ | 毒 | 1.00 | Hakka tʰuk Min tak Wu dok Cantonese duk Tang duk Dunhuang tʰog |
+
+**herbal B** → herbal
+
+| EVA | glyphs | reading | character | fit | readings |
+|---|---|---|---|---|---|
+| oky | 󿐔󿐢󿐗 | ᴵKiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| ckhy | 󿐌󿐢󿐏󿐗 | kʰiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| chky | 󿐌󿐏󿐢󿐗 | H·Kiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| cheky | 󿐌󿐏󿐆󿐢󿐗 | Hə·Kiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| chckhy | 󿐌󿐏󿐌󿐢󿐏󿐗 | H·kʰiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| ar | 󿐐󿐃 | aʳ | 邪 | 1.00 | Hakka sia Min sia Wu ziɑ Cantonese ce Tang ja Dunhuang sja |
+| kchdy | 󿐢󿐌󿐏󿐉󿐗 | Kʰiang | 輕 | 1.00 | Hakka kʰiaŋ Min kʰin Wu cʰiʌŋ Cantonese hiŋ Tang kʲʰaŋ Dunhuang kʰjeŋ |
+| ytedy | 󿐗󿐣󿐆󿐉󿐗 | ŋ·teng | 蟲 | 1.00 | Hakka tʃʰuŋ Min tʰaŋ Wu dzoŋ Cantonese cuŋ Tang ɖˠɨwŋ |
+| ykar | 󿐗󿐢󿐐󿐃 | ŋ·Kaʳ | 瘕 | 1.00 | Hakka ha Cantonese gaa Tang qa |
+| okar | 󿐔󿐢󿐐󿐃 | ᴵKaʳ | 瘕 | 1.00 | Hakka ha Cantonese gaa Tang qa |
+
+**pharma A** → herbal
+
+| EVA | glyphs | reading | character | fit | readings |
+|---|---|---|---|---|---|
+| qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 邪 | 1.00 | Hakka sia Min sia Wu ziɑ Cantonese ce Tang ja Dunhuang sja |
+| sheey | 󿐊󿐏󿐆󿐆󿐗 | ŠEⁿ | 辛 | 1.00 | Hakka sin Min sin Wu siŋ Cantonese san Tang sʲin Dunhuang sim |
+| qokol | 󿐝󿐔󿐢󿐔󿐚 | (qo)KUˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| qokeol | 󿐝󿐔󿐢󿐆󿐔󿐚 | (qo)Koˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| qockhol | 󿐝󿐔󿐌󿐢󿐏󿐔󿐚 | (qo)kʰUˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| ol | 󿐔󿐚 | ᴵˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| okol | 󿐔󿐢󿐔󿐚 | ᴵKUˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| okeol | 󿐔󿐢󿐆󿐔󿐚 | ᴵKoˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+
+**recipes B** → recipes
+
+| EVA | glyphs | reading | character | fit | readings |
+|---|---|---|---|---|---|
+| chedar | 󿐌󿐏󿐆󿐉󿐐󿐃 | Hə·Naʳ | 麻 | 1.00 | Hakka ma Min ba Wu mo Cantonese maa Tang ma |
+| cho | 󿐌󿐏󿐔 | HU | 附 | 1.00 | Hakka fu Min hu Wu vu Cantonese fu Tang vu |
+| cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 解 | 1.00 | Hakka kai Min kai Wu kɑ Cantonese gaai Tang ʁaj Dunhuang he |
+| al | 󿐐󿐚 | aˡ | 藥 | 1.00 | Hakka iok Wu iɑk Cantonese joek Tang jɑk Dunhuang jag |
+| qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
+| okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
+| lkeey | 󿐚󿐢󿐆󿐆󿐗 | l·KEⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
+| keey | 󿐢󿐆󿐆󿐗 | KEⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
+| chedal | 󿐌󿐏󿐆󿐉󿐐󿐚 | Hə·Naˡ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
+| cheeo | 󿐌󿐏󿐆󿐆󿐔 | HEU | 浮 | 1.00 | Hakka feu Min pʰu Wu vɤ Cantonese fau Tang vɨw Dunhuang ɦbu |
+
+**bath B** → bath
+
+| EVA | glyphs | reading | character | fit | readings |
+|---|---|---|---|---|---|
+| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 骨 | 1.00 | Hakka kut Min kut Wu kuəʔ Cantonese gwat Tang qwət Dunhuang kor |
+| sol | 󿐊󿐔󿐚 | SUˡ | 血 | 1.00 | Hakka hiet Min hueʔ Wu ɕioʔ Cantonese hyut Tang χwet Dunhuang hjar |
+| dal | 󿐉󿐐󿐚 | Naˡ | 脈 | 1.00 | Hakka mak Min meŋʔ Wu mɑk Cantonese mak Tang mak |
+| ol | 󿐔󿐚 | ᴵˡ | 肉 | 1.00 | Hakka ŋiuk Min baʔ Wu zok Cantonese juk Tang ɲɨwk Dunhuang ʑug |
+| qoky | 󿐝󿐔󿐢󿐗 | (qo)Kiⁿ | 經 | 1.00 | Hakka kaŋ Min keŋ Wu ciʌŋ Cantonese giŋ Tang qeŋ Dunhuang kji |
+| qokeedy | 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 經 | 1.00 | Hakka kaŋ Min keŋ Wu ciʌŋ Cantonese giŋ Tang qeŋ Dunhuang kji |
+| dol | 󿐉󿐔󿐚 | NUˡ | 目 | 1.00 | Hakka muk Min bak Wu mɑk Cantonese muk Tang mɨwk Dunhuang ɦbog |
+| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 熱 | 1.00 | Hakka ŋiet Min dziat Wu zəʔ Cantonese jit Tang ɲet Dunhuang bʑer |
+| sheckhy | 󿐊󿐏󿐆󿐌󿐢󿐏󿐗 | Šə·kʰiⁿ | 熱 | 1.00 | Hakka ŋiet Min dziat Wu zəʔ Cantonese jit Tang ɲet Dunhuang bʑer |
+| oly | 󿐔󿐚󿐗 | ᴵliⁿ | 淋 | 1.00 | Hakka lim Min lim Wu liŋ Cantonese lam Tang lˠim |
+
+**sky (zodiac, astro, cosmo)** → sky
+
+| EVA | glyphs | reading | character | fit | readings |
+|---|---|---|---|---|---|
+| sheey | 󿐊󿐏󿐆󿐆󿐗 | ŠEⁿ | 辰 | 1.00 | Hakka ʃin Min sin Wu dzʌn Cantonese san Tang dʑin Dunhuang ɕin |
+| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 角 | 1.00 | Hakka kok Min kak Wu ciɑk Cantonese gok Tang lɨwk Dunhuang kʰag |
+| okol | 󿐔󿐢󿐔󿐚 | ᴵKUˡ | 角 | 1.00 | Hakka kok Min kak Wu ciɑk Cantonese gok Tang lɨwk Dunhuang kʰag |
+| cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 虛 | 1.00 | Hakka hi Min hi Wu ɕy Cantonese heoi Tang xˠɨ Dunhuang hu |
+| oteey | 󿐔󿐣󿐆󿐆󿐗 | ᴵtEⁿ | 氐 | 1.00 | Hakka ti Wu ti Cantonese dai Tang ʈˠi |
+| shol | 󿐊󿐏󿐔󿐚 | ŠUˡ | 朔 | 1.00 | Hakka sok Min sɔk Wu soʔ Cantonese sok Tang ʂawk |
+| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 時 | 1.00 | Hakka ʃi Min si Wu zɿ Cantonese si Tang dʑi Dunhuang ɕi |
+| s | 󿐊 | S | 時 | 1.00 | Hakka ʃi Min si Wu zɿ Cantonese si Tang dʑi Dunhuang ɕi |
+| ar | 󿐐󿐃 | aʳ | 夜 | 1.00 | Hakka ia Wu ɦiɑ Cantonese je Tang ja Dunhuang ja |
+| or | 󿐔󿐃 | ᴵʳ | 胃 | 0.80 | Hakka vui Wu ue Cantonese wai Tang ɰuj |
+
+## B  labels against the names their pictures suggest
+
+Label lines with a readable syllable: zodiac 267, plant/root/jar 224, all others 850.
+Score = mean over the names of the best-fitting label. Null 1: labels of other kinds, one per label with the same syllable count; null 2: invented names of the same lengths from the medical text's characters (by frequency), a character shared by half the names (月) kept.
+
+| test | labels | names | score | other labels | z | invented names | z |
+|---|---|---|---|---|---|---|---|
+| zodiac labels × months | 267 | 12 | 0.831 | 0.854 | -0.9 | 0.743 | +2.5 |
+| zodiac labels × 二十八宿 | 267 | 28 | 0.961 | 0.974 | -1.2 | 0.957 | +0.2 |
+| zodiac labels × 十二辰 | 267 | 12 | 0.950 | 0.955 | -0.3 | 0.956 | -0.2 |
+| zodiac labels × 二十四節氣 | 267 | 24 | 0.724 | 0.765 | -1.9 | 0.677 | +1.1 |
+| plant, root and jar labels × 本草 herb names | 224 | 535 | 0.679 | 0.693 | -1.0 | 0.681 | -0.2 |
+
+### Best pairs: zodiac labels × months
+
+| label EVA | glyphs | reading | name | fit | readings |
+|---|---|---|---|---|---|
+| shekal | 󿐊󿐏󿐆󿐢󿐐󿐚 | Šə·Kaˡ | 四月 | 1.00 | Hakka si Min si Wu sɿ Cantonese sei Tang sʲi Dunhuang si · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| olkar | 󿐔󿐚󿐢󿐐󿐃 | ᴵl·Kaʳ | 六月 | 1.00 | Hakka liuk Min lak Wu lok Cantonese luk Tang lˠɨwk Dunhuang lug · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| ykary | 󿐗󿐢󿐐󿐃󿐗 | ŋ·Ka·riⁿ | 五月 | 1.00 | Hakka ŋ Min gou Wu ɦu Cantonese ŋ Tang ɴu Dunhuang ɦgu · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| okeey ary | 󿐔󿐢󿐆󿐆󿐗 󿐐󿐃󿐗 | ᴵKEⁿ a·riⁿ | 十一月 | 0.90 | Hakka ʃip Min sip Wu so Cantonese sap Tang dʑip Dunhuang ɕib · Hakka it Wu iʔ Cantonese jat Tang ʔʲit Dunhuang ʔir · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| yfary | 󿐗󿐠󿐐󿐃󿐗 | ŋ·fa·riⁿ | 八月 | 0.90 | Hakka pat Min peʔ Wu pæʔ Cantonese baat Tang pat Dunhuang par · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| eery | 󿐆󿐆󿐃󿐗 | E·riⁿ | 二月 | 0.90 | Hakka ŋi Min dzi Wu ɲi Cantonese ji Tang ɲi Dunhuang ʑi · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| ykeeory | 󿐗󿐢󿐆󿐆󿐔󿐃󿐗 | ŋ·KEU·riⁿ | 九月 | 0.90 | Hakka kiu Min kau Wu ciɤ Cantonese gau Tang kˠɨw Dunhuang gjiɦu · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| shekal | 󿐊󿐏󿐆󿐢󿐐󿐚 | Šə·Kaˡ | 十月 | 0.84 | Hakka ʃip Min sip Wu so Cantonese sap Tang dʑip Dunhuang ɕib · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| chek | 󿐌󿐏󿐆󿐢 | Hə·K | 七月 | 0.74 | Hakka tsʰit Min tsʰit Wu tsʰiʔ Cantonese cat Tang tsʲʰit Dunhuang tsʰir · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+| okeey ary | 󿐔󿐢󿐆󿐆󿐗 󿐐󿐃󿐗 | ᴵKEⁿ a·riⁿ | 正月 | 0.64 | Hakka tʃin Min tsiaŋ Wu tsʌŋ Cantonese ziŋ Tang tɕaŋ Dunhuang tɕeŋ · Hakka ŋiet Min gueʔ Wu ɲiøʔ Cantonese jyut Tang ŋˠwət Dunhuang ɦgwar |
+
+### Best pairs: zodiac labels × 二十八宿
+
+| label EVA | glyphs | reading | name | fit | readings |
+|---|---|---|---|---|---|
+| ykolairol | 󿐗󿐢󿐔󿐚󿐐󿐀󿐃󿐔󿐚 | ŋ·KU·lia·rUˡ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| sheoeky | 󿐊󿐏󿐆󿐔󿐆󿐢󿐗 | Šoə·Kiⁿ | 軫 | 1.00 | Hakka tʃin Cantonese can Tang tɕin |
+| ykeee | 󿐗󿐢󿐆󿐆󿐆 | ŋ·Kiː | 觜 | 1.00 | Hakka tsui Cantonese zeoi Tang tsʲie |
+| ykolairol | 󿐗󿐢󿐔󿐚󿐐󿐀󿐃󿐔󿐚 | ŋ·KU·lia·rUˡ | 角 | 1.00 | Hakka kok Min kak Wu ciɑk Cantonese gok Tang lɨwk Dunhuang kʰag |
+| opoiiinoin al ches | 󿐔󿐡󿐔󿐀󿐀󿐀󿐁󿐔󿐀󿐁 󿐐󿐚 󿐌󿐏󿐆󿐊 | ᴵpUinUn aˡ Hə·S | 虛 | 1.00 | Hakka hi Min hi Wu ɕy Cantonese heoi Tang xˠɨ Dunhuang hu |
+| oeey | 󿐔󿐆󿐆󿐗 | ᴵEⁿ | 胃 | 1.00 | Hakka vui Wu ue Cantonese wai Tang ɰuj |
+| ytaly | 󿐗󿐣󿐐󿐚󿐗 | ŋ·ta·liⁿ | 翼 | 1.00 | Hakka it Min sit Wu liʔ Cantonese jik Tang jɨk |
+| ykeee | 󿐗󿐢󿐆󿐆󿐆 | ŋ·Kiː | 箕 | 1.00 | Hakka ki Min ki Wu ci Cantonese gei Tang kˠi Dunhuang ki |
+| ypal | 󿐗󿐡󿐐󿐚 | ŋ·paˡ | 畢 | 1.00 | Hakka pit Min pit Wu piʔ Cantonese bat Tang pʲit Dunhuang pjir |
+| ykolairol | 󿐗󿐢󿐔󿐚󿐐󿐀󿐃󿐔󿐚 | ŋ·KU·lia·rUˡ | 牛 | 1.00 | Hakka ŋiu Min gu Wu ɲiɤ Cantonese ŋau Tang ŋˠɨw Dunhuang ɦgiɦu |
+
+### Best pairs: zodiac labels × 十二辰
+
+| label EVA | glyphs | reading | name | fit | readings |
+|---|---|---|---|---|---|
+| ykeeory | 󿐗󿐢󿐆󿐆󿐔󿐃󿐗 | ŋ·KEU·riⁿ | 辰 | 1.00 | Hakka ʃin Min sin Wu dzʌn Cantonese san Tang dʑin Dunhuang ɕin |
+| oteeosy | 󿐔󿐣󿐆󿐆󿐔󿐊󿐗 | ᴵtEU·Siⁿ | 申 | 1.00 | Hakka ʃin Min sin Wu sʌn Cantonese san Tang ɕin |
+| sholshdy | 󿐊󿐏󿐔󿐚󿐊󿐏󿐉󿐗 | ŠU·l·Šiang | 戌 | 1.00 | Hakka sut Wu siʔ Cantonese seot Tang sʲwit |
+| ykeeory | 󿐗󿐢󿐆󿐆󿐔󿐃󿐗 | ŋ·KEU·riⁿ | 巳 | 1.00 | Hakka sɿ Wu zɿ Cantonese zi Tang zʲi |
+| of o eeesaly | 󿐔󿐠 󿐔 󿐆󿐆󿐆󿐊󿐐󿐚󿐗 | ᴵ·fᵊ ᴵ iː·Sa·liⁿ | 寅 | 1.00 | Hakka i Wu iʌn Cantonese jan Tang ji |
+| ykey | 󿐗󿐢󿐆󿐗 | ŋ·Kəⁿ | 子 | 1.00 | Hakka tsɿ Min tsi Wu tsɿ Cantonese zi Tang tsʲi Dunhuang tse |
+| ytoar shar | 󿐗󿐣󿐔󿐐󿐃 󿐊󿐏󿐐󿐃 | ŋ·tUaʳ Šaʳ | 午 | 1.00 | Hakka ŋ Min tau Wu ɦu Cantonese ŋ Tang ɴu |
+| oteofy | 󿐔󿐣󿐆󿐔󿐠󿐗 | ᴵto·fᵊiⁿ | 亥 | 1.00 | Hakka hoi Min hai Wu ɦe Cantonese hoi Tang ʁəj |
+| otshshdy | 󿐔󿐣󿐊󿐏󿐊󿐏󿐉󿐗 | ᴵt·Š·Šiang | 丑 | 1.00 | Hakka tʃʰiu Min tʰiu Wu tsʰɤ Cantonese cau Tang ʈˠʰɨw |
+| ypaiin alaly | 󿐗󿐡󿐐󿐀󿐀󿐁 󿐐󿐚󿐐󿐚󿐗 | ŋ·pian a·la·liⁿ | 酉 | 0.80 | Hakka iu Wu iɤ Cantonese jau Tang jɨw |
+
+### Best pairs: zodiac labels × 二十四節氣
+
+| label EVA | glyphs | reading | name | fit | readings |
+|---|---|---|---|---|---|
+| opoiiinoin al ches | 󿐔󿐡󿐔󿐀󿐀󿐀󿐁󿐔󿐀󿐁 󿐐󿐚 󿐌󿐏󿐆󿐊 | ᴵpUinUn aˡ Hə·S | 處暑 | 1.00 | Hakka tʃʰu Min tsʰu Wu tsʰu Cantonese cyu Tang tɕʰɨ Dunhuang tɕʰi · Hakka tʃʰu Min su Wu sʮ Cantonese syu Tang ɕɨ |
+| olkar | 󿐔󿐚󿐢󿐐󿐃 | ᴵl·Kaʳ | 立夏 | 1.00 | Hakka lip Min lip Wu liʔ Cantonese lap Tang lˠip Dunhuang kʰri · Hakka ha Wu ɦiɑ Cantonese gaa Tang ʁa Dunhuang kʰa |
+| opalor ar | 󿐔󿐡󿐐󿐚󿐔󿐃 󿐐󿐃 | ᴵpa·lUʳ aʳ | 白露 | 1.00 | Hakka pʰak Min pɛʔ Wu bɑk Cantonese baak Tang bak Dunhuang beg · Hakka lu Min lou Wu lu Cantonese lou Tang lu |
+| sheeos ocfhhy | 󿐊󿐏󿐆󿐆󿐔󿐊 󿐔󿐌󿐠󿐏󿐏󿐗 | ŠEU·S ᴵpʰhiⁿ | 小雪 | 1.00 | Hakka siau Min sio Wu siɤ Cantonese siu Tang sʲew Dunhuang ɕiɦu · Hakka siet Min seʔ Wu siʔ Cantonese syut Tang sʲwet Dunhuang sjwar |
+| oshodady | 󿐔󿐊󿐏󿐔󿐉󿐐󿐉󿐗 | ᴵŠU·Nang | 小滿 | 1.00 | Hakka siau Min sio Wu siɤ Cantonese siu Tang sʲew Dunhuang ɕiɦu · Hakka man Min muaŋ Wu meŋ Cantonese mun Tang mɑn Dunhuang man |
+| sheeos ocfhhy | 󿐊󿐏󿐆󿐆󿐔󿐊 󿐔󿐌󿐠󿐏󿐏󿐗 | ŠEU·S ᴵpʰhiⁿ | 小暑 | 1.00 | Hakka siau Min sio Wu siɤ Cantonese siu Tang sʲew Dunhuang ɕiɦu · Hakka tʃʰu Min su Wu sʮ Cantonese syu Tang ɕɨ |
+| otshshdy | 󿐔󿐣󿐊󿐏󿐊󿐏󿐉󿐗 | ᴵt·Š·Šiang | 大雪 | 1.00 | Hakka tʰai Min tua Wu du Cantonese daai Tang dɑj Dunhuang de · Hakka siet Min seʔ Wu siʔ Cantonese syut Tang sʲwet Dunhuang sjwar |
+| otshshdy | 󿐔󿐣󿐊󿐏󿐊󿐏󿐉󿐗 | ᴵt·Š·Šiang | 大暑 | 1.00 | Hakka tʰai Min tua Wu du Cantonese daai Tang dɑj Dunhuang de · Hakka tʃʰu Min su Wu sʮ Cantonese syu Tang ɕɨ |
+| oees | 󿐔󿐆󿐆󿐊 | ᴵE·S | 雨水 | 0.80 | Hakka i Wu ɦy Cantonese jyu Tang ɰu Dunhuang ɦu · Hakka sui Min tsui Wu sɿ Cantonese seoi Tang ɕwi Dunhuang ɕu |
+| chek | 󿐌󿐏󿐆󿐢 | Hə·K | 夏至 | 0.77 | Hakka ha Wu ɦiɑ Cantonese gaa Tang ʁa Dunhuang kʰa · Hakka tʃi Min tsi Wu tsɿ Cantonese zi Tang tɕi Dunhuang tɕi |
+
+### Best pairs: plant, root and jar labels × 本草 herb names
+
+| label EVA | glyphs | reading | name | fit | readings |
+|---|---|---|---|---|---|
+| ykchochdy | 󿐗󿐢󿐌󿐏󿐔󿐌󿐏󿐉󿐗 | ŋ·KʰU·Hiang | 鼯鼠 | 1.00 | Hakka ŋ Cantonese ŋ Tang ɴu · Hakka tʃʰu Min tsʰu Wu sɿ Cantonese syu Tang ɕɨ Dunhuang ɕe |
+| sodch | 󿐊󿐔󿐉󿐌󿐏 | SU·Nʰ | 黍米 | 1.00 | Hakka ʃu Cantonese syu Tang ɕɨ Dunhuang ɕi · Hakka mi Min bi Wu mi Cantonese mai Tang mej |
+| olkor | 󿐔󿐚󿐢󿐔󿐃 | ᴵl·KUʳ | 鹿韭 | 1.00 | Hakka luk Min lɔk Wu lɒʔ Cantonese luk Tang lɨwk Dunhuang log · Hakka kiu Cantonese gau Tang kˠɨw |
+| okoldody | 󿐔󿐢󿐔󿐚󿐉󿐔󿐉󿐗 | ᴵKU·l·NUng | 鹿茸 | 1.00 | Hakka luk Min lɔk Wu lɒʔ Cantonese luk Tang lɨwk Dunhuang log · Hakka iuŋ Cantonese juŋ Tang ɲuŋ |
+| olrodar | 󿐔󿐚󿐃󿐔󿐉󿐐󿐃 | ᴵl·rU·Naʳ | 鹿腸 | 1.00 | Hakka luk Min lɔk Wu lɒʔ Cantonese luk Tang lɨwk Dunhuang log · Hakka tʃʰoŋ Min tŋ Wu dzɑŋ Cantonese coeŋ Tang ɖˠɑŋ Dunhuang dʑo |
+| chosaroshol | 󿐌󿐏󿐔󿐊󿐐󿐃󿐔󿐊󿐏󿐔󿐚 | HU·Sa·rU·ŠUˡ | 鵠瀉 | 1.00 | Hakka kʰuk Cantonese huk Tang ʁuk · Hakka sia Min sia Wu zɑ Cantonese se Tang sʲa |
+| ofakal | 󿐔󿐠󿐐󿐢󿐐󿐚 | ᴵfa·Kaˡ | 鱉甲 | 1.00 | Hakka piet Min piʔ Cantonese bit Dunhuang ɦbjar · Hakka kap Min kaʔ Wu kæʔ Cantonese gaap Tang qap Dunhuang kab |
+| dakocth | 󿐉󿐐󿐢󿐔󿐌󿐣󿐏 | Na·KU·tʰ | 鬼桃 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku · Hakka tʰau Min tʰo Wu dɔ Cantonese tou Tang dɑw Dunhuang tʰiɦu |
+| okockhy | 󿐔󿐢󿐔󿐌󿐢󿐏󿐗 | ᴵKU·kʰiⁿ | 鬼卿 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku · Hakka kʰin Min kʰiŋ Cantonese hiŋ Tang kˠʰaŋ Dunhuang keŋ |
+| opaldaiin | 󿐔󿐡󿐐󿐚󿐉󿐐󿐀󿐀󿐁 | ᴵpa·l·Nian | 馬陸 | 1.00 | Hakka ma Min bɛ Wu mo Cantonese maa Tang ma Dunhuang ɦbaɦ · Hakka liuk Min liɔk Cantonese luk Tang lˠɨwk |
+
