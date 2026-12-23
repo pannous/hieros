@@ -36,3 +36,23 @@ This is a weak structural fit for "Tibetan spelling", weakened rather than rejec
 - The finals and entropy look like Chinese-by-ear (Dunhuang) more than like classical Tibetan.  
 - The written stop finals (g/b) are missing.  
 - Nothing here singles out Tibetan over Chinese written by ear.  
+
+## Prefix letters one by one (2026-12-23, user: "q/qo/o/y need not all be b")  
+The written prefix rate is the same in every Tibetan dialect: the spelling is the classical one. Dialects differ only in how they say the prefixes: silent in Lhasa (they change the tone), a pre-sound in Amdo (b → w/ɣ, ɦ/m → nasal, the rest h/ɣ), real consonants in Balti and Ladakhi. Pre-reform Old Tibetan (Dunhuang) writes more ɦ and m.  
+
+| Tibetan prefix (classical sample, 32,494 syllables) | share | Voynich prefix (39,018 words) | share |  
+|---|---|---|---|  
+| g | 5.4 % | o 󿐔 | 21.3 % |  
+| s | 4.6 % | qo 󿐤󿐔 | 12.8 % |  
+| b | 3.7 % | y 󿐗 | 4.2 % |  
+| ' (ɦ) | 3.4 % | q 󿐤 | 0.1 % |  
+| r, m, d, l, b+s, b+r | 3.4 … 0.6 % each | | |  
+| any | 29.2 % | any | 38.4 % |  
+
+Which letter may follow which prefix (Cramér V, 0 = free, 1 = fixed):  
+- Tibetan 0.69: hard zeros. d stands only before g/b, m before dz/kh/g, g never before g/b.  
+- Voynich 0.34: preferences with few zeros.  
+  - qo before k 63 % (1.5× the average)  
+  - y before ch 13 % (6.2×), never before l or r  
+  - o before l 20 % (1.6×)  
+- (U) The Voynich prefixes are concentrated on one sign and only weakly tied to the next letter. A Tibetan-spelling habit would show several prefixes of similar size with hard restrictions. A writer who hears the silent prefixes as one sound could merge them into o, but the qo/y restrictions are then still too weak.  
