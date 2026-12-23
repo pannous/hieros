@@ -31,3 +31,47 @@ User: "Free-fit the key", after the Dunhuang letter spellings showed no sequence
 - **The large z for Dunhuang and Tang is not a signal.** The real stream keeps word-internal order that the within-line shuffle destroys, so it profits more from the same collapse. The Hakka and Min runs show that this margin is not stable.  
 - **(U) Verdict:** no relabelling of single key parts gives the Voynich a real sequence fit under Dunhuang, Hakka, Min or Tang. A true text would reach a positive gain, as the calibration does.  
 - **Open:** a search scored against shuffled readings (not the raw gain) would stop the collapse. That is the next refinement if this is revisited.  
+
+# v2: a lost dialect (key_search.py --dialect, 2026-12-23)  
+The user's question: "create our own theory of a now lost dialect".  
+Here the key stays fixed and the dialect is searched.  
+- **Source:** the original letter spellings, not reconstructions.  
+  - Dunhuang Tibetan letters first, then Old Uyghur letters, then Late Tang 中唐 for the remaining characters.  
+  - This covers 15,527 characters with 1,365 distinct spellings.  
+- **Dialect:** many-to-one sound changes on onsets (24 values), medials (4), nuclei (8), codas (6) and endings (3: none, stop, liquid).  
+- **Score:** gain under the real readings minus the mean gain when the same rules are applied to 3 shuffled readings.  
+- **Search:** greedy, 20 rounds, fitted on Voynich half A and tested on half B.  
+
+## Result (test score = gain over shuffled readings, bits per syllable)  
+| stream | test score before | test score after | Δ | raw gain after |  
+|---|---|---|---|---|  
+| Voynich | −0.02 | +0.27 | **+0.30** | −2.22 |  
+| Voynich shuffled within lines (4 runs) | −0.01 to −0.03 | +0.14 to +0.21 | +0.16 to +0.24 (mean +0.19) | −2.33 to −2.39 |  
+| calibration: text through a wrong dialect | +0.43 | +1.60 | +1.16 | −0.43 |  
+| calibration: text as Hakka | +0.12 | +1.90 | +1.78 | −1.10 |  
+
+## Reading  
+- **The Voynich beats its shuffled controls, but only slightly.**  
+  - The margin is +0.10, z ≈ +2.8 against 4 controls.  
+  - The calibrations gain 4 to 6 times more.  
+- **The score can be gamed.**  
+  - The raw gain barely moves: Voynich −2.41 → −2.22, shuffled −2.50 → −2.33.  
+  - Most of the score comes from lowering the shuffled baseline, not from predicting the Voynich better.  
+  - The 3 shuffled readings stay the same throughout the search, so rules can be tuned against those particular permutations.  
+  - Even in the wrong-dialect calibration the raw gain peaks after one rule (−0.05) and then falls back to −0.43.  
+- **Calibration recovery is partial.**  
+  - The wrong dialect had 6 rules: ph→s, dz→kh, ɨ→ɑ, i→ɨ, k→b, ŋ→∅.  
+  - The search found i→ɨ first and later dz→kh. The other 4 were not recovered.  
+- **The Voynich rules are arbitrary, not one sound change.** In order found:  
+  - ɑ→ɨ, pʰ→n, p→tʰ, all open syllables→stopped;  
+  - b→z, ŋ→l, s→kʰ, v→z, ts→tsʰ, h→n, kʰ→ts, f→p, then n→r, r→n, r→m.  
+  - There is no direction: no lenition chain, no regular voicing or devoicing, no single place of articulation.  
+  - Some rules reverse earlier ones (kʰ→ts then kʰ→n, n→r then r→n).  
+- **The best-looking rules also appear in the shuffled controls.**  
+  - ɑ→ɨ (raising a to ɨ) is the first rule in all 5 Voynich streams. It reflects how often the syllables occur, not their order.  
+  - pʰ→n, p→tʰ and b→z also come up in shuffled runs. ŋ→l comes up in a calibration.  
+  - Only "open → stopped" is Voynich-only. It matches the known fact that most of our syllables carry an ending mark.  
+- **(U) Verdict:** no lost dialect built from the Dunhuang or Uyghur letters by free sound changes reads the Voynich as a sequence.  
+  - The margin over shuffled lines is small, the raw gain stays far below zero, and the rules show no phonetic sense.  
+  - Weakened, not rejected: the search only tries single substitutions, with a bigram model trained on medical prose.  
+- **Open:** score against fresh shuffles in each round, and require the raw gain to rise as well, so the baseline cannot be gamed.  

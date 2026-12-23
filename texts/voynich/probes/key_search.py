@@ -9,17 +9,25 @@ saved by the previous syllable). Greedy hill climbing over single part changes o
 scores the found key.
 Controls: the same search on the Voynich stream with syllables shuffled within each line (what the search finds in noise), and
 a calibration: half B of the old texts written as Hakka, read through a random wrong key, which the search must repair.
-usage: PYTHONPATH=. python3 key_search.py   (writes key_search.out; about half an hour)"""
+--dialect (v2, user 2026-12-23: "create our own theory of a now lost dialect"): the key stays fixed and the dialect is searched.
+A lost dialect = the original letter spellings (Dunhuang Tibetan letters, else Old Uyghur letters, else Late Tang 中唐) plus
+sound changes: many-to-one rules on their onsets, medials, nuclei, codas and endings. The score is the gain OVER SHUFFLED
+READINGS (the same rules on characters whose readings are shuffled), so merging classes no longer pays. Controls: the Voynich
+with syllables shuffled within lines, a text written through a random wrong dialect (must be recovered), and half B of the old
+texts written as Hakka (a real dialect, reached from the Dunhuang spellings by sound changes).
+usage: PYTHONPATH=. python3 key_search.py [--dialect]   (writes key_search.out; about half an hour each)"""
+import multiprocessing
 import random
 import sys
 from pathlib import Path
 
 import numpy as np
 
-from freq_candidates import VARIETY_NAMES, character_classes, setup, voynich_classes
+from chinese_varieties import HISTORICAL, readings
+from freq_candidates import VARIETY_NAMES, character_classes, plain, setup, voynich_classes
 from read_aloud import O_SOUND
-from sequence_fit import MIN_CLASS_COUNT, CONTEXT_PRIOR, encoded, noisy, text_runs, voynich_lines
-from sound_similarity import ENDING_MARKS, OUR_ONSETS, VOWEL_CLASSES, ours, similarity
+from sequence_fit import DEFAULT_GENRE, MIN_CLASS_COUNT, CONTEXT_PRIOR, encoded, noisy, text_runs, voynich_lines
+from sound_similarity import ENDING_MARKS, ENDING_NAMES, OUR_ONSETS, VOWEL_CLASSES, ours, similarity, theirs
 
 VARIETIES = "DKnT"  # Tang is background only (a reconstruction)
 CALIBRATION_VARIETY = "K"
@@ -30,6 +38,17 @@ MIN_IMPROVEMENT = 1e-4  # bits per syllable
 BLOCK_LINES = 40  # Voynich lines alternate between the fit and the test half in blocks of about a page
 SEED = 7
 OUT = Path(__file__).with_suffix(".out")
+DIALECT_FLAG = "--dialect"
+DIALECT_HEADER = "# v2: a lost dialect searched against shuffled readings"
+SOURCES = ("D", "U", "Late Tang")  # first spelling found wins: original letters before the reconstruction
+SOURCE_VARIETY = "D"  # the variety label passed to similarity (no southern onset extras)
+DIALECT_PARTS = ("onset", "medial", "nucleus", "coda", "stop")
+MIN_VALUE_SHARE = .002  # a source value must cover this share of the text's characters to get its own rule
+READING_SHUFFLES = 3
+DIALECT_ROUNDS = 20
+WRONG_DIALECT_MOVES = 6
+MEDIAL_SPELLING = {"": "", "i": "j", "u": "w", "y": "jw"}
+CODA_LETTERS = {"~": "nn", "i": "j", "u": "w"}  # glide codas as consonants, so "kui" does not read as k-u-i
 CODA_SPELLING = {"ŋ": "ng", "n": "n", "m": "m", "": ""}
 MARKS = {v: k for k, v in ENDING_MARKS.items() if k != "ᵗ"} | {None: ""}
 VOWEL_TARGETS = [v for v in VOWEL_CLASSES if v not in (O_SOUND, "")]
@@ -167,14 +186,184 @@ def search(fitter, fit, test, start, candidates, log):
     return key, history
 
 
+def source_parts(sounds):
+    """character → (onset, medial, nucleus, coda, stopped) from the first source that spells it, and the reading string"""
+    late_tang = {c: plain(r, "T") for c, r in readings(HISTORICAL["Late Tang"]).items()}
+    found = {}
+    for c in set(sounds) | set(late_tang):
+        reading = next((sounds[c][v] for v in SOURCES[:2] if v in sounds.get(c, {})), late_tang.get(c))
+        if reading:
+            found[c] = (*theirs(reading[0]), reading[1]), reading[0]
+    return found
+
+
+def spelled(parts):
+    onset, medial, nucleus, coda, _ = parts
+    return onset + MEDIAL_SPELLING[medial] + nucleus + CODA_LETTERS.get(coda, coda)
+
+
+class DialectFitter:
+    """the old texts' characters as indices of their source spelling; a dialect maps each source part value to another"""
+
+    def __init__(self, source, ordered, half_a, rng):
+        self.ordered, self.size = ordered, len(ordered)
+        chars = sorted(source)
+        self.tuples = sorted({parts for parts, _ in source.values()}, key=str)
+        index = {p: i for i, p in enumerate(self.tuples)}
+        self.original = {parts: reading for parts, reading in source.values()}
+        char_index = {c: i for i, c in enumerate(chars)}
+        runs = encoded(half_a, char_index)
+        self.uni = np.array([x for run in runs for x in run])
+        self.pa = np.array([a for run in runs for a in run[:-1]])
+        self.pb = np.array([b for run in runs for b in run[1:]])
+        real = np.array([index[source[c][0]] for c in chars])
+        self.assignments = [real] + [rng.permutation(real) for _ in range(READING_SHUFFLES)]
+        mass = np.bincount(real[self.uni], minlength=len(self.tuples))
+        self.values = {}
+        for k, part in enumerate(DIALECT_PARTS):
+            share = {}
+            for t, m in zip(self.tuples, mass):
+                share[t[k]] = share.get(t[k], 0) + m
+            total = sum(share.values())
+            self.values[part] = sorted((v for v, m in share.items() if m / total >= MIN_VALUE_SHARE), key=str)
+        self.vectors = {}
+        self.best = np.array([self.best_for(t, {}) for t in self.tuples])
+
+    def transformed(self, parts, rules):
+        return tuple(rules.get((part, v), v) for part, v in zip(DIALECT_PARTS, parts))
+
+    def best_for(self, parts, rules):
+        new = self.transformed(parts, rules)
+        if new not in self.vectors:
+            reading = self.original.get(new) or spelled(new)
+            self.vectors[new] = int(np.argmax([similarity(s, SOURCE_VARIETY, reading, new[4]) for s in self.ordered]))
+        return self.vectors[new]
+
+    def best_under(self, rules, changed=None):
+        """best syllable per source tuple; only tuples holding the changed (part, value) are recomputed"""
+        if changed is None:
+            return np.array([self.best_for(t, rules) for t in self.tuples])
+        k, value = DIALECT_PARTS.index(changed[0]), changed[1]
+        best = self.base.copy()
+        for i, t in enumerate(self.tuples):
+            if t[k] == value:
+                best[i] = self.best_for(t, rules)
+        return best
+
+    def gains(self, syllable, streams):
+        """the bigram model of the text read as `syllable`, evaluated only at the streams' pairs (bits per syllable)"""
+        size = self.size
+        unigrams = np.bincount(syllable[self.uni], minlength=size)
+        pairs = np.bincount(syllable[self.pa] * size + syllable[self.pb], minlength=size * size)
+        rows = np.bincount(syllable[self.pa], minlength=size)
+        unigram = (unigrams + 1) / (unigrams.sum() + size)
+        return [float(np.log2((pairs[a * size + b] + CONTEXT_PRIOR * unigram[b]) / ((rows[a] + CONTEXT_PRIOR) * unigram[b])).mean())
+                for a, b in streams]
+
+    def scores(self, best, streams):
+        """per stream: (gain under the real readings, mean gain under shuffled readings)"""
+        gains = [self.gains(best[p], streams) for p in self.assignments]
+        return [(gains[0][s], sum(g[s] for g in gains[1:]) / READING_SHUFFLES) for s in range(len(streams))]
+
+    def moves(self, rules):
+        return [(part, a, b) for part in DIALECT_PARTS for a in self.values[part] for b in self.values[part]
+                if b != rules.get((part, a), a)]
+
+
+def dialect_search(fitter, fit, test, start, log):
+    """greedy over single rules, scored on the fit half by gain over shuffled readings"""
+    rules = dict(start)
+    fitter.base = fitter.best_under(rules)
+    (real, base), (test_real, test_base) = fitter.scores(fitter.base, [fit, test])
+    history = [("start", real - base, test_real - test_base, test_real)]
+    current = real - base
+    for _ in range(DIALECT_ROUNDS):
+        scored = []
+        for part, a, b in fitter.moves(rules):
+            trial = rules | {(part, a): b}
+            (r, s), = fitter.scores(fitter.best_under(trial, (part, a)), [fit])
+            scored.append((r - s, (part, a, b)))
+        value, (part, a, b) = max(scored)
+        if value - current < MIN_IMPROVEMENT:
+            break
+        rules[(part, a)] = b
+        fitter.base = fitter.best_under(rules)
+        current = value
+        (test_real, test_base), = fitter.scores(fitter.base, [test])
+        shown = (lambda v: ENDING_NAMES[v]) if part == "stop" else (lambda v: v or "∅")
+        history.append((f"{part} {shown(a)} → {shown(b)}", value, test_real - test_base, test_real))
+        print(f"  {log}: {history[-1][0]} fit {value:+.4f} test {history[-1][2]:+.4f}", file=sys.stderr, flush=True)
+    return rules, history
+
+
+SHARED = None  # (fitter, streams), set before the worker processes fork
+
+
+def stream_search(index):
+    fitter, streams = SHARED
+    name, (fit, test) = streams[index]
+    return dialect_search(fitter, fit, test, {}, name)[1]
+
+
+def dialect_main():
+    _, sounds, _, _, _, _ = setup()
+    counts = voynich_classes()
+    vocabulary = {s for s, n in counts.items() if n >= MIN_CLASS_COUNT}
+    ordered = sorted(vocabulary, key=lambda s: -counts[s])
+    position = {s: i for i, s in enumerate(ordered)}
+    source = source_parts(sounds)
+    half_a, half_b = text_runs(DEFAULT_GENRE)
+    rng = random.Random(SEED)
+    fitter = DialectFitter(source, ordered, half_a, np.random.default_rng(SEED))
+    real = [pair_arrays(h, position) for h in voynich_runs(vocabulary)]
+    shuffled = [[pair_arrays(h, position) for h in voynich_runs(vocabulary, rng)] for _ in range(SHUFFLED_STREAMS)]
+    length = len(real[0][0]) + len(real[1][0])
+    chars = sorted(source)
+
+    def fake_halves(mapping):
+        runs = noisy(encoded(half_b, mapping), 0, ordered, [1] * len(ordered), rng, length)
+        return [pair_arrays(runs[0::2], position), pair_arrays(runs[1::2], position)]
+
+    wrong = {}
+    while len(wrong) < WRONG_DIALECT_MOVES:
+        part, a, b = rng.choice(fitter.moves(wrong))
+        if (part, a) not in wrong and part != "stop":
+            wrong[(part, a)] = b
+    fitter.base = fitter.best_under(wrong)
+    wrong_map = {c: ordered[fitter.base[fitter.tuples.index(source[c][0])]] for c in chars}
+    hakka_map = character_classes("K", sounds, set(chars), ordered)
+    streams = [("Voynich", real)] + [(f"Voynich shuffled within lines {i + 1}", s) for i, s in enumerate(shuffled)]
+    streams += [("calibration: text through a wrong dialect", fake_halves(wrong_map)), ("calibration: text as Hakka", fake_halves(hakka_map))]
+    lines = [DIALECT_HEADER, f"source spellings: {len(source)} characters (Dunhuang letters, else Uyghur letters, else Late Tang); "
+             f"{len(fitter.tuples)} distinct spellings; rule values per part: " + ", ".join(f"{p} {len(v)}" for p, v in fitter.values.items()),
+             "score = gain under the real readings − mean gain under shuffled readings (bits per syllable); test gain = raw gain on the test half", "",
+             f"{'stream':44} | {'fit before':>10} | {'fit after':>9} | {'test before':>11} | {'test after':>10} | {'test Δ':>7} | {'raw test after':>14}"]
+    global SHARED
+    SHARED = fitter, streams
+    with multiprocessing.get_context("fork").Pool(len(streams)) as pool:
+        results = pool.map(stream_search, range(len(streams)))
+    report = []
+    for (name, _), history in zip(streams, results):
+        lines.append(f"{name:44} | {history[0][1]:+10.4f} | {history[-1][1]:+9.4f} | {history[0][2]:+11.4f} | {history[-1][2]:+10.4f} | "
+                     f"{history[-1][2] - history[0][2]:+7.4f} | {history[-1][3]:+14.4f}")
+        report += [f"## {name}: rules found (fit score, test score, raw test gain)"] + [f"  {n}: {f:+.4f} {t:+.4f} {r:+.4f}" for n, f, t, r in history] + [""]
+        if name.startswith("calibration: text through"):
+            report.insert(len(report) - len(history) - 1, "  wrong dialect used: " + ", ".join(f"{p} {a or '∅'} → {b or '∅'}" for (p, a), b in wrong.items()))
+    old = OUT.read_text().split(DIALECT_HEADER)[0].rstrip() if OUT.exists() else ""
+    OUT.write_text(old + "\n\n" + "\n".join(lines + [""] + report) + "\n")
+    print(OUT.read_text().split(DIALECT_HEADER)[1])
+
+
 def main():
+    if DIALECT_FLAG in sys.argv[1:]:
+        return dialect_main()
     _, sounds, _, _, _, old_counts = setup()
     counts = voynich_classes()
     vocabulary = {s for s, n in counts.items() if n >= MIN_CLASS_COUNT}
     ordered = sorted(vocabulary, key=lambda s: -counts[s])
     position = {s: i for i, s in enumerate(ordered)}
     candidates = moves(vocabulary)
-    half_a, half_b = text_runs()
+    half_a, half_b = text_runs(DEFAULT_GENRE)
     rng = random.Random(SEED)
     real = [pair_arrays(h, position) for h in voynich_runs(vocabulary)]
     shuffled = [[pair_arrays(h, position) for h in voynich_runs(vocabulary, rng)] for _ in range(SHUFFLED_STREAMS)]
