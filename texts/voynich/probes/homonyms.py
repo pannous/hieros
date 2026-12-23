@@ -117,7 +117,7 @@ WORDS = {
     "短": (["otain", "qotain"], "short", "eyeball 2026-12-23, round 2"),
     "紅": (["chody", "cheody"], "red; Hakka/Cantonese hung; herbal colour", "eyeball 2026-12-23, round 2"),
     "暗": (["am"], "dark; Cantonese am", "eyeball 2026-12-23, round 2"),
-    "花": (["char"], "flower; Cantonese faa, Hakka fa; herbal", "eyeball 2026-12-23, round 2"),
+    "花": (["char", "chor"], "flower; Cantonese faa, Hakka fa, Min/Wu hua; herbal; chor = hu(a) with the glide written as o (user 2026-12-23)", "eyeball 2026-12-23, round 2"),
     "化": (["char"], "change, transform; same sound as 花 everywhere (Min/Wu hua, Cantonese faa, Tang χwa)", "user 2026-12-23 glide question"),
     "苦": (["kchor", "ckhor", "okchor", "qokchor"], "bitter (味苦 in every 本草 entry); Middle Chinese khuX, Min khó͘, Wu khu: aspirated kʰ + U + open -r, a direct match (45 of 56 tokens herbal)", "user 2026-12-23, direct kʰu spelling"),
     "鮮": (["chaiin"], "fresh; Cantonese sin, Min sian", "user 2026-12-23, chaiin = xian/qian"),
