@@ -57,3 +57,10 @@ The user's idea: a listener who simplified or misheard would merge many characte
 - (C) Writing by sound closes most of the gap: the median rises from 0.32–0.48 to 0.56–0.68, and pairs below half drop from 52–63 % to 39–47 %. The rest of the way to 0.81 (30 %) fits a coarser ear or spelling than our model.  
 - So the Voynich's flat word order fits Chinese heard and written down by sound. It isn't evidence against Chinese.  
 - **Before or after our mapping? (user)** The 0.81 was raw EVA with only o-/qo-/y- stripped, and that stripping merges words too (8,247 → 6,659 distinct). **Raw EVA, untouched: median 0.60, below half 34 %.** That lies inside the Chinese-by-ear range (0.56–0.68, 39–47 %). So the factor 2 came mostly from our own prefix stripping. The unmapped Voynich text has the pair statistics of Chinese written by sound.  
+
+## Nine palaces 九宮 / nine stars on the Rosettes (user's list, 2026-12-23; probes/nine_palaces.py, by eye)  
+User's list: 1 white north, 2 black SW, 3 blue E, 4 green SE, 5 yellow centre, 6 white NW, 7 red W, 8 white NE, 9 red S. Lo Shu 4 9 2 / 3 5 7 / 8 1 6; the Japanese nine-star names end in 星 (一白水星 … 九紫火星). Rosettes circles (ZL): 1 4 7 / 2 5 8 / 3 6 9, 4–29 labels each.  
+- Colour words hardly occur: ypal 󿐗󿐡󿐐󿐚 / opar 󿐔󿐡󿐐󿐃 (白?) in circles 4 and 5, chkeedy 󿐌󿐏󿐢󿐆󿐆󿐉󿐗 (青?) in 2, dy 󿐉󿐗 (黃?) in 3; no red (chody), no black  
+- Element words: otochedy 󿐔󿐣󿐔󿐌󿐏󿐆󿐉󿐗 ᴵtU·Heng 土星 and darchedy 󿐉󿐐󿐃󿐌󿐏󿐆󿐉󿐗 (both -chedy = 星) in circle 1, a corner; earth palaces 2 and 8 are corners in every orientation, so this fits. But the otod- family (ᴵtU 土?: otodar, otody, otodey, otodedy) clusters in circle 3, the other left corner, while 2 and 8 are diagonal to each other  
+- 水 shedy, 木 dol, 火 chor, 金: absent (shed 󿐊󿐏󿐆󿐉 in 6, dchor 󿐉󿐌󿐏󿐔󿐃 in 1 at most)  
+- Result: no colour or element order shows; the only hint is the two -chedy 星 labels in one corner circle. Weakened, not rejected: the labels may be star or place names, not the palace attributes  
