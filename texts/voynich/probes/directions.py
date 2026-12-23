@@ -18,8 +18,8 @@ import voynich_corpus
 DIRECTIONS = {  # reading patterns under the current key; Middle Chinese / Mandarin / Cantonese in the comment
     "東": r"t(?:[əoE]|ᴵ)?ng|tuang|teng",  # tuwng / dōng / dung
     "南": r"Nu?a[nm]",  # nom / nán / naam
-    "西": r"[SŠ][əE]?iᵝ|[SŠ]E",  # sej / xī / sai
-    "北": r"pʰ?ᵊ?[əE]?iᵝ|pᵊ",  # pok / běi / bak
+    "西": r"[SŠ](?:[əE]|i)?ⁿ|[SŠ]E",  # sej / xī / sai
+    "北": r"pʰ?ᵊ?(?:[əE]|i)?ⁿ|pᵊ",  # pok / běi / bak
     "中": r"K(?:[əoE]|ᴵ)?ng|Kuang|Keng",  # trjuwng / zhōng / zung
 }
 SHUFFLES = 1000

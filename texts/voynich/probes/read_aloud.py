@@ -27,7 +27,8 @@ SIBILANT_SH = "Š"  # the same class written with 󿐊󿐏
 E_OR_I = "E"  # ee: e or i
 ONSETS = {"k": PLAIN_AFFRICATE_OR_K, "t": "t", "p": "p", "f": "f", "d": NASAL_ONSET, "l": "l", "r": "r", "ch": BREATHY, "sh": SIBILANT_SH, "s": SIBILANT,
           "y": "ŋ", "ckh": "kʰ", "cth": "tʰ", "cph": "pʰ", "cfh": "pʰ"}  # benched = aspirated (user 2026-12-21)
-FINAL_Y = "iᵝ"  # -i plus something unknown (user 2026-12-21; alternatives iჼ iᶡ iᵠ iᵛ); 22.8 % of words vs Chinese -i 21–22 %
+FINAL_Y = "ⁿ"  # a nasal ending, as in oteey 天 tʰẽ and 三 sã (user 2026-12-23; was iᵝ)
+FINAL_Y_VOWEL = "i"  # spoken before ⁿ when y follows a consonant: sy = Siⁿ
 # final l/r by dialect key (user 2026-12-21; facts.md → Coda variants): normal = Mandarin, open ending + tone/length mark
 # (coda fit 0.038); south = Cantonese/Tang, l the entering stop -t/-k as in Sino-Korean -l < -t, r open (≈ 0.10)
 FINAL_LR = {"normal": {"l": "ˡ", "r": "ʳ"}, "south": {"l": "ᵗ", "r": "ʳ"}}
@@ -92,7 +93,8 @@ def read(word):
         elif i == start and unit in ONSETS:
             sounds.append(ONSETS[unit] + inherent)
         elif last and unit in CODAS:
-            sounds.append(CODAS[unit])
+            vowel = FINAL_Y_VOWEL if unit == "y" and i > start and units[i - 1] not in VOWELS else ""
+            sounds.append(vowel + CODAS[unit])
         elif unit == ASPIRATION and i > start and units[i - 1] in ONSETS:  # pch kch tch: the consonant is aspirated
             sounds[-1] = sounds[-1].removesuffix(INHERENT_VOWEL.get(units[i - 1], "")) + ASPIRATION_MARK
         elif unit in ONSETS and unit not in WORD_INITIAL_ONLY:  # a new syllable inside the word (Chinese has no clusters)
@@ -118,7 +120,8 @@ def shown(word):
     loan = reading.replace(SYLLABLE_BREAK, "")  # loans are read as whole words, not syllables (user 2026-12-21)
     last = word.translate(VARIANT_SIGNS)[-1]
     if last in LOAN_ENDINGS and not word.endswith("dy") and loan.endswith(CODAS[last]):
-        loan = loan.removesuffix(CODAS[last]) + LOAN_ENDINGS[last]
+        loan = loan.removesuffix(CODAS[last])
+        loan = (loan.removesuffix(FINAL_Y_VOWEL) if last == "y" else loan) + LOAN_ENDINGS[last]
     return f"{FOREIGN_MARKS[0]}{loan}{FOREIGN_MARKS[1]}"
 
 
