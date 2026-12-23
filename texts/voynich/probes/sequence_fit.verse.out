@@ -1,0 +1,30 @@
+Calibrated sequence test (user 2026-12-23: "Sequence test", after the inventory test proved blind): do Voynich syllable
+training genre: verse (qianziwen, shijing, lisao, jiuge)
+vocabulary 507 syllables; Voynich bigrams: 10896 inside words, 37908 along lines; models trained on 18484 characters (half A)
+cells: gain under the variety's model, mean gain under its shuffled readings, z of the difference (bits per syllable)
+
+variety                    |  Voynich inside words  |  Voynich along lines   |  Hakka text, noise 0%  | Hakka text, noise 30%  | Hakka text, noise 60%  | Hakka text, noise 90% 
+Min 1604 (IPA)             |  -1.424 -1.439   +0.2  |  -1.230 -1.236   +0.3  |  -1.493 -1.503   +0.3  |  -1.486 -1.494   +0.3  |  -1.426 -1.447   +1.4  |  -1.282 -1.296   +0.7 
+Min today (Tâi-lô)         |  -1.860 -1.822   -0.3  |  -1.438 -1.457   +0.4  |  -1.297 -1.382   +1.8  |  -1.540 -1.571   +1.1  |  -1.612 -1.619   +0.2  |  -1.531 -1.499   -1.0 
+Wu 1853 (IPA)              |  -1.823 -1.833   +0.1  |  -1.407 -1.377   -0.9  |  -1.313 -1.465   +3.2  |  -1.506 -1.559   +1.7  |  -1.565 -1.544   -0.9  |  -1.432 -1.408   -0.8 
+Tang (IPA)                 |  -1.700 -1.742   +0.4  |  -1.404 -1.502   +2.9  |  -1.369 -1.578   +3.4  |  -1.615 -1.733   +3.2  |  -1.652 -1.717   +2.5  |  -1.510 -1.578   +3.0 
+Cantonese (jyutping)       |  -1.842 -1.930   +0.9  |  -1.450 -1.426   -0.7  |  -1.188 -1.406   +4.9  |  -1.552 -1.638   +2.7  |  -1.672 -1.683   +0.4  |  -1.563 -1.520   -1.5 
+Hakka (IPA)                |  -2.081 -2.034   -0.4  |  -1.513 -1.502   -0.3  |  -0.162 -1.061  +16.3  |  -1.087 -1.496  +12.5  |  -1.536 -1.663   +5.2  |  -1.567 -1.579   +0.4 
+Dunhuang, Tibetan letters  |  -1.327 -1.492   +1.6  |  -1.116 -1.216   +2.2  |  -1.381 -1.516   +2.0  |  -1.484 -1.542   +1.2  |  -1.427 -1.471   +1.1  |  -1.248 -1.301   +1.2 
+NW, Old Uyghur letters     |  -0.958 -1.135   +2.3  |  -0.740 -0.840   +4.1  |  -1.341 -1.270   -1.0  |  -1.265 -1.229   -0.8  |  -1.100 -1.110   +0.3  |  -0.843 -0.906   +2.9 
+Dunhuang today (沙洲)        |  -1.812 -1.847   +0.4  |  -1.357 -1.383   +1.2  |  -1.362 -1.488   +2.6  |  -1.481 -1.567   +2.3  |  -1.525 -1.542   +0.7  |  -1.394 -1.425   +1.8 
+Jiuquan today              |  -1.608 -1.617   +0.1  |  -1.229 -1.244   +0.6  |  -1.481 -1.475   -0.1  |  -1.518 -1.492   -0.7  |  -1.427 -1.422   -0.2  |  -1.284 -1.295   +0.4 
+Zhangye today              |  -2.032 -2.080   +0.3  |  -1.280 -1.308   +0.8  |  -1.366 -1.445   +1.2  |  -1.372 -1.446   +1.6  |  -1.356 -1.389   +1.0  |  -1.277 -1.293   +0.5 
+Lanzhou today              |  -1.160 -1.165   +0.1  |  -1.116 -1.136   +0.8  |  -1.417 -1.478   +1.7  |  -1.454 -1.489   +1.2  |  -1.367 -1.371   +0.2  |  -1.182 -1.183   +0.0 
+
+Voynich syllable pairs the NW, Old Uyghur letters model predicts best (count × bits saved):
+  l·S ×111  +1.38 bits
+  l·Kaʳ ×67  +1.48 bits
+  Šəⁿ·l ×28  +3.20 bits
+  KEⁿ·KEⁿ ×51  +1.71 bits
+  KU·l ×24  +2.85 bits
+  Kaʳ·a ×21  +2.78 bits
+  tU·l ×33  +1.69 bits
+  H·pʰiⁿ ×15  +3.53 bits
+  Kəⁿ·Kəⁿ ×7  +7.17 bits
+  ᴵˡ·l ×17  +2.78 bits

@@ -6,10 +6,13 @@ model trained on that stream (half A of the text runs) scores the Voynich syllab
 previous syllable (unigram cross-entropy − bigram cross-entropy). Negative control: readings shuffled across characters.
 Positive control: half B of the old texts written as Hakka, with 0/30/60/90 % of the syllables replaced by random Voynich
 syllables, scored the same way and cut to the length of the Voynich stream.
-usage: PYTHONPATH=. python3 sequence_fit.py   (writes sequence_fit.out)"""
+--genre=medical|buddhist|dharani|verse|all picks the training texts (user 2026-12-23: the grammar looks formulaic and parallel,
+Dunhuang and Uyghur Chinese was mostly Buddhist); other genres write sequence_fit.<genre>.out
+usage: PYTHONPATH=. python3 sequence_fit.py [--genre=buddhist]   (writes sequence_fit.out)"""
 import math
 import random
 import re
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -29,6 +32,16 @@ SHUFFLES = 20  # z from fewer shuffles was unstable
 SEED = 3
 SHOWN_PAIRS = 10
 OUT = Path(__file__).with_suffix(".out")
+GENRE_FLAG = "--genre="
+DEFAULT_GENRE = "medical"
+DOWNLOADED = Path(__file__).parent / "data" / "buddhist"  # zh.wikisource raw pages, fetched by data/buddhist/fetch.py
+GENRES = {"buddhist": ["heart", "diamond", "amitabha"], "dharani": ["dabei", "lengyan", "wangsheng", "zhunti", "xiaozai"],
+          "verse": ["qianziwen", "shijing", "lisao", "jiuge"]}
+GENRES["all"] = [*GENRES["buddhist"], *GENRES["dharani"], *GENRES["verse"]]
+WIKI_MARKUP = re.compile(r"\{\{[^{}]*\}\}|<ref[^>]*/>|<ref[^>]*>.*?</ref>|<[^>]+>|\[\[(?:Category|File|Image|Author):[^\]]*\]\]", re.S)
+VARIANT = re.compile(r"\{\{另\|([^|{}]*)\|[^{}]*\}\}")  # {{另|逑|仇}}: keep the main reading
+SCRIPT_VARIANT = re.compile(r"-\{(?:[^{}]*zh-hant:([^;{}]*)[^{}]*|([^{}:;]*))\}-")  # -{zh-hans:后; zh-hant:後}- → 後
+VERSE = re.compile(r"<poem>(.*?)</poem>|^:(?!《)([^\n]*)", re.S | re.M)  # poem blocks and ':' verse lines, not the commentaries around them
 
 
 def voynich_lines(vocabulary):
@@ -63,9 +76,23 @@ def voynich_streams(vocabulary):
     return inside, running
 
 
-def text_runs():
-    """runs of Han characters from the old texts, split into halves A and B by alternating runs"""
-    runs = [run for name in OLD_TEXTS for run in HAN.findall(body(TEXTS[name]))]
+def genre_text(genre):
+    if genre == DEFAULT_GENRE:
+        return "\n".join(body(TEXTS[name]) for name in OLD_TEXTS)
+    pages = []
+    for name in GENRES[genre]:
+        text = (DOWNLOADED / f"{name}.raw").read_text()
+        text = SCRIPT_VARIANT.sub(lambda m: m.group(1) or m.group(2) or "", VARIANT.sub(r"\1", text))
+        text = "\n".join(block or line for block, line in VERSE.findall(text)) or text
+        while WIKI_MARKUP.search(text):  # nested templates come off from the inside out
+            text = WIKI_MARKUP.sub(" ", text)
+        pages.append(text)
+    return "\n".join(pages)
+
+
+def text_runs(genre):
+    """runs of Han characters from the genre's texts, split into halves A and B by alternating runs"""
+    runs = HAN.findall(genre_text(genre))
     return runs[::2], runs[1::2]
 
 
@@ -125,13 +152,14 @@ def noisy(runs, noise, pool, weights, rng, length):
 
 
 def main():
-    _, sounds, _, _, _, old_counts = setup()
+    genre = next((a[len(GENRE_FLAG):] for a in sys.argv[1:] if a.startswith(GENRE_FLAG)), DEFAULT_GENRE)
+    _, sounds, _, _, _, _ = setup()
     counts = voynich_classes()
     vocabulary = {s for s, n in counts.items() if n >= MIN_CLASS_COUNT}
     pool, weights = list(vocabulary), [counts[s] for s in vocabulary]
     inside, running = voynich_streams(vocabulary)
-    half_a, half_b = text_runs()
-    characters = set(old_counts)
+    half_a, half_b = text_runs(genre)
+    characters = {c for run in half_a + half_b for c in run} & set(sounds)
     rng = random.Random(SEED)
     ordered = sorted(vocabulary, key=lambda s: -counts[s])  # ties go to the more frequent spelling, the same in every run
     maps = {v: character_classes(v, sounds, characters, ordered) for v in OLD_VARIETIES}
@@ -147,7 +175,7 @@ def main():
         spread = (sum((c - mean) ** 2 for c in control) / len(control)) ** .5 or 1e-9
         return f"{real:+.3f} {mean:+.3f} {(real - mean) / spread:+6.1f}"
 
-    lines = [__doc__.split("\n")[0], f"vocabulary {len(vocabulary)} syllables; Voynich bigrams: {len(inside)} inside words, {len(running)} along lines; "
+    lines = [__doc__.split("\n")[0], f"training genre: {genre} ({', '.join(GENRES.get(genre, OLD_TEXTS))})", f"vocabulary {len(vocabulary)} syllables; Voynich bigrams: {len(inside)} inside words, {len(running)} along lines; "
              f"models trained on {sum(len(r) for r in half_a)} characters (half A)",
              "cells: gain under the variety's model, mean gain under its shuffled readings, z of the difference (bits per syllable)", "",
              f"{'variety':26} | {'Voynich inside words':^22} | {'Voynich along lines':^22} | " + " | ".join(f"{f'Hakka text, noise {n:.0%}':^22}" for n in NOISE)]
@@ -160,7 +188,7 @@ def main():
     scored = sorted(words, key=lambda p: -words[p] * math.log2(model.bigram(*p) / model.unigram(p[1])))[:SHOWN_PAIRS]
     lines += ["", f"Voynich syllable pairs the {TESTED_NAMES[best]} model predicts best (count × bits saved):"]
     lines += [f"  {a}·{b} ×{words[a, b]}  {math.log2(model.bigram(a, b) / model.unigram(b)):+.2f} bits" for a, b in scored]
-    OUT.write_text("\n".join(lines) + "\n")
+    (OUT if genre == DEFAULT_GENRE else OUT.with_suffix(f".{genre}.out")).write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
 
