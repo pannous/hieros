@@ -15,6 +15,7 @@ from chinese_varieties import CORE, HISTORICAL, european_ear, readings
 from entropy_languages import HAN, body
 from recipe_syllables import pinyin
 from read_aloud import O_SOUND, is_foreign, syllable_split
+from section_keywords import SECTIONS as SECTION_NAMES
 from voynich_corpus import tokens
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,12 +37,20 @@ ROMANIZED_STOP = "h"  # Min and Wu romanizations write the glottal stop as final
 ONSETS = {"K": "(?:k|g|ts)(?!h)", "H": "(?:h|tsh|f)", "S": "(?:s|z)(?!h)", "Š": "(?:s|z)(?!h)", "N": "[nm]", "ŋ": "(?:ŋ|g|[jw])?",
           "t": "(?:[td]h?)(?!s)", "tʰ": "th", "kʰ": "kh", "pʰ": "ph", "Kʰ": "(?:kh|tsh)", "fʰ": "(?:ph|f)", "lʰ": "l", "Nʰ": "[nm]", "rʰ": "r",
           "p": "[pbf]h?", "f": "[fpbh](?!h)", "l": "l", "r": "(?:r|j|n|z|dz)", "k": "k(?!h)", "": "[jw]?"}
-RHYMES = {"ian": "[ij]?[ae][nm]", "yan": "[ij]?[ae][nm]", "uan": "[uw]?[aoe][nm]", "yuan": "[uw]?[aoe][nm]", "iang": "[ij]?a[ŋn]",
+RHYMES = {"ian": "[ij]?an", "yan": "[ij]?an", "uan": "[uw]?[ao]n", "yuan": "[uw]?[ao]n", "iang": "[ij]?a[ŋn]",
           "yang": "[ij]?a[ŋn]", "eng": "[jiu]?[eiə]{1,2}[ŋn]", "Eng": "[jiu]?[eiə]{1,2}[ŋn]", "Ung": "[uwj]?[uo]{1,2}ŋ", "ong": "[uwj]?[uo]{1,2}ŋ",
           "uang": "[uw]a[ŋn]", "wang": "[uw]a[ŋn]", "ng": "(?:ŋ|m)", "a": "[ijw]?a", "ia": "[ij]a", "ya": "[ij]a", "ə": "(?:[jw]?e|u)",
           "E": "(?:[ij]?e|i|ie|ia|ei)", "o": "(?:[uw]?o|e)", "U": "(?:[uw]?[ou]|[uw]a)", "i": "(?:[ij]?i|ei)", O_SOUND: "[j]?i", "": "(?:i|e|u|y)?",
           "ᵊ": "[eau]", "Uᵊ": "(?:[uw]?[ou])"}
 NASAL_OPTIONAL = "(?:n|ŋ|m)?"
+# clean endings (user 2026-12-23: "focus on -ng -ian -uang, where it's consistent between dialects"): the character must end in this
+# nasal in every judge variety; Hakka, Min and Wu are no judges, they merge -n and -ŋ
+CLEAN_CODAS = {**dict.fromkeys(["ian", "yan", "uan", "yuan"], "n"), **dict.fromkeys(["eng", "Eng", "Ung", "ong", "iang", "yang", "uang", "wang"], "ŋ")}  # dy alone: no -ŋ in Mandarin 五
+CODA_JUDGES = ("M", "O", "T", "C")
+WHOLE_SYLLABLE_JUDGE = "M"  # a clean word's candidate must fit entirely in Mandarin; the older varieties judge only the ending
+# (their vowels moved: Mandarin -ian is Tang -en, Cantonese -in, so they cannot judge the vowel without letting everything in)
+MIN_CLEAN_COUNT = 5  # words shown in the focus list
+FOCUS = Path(__file__).with_suffix(".out")
 ENDINGS = {"ˡ": "stop", "ʳ": "open", "ⁿ": "nasal"}
 PINYIN_ONSETS = [("zh", "ts"), ("ch", "tsh"), ("sh", "s"), ("x", "s"), ("q", "tsh"), ("j", "ts"), ("c", "tsh"), ("z", "ts"), ("p", "ph"), ("t", "th"),
                  ("k", "kh"), ("b", "p"), ("d", "t"), ("g", "k")]
@@ -84,7 +93,18 @@ def pattern(sound):
         return None
     nasal = NASAL_OPTIONAL if ending == "nasal" else ""
     body_pattern = RHYMES["ng"] if onset == "ŋ" and not rhyme else ONSETS[onset] + RHYMES[rhyme]  # a lone y is a syllabic ŋ like dy
-    return re.compile(f"^{body_pattern}{nasal}$"), ending or ("nasal" if rhyme[-1:] in "nŋg" else "open")
+    return re.compile(f"^{body_pattern}{nasal}$"), ending or ("nasal" if rhyme[-1:] in "nŋg" else "open"), None if ending else CLEAN_CODAS.get(rhyme)
+
+
+def clean_coda(sound):
+    """the nasal ending our reading names clearly (-n or -ŋ), or None"""
+    found = pattern(sound.strip("·"))
+    return found[2] if found else None
+
+
+def coda_agrees(readings_of, coda):
+    judged = [readings_of[v] for v in CODA_JUDGES if v in readings_of]
+    return all(not stopped and s.endswith(coda) for s, stopped in judged)
 
 
 def matches(regex, ending, sound, stopped):
@@ -120,10 +140,14 @@ def candidates(sound, section, chars, sounds, shares):
     found = pattern(sound)
     if not found:
         return []
-    regex, ending = found
+    regex, ending, coda = found
     scored = []
     for c, (rank, mandarin) in chars.items():
+        if coda and not coda_agrees(sounds[c], coda):
+            continue
         tags = [v for v, (s, stopped) in sounds[c].items() if matches(regex, ending, s, stopped)]
+        if coda and WHOLE_SYLLABLE_JUDGE not in tags:
+            continue
         if tags:
             fit = shares.get(section, {}).get(c, 0)
             scored.append((math.log10(len(chars) / rank) + math.log10(1 + fit), c, mandarin, tags))
@@ -149,7 +173,7 @@ def main():
     column = next((k for k, name in enumerate(header) if name.startswith(COLUMN_PREFIX)), len(header))
     header[column:column + 1] = [COLUMN]
     lines[0] = "|".join(header)
-    filled = 0
+    filled, focus = 0, []
     for k, line in enumerate(lines[1:], 1):
         cells = line.split("|")
         word = cells[0]
@@ -162,6 +186,8 @@ def main():
             syllables = [s for e, s in syllable_split(word) if not (s == O_SOUND or s.startswith("("))] or [s for _, s in syllable_split(word)]
             if len(syllables) == 1:
                 text = shown(candidates(syllables[0], section, chars, sounds, shares), BEST)
+                if clean_coda(syllables[0]) and int(cells[3]) >= MIN_CLEAN_COUNT:
+                    focus.append(f"{word}\t{cells[1]}\t{cells[2]}\t{cells[3]}\t{section and SECTION_NAMES.get(section, section)}\t{text}")
             else:
                 text = " · ".join(f"{s}: {shown(candidates(s, section, chars, sounds, shares), PER_SYLLABLE) or '—'}" for s in syllables)
         cells += [""] * (column + 1 - len(cells))
@@ -169,6 +195,8 @@ def main():
         lines[k] = "|".join(cells)
         filled += 1
     DICTIONARY.write_text("\n".join(lines))
+    FOCUS.write_text("clean endings (-ng, -ian, -uan): ending the same in Mandarin, Old Mandarin 1324, Tang, Cantonese\n"
+                     "EVA\tglyphs\treading\tcount\tsection\tcandidates\n" + "\n".join(focus) + "\n")
     print(f"{filled} words filled in {DICTIONARY.name}, column '{COLUMN}'")
 
 
