@@ -34,3 +34,7 @@ The t-openers (23 %) could be 治 "treats" (MC ɖɨ), the second slot of a Benca
   | astro/other | 67 | 37 % | 22 % | 1 % | 1 % |  
 
   p opens paragraphs in every section. That suits a generic opener (凡 "every", bismillah, or a decorative capital) better than 佛, which should not open herbal entries. The herbal pages have the most k-openers (17 %), the place where a plant name could stand first.  
+
+## Paragraph-first words are one-offs (2026-12-23, probes/o_aspiration.py)  
+- (C) About half of all paragraph-first words occur nowhere else in the manuscript: herbal 48 %, recipes 52 %, baths 49 %, pharma 55 %; other words 13 %.  
+- (U) The user's reading: each herbal first word names an obscure plant, which is why they don't look like common Chinese words. The one-off rate is just as high in recipes and baths, so it is "a name per entry" rather than herbal only.  
