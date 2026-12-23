@@ -27,3 +27,10 @@ Distance between the preceding-ending distributions of one-letter pairs (JSD: 0 
 - word classes by shared neighbours (distributional clustering), checked against sections: function words spread evenly, content words cluster  
 - positional slots: what only begins or ends a line or paragraph (sentence-final particles in Tibetan, verbs in SOV order)  
 - numerals: the f49v/f57v signs never occur inside running words, so numeral phrases in the text must be number words, which first need a reading  
+
+## Correction: the number signs are ordinary letters (user, 2026-12-23)  
+The f49v/f57v number signs are common letters inside words, apart from v 󿐛 and x 󿐜. Only 󿑩 󿑪 󿑫 󿑀 never occur in words. So a number written inside a word cannot be told from spelling. The places to look are one-letter words.  
+- Without f57v, f49v and f66r (the single-letter column), one-letter words are: s 󿐊 341, y 󿐗 287, o 󿐔 181, l 󿐚 175, r 󿐃 151, d 󿐉 51. Almost all stand inside paragraphs. s gathers in herbal and pharma (1.8×, 2.0×), l in the recipe pages (1.9×).  
+- What follows them mostly completes a common word: s|aiin 59 (saiin), r|aiin 25 (raiin), o|l 21 (ol), s|ar, s|or. They behave like the first letter of a word split off by an uncertain space, not like counts. The words after a count would form a small closed set of units, and here the following words are as varied as after ar or or (distinct share 0.45–0.71 against 0.50–0.73).  
+- The rare one-letter words (f x t p c) come from f66r: a list, not running text.  
+- (U) No numeral phrases are visible in the running text so far.  
