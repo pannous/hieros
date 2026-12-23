@@ -175,3 +175,31 @@ Layout: red ring of 12 groups (lines 1–12), 12 sector paragraphs (13–51, eac
 - **The paragraphs repeat a formula of a-syllables:** s ain aldy (13), ydchos ain ar amy (19), sain am ar (21), okeo r aiin am (27), okain am (28), dosar odas air alaiin (32), daiin aiin os (43). A 12-sector sky chart would give each sector a measure, such as degrees 度 or the width of a lunar mansion. These look like numbers or units, not names. Compare the earlier question whether al/ar/ain are numbers.  
 - **The face labels:** qotoear, dchdar, y saldal, ytodal, tol daiin, otar dy, cho dal, ytchodly, octhys, ytokar, otolor, okodar. Six end in dal/dar. Three start with yt(o)- (= 月 + to?). yto also stands alone in the paragraphs (26 yteoor yto ykor; ytor 36, ytoaiin 37, yteos 40, ytody 29).  
 - **星期:** only shekchy (ring 4). The bottom paragraph doubles ykchey ykchey (73), which would be 月氣 月氣 under y- = 月.  
+
+## f67r2 sector paragraphs as measures (U, by eye, 2026-12-23)  
+Sector = paragraph in ZL order (lines in brackets; the last short line is a separate label in some sectors).  
+| sector | lines | text |  
+|---|---|---|  
+| 1 | 13–15 | opodchol **s ain aldy** · soeey doiin oldy · [dolchsody] |  
+| 2 | 16–18 | oda(eiin) okoes oekain y · otchey soraiir dy · qopchy daiin dal |  
+| 3 | 19–22 | ydchos **ain ar amy** · chocfhy saral · **sain am ar** · [okal] |  
+| 4 | 23–25 | oparchy salsain · sodar **ofar ar** · ydam |  
+| 5 | 26–28 | yteoor **yto** ykor · okeo r **aiin am** · [okain am] |  
+| 6 | 29–31 | ytody saiin · ochol olol · [opcholdy] |  
+| 7 | 32–34 | dosar odas **air alaiin** · dokan oear odal · [ofar oeoldan] |  
+| 8 | 35–37 | chol diin okol · ytor daiin or · [ytoaiin] |  
+| 9 | 38–40 | otoldos octhole · sor chedaiin dy · yteos oiin og |  
+| 10 | 41–43 | ytoeopchey chekody · sosho chos ockhy · daiin **aiin os** qsg |  
+| 11 | 44–47 | ofydy sheody aiin · ycheody es odaiiin · yekees oraly · [yfain] |  
+| 12 | 48–51 | todaiin dain dy · os choer aiin · choee(a) sal · da(d)aiin |  
+- **s + a-syllable in 7 of 12 sectors:** s ain, sain, salsain, saiin, saral, sal, s air (label 64), plus sodar, sor, sosho. Chinese measures of a sky sector use 十 "ten" (MC dzyip; Min tsap, Cantonese sap, Dunhuang ɕib), 三 sam and 四 si. Under the key, 十 = sal/sar (stopped -p as -l) and 三 = sam or s + am.  
+- **Other number words the key allows:**  
+  | word | EVA | where |  
+  |---|---|---|  
+  | 度 "degree" (MC duH, Min too, Cantonese dou) | to, yto | sectors 5, 8 |  
+  | 分 "part, minute" (MC pjun, Cantonese fan) | fain, ofar | yfain 11, ofar 4 and 7 |  
+  | 萬 "ten thousand" (MC mjonH, Min ban, Cantonese maan; d = m) | dain | sector 12 |  
+  | 一 "one" (Dunhuang ʔir) | or, ol | |  
+  | 二 (Hakka ŋi) / 五 (Cantonese ŋ̍) | y alone | sector 2 |  
+  | 千 tsʰian | chaiin | |  
+- (U) If so, a sector text reads like "name + count + 度/分". Each paragraph would close with its measure: ain ar am, aiin am, air alaiin, aiin os.  
