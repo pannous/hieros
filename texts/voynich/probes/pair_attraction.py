@@ -5,10 +5,13 @@ from collections import Counter
 from voynich_corpus import tokens
 from bath_homophones import TEXTS
 from entropy_languages import body
+from homonyms import dialects, heard
 
 MIN_EXPECTED, SAMPLE, SEED = 5, 300, 1
 COMPOUNDS = ["青龍", "白虎", "朱雀", "玄武", "北風", "東風", "南風", "西風"]
 PREFIXES = ("qo", "o", "y")
+BY_SOUND = ["西遊記", "紅樓夢", "黃帝內經"]
+LISTENERS = ["Dunhuang", "Cantonese"]
 
 
 def strip(word):
@@ -54,6 +57,18 @@ def chinese():
                                     for a, b in COMPOUNDS if count[a] and count[b]))
 
 
+def written_by_sound():
+    """The same texts with every character replaced by its sound as a European ear hears it: homophones merge."""
+    sounds = dialects()
+    for name in BY_SOUND:
+        text = [c for c in body(TEXTS[name]) if "\u4e00" <= c <= "\u9fff"]
+        for listener in LISTENERS:
+            heard_text = [heard(sounds[listener][c]) for c in text if sounds[listener].get(c)]
+            r, _, _ = ratios(heard_text, Counter(zip(heard_text, heard_text[1:])), len(heard_text) // 2000)
+            summary(f"{name} by ear, {listener}", r)
+
+
 if __name__ == "__main__":
     voynich()
     chinese()
+    written_by_sound()

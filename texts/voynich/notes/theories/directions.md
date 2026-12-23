@@ -46,3 +46,13 @@ Random pairs of frequent units, observed/expected for "A directly before B":
 - **No.** In real Chinese most pairs fall far below their frequency product, because grammar and meaning rule most combinations out. A few fixed compounds sit hundreds of times above it: 白虎 15 against 0.03 in 傷寒論 (the 白虎湯 decoction), 青龍 6 against 0.00 (小青龍湯), 北風 7 against 0.14 in 黃帝內經, 東風 13 against 0.53 in 紅樓夢.  
 - **The Voynich is flatter:** median 0.81 and fewer pairs below half (30 % against 52–63 %). Its words combine more freely than Chinese characters do. This fits known findings on weak word order in the Voynich.  
 - **For our compounds:** a real 北風 or 青龍 would stand 25–500× above expected. 北風 qopar qopchedy at 2 against 0.4 (5×) is far too weak to be a fixed compound.  
+
+## Writing by ear flattens the pairs (U idea, C test, 2026-12-23)  
+The user's idea: a listener who simplified or misheard would merge many characters into one written word, and the factor 2 comes from that. Test: the same Chinese texts with every character replaced by its sound as a European ear hears it (Dunhuang or Cantonese, tones dropped, aspiration and g/k merged). About 4,500 characters become 530–780 sound-words.  
+| text | characters | by ear, Dunhuang | by ear, Cantonese | Voynich |  
+|---|---|---|---|---|  
+| 西遊記 | 0.32 | 0.60 | 0.68 | 0.81 |  
+| 紅樓夢 | 0.32 | 0.56 | 0.59 | |  
+| 黃帝內經 | 0.48 | 0.68 | 0.64 | |  
+- (C) Writing by sound closes most of the gap: the median rises from 0.32–0.48 to 0.56–0.68, and pairs below half drop from 52–63 % to 39–47 %. The rest of the way to 0.81 (30 %) fits a coarser ear or spelling than our model.  
+- So the Voynich's flat word order fits Chinese heard and written down by sound. It isn't evidence against Chinese.  
