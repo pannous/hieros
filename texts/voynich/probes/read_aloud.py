@@ -14,6 +14,7 @@ UNICODE_TABLE = Path(__file__).resolve().parent.parent / "voynich_to_unicode.py"
 UNITS = re.compile(r"ckh|cth|cph|cfh|ch|sh|iin|in|dy|qo|eee|ee|eo|.")
 PREFIXES = {"qo", "q", "o"}  # a- is no prefix: aly, ary are the syllables al, ar (user 2026-12-21)  # stripped only before an onset consonant
 O_SOUND = "ᴵ"  # one letter for the o sign (user 2026-12-23, was glyph + small i); its consonant (v or y) is decided later
+O_AFTER_CONSONANT = "U"  # u, uo or o: o after a consonant (chol = HUˡ 虎 hu, dol = NUˡ 木 mu; user 2026-12-23)
 PREFIX_SOUNDS = {"o": O_SOUND}  # the others stay unread, in brackets
 ASPIRATION = "ch"  # 󿐌󿐏 is aspiration (user 2026-12-21): after a consonant it aspirates it (pch = pʰ, like the bench of cph);
 # alone it is the breathy onset: h or an aspirated affricate (pinyin h/ch/q/c; earlier tsʰ, tɕ); k holds g/k + j/zh/z
@@ -38,7 +39,7 @@ INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in 
 VOWELS = {"a": "a", "ai": "ia", "o": O_SOUND, "e": "ə", "ee": E_OR_I, "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps); ai = ia, the a/i flip as in aiin = ian (user 2026-12-23)
 SYLLABLE_BREAK = "·"
 # word endings read as one rhyme (sound_classes.py coda_rhymes, consolidated with the user 2026-12-21); longest first
-RHYME_ENDINGS = [(("ee", "dy"), E_OR_I + "ng"), (("e", "dy"), "eng"), (("o", "dy"), "eng"), (("a", "iin"), "ian"),
+RHYME_ENDINGS = [(("ee", "dy"), E_OR_I + "ng"), (("e", "dy"), "eng"), (("o", "dy"), O_AFTER_CONSONANT + "ng"), (("a", "iin"), "ian"),
                  (("a", "in"), "uan"), (("g",), "uang")]  # pinyin spelling (user 2026-12-23); eedy = E + ng, uang dropped as too rare (user 2026-12-23)
 BARE_NG = "iang"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
@@ -100,7 +101,7 @@ def read(word):
         elif unit in ONSETS and unit not in WORD_INITIAL_ONLY:  # a new syllable inside the word (Chinese has no clusters)
             sounds.append(SYLLABLE_BREAK + ONSETS[unit] + inherent)
         else:
-            sound = MEDIAL.get(unit, VOWELS.get(unit, unit))
+            sound = O_AFTER_CONSONANT if unit == "o" and i > start else MEDIAL.get(unit, VOWELS.get(unit, unit))
             sounds.append(ZERO_ONSET.get(sound, sound) if i == start else sound)
     return "".join(sounds)
 

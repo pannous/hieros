@@ -10,7 +10,7 @@ Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/�
 | aiin | 󿐐󿐀󿐀󿐁 | yan | 505 | recipes, herbal | ?焉 in it, there (fits the sound) |  
 | shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 435 | baths, recipes | ~水 water (open) |  
 | ar | 󿐐󿐃 | aʳ | 403 | recipes, herbal | ~也 also (best idea for ar)<br>?下 under, down (second idea for ar) |  
-| chol | 󿐌󿐏󿐔󿐚 | Hᴵˡ | 396 | herbal, recipes | ?虎 tiger (user's question 四象)<br>?雀 sparrow, bird (user's question 四象) |  
+| chol | 󿐌󿐏󿐔󿐚 | HUˡ | 396 | herbal, recipes | ?虎 tiger (user's question 四象)<br>?雀 sparrow, bird (user's question 四象) |  
 | or | 󿐔󿐃 | ᴵʳ | 391 | herbal, recipes | ?雨 rain (user's question)<br>~一 one (frequency idea) |  
 | s | 󿐊 | S | 353 | herbal, pharma | ?是 is (eyeball 2026-12-23)<br>?四 four (eyeball 2026-12-23) |  
 | chey | 󿐌󿐏󿐆󿐗 | Həⁿ | 353 | recipes, herbal | ~星 star (possible) |  
@@ -27,17 +27,17 @@ Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/�
 | dal | 󿐉󿐐󿐚 | Naˡ | 242 | herbal, baths | ?麻 hemp, sesame (sound fits the key)<br>?末 powder (sound + recipes)<br>?麥 wheat (sound)<br>?那 that (open) |  
 | okaiin | 󿐔󿐢󿐐󿐀󿐀󿐁 | ᴵKian | 216 | recipes, herbal | ~錢 coin (user's idea qian)<br>~根 root (of a plant) (open) |  
 | dain | 󿐉󿐐󿐀󿐁 | Nuan | 214 | herbal, recipes | ?人 man, person (7 per 1000) (frequency idea)<br>?暖 warm (sound only) |  
-| chor | 󿐌󿐏󿐔󿐃 | Hᴵʳ | 211 | herbal, pharma | ?火 fire (eyeball 2026-12-23)<br>?和 mix, and (eyeball 2026-12-23) |  
+| chor | 󿐌󿐏󿐔󿐃 | HUʳ | 211 | herbal, pharma | ?火 fire (eyeball 2026-12-23)<br>?和 mix, and (eyeball 2026-12-23) |  
 | o | 󿐔 | ᴵ | 201 | herbal, recipes | — |  
 | qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 197 | baths, recipes | ~各 each (eyeball 2026-12-23)<br>?葛 kudzu (葛根) (eyeball 2026-12-23) |  
 | l | 󿐚 | l | 189 | recipes, baths | — |  
-| shol | 󿐊󿐏󿐔󿐚 | Šᴵˡ | 186 | herbal, recipes | ?熟 cooked (eyeball 2026-12-23)<br>?食 eat (eyeball 2026-12-23) |  
+| shol | 󿐊󿐏󿐔󿐚 | ŠUˡ | 186 | herbal, recipes | ?熟 cooked (eyeball 2026-12-23)<br>?食 eat (eyeball 2026-12-23) |  
 | cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 185 | recipes, baths | ?起 rise (eyeball 2026-12-23) |  
 | okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 184 | recipes, pharma | ~之 of, it (eyeball 2026-12-23)<br>?雞 chicken (eyeball 2026-12-23) |  
 | cheol | 󿐌󿐏󿐆󿐔󿐚 | Hoˡ | 173 | recipes, pharma | ?合 combine (eyeball 2026-12-23) |  
 | r | 󿐃 | r | 169 | herbal, recipes | — |  
-| otedy | 󿐔󿐣󿐆󿐉󿐗 | ᴵteng | 165 | recipes, baths | ?疼 pain (eyeball 2026-12-23)<br>?湯 decoction, soup (麻黃湯) (eyeball 2026-12-23) |  
 | chy | 󿐌󿐏󿐗 | Hiⁿ | 165 | herbal, recipes | ?虎 tiger (user's question 四象) |  
+| otedy | 󿐔󿐣󿐆󿐉󿐗 | ᴵteng | 165 | recipes, baths | ?疼 pain (eyeball 2026-12-23)<br>?湯 decoction, soup (麻黃湯) (eyeball 2026-12-23) |  
 | qokar | 󿐝󿐔󿐢󿐐󿐃 | (qo)Kaʳ | 159 | recipes, baths | ~月 moon, month (good lead in the Moon rings) |  
 | okal | 󿐔󿐢󿐐󿐚 | ᴵKaˡ | 156 | recipes, herbal | ~各 each (eyeball 2026-12-23)<br>?葛 kudzu (葛根) (eyeball 2026-12-23) |  
 | otaiin | 󿐔󿐣󿐐󿐀󿐀󿐁 | ᴵtian | 155 | recipes, herbal | 天 sky, heaven (oteey if final y is a weak nasal (tʰẽ) |  
@@ -52,94 +52,94 @@ Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/�
 | okar | 󿐔󿐢󿐐󿐃 | ᴵKaʳ | 140 | recipes, herbal | ~月 moon, month (good lead in the Moon rings) |  
 | otal | 󿐔󿐣󿐐󿐚 | ᴵtaˡ | 137 | recipes, herbal | ?大 big (eyeball 2026-12-23)<br>?達 reach (eyeball 2026-12-23) |  
 | saiin | 󿐊󿐐󿐀󿐀󿐁 | Sian | 127 | herbal, recipes | ?先 first (eyeball 2026-12-23)<br>?山 mountain (eyeball 2026-12-23) |  
-| sho | 󿐊󿐏󿐔 | Šᴵ | 125 | herbal, recipes | ?所 that which (eyeball 2026-12-23) |  
+| sho | 󿐊󿐏󿐔 | ŠU | 125 | herbal, recipes | ?所 that which (eyeball 2026-12-23) |  
 | okedy | 󿐔󿐢󿐆󿐉󿐗 | ᴵKeng | 120 | baths, recipes | ?蒸 steam (eyeball 2026-12-23)<br>?更 again, further (eyeball 2026-12-23) |  
 | oty | 󿐔󿐣󿐗 | ᴵtiⁿ | 118 | herbal, recipes | ?地 earth (eyeball 2026-12-23)<br>?體 body (eyeball 2026-12-23) |  
-| ain | 󿐐󿐀󿐁 | yuan | 116 | recipes, baths | 元 origin, first (user's question; y- = ŋ) |  
 | lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 116 | recipes, baths | ?冷 cold (eyeball 2026-12-23) |  
-| okeedy | 󿐔󿐢󿐆󿐆󿐉󿐗 | ᴵKEng | 111 | recipes, baths | ?經 meridian, classic (eyeball 2026-12-23)<br>?精 essence (eyeball 2026-12-23) |  
+| ain | 󿐐󿐀󿐁 | yuan | 116 | recipes, baths | 元 origin, first (user's question; y- = ŋ) |  
 | dair | 󿐉󿐐󿐀󿐃 | Niaʳ | 111 | herbal, recipes | ?名 name (sound)<br>?命 life, fate (sound)<br>?惹 provoke (sound)<br>?乃 then, that is (sound + place)<br>?米 rice (sound)<br>?內 inside (sound) |  
-| dol | 󿐉󿐔󿐚 | Nᴵˡ | 109 | herbal, baths | ?武 martial (玄武) (user's question 四象)<br>?木 wood, tree (user's idea)<br>~無 not have, without (user's question) |  
-| sheol | 󿐊󿐏󿐆󿐔󿐚 | Šoˡ | 108 | recipes, baths | ?勺 spoon, a measure (eyeball 2026-12-23) |  
+| okeedy | 󿐔󿐢󿐆󿐆󿐉󿐗 | ᴵKEng | 111 | recipes, baths | ?經 meridian, classic (eyeball 2026-12-23)<br>?精 essence (eyeball 2026-12-23) |  
+| dol | 󿐉󿐔󿐚 | NUˡ | 109 | herbal, baths | ?武 martial (玄武) (user's question 四象)<br>?木 wood, tree (user's idea)<br>~無 not have, without (user's question) |  
 | qokey | 󿐝󿐔󿐢󿐆󿐗 | (qo)Kəⁿ | 108 | recipes, baths | ?雞 chicken (eyeball 2026-12-23) |  
+| sheol | 󿐊󿐏󿐆󿐔󿐚 | Šoˡ | 108 | recipes, baths | ?勺 spoon, a measure (eyeball 2026-12-23) |  
 | oteedy | 󿐔󿐣󿐆󿐆󿐉󿐗 | ᴵtEng | 106 | recipes, baths | ?鼎 cauldron, tripod (eyeball 2026-12-23)<br>?定 settle, fix (eyeball 2026-12-23) |  
 | oky | 󿐔󿐢󿐗 | ᴵKiⁿ | 104 | herbal, recipes | ?朱 vermilion (朱雀 south bird) (user's question 四象) |  
 | cthy | 󿐌󿐣󿐏󿐗 | tʰiⁿ | 103 | herbal, text | ?蒂 stem of a fruit (eyeball 2026-12-23) |  
 | shy | 󿐊󿐏󿐗 | Šiⁿ | 100 | herbal, baths | ?濕 damp (eyeball 2026-12-23)<br>?時 time (eyeball 2026-12-23) |  
-| qokol | 󿐝󿐔󿐢󿐔󿐚 | (qo)Kᴵˡ | 98 | herbal, baths | ?骨 bone (eyeball 2026-12-23)<br>?穀 grain (eyeball 2026-12-23) |  
-| shor | 󿐊󿐏󿐔󿐃 | Šᴵʳ | 96 | herbal, recipes | ?少 a little (eyeball 2026-12-23) |  
+| qokol | 󿐝󿐔󿐢󿐔󿐚 | (qo)KUˡ | 98 | herbal, baths | ?骨 bone (eyeball 2026-12-23)<br>?穀 grain (eyeball 2026-12-23) |  
+| shor | 󿐊󿐏󿐔󿐃 | ŠUʳ | 96 | herbal, recipes | ?少 a little (eyeball 2026-12-23) |  
 | otain | 󿐔󿐣󿐐󿐀󿐁 | ᴵtuan | 96 | recipes, baths | ?斷 cut off (eyeball 2026-12-23)<br>?短 short (eyeball 2026-12-23) |  
-| chody | 󿐌󿐏󿐔󿐉󿐗 | Heng | 92 | herbal, recipes | ?紅 red (eyeball 2026-12-23) |  
+| chody | 󿐌󿐏󿐔󿐉󿐗 | HUng | 92 | herbal, recipes | ?紅 red (eyeball 2026-12-23) |  
 | cheody | 󿐌󿐏󿐆󿐔󿐉󿐗 | Hong | 91 | recipes, herbal | ?紅 red (eyeball 2026-12-23) |  
 | dam | 󿐉󿐐󿐄 | Nam | 88 | herbal, recipes | ~南 south (user's question) |  
 | am | 󿐐󿐄 | am | 86 | recipes, herbal | ?暗 dark (eyeball 2026-12-23) |  
-| air | 󿐐󿐀󿐃 | yaʳ | 84 | recipes, herbal | ?夜 night (sound)<br>~也 also (best idea for ar) |  
 | char | 󿐌󿐏󿐐󿐃 | Haʳ | 84 | recipes, herbal | ?花 flower (eyeball 2026-12-23)<br>?茶 tea (eyeball 2026-12-23) |  
+| air | 󿐐󿐀󿐃 | yaʳ | 84 | recipes, herbal | ?夜 night (sound)<br>~也 also (best idea for ar) |  
 | sheedy | 󿐊󿐏󿐆󿐆󿐉󿐗 | ŠEng | 83 | baths, recipes | ?生 raw, fresh (生薑) (eyeball 2026-12-23) |  
-| otol | 󿐔󿐣󿐔󿐚 | ᴵtᴵˡ | 82 | herbal, baths | ?毒 poison (eyeball 2026-12-23) |  
-| cho | 󿐌󿐏󿐔 | Hᴵ | 80 | herbal, recipes | ?虎 tiger (user's question 四象)<br>?周 circuit (new idea) |  
+| otol | 󿐔󿐣󿐔󿐚 | ᴵtUˡ | 82 | herbal, baths | ?毒 poison (eyeball 2026-12-23) |  
+| cho | 󿐌󿐏󿐔 | HU | 80 | herbal, recipes | ?虎 tiger (user's question 四象)<br>?周 circuit (new idea) |  
 | kaiin | 󿐢󿐐󿐀󿐀󿐁 | Kian | 79 | recipes, herbal | ~錢 coin (user's idea qian)<br>~根 root (of a plant) (open) |  
 | qotaiin | 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 | (qo)tian | 79 | recipes, herbal | 天 sky, heaven (oteey if final y is a weak nasal (tʰẽ) |  
-| okol | 󿐔󿐢󿐔󿐚 | ᴵKᴵˡ | 78 | herbal, pharma | ?骨 bone (eyeball 2026-12-23)<br>?穀 grain (eyeball 2026-12-23) |  
-| dor | 󿐉󿐔󿐃 | Nᴵʳ | 68 | herbal, pharma | ~無 not have, without (user's question) |  
-| sol | 󿐊󿐔󿐚 | Sᴵˡ | 67 | baths, herbal | ?粟 millet (eyeball 2026-12-23) |  
-| okeol | 󿐔󿐢󿐆󿐔󿐚 | ᴵKoˡ | 64 | pharma, recipes | ?骨 bone (eyeball 2026-12-23) |  
-| raiin | 󿐃󿐐󿐀󿐀󿐁 | rian | 64 | recipes, baths | ?然 so, thus (eyeball 2026-12-23) |  
+| okol | 󿐔󿐢󿐔󿐚 | ᴵKUˡ | 78 | herbal, pharma | ?骨 bone (eyeball 2026-12-23)<br>?穀 grain (eyeball 2026-12-23) |  
+| dor | 󿐉󿐔󿐃 | NUʳ | 68 | herbal, pharma | ~無 not have, without (user's question) |  
+| sol | 󿐊󿐔󿐚 | SUˡ | 67 | baths, herbal | ?粟 millet (eyeball 2026-12-23) |  
 | sain | 󿐊󿐐󿐀󿐁 | Suan | 64 | recipes, baths | ?酸 sour (eyeball 2026-12-23)<br>?散 powder (a medicine form) (eyeball 2026-12-23) |  
+| raiin | 󿐃󿐐󿐀󿐀󿐁 | rian | 64 | recipes, baths | ?然 so, thus (eyeball 2026-12-23) |  
+| okeol | 󿐔󿐢󿐆󿐔󿐚 | ᴵKoˡ | 64 | pharma, recipes | ?骨 bone (eyeball 2026-12-23) |  
 | keedy | 󿐢󿐆󿐆󿐉󿐗 | KEng | 62 | recipes, baths | ?經 meridian, classic (eyeball 2026-12-23)<br>?精 essence (eyeball 2026-12-23) |  
 | oly | 󿐔󿐚󿐗 | ᴵliⁿ | 61 | baths, herbal | ?利 benefit (eyeball 2026-12-23) |  
 | qotain | 󿐝󿐔󿐣󿐐󿐀󿐁 | (qo)tuan | 60 | recipes, baths | ?斷 cut off (eyeball 2026-12-23)<br>?短 short (eyeball 2026-12-23) |  
-| kar | 󿐢󿐐󿐃 | Kaʳ | 59 | recipes, herbal | ?加 add (eyeball 2026-12-23) |  
 | cheedy | 󿐌󿐏󿐆󿐆󿐉󿐗 | HEng | 59 | baths, recipes | ~星 star (possible)<br>?青 blue-green (青龍 east dragon) (user's question 四象) |  
-| shody | 󿐊󿐏󿐔󿐉󿐗 | Šeng | 53 | herbal, recipes | ?生 raw, fresh (生薑) (eyeball 2026-12-23)<br>?升 a measure, 一升 (eyeball 2026-12-23) |  
+| kar | 󿐢󿐐󿐃 | Kaʳ | 59 | recipes, herbal | ?加 add (eyeball 2026-12-23) |  
+| shody | 󿐊󿐏󿐔󿐉󿐗 | ŠUng | 53 | herbal, recipes | ?生 raw, fresh (生薑) (eyeball 2026-12-23)<br>?升 a measure, 一升 (eyeball 2026-12-23) |  
 | chal | 󿐌󿐏󿐐󿐚 | Haˡ | 49 | recipes, herbal | ?雀 sparrow, bird (user's question 四象) |  
 | chaiin | 󿐌󿐏󿐐󿐀󿐀󿐁 | Hian | 48 | herbal, recipes | ?千 thousand (user's idea qian)<br>?玄 dark (玄武 north tortoise) (user's question 四象) |  
 | shdy | 󿐊󿐏󿐉󿐗 | Šiang | 45 | herbal, recipes | ?上 up, on (6 per 1000) (frequency idea) |  
-| qotol | 󿐝󿐔󿐣󿐔󿐚 | (qo)tᴵˡ | 44 | herbal, recipes | ?毒 poison (eyeball 2026-12-23) |  
+| qotol | 󿐝󿐔󿐣󿐔󿐚 | (qo)tUˡ | 44 | herbal, recipes | ?毒 poison (eyeball 2026-12-23) |  
 | qoteey | 󿐝󿐔󿐣󿐆󿐆󿐗 | (qo)tEⁿ | 42 | recipes, herbal | 天 sky, heaven (oteey if final y is a weak nasal (tʰẽ) |  
 | oteody | 󿐔󿐣󿐆󿐔󿐉󿐗 | ᴵtong | 41 | zodiac, recipes | 東 east (sound fits well) |  
-| sy | 󿐊󿐗 | Siⁿ | 37 | herbal, baths | ~西 west (user's question) |  
 | okeody | 󿐔󿐢󿐆󿐔󿐉󿐗 | ᴵKong | 37 | herbal, pharma | ~宮 palace (new idea) |  
+| sy | 󿐊󿐗 | Siⁿ | 37 | herbal, baths | ~西 west (user's question) |  
 | pchedy | 󿐡󿐌󿐏󿐆󿐉󿐗 | pʰeng | 36 | baths, recipes | 風 wind (user's idea) |  
 | ky | 󿐢󿐗 | Kiⁿ | 31 | herbal, recipes | ?朱 vermilion (朱雀 south bird) (user's question 四象) |  
 | ldy | 󿐚󿐉󿐗 | liang | 25 | baths, recipes | ?龍 dragon (user's question) |  
+| pol | 󿐡󿐔󿐚 | pUˡ | 19 | baths, recipes | ~北 north (user's question 北風)<br>?佛 Buddha (user's idea)<br>?不 not (user's idea) |  
 | chain | 󿐌󿐏󿐐󿐀󿐁 | Huan | 19 | herbal, recipes | ?玄 dark (玄武 north tortoise) (user's question 四象) |  
-| pol | 󿐡󿐔󿐚 | pᴵˡ | 19 | baths, recipes | ~北 north (user's question 北風)<br>?佛 Buddha (user's idea)<br>?不 not (user's idea) |  
 | oteo | 󿐔󿐣󿐆󿐔 | ᴵto | 18 | zodiac, recipes | ?度 degree (new idea) |  
 | lchdy | 󿐚󿐌󿐏󿐉󿐗 | lʰiang | 18 | recipes, baths | ~兩 two, a pair (user's idea) |  
-| okeeody | 󿐔󿐢󿐆󿐆󿐔󿐉󿐗 | ᴵKEeng | 17 | recipes, astro | ~宮 palace (new idea) |  
-| ykeody | 󿐗󿐢󿐆󿐔󿐉󿐗 | ŋ·Kong | 16 | herbal, pharma | ~宮 palace (new idea) |  
+| okeeody | 󿐔󿐢󿐆󿐆󿐔󿐉󿐗 | ᴵKEUng | 17 | recipes, astro | ~宮 palace (new idea) |  
 | opaiin | 󿐔󿐡󿐐󿐀󿐀󿐁 | ᴵpian | 16 | cosmo, recipes | ~本 root, origin, this (open) |  
-| do | 󿐉󿐔 | Nᴵ | 16 | herbal, astro | ?武 martial (玄武) (user's question 四象)<br>~無 not have, without (user's question) |  
-| oteeody | 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 | ᴵtEeng | 13 | recipes, zodiac | 東 east (sound fits well) |  
-| ykeeody | 󿐗󿐢󿐆󿐆󿐔󿐉󿐗 | ŋ·KEeng | 13 | herbal, recipes | ~宮 palace (new idea) |  
+| do | 󿐉󿐔 | NU | 16 | herbal, astro | ?武 martial (玄武) (user's question 四象)<br>~無 not have, without (user's question) |  
+| ykeody | 󿐗󿐢󿐆󿐔󿐉󿐗 | ŋ·Kong | 16 | herbal, pharma | ~宮 palace (new idea) |  
 | opar | 󿐔󿐡󿐐󿐃 | ᴵpaʳ | 13 | cosmo, herbal | ?不 not (user's idea) |  
+| ykeeody | 󿐗󿐢󿐆󿐆󿐔󿐉󿐗 | ŋ·KEUng | 13 | herbal, recipes | ~宮 palace (new idea) |  
+| oteeody | 󿐔󿐣󿐆󿐆󿐔󿐉󿐗 | ᴵtEUng | 13 | recipes, zodiac | 東 east (sound fits well) |  
 | da | 󿐉󿐐 | Na | 12 | herbal, baths | ?那 that (open) |  
 | oain | 󿐔󿐐󿐀󿐁 | ᴵyuan | 11 | recipes, herbal | 元 origin, first (user's question; y- = ŋ) |  
-| oteeo | 󿐔󿐣󿐆󿐆󿐔 | ᴵtEᴵ | 10 | recipes, cosmo | ?度 degree (new idea) |  
-| oto | 󿐔󿐣󿐔 | ᴵtᴵ | 9 | zodiac, cosmo | ?土 earth (user's idea) |  
-| fchedy | 󿐠󿐌󿐏󿐆󿐉󿐗 | fʰeng | 9 | recipes, herbal | 風 wind (user's idea) |  
+| oteeo | 󿐔󿐣󿐆󿐆󿐔 | ᴵtEU | 10 | recipes, cosmo | ?度 degree (new idea) |  
 | dchdy | 󿐉󿐌󿐏󿐉󿐗 | Nʰiang | 9 | herbal, baths | ~兩 two, a pair (user's idea) |  
-| por | 󿐡󿐔󿐃 | pᴵʳ | 8 | recipes, baths | ~北 north (user's question 北風) |  
+| oto | 󿐔󿐣󿐔 | ᴵtU | 9 | zodiac, cosmo | ?土 earth (user's idea) |  
+| fchedy | 󿐠󿐌󿐏󿐆󿐉󿐗 | fʰeng | 9 | recipes, herbal | 風 wind (user's idea) |  
 | qoy | 󿐝󿐔󿐗 | qoiⁿ | 8 | herbal, recipes | ?雨 rain (user's question) |  
+| por | 󿐡󿐔󿐃 | pUʳ | 8 | recipes, baths | ~北 north (user's question 北風) |  
+| dody | 󿐉󿐔󿐉󿐗 | NUng | 7 | herbal, recipes | ?龍 dragon (user's question) |  
 | paiin | 󿐡󿐐󿐀󿐀󿐁 | pian | 7 | herbal, recipes | ~本 root, origin, this (open) |  
-| dody | 󿐉󿐔󿐉󿐗 | Neng | 7 | herbal, recipes | ?龍 dragon (user's question) |  
 | qopaiin | 󿐝󿐔󿐡󿐐󿐀󿐀󿐁 | (qo)pian | 7 | recipes, text | ~本 root, origin, this (open) |  
 | odam | 󿐔󿐉󿐐󿐄 | ᴵNam | 7 | herbal, cosmo | ~南 south (user's question) |  
+| par | 󿐡󿐐󿐃 | paʳ | 6 | baths, recipes | ?白 white (白虎 west tiger) (user's question 四象)<br>~北 north (user's question 北風)<br>?不 not (user's idea) |  
 | qoain | 󿐝󿐔󿐐󿐀󿐁 | (qo)yuan | 6 | recipes, herbal | 元 origin, first (user's question; y- = ŋ) |  
 | oy | 󿐔󿐗 | ᴵⁿ | 6 | recipes, herbal | ?雨 rain (user's question) |  
-| par | 󿐡󿐐󿐃 | paʳ | 6 | baths, recipes | ?白 white (白虎 west tiger) (user's question 四象)<br>~北 north (user's question 北風)<br>?不 not (user's idea) |  
 | yaiin | 󿐗󿐐󿐀󿐀󿐁 | ŋian | 5 | pharma, recipes | 元 origin, first (user's question; y- = ŋ) |  
 | qopar | 󿐝󿐔󿐡󿐐󿐃 | (qo)paʳ | 5 | text, recipes | ~北 north (user's question 北風) |  
 | kchaiin | 󿐢󿐌󿐏󿐐󿐀󿐀󿐁 | Kʰian | 4 | herbal | ?千 thousand (user's idea qian) |  
-| lody | 󿐚󿐔󿐉󿐗 | leng | 3 | recipes, herbal | ?龍 dragon (user's question) |  
-| opol | 󿐔󿐡󿐔󿐚 | ᴵpᴵˡ | 3 | baths, pharma | ~北 north (user's question 北風) |  
-| lshdy | 󿐚󿐊󿐏󿐉󿐗 | l·Šiang | 3 | baths | ~兩 two, a pair (user's idea) |  
+| opol | 󿐔󿐡󿐔󿐚 | ᴵpUˡ | 3 | baths, pharma | ~北 north (user's question 北風) |  
 | ofaiin | 󿐔󿐠󿐐󿐀󿐀󿐁 | ᴵfian | 3 | herbal, pharma | ~本 root, origin, this (open) |  
-| fol | 󿐠󿐔󿐚 | fᴵˡ | 3 | herbal, pharma | ?佛 Buddha (user's idea) |  
-| pody | 󿐡󿐔󿐉󿐗 | peng | 2 | herbal | 風 wind (user's idea) |  
-| pal | 󿐡󿐐󿐚 | paˡ | 2 | recipes | ?白 white (白虎 west tiger) (user's question 四象) |  
+| lody | 󿐚󿐔󿐉󿐗 | lUng | 3 | recipes, herbal | ?龍 dragon (user's question) |  
+| lshdy | 󿐚󿐊󿐏󿐉󿐗 | l·Šiang | 3 | baths | ~兩 two, a pair (user's idea) |  
+| fol | 󿐠󿐔󿐚 | fUˡ | 3 | herbal, pharma | ?佛 Buddha (user's idea) |  
+| pody | 󿐡󿐔󿐉󿐗 | pUng | 2 | herbal | 風 wind (user's idea) |  
 | qopal | 󿐝󿐔󿐡󿐐󿐚 | (qo)paˡ | 2 | herbal, recipes | ?白 white (白虎 west tiger) (user's question 四象) |  
+| pal | 󿐡󿐐󿐚 | paˡ | 2 | recipes | ?白 white (白虎 west tiger) (user's question 四象) |  
 | osy | 󿐔󿐊󿐗 | ᴵSiⁿ | 1 | cosmo | ~西 west (user's question) |  
 | sey | 󿐊󿐆󿐗 | Səⁿ | 0 |  | ~西 west (user's question) |  
 
