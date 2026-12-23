@@ -3,9 +3,15 @@ Compounds = strongly attracted character pairs in the medical texts (黃帝內�
 Each character is spelled with our key from its CORE + Dunhuang sounds (year_spellings.spellings);
 a compound is searched as two neighbouring words (A B) and as one written cluster (AB).
 Control: random pairs of characters with no attraction, spelled and searched the same way.
-usage: PYTHONPATH=. python3 expected_pairs.py > expected_pairs.out"""
+--herbs: the rare words instead (user 2026-12-23: frequent words are littered with homonyms): the two-character herb names
+and aliases of 本草, searched on the herbal pages and in their first lines (where a page would name its plant);
+control: the same first characters with second characters shuffled among the names.
+usage: PYTHONPATH=. python3 expected_pairs.py [--herbs] > expected_pairs.out (or herb_names.out)"""
 import random
+import re
+import sys
 from collections import Counter
+from pathlib import Path
 
 from bath_homophones import TEXTS
 from entropy_languages import body
@@ -18,6 +24,10 @@ MIN_COMPOUND, MIN_ATTRACTION, COMPOUNDS = 15, 8, 80
 CONTROLS, SEED = 400, 1
 MAX_SPELLINGS = 40  # characters with more spellings than this match almost anything
 SHOWN = 30
+HERBAL = "H"
+BENCAO = Path(__file__).parent / "data" / "bencao.txt"
+HERB_NAME = re.compile(r"'''([^']+)'''|一名([^，。、；]+)")
+HERB_SHUFFLES = 10
 
 
 def han(text):
@@ -41,9 +51,18 @@ def character_spellings(sounds):
     return spell
 
 
+def herb_names():
+    """two-character names and aliases of 本草 (人參, 甘草, 一名 地髓 …)"""
+    names = {a or b for a, b in HERB_NAME.findall(BENCAO.read_text())}
+    return sorted(n for n in names if len(n) == 2 and len(han(n)) == 2)
+
+
 class Text:
-    def __init__(self):
-        toks = list(tokens())
+    def __init__(self, keep=lambda token, first_line: True):
+        first = {}
+        for t in tokens():
+            first.setdefault(t.folio, t.line)
+        toks = [t for t in tokens() if keep(t, first[t.folio] == t.line)]
         self.words = [t.word for t in toks]
         self.count = Counter(self.words)
         self.total = len(self.words)
@@ -81,7 +100,30 @@ def run(label, pairs, spell, text):
     return rows
 
 
+def herbs():
+    spell = character_spellings(dialects())
+    names = herb_names()
+    print(f"本草 two-character herb names and aliases: {len(names)}")
+    rng = random.Random(SEED)
+    texts = {"herbal pages": Text(lambda t, first: t.I == HERBAL), "first lines of herbal pages": Text(lambda t, first: t.I == HERBAL and first)}
+    for label, text in texts.items():
+        print(f"\n{label}: {text.total} words")
+        rows = run("herb names", names, spell, text)
+        for k in range(HERB_SHUFFLES if label == "herbal pages" else 3):
+            seconds = [n[1] for n in names]
+            rng.shuffle(seconds)
+            run(f"  shuffled {k + 1}", [n[0] + b for n, b in zip(names, seconds)], spell, text)
+        print("  best names:")
+        for name, n, expected, best, clusters in sorted(rows, key=lambda r: -(r[1] / max(r[2], .1)))[:SHOWN // 2]:
+            if n >= 2 or clusters:
+                top_clusters = sorted(clusters.items(), key=lambda x: -x[1])[:3]
+                print(f"    {name}  {n} against {expected:.1f}  " + ", ".join(f"{shown(a)} + {shown(b)} {k}" for (a, b), k in best)
+                      + ("  | clusters " + ", ".join(f"{shown(w)} {k}" for w, k in top_clusters) if top_clusters else ""))
+
+
 def main():
+    if "--herbs" in sys.argv[1:]:
+        return herbs()
     text = Text()
     spell = character_spellings(dialects())
     medical = han("".join(body(TEXTS[name]) for name in MEDICAL))
@@ -93,7 +135,7 @@ def main():
     rng = random.Random(SEED)
     controls = {rng.choice(frequent) + rng.choice(frequent) for _ in range(CONTROLS)}
     run("random pairs", sorted(controls), spell, text)
-    print(f"\nbest compounds by neighbour attraction (at least 3 found):")
+    print("\nbest compounds by neighbour attraction (at least 3 found):")
     for compound, n, expected, best, clusters in sorted(rows, key=lambda r: -(r[1] / max(r[2], .1))):
         if n >= 3:
             top_clusters = sorted(clusters.items(), key=lambda x: -x[1])[:3]

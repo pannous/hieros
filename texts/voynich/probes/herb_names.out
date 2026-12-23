@@ -1,0 +1,36 @@
+本草 two-character herb names and aliases: 535
+
+herbal pages: 11587 words
+herb names: 276 spellable pairs; neighbours 1484 against 1383.5 expected (×1.07); pairs with a written cluster 49%
+  shuffled 1: 287 spellable pairs; neighbours 1608 against 1567.9 expected (×1.03); pairs with a written cluster 48%
+  shuffled 2: 287 spellable pairs; neighbours 1717 against 1557.4 expected (×1.10); pairs with a written cluster 46%
+  shuffled 3: 283 spellable pairs; neighbours 1643 against 1463.8 expected (×1.12); pairs with a written cluster 46%
+  shuffled 4: 281 spellable pairs; neighbours 1688 against 1481.5 expected (×1.14); pairs with a written cluster 49%
+  shuffled 5: 283 spellable pairs; neighbours 1591 against 1463.5 expected (×1.09); pairs with a written cluster 50%
+  shuffled 6: 288 spellable pairs; neighbours 1862 against 1638.3 expected (×1.14); pairs with a written cluster 45%
+  shuffled 7: 284 spellable pairs; neighbours 1562 against 1468.5 expected (×1.06); pairs with a written cluster 51%
+  shuffled 8: 279 spellable pairs; neighbours 1538 against 1425.3 expected (×1.08); pairs with a written cluster 49%
+  shuffled 9: 286 spellable pairs; neighbours 1619 against 1539.0 expected (×1.05); pairs with a written cluster 51%
+  shuffled 10: 280 spellable pairs; neighbours 1572 against 1419.8 expected (×1.11); pairs with a written cluster 47%
+  best names:
+    鶩肪  1 against 0.1  or 󿐔󿐃 + eedy 󿐆󿐆󿐉󿐗 1  | clusters oloeedy 󿐔󿐚󿐔󿐆󿐆󿐉󿐗 1
+    芎藭  15 against 2.4  qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 + qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 3, okedy 󿐔󿐢󿐆󿐉󿐗 + okedy 󿐔󿐢󿐆󿐉󿐗 1, okedy 󿐔󿐢󿐆󿐉󿐗 + qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 1
+    白堊  2 against 0.4  pchal 󿐡󿐌󿐏󿐐󿐚 + ar 󿐐󿐃 1, par 󿐡󿐐󿐃 + ar 󿐐󿐃 1
+    地鱉  2 against 0.5  oty 󿐔󿐣󿐗 + qopy 󿐝󿐔󿐡󿐗 1, qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 + par 󿐡󿐐󿐃 1
+    羌青  13 against 3.2  qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 + qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 3, okedy 󿐔󿐢󿐆󿐉󿐗 + okedy 󿐔󿐢󿐆󿐉󿐗 1, okedy 󿐔󿐢󿐆󿐉󿐗 + qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 1
+    石蠶  3 against 0.8  qokar 󿐝󿐔󿐢󿐐󿐃 + okam 󿐔󿐢󿐐󿐄 1, qokal 󿐝󿐔󿐢󿐐󿐚 + okam 󿐔󿐢󿐐󿐄 1, kar 󿐢󿐐󿐃 + okam 󿐔󿐢󿐐󿐄 1
+    雲沙  2 against 0.5  qoain 󿐝󿐔󿐐󿐀󿐁 + sar 󿐊󿐐󿐃 1, aiin 󿐐󿐀󿐀󿐁 + sha 󿐊󿐏󿐐 1
+    方石  4 against 1.2  chedy 󿐌󿐏󿐆󿐉󿐗 + qokar 󿐝󿐔󿐢󿐐󿐃 2, chedy 󿐌󿐏󿐆󿐉󿐗 + okar 󿐔󿐢󿐐󿐃 1, chedy 󿐌󿐏󿐆󿐉󿐗 + sar 󿐊󿐐󿐃 1
+    鱧魚  2 against 0.8  oly 󿐔󿐚󿐗 + okor 󿐔󿐢󿐔󿐃 1, ry 󿐃󿐗 + chey 󿐌󿐏󿐆󿐗 1
+    青芝  7 against 3.1  chedy 󿐌󿐏󿐆󿐉󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 2, chedy 󿐌󿐏󿐆󿐉󿐗 + qokey 󿐝󿐔󿐢󿐆󿐗 1, okedy 󿐔󿐢󿐆󿐉󿐗 + okey 󿐔󿐢󿐆󿐗 1
+    宮脂  6 against 2.7  okedy 󿐔󿐢󿐆󿐉󿐗 + okey 󿐔󿐢󿐆󿐗 1, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 + okey 󿐔󿐢󿐆󿐗 1, qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 + okey 󿐔󿐢󿐆󿐗 1
+    赤芝  9 against 4.3  chy 󿐌󿐏󿐗 + ky 󿐢󿐗 3, chy 󿐌󿐏󿐗 + key 󿐢󿐆󿐗 2, chey 󿐌󿐏󿐆󿐗 + keey 󿐢󿐆󿐆󿐗 2  | clusters chyky 󿐌󿐏󿐗󿐢󿐗 4, chalky 󿐌󿐏󿐐󿐚󿐢󿐗 1, chykey 󿐌󿐏󿐗󿐢󿐆󿐗 1
+
+first lines of herbal pages: 1059 words
+herb names: 276 spellable pairs; neighbours 53 against 53.5 expected (×0.99); pairs with a written cluster 22%
+  shuffled 1: 285 spellable pairs; neighbours 59 against 58.4 expected (×1.01); pairs with a written cluster 22%
+  shuffled 2: 277 spellable pairs; neighbours 48 against 53.1 expected (×0.90); pairs with a written cluster 23%
+  shuffled 3: 287 spellable pairs; neighbours 57 against 54.3 expected (×1.05); pairs with a written cluster 24%
+  best names:
+    杜若  2 against 0.2  octhor 󿐔󿐌󿐣󿐏󿐔󿐃 + dal 󿐉󿐐󿐚 1, otchol 󿐔󿐣󿐌󿐏󿐔󿐚 + dar 󿐉󿐐󿐃 1  | clusters tchodar 󿐣󿐌󿐏󿐔󿐉󿐐󿐃 1, oteodal 󿐔󿐣󿐆󿐔󿐉󿐐󿐚 1
+    蕳華  2 against 0.3  oaiin 󿐔󿐐󿐀󿐀󿐁 + oar 󿐔󿐐󿐃 1, okain 󿐔󿐢󿐐󿐀󿐁 + ar 󿐐󿐃 1
