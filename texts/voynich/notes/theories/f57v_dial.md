@@ -85,3 +85,10 @@ Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/sl
 - So 󿐗󿐛 can be read 偶/二 + 五 "pair of fives" or "two (times) five". This brings back the 2 × 5 reading that seemed lost when the middle turned out to be 󿐗 and not 󿐃.  
 - ∟ is a hapax (only in this ring sign): not pursued further (user, 2026-12-23).  
 - Status: (U) attractive. It explains two of the three parts with readings we already use.  
+
+## 󿑩 = 兩 + 五 "two fives": ∟ is an L (U idea, 2026-12-23)  
+- 兩 liǎng "two (of a pair), both": MC liangX, Min lioŋ, Wu lian, Hakka lioŋ, Cantonese loeŋ, Tang lˠɑŋ, Dunhuang ljaŋ. It starts with l in every dialect.  
+- **∟ is the shape of a capital L.** 󿐗 after it is the ending: a vowel, perhaps weakly nasal, or ŋ. So ∟󿐗 = l + iaŋ ≈ 兩, and 󿐛 = 5 → 兩五 "two fives" = 10.  
+- This explains all three parts. ∟ would be a foreign (Latin) letter, which fits its hapax status. It also explains why the sign has no 󿐃, the f49v "2": the word is written out, not the numeral.  
+- Against: the script's own l is 󿐚 (EVA l), so the writer would have used a foreign letter in this one place. As speech, 二五 (from the multiplication chant) is more idiomatic than 兩五.  
+- Status: (U) best reading so far. It replaces 偶/二 above, because those leave ∟ unexplained.  
