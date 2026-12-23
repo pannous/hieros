@@ -67,8 +67,9 @@ WORDS = {
     "唔": (["dy"], "not; Cantonese m4, Hokkien 毋 m̄: a syllable with no vowel, like dy = N + ŋ; 276 free-standing dy", "new idea 2026-12-23, user's question"),
     "五": (["dy", "y"], "five; Cantonese ng5, a syllable with no vowel", "new idea 2026-12-23; y = 二/五 among the f67r2 measures"),
 }
-# how sure we are of each character, as dictionaries of half-read scripts mark a gloss: ~ probable, ? possible, ?? speculative
-PROBABLE, POSSIBLE, SPECULATIVE = "~", "?", "??"
+# how sure we are of each character, as dictionaries of half-read scripts mark a gloss. The whole dictionary is speculative,
+# so the marks start one step lighter (user 2026-12-23): no mark = best lead, ~ possible, ? long shot
+PROBABLE, POSSIBLE, SPECULATIVE = "", "~", "?"
 CERTAINTY = {c: PROBABLE for c in "天東風元年"} | {c: POSSIBLE for c in "月兩水星本錢根宮大也一唔五南北西無"}
 READING_FIXES = {("Tang", "湯"): "tʰaŋ"}
 SHOWN_SAME, SHOWN_NEAR, SHOWN_PAIRS, MIN_PAIR, MIN_CHINESE, GLOSS_LENGTH = 9, 9, 6, 4, 3, 22

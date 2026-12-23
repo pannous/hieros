@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Voynich dictionary: every candidate word from homonyms.WORDS plus the most frequent words still without one.
-Each row: EVA, glyphs, our reading, count, sections, candidate characters with certainty (~ probable, ? possible, ?? speculative).
+Each row: EVA, glyphs, our reading, count, sections, candidate characters with certainty (no mark = best lead, ~ possible, ? long shot).
 usage: PYTHONPATH=. python3 dictionary.py   (writes notes/dictionary.md; add words and certainty in homonyms.py)"""
 from collections import Counter, defaultdict
 
@@ -18,7 +18,7 @@ def senses():
     out = defaultdict(list)
     for character, (words, english, standing) in WORDS.items():
         for w in words:
-            out[w].append(f"{CERTAINTY.get(character, SPECULATIVE)} {character} {english.split(';')[0]} ({standing.split(',')[0]})")
+            out[w].append(f"{CERTAINTY.get(character, SPECULATIVE)}{character} {english.split(';')[0]} ({standing.split(',')[0]})")
     return out
 
 
@@ -30,7 +30,7 @@ def main():
     meaning = senses()
     words = sorted(set(meaning) | {w for w, _ in counts.most_common(MOST_FREQUENT)}, key=lambda w: -counts[w])
     rows = ["# Voynich dictionary (tentative)",
-            "Written by probes/dictionary.py from homonyms.py WORDS and CERTAINTY; edit there and rerun. Certainty per gloss: **~** probable, **?** possible, **??** speculative; nothing is certain yet. — = no candidate yet.  ",
+            "Written by probes/dictionary.py from homonyms.py WORDS and CERTAINTY; edit there and rerun. Everything here is speculative. Marks per gloss: no mark = best lead, **~** possible, **?** long shot. — = no candidate yet.  ",
             "Reading: capitals are collapsed sounds (K = k/g/ts/tɕ, H = h/x/tsʰ, S/Š = s/ʂ/ɕ, E = e/i, nᵈ = n or m), rhymes in pinyin.", "",
             "| EVA | glyphs | reading | count | where | candidates |", "|---|---|---|---|---|---|"]
     for w in words:
