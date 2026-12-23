@@ -14,13 +14,14 @@ All uncertain; none of this is in beliefs.md.
 | lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 冷 cold | ☆ Min tsʰiŋ |  
 | qokedy | 󿐝󿐔󿐢󿐆󿐉󿐗 | (qo)Keng | 經 menses / 蒸 steam / 精 essence | ★ 經 Min keŋ, 蒸 Wu tsʌŋ |  
 | qokeedy | 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 淨 clean / 精 | ☆ Hakka tsʰiaŋ, Min tsiaŋ |  
-| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 身 body | ★ Wu sʌŋ, Cantonese san |  
+| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ / Šəi | 水 water / 身 body | ☆ 水 Cantonese seoi, Tang ɕwi (final y heard as the glide -i, not ⁿ); ★ 身 Wu sʌŋ, Cantonese san |  
 | qokain | 󿐝󿐔󿐢󿐐󿐀󿐁 | (qo)Kuan | 灌 pour, irrigate | ★ Min kuan |  
 | qoky | 󿐝󿐔󿐢󿐗 | (qo)Kiⁿ | 浸 soak | ★ Min, Hakka tsim |  
 | oly | 󿐔󿐚󿐗 | ᴵliⁿ | 淋 pour over, drip | ★ Min lim (o as prefix) |  
 | dol | 󿐉󿐔󿐚 | NUˡ | 肉 flesh | ☆ Tang ɲɨwk, Hakka ŋiuk |  
 | dal | 󿐉󿐐󿐚 | Naˡ | 熱 hot / 納 take in | ☆ 熱 Tang ɲet; ★ 納 Tang nɑp |  
 | qol | 󿐝󿐔󿐚 | qoˡ | ? (骨 if qo = k) | ☆ |  
+| sor | 󿐊󿐔󿐃 | SUʳ | 水 water, if shey is 身 | ★ Hakka, Min sui (open, u); 3.5× more frequent in bath than the rest of B, but only 16 times |  
 | qokal, sol, qotedy, dy | | | open | |  
 
 ## Herbal A: the plant itself  
