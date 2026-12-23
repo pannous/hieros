@@ -84,6 +84,7 @@ Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/sl
 - **∟ is the shape of a capital L.** 󿐗 after it is the ending: a vowel, perhaps weakly nasal, or ŋ. So ∟󿐗 = l + iaŋ ≈ 兩, and 󿐛 = 5 → 兩五 "two fives" = 10.  
 - This explains all three parts. ∟ would be a foreign (Latin) letter, which fits its hapax status. It also explains why the sign has no 󿐃, the f49v "2": the word is written out, not the numeral.  
 - Against: the script's own l is 󿐚 (EVA l), so the writer would have used a foreign letter in this one place. As speech, 二五 (from the multiplication chant) is more idiomatic than 兩五.  
+- L by alphabet position (checked from memory): Latin A B C D E F G H I K L puts L at 11 (I/J and U/V merged), or 12 with J. Only alphabets without K put L at 10, such as the modern 21-letter Italian one; medieval lists usually kept K. Greek λ is 11th (value 30), Hebrew lamed 12th (30), and Roman L = 50. So L as "10th letter" needs a special alphabet, and it would add nothing that 󿐛 + position don't already give. Not pursued.  
 - Status: (U) best reading so far. It replaces 偶/二 above, because those leave ∟ unexplained.  
 
 ## The multiplication chant 九九歌 as a source (C from memory, 2026-12-23)  
