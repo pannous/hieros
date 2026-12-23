@@ -11,7 +11,6 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [shedy 󿐊󿐏󿐆󿐉󿐗 = 水 water?](theories/shedy_water.md): label on the f77v pipe, frequent in the baths; not nearer the painted water; shey 󿐊󿐏󿐆󿐗 fits the sound better; open  
 - [★ Planets and zodiac words](theories/planet_labels.md): otochedy 󿐔󿐣󿐔󿐌󿐏󿐆󿐉󿐗 土星 and dolchedy 󿐉󿐔󿐚󿐌󿐏󿐆󿐉󿐗 木星 are neighbours on f68r1; okeody 󿐔󿐢󿐆󿐔󿐉󿐗 宮 sign, oteo 󿐔󿐣󿐆󿐔 度 degree as new ideas  
 - [Every occurrence of the sky words](sky_concordance.md): compounds and neighbours, collected without testing; best new idea choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗 周天 the full circle of the sky  
-- [da = 大 big?](theories/da_big.md): dair 󿐉󿐐󿐀󿐃 fits best by sound and place in the line; dal 󿐉󿐐󿐚 / dar 󿐉󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 大水 three times on f75r; by our key dar 󿐉󿐐󿐃 is 那 that  
 - [★ ar 󿐐󿐃 al 󿐐󿐚 aiin 󿐐󿐀󿐀󿐁: endings, not words](theories/small_words.md): they never begin a line; chedy 󿐌󿐏󿐆󿐉󿐗 chedar 󿐌󿐏󿐆󿐉󿐐󿐃 chedal 󿐌󿐏󿐆󿐉󿐐󿐚 chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 = one stem with four endings; s 󿐊 aiin 󿐐󿐀󿐀󿐁 = saiin 󿐊󿐐󿐀󿐀󿐁 cut by a gap; qo 󿐝󿐔 follows -edy in 40 %  
 - [★ 年 year, and which dialect has -r, -l and -n](theories/year_nian.md): daiin 󿐉󿐐󿐀󿐀󿐁 is not 年; words in -laiin (Min lian) crowd the zodiac pages, but so do other endings after l; Dunhuang has -r and -n, Gan -l and -n  
 - [★ Homonyms of every candidate word](homonyms.md): by dialect, with all combinations  

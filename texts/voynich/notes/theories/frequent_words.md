@@ -14,7 +14,7 @@ Per text: 西遊記 道不一了那我是來他個行你的者有大得這上去
 | 下 under | 7.5 | 290 | ha, ha, haa, ɣa | ar, al; kar 󿐢󿐐󿐃 | 403, 261, 59 |  
 | 人 man | 7.3 | 290 | jin, ŋin, jan, ɲin | **daiin 󿐉󿐐󿐀󿐀󿐁** = nin, dain | 849, 214 |  
 | 生 grow, raw | 7.3 | 290 | sing, sen, saang, ʂaɨŋ | shedy 󿐊󿐏󿐆󿐉󿐗, chedy (chedy_seng.md) | 435, 507 |  
-| 大 big | 6.1 | 240 | tai, tʰai, daai, dai | dar 󿐉󿐐󿐃, dal (da_big.md) | 323, 242 |  
+| 大 big | 6.1 | 240 | tai, tʰai, daai, dai | dropped: d = N, see ../Negatives/theories/da_big.md | 323, 242 |  
 | 上 up | 5.9 | 230 | sioŋ, ʃoŋ, soeŋ, dʑɑŋ | **shdy 󿐊󿐏󿐉󿐗** = ʂiaŋ, chdy | 45, 146 |  
 | 中 middle | 5.9 | 230 | tiong, tsuŋ, dzuŋ, ʈuŋ | chody 󿐌󿐏󿐔󿐉󿐗, okeody (planet_labels.md) | 92 |  
 | 三 three | 5.8 | 230 | sam, sam, saam, sam | sam 󿐊󿐐󿐄, sar | 12, 81 |  

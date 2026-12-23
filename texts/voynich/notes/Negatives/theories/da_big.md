@@ -1,4 +1,5 @@
-# da = 大 "big"? (U)  
+# da = 大 "big"? (U), dropped 2026-12-23  
+Dropped by the user: 大 needs a true d- or tʰ- in every dialect (da, daai, tʰai, tōa, du, dâ), but the d glyph 󿐉 is N (n or m) in our key, so dar 󿐉󿐐󿐃 reads Naʳ = 那 na or 麻 ma, never 大. Kept for the phrase counts below.  
 The user's idea, 2026-12-22. Homonym tables for 大 and 那: [homonyms.md](../homonyms.md). Standing: open; dair 󿐉󿐐󿐀󿐃 fits best, dar 󿐉󿐐󿐃 is possible, dal 󿐉󿐐󿐚 is weak.  
 
 ## Sound  

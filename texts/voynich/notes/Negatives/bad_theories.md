@@ -10,6 +10,8 @@ Theories we don't follow (with the reason) and refuted ones. Good ones: ../theor
 - [single author](theories/single_author.md): Davis's paleography and A/B by bifolio point to several scribes  
 - [f57v cipher wheel](theories/f57v_cipher_wheel.md): ring order unrelated to text glyph use; ring-only signs never used in text  
 
+- [da = 大 big](theories/da_big.md): dropped 2026-12-23; 大 has d-/tʰ- everywhere, our d glyph 󿐉 is a nasal N, so dar 󿐉󿐐󿐃 Naʳ is 那 or 麻  
+
 ## Ruled out by the object  
 - modern forgery (Voynich) or 16th-c. hoax (Dee/Kelley): parchment dated 1404–1438, ink matches; only a blank-old-vellum loophole remains  
 - Roger Bacon as author: he died 1292, over a century before the parchment; Newbold's "microscopic shorthand" was ink cracks (Manly 1931)  
