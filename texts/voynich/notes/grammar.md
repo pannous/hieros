@@ -125,3 +125,8 @@ Stems with ≥3 endings (each ≥8×); share of the ending in line-last / line-f
 3. Lines alternate in two kinds (A B A B) by their first letter: qo-lines alternate with sh-/d-/o-lines, while s-lines come in runs.  
 4. Inside the line, order is loose and words recur after one other word (A B A).  
 These are the marks of formulaic, parallel text: verse, litany, or a recipe and list format. They are not those of free prose.  
+
+### Compared with lyric patterns (2026-12-23, user asked for examples)  
+Parallels from memory, not checked against sources: Psalm 136 (refrain on every second line), litanies (name / ora pro nobis), Chu ci Li Sao (兮 closes every odd line), Mongolian and Old Uyghur head alliteration (line starts, not ends), regulated verse 對仗, Shijing refrains with one word swapped, Chinese four-character frames 一心一意 不三不四 有始有終 (X a X b), Kalevala parallel lines.  
+- Is -m a 兮-like couplet marker? No. Lines ending in -m two apart are at chance (z +0.1), neighbours +1.7. -m ends 15–17 % of first and inner lines, but only 10 % of paragraph-last lines. It is a line closer, not a couplet or stanza closer.  
+- X a X b (the shape of 一心一意): 260 against 195 ± 11 shuffled, z +6.1. Examples: chol ky chol cthol, chol odaiin chol s, daiin otchor daiin qo, shol kaiin shol kaiin, chey keor chey tchyky.  
