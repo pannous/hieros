@@ -8,7 +8,10 @@ import statistics
 from pathlib import Path
 
 import grammar as g
+from chinese_varieties import readings
+from freq_candidates import VARIETIES, plain
 from sequence_fit import HAN, DEFAULT_GENRE, GENRES, genre_text
+from sound_similarity import theirs
 
 SHUFFLES = 100
 MEDICAL_LINES = 60000  # the medical corpus is 100x the others: a random sample of phrases keeps the run short
@@ -35,6 +38,7 @@ def z(real, controls):
 INSIDE = {"X X": lambda ls: gapped(ls, 1), "X _ X": lambda ls: gapped(ls, 2),
           "X a X b": lambda ls: gapped(ls, 2, distinct_after=True)}
 DISTANCES = (1, 2)
+INITIAL_VARIETIES = ("K", "D")  # Hakka, Dunhuang Tibetan letters
 NAMES = [*INSIDE, *(f"open d{d}" for d in DISTANCES)]
 
 
@@ -46,6 +50,17 @@ def measures(lines):
     return row
 
 
+def initials(variety):
+    """character → the initial consonant of its reading in `variety` ("∅" for none, None when the character is unknown)"""
+    table = readings(VARIETIES[variety])
+
+    def initial(character):
+        if character not in table:
+            return None
+        return theirs(plain(table[character], variety)[0])[0] or "∅"
+    return initial
+
+
 def genre_lines(genre):
     lines = [run for run in HAN.findall(genre_text(genre)) if len(run) > 1]
     return random.sample(lines, MEDICAL_LINES) if genre == DEFAULT_GENRE else lines
@@ -54,7 +69,12 @@ def genre_lines(genre):
 def main():
     voynich = g.voynich()[1]
     by_letter = [[g.first_letter(line[0]), *line[1:]] for line in voynich]  # grammar.md compares opening letters
-    corpora = {"voynich": voynich, "voynich, opening letter": by_letter, **{genre: genre_lines(genre) for genre in [DEFAULT_GENRE, *GENRES]}}
+    genres = {genre: genre_lines(genre) for genre in [DEFAULT_GENRE, *GENRES]}
+    corpora = {"voynich": voynich, "voynich, opening letter": by_letter, **genres}
+    for variety in INITIAL_VARIETIES:  # the fair comparison with opening letters: the first sound of the line, not its character
+        initial = initials(variety)
+        corpora |= {f"{genre}, opening initial ({variety})": [[initial(line[0]), *line[1:]] for line in lines if initial(line[0])]
+                    for genre, lines in genres.items()}
     report = ["| text | lines | words/line | " + " | ".join(NAMES) + " |", "|---" * (len(NAMES) + 3) + "|"]
     for name, lines in corpora.items():
         row = measures(lines)

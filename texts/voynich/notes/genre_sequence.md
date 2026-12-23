@@ -55,7 +55,22 @@ z against shuffles. A line is a phrase between punctuation and a word is a chara
 
 - (C) The A B A and X a X b frames are a mark of liturgical and verse text, not of prose. Buddhist, dharani and verse all have them; medical prose does not (−0.7). The Voynich sits with the formulaic genres. Dharani has them because of doublings like 薩婆薩婆, 摩囉摩囉, 呼嚧呼嚧, 度盧度盧.  
 - Medical prose is dominated by plain X X doubling (+23); the Voynich is at chance (+0.5), and dharani avoid it (−11).  
-- (U) No Chinese genre alternates its line openings. All show runs instead: the same opening on neighbouring lines (d1 positive), from refrains, repeated stanzas and litany formulas. The Voynich ABAB opening pattern (d1 −5.7, d2 +11.4) is at the letter level. The fair Chinese comparison would be initials, not characters; this is not yet tested.  
+- (U) No Chinese genre alternates its line openings. All show runs instead: the same opening on neighbouring lines (d1 positive), from refrains, repeated stanzas and litany formulas. The Voynich ABAB opening pattern (d1 −5.7, d2 +11.4) is at the letter level. The fair comparison, initials instead of characters, is below.  
+
+## Fair comparison: the first sound of each line  
+Each Chinese line's first character is replaced by the initial consonant of its reading. This is the same coarsening as the Voynich first letter. Hakka (K) and Dunhuang Tibetan letters (D) give the initials.  
+
+| text | same opening initial d1 (K) | d2 (K) | d1 (D) | d2 (D) |  
+|---|---|---|---|---|  
+| Voynich, first letter | **−5.7** | +11.4 | | |  
+| medical | −0.9 | −0.4 | −1.5 | −1.2 |  
+| buddhist | +2.7 | +2.4 | +3.7 | +3.1 |  
+| dharani | +7.2 | +8.6 | +6.0 | +7.3 |  
+| verse | +14.0 | +18.5 | +16.2 | +18.3 |  
+
+- (C) No Chinese genre alternates its line-opening sound either. Verse, dharani and Buddhist text repeat it on neighbouring lines (d1 positive). Medical prose is at chance.  
+- The Voynich avoids the same first letter on the next line and favours it two lines on. None of these Chinese genres does that, whether read in Hakka or in Dunhuang spelling.  
+- This is a property of the script or the text layout that the Chinese corpora do not share. Candidates: two alternating line types (a verse/commentary or question/answer layout), or a writing convention such as alternating line-start glyphs.  
 
 ## Verdict  
 The genre matters for the patterns, not for the key. Formulaic religious and verse text shares the Voynich's X a X b frames. A Buddhist, dharani or verse model gives no variety a significant fit, although the test detects a true key at 30 % noise with z ≥ 9 in every genre. Old Uyghur and Dunhuang Tibetan letter readings drift slightly upward under verse, but stay inside the noise.  
