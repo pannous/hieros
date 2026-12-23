@@ -551,18 +551,22 @@ def compare_variants():
             "Variants compared (freq_candidates.py --compare-variants): the four wiggles from sound_shares.py and every other gallows assignment")
 
 
+def character_classes(variety, sounds, characters, classes):
+    """how our key would write each character if the language were `variety`: character → our best-matching syllable
+    (a tie goes to the class listed first, so pass `classes` in a fixed order)"""
+    return {c: max(classes, key=lambda s: similarity(s, variety, *sounds[c][variety])) for c in characters if variety in sounds.get(c, {})}
+
+
 def encoded_classes(variety, sounds, old_counts, classes, noise, rng):
-    """the old texts as our key would write them if the language were `variety`: each character → our best-matching syllable;
-    a share `noise` of the tokens goes to a random syllable drawn from the real Voynich distribution"""
+    """the old texts as our key would write them if the language were `variety`; a share `noise` of the tokens goes to a random
+    syllable drawn from the real Voynich distribution"""
     real = voynich_classes()
     pool, weights = list(real), list(real.values())
     counts = Counter()
-    for c, n in old_counts.items():
-        if variety in sounds.get(c, {}):
-            best = max(classes, key=lambda s: similarity(s, variety, *sounds[c][variety]))
-            kept = round(n * (1 - noise))
-            counts[best] += kept
-            counts.update(rng.choices(pool, weights, k=n - kept))
+    for c, best in character_classes(variety, sounds, old_counts, classes).items():
+        kept = round(old_counts[c] * (1 - noise))
+        counts[best] += kept
+        counts.update(rng.choices(pool, weights, k=old_counts[c] - kept))
     return counts
 
 
