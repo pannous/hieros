@@ -72,3 +72,16 @@ Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/sl
 - **The nearest written parallel is cuneiform LAL "minus":** 19 = 20 LAL 1, a separate operator sign between the numbers. The pattern is [number][operator][number]. In 󿑩 the unknown ∟ comes first, so it would have to be the operator, written before both numbers. That order is unattested.  
 - Against: 󿐗 is 3 in the f49v column, not 15. As 15 it only counts as "15" by its ring place. 15 − 5 also needs the 5 to be subtracted although it comes last. In Roman order, a sign that comes last is added.  
 - Status: weak. "5 + an unexplained mark" still fits best.  
+
+## 󿑩 as "double" written out + 5 (U idea, C check, 2026-12-23)  
+- Idea: the part before 󿐛 (5) is a word for "double, two times" written in letters, not a numeral sign. So the sign means "twice five".  
+- Under our key, word-initial 󿐗 = ŋ (settled). Chinese words for "double/pair/two" that start with ŋ:  
+  | | MC | Min | Wu | Hakka | Cantonese | Tang | Dunhuang |  
+  |---|---|---|---|---|---|---|---|  
+  | 偶 pair, even number | nguX | ŋoo | ŋeu | ŋieu | ŋau | ɴɨw | giɦu |  
+  | 二 two | nyijH | ji | r | **ŋi** | ji | ɲi | ʑi |  
+  The other "double" words don't fit 󿐗: 雙 s-, 倍 b/p-, 兩 l-, 再 ts-, 重 d/tʂ-, 對 t-.  
+- **Precedent for "two five" = ten:** the Chinese multiplication chant 九九歌 says 二五一十 "two fives, ten". The phrase 2·5 for ten was common knowledge, but as a chanted phrase, not as a numeral.  
+- So 󿐗󿐛 can be read 偶/二 + 五 "pair of fives" or "two (times) five". This brings back the 2 × 5 reading that seemed lost when the middle turned out to be 󿐗 and not 󿐃.  
+- Still open: ∟. It might be a frame or mark for "this is a number", or a part of the word.  
+- Status: (U) attractive. It explains two of the three parts with readings we already use.  
