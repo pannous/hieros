@@ -90,7 +90,9 @@ def ipa(word):
     return "/" + "".join(out) + "/"
 
 
-FOREIGN_MIN_SYLLABLES = 3  # user 2026-12-21: such words are foreign to Chinese (names, loanwords)
+# Loans are marked by hand (user 2026-12-23) until Chinese multi-syllable strings (为什么 weishenme) are checked;
+# every other long word is read as Chinese syllables. Seed: the zodiac and star names argued in notes/beliefs.md.
+LOANS = {"okary", "oteesed", "orchey", "osarsheeeo", "odairan", "otair", "otalef", "okeos"}
 FOREIGN_MARKS = "‹›"
 # rare signs read as variants of common ones (substitution + position test, 2026-12-21; facts.md → Rare signs as variants)
 VARIANT_SIGNS = str.maketrans({"b": "y", "u": "y", "j": "d", "x": "s"})
@@ -214,7 +216,7 @@ def syllables(word):
 
 
 def is_foreign(word):
-    return syllables(word) >= FOREIGN_MIN_SYLLABLES
+    return word in LOANS
 
 
 def shown(word):
