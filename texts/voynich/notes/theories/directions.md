@@ -1,0 +1,30 @@
+# Cardinal directions, 北風 and the Four Symbols 四象 (U question, C counts, 2026-12-23)  
+Prefixes o-/qo-/y- stripped before counting. Tables by dialect in notes/homonyms.md. Adjacent = next word on the same line; expected = count A × count B / all words.  
+
+## Spellings under our key  
+| | dialects | spelling | count (stripped) |  
+|---|---|---|---|  
+| 東 east | Min taŋ, Hakka tuŋ, Cantonese duŋ, Dunhuang toŋ | teody, teeody (oteody) | 77 + 33 |  
+| 南 south | Min lam, Hakka nam, Cantonese naam, Dunhuang nam | dam (d = N + am) | 102 |  
+| 西 west | Min sai, Hakka si, Cantonese sai, Dunhuang se | sy | 38 |  
+| 北 north | Min pak, Hakka pet, Cantonese bak, Dunhuang pug | par, pol, por, pal (-l = stop) | 29, 28, 19, 17 |  
+| 風 wind | Hakka fuŋ, Cantonese fuŋ, Dunhuang pʰuŋ | pchedy, fchedy | 129, 25 |  
+North shares its spellings with 不, 佛 and 白, so it can't be told apart by sound alone.  
+
+## Pairs in running text  
+| pair | adjacent | expected | where |  
+|---|---|---|---|  
+| 北風 par/pol + pchedy/fchedy | **2** | 0.4 | f86v6 qopar qopchedy (rosettes foldout), f106v opol fchedy |  
+| 南風 dam + fchedy | 1 | 0.4 | f39r dam qofchedy |  
+| 東風 | 0 | 0.4 | |  
+| 西風 | 0 | 0.2 | |  
+| 青龍 chedy + ldy/lody | 1 | (16 with lchedy, a repetition effect in the baths) | f31r |  
+| 白虎 pal/par + cho/chy/chol | 2 | 2.4 | |  
+| 朱雀 ky + chal/chol | 15 | 16.0 | all ky chol |  
+| 玄武 chain/chaiin + dy/do/dol | 1 | 1.1 | f49v chain dy |  
+- Only 北風 is above chance (2 against 0.4, too few to count). One of the two stands on the rosettes foldout (f86v6, line 30), which has a cosmological theme; line 13 of the same page has qopar aroiiin opchedy. These lines are full of p-words anyway, which lowers the weight.  
+- The Four Symbols (青龍 白虎 朱雀 玄武) don't show as fixed pairs. All counts match chance.  
+- f105v and f112r contain all four direction spellings, but these are dense recipe pages with frequent short words.  
+
+## Status  
+(U) 北風 = qopar qopchedy on f86v6 is a lead, not a result. The Four Symbols are weakened (theories/weakened_ideas.md), not rejected: the spellings of 虎, 朱, 武 are guesses.  
