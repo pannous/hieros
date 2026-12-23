@@ -3,8 +3,9 @@
 Score = log-odds of the word against the rest of its language, shrunk by the overall frequency, in standard deviations (Monroe's 'fighting words');
 a word must stand on several pages. Then qol: pages, hands, neighbours, place in the line.
 First, simpler lists per section in page order (user 2026-12-23): plain counts, and tf-idf with pages as documents.
---contrast: each of five topics against each other topic separately (user 2026-12-23: some topics are alike, so a word is
+--contrast: each topic against each other topic separately (user 2026-12-23: some topics are alike, so a word is
 scored by its largest gap, against the topic it differs from most); the smallest gap (against the most similar topic) beside it.
+Topics are compared only within one Currier language (user 2026-12-23), so a gap is never just A against B.
 usage: PYTHONPATH=. python3 section_keywords.py [--contrast]"""
 import math
 import re
@@ -24,6 +25,7 @@ PLAIN_TOP = 12  # words per section in the page-order lists
 SECTION_PAGE = NOTE.parent.parent / "sections.md"  # our own words per section, with dictionary candidates (paper's clusters: topic-clusters.md)
 TOPICS = {"herbal": "H", "pharma": "P", "recipes": "S", "bath": "B", "astronomical": "CAZ", "text": "T"}  # cosmological, sky, zodiac together
 CONTRAST_TOP = 20
+LANGUAGES = ("A", "B")  # zodiac and sky pages have no Currier language and drop out
 PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
 
 
@@ -58,13 +60,20 @@ def syllable_candidates(w, ranked):
 
 
 def topic_gaps(words):
-    """per topic, in page order: (word counts, words with their largest log-odds gap against any single other topic and the smallest)"""
+    """per language and topic (at least MIN_TOKENS words), in page order: (word counts, words with their largest log-odds gap
+    against any single other topic of the same language and the smallest, pages)"""
+    return {f"{topic} {language}": gaps for language in LANGUAGES
+            for topic, gaps in gaps_within([t for t in words if t.L == language]).items()}
+
+
+def gaps_within(words):
     counts, pages = defaultdict(Counter), defaultdict(set)
     topic_of = {section: topic for topic, sections in TOPICS.items() for section in sections}
     for t in words:
         if t.I in topic_of:
             counts[topic_of[t.I]][t.word] += 1  # dicts keep first-seen order = page order
             pages[topic_of[t.I], t.word].add(t.folio)
+    counts = {topic: own for topic, own in counts.items() if own.total() >= MIN_TOKENS}
     out = {}
     for topic, own in counts.items():
         gaps = {other: log_odds(own, counts[other]) for other in counts if other != topic}
@@ -83,9 +92,10 @@ def page_order_lists(words):
     """each topic where it first appears: its words by largest gap against any one other topic, smallest gap beside it (user 2026-12-23)"""
     meaning, ranked = senses(with_source=False), ranked_senses(with_source=False)
     page = ["# Voynich sections: words typical of each topic",
-            "Written by probes/section_keywords.py; topics in page order (astronomical = cosmological + sky + zodiac). Words ranked by their largest gap against any single "
-            "other topic (log-odds z, some topics are alike); the smallest gap, against the most similar topic, beside it: high in both = unique to the topic. "
-            f"Herbal and pharma are mostly Currier A, bath and recipes B, so a largest gap across that line is partly dialect. At least {MIN_COUNT} times on {MIN_PAGES} pages. "
+            "Written by probes/section_keywords.py; topics compared only within one Currier language (A, then B), so a gap is never just dialect; "
+            f"topics in page order, each with at least {MIN_TOKENS} words (astronomical = cosmological; zodiac and sky have no language). Words ranked by their largest gap against any single "
+            "other topic of the same language (log-odds of relative frequencies, in z; some topics are alike); the smallest gap, against the most similar topic, beside it: "
+            f"high in both = unique to the topic. At least {MIN_COUNT} times on {MIN_PAGES} pages. "
             "Candidates from probes/homonyms.py (all uncertain, best lead first; ✗ = the ending disagrees). "
             "EVA and glyphs are cut (·) at the o/qo prefix and between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' stronger candidates. "
             "The paper's topic clusters: topic-clusters.md.", ""]
