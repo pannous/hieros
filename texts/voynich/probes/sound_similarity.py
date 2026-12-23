@@ -21,7 +21,7 @@ CONSONANT_EAR = {k: v for k, v in EAR.items() if k not in VOWEL_FEATURES}  # the
 VOWEL_CLASSES = {"a": ("a", 1.7), "ə": ("əɨ", 1.6), "e": ("əɨ", 1.6), "E": ("ei", 1.3), "o": ("o", 1.3), "U": ("uo", 1.3), "u": ("u", 1.3),
                  "i": ("i", 1.3), O_SOUND: ("iuo", 1.6), "y": ("y", 1.3), "ᵊ": ("ə", 2.2), "Uᵊ": ("uo", 1.6), "": ("iəu", 2.2)}
 # after a medial the ear merges more: u + a/o (ua, uo), i + a/ɛ (ian, iɛn: Old Mandarin 賢 xjɛn)
-MEDIAL_TARGETS = {("u", "a"): "ao", ("i", "a"): "aɛ"}
+MEDIAL_TARGETS = {("u", "a"): "ao", ("i", "a"): "aɛ", ("i", "e"): "eɛ"}  # after i, our e is front: ien = iɛn
 MEDIAL_AS_VOWEL = .8  # their medial heard as our vowel: 花 hua as hu, 一 jat as i
 PREFIX_CONFIDENCE = {"(qo)": .9, O_SOUND: .8}  # a match found only after stripping a prefix counts less (user 2026-12-23)
 VOWEL_TOKENS = sorted(VOWEL_CLASSES, key=len, reverse=True)
@@ -37,13 +37,14 @@ CODA_SIMILARITY = {"n": {"n": 1, "ŋ": .7, "~": .8, "m": .6}, "ŋ": {"ŋ": 1, "n
 MISSING = .05  # any pair no table names
 MIN_SIMILARITY = .35  # a character below this is no candidate
 STOPPED_SIMILARITY = {(True, True): 1, (False, False): 1, (True, False): .1, (False, True): .1}
-ENDING_MARKS = {"ˡ": "stop", "ʳ": "open", "ⁿ": "nasal"}
+ENDING_MARKS = {"ˡ": "stop", "ᵗ": "stop", "ʳ": "open", "ⁿ": "nasal"}
 # their onset (plain spelling, aspiration as h) by our onset class
 ONSET_SIMILARITY = {
     "K": {"k": 1, "g": 1, "ts": 1, "c": 1, "ɟ": .9, "dz": .9, "kh": .6, "tsh": .6, "z": .4, "s": .3, "h": .2},
     "H": {"h": 1, "tsh": 1, "kh": .5, "f": .4, "s": .4, "ts": .4, "k": .3},
     "S": {"s": 1, "z": 1, "dz": .5, "ts": .4, "tsh": .4, "h": .3},
     "N": {"n": 1, "m": 1, "ɱ": 1, "l": .6, "ŋ": .4, "d": .3, "r": .3},
+    "L": {"n": 1, "l": 1, "m": 1, "ɱ": 1, "r": .5, "d": .3},  # read_aloud LIQUID_OR_NASAL (Min key)
     "ŋ": {"ŋ": 1, "g": .8, "": .8, "ɰ": .8, "n": .5},
     "t": {"t": 1, "d": 1, "th": 1, "ɖ": 1, "ts": .3, "n": .2},
     "tʰ": {"th": 1, "t": .6, "d": .6, "tsh": .4},

@@ -39,11 +39,35 @@ INHERENT_VOWEL = {"p": "ᵊ", "f": "ᵊ"}  # user: p carries ə (≈ a/u, as in 
 VOWELS = {"a": "a", "ai": "ia", "o": O_SOUND, "e": "ə", "ee": E_OR_I, "eo": "o", "eee": "iː"}  # beliefs.md, systematic match (sound_classes.py vowel_maps); ai = ia, the a/i flip as in aiin = ian (user 2026-12-23)
 SYLLABLE_BREAK = "·"
 # word endings read as one rhyme (sound_classes.py coda_rhymes, consolidated with the user 2026-12-21); longest first
-RHYME_ENDINGS = [(("ee", "dy"), E_OR_I + "ng"), (("e", "dy"), "eng"), (("o", "dy"), O_AFTER_CONSONANT + "ng"), (("a", "iin"), "ian"),
+RHYME_ENDINGS = [(("ee", "dy"), E_OR_I + "ng"), (("e", "dy"), "eng"), (("o", "dy"), O_AFTER_CONSONANT + "ng"), (("a", "iin"), "ien"),
                  (("a", "in"), "uan"), (("g",), "uang")]  # pinyin spelling (user 2026-12-23); eedy = E + ng, uang dropped as too rare (user 2026-12-23)
 BARE_NG = "iang"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
-ZERO_ONSET = {"ia": "ya", "ian": "yan", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
+ZERO_ONSET = {"ia": "ya", "ian": "yan", "ien": "yen", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
+# keys (user 2026-12-23): canonical reads the EVA as written (aiin = ien: a and i are both vowel signs); the others are the
+# wiggles the sound similarity asks for to fit one variety (freq_candidates.py --dialect-fit, notes/theories/sloppy_dialects.md)
+CANONICAL = "canonical"
+LIQUID_OR_NASAL = "L"  # n, l or m: Min merges n- and l-
+KEYS = {CANONICAL: {},
+        "min": {"vowels": {"e": "i", "ee": "i"}, "rhymes": {("e", "dy"): "ing", ("ee", "dy"): "ing"}, "onsets": {"d": LIQUID_OR_NASAL}},
+        "hakka": {"rhymes": {("e", "dy"): "ung", ("a", "in"): "on"}},
+        "tang": {"rhymes": {("a", "iin"): "en"}},  # Tang nen ken, Cantonese nin gin: no i medial
+        "south": {"codas": FINAL_LR["south"]}}
+_CANONICAL_TABLES = {"vowels": dict(VOWELS), "rhymes": list(RHYME_ENDINGS), "onsets": dict(ONSETS), "codas": dict(CODAS), "zero": dict(ZERO_ONSET)}
+
+
+def use_key(name):
+    """switch every reading to one key; the tables change in place, so all importers follow"""
+    changes = KEYS[name]
+    for table, canonical in (("vowels", VOWELS), ("onsets", ONSETS), ("codas", CODAS)):
+        canonical.clear()
+        canonical.update(_CANONICAL_TABLES[table] | changes.get(table, {}))
+    rhymes = changes.get("rhymes", {})
+    RHYME_ENDINGS[:] = [(ending, rhymes.get(ending, sound)) for ending, sound in _CANONICAL_TABLES["rhymes"]]
+    ZERO_ONSET.clear()
+    ZERO_ONSET.update(_CANONICAL_TABLES["zero"] | {sound: "y" + sound for sound in rhymes.values() if sound.startswith("i")})  # pinyin ing = ying
+
+
 FOREIGN_MIN_SYLLABLES = 3  # user 2026-12-21: such words are foreign to Chinese (names, loanwords)
 FOREIGN_MARKS = "‹›"
 # rare signs read as variants of common ones (substitution + position test, 2026-12-21; facts.md → Rare signs as variants)
@@ -198,9 +222,9 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("folios", nargs="+")
     parser.add_argument("--lines", type=int, default=5)
-    parser.add_argument("--key", choices=FINAL_LR, default="normal", help="dialect key for final l/r")
+    parser.add_argument("--key", choices=KEYS, default=CANONICAL, help="reading key (canonical, or the wiggles for one variety)")
     args = parser.parse_args()
-    CODAS.update(FINAL_LR[args.key])
+    use_key(args.key)
     glyph = eva_to_unicode()
     lines = defaultdict(list)
     for t in tokens():

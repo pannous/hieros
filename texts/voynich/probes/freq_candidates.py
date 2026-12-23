@@ -24,7 +24,7 @@ from chinese_varieties import CORE, HISTORICAL, readings, simplified
 from entropy_languages import HAN, body
 from recipe_syllables import pinyin
 from homonyms import WORDS, glyphs
-from read_aloud import O_SOUND, is_foreign, read, syllable_split
+from read_aloud import CANONICAL, KEYS, O_SOUND, is_foreign, read, syllable_split, use_key
 from section_keywords import SECTIONS as SECTION_NAMES
 from sound_similarity import MIN_SIMILARITY, ours, parts, plain_ipa, prefix_confidence, report_unknown, similarity
 from voynich_corpus import tokens
@@ -69,6 +69,8 @@ RARE = ROOT / "rare.tsv"
 RARE_MIN_COUNT = 2
 # what this script last wrote into the user's column: a cell is overwritten only while it still holds exactly that (or is empty)
 FIT_FLAG, FIT_OUT, FIT_SHUFFLES, FIT_SEED = "--dialect-fit", Path(__file__).with_name("dialect_fit.out"), 5, 1
+COMPARE_FLAG, COMPARE_OUT = "--compare-keys", Path(__file__).with_name("key_compare.out")
+KEY_FLAG = "--key"
 GOOD_FIT = .6  # a Voynich syllable whose best character stays below this is poorly matched in that variety
 GAP_SHOWN = 10  # gaps listed per variety and direction
 WIGGLE_SHOWN = 8  # key changes proposed per variety
@@ -401,7 +403,7 @@ def variety_gaps(name, variety, scores, by_reading, counts, voynich):
                 if score < 1:
                     wiggles[part, ours_, theirs_] += n * (1 - score)
     weight = sum(wiggles.values()) or 1
-    return {s: fit for s, (fit, _) in best.items()}, "\n".join([
+    return {s: fit for s, (fit, _) in best.items()}, graded, "\n".join([
         f"## {name}: Voynich matched at {graded:.2f} on average (best character per syllable, by tokens); "
         f"{sum(n for n, _ in poor) / total:.0%} of Voynich syllables below {GOOD_FIT}; {sum(m for m, _ in unheard) / text:.0%} of the variety's text unwritten",
         "   Voynich syllables it lacks: " + "  ".join(f"{s} {round(n)}×→{best[s][1][0]} {best[s][0]:.2f}" for n, s in sorted(poor, reverse=True)[:GAP_SHOWN]),
@@ -422,13 +424,13 @@ def orphans(best, voynich):
                      + [f"   {s} {round(voynich[s])}×: best {best[top[s]][s]:.2f} in {top[s]}" for s in rows])
 
 
-def dialect_fit():
+def fit_key(sounds, old_counts):
+    """the dialect test under the key in use: (table lines, gap texts, best fit per variety and syllable, summary per variety)"""
     import random
-    _, sounds, _, _, _, old_counts = setup()
     voynich = {"all": voynich_classes(), "A": voynich_classes("A"), "B": voynich_classes("B")}
     classes = set().union(*voynich.values())
     rng = random.Random(FIT_SEED)
-    gaps, best = [], {}
+    gaps, best, summary = [], {}, {}
     lines = ["Which variety fits under our key: old texts (" + ", ".join(OLD_TEXTS) + ") read in each variety → share of each of our "
              f"{len(classes)} syllable classes, against the Voynich shares. overlap = summed minimum (1 = same), ρ = rank correlation, "
              f"none = Voynich share with no fitting character; shuffled = readings shuffled over the variety's characters, mean of {FIT_SHUFFLES}.", ""]
@@ -451,17 +453,62 @@ def dialect_fit():
             shuffled.append(class_distribution(dict(zip(fits, moved)), counts))
         coverage = sum(counts.values()) / old_counts.total()
         cells = []
-        for counts_v in voynich.values():
+        for part, counts_v in voynich.items():
             ov, rho, none = agreement(real, counts_v)
             controls = [agreement(sh, counts_v) for sh in shuffled]
-            cells.append(f"{ov:.3f} {rho:+.2f} {none:4.0%}  {sum(c[0] for c in controls) / FIT_SHUFFLES:.3f} {sum(c[1] for c in controls) / FIT_SHUFFLES:+.2f}")
+            ov_control, rho_control = (sum(c[k] for c in controls) / FIT_SHUFFLES for k in (0, 1))
+            cells.append(f"{ov:.3f} {rho:+.2f} {none:4.0%}  {ov_control:.3f} {rho_control:+.2f}")
+            if part == "all":
+                summary[name] = (ov, ov_control, rho, rho_control)
         lines.append(f"{name:28} {coverage:8.0%} | " + " | ".join(cells))
         print(lines[-1], flush=True)
-        best[name], text = variety_gaps(name, v, scores, by_reading, counts, voynich["all"])
+        best[name], graded, text = variety_gaps(name, v, scores, by_reading, counts, voynich["all"])
+        summary[name] = (graded, *summary[name])
         gaps.append(text)
-    FIT_OUT.write_text("\n".join(lines + [""] + gaps + [orphans(best, voynich["all"])]) + "\n")
+    gaps.append(orphans(best, voynich["all"]))
+    return lines, gaps, best, summary
+
+
+def dialect_fit():
+    _, sounds, _, _, _, old_counts = setup()
+    lines, gaps, _, _ = fit_key(sounds, old_counts)
+    FIT_OUT.write_text("\n".join(lines + [""] + gaps) + "\n")
     report_unknown()
 
 
+def compare_keys():
+    """every key of read_aloud against every variety (user 2026-12-23: compare before adopting). A key built for one variety
+    raises that variety's match by construction; the frequency agreement against the shuffled control is the fairer measure"""
+    _, sounds, _, _, _, old_counts = setup()
+    results = {}
+    for key in KEYS:
+        use_key(key)
+        print(f"key {key}", flush=True)
+        results[key] = fit_key(sounds, old_counts)[3]
+    use_key(CANONICAL)
+    names = list(results[CANONICAL])
+    out = ["Keys compared (freq_candidates.py --compare-keys). Per key and variety: match = best character per Voynich syllable, averaged over "
+           "tokens (rises by construction for the variety a key was made for); Δρ = rank correlation of syllable frequencies minus the shuffled "
+           "control (frequency agreement beyond the inventory).", "",
+           f"{'variety':28} | " + " | ".join(f"{key:^14}" for key in results), f"{'':28} | " + " | ".join(f"{'match  Δρ':^14}" for _ in results)]
+    for name in names:
+        out.append(f"{name:28} | " + " | ".join(f"{results[k][name][0]:.2f} {results[k][name][3] - results[k][name][4]:+.3f}".center(14) for k in results))
+    COMPARE_OUT.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+    report_unknown()
+
+
+def chosen_key():
+    """--key NAME from the command line, canonical otherwise"""
+    args = sys.argv[1:]
+    return args[args.index(KEY_FLAG) + 1] if KEY_FLAG in args else CANONICAL
+
+
 if __name__ == "__main__":
-    dialect_fit() if FIT_FLAG in sys.argv[1:] else main()
+    use_key(chosen_key())
+    if COMPARE_FLAG in sys.argv[1:]:
+        compare_keys()
+    elif FIT_FLAG in sys.argv[1:]:
+        dialect_fit()
+    else:
+        main()
