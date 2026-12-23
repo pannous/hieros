@@ -168,3 +168,10 @@ Each character spelled from CORE + Dunhuang with our key; edit similarity of bar
 - **On the f67r2 red ring, 9 of 28 words contain kch (32 %), against 2.7 % of all words: 12×.** The concentration is real, but it is one ring.  
 - 星期: 星 seŋ would be s + edy (sedy/shedy). No s-word stands before kchy; the words before it are chy 8, qotchy 6, daiin 5, dy 4. Also, 星期 meaning "week" is a 19th-century word (before that 七曜 "seven luminaries"). Older 星期 meant the night the Cowherd and Weaver stars meet (七夕). So 星期 is unlikely for a 15th-century text.  
 - 氣 still fits: the Bencao opens every herb with 氣味 "qi and taste". With d = m, 味 = dy: kchy + dy 4×, dy + kchy 4×, against 2.1 expected each. Weak.  
+
+## f67r2 whole page by eye (U, 2026-12-23; no test)  
+Layout: red ring of 12 groups (lines 1–12), 12 sector paragraphs (13–51, each with <%>), 12 face labels (52–63), 8 more labels (64–71), bottom paragraph (72–74).  
+- **Three vocabularies.** The ring is k-heavy (yk-, kch: 9 of 28 words). The sector paragraphs are full of short a-syllables. The face labels end in -dal/-dar/-dy.  
+- **The paragraphs repeat a formula of a-syllables:** s ain aldy (13), ydchos ain ar amy (19), sain am ar (21), okeo r aiin am (27), okain am (28), dosar odas air alaiin (32), daiin aiin os (43). A 12-sector sky chart would give each sector a measure, such as degrees 度 or the width of a lunar mansion. These look like numbers or units, not names. Compare the earlier question whether al/ar/ain are numbers.  
+- **The face labels:** qotoear, dchdar, y saldal, ytodal, tol daiin, otar dy, cho dal, ytchodly, octhys, ytokar, otolor, okodar. Six end in dal/dar. Three start with yt(o)- (= 月 + to?). yto also stands alone in the paragraphs (26 yteoor yto ykor; ytor 36, ytoaiin 37, yteos 40, ytody 29).  
+- **星期:** only shekchy (ring 4). The bottom paragraph doubles ykchey ykchey (73), which would be 月氣 月氣 under y- = 月.  
