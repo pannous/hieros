@@ -1,0 +1,24 @@
+# Expected pairs and clusters (U question, C tests, 2026-12-23)  
+Probes: probes/expected_pairs.py (Chinese compounds → our spellings) and probes/pair_attraction.py → most_attracted (the Voynich's own pairs).  
+
+## 1. Chinese medical compounds, spelled with our key (C)  
+- The 80 most frequent strongly attracted pairs of 黃帝內經 + 傷寒論 + 本草 (帝曰, 黃帝, 陰陽, 主治, 寒熱, 桂枝, 甘草, 太陽 …), 47 of them spellable. Each was searched as two neighbouring words and as one written word.  
+- **No signal:** compounds ×1.17 above expected, random character pairs ×1.08. A written cluster exists for 74 % of the compounds and for 71 % of the random pairs.  
+- **Cause:** the key maps too many characters onto the same frequent words. k covers k, ts and tɕ, so 桂, 之, 取, 知, 主, 足 all land on qokeey/okeey/qoky. The best "hits" are just qokeey qokeey repeats. The key is too coarse to tell compounds apart this way. A finer key (or one dialect only) would be needed.  
+
+## 2. The Voynich's own compounds (C)  
+The most attracted neighbour pairs (at least 6×, up to 62× above expected) are of two kinds.  
+- **Split words: the second part is an ending standing alone.** o l (26×, written as one word ol 562×), s aiin (60, saiin 127), r aiin (25, raiin 64), or aiin (57, oraiin 34), d aiin (8, daiin 849), r ain (13), sar ain, or ain, cheo r (cheor 94), dair al (dairal 5), ar am (aram 11), l keedy, l keey. So aiin/ain/air/al/ar/am and free l can stand as separate units after a short word. This fits our reading of them as rhymes/syllables (ain uan, aiin ian, -l/-r = open + mark): the scribe sometimes leaves a gap inside a two-part word.  
+- **Real word pairs, bound to one section:**  
+  | pair | n | above expected | where |  
+  |---|---|---|---|  
+  | shey 󿐊󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | 17 | ×8.6 | baths 9, recipes 8 |  
+  | qol chedy | 15 | ×8.1 | baths 11 |  
+  | qokain chckhy | 11 | ×10.9 | baths 8 |  
+  | sheedy qokeedy | 9 | ×13.8 | baths 6 |  
+  | daiin cthor | 8 | ×8.6 | herbal only |  
+  | otol chol | 7 | ×8.4 | herbal only |  
+  | chol cthol | 6 | ×10.6 | herbal only |  
+  | qotain chedy, qotal chedy, qotal shedy | 6–7 | ×8–9 | baths/recipes |  
+  These are the candidates for fixed two-word terms. The bath ones pair a sh-/ch- word with a qo-k/t- word. The herbal ones pair ch-/d- words with benched cth- (aspirated tʰ).  
+- (U) Next: give each real pair a dialect homonym table and look for two-character terms of baths (water, hot, wash) and herbals (root, leaf, taste) that fit.  

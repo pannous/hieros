@@ -10,6 +10,7 @@ from homonyms import dialects, heard
 MIN_EXPECTED, SAMPLE, SEED = 5, 300, 1
 COMPOUNDS = ["青龍", "白虎", "朱雀", "玄武", "北風", "東風", "南風", "西風"]
 PREFIXES = ("qo", "o", "y")
+TOP_PAIRS, MIN_PAIR = 45, 6
 BY_SOUND = ["西遊記", "紅樓夢", "黃帝內經"]
 LISTENERS = ["Dunhuang", "Cantonese"]
 
@@ -69,7 +70,25 @@ def written_by_sound():
             summary(f"{name} by ear, {listener}", r)
 
 
+def most_attracted():
+    """the Voynich's own compounds: neighbour pairs far above their frequencies, and how often they are written as one word"""
+    toks = list(tokens())
+    words = [t.word for t in toks]
+    count, total = Counter(words), len(words)
+    same_line = [i for i in range(total - 1) if (toks[i].folio, toks[i].line) == (toks[i + 1].folio, toks[i + 1].line)]
+    pairs = Counter((words[i], words[i + 1]) for i in same_line)
+    sections = {}
+    for i in same_line:
+        sections.setdefault((words[i], words[i + 1]), Counter())[toks[i].I] += 1
+    rows = sorted(((a, b, n, n * total / (count[a] * count[b])) for (a, b), n in pairs.items() if n >= MIN_PAIR and a != b),
+                  key=lambda r: -r[3])
+    print(f"\nmost attracted Voynich pairs (at least {MIN_PAIR}×), with the same letters written as one word")
+    for a, b, n, ratio in rows[:TOP_PAIRS]:
+        print(f"  {a:9} {b:9} {n:3} ×{ratio:5.1f}   one word {a + b}: {count[a + b]:3}   {dict(sections[a, b].most_common(3))}")
+
+
 if __name__ == "__main__":
     voynich()
     chinese()
     written_by_sound()
+    most_attracted()

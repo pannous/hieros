@@ -16,3 +16,50 @@ Voynich prefixes stripped pairs 300  median 0.81  within ±10 %   7%  below half
 紅樓夢 by ear, Cantonese pairs 300  median 0.59  within ±10 %   5%  below half  45%  above double  11%
 黃帝內經 by ear, Dunhuang pairs 300  median 0.68  within ±10 %   7%  below half  39%  above double  10%
 黃帝內經 by ear, Cantonese pairs 300  median 0.64  within ±10 %   9%  below half  40%  above double  10%
+
+most attracted Voynich pairs (at least 6×), with the same letters written as one word
+  okeeo     l           6 × 61.9   one word okeeol:  16   {'S': 6}
+  o         l          26 × 26.7   one word ol: 562   {'S': 8, 'H': 6, 'C': 6}
+  l         keedy       8 × 26.6   one word lkeedy:  37   {'S': 6, 'B': 2}
+  r         ain        13 × 25.9   one word rain:  22   {'B': 5, 'S': 4, 'T': 2}
+  l         keey        7 × 25.8   one word lkeey:  39   {'S': 7}
+  sar       ain         6 × 24.9   one word sarain:   1   {'S': 5, 'A': 1}
+  qol       sheedy      6 × 19.9   one word qolsheedy:   2   {'B': 5, 'T': 1}
+  or        aiiin       9 × 19.1   one word oraiiin:   1   {'S': 4, 'T': 3, 'H': 1}
+  cheo      r           6 × 17.5   one word cheor:  94   {'H': 3, 'T': 1, 'P': 1}
+  chey      kain        6 × 15.4   one word cheykain:   1   {'S': 4, 'H': 2}
+  sheedy    qokeedy     9 × 13.8   one word sheedyqokeedy:   0   {'B': 6, 'S': 2, 'H': 1}
+  s         aiin       60 × 13.1   one word saiin: 127   {'H': 26, 'S': 12, 'P': 12}
+  sar       al          7 × 12.9   one word saral:   5   {'S': 3, 'B': 2, 'H': 1}
+  ches      aiin        7 × 12.9   one word chesaiin:   0   {'B': 2, 'T': 2, 'S': 2}
+  ar        aiiin       6 × 12.4   one word araiiin:   1   {'S': 4, 'H': 1, 'T': 1}
+  chey      keey        6 × 11.8   one word cheykeey:   0   {'H': 2, 'S': 2, 'T': 1}
+  s         air         9 × 11.8   one word sair:  29   {'H': 3, 'S': 2, 'Z': 2}
+  r         aiin       25 × 11.4   one word raiin:  64   {'S': 13, 'B': 4, 'H': 3}
+  or        aiin       57 × 11.3   one word oraiin:  34   {'H': 16, 'S': 15, 'T': 9}
+  qokain    chckhy     11 × 10.9   one word qokainchckhy:   0   {'B': 8, 'S': 2, 'T': 1}
+  chol      cthol       6 × 10.6   one word cholcthol:   0   {'H': 6}
+  qokar     okar        6 × 10.5   one word qokarokar:   0   {'H': 4, 'T': 2}
+  shey      qokey       8 × 10.4   one word sheyqokey:   0   {'S': 3, 'T': 2, 'A': 1}
+  or        ain        12 × 10.3   one word orain:  15   {'S': 4, 'H': 3, 'B': 3}
+  d         aiin        8 ×  9.2   one word daiin: 849   {'H': 8}
+  qotal     shedy       6 ×  9.1   one word qotalshedy:   0   {'S': 5, 'T': 1}
+  qotain    chedy       7 ×  9.0   one word qotainchedy:   0   {'B': 5, 'S': 2}
+  ol        kedy        6 ×  8.9   one word olkedy:  26   {'B': 5, 'S': 1}
+  ol        kaiin      10 ×  8.8   one word olkaiin:  31   {'B': 3, 'T': 3, 'S': 3}
+  qokeedy   qotedy      6 ×  8.6   one word qokeedyqotedy:   0   {'B': 5, 'S': 1}
+  shey      qokain     17 ×  8.6   one word sheyqokain:   0   {'B': 9, 'S': 8}
+  daiin     cthor       8 ×  8.6   one word daiincthor:   0   {'H': 8}
+  otol      chol        7 ×  8.4   one word otolchol:   0   {'H': 7}
+  or        air         7 ×  8.3   one word orair:   3   {'H': 3, 'S': 3, 'B': 1}
+  okar      ar         12 ×  8.3   one word okarar:   2   {'H': 4, 'S': 4, 'C': 4}
+  okaiin    otaiin      7 ×  8.2   one word okaiinotaiin:   0   {'S': 5, 'H': 2}
+  qol       chedy      15 ×  8.1   one word qolchedy:  11   {'B': 11, 'S': 4}
+  dair      al          6 ×  8.1   one word dairal:   5   {'S': 5, 'A': 1}
+  ar        air         7 ×  8.1   one word arair:   0   {'S': 3, 'A': 2, 'H': 1}
+  o         r           7 ×  8.0   one word or: 391   {'H': 2, 'C': 2, 'P': 2}
+  okeedy    qokeedy     7 ×  8.0   one word okeedyqokeedy:   0   {'S': 5, 'B': 2}
+  ol        olaiin      6 ×  8.0   one word ololaiin:   0   {'B': 3, 'H': 1, 'P': 1}
+  ar        am          7 ×  7.9   one word aram:  11   {'S': 3, 'A': 1, 'Z': 1}
+  qotal     chedy       6 ×  7.8   one word qotalchedy:   1   {'B': 5, 'S': 1}
+  chedy     qotain      6 ×  7.7   one word chedyqotain:   0   {'S': 3, 'B': 2, 'T': 1}

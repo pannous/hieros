@@ -1,0 +1,43 @@
+Chinese medical compounds (count, attraction): 帝曰 931 ×62 歧伯 862 ×211 伯曰 767 ×59 黃帝 519 ×110 陽明 411 ×50 太陽 393 ×33 少陰 351 ×29 主治 351 ×71 陰陽 349 ×15 太陰 305 ×29 一名 300 ×70 不可 286 ×24 少陽 282 ×20 五藏 260 ×64 也帝 245 ×14 不能 243 ×32 奈何 239 ×230 汗出 229 ×96 寒熱 216 ×21 名曰 216 ×25 不得 214 ×18 邪氣 207 ×20 不足 206 ×14 也黃 196 ×14 取之 193 ×11 厥陰 193 ×39 何歧 184 ×49 所謂 182 ×66 願聞 177 ×416 十二 166 ×54 小便 166 ×158 桂枝 164 ×1027 有餘 156 ×109 曰善 154 ×32 病在 152 ×15 何如 148 ×51 令人 148 ×64 味苦 143 ×123 湯方 143 ×162 傷寒 141 ×35 
+
+compounds: 47 spellable pairs; neighbours 1622 against 1390.5 expected (×1.17); pairs with a written cluster 74%
+random pairs: 241 spellable pairs; neighbours 6423 against 5949.5 expected (×1.08); pairs with a written cluster 71%
+
+best compounds by neighbour attraction (at least 3 found):
+  桂枝  93 against 46.3 (×2.0)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 7  | clusters ykeey 󿐗󿐢󿐆󿐆󿐗 57, yky 󿐗󿐢󿐗 16, ykey 󿐗󿐢󿐆󿐗 8
+  之間  103 against 54.7 (×1.9)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 7
+  取之  127 against 67.7 (×1.9)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 7  | clusters choky 󿐌󿐏󿐔󿐢󿐗 40, chokeey 󿐌󿐏󿐔󿐢󿐆󿐆󿐗 12, chory 󿐌󿐏󿐔󿐃󿐗 11
+  山谷  48 against 30.5 (×1.6)  shey 󿐊󿐏󿐆󿐗 + qokey 󿐝󿐔󿐢󿐆󿐗 8, shey 󿐊󿐏󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 5, sheey 󿐊󿐏󿐆󿐆󿐗 + qokey 󿐝󿐔󿐢󿐆󿐗 4  | clusters sheyky 󿐊󿐏󿐆󿐗󿐢󿐗 2, shyokeey 󿐊󿐏󿐗󿐔󿐢󿐆󿐆󿐗 1
+  四時  37 against 23.9 (×1.6)  shey 󿐊󿐏󿐆󿐗 + qokey 󿐝󿐔󿐢󿐆󿐗 8, shey 󿐊󿐏󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 5, sheey 󿐊󿐏󿐆󿐆󿐗 + qokey 󿐝󿐔󿐢󿐆󿐗 4  | clusters sheyky 󿐊󿐏󿐆󿐗󿐢󿐗 2, shyokeey 󿐊󿐏󿐗󿐔󿐢󿐆󿐆󿐗 1, sheysy 󿐊󿐏󿐆󿐗󿐊󿐗 1
+  煮取  141 against 91.1 (×1.5)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 7  | clusters okolchy 󿐔󿐢󿐔󿐚󿐌󿐏󿐗 3, korchy 󿐢󿐔󿐃󿐌󿐏󿐗 3, qokeochy 󿐝󿐔󿐢󿐆󿐔󿐌󿐏󿐗 2
+  足少  109 against 73.1 (×1.5)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 7  | clusters okolshy 󿐔󿐢󿐔󿐚󿐊󿐏󿐗 3, koshey 󿐢󿐔󿐊󿐏󿐆󿐗 2, keoky 󿐢󿐆󿐔󿐢󿐗 1
+  何也  56 against 38.9 (×1.4)  or 󿐔󿐃 + ar 󿐐󿐃 9, or 󿐔󿐃 + al 󿐐󿐚 8, char 󿐌󿐏󿐐󿐃 + ar 󿐐󿐃 6  | clusters olar 󿐔󿐚󿐐󿐃 17, oar 󿐔󿐐󿐃 13, oral 󿐔󿐃󿐐󿐚 11
+  知其  99 against 69.8 (×1.4)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 7  | clusters otyky 󿐔󿐣󿐗󿐢󿐗 1, oteeykeey 󿐔󿐣󿐆󿐆󿐗󿐢󿐆󿐆󿐗 1
+  入於  38 against 28.2 (×1.3)  ar 󿐐󿐃 + or 󿐔󿐃 10, ar 󿐐󿐃 + ol 󿐔󿐚 9, ar 󿐐󿐃 + y 󿐗 7  | clusters ary 󿐐󿐃󿐗 26, aly 󿐐󿐚󿐗 26, arol 󿐐󿐃󿐔󿐚 9
+  寒主  94 against 76.4 (×1.2)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 7
+  血氣  47 against 38.4 (×1.2)  shey 󿐊󿐏󿐆󿐗 + qokey 󿐝󿐔󿐢󿐆󿐗 8, shey 󿐊󿐏󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 5, sheey 󿐊󿐏󿐆󿐆󿐗 + qokey 󿐝󿐔󿐢󿐆󿐗 4  | clusters sheyky 󿐊󿐏󿐆󿐗󿐢󿐗 2, charochy 󿐌󿐏󿐐󿐃󿐔󿐌󿐏󿐗 1, chalky 󿐌󿐏󿐐󿐚󿐢󿐗 1
+  邪氣  127 against 104.1 (×1.2)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 12, okeey 󿐔󿐢󿐆󿐆󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 9, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 7  | clusters alchey 󿐐󿐚󿐌󿐏󿐆󿐗 6, alky 󿐐󿐚󿐢󿐗 3, alchy 󿐐󿐚󿐌󿐏󿐗 2
+  陰陽  5 against 4.1 (×1.2)  m 󿐄 + dy 󿐉󿐗 1, m 󿐄 + aiin 󿐐󿐀󿐀󿐁 1, am 󿐐󿐄 + dy 󿐉󿐗 1
+  十二  5 against 4.1 (×1.2)  sar 󿐊󿐐󿐃 + y 󿐗 1, sar 󿐊󿐐󿐃 + dy 󿐉󿐗 1, sal 󿐊󿐐󿐚 + y 󿐗 1  | clusters sary 󿐊󿐐󿐃󿐗 10, saly 󿐊󿐐󿐚󿐗 4, saldy 󿐊󿐐󿐚󿐉󿐗 3
+  汗出  82 against 71.3 (×1.1)  okain 󿐔󿐢󿐐󿐀󿐁 + chey 󿐌󿐏󿐆󿐗 7, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 + chey 󿐌󿐏󿐆󿐗 7, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 + chey 󿐌󿐏󿐆󿐗 6
+  久服  38 against 34.1 (×1.1)  qokol 󿐝󿐔󿐢󿐔󿐚 + chol 󿐌󿐏󿐔󿐚 4, qokol 󿐝󿐔󿐢󿐔󿐚 + cheol 󿐌󿐏󿐆󿐔󿐚 4, ky 󿐢󿐗 + chol 󿐌󿐏󿐔󿐚 3  | clusters okoly 󿐔󿐢󿐔󿐚󿐗 4, okoy 󿐔󿐢󿐔󿐗 3, koly 󿐢󿐔󿐚󿐗 2
+  發汗  5 against 4.7 (×1.1)  chal 󿐌󿐏󿐐󿐚 + chaiin 󿐌󿐏󿐐󿐀󿐀󿐁 1, chal 󿐌󿐏󿐐󿐚 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 1, ofar 󿐔󿐠󿐐󿐃 + okain 󿐔󿐢󿐐󿐀󿐁 1  | clusters chalky 󿐌󿐏󿐐󿐚󿐢󿐗 1, chalkain 󿐌󿐏󿐐󿐚󿐢󿐐󿐀󿐁 1, chalkeey 󿐌󿐏󿐐󿐚󿐢󿐆󿐆󿐗 1
+  主治  49 against 46.4 (×1.1)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + chey 󿐌󿐏󿐆󿐗 3, qoky 󿐝󿐔󿐢󿐗 + chey 󿐌󿐏󿐆󿐗 3, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + oteey 󿐔󿐣󿐆󿐆󿐗 3  | clusters okolchy 󿐔󿐢󿐔󿐚󿐌󿐏󿐗 3, korchy 󿐢󿐔󿐃󿐌󿐏󿐗 3, qokeochy 󿐝󿐔󿐢󿐆󿐔󿐌󿐏󿐗 2
+  太陽  22 against 22.6 (×1.0)  ty 󿐣󿐗 + dy 󿐉󿐗 4, cthy 󿐌󿐣󿐏󿐗 + dy 󿐉󿐗 3, oty 󿐔󿐣󿐗 + dy 󿐉󿐗 2  | clusters otydy 󿐔󿐣󿐗󿐉󿐗 4, tydy 󿐣󿐗󿐉󿐗 3, qotydy 󿐝󿐔󿐣󿐗󿐉󿐗 1
+  何如  37 against 39.3 (×0.9)  chol 󿐌󿐏󿐔󿐚 + dy 󿐉󿐗 8, or 󿐔󿐃 + y 󿐗 5, chor 󿐌󿐏󿐔󿐃 + dy 󿐉󿐗 2  | clusters chody 󿐌󿐏󿐔󿐉󿐗 92, cheody 󿐌󿐏󿐆󿐔󿐉󿐗 91, oly 󿐔󿐚󿐗 61
+  三兩  3 against 3.5 (×0.9)  shey 󿐊󿐏󿐆󿐗 + ldy 󿐚󿐉󿐗 2, sy 󿐊󿐗 + oraiin 󿐔󿐃󿐐󿐀󿐀󿐁 1
+  足太  37 against 43.4 (×0.9)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + oteey 󿐔󿐣󿐆󿐆󿐗 3, qokal 󿐝󿐔󿐢󿐐󿐚 + oty 󿐔󿐣󿐗 3, ky 󿐢󿐗 + ty 󿐣󿐗 2  | clusters roloty 󿐃󿐔󿐚󿐔󿐣󿐗 1, kyty 󿐢󿐗󿐣󿐗 1, keocthy 󿐢󿐆󿐔󿐌󿐣󿐏󿐗 1
+  也歧  27 against 32.1 (×0.8)  ar 󿐐󿐃 + y 󿐗 7, ar 󿐐󿐃 + oky 󿐔󿐢󿐗 3, al 󿐐󿐚 + keey 󿐢󿐆󿐆󿐗 2  | clusters ary 󿐐󿐃󿐗 26, aly 󿐐󿐚󿐗 26, alky 󿐐󿐚󿐢󿐗 3
+  甘草  24 against 32.7 (×0.7)  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + chey 󿐌󿐏󿐆󿐗 3, qoky 󿐝󿐔󿐢󿐗 + chey 󿐌󿐏󿐆󿐗 3, okeey 󿐔󿐢󿐆󿐆󿐗 + qokol 󿐝󿐔󿐢󿐔󿐚 2  | clusters amchy 󿐐󿐄󿐌󿐏󿐗 1
+  太陰  3 against 4.2 (×0.7)  cthey 󿐌󿐣󿐏󿐆󿐗 + m 󿐄 1, oty 󿐔󿐣󿐗 + om 󿐔󿐄 1, teey 󿐣󿐆󿐆󿐗 + am 󿐐󿐄 1
+  二兩  3 against 4.3 (×0.7)  y 󿐗 + raiin 󿐃󿐐󿐀󿐀󿐁 2, y 󿐗 + laiin 󿐚󿐐󿐀󿐀󿐁 1
+  何歧  63 against 92.9 (×0.7)  ol 󿐔󿐚 + keey 󿐢󿐆󿐆󿐗 6, or 󿐔󿐃 + y 󿐗 5, o 󿐔 + keey 󿐢󿐆󿐆󿐗 4  | clusters okeey 󿐔󿐢󿐆󿐆󿐗 184, oky 󿐔󿐢󿐗 104, okey 󿐔󿐢󿐆󿐗 65
+  如歧  21 against 32.5 (×0.6)  y 󿐗 + ky 󿐢󿐗 3, y 󿐗 + okeey 󿐔󿐢󿐆󿐆󿐗 2, dy 󿐉󿐗 + ky 󿐢󿐗 1  | clusters ykeey 󿐗󿐢󿐆󿐆󿐗 57, ykchy 󿐗󿐢󿐌󿐏󿐗 23, yky 󿐗󿐢󿐗 16
+  病在  5 against 8.0 (×0.6)  pchedy 󿐡󿐌󿐏󿐆󿐉󿐗 + qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 3, pchedy 󿐡󿐌󿐏󿐆󿐉󿐗 + qokey 󿐝󿐔󿐢󿐆󿐗 1, qopchdy 󿐝󿐔󿐡󿐌󿐏󿐉󿐗 + qoky 󿐝󿐔󿐢󿐗 1
+  少陽  21 against 38.0 (×0.6)  okey 󿐔󿐢󿐆󿐗 + dy 󿐉󿐗 3, qoky 󿐝󿐔󿐢󿐗 + dy 󿐉󿐗 3, ky 󿐢󿐗 + dy 󿐉󿐗 1  | clusters okydy 󿐔󿐢󿐗󿐉󿐗 3, qokydy 󿐝󿐔󿐢󿐗󿐉󿐗 2, sydy 󿐊󿐗󿐉󿐗 1
+  奈何  26 against 47.4 (×0.5)  dy 󿐉󿐗 + chol 󿐌󿐏󿐔󿐚 3, oteey 󿐔󿐣󿐆󿐆󿐗 + ol 󿐔󿐚 3, ty 󿐣󿐗 + chol 󿐌󿐏󿐔󿐚 2  | clusters tyol 󿐣󿐗󿐔󿐚 1, dyl 󿐉󿐗󿐚 1, otychal 󿐔󿐣󿐗󿐌󿐏󿐐󿐚 1
+  厥陰  4 against 7.7 (×0.5)  qoky 󿐝󿐔󿐢󿐗 + am 󿐐󿐄 2, okal 󿐔󿐢󿐐󿐚 + om 󿐔󿐄 1, qokal 󿐝󿐔󿐢󿐐󿐚 + oam 󿐔󿐐󿐄 1  | clusters okalam 󿐔󿐢󿐐󿐚󿐐󿐄 2, qokalam 󿐝󿐔󿐢󿐐󿐚󿐐󿐄 1, qokalom 󿐝󿐔󿐢󿐐󿐚󿐔󿐄 1
+  也帝  5 against 9.9 (×0.5)  ar 󿐐󿐃 + oteey 󿐔󿐣󿐆󿐆󿐗 3, al 󿐐󿐚 + oteey 󿐔󿐣󿐆󿐆󿐗 2
+  少陰  3 against 7.0 (×0.4)  qoky 󿐝󿐔󿐢󿐗 + am 󿐐󿐄 2, shey 󿐊󿐏󿐆󿐗 + qoin 󿐝󿐔󿐀󿐁 1
+  是謂  5 against 12.1 (×0.4)  shy 󿐊󿐏󿐗 + y 󿐗 2, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 + y 󿐗 2, okeey 󿐔󿐢󿐆󿐆󿐗 + qoeey 󿐝󿐔󿐆󿐆󿐗 1
+  帝曰  3 against 14.2 (×0.2)  oty 󿐔󿐣󿐗 + ar 󿐐󿐃 1, oty 󿐔󿐣󿐗 + al 󿐐󿐚 1, oteey 󿐔󿐣󿐆󿐆󿐗 + ar 󿐐󿐃 1  | clusters oteeyar 󿐔󿐣󿐆󿐆󿐗󿐐󿐃 1
