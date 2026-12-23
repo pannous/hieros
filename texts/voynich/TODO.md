@@ -7,3 +7,5 @@
 - TODO type off the 15 leaves of Chinese in Uyghur letters (probes/data/foreign_spellings/uyghur/kyoto_87993…pdf), then repeat word lengths, endings and key fit on them (2026-12-22, notes/theories/uyghur.md)  
 - 2,728 Cantonese characters had two readings glued together (sing1(seng1) → siŋseŋ) in chinese_varieties.py; fixed 2026-12-22. bath_*.py rerun (no change that matters); still to rerun: chedy, coda_classes, dialect_statistics, final_liquids, key_fit, key_fit_repeat, silk_road_scripts  
 - About 220 dialect tables lost or split the first consonant in chinese_varieties.py (武汉 三 san → an); fixed 2026-12-22. Rerun: year_spellings, three_endings, weak_nasal, ring_numbers (no conclusion changes); TODO rerun the other probes that go through all tables, together with the Cantonese ones above  
+- read_aloud: final g still reads uang and keeps the vowel before it (cheg = Həuang); with eedy = Eng, g needs its own value (2026-12-23)  
+- test: -ang is nearly missing (a + dy 12 tokens vs 9–25 % of Chinese -ng syllables): where does -ang hide? (2026-12-23)  
