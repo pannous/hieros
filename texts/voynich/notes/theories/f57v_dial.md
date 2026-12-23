@@ -65,3 +65,10 @@ Compared with all four 󿐗, 󿐃 and 󿐚 of the same ring (probes/data/yale/sl
   - 午 "noon, south, midsummer", also nguX; fits one cardinal, not all four  
   - 隅 "corner", ngju: ∟ would be the picture and 󿐗󿐛 the sound, built like a Chinese character (阝 + 禺). There are four, 四隅, but these are the diagonals, while 󿑩 sits at the cardinals  
 - **Latin alternative (guess):** a small raised 9 is the abbreviation -us, so ∟⁹ = L + us. No word found that fits  
+
+## 󿑩 as 15 − 5? (U question, C from memory, 2026-12-23; no web check)  
+- Idea: 󿐛 (5) is certain; 󿐗 stands at ring slot 15, so ∟󿐗 could be "15" and the whole sign 15 − 5 = 10.  
+- **No known system writes 10 as 15 − 5.** Subtraction always counts back from a base or a round number that comes next: Roman IX/XL (smaller sign before the larger), Latin duodeviginti 18 = 2 from 20, Sanskrit ūnaviṃśati 19, Yoruba 15 = 20 − 5 and 16 = 20 − 4, Ainu 8 = 10 − 2, 9 = 10 − 1, Finnish kahdeksan 8 ≈ "two from (ten)". 10 is itself a base almost everywhere and is never derived from 15.  
+- **The nearest written parallel is cuneiform LAL "minus":** 19 = 20 LAL 1, a separate operator sign between the numbers. The pattern is [number][operator][number]. In 󿑩 the unknown ∟ comes first, so it would have to be the operator, written before both numbers. That order is unattested.  
+- Against: 󿐗 is 3 in the f49v column, not 15. As 15 it only counts as "15" by its ring place. 15 − 5 also needs the 5 to be subtracted although it comes last. In Roman order, a sign that comes last is added.  
+- Status: weak. "5 + an unexplained mark" still fits best.  
