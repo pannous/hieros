@@ -37,6 +37,9 @@ WORDS = {
     "焉": (["aiin"], "in it, there; closes a sentence", "fits the sound, aiin is too frequent, theories/small_words.md"),
     "土": (["oto"], "earth; in otochedy = 土星 Saturn", "user's idea, only as first part"),
     "木": (["dol"], "wood, tree; in dolchedy = 木星 Jupiter", "user's idea"),
+    "風": (["pchedy", "fchedy", "pody"], "wind; pchedy = pʰəŋ if ch aspirates, 36 times, mostly baths and recipes", "user's idea, theories/p_words.md"),
+    "佛": (["pol", "fol"], "Buddha; pol = pot/pok if final l is an old stop", "user's idea, theories/p_words.md"),
+    "不": (["pol", "par", "opar"], "not", "user's idea, theories/p_words.md"),
 }
 READING_FIXES = {("Tang", "湯"): "tʰaŋ"}
 SHOWN_SAME, SHOWN_NEAR, SHOWN_PAIRS, MIN_PAIR, MIN_CHINESE, GLOSS_LENGTH = 9, 9, 6, 4, 3, 22

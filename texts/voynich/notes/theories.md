@@ -47,6 +47,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Babylonian path of the moon](theories/babylonian_moon_path.md): MUL.APIN's 17-or-18 stations, ambiguous for the same reason (one sign or two)  
 - [f49v numerals](theories/f49v_numerals.md): column o r y c v k s p = 1–8 read with Chinese number names; r = 二 also at ring slot 12 (十二), r y c in ring order at 12, 15, 16; all 8 fit in Teochew Min, 3 = sã  
 - [16 rhyme groups](theories/rhyme_groups.md): not the 17 ring signs (those are letters, the groups are endings), but about the size of our set of common word endings; tested: first sounds don't fit the groups (weakened); the vowel follows the first sound, the last letter doesn't  
+- [p and f words](theories/p_words.md): 74 % stand on paragraph-first lines; 風 = pchedy/pchody (Dunhuang pʰuŋ), 佛 = pol/por (Dunhuang bur); 不 too rare  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
 ## Structure  
