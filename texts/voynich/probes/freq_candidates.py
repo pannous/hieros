@@ -7,7 +7,10 @@ Only characters found in the old medical texts; one column per old variety, rank
 (tf-idf outlier); the user's column "modern" gets modern Mandarin by the modern frequency list, for recognition. The best eight are kept.
 usage: PYTHONPATH=. python3 freq_candidates.py [--filter-homonyms]   (writes the candidate columns of dictionary.tsv, prints a summary)
 Refuses to write while dictionary.tsv has uncommitted changes (the user edits it): commit them first.
---filter-homonyms: one-off pass over the user's candidate homonyms; later re-additions by the user stand."""
+--filter-homonyms: one-off pass over the user's candidate homonyms; later re-additions by the user stand.
+--dialect-fit: which variety fits the data best under our key (user 2026-12-23), free of hand-picked readings: the old texts read
+in each variety give a frequency for each of our syllable classes, compared with the Voynich frequencies (all, A, B); control: the
+variety's readings shuffled over its characters (same sound inventory, frequency link broken). Writes dialect_fit.out."""
 import json
 import math
 import re
@@ -79,6 +82,7 @@ FOCUS = Path(__file__).with_suffix(".out")
 RARE = ROOT / "rare.tsv"
 RARE_MIN_COUNT = 2
 # what this script last wrote into the user's column: a cell is overwritten only while it still holds exactly that (or is empty)
+FIT_FLAG, FIT_OUT, FIT_SHUFFLES, FIT_SEED = "--dialect-fit", Path(__file__).with_name("dialect_fit.out"), 5, 1
 WRITTEN = Path(__file__).with_suffix(".written.json")
 EMPTY_CELLS = ("", "—")
 ENDINGS = {"ˡ": "stop", "ʳ": "open", "ⁿ": "nasal"}
@@ -364,5 +368,86 @@ def main():
         print(f"{len(unglyphed)} words with signs missing from the glyph table (homonyms.glyphs): {' '.join(unglyphed)}")
 
 
+def voynich_classes(language=None):
+    """our readable syllables, counted over the running text (prefixes and the bare o sound left out)"""
+    counts = Counter()
+    for t in tokens():
+        if (language and t.L != language) or not re.fullmatch("[a-z]+", t.word) or is_foreign(t.word):
+            continue
+        counts.update(s.strip("·") for _, s in syllable_split(t.word) if s != O_SOUND and not s.startswith("(") and pattern(s))
+    return counts
+
+
+def class_distribution(fits, char_counts):
+    """share of each syllable class in the old texts: a character counts in every class its reading fits"""
+    mass = Counter()
+    for c, n in char_counts.items():
+        for s in fits.get(c, ()):
+            mass[s] += n
+    total = mass.total()
+    return {s: m / total for s, m in mass.items()}
+
+
+def ranks_of(values):
+    order = sorted(range(len(values)), key=values.__getitem__)
+    out = [0.0] * len(values)
+    for r, k in enumerate(order):
+        out[k] = r
+    return out
+
+
+def rank_correlation(a, b):
+    ra, rb = ranks_of(a), ranks_of(b)
+    ma, mb = sum(ra) / len(ra), sum(rb) / len(rb)
+    cov = sum((x - ma) * (y - mb) for x, y in zip(ra, rb))
+    return cov / math.sqrt(sum((x - ma) ** 2 for x in ra) * sum((y - mb) ** 2 for y in rb))
+
+
+def agreement(shares, voynich):
+    """(overlap = summed minimum of the two distributions, rank correlation over all our classes, Voynich share with no character)"""
+    total = voynich.total()
+    classes = list(voynich)
+    q = [voynich[s] / total for s in classes]
+    p = [shares.get(s, 0) for s in classes]
+    return sum(map(min, p, q)), rank_correlation(p, q), sum(qs for ps, qs in zip(p, q) if not ps)
+
+
+def dialect_fit():
+    import random
+    _, sounds, _, _, _, old_counts = setup()
+    voynich = {"all": voynich_classes(), "A": voynich_classes("A"), "B": voynich_classes("B")}
+    classes = set().union(*voynich.values())
+    compiled = {s: pattern(s) for s in classes}
+    rng = random.Random(FIT_SEED)
+    lines = ["Which variety fits under our key: old texts (" + ", ".join(OLD_TEXTS) + ") read in each variety → share of each of our "
+             f"{len(classes)} syllable classes, against the Voynich shares. overlap = summed minimum (1 = same), ρ = rank correlation, "
+             f"none = Voynich share with no fitting character; shuffled = readings shuffled over the variety's characters, mean of {FIT_SHUFFLES}.", ""]
+    lines.append(f"{'variety':28} {'coverage':>8} | " + " | ".join(f"{k:^31}" for k in voynich))
+    lines.append(f"{'':28} {'':>8} | " + " | ".join(f"{'overlap ρ none  shuffled ov ρ':^31}" for _ in voynich))
+    for v, name in {"M": "Mandarin today (control)", **VARIETY_NAMES}.items():
+        readable = {c: sounds[c][v] for c in old_counts if v in sounds.get(c, {})}
+        by_reading = defaultdict(list)
+        for c, r in readable.items():
+            by_reading[r].append(c)
+        reading_fits = {r: [s for s, (regexes, ending, _) in compiled.items() if matches(regexes.get(v, regexes[None]), ending, *r)] for r in by_reading}
+        fits = {c: reading_fits[r] for c, r in readable.items()}
+        counts = {c: old_counts[c] for c in readable}
+        real = class_distribution(fits, counts)
+        shuffled = []
+        for _ in range(FIT_SHUFFLES):
+            moved = list(fits.values())
+            rng.shuffle(moved)
+            shuffled.append(class_distribution(dict(zip(fits, moved)), counts))
+        coverage = sum(counts.values()) / old_counts.total()
+        cells = []
+        for counts_v in voynich.values():
+            ov, rho, none = agreement(real, counts_v)
+            controls = [agreement(sh, counts_v) for sh in shuffled]
+            cells.append(f"{ov:.3f} {rho:+.2f} {none:4.0%}  {sum(c[0] for c in controls) / FIT_SHUFFLES:.3f} {sum(c[1] for c in controls) / FIT_SHUFFLES:+.2f}")
+        lines.append(f"{name:28} {coverage:8.0%} | " + " | ".join(cells))
+        print(lines[-1], flush=True)
+    FIT_OUT.write_text("\n".join(lines) + "\n")
+
+
 if __name__ == "__main__":
-    main()
+    dialect_fit() if FIT_FLAG in sys.argv[1:] else main()

@@ -70,3 +70,11 @@ Fixed first: key_fit dropped every ŋ of the new readings (voŋ → vo); earlier
 - a second reconstruction and a second text for the Gan group; test the region with a proper dialect map  
 - why k and t behave like medials: compare with "k/t/p carry no sound of their own"  
 - Japanese syllables: same key fit (not run)  
+
+## Under our key: Hakka and Min today fit best, by inventory more than by frequency (freq_candidates.py --dialect-fit, 2026-12-23)  
+The old texts were read in each variety, sorted into our syllable classes with the same vowel wiggle room as the candidate columns, and compared with the Voynich class frequencies. probes/dialect_fit.out  
+- Fewest Voynich syllables with no fitting character: Hakka 4 %, Min today 6 %, Wu 8 %. Cantonese 15 %, Tang 16 %, Old Mandarin 21 %, Min 1604 22 % (a small table).  
+- Best overlap and rank correlation: Hakka (0.382, ρ +0.22) and Min today (0.380, +0.22). Tang and Cantonese are mid-table, Old Mandarin and Mandarin last.  
+- Shuffling each variety's readings over its characters (same inventory, no frequency link) costs only about 0.01 overlap and 0.02 ρ. The fit therefore comes from which syllables a variety has, not from how often its words occur. Min 1604 even does better shuffled.  
+- A fits every variety a little better than shuffled; B barely.  
+- This differs from the key-free letter test, where Tang led (above). Our key was built with southern codas in mind, so part of this agreement is by design.  
