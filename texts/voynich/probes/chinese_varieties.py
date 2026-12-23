@@ -17,7 +17,7 @@ DATABASE = FOLDER / "mcpdict.db"
 # the core set every Chinese match attempt includes beside the Unihan varieties
 CORE = {"Min (Taiwan)": "db:mn", "Wu (Shanghai)": "db:sh", "Hakka (Meixian, 1900s)": "1900s梅惠客家話字表.tsv",
         "Cantonese": "db:ct", "Tang": "盛唐.tsv"}  # Cantonese and Tang: user 2026-12-22
-HISTORICAL = {"Late Tang": "中唐.tsv", "Dunhuang, Tibetan letters": "藏文唐宋西北方音.tsv", "Old Mandarin 1324": "中原音韻.tsv",
+HISTORICAL = {"Late Tang": "中唐.tsv", "Dunhuang, Tibetan letters": "藏文唐宋西北方音.tsv", "Old Mandarin 1324": "中原音韻.tsv", "NW, Old Uyghur letters": "突厥-回鶻文唐宋西北方音.tsv",
               "Wu (Shanghai) 1853": "1853上海.tsv", "Min (Manila) 1604": "1604马尼拉漳州2026-06-22.tsv"}
 # sounds a European would not keep apart, merged
 EAR = {**dict.fromkeys("ɿʅɯɨɪʮʯ", "i"), **dict.fromkeys("əɤɛɘɜᴇ", "e"), **dict.fromkeys("ɔɒøœ", "o"),
@@ -36,6 +36,9 @@ ZERO = ("0", "∅", "ø", "Ø", "零")  # no initial consonant
 RIME_ROW = re.compile(r"^([^\t\[［]{0,6})\t?\s*(?=[\[［])")
 TONED_ROW = re.compile(rf"^([^\W\d_{HAN}]+\d+)(?=[{HAN}])")  # tsɿ55资姿咨
 NOTE = re.compile(r"\{[^}]*\}|（[^）]*）|\([^)]*\)|〔[^〕]*〕")
+OTHER_NOTES = re.compile(r"（[^）]*）|\([^)]*\)|〔[^〕]*〕")  # every note but the {} one, which carries the citations
+CHARACTER_NOTE = re.compile(rf"([{HAN}])(\{{[^}}]*\}})?")
+CITATION = re.compile(r"\d+\.\d+")  # a manuscript place, page.line
 
 
 def without_tone(syllable):
@@ -55,13 +58,16 @@ def tone_of(syllable):
 
 
 def from_standard_table(lines, spell=without_tone):
-    """HSD format: initial, final, tone, characters"""
-    out = {}
-    for cells in (NOTE.sub("", line).split("\t") for line in lines):
+    """HSD format: initial, final, tone, characters; a character spelled several ways keeps the spelling its notes cite most often
+    (Dunhuang Tibetan letters: 2,521 spellings from 18 manuscripts, user 2026-12-23: original material over reconstructions), else the first"""
+    cited = {}
+    for line in lines:
+        cells = OTHER_NOTES.sub("", line).split("\t")
         if len(cells) > 3 and not cells[0].startswith(("@", "/")):
-            for character in re.findall(f"[{HAN}]", cells[3]):
-                out.setdefault(character, cells[2].strip() if spell is tone_of else spell(("" if cells[0] in ZERO else cells[0]) + cells[1]))
-    return out
+            value = cells[2].strip() if spell is tone_of else spell(("" if cells[0] in ZERO else cells[0]) + NOTE.sub("", cells[1]))
+            for character, note in CHARACTER_NOTE.findall(cells[3]):
+                cited.setdefault(character, Counter())[value] += len(CITATION.findall(note)) or 1
+    return {character: counts.most_common(1)[0][0] for character, counts in cited.items()}
 
 
 def from_rime_table(lines, spell=without_tone):

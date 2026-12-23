@@ -40,8 +40,9 @@ MIN_SIMILARITY = .35  # a character below this is no candidate
 # -l stopped / -r open is a hint, not a law (user 2026-12-23: "way too harsh … just an idea, a hint"):
 # a marked ending that disagrees costs a little, an unmarked syllable says nothing about a stop
 STOP_HINT = .7
+LIQUID = "liquid"  # a final -r/-l in a foreign script of the time (Dunhuang: old -t written -r): fits our -l and -r alike
 def stop_similarity(ending, stopped):
-    if ending is None or ending == "nasal":
+    if ending is None or ending == "nasal" or stopped == LIQUID and ending in ("stop", "open"):
         return 1
     return 1 if (ending == "stop") == stopped else STOP_HINT
 ENDING_MARKS = {"ˡ": "stop", "ᵗ": "stop", "ʳ": "open", "ⁿ": "nasal"}

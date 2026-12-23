@@ -28,7 +28,7 @@ from homonyms import WORDS, glyphs
 import read_aloud
 from read_aloud import CANONICAL, KEYS, O_SOUND, is_foreign, read, syllable_split, use_key
 from section_keywords import SECTIONS as SECTION_NAMES
-from sound_similarity import MIN_SIMILARITY, ours, parts, patched, plain_ipa, prefix_confidence, report_unknown, similarity
+from sound_similarity import LIQUID, MIN_SIMILARITY, ours, parts, patched, plain_ipa, prefix_confidence, report_unknown, similarity
 from voynich_corpus import tokens
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,7 +41,7 @@ MODERN = "modern"  # the user's column: modern Mandarin pinyin, for recognition 
 OLD_TEXTS = ["黃帝內經", "傷寒論", "本草", "西遊記"]
 # each column in the spelling its source uses (user 2026-12-23: pinyin only for Mandarin), toneless
 VARIETY_NAMES = {"O": "Old Mandarin 1324 (IPA)", "N": "Min 1604 (IPA)", "W": "Wu 1853 (IPA)", "T": "Tang (IPA)", "C": "Cantonese (jyutping)",
-                 "K": "Hakka (IPA)", "n": "Min today (Tâi-lô)"}
+                 "K": "Hakka (IPA)", "n": "Min today (Tâi-lô)", "D": "Dunhuang, Tibetan letters", "U": "NW, Old Uyghur letters"}
 ROMANIZED = ("C", "n")  # their tables write ng as ŋ; shown again as the romanization spells it
 # the user's column of candidate homonyms keeps only characters most old dialects agree on, or that the context argues for
 # (user 2026-12-23): listed in homonyms.py under this spelling with a standing (section, picture or theory note)
@@ -52,7 +52,8 @@ FILTER_FLAG = "--filter-homonyms"
 FOCUS_COLUMNS = [VARIETY_NAMES["O"], VARIETY_NAMES["T"], VARIETY_NAMES["C"], MODERN]
 BEST, PER_SYLLABLE = 8, 3  # four missed likely homonyms (chaiin: 前 千 錢 乾 先 鮮 閑 鹹; user 2026-12-23)
 VARIETIES = {"O": HISTORICAL["Old Mandarin 1324"], "N": HISTORICAL["Min (Manila) 1604"], "W": HISTORICAL["Wu (Shanghai) 1853"],
-             "T": CORE["Tang"], "C": CORE["Cantonese"], "K": CORE["Hakka (Meixian, 1900s)"], "n": CORE["Min (Taiwan)"]}
+             "T": CORE["Tang"], "C": CORE["Cantonese"], "K": CORE["Hakka (Meixian, 1900s)"], "n": CORE["Min (Taiwan)"],
+             "D": HISTORICAL["Dunhuang, Tibetan letters"], "U": HISTORICAL["NW, Old Uyghur letters"]}
 # modern Shanghai Wu is left out: it has merged -ŋ into -n and dropped most codas
 # section → medical texts whose vocabulary it should share (sky, zodiac, cosmos: none, frequency alone)
 SECTION_TEXTS = {"H": ["本草"], "P": ["本草", "傷寒論"], "S": ["傷寒論", "黃帝內經", "本草"], "B": ["傷寒論", "黃帝內經"], "T": ["黃帝內經"]}
@@ -92,6 +93,10 @@ WIGGLE_MIN_COUNT = 50  # Voynich syllables at least this frequent vote for key c
 REVERSE_MIN_TOKENS = 20  # only Voynich syllables this frequent can account for a variety's syllable
 WRITTEN = Path(__file__).with_suffix(".written.json")
 EMPTY_CELLS = ("", "—")
+LETTER_VARIETIES = ("D", "U")  # spellings in a foreign script of the time, not reconstructions
+TIBETAN_PREFIX = re.compile(r"^(?:[ɦrsml]|[bdg](?=[bdgkptsɕʑ])(?!dz|dʑ))(?=[^aeiouɨəjw])")
+LETTER_LIQUIDS = "rl"
+LETTER_STOPS = "bdgptkqɣsx"
 ENDINGS = {"ˡ": "stop", "ʳ": "open", "ⁿ": "nasal"}
 PINYIN_ONSETS = [("zh", "ts"), ("ch", "tsh"), ("sh", "s"), ("x", "s"), ("q", "tsh"), ("j", "ts"), ("c", "tsh"), ("z", "ts"), ("p", "ph"), ("t", "th"),
                  ("k", "kh"), ("b", "p"), ("d", "t"), ("g", "k")]
@@ -108,8 +113,22 @@ def respelled(syllable, onsets):
     return onset[1] + rest.replace("ng", "ŋ")
 
 
+def letters(spelling, variety):
+    """a spelling in Tibetan or Old Uyghur letters (original material, user 2026-12-23) → (sound, stopped): the letters' values are left
+    open where they are unknown: Tibetan prefix letters drop out of the onset, the a-chung ɦ inside a rhyme only separates vowels,
+    final -r/-l (old -t in this dialect) is its own class, final stops and a post-final s mark a stopped syllable"""
+    s = TIBETAN_PREFIX.sub("", spelling) if variety == "D" else spelling
+    s = s[:1] + s[1:].replace("ɦ", "")
+    if s[-1:] in LETTER_LIQUIDS and len(s) > 2:
+        return plain_ipa(s[:-1]), LIQUID
+    stopped = s[-1:] in LETTER_STOPS and len(s) > 2
+    return plain_ipa(s.rstrip(LETTER_STOPS) if stopped else s), stopped
+
+
 def plain(syllable, variety):
     """(sound without its stop, stopped?) in one spelling for all varieties"""
+    if variety in LETTER_VARIETIES:
+        return letters(syllable, variety)
     if variety == "C":
         s = respelled(syllable, JYUTPING_ONSETS)
     elif variety == "M":
