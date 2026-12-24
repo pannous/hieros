@@ -121,6 +121,22 @@ Etym. I.xxv.2, letter of Augustus to his son: "pro unaquaque littera scribamus s
 - **Main problem:** 󿐃 (r) stands at places 4 and 12, so one sign would be two letters (C and N, or D and O).  
 - **Rival:** the first five signs look like digits of the 15th century, 0 4 8 2 7; later come 2 (󿐃) and 9 (󿐗).  
 
+### ★ The user's sign equations, checked by eye and in the text (U, checked by C, 2026-12-24; probes/ring_neighbours.py + .out)  
+| place | equation (U) | what C sees or counts | verdict |  
+|---|---|---|---|  
+| 17 | 󿑀 = 󿐝 (q), maker of the end | place 17 is followed by place 1 = 󿐔, and in the text 󿐝 is followed by 󿐔 in 98 % of 5,436 cases; the ring then closes as 󿐝󿐔󿐚 qol, a real word (142×). On the scan 󿑀 is an open Y, 󿐝 a closed 4 | strong by neighbour, weak by shape |  
+| 16 | 󿐌󿐏 (ch) is one unit | 󿐌 is followed by 󿐏 in 83 %, by a tall sign (as in cth, ckh) in nearly all the rest | strong |  
+| 14 | 󿑫 = 󿐀 + 󿑮 + 󿐁 | tall stem at the left, separate loop part at the right; would house i and n | possible |  
+| 12 | 󿑏 = 󿐊 (s), not 󿐃 (r) | same shape as place 4 in copies 2-4; copy 1 has a closed loop. The foot is straight in all four, as in r | not seen, but see below |  
+| 10 → 5 | 󿑩 = 2 × 5, contains 󿐛 | 󿐛 stands at 5 and again inside 10 | good |  
+| 11 | 󿐣 = 1 1 | two equal posts with a loop each | good |  
+| end | 󿐈 (b) = 󿐗 (y) after 󿐆󿐆󿐆 | all 15 b stand at the word end, 8 of them after eee (y there: 182) | good |  
+
+- **r against s in the ring's own hand:** the two differ only in the foot, straight or curved. At place 16 the same sign has a straight foot in copy 1 and a curved one in copies 2-4. So for this writer the foot does not separate signs, and 12 may well be meant as s.  
+- **Every sign gets a home:** a → 1, s → 12, i and n → 14, e and h → 16, q → 17. Then 99 % of the words (38,683 of 39,018) can be written with the ring, instead of 11 %.  
+- **Numbers in a row (U + C):** 10 = five twice, 11 = one-one, 12 = the figure 2. Three neighbours in the right order. Against: the figures 4, 8, 2, 9 stand at places 2, 3, 4, 15.  
+- **Not Latin letter by letter:** E and I would be 󿐜 and 󿐠/󿐡 (line before) or 󿐛 and 󿐄 (own line), all rare. Latin cannot be written almost without E and I. This holds with the homes too.  
+
 ### The ring as a key to the text, first try (C, 2026-12-24; probes/ring_mapping.py + .out)  
 Only 11 % of the text (4,443 of 39,018 words) is written wholly in ring signs; the rest contains 󿐐 a, 󿐆 e, 󿐀 i, 󿐁 n, 󿐊 s, 󿐏 h or 󿐝 q.  
 

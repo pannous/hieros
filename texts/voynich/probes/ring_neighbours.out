@@ -1,0 +1,16 @@
+after q (5436): o 98 %, e 1 %, c 0 %, k 0 %, y 0 %
+after o (25661): k 24 %, l 22 %, t 15 %, r 11 %, d 9 %
+after l (10659): END 56 %, k 10 %, c 7 %, o 5 %, y 5 %
+after c (13379): h 83 %, t 7 %, k 7 %, p 2 %, f 1 %
+after s (7359): h 62 %, END 20 %, a 9 %, o 5 %, y 2 %
+after r (7599): END 77 %, a 10 %, o 5 %, y 4 %, c 2 %
+words: {'qo': 52, 'qol': 142, 'ol': 562, 'chol': 396, 'or': 391, 'os': 33, 'ar': 403, 'as': 12, 'dar': 323, 'das': 4}
+before r: a 46 %, o 36 %, i 10 %, START 7 %, l 0 %
+before s: START 62 %, o 8 %, e 7 %, l 6 %, k 3 %
+last sign after exactly e: [('y', 2116), ('o', 301), ('d', 128), ('s', 118), ('e', 27)]
+last sign after exactly ee: [('y', 1733), ('s', 179), ('o', 149), ('d', 68), ('g', 13)]
+last sign after exactly eee: [('y', 182), ('s', 51), ('o', 11), ('d', 10), ('b', 8)]
+all b: 15  b at word end: 15
+words starting with q: 5401 of 39018 (14 %)
+words in ring signs only: 4443 of 39018 (11 %)
+with the homes added: 38683 of 39018 (99 %)
