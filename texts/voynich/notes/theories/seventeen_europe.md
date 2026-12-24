@@ -33,6 +33,28 @@ Etymologiae I (7th c., a standard reference book all through the Middle Ages; La
 - For: 󿐔 = A, first and commonest sign; 󿐗 = S, commonest word ending (the Latin 9-shaped sign also stands for -us).  
 - Against as a key to the running text: E would be 󿐛, and M, P, R, U signs almost absent from the text; 󿐃 (or a lookalike) stands in two slots. At most an alphabet list or dial.  
 
+### 󿑩 = L + 9 + Λ? (U, extended by C, 2026-12-24; keep in mind)  
+- (U) Letter 9 is L in the Latin list and Λ in the Greek one. 󿑩 consists of ∟ + 󿐗 + 󿐛 (f57v_dial.md): ∟ looks like L, 󿐛 like Λ. Two of three parts.  
+- (C) The middle part 󿐗 looks like the digit 9. Then the whole sign says "L, 9, Λ": letter 9, Latin and Greek. ∟ occurs nowhere else in the script for sure, which suits a foreign letter.  
+- (C) The offset by one goes away if 󿐔 is a start sign or zero and 󿐚 = A, as in number_abc_mapping.txt: then 󿑩 is letter 9. With 󿑫 split in two (beliefs.md) the ring has 18 signs = start + exactly 17 letters.  
+- Against: 󿐗 = 3 in the f49v column; ∟ also stands alone on f66r line 24 (disputed reading); other alphabets have L in another place; why only this letter would be explained is open.  
+
+### Place 6: F against Ζ, and 󿐜 against 󿐢 (U, extended by C, 2026-12-24)  
+- Our two sign lists part at 6: the f57v ring has 󿐜 (x) there, the f49v column goes straight on to 󿐢 (k). Isidore's two alphabets also part at 6: Latin F, Greek Ζ.  
+- Reason in the alphabets: the sixth letter was once Ϝ (digamma, the source of Latin F). Greek dropped it from the alphabet and kept it only as the numeral 6. So the letter in place 6 is the one that some lists have and others leave out, like 󿐜.  
+
+| place | f57v ring | with Ϝ | f49v column | without Ϝ |  
+|---|---|---|---|---|  
+| 5 | 󿐛 v | Ε | 󿐛-like (@140) | Ε |  
+| 6 | 󿐜 x | Ϝ / F | (missing) | (missing) |  
+| 7 | 󿐢 k | Ζ | 󿐢 k | Ζ |  
+| 8 | 󿐄 m | Η | 󿐊 s | Η |  
+| 9 | 󿐠/󿐡 f/p | Θ | 󿐡 p | Θ |  
+
+- For: 󿐜 is nearly absent from the running text, as expected of a letter kept only as a numeral.  
+- Against: the lists also differ at 2–4 (ring 󿐚 󿐉 󿐃, column 󿐃 󿐗 󿐆) and at 8 (󿐄, 󿐊). In a numeral list the place would stay filled, but the column has 󿐢 directly after 5.  
+- **The two ideas exclude each other in one count:** L 9 Λ needs 󿐔 = 0 (󿐜 is then letter 5), Ϝ needs 󿐔 = 1 (󿑩 is then letter 10).  
+
 ## 2. Ten commandments + seven  
 - **+ seven gifts of the Holy Spirit = 17, counted as such:** Augustine, Tractate 122 on John (checked): law 10 + Spirit 7 = 17, and 1+2+…+17 = the 153 fish. Gregory, Homily 24 on the Gospels: (10 + 7) × 3 × 3 = 153 (via a secondary page).  
 - **+ seven deadly sins, never found counted as 17, but the everyday list:** the examination of conscience for confession. A Tuscan(?) manual of about 1400–1450, exactly the Voynich's time, opens with the rubrics "De dieci comandamenti della leggie", "De septe pecchati mortali"; the senses, articles of faith, virtues and gifts follow. Durkin (1997) has Middle English forms in the same order, according to search excerpts.  
