@@ -137,6 +137,17 @@ Etym. I.xxv.2, letter of Augustus to his son: "pro unaquaque littera scribamus s
 - **Numbers in a row (U + C):** 10 = five twice, 11 = one-one, 12 = the figure 2. Three neighbours in the right order. Against: the figures 4, 8, 2, 9 stand at places 2, 3, 4, 15.  
 - **Not Latin letter by letter:** E and I would be 󿐜 and 󿐠/󿐡 (line before) or 󿐛 and 󿐄 (own line), all rare. Latin cannot be written almost without E and I. This holds with the homes too.  
 
+### 󿑀 = the Egyptian sign for death? (U, 2026-12-24; shapes compared by C)  
+- (U) 󿑀 (@172, place 17) looks like the hieratic form of 𓏱 (Gardiner Z6), death; close to it the hieratic form of 𓆣 (L1).  
+- (C) Drawn side by side: **the closest look-alike so far for 󿑀**, closer than Y or T: short stroke at the left, long arm rising to the right from its middle. Copy 3 is nearly identical to the font's form.  
+- (C) 𓏱 is a determinative, not a sound: hieratic stand-in for the dying man or enemy, e.g. in mwt "die". It stands at the **end** of the word, as 󿑀 stands at the end of the ring.  
+- (C) Death is the meaning of Θ, the one mystic letter not found in the ring. Then the seam would read death, 󿐔, 󿐚 (beginning).  
+- (C) 𓆣 is ḫpr, "come into being": two nearly equal hieratic forms with opposite meanings.  
+- (C) Coptic letters taken from Demotic: ϩ (hori) is like 󿐃 (r), ϥ (fai) roughly like 󿐗 (y), ϯ (ti) shares the crossed post of 󿐠 (f). But 2, 9 and a cross explain these just as well.  
+- **Against:** nobody could read hieratic or Demotic after about the 5th century (from memory), and 𓏱 is not among the signs Coptic kept, so Coptic could not carry it. Coptic books are documented in Italy from 1441, just after the parchment (1404-38); search excerpts only. A fork of two strokes is easily invented twice. The hieratic form is from a modern font, not from a papyrus.  
+- Open lead: "Egyptian" alphabets in Mandeville's Travels and in alphabet collections (from memory, not looked up).  
+- Sources: https://www.phrp.be/ListSignsInGroup.php?GroupKey=25 · https://www.egyptianhieroglyphs.net/gardiners-sign-list/ · https://www.academia.edu/11812250/  
+
 ### The ring as a key to the text, first try (C, 2026-12-24; probes/ring_mapping.py + .out)  
 Only 11 % of the text (4,443 of 39,018 words) is written wholly in ring signs; the rest contains 󿐐 a, 󿐆 e, 󿐀 i, 󿐁 n, 󿐊 s, 󿐏 h or 󿐝 q.  
 
