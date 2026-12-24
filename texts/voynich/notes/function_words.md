@@ -84,7 +84,7 @@ ch and sh are nearly one category too: sh- is followed by qo- somewhat more ofte
 - Other openings: after -r and -s an a- word (3.1 and 5.0 times), after -n ch-/sh- (1.6), after -l k- (3.0), after -o l- (4.4).  
 - -edy and -eedy call for qo- most (60 %), -ey, -eey, -chy less (42-49 %).  
 - Currier A has the same rule, weaker: after -y qo- 31, o- 29, none 31; after -n o- 48; after -o none 55.  
-- **The rule stops at the line break.** B: +0.204 bits inside the line, +0.018 across the break; A +0.095 and none.  
+- **The rule stops at the line break.** B: +0.205 bits inside the line, +0.017 across the break; A +0.120 and none.  
 
 ### Word categories beyond that  
 - Sorting words by their neighbours gives groups that mostly repeat the spelling: -y words (chedy shedy chey) → qo- words (qokain qokal qol) and back, r/l/n words → aiin ar al, -am/-m words → line end.  
