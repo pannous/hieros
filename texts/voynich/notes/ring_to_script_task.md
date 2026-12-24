@@ -15,9 +15,10 @@ Plain, short sentences. No statistics jargon, no abbreviations of your own. Ever
 - Homes for signs missing from the ring (user): 󿐐 a → 1, 󿐊 s → 12, 󿐀󿐁 i n → 14, 󿐆󿐏 e h → 16, 󿐝 q → 17. With them 99 % of the words can be written  
 - Read letter by letter: shifted gives chol = SUA, qol = TUA; unshifted gives ol = AB, ar/or = AD, oly = ABS, okaiin = AGAR. Neither gives a sentence. Hardly any E or I comes out in either  
 
-**Simple substitution (one sign = one letter) is already ruled out (user).** Do not spend time proving it again. Look for what else the ring can be to the script: source of the shapes, a key or wheel for a richer cipher, a list of building parts.  
+**Start with simple substitution and see what it produces (user).** It is probably not the whole answer, but the user wants to see the output anyway. Do not argue against it, do not skip it.  
 
 ## Questions, in this order  
+0. **Read the text letter by letter with the ring letters**, shifted and unshifted: whole paragraphs from every section (herbal, stars, bath, recipes), the labels and the f57v page itself. Try the user's wiggle room: weak places with their second letter (C/Γ, F/Ζ, G/Ι, I/Κ, S/C, U/Φ/T), Greek as well as Latin, vowels filled in, ch as one letter or two. Show the best passages with glyphs, EVA and reading, and say what they could mean  
 1. Can the shift be decided from inside the manuscript (other sign lists: f49v, f66r, f1r, f69r, f76r; the inner rings of f57v)?  
 2. Where are E and I? One sign for several letters, vowels left out, abbreviation signs (󿐗 as -us or con-), 󿐆󿐆󿐆 as a group?  
 3. If the shapes come from letters but the sounds do not: which rule turns one into the other? Try simple rules a person of 1420 could use by hand (next letter, wheel turned for each word or line, Latin and Greek row alternating)  
