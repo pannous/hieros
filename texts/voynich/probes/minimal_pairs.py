@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Minimal pairs: words that differ in one sign only (user 2026-12-24: structure of function words and categories, no language assumed).
+For each contrast (ch/sh, k/t, …) all word pairs that differ just there are compared on the same pages: do the two forms have the same
+neighbours and the same place in the line? If not, the sign carries grammar or a rule at the gap; if so, both forms are one category.
+The null exchanges the two forms at random among their own occurrences on a page.
+The number is the strength of the difference: Cramér's V less its null mean, z in brackets; then the context that differs most.
+--slots: which opening a word takes after each ending, separately for Currier A and B: the openings put before a gallows stem (k, t),
+first signs in general as a multiple of what the pages' own frequencies give, the same stem after different endings,
+the rule inside the line against across the line break, and the commonest pairs with their reverse order.
+usage: PYTHONPATH=. python3 minimal_pairs.py [--slots] > minimal_pairs[_slots].out"""
+import re
+import sys
+from collections import Counter, defaultdict
+
+import numpy as np
+
+from read_aloud import is_foreign
+from voynich_corpus import tokens
+from word_categories import first_sign, last_sign, rejoined, voynich
+
+SEED, SHUFFLES, MIN_TOKENS, EDGE = 1, 300, 60, "¶"
+NOTABLE_Z, VALUES_SHOWN, VALUE_MIN = 3, 3, 12
+# name: (pattern that finds the first form, its replacement); every place in the word is tried once
+CONTRASTS = {"ch / sh": ("ch", "sh"), "k / t": ("k", "t"), "k / p": ("k", "p"), "qo- / o-": ("^qo", "o"), "o- / none": ("^o(?=[ktpf])", ""), "qo- / none": ("^qo(?=[ktpf])", ""),
+             "y- / none": ("^y(?=[ktpf])", ""), "y- / o-": ("^y(?=[ktpf])", "o"), "l- / none": ("^l(?=[kcs])", ""), "d- / s-": ("^d(?=[ao])", "s"), "d- / none": ("^d(?=[aocs])", ""),
+             "s- / none": ("^s(?=[ao])", ""), "-iin / -in": ("iin$", "in"), "-ar / -al": ("ar$", "al"), "-or / -ol": ("or$", "ol"), "-ar / -aiin": ("ar$", "aiin"), "-al / -aiin": ("al$", "aiin"),
+             "-al / -am": ("al$", "am"), "a / o before l, r": ("a(?=[lr]$)", "o"), "-dy / -y": ("dy$", "y"), "-ey / -edy": ("ey$", "edy"), "-ol / -edy": ("ol$", "edy"), "-ey / -ol": ("ey$", "ol"),
+             "-eey / -ey": ("eey$", "ey"), "-eedy / -edy": ("eedy$", "edy"), "-y / none": ("y$", "")}
+CONTEXTS = ("sign before", "sign after", "place in line")
+
+
+def occurrences(joined=True):
+    """word → [(page, sign before, sign after, place in line)]"""
+    lines, found = defaultdict(list), defaultdict(list)
+    for t in tokens():
+        if t.locus == "P" and not is_foreign(t.word) and t.word.isascii() and t.word.isalpha():
+            lines[t.folio, t.line].append(t.word)
+    for (page, _), line in lines.items():
+        line = rejoined(line) if joined else line
+        for i, w in enumerate(line):
+            found[w].append((page, last_sign(line[i - 1]) if i else EDGE, first_sign(line[i + 1]) if i + 1 < len(line) else EDGE,
+                             "first" if i == 0 else "last" if i == len(line) - 1 else "inside"))
+    return found
+
+
+def variants(word, pattern, other):
+    return {word[:m.start()] + other + word[m.end():] for m in re.finditer(pattern, word)} - {word, ""}
+
+
+def difference(form, value, stratum_share, n_values):
+    """(Cramér-like strength, seen − expected of the first form per value, expected)"""
+    seen = np.bincount(value[form], minlength=n_values).astype(float)
+    expected = np.bincount(value, weights=stratum_share, minlength=n_values)
+    variance = np.bincount(value, weights=stratum_share * (1 - stratum_share), minlength=n_values)
+    return ((seen - expected) ** 2 / np.maximum(variance, .5)).sum(), seen, expected
+
+
+def compared(rows, context, rng):
+    """rows: (stratum, form, contexts); the forms are exchanged inside a stratum (word pair on a page)"""
+    strata = np.unique([r[0] for r in rows], return_inverse=True)[1]
+    form = np.array([r[1] for r in rows], bool)
+    names, value = np.unique([r[2][context] for r in rows], return_inverse=True)
+    share = (np.bincount(strata, form) / np.bincount(strata))[strata]
+    mixed = (share > 0) & (share < 1)  # only pages with both forms can tell
+    if mixed.sum() < MIN_TOKENS:
+        return None
+    strata, form, value, share = strata[mixed], form[mixed], value[mixed], share[mixed]
+    real, seen, expected = difference(form, value, share, len(names))
+    null = []
+    for _ in range(SHUFFLES):
+        order = np.lexsort((rng.random(len(form)), strata))
+        moved = np.empty_like(form)
+        moved[np.sort(order, kind="stable")[np.argsort(strata, kind="stable")]] = form[order]
+        null.append(difference(moved, value, share, len(names))[0])
+    total = np.bincount(value, minlength=len(names))
+    most = sorted((i for i in range(len(names)) if total[i] >= VALUE_MIN), key=lambda i: -abs(seen[i] - expected[i]) / expected[i] ** .5)[:VALUES_SHOWN]
+    return mixed.sum(), (max(0, real - np.mean(null)) / mixed.sum()) ** .5, (real - np.mean(null)) / np.std(null), [
+        f"{names[i]} {seen[i]:.0f} ({expected[i]:.0f}) : {total[i] - seen[i]:.0f} ({total[i] - expected[i]:.0f})" for i in most]
+
+
+OPENINGS = ("qo", "ol", "o", "y", "l", "")  # tried in this order
+ENDINGS = "ynlrosdm"
+SLOT_MIN = 15  # expected number below which a multiple is not shown
+STEMS_SHOWN, PAIRS_SHOWN = 10, 30
+
+
+def opening(word):
+    """what stands before the gallows stem, None if the word has no such stem at that place"""
+    return next((p for p in OPENINGS if re.match(p + "[kt]", word)), None)
+
+
+def neighbours(language):
+    """(page, word, next word) inside the lines"""
+    for page in voynich(language, joined=True):
+        for line in page:
+            yield from ((id(page), a, b) for a, b in zip(line, line[1:]))
+
+
+def slots(language):
+    pairs = list(neighbours(language))
+    before_stem = Counter((last_sign(a), opening(b)) for _, a, b in pairs if opening(b) is not None)
+    print(f"\n## Currier {language}: opening of a k/t word by the ending before it, %\n\nending | words | " + " | ".join(p or "none" for p in OPENINGS))
+    print("---|" * (len(OPENINGS) + 1) + "---")
+    for e in ENDINGS:
+        size = sum(before_stem[e, p] for p in OPENINGS)
+        if size >= SLOT_MIN:
+            print(f"{e} | {size} | " + " | ".join(f"{100 * before_stem[e, p] / size:.0f}" for p in OPENINGS))
+    ends, starts, size = Counter((p, last_sign(a)) for p, a, _ in pairs), Counter((p, first_sign(b)) for p, _, b in pairs), Counter(p for p, _, _ in pairs)
+    seen, expected = Counter((last_sign(a), first_sign(b)) for _, a, b in pairs), Counter()
+    for (page, e), n in ends.items():
+        for (other, s), m in starts.items():
+            if other == page:
+                expected[e, s] += n * m / size[page]
+    signs = [s for s, _ in Counter(first_sign(b) for _, _, b in pairs).most_common(12)]
+    print(f"\n## Currier {language}: next first sign, times what the page gives\n\nending | " + " | ".join(signs) + "\n" + "---|" * len(signs) + "---")
+    for e in ENDINGS:
+        print(f"{e} | " + " | ".join(f"{seen[e, s] / expected[e, s]:.1f}" if expected[e, s] >= SLOT_MIN else "" for s in signs))
+
+
+    stems = defaultdict(Counter)
+    for _, a, b in pairs:
+        if opening(b) is not None:
+            stems[b[len(opening(b)):]][last_sign(a), opening(b) or "none"] += 1
+    print(f"\n## Currier {language}: the same stem after different endings\n")
+    for stem, c in sorted(stems.items(), key=lambda x: -x[1].total())[:STEMS_SHOWN]:
+        print(f"- {stem}: " + "; ".join(f"after {e} " + " ".join(f"{p} {n}" for (end, p), n in c.most_common() if end == e) for e in "ynlr"))
+    rng, pages = np.random.default_rng(SEED), voynich(language, joined=True)
+    breaks = [(i, last_sign(a[-1]), first_sign(b[0])) for i, page in enumerate(pages) for a, b in zip(page, page[1:])]
+    inside = [(p, last_sign(a), first_sign(b)) for p, a, b in pairs]
+    inside = [inside[i] for i in rng.choice(len(inside), len(breaks), replace=False)]
+    print(f"\n## Currier {language}: bits the ending tells about the next first sign, less page-wise reordered ({len(breaks)} pairs each)\n")
+    for name, rows in (("inside the line", inside), ("across the line break", breaks)):
+        print(f"- {name}: {{:+.3f}} (z {{:+.1f}})".format(*excess_information(rows, rng)))
+    order = Counter((a, b) for _, a, b in pairs)
+    print(f"\n## Currier {language}: commonest pairs, number : number in reverse order\n\n" + ", ".join(f"{a} {b} {n}:{order[b, a]}" for (a, b), n in order.most_common(PAIRS_SHOWN)))
+
+
+def information(pairs):
+    both, left, right, n = Counter(pairs), Counter(a for a, _ in pairs), Counter(b for _, b in pairs), len(pairs)
+    return sum(c / n * np.log2(c * n / left[a] / right[b]) for (a, b), c in both.items())
+
+
+def excess_information(rows, rng):
+    """rows: (page, left, right); the right side is reordered inside each page"""
+    pages, null = defaultdict(list), []
+    for page, a, b in rows:
+        pages[page].append((a, b))
+    for _ in range(SHUFFLES):
+        null.append(information([(v[i][0], v[j][1]) for v in pages.values() for i, j in enumerate(rng.permutation(len(v)))]))
+    excess = information([r[1:] for r in rows]) - np.mean(null)
+    return excess, excess / np.std(null)
+
+
+def main():
+    if "--slots" in sys.argv:
+        return [slots(language) for language in "BA"]
+    rng = np.random.default_rng(SEED)
+    found = occurrences()
+    print("first form seen (expected) : second form seen (expected)\n\ncontrast | commonest pairs | tokens | " + " | ".join(CONTEXTS) + "\n---|---|---|---|---|---")
+    for name, (pattern, other) in CONTRASTS.items():
+        rows, pairs = [], Counter()
+        for w in found:
+            for v in variants(w, pattern, other):
+                if v in found:
+                    pairs[w, v] = min(len(found[w]), len(found[v]))
+                    for form, x in ((1, w), (0, v)):
+                        rows += [(f"{w}/{v} {o[0]}", form, o[1:]) for o in found[x]]
+        cells, size = [], 0
+        for c in range(len(CONTEXTS)):
+            result = compared(rows, c, rng) if rows else None
+            if result is None:
+                cells.append("too few")
+                continue
+            size, strength, z, most = result
+            cells.append(f"{strength:.2f} ({z:+.1f})" + (": " + ", ".join(most) if z >= NOTABLE_Z else ""))
+        print(f"{name} | {', '.join('/'.join(p) for p, _ in pairs.most_common(3))} | {size} | " + " | ".join(cells), flush=True)
+
+
+if __name__ == "__main__":
+    main()

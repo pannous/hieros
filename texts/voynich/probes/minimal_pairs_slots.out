@@ -1,0 +1,96 @@
+
+## Currier B: opening of a k/t word by the ending before it, %
+
+ending | words | qo | ol | o | y | l | none
+---|---|---|---|---|---|---|---
+y | 4641 | 52 | 2 | 26 | 4 | 6 | 10
+n | 1161 | 18 | 8 | 60 | 10 | 2 | 2
+l | 992 | 22 | 5 | 29 | 4 | 7 | 33
+r | 736 | 16 | 10 | 54 | 10 | 3 | 7
+o | 139 | 19 | 1 | 12 | 1 | 45 | 21
+s | 80 | 18 | 14 | 41 | 12 | 8 | 8
+d | 138 | 45 | 2 | 28 | 14 | 7 | 4
+m | 34 | 24 | 0 | 65 | 9 | 0 | 3
+
+## Currier B: next first sign, times what the page gives
+
+ending | o | q | ch | sh | a | l | d | y | k | r | t | s
+---|---|---|---|---|---|---|---|---|---|---|---|---
+y | 0.8 | 1.7 | 0.7 | 0.5 | 0.2 | 1.4 | 1.2 | 0.8 | 1.0 | 1.4 | 1.4 | 1.2
+n | 1.4 | 0.4 | 1.6 | 1.6 | 0.8 | 0.2 | 0.8 | 1.6 | 0.1 | 0.1 | 0.3 | 0.5
+l | 0.9 | 0.5 | 1.3 | 1.4 | 0.6 | 1.0 | 1.2 | 0.8 | 3.0 | 0.9 | 1.7 | 1.1
+r | 1.2 | 0.3 | 1.1 | 1.5 | 3.1 | 0.3 | 0.3 | 1.1 | 0.4 | 0.3 | 0.3 | 0.4
+o | 0.4 | 0.4 | 0.3 | 0.2 | 0.8 | 4.4 | 2.1 |  |  |  |  | 
+s | 1.2 | 0.3 | 0.6 | 1.0 | 5.0 | 0.6 | 0.1 |  |  |  |  | 
+d | 0.9 | 1.4 | 0.6 | 0.8 | 1.4 | 1.7 | 0.3 |  |  |  |  | 
+m | 1.4 |  | 1.9 |  |  |  |  |  |  |  |  | 
+
+## Currier B: the same stem after different endings
+
+- keedy: after y qo 238 o 46 l 34 none 21 y 12 ol 12; after n o 24 qo 12 ol 11 y 4; after l none 28 qo 18 o 9 ol 5 l 4 y 3; after r o 15 ol 8 y 3 qo 2 none 1
+- kaiin: after y qo 160 o 52 l 24 none 15 y 10 ol 5; after n o 53 qo 23 ol 8 y 7 l 2; after l none 27 o 26 qo 19 l 8 ol 4 y 1; after r o 23 qo 12 ol 10 y 5 none 4 l 1
+- kain: after y qo 198 o 41 l 18 none 16 ol 12 y 1; after n o 42 qo 22 ol 9 y 4; after l none 20 qo 12 o 9 ol 4 l 3 y 1; after r o 24 qo 9 ol 5 l 4 none 2 y 2
+- kedy: after y qo 219 o 56 l 18 none 16 ol 11 y 10; after n o 12 qo 7 ol 5 y 4; after l none 20 o 14 qo 12 l 6 ol 4 y 1; after r o 22 qo 4 ol 4 none 1 y 1 l 1
+- keey: after y qo 196 o 59 l 22 y 14 ol 12 none 7; after n o 25 qo 13 ol 9 y 5 l 1; after l o 11 qo 11 none 10 l 9 ol 3 y 2; after r o 13 qo 7 ol 6 none 2 l 2 y 2
+- kar: after y qo 90 o 43 none 23 l 19 y 5 ol 2; after n o 32 qo 15 ol 7 y 7 l 3 none 1; after l none 18 qo 16 o 9 l 7 y 3 ol 2; after r o 17 qo 8 ol 5 y 4 none 2 l 2
+- kal: after y qo 125 o 36 none 8 y 4 l 3 ol 2; after n o 37 qo 7 ol 6 y 1; after l qo 17 o 10 none 8 y 1 l 1; after r o 13 qo 7 ol 3 y 2 none 2 l 1
+- tedy: after y o 75 qo 71 none 27 y 9 l 5 ol 2; after n o 32 qo 3 y 2 ol 1; after l o 11 none 11 y 4 qo 4; after r o 14 ol 3 qo 3 y 2
+- taiin: after y qo 52 o 44 none 9 y 7; after n o 30 y 10 qo 5; after l o 9 none 6 qo 5 l 1 ol 1; after r o 18 y 3 qo 2
+- ky: after y qo 89 o 18 l 12 none 7 ol 5; after n o 12 ol 7 qo 6 l 2 y 2; after l o 7 qo 7 l 3 ol 2 none 2; after r o 10 qo 5 ol 4 l 2 y 1
+
+## Currier B: bits the ending tells about the next first sign, less page-wise reordered (2395 pairs each)
+
+- inside the line: +0.205 (z +37.3)
+- across the line break: +0.017 (z +3.7)
+
+## Currier B: commonest pairs, number : number in reverse order
+
+or aiin 42:2, ar aiin 22:2, ol chedy 22:5, ol shedy 22:6, shedy qokedy 20:9, chedy qokeey 19:4, qokeedy qokeedy 18:18, shedy qokaiin 17:9, qokedy qokedy 16:16, shey qokain 16:6, chedy qokain 16:13, shedy qokeedy 15:6, qokedy qokeedy 15:12, qol chedy 15:13, chedy qokedy 14:11, ar al 13:8, qokain chedy 13:16, qokain ol 13:0, chedy qol 13:15, qokal shedy 13:9, shedy qokeey 13:2, qokeedy qokedy 12:15, qokeey qokeey 12:12, qokal chedy 11:6, or ain 11:1, qokedy chedy 11:14, qokain chckhy 11:2, qokar shedy 11:4, shedy qokain 11:9, ol aiin 11:5
+
+## Currier A: opening of a k/t word by the ending before it, %
+
+ending | words | qo | ol | o | y | l | none
+---|---|---|---|---|---|---|---
+y | 1073 | 31 | 0 | 29 | 9 | 0 | 31
+n | 331 | 27 | 1 | 48 | 18 | 0 | 7
+l | 391 | 24 | 1 | 43 | 13 | 0 | 18
+r | 314 | 18 | 1 | 48 | 25 | 0 | 7
+o | 152 | 16 | 1 | 14 | 11 | 3 | 55
+s | 56 | 9 | 0 | 52 | 38 | 0 | 2
+d | 27 | 33 | 0 | 33 | 30 | 0 | 4
+m | 44 | 23 | 0 | 55 | 14 | 0 | 9
+
+## Currier A: next first sign, times what the page gives
+
+ending | ch | o | d | q | sh | y | cth | s | k | a | t | ckh
+---|---|---|---|---|---|---|---|---|---|---|---|---
+y | 0.8 | 0.9 | 1.1 | 1.5 | 0.7 | 0.8 | 1.0 | 1.3 | 1.7 | 0.2 | 1.9 | 1.0
+n | 1.0 | 1.2 | 0.9 | 1.0 | 1.0 | 1.2 | 1.7 | 0.9 | 0.2 | 0.6 | 0.3 | 1.5
+l | 1.2 | 0.9 | 1.5 | 0.7 | 1.1 | 0.8 | 0.7 | 1.0 | 0.7 | 0.5 | 0.7 | 0.5
+r | 1.3 | 1.2 | 0.6 | 0.5 | 1.4 | 1.2 | 0.9 | 0.7 | 0.2 | 2.5 | 0.3 | 1.0
+o | 0.6 | 0.5 | 0.8 | 1.0 | 0.6 | 0.9 | 0.9 | 1.0 | 2.3 |  |  | 
+s | 1.1 | 1.3 | 0.5 | 0.4 | 1.4 |  |  | 0.4 |  |  |  | 
+d | 1.1 | 0.9 | 0.9 |  |  |  |  |  |  |  |  | 
+m | 1.2 | 1.1 | 0.7 | 0.9 |  |  |  |  |  |  |  | 
+
+## Currier A: the same stem after different endings
+
+- kol: after y qo 20 o 11 none 9 y 4; after n o 5 qo 3 none 2 y 1; after l o 11 qo 8 none 7 y 2; after r o 8 none 2 y 2
+- keey: after y qo 19 none 16 o 15 y 7 l 1 ol 1; after n o 5 qo 5 y 2; after l qo 6 o 3 none 2; after r o 5 qo 3 y 2
+- ky: after y qo 19 o 15 none 11 y 1; after n o 6 y 4 qo 3; after l o 7 qo 4 none 2 y 2; after r o 8 y 4 qo 3
+- keol: after y qo 15 o 10 none 7 y 3; after n o 6 qo 3 y 1; after l o 14 qo 6 ol 2 none 1 y 1; after r o 4 qo 3 ol 1
+- tchy: after y qo 18 none 12 o 11 y 3 ol 1; after n qo 11 o 6 y 2; after l o 3 y 1 qo 1; after r o 6 y 4 qo 2 none 1
+- ty: after y qo 17 o 11 none 6 y 5; after n o 8 qo 2 y 1; after l o 6 none 2 qo 1; after r o 9 y 4 qo 3 none 1
+- kchy: after y none 20 qo 17 y 6 o 5; after n qo 4 o 1 y 1; after l o 5 none 3 qo 2 y 1; after r y 2 o 1 none 1
+- kaiin: after y qo 10 none 5 o 5 y 1; after n o 7 y 3 qo 1; after l o 4 none 4 qo 2 y 2; after r o 7 y 4 qo 2 none 1
+- taiin: after y none 8 o 8 qo 3 y 2; after n o 8 qo 4 y 3; after l o 4 y 2 qo 2 none 1; after r o 6 y 4 qo 1
+- tol: after y o 9 qo 5 none 4 y 2; after n qo 3 o 3 y 1; after l o 4 y 2 qo 2 none 1; after r o 8 y 5 qo 4 none 1
+
+## Currier A: bits the ending tells about the next first sign, less page-wise reordered (1443 pairs each)
+
+- inside the line: +0.120 (z +14.0)
+- across the line break: -0.010 (z -1.2)
+
+## Currier A: commonest pairs, number : number in reverse order
+
+chol daiin 31:7, chol chol 22:22, daiin cthy 11:7, or aiin 10:1, chor daiin 9:6, shol daiin 9:5, chor chol 8:7, daiin daiin 8:8, daiin cthor 8:2, daiin dain 8:5, chol chor 7:8, chol shol 7:4, chol chy 7:0, chy daiin 7:6, daiin dal 7:0, otol chol 7:0, daiin cthol 7:6, cthy daiin 7:11, daiin chol 7:31, cthol daiin 6:7, chol cthol 6:4, chol dol 6:0, qokol daiin 6:1, chor chor 6:6, dy daiin 6:6, daiin chor 6:9, daiin chy 6:7, daiin dam 6:0, shy daiin 6:2, daiin dy 6:6

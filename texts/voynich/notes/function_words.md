@@ -58,3 +58,44 @@ An earlier version of this note called the missing 不 a problem for Chinese. Wr
 - By behaviour dor and dol are best: a negation opens a clause or stands inside, and does not close it. dal and dy close lines often, which speaks against them, as far as lines are clauses.  
 
 Limits: frequent words only (2.5 per 1000 and more); expected values come from the same page's words in random order; the behaviour of single words was read off after the fact.  
+
+## Structure without any language (user 2026-12-24: "find out word categories if they are followed or prepended by certain categories")  
+Scripts: `probes/minimal_pairs.py` (`--slots` for the ending → opening tables), `probes/word_categories.py`. A detached one-sign word (o, y, l …) is put back in front of the next word.  
+
+### A word is opening + stem + ending  
+| part | signs | depends on | does not depend on |  
+|---|---|---|---|  
+| opening | qo-, o-, y-, l-, ol-, none (before k, t) | the ending of the word **before** | the word after |  
+| stem | k or t, one or two e | nothing found | k/t and e/ee have the same neighbours: one category |  
+| ending | -y, -n, -l, -r, -o, -m | nothing before it | decides the opening of the word **after**; -am closes the line |  
+
+ch and sh are nearly one category too: sh- is followed by qo- somewhat more often (658, expected 542) and opens lines more often.  
+
+### Which opening follows which ending (k/t words, %, Currier B)  
+| after | qo- | o- | none | l- | ol- | y- |  
+|---|---|---|---|---|---|---|  
+| -y | **52** | 26 | 10 | 6 | 2 | 4 |  
+| -n | 18 | **60** | 2 | 2 | 8 | 10 |  
+| -r | 16 | **54** | 7 | 3 | 10 | 10 |  
+| -l | 22 | 29 | **33** | 7 | 5 | 4 |  
+| -o | 19 | 12 | 21 | **45** | 1 | 1 |  
+
+- One stem shows it: kaiin takes qo- 160 and o- 52 after -y, but qo- 23 and o- 53 after -n; it stands bare 27 times after -l and 4 after -r. The other frequent stems of B do the same.  
+- Other openings: after -r and -s an a- word (3.1 and 5.0 times), after -n ch-/sh- (1.6), after -l k- (3.0), after -o l- (4.4).  
+- -edy and -eedy call for qo- most (60 %), -ey, -eey, -chy less (42-49 %).  
+- Currier A has the same rule, weaker: after -y qo- 31, o- 29, none 31; after -n o- 48; after -o none 55.  
+- **The rule stops at the line break.** B: +0.204 bits inside the line, +0.018 across the break; A +0.095 and none.  
+
+### Word categories beyond that  
+- Sorting words by their neighbours gives groups that mostly repeat the spelling: -y words (chedy shedy chey) → qo- words (qokain qokal qol) and back, r/l/n words → aiin ar al, -am/-m words → line end.  
+- When the ending → opening rule is taken out, categories still save about 0.07 bits per word on unseen pages in B and A, against 0.23 in Latin (Caesar). So something is left, but the groups found on odd and even pages are not the same (agreement 0.03, Latin 0.15). No list of categories can be given yet. In Chinese (single characters) the groups are no steadier (0.02), so this does not exclude real categories.  
+- What is left is mostly like beside like (a group followed by itself 1.4-1.9 times). In Latin the strong links are between different groups: preposition → noun 5.2 times.  
+- A word tells almost nothing about the word after the next: B +0.009 bits, A +0.001, Latin +0.046, Chinese +0.118.  
+
+### Fixed orders (candidates, forward : reverse)  
+chol daiin 31:7, ol chedy 22:5, ol shedy 22:6, qokain ol 13:0, shedy qokeey 13:2, qokain chckhy 11:2, qokar shedy 11:4, chol chy 7:0, chol dol 6:0, daiin dal 7:0, daiin dam 6:0. Free in both directions: qokeedy qokedy, chedy qokain, chedy qol, chol chor, chol cthol.  
+or aiin 42:2 and ar aiin 22:2 are probably one word with a gap.  
+
+### What this suggests (U)  
+- qo-, o- and none may be forms of one word chosen by the neighbour, like English a/an, rather than three words. The vocabulary would then be much smaller.  
+- A rule of sound, or a habit of writing, that starts afresh with every line. A sound rule in running speech should not care about the line, unless each line is a verse or phrase of its own.  
