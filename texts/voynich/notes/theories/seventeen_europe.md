@@ -100,6 +100,27 @@ Instead of a shift by one or a zero sign: sign n+1 is the result of line n (its 
 - (C) Isidore's five mystic letters in the same passage are Υ, Θ, Τ, Α, Ω. The sign before 󿐔 is 󿑀, a small Y (Υ) on the scan, or T by its line. So Υ/Τ, Ω, Α would stand side by side at the seam. Θ not seen.  
 - Against: Ω is not one of the 17 letters of Cadmus (Isidore: added by Palamedes), so 󿐔 stands outside the list or replaces U/Φ; the sign is a plain o, not an ω; any ring that opens with a circle can be read as O.  
 
+### ★ "Write the next letter": Isidore's secret writing (C, 2026-12-24; Latin checked)  
+Etym. I.xxv.2, letter of Augustus to his son: "pro unaquaque littera scribamus sequentem hoc modo, **pro a b pro b c** et deinceps eadem ratione ceteras; pro z autem littera **redeundum erit ad duplex a a**". For each letter write the one after it; at the end go back to the beginning.  
+- This is the user's "each line gives the next sign" as a known recipe, in the same book as the 17 letters: letter 1 → sign 2, letter 2 → sign 3 …, the last letter back to the start. A ring does this by itself.  
+- Against: a shift by one is simple enough to be found without Isidore; and the signs would still look like their letters, so the shift would hide little. The text does not become Latin with it (next section).  
+
+### The five mystic letters and the marks of the dead, looked for by eye (C, 2026-12-24; enlarged Yale scan)  
+| letter | meaning in Isidore I.iii.8-9 | in the ring? |  
+|---|---|---|  
+| Υ | the way of life, forking at youth: steep right arm to the good, easy left arm to ruin | **yes, 󿑀 (@172)**, place 17: a plain Y with a long right and a short left arm |  
+| Ω | Christ, the end | perhaps 󿐔 (o), next to it; but a plain circle |  
+| Α | Christ, the beginning | **yes, 󿐚 (l)**, next to that: α with crossing legs |  
+| Τ | the cross of the Lord | not sure: the bar on top of 󿐜 (x), or 󿐅/󿐌 (c) |  
+| Θ | death, a circle with a dart through it | not found |  
+
+- Isidore I.xxiv has them again as army marks: Τ = survived, Θ = fallen, **Λ = inexperienced**. 󿐛 (v) is a plain Λ.  
+- 󿑪 (@170), a bent line with a dot above right: compare Isidore's sign "obolus superne adpunctus" ∸ (I.xxi.4), a line with a dot above, for a doubtful passage. His line is straight, ours has a step.  
+- 󿐄 (m), copy by copy: loop on top, small stroke at the left, long tail swept back to the left. Could be a handwritten **g**, which is what line 7 (G) asks for. Was "no" in the table above, now "perhaps".  
+- 󿑀 = Y pulls the other way: Latin U comes from Υ, so it fits its own place 17 (U) without the shift.  
+- **Main problem:** 󿐃 (r) stands at places 4 and 12, so one sign would be two letters (C and N, or D and O).  
+- **Rival:** the first five signs look like digits of the 15th century, 0 4 8 2 7; later come 2 (󿐃) and 9 (󿐗).  
+
 ### The ring as a key to the text, first try (C, 2026-12-24; probes/ring_mapping.py + .out)  
 Only 11 % of the text (4,443 of 39,018 words) is written wholly in ring signs; the rest contains 󿐐 a, 󿐆 e, 󿐀 i, 󿐁 n, 󿐊 s, 󿐏 h or 󿐝 q.  
 
