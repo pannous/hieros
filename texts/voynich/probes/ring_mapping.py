@@ -2,16 +2,25 @@
 """Reads the text with the f57v ring as a letter table (notes/theories/seventeen_europe.md).
 line = every sign is the letter of the line before it; own = every sign is the letter of its own line.
 Only words written wholly in ring signs are read; the rest needs signs the ring does not have.
-Side note: the same count for all 17 ways of turning the letters against the ring."""
+Side note: the same count for all 17 ways of turning the letters against the ring.
+
+usage: ring_mapping.py                     counts of the common words
+       ring_mapping.py --sample 8 --seed 1  random paragraph lines read aloud with both tables; signs missing from
+                                            the ring take the slot the user gave them (HOMES), one pen group = one letter"""
+import argparse
 import html
+import random
 import re
 from collections import Counter
 from pathlib import Path
 
+from read_aloud import eva_to_unicode
 from voynich_corpus import tokens
 
 RING = ["o", "l", "d", "r", "v", "x", "k", "m", "fp", "@169;", "t", "r", "@170;", "@171;", "y", "c", "@172;"]
 LATIN = "ABCDEFGILMNOPRSTU"
+HOMES = {"a": 1, "s": 12, "i": 14, "n": 14, "e": 16, "h": 16, "q": 17}  # user's notes: sign missing from the ring -> ring slot
+PEN_GROUPS = [(r"[cs]h", "c"), (r"e+", "e"), (r"i+n?", "n")]  # ch, sh, eee, iin are read as one letter
 READINGS = {"line": 1, "own": 0}  # how many lines back the letter of a sign is found
 LATIN_TEXTS = Path(__file__).parent / "data/latin"
 GLYPH = re.compile(r"@\d+;|.")
@@ -42,7 +51,32 @@ def latin_words():
     return counts
 
 
-def main():
+def homed_table(shift):
+    """one letter per sign: r is slot 4 only, since s has slot 12"""
+    table = {sign: letters[0] for sign, letters in letter_table(shift).items()}
+    return table | {sign: LATIN[(slot - 1 - shift) % len(LATIN)] for sign, slot in HOMES.items()}
+
+
+def spell(word, table):
+    for group, sign in PEN_GROUPS:
+        word = re.sub(group, sign, word)
+    return "".join(table.get(sign, "?") for sign in GLYPH.findall(word))
+
+
+def sample(count, seed):
+    glyph = eva_to_unicode()
+    lines = {}
+    for t in tokens():
+        if t.locus == "P":
+            lines.setdefault((t.folio, t.line), []).append(t.word)
+    for (folio, line), words in random.Random(seed).sample(sorted(lines.items()), count):
+        print(f"{folio}.{line}\n  EVA    {' '.join(words)}\n  signs  {' '.join(''.join(glyph.get(s, s) for s in w) for w in words)}")
+        for name, shift in READINGS.items():
+            table = homed_table(shift)
+            print(f"  {name:5}  {' '.join(spell(w, table) for w in words)}")
+
+
+def common_words():
     words = Counter(t.word for t in tokens())
     latin = Counter({w: n for w, n in latin_words().items() if n >= 3})
     total = sum(words.values())
@@ -66,4 +100,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--sample", type=int, default=0)
+    parser.add_argument("--seed", type=int, default=1)
+    options = parser.parse_args()
+    if options.sample:
+        sample(options.sample, options.seed)
+    else:
+        common_words()

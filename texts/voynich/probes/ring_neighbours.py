@@ -4,10 +4,9 @@ which sign follows which, r against s, b against y at the word end, words qo/qol
 of words that can be written once the signs missing from the ring are given a home in it."""
 from collections import Counter
 
-from ring_mapping import GLYPH, RING
+from ring_mapping import GLYPH, HOMES, RING
 from voynich_corpus import tokens
 
-HOMES = {"a": 1, "s": 12, "i": 14, "n": 14, "e": 16, "h": 16, "q": 17}  # user's notes: missing sign -> ring slot
 FOLLOWED = ["q", "o", "l", "c", "s", "r"]
 TOP = 5
 
