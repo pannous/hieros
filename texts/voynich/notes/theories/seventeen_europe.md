@@ -222,6 +222,6 @@ Flood on the 17th, death of Osiris, XVII = VIXI, Jabir's balance, the 17 raised 
 ## Random lines read with both tables (asked by U, C, 2026-12-24; probes/ring_mapping.py --sample, probes/ring_latin_hits.py)  
 All signs have a home, ch/sh, eee and iin count as one letter. Eight random lines: probes/ring_sample.out.  
 - **Own line (no shift):** ol = AB 562×, ar = AD 403×, or = AD 391×, al = AB 261×, okaiin/okain = AGAR 357×, oly = ABS 61×. About 2,300 of 39,018 words give a Latin word, the most of all 17 turns, but another turn (10) reaches 2,143.  
-- **Line before (shift):** chol/shol = SUA 582×, qol = TUA 142×, qo = TU 52×. About 1,200 words, sixth of 17.  
+- **Line before (shift):** chol/shol = SUA 582×, qol = TUA 142×, qo = TU 52×. About 1,200 words, seventh of 17.  
 - Both: hardly any E or I, clusters such as TTCS (chedy), no sentence.  
 - The shapes speak for the shift, the words slightly against it.  

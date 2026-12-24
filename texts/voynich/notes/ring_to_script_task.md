@@ -15,6 +15,8 @@ Plain, short sentences. No statistics jargon, no abbreviations of your own. Ever
 - Homes for signs missing from the ring (user): 󿐐 a → 1, 󿐊 s → 12, 󿐀󿐁 i n → 14, 󿐆󿐏 e h → 16, 󿐝 q → 17. With them 99 % of the words can be written  
 - Read letter by letter: shifted gives chol = SUA, qol = TUA; unshifted gives ol = AB, ar/or = AD, oly = ABS, okaiin = AGAR. Neither gives a sentence. Hardly any E or I comes out in either  
 
+**Simple substitution (one sign = one letter) is already ruled out (user).** Do not spend time proving it again. Look for what else the ring can be to the script: source of the shapes, a key or wheel for a richer cipher, a list of building parts.  
+
 ## Questions, in this order  
 1. Can the shift be decided from inside the manuscript (other sign lists: f49v, f66r, f1r, f69r, f76r; the inner rings of f57v)?  
 2. Where are E and I? One sign for several letters, vowels left out, abbreviation signs (󿐗 as -us or con-), 󿐆󿐆󿐆 as a group?  
