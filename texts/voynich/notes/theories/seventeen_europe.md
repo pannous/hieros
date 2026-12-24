@@ -39,6 +39,33 @@ Etymologiae I (7th c., a standard reference book all through the Middle Ages; La
 - (C) The offset by one goes away if 󿐔 is a start sign or zero and 󿐚 = A, as in number_abc_mapping.txt: then 󿑩 is letter 9. With 󿑫 split in two (beliefs.md) the ring has 18 signs = start + exactly 17 letters.  
 - Against: 󿐗 = 3 in the f49v column; ∟ also stands alone on f66r line 24 (disputed reading); other alphabets have L in another place; why only this letter would be explained is open.  
 
+### After L comes M: 󿐣 (U, 2026-12-24), and the whole count with 󿐔 = 0 (C)  
+- (U) The sign after 󿑩 (L 9 Λ) is 󿐣 (EVA t). Two legs and two loops: it looks a bit like M, the letter after L.  
+- (C) All 17 letters in this count, 󿑫 split in two. Shapes judged by eye from the known sign forms, not measured:  
+
+| letter | sign | EVA | look-alike? |  
+|---|---|---|---|  
+| (0) | 󿐔 | o | circle, zero or start |  
+| A Α | 󿐚 | l | no (looks like the medieval 4) |  
+| B Β | 󿐉 | d | yes, 8-shape with two bowls |  
+| C Γ | 󿐃 | r | weak |  
+| D Δ | 󿐛 | v | yes, Δ without its base |  
+| E Ε | 󿐜 | x | no |  
+| F Ζ | 󿐢 | k | no |  
+| G Ι | 󿐄 | m | no |  
+| I Κ | 󿐠/󿐡 | f/p | no |  
+| L Λ | 󿑩 | @169;v | yes, L 9 Λ |  
+| M Μ | 󿐣 | t | yes, two legs, two loops |  
+| N Ν | 󿐃 | r | no |  
+| O Ο | 󿑪 | @170 | not judged |  
+| P Π, R Ρ | 󿑫 | @171 | not judged |  
+| S C | 󿐗 | y | weak, like final ς |  
+| T Τ | 󿐅/󿐌 | c | yes in Gothic hands, where c and t are easily confused |  
+| U Φ | 󿑀 | @172 | not judged |  
+
+- For: five fair look-alikes (B, D, L, M, T), two of them next to each other. This count is the one of number_abc_mapping.txt.  
+- Against: with two alphabets to choose from, some look-alikes come free; 󿐢 has two legs like 󿐣 but would be F/Ζ; 󿐃 stands for two letters.  
+
 ### Place 6: F against Ζ, and 󿐜 against 󿐢 (U, extended by C, 2026-12-24)  
 - Our two sign lists part at 6: the f57v ring has 󿐜 (x) there, the f49v column goes straight on to 󿐢 (k). Isidore's two alphabets also part at 6: Latin F, Greek Ζ.  
 - Reason in the alphabets: the sixth letter was once Ϝ (digamma, the source of Latin F). Greek dropped it from the alphabet and kept it only as the numeral 6. So the letter in place 6 is the one that some lists have and others leave out, like 󿐜.  
