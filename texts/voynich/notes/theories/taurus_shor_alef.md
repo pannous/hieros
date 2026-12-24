@@ -88,3 +88,13 @@ All zodiac labels were read with read_aloud.py (normal key). Nothing new reaches
 - (C) Pisces f70v2 has opysam (Arabic samak "fish"?, 1 token) and chotol (ch = h: ḥūt?). chot- has 162 tokens and only 2 on Pisces, so this is no signal.  
 - (C) Sagittarius f73v: y- starts 18 % of labels (others 0–12 %) and d is 36 %. oram/otaram (ar-rāmī "the archer") appear once each, on Scorpio and Sagittarius.  
 - (C) European month names of the later hand (abril, may, yony …) are not found inside the labels. Pisces "mars" ≈ dar (d = m) is the only match, and dar is common everywhere.  
+
+## Taurus spelled out with t-a-r (user, 2026-12-24: "it's spelled out like one would expect, more or less")  
+Names: Latin and Italian Taurus / tauro, Greek tauros, Aramaic tawra, Arabic (ath-)thawr. All candidates, whatever their odds:  
+- **otary 󿐔󿐣󿐐󿐃󿐗, star label on f68r3 (line 14):** o- + tar + the 9-shaped sign, which in Latin writing stands for -us: (o)tar-us. Of 6 otary in the manuscript this is the only label. The word tary without o- does not occur.  
+- **doaro 󿐉󿐔󿐐󿐃󿐔, star label on the same page f68r3 (line 11), the only one in the manuscript:** d-oa-r-o, close to tauro. Stephen Bax (2014) read the label by the group of seven stars, taken as the Pleiades in Taurus, as "Taurus" (from memory).  
+- **otar shar 󿐔󿐣󿐐󿐃 󿐊󿐏󿐐󿐃, label on the Taurus page f71v (line 16):** (o)tar + shar = thawr / tawra + shor, "bull" in Arabic or Aramaic and in Hebrew.  
+- char alif (f72r1, line 7): shor + alef, see above.  
+- Labels of the form tar / tor / dar … (with o-) on the zodiac pages: Pisces 3 of 35, Aries 2 of 42, Taurus 3 of 45, Gemini 3 of 31, none in 197 from Cancer to Sagittarius. So they gather around Taurus but are not special to it.  
+- Against: otar is a common word everywhere (153 times).  
+- No Taurus page has a title: its words are the labels of the figures and the three rings, so a sign name need not be there at all.  
