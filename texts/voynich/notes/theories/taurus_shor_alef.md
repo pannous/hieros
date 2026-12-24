@@ -98,3 +98,13 @@ Names: Latin and Italian Taurus / tauro, Greek tauros, Aramaic tawra, Arabic (at
 - Labels of the form tar / tor / dar … (with o-) on the zodiac pages: Pisces 3 of 35, Aries 2 of 42, Taurus 3 of 45, Gemini 3 of 31, none in 197 from Cancer to Sagittarius. So they gather around Taurus but are not special to it.  
 - Against: otar is a common word everywhere (153 times).  
 - No Taurus page has a title: its words are the labels of the figures and the three rings, so a sign name need not be there at all.  
+
+### Published Taurus readings (web, 2026-12-24)  
+- **All of them concern one word: the label to the right of the seven stars on f68r3.** Transcribed doaro 󿐉󿐔󿐐󿐃󿐔 by ZL and Takahashi, doary 󿐉󿐔󿐐󿐃󿐗 by RF (voynichswarm.com/anchors). The last sign is therefore disputed; a faint tail of y may have been missed in retracing (voynich.ninja thread 4415, seen only as a search excerpt).  
+- **Spelled out, the older idea:** d-oa-r + the 9-sign, the medieval abbreviation for -us: "doarus" = Taurus. Proposed on the Voynich list by darkstar1 in January 2001, before Bax (Bax himself says so; voynich.ninja thread 2102; Pelling, ciphermysteries.com 2014/02/21).  
+- **Bax 2014:** the same word as "taurn", compared with Arabic thaur; y = n, not -us. He calls it speculative.  
+- **Objections:** Pelling finds both the -9 and the r "a bit of a stretch"; the seven stars may be the seven planets (voynich.nu); Pleiades and Taurus are different names.  
+- **"The Voynich Manuscript: Decoded" (ResearchGate 368991190, 2022):** claims Taurus, Gemini and Leo on a zodiac graphic as Arabic names. Spelling and folio not found (page blocked).  
+- **No published reading of a word on the two Taurus pages f71v / f72r1 as Taurus was found.**  
+- (U) If y = -us, it cannot hold everywhere: y ends about 40 % of all words.  
+- (C) otary 󿐔󿐣󿐐󿐃󿐗 stands as another star label on the same page, with t where this one has d.  
