@@ -42,6 +42,19 @@ Not even: chedy, shedy, qokeedy, qokedy, chol, chor (mostly the A/B difference).
 | chey, shey | 心 for shey, sheey | sound in Hakka, Min, Tang; 心 is even (0.78) | a content word |  
 | dal | a closing particle | closes lines | no fitting particle found |  
 
-不 is the one Chinese character that is really frequent and even in every book (17 per 1000, spread 0.35). Its Voynich match should be frequent, even, never doubled and never close a line; pu/put would be written with p, and p words are rare and tied to first lines. No even word reads that way: either the key is wrong at p, or the text has no 不, or it is not Chinese.  
+## Negation (user: 不 has much wiggle room and there are other words for "not")  
+An earlier version of this note called the missing 不 a problem for Chinese. Wrong: it only looked at 不 with p-. Chinese has 不 無 未 莫 勿 毋 弗 唔 沒 非, and with d = n/m/b most of them fall on the d- words, several of them already in dictionary.tsv.  
+| word | reading | per 1000 | spread | opens / closes lines × | fits (sound fit) |  
+|---|---|---|---|---|---|  
+| dar | Naʳ | 9.6 | 0.53 | 1.2 / 1.3 | 沒 Dunhuang ma (1.0), 無 Hakka mau (0.8) |  
+| dal | Naˡ | 7.0 | 0.68 | 0.2 / 1.8 | 勿 Cantonese mat (1.0), 莫 Tang mak (0.7) |  
+| dy | ng | 7.7 | 1.19 | 0.1 / 2.8 | 唔 Hakka, Wu, Cantonese m (0.5); in the dictionary |  
+| dol | NUˡ | 3.0 | 1.32 | 1.1 / 0.5 | 莫 Hakka, Wu, Cantonese mok (1.0), 沒 Hakka, Cantonese mut (1.0), 勿 Tang (1.0) |  
+| dor | NUʳ | 1.9 | 1.33 | 2.1 / 0.7 | 無 Tang mu (1.0), Cantonese mou (0.8); in the dictionary |  
+| pol | pUˡ | rare | | | 不 put; in the dictionary |  
+| cheey, chy | HEⁿ, Hiⁿ | 4.4, 3.9 | 0.9, 1.1 | 0.1 / 0.3-0.5 | 非 Min, Hakka hui, fui (1.0) |  
+
+- dar, dal, dol and dor together: 21.5 per 1000, as much as 不 has (17) with room for other readings (那 麻 末 木).  
+- By behaviour dor and dol are best: a negation opens a clause or stands inside, and does not close it. dal and dy close lines often, which speaks against them, as far as lines are clauses.  
 
 Limits: frequent words only (2.5 per 1000 and more); expected values come from the same page's words in random order; the behaviour of single words was read off after the fact.  
