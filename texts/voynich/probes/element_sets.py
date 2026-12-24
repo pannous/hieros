@@ -9,9 +9,13 @@ directions and four seasons are further fixed sets a cosmological or medical tex
 members, counted in lines and paragraphs; the best combination against the best one in shuffled text and of random character sets
 A match is weighted by how rare it is: −log10(share of all Voynich syllables that fit the character at least as well).
 Control: sets written in Hakka through our key, 30 % of the syllables replaced, planted 5 or 20 times.
-usage: PYTHONPATH=. python3 element_sets.py [--key NAME] > element_sets.out"""
+--places (user: "I want a single repeat … investigate each of these candidates if they reveal any more structure, like our numerals 5 or 4
+in the same context"): every single place where a whole set stands close together, ranked by its own rarity plus the structure around it:
+四/五 (with 大/行) beside it, the same syllable beside each member (地大 水大 火大 風大), companions between the members (木 肝, 火 心 …)
+usage: PYTHONPATH=. python3 element_sets.py [--key NAME] [--places] > element_sets.out"""
 import itertools
 import random
+import sys
 from collections import Counter, defaultdict
 
 import numpy as np
@@ -39,6 +43,11 @@ CANDIDATE_SPELLINGS, CANDIDATE_FIT, CANDIDATE_MIN_COUNT = 12, .5, 5  # per chara
 COMBINATION_SHUFFLES, COMBINATION_RANDOM_SETS = 40, 60
 COMBINATIONS_SHOWN = 4
 WINDOW = 8  # syllables in a row, windows overlapping by half
+NUMBERED = {4: ("四", "大"), 5: ("五", "行")}
+COMPANIONS = {"organs": dict(zip("木火土金水", "肝心脾肺腎")), "directions": dict(zip("木火土金水", "東南中西北")),
+              "colours": dict(zip("木火土金水", "青赤黃白黑")), "seasons": dict(zip("木火金水", "春夏秋冬")), "qualities": dict(zip("地水火風", "堅濕熱動"))}
+MAX_GAP, NUMERAL_REACH, SHORTLIST = 6, 5, 1500  # syllables from one member to the next; from the set to its numeral
+PLACE_SHUFFLES, SINGLE_PLANTS, PLACES_SHOWN = 20, 40, 100
 SATURATED = .01  # a score that hardly moves under shuffling says nothing
 
 
@@ -223,6 +232,122 @@ def spelling_table(characters, sounds):
               + ", ".join(f"{w} {glyphs(w)} {read(w)} ({counts[w]}, {fit[single[w]]:.2f})" for w in best))
 
 
+def chains(own, paragraphs, order):
+    """(score, places of the members) of the best chains in this order, one per last member, each step 1 to MAX_GAP syllables;
+    a step of g syllables costs log10 g, for it has g times the chances"""
+    n = own.shape[1]
+    best = np.where(own[order[0]] > 0, own[order[0]], -np.inf)
+    back = []
+    for r in order[1:]:
+        reached = np.full((MAX_GAP, n), -np.inf)
+        for gap in range(1, MAX_GAP + 1):
+            reached[gap - 1, gap:] = np.where(paragraphs[gap:] == paragraphs[:-gap], best[:-gap] - np.log10(gap), -np.inf)
+        back.append(reached.argmax(0) + 1)
+        best = np.where(own[r] > 0, own[r] + reached.max(0), -np.inf)
+    found = []
+    for end in np.argsort(-best)[:SHORTLIST]:
+        if best[end] == -np.inf:
+            break
+        at = [end]
+        for steps in reversed(back):
+            at.append(at[-1] - steps[at[-1]])
+        found.append((best[end], at[::-1]))
+    return found
+
+
+def structure_around(own, stream, paragraphs, at, members, row, common):
+    """kind → (score, what was seen) for the numeral, the repeated neighbour and the companions"""
+    n, inside = len(stream), paragraphs[at[0]]
+
+    def usable(i):
+        return 0 <= i < n and paragraphs[i] == inside and i not in at
+    numeral, head = (row[c] for c in NUMBERED[len(at)])
+    beside = [i for i in [*range(at[0] - NUMERAL_REACH, at[0]), *range(at[-1] + 1, at[-1] + NUMERAL_REACH + 1)] if usable(i)]
+    kinds = {"numeral": max(((own[numeral, i] + (own[head, i + 1] if own[numeral, i] and usable(i + 1) else 0), [i]) for i in beside), default=(0, []))}
+    repeated = [(0, [])]
+    for offset in (-1, 1, 2):
+        near = [i + offset for i in at if usable(i + offset)]
+        for c, times in Counter(stream[i] for i in near).items():
+            repeated.append(((times - 1) * common[c], [i for i in near if stream[i] == c]))
+    kinds["same neighbour"] = max(repeated)
+    for name, series in COMPANIONS.items():
+        pairs = []
+        for k, (i, c) in enumerate(zip(at, members)):
+            until = at[k + 1] if k + 1 < len(at) else i + 4
+            if c in series and series[c] in row:
+                pairs.append(max(((own[row[series[c]], j], j) for j in range(i + 1, until) if usable(j)), default=(0, 0)))
+        kinds[name] = sum(w for w, _ in pairs), [j for w, j in pairs if w]
+    return kinds
+
+
+def places(weights, stream, paragraphs, row, common):
+    """every place of a whole set, best first: (total, variety, members in their order, places, base score, structure)"""
+    best = {}
+    for size, name in ((4, "四大 four elements"), (5, "五行 generating order")):
+        traditional = {s for s in SETS.values() if set(s) == set(SETS[name])}
+        orders = list(itertools.permutations(SETS[name]))
+        for v, by_class in weights.items():
+            own = by_class[:, stream]
+            for order in orders:
+                price = 0 if "".join(order) in traditional else np.log10(len(orders))
+                for score, at in chains(own, paragraphs, [row[c] for c in order]):
+                    kinds = structure_around(own, stream, paragraphs, at, order, row, common)
+                    total = score - price + kinds["numeral"][0] + kinds["same neighbour"][0] + max(kinds[k][0] for k in COMPANIONS)
+                    where = size, at[0] // WINDOW
+                    if where not in best or total > best[where][0]:
+                        best[where] = total, v, "".join(order), at, score, kinds
+    return sorted(best.values(), key=lambda b: -b[0])
+
+
+def planted_once(stream, line_of, weights, characters_of, row, rng):
+    """one numbered set written through our key in a random line"""
+    out, size = stream.copy(), len(characters_of)
+    text = "".join(NUMBERED[size]) + characters_of
+    start = rng.choice([i for i in range(len(stream) - len(text)) if line_of[i] == line_of[i + len(text) - 1]])
+    for k, c in enumerate(text):
+        if rng.random() >= PLANT_NOISE:
+            out[start + k] = weights[PLANT_VARIETY][row[c]].argmax()
+    return out, start + len(NUMBERED[size])
+
+
+def shown_word(word, sound=""):
+    return f"{word} {glyphs(word) if word.isascii() and word.isalpha() else '(rare sign)'} {sound}"
+
+
+def show_places(weights, stream, line_of, paragraph_of, sections, row, classes, word_of, place_of, whole_lines, rng):
+    common = -np.log10(np.bincount(stream, minlength=len(classes)) / len(stream) + 1e-9)
+    real = places(weights, stream, paragraph_of, row, common)
+    null = [places(weights, shuffled_in_sections(stream, sections, rng), paragraph_of, row, common) for _ in range(PLACE_SHUFFLES)]
+    for size in NUMBERED:
+        mine = [b for b in real if len(b[3]) == size]
+        others = [[b[0] for b in run if len(b[3]) == size] for run in null]
+        tops = [run[0] for run in others]
+        name = "四大" if size == 4 else "五行"
+        ranks = []
+        for _ in range(SINGLE_PLANTS):
+            text, start = planted_once(stream, line_of, weights, SETS["四大 four elements" if size == 4 else "五行 generating order"], row, rng)
+            ranks.append(planted_rank(weights, text, paragraph_of, row, common, start, size, mine))
+        print(f"\n## {name}: {len(mine)} places; shuffled text has {np.mean([len(o) for o in others]):.0f}; best shuffled place {np.mean(tops):.1f} on average, {max(tops):.1f} at most")
+        print(f"one single planted {name} list would stand among the first {PLACES_SHOWN} in {np.mean(np.array(ranks) < PLACES_SHOWN):.0%}, first in {np.mean(np.array(ranks) == 0):.0%}\n")
+        for n, (total, v, order, at, score, kinds) in enumerate(mine[:PLACES_SHOWN], 1):
+            as_good = np.mean([sum(o >= total for o in run) for run in others])
+            print(f"### {n}. {'.'.join(map(str, place_of[at[0]]))} {order}, {VARIETY_NAMES[v]}, total {total:.1f} = set {score:.1f} + structure; shuffled text has {as_good:.1f} as good")
+            print("- " + ", ".join(f"{c} {shown_word(word_of[i], classes[stream[i]])}" for c, i in zip(order, at)))
+            for kind, (value, seen) in kinds.items():
+                if value > 0:
+                    print(f"- {kind} {value:.1f}: " + ", ".join(shown_word(word_of[i], classes[stream[i]]) for i in seen))
+            for line in dict.fromkeys(place_of[i] for i in range(at[0], at[-1] + 1)):
+                print(f"- {'.'.join(map(str, line))}: {' '.join(whole_lines[line])}")
+            print(flush=True)
+
+
+def planted_rank(weights, text, paragraphs, row, common, start, size, mine):
+    """how many real places beat the best place found where the list was planted"""
+    here = slice(max(0, start - WINDOW), start + size + WINDOW)
+    found = [b[0] for b in places(weights, text[here], paragraphs[here], row, common) if len(b[3]) == size]
+    return sum(b[0] > max(found, default=-np.inf) for b in mine)
+
+
 def main():
     key = chosen_key()
     use_key(key)
@@ -234,6 +359,11 @@ def main():
     counts = np.bincount(stream)
     members = list(dict.fromkeys("".join(SETS.values())))
     pool = [c for c, _ in old_counts.most_common(RANDOM_POOL) if sum(v in sounds[c] for v in VARIETIES) == len(VARIETIES) and c not in members]
+    around = dict.fromkeys("".join(map("".join, NUMBERED.values())) + "".join("".join(c.values()) for c in COMPANIONS.values()))
+    if "--places" in sys.argv:
+        missing = [c for c in around if c not in sounds]
+        print(f"no sounds known for: {' '.join(missing) or 'none'}")
+        members, pool = members + [c for c in around if c not in members and c not in missing], []
     characters = members + pool
     row = {c: i for i, c in enumerate(characters)}
     weights = rarity(sounds, characters, classes, counts)
@@ -244,6 +374,8 @@ def main():
         groups[s].append(i)
     sections = [np.array(g) for g in groups.values()]
     print(f"key {key}; {len(stream)} syllables, {len(starts['line'])} lines, {len(starts['paragraph'])} paragraphs and labels\n")
+    if "--places" in sys.argv:
+        return show_places(weights, stream, line_of, paragraph_of, sections, row, classes, word_of, place_of, whole_lines, rng)
     spelling_table(members, sounds)
 
     head = " | ".join(VARIETY_NAMES[v].split(" (")[0] for v in VARIETIES)

@@ -25,3 +25,20 @@ Script: `probes/element_sets.py --key NAME`, output `probes/element_sets.{canoni
 ## Power  
 - 地水火風 planted 20 times (30 % of the syllables replaced) stands out clearly in 8 syllables (6.4 against at most 2.8 shuffled); planted 5 times it does not. The order test sees 5 copies in four of seven varieties.  
 - So a list repeated often in our spelling is excluded; one written a few times is not. The key must also be roughly right.  
+
+## Every single place, with its surroundings (user: "I want a single repeat … investigate each of these candidates")  
+`probes/element_sets.py --places`, output `probes/element_places.{canonical,min,hakka,tang,south}.out`: about 800 places for 四大 and 1000 for 五行 (Min key 247 and 650); the first 100 of each are printed with their lines, numeral, repeated neighbours and companions (organs, colours, directions, seasons, qualities). At most 6 syllables from one member to the next.  
+
+Candidates kept open, best first:  
+| place | words | structure | against it |  
+|---|---|---|---|  
+| **f1v.8-9** 火金土水木 | kechy chol ky chol cthol chody chol daiin / shor okol chol dol ky | all five members are whole short words; 五 (Dunhuang letters 'goo') = kechy or kol just before; chol returns between them: X a X b c X | chol is one of the commonest words: if it is the frame it is not 火; the order is not a traditional one |  
+| f81r.6-8 地水火風 | oteey … dshees okain chcthy otey okain / pchedy | traditional order; okain twice; eses (四?) before | 火 is only half of chcthy; 風 = pchedy is a common line opening |  
+| f89v1.5-6 水火木金土 | opolsy qopol … dor … qockhy … cthol | counting order (水火木金土, 洪範); octhody / cthody twice | 水 and 火 are loose fits; spread over two lines |  
+| f13r.7-9 木火土金水 | d … okchor … torchy kchky … shey | generating order; oldy before and after | 木 = a lone d; spread over three lines |  
+| f25v.5-7 木火土金水 | dol … qokcho … qotoral … chkey … shckh | generating order | spread over three lines |  
+| f10v.1-3 水土金火木 | sheo … cthor … ckhy … chodaiin … dsho | daiin beside several members | daiin is everywhere; 木 = half of dsho |  
+
+- No place has a clean 四大 or 五行 heading (numeral directly followed by 大 or 行) that stands out.  
+- Only as a note: shuffled text gives places as good as the first ones (f1v.8: 1 to 4 per shuffled text, depending on the key). A single real list would stand among the first 100 in 20-48 % of the cases, so a true one may also lie further down.  
+- The earlier tests in this note asked whether lists are frequent. They say nothing about a single list.  
