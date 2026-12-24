@@ -100,6 +100,24 @@ Instead of a shift by one or a zero sign: sign n+1 is the result of line n (its 
 - (C) Isidore's five mystic letters in the same passage are Υ, Θ, Τ, Α, Ω. The sign before 󿐔 is 󿑀, a small Y (Υ) on the scan, or T by its line. So Υ/Τ, Ω, Α would stand side by side at the seam. Θ not seen.  
 - Against: Ω is not one of the 17 letters of Cadmus (Isidore: added by Palamedes), so 󿐔 stands outside the list or replaces U/Φ; the sign is a plain o, not an ω; any ring that opens with a circle can be read as O.  
 
+### The ring as a key to the text, first try (C, 2026-12-24; probes/ring_mapping.py + .out)  
+Only 11 % of the text (4,443 of 39,018 words) is written wholly in ring signs; the rest contains 󿐐 a, 󿐆 e, 󿐀 i, 󿐁 n, 󿐊 s, 󿐏 h or 󿐝 q.  
+
+| word | glyphs | count | letter of the line before | letter of its own line |  
+|---|---|---|---|---|  
+| ol | 󿐔󿐚 | 562 | UA | AB |  
+| or | 󿐔󿐃 | 391 | UC / UN | AD / AO |  
+| dy | 󿐉󿐗 | 276 | BR | CS |  
+| oty | 󿐔󿐣󿐗 | 118 | UMR | ANS |  
+| dol | 󿐉󿐔󿐚 | 109 | BUA | CAB |  
+| oky | 󿐔󿐢󿐗 | 104 | UFR | AGS |  
+| oly | 󿐔󿐚󿐗 | 61 | UAR | ABS |  
+
+- Line before (the favourite for the shapes): no Latin among the common words of two or more signs.  
+- Own line: ol = AB, or = AD, oly = ABS are real Latin prepositions, but dy, oty, dol, oky, otol give nothing.  
+- Side note: turning the letters by 7 gives ol = NO, or = NE, kol = UNO with as many hits. So AB and AD prove nothing yet.  
+- Neither turn makes the ring a plain letter key. It may still list the signs' names or order.  
+
 ### Place 6: F against Ζ, and 󿐜 against 󿐢 (U, extended by C, 2026-12-24)  
 - Our two sign lists part at 6: the f57v ring has 󿐜 (x) there, the f49v column goes straight on to 󿐢 (k). Isidore's two alphabets also part at 6: Latin F, Greek Ζ.  
 - Reason in the alphabets: the sixth letter was once Ϝ (digamma, the source of Latin F). Greek dropped it from the alphabet and kept it only as the numeral 6. So the letter in place 6 is the one that some lists have and others leave out, like 󿐜.  

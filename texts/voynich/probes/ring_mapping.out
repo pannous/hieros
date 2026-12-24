@@ -1,0 +1,74 @@
+Latin tokens 83646, forms 4315; Voynich words written only in ring signs: 4443 of 39018 tokens, 413 forms
+
+== line: o=U  l=A  d=B  r=C/N  v=D  x=E  k=F  m=G  f=I  p=I  @169;=L  t=M  @170;=O  @171;=P  y=R  c=S  @172;=T
+  ol        562  UA
+  or        391  UC  UN
+  y         306  R
+  dy        276  BR
+  o         201  U
+  l         189  A (Latin, 489x)
+  r         169  C (Latin, 85x)  N
+  oty       118  UMR
+  dol       109  BUA
+  oky       104  UFR
+  otol       82  UMUA
+  okol       78  UFUA
+  dor        68  BUC  BUN
+  d          67  B
+  oly        61  UAR
+  ody        47  UBR
+  tol        45  MUA
+  otor       40  UMUC  UMUN
+  lor        39  AUC  AUN
+  kol        38  FUA
+  lol        38  AUA
+  okor       35  UFUC  UFUN
+  ky         31  FR
+  oldy       30  UABR
+  olor       30  UAUC  UAUN
+
+== own: o=A  l=B  d=C  r=D/O  v=E  x=F  k=G  m=I  f=L  p=L  @169;=M  t=N  @170;=P  @171;=R  y=S  c=T  @172;=U
+  ol        562  AB (Latin, 201x)
+  or        391  AD (Latin, 955x)  AO
+  y         306  S (Latin, 3x)
+  dy        276  CS
+  o         201  A (Latin, 489x)
+  l         189  B
+  r         169  D  O (Latin, 12x)
+  oty       118  ANS
+  dol       109  CAB
+  oky       104  AGS
+  otol       82  ANAB
+  okol       78  AGAB
+  dor        68  CAD  CAO
+  d          67  C (Latin, 85x)
+  oly        61  ABS (Latin, 6x)
+  ody        47  ACS
+  tol        45  NAB
+  otor       40  ANAD  ANAO
+  lor        39  BAD  BAO
+  kol        38  GAB
+  lol        38  BAB
+  okor       35  AGAD  AGAO
+  ky         31  GS
+  oldy       30  ABCS
+  olor       30  ABAD  ABAO
+
+== side note: all 17 turns, words of 2+ signs that give a Latin word
+   0 o=A  tokens  1105  forms  13  ol=AB or=AD oly=ABS kor=GAD ot=AN ry=OS ro=DA oto=ANA
+   1 o=U  tokens    53  forms  12  ot=UM lr=AC/AN opy=UIR oy=UR ld=AB ofy=UIR op=UI coy=SUR
+   2 o=T  tokens   628  forms   9  ol=TU lo=UT do=AT ok=TE lr=UM ko=ET old=TUA odr=TAM
+   3 o=S  tokens   306  forms  23  oly=STO ody=SUO tol=IST ldy=TUO om=SE dl=UT do=US ot=SI
+   4 o=R  tokens    38  forms   8  ry=IN lr=SU/SI ro=UR py=EN rl=US/IS cl=OS dr=TU yf=NE
+   5 o=P  tokens   562  forms   1  ol=PR
+   6 o=O  tokens   555  forms  14  or=OS dor=ROS tor=EOS om=OB lky=PAL ro=SO yto=LEO cto=MEO
+   7 o=N  tokens  1107  forms  18  ol=NO or=NE kol=UNO ky=UI olky=NOUI ty=DI ry=EI ro=EN
+   8 o=M  tokens     5  forms   2  ld=NO cl=IN
+   9 o=L  tokens   392  forms   2  or=LO dr=NO
+  10 o=I  tokens   878  forms  20  or=IN dy=ME oky=IRE om=IS lo=LI do=MI ry=NE opy=ITE
+  11 o=G  tokens    72  forms  11  dl=LI ory=GAD ly=ID ry=AD yt=DU yl=DI rl=MI lty=IUD
+  12 o=F  tokens     0  forms   0  
+  13 o=E  tokens   456  forms   9  or=EI/ET om=EO ot=ES ok=EN ro=TE ko=NE to=SE xor=MEI
+  14 o=D  tokens   598  forms  10  ol=DE ly=EA lr=ES oy=DA rl=SE kl=ME ytym=ARAN vo=ID
+  15 o=C  tokens    20  forms   6  ly=DU ld=DE cl=AD co=AC dym=EUM oyr=CUR
+  16 o=B  tokens    57  forms   7  okor=BIBE ry=ET cy=UT cky=UIT to=OB dr=DE rky=PIT

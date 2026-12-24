@@ -64,5 +64,6 @@ These judgements are by eye and partly made after the fact. Treat them as open, 
 - Results go to a new file `notes/theories/ring_letters.md`. Don't edit `seventeen_europe.md`, `beliefs.md`, the user's own files or READMEs: the user and the parent session work on them.  
 - Scripts in `probes/`, downloads and crops in `probes/data/` (ignored by git). Never /tmp.  
 - Generic User-Agent for downloads; never send personal details to websites.  
-- Commit small steps on your branch without any agent attribution, then land on origin/master (this repo has no main): fetch, rebase, push HEAD:master.  
+- You share this folder with the parent session and the user (a separate worktree could not be made). Write only your own new files: `ring_letters.md`, new `probes/ring_letters*.py`, `probes/data/ring_letters/`. Never touch or commit others' changes, never switch branches.  
+- Commit small steps on master, only your files by path (`git add F; git commit -m "…" -- F`), without any agent attribution. Push when origin/master is an ancestor: `git fetch -q --no-write-fetch-head origin master:refs/remotes/origin/master; git merge-base --is-ancestor origin/master HEAD && git push -q origin HEAD:master`.  
 - At the end put the filled table and the best remaining gaps first in the note and in your last message.  
