@@ -66,6 +66,33 @@ Etymologiae I (7th c., a standard reference book all through the Middle Ages; La
 - For: five fair look-alikes (B, D, L, M, T), two of them next to each other. This count is the one of number_abc_mapping.txt.  
 - Against: with two alphabets to choose from, some look-alikes come free; 󿐢 has two legs like 󿐣 but would be F/Ζ; 󿐃 stands for two letters.  
 
+### Each sign made from the line before (U, 2026-12-24; worked out by C on the Yale scan, by eye)  
+Instead of a shift by one or a zero sign: sign n+1 is the result of line n (its number, its Latin and its Greek letter). The ring is a circle, so line 17 leads back to sign 1.  
+
+| line | Latin + Greek | gives sign | EVA | visible? |  
+|---|---|---|---|---|  
+| 1 | A + Α | 󿐚 | l | no |  
+| 2 | B + Β | 󿐉 | d | yes, 8-shape, two bowls |  
+| 3 | C + Γ | 󿐃 | r | weak |  
+| 4 | D + Δ | 󿐛 | v | yes, Δ without base |  
+| 5 | E + Ε | 󿐜 | x | no |  
+| 6 | F + Ζ | 󿐢 | k | weak |  
+| 7 | G + Ι | 󿐄 | m | no |  
+| 8 | I + Κ | 󿐠/󿐡 | f/p | weak, one post = I |  
+| 9 | L + Λ | 󿑩 | @169;v | **yes, the whole line: L 9 Λ** |  
+| 10 | M + Μ | 󿐣 | t | yes, two posts, two loops |  
+| 11 | N + Ν | 󿐃 | r | no |  
+| 12 | O + Ο | 󿑪 | @170 | no (bent stroke + dot) |  
+| 13 | P + Π | 󿑫 | @171 | weak, tall stem with an arch |  
+| 14 | R + Ρ | 󿐗 | y | weak, loop with a tail |  
+| 15 | S + C | 󿐅/󿐌 | c | **yes, the round Greek sigma C itself** |  
+| 16 | T + Τ | 󿑀 | @172 | weak; on the scan it looks like a small Y |  
+| 17 | U + Φ | 󿐔 (next copy) | o | weak, ring of the Φ |  
+
+- Better than the zero count: the 9 is explained (it is the number of the line), 󿐔 needs no special role, 󿑫 need not be split, and 󿐅 = C is an exact shape. Up to sign 13 the pairing is the same as before, so those hits are not new evidence.  
+- Against: 5 good, 7 weak, 5 no. Only 󿑩 shows number and both letters; the rule is seen in full once. 󿑀 as Y would rather fit its own line 17 (U).  
+- **True Fibonacci (sign made from the signs before it): not seen.** 󿐛 returns in 󿐜, the next sign (Λ with a bar on top), and in 󿑩, but signs 8 and 9 do not go into 󿑩.  
+
 ### Place 6: F against Ζ, and 󿐜 against 󿐢 (U, extended by C, 2026-12-24)  
 - Our two sign lists part at 6: the f57v ring has 󿐜 (x) there, the f49v column goes straight on to 󿐢 (k). Isidore's two alphabets also part at 6: Latin F, Greek Ζ.  
 - Reason in the alphabets: the sixth letter was once Ϝ (digamma, the source of Latin F). Greek dropped it from the alphabet and kept it only as the numeral 6. So the letter in place 6 is the one that some lists have and others leave out, like 󿐜.  
