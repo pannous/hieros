@@ -98,12 +98,15 @@ Stems with ≥3 endings (each ≥8×); share of the ending in line-last / line-f
 - (U) -am closes a line on every stem that has it, and -o never does. The same stem changes its ending with its place in the line. That is what an inflection or a clause marker does.  
 - The section also picks the ending within one stem: ch-/sh- take -edy in bath (53–56 %) and recipes, but -ol/-or in herbal and pharma. That is the known Currier A/B split (scribe or dialect), seen here inside single stems.  
 
-### Lines do not rhyme, but their openings alternate (ABAB)  
+### Lines do not rhyme; a line avoids the opening letter of the line above  
 - Line ends: the last word's ending matches the next line's no more than chance (1.06×, 1.00× at distance 2). There is no end rhyme.  
 - Line openings (paragraph-first lines left out): neighbouring lines start with the same letter less often than chance (z −6.2), lines two apart more often (z +7.9), three apart still +4.7.  
 - The same holds on the text-only recipe pages (z −3.1 / +3.5), so it is not text wrapped around drawings. Herbal is strongest (−8.4).  
 - Next line's opening × chance: qo→qo 0.28, qo→t 0.26, qo→sh 2.15, d→qo 2.00, o→qo 1.83, so→so 2.17, sa→sa 2.29, y→o 2.13.  
-- (U) A qo-line is almost never followed by a qo-line, but one comes back two lines later. Lines come in pairs of two kinds (A B A B), like verse couplets with alternating openings, call and response, or entry + comment.  
+- (C) Corrected 2026-12-24 (`probes/grammar.py --lines`, line_rhythm.out): the lines do **not** come in two kinds that take turns. Against the page's own lines in random order, the same opening letter directly below is rare (0.52×, z −11.8), and nothing else is left. The excess two lines apart (1.20×, z +3.7) is what the avoidance itself produces (z +1.1 once chance keeps the avoidance), and three apart is at chance; two kinds in turn would be far below chance there (control: z −6.9 at 50 % noise).  
+- (C) Only the first letter of the line does this. The first letters of the 2nd, 3rd, 4th and last word repeat below each other as often as chance or slightly more (z +1.1 to +2.6), and neighbouring lines share *more* words than chance (1.22×, z +7.6).  
+- (C) Both Currier languages do it (A 0.38×, B 0.61×). Strongest for qo (15 times above itself against 74 expected) and o (16 against 71), then d (49/87), y (59/92), t (9/16); s is exempt (61/60).  
+- (U) A rule about the look of the left margin, not about grammar or content: the scribe, or the writing system, varies the sign that opens a line. If so, the first letter of a line is partly free, so opening words are poor evidence for sounds. y and s stand there 4.8× more than inside lines; after s the rest is a known word in 80 % (inside lines 51 %), as if s were added in front.  
 
 ### A B A frames  
 - X _ X (the same word with one word between) occurs 314× against 248 ± 15 shuffled (1.27×, z +4.4). A plain X X repeat is at chance (z +0.6).  
@@ -122,7 +125,7 @@ Stems with ≥3 endings (each ≥8×); share of the ending in line-last / line-f
 ### The grammar so far, derived from the text alone (U)  
 1. A line is a unit: an opener (gallows or y- word ending in -o/-or), often a short word (ar/ol) in slot 2, a free middle, and a closer in -am/-m/-dy.  
 2. Endings are positional markers that hold across stems: -am/-m/-y close, -o/-or open.  
-3. Lines alternate in two kinds (A B A B) by their first letter: qo-lines alternate with sh-/d-/o-lines, while s-lines come in runs.  
+3. A line avoids the opening letter of the line above (corrected: no two kinds of line in turn), except s-.  
 4. Inside the line, order is loose and words recur after one other word (A B A).  
 These are the marks of formulaic, parallel text: verse, litany, or a recipe and list format. They are not those of free prose.  
 

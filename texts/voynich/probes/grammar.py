@@ -11,9 +11,11 @@ classics (characters; Hakka readings where sounds matter), cut into chunks of 10
 7 class order: which class precedes which, beyond shuffling
 8 positions: words and endings that favour the start or end of a line or paragraph
 9 okar (一箇, numeral + classifier): where it stands
-usage: PYTHONPATH=. python3 grammar.py > grammar.out"""
+10 line rhythm (--lines): do two kinds of line really take turns (A B A B), or does a line only avoid the opening of the line above?
+usage: PYTHONPATH=. python3 grammar.py > grammar.out; PYTHONPATH=. python3 grammar.py --lines > line_rhythm.out"""
 import math
 import random
+import sys
 from collections import Counter, defaultdict
 
 import numpy as np
@@ -36,6 +38,12 @@ CLASSES = 10
 KMEANS_RESTARTS = 20
 POSITION_MIN = 25
 SHOWN = 10
+LINE_DISTANCES = range(1, 9)
+LINE_SHUFFLES = 200
+SWAPS_PER_LINE = 20  # swaps per line until a shuffled page has forgotten its order
+OPENING_LETTERS = ("y", "d", "s", "o", "qo", "t", "p", "k", "ch", "sh")
+KNOWN_WORD = 5  # a remainder counts as a word of its own when seen at least this often away from line starts
+BODY_SKIP = 1  # the body of a line leaves out its opening word
 VOYNICH_ENDINGS = ("aiin", "ain", "iin", "eedy", "edy", "dy", "ey", "y", "ol", "al", "or", "ar", "am", "an", "l", "r", "s", "n", "m", "g", "o")
 VOYNICH_STARTS = ("qo", "q", "o", "y", "d", "s", "ch", "sh", "k", "t", "p", "f", "a", "l", "r", "e")
 LATIN_ENDINGS = ("ibus", "orum", "arum", "ione", "ere", "ari", "unt", "ant", "ent", "um", "us", "is", "es", "em", "am", "it", "at", "ur", "a", "e", "i", "o", "s", "t", "m")
@@ -231,7 +239,138 @@ def chinese_characters():
     return [c for name in CHINESE_TEXTS for run in HAN.findall(body(TEXTS[name])) for c in run]
 
 
+def pages_of_paragraphs(folios=None):
+    """page → paragraphs → lines (words), paragraph-opening lines left out: their gallows opening is a rule of its own"""
+    pages, previous = defaultdict(list), None
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.folio not in SKIPPED_FOLIOS and t.locus == "P" and (folios is None or t.folio in folios):
+            lines[(t.folio, t.line)].append(t)
+    for (folio, number), line in lines.items():
+        if line[0].para_start or previous != (folio, number - 1) or not pages[folio]:
+            pages[folio].append([])
+        if not line[0].para_start:
+            pages[folio][-1].append([t.word for t in line])
+        previous = folio, number
+    return [[p for p in paragraphs if p] for paragraphs in pages.values()]
+
+
+def matches(pages, distance, same=lambda a, b: a == b):
+    return sum(same(a, b) for paragraphs in pages for p in paragraphs for a, b in zip(p, p[distance:]))
+
+
+def reordered(paragraphs, neighbours_equal=None):
+    """the page's lines in random order, same paragraph lengths; with neighbours_equal, only orders with that many equal neighbours"""
+    flat = [x for p in paragraphs for x in p]
+    random.shuffle(flat)
+    starts = {sum(len(p) for p in paragraphs[:i]) for i in range(len(paragraphs))}
+
+    def equal(order):
+        return sum(order[i] == order[i - 1] for i in range(1, len(order)) if i not in starts)
+    if neighbours_equal is not None and len(flat) > 1:
+        now = equal(flat)
+        for _ in range(SWAPS_PER_LINE * len(flat)):
+            i, j = random.sample(range(len(flat)), 2)
+            flat[i], flat[j] = flat[j], flat[i]
+            new = equal(flat)
+            if abs(new - neighbours_equal) <= abs(now - neighbours_equal):
+                now = new
+            else:
+                flat[i], flat[j] = flat[j], flat[i]
+    rest = iter(flat)
+    return [[next(rest) for _ in p] for p in paragraphs]
+
+
+def rhythm(pages, keep_neighbours=False):
+    """distance → (real / chance, z) of equal openings, against the lines of each page in random order"""
+    equal = [matches([p], 1) if keep_neighbours else None for p in pages]
+    controls = [[reordered(p, e) for p, e in zip(pages, equal)] for _ in range(LINE_SHUFFLES)]
+    found = {}
+    for d in LINE_DISTANCES:
+        null = np.array([matches(c, d) for c in controls])
+        real = matches(pages, d)
+        found[d] = real / null.mean(), (real - null.mean()) / (null.std() or 1)
+    return found
+
+
+def keyed(pages, key):
+    return [[[key(line) for line in p] for p in paragraphs] for paragraphs in pages]
+
+
+def planted(pages, noise):
+    """control: the same pages, with two kinds of line taking turns; `noise` of the lines keep their own opening"""
+    def opening(line, i):
+        letter = first_letter(line[0])
+        return letter if random.random() < noise else ("qo", "o")[i % 2] if random.random() < .5 else ("d", "sh")[i % 2]
+    return [[[opening(line, i) for i, line in enumerate(p)] for p in paragraphs] for paragraphs in pages]
+
+
+def body_overlap(a, b):
+    a, b = set(a[BODY_SKIP:]), set(b[BODY_SKIP:])
+    return len(a & b) / math.sqrt(len(a) * len(b)) if a and b else 0
+
+
+def opening_letters(pages):
+    """per opening letter: how often it stands above itself against chance, and whether the rest of the word is a word"""
+    openings = keyed(pages, lambda line: first_letter(line[0]))
+    controls = [[reordered(p) for p in openings] for _ in range(LINE_SHUFFLES)]
+    lines = [line for page in pages for p in page for line in p]
+    firsts, inner = [line[0] for line in lines], [w for line in lines for w in line[1:]]
+    known = {w for w, n in Counter(inner).items() if n >= KNOWN_WORD}
+    print("letter | line-first | share there / inside | above itself: real, chance, z | rest is a word: line-first, inside")
+    print("---|---|---|---|---")
+    for letter in OPENING_LETTERS:
+        def own(a, b, letter=letter):
+            return a == b == letter
+        null = np.array([matches(c, 1, own) for c in controls])
+        real = matches(openings, 1, own)
+        here, there = ([w for w in ws if first_letter(w) == letter] for ws in (firsts, inner))
+
+        def rest_known(ws, letter=letter):
+            return sum(w[len(letter):] in known for w in ws) / len(ws)
+        print(f"{letter} | {len(here)} | {len(here) / len(firsts) / (len(there) / len(inner)):.1f}× | "
+              f"{real}, {null.mean():.0f}, {(real - null.mean()) / null.std():+.1f} | {rest_known(here):.0%}, {rest_known(there):.0%}")
+
+
+def line_rhythm():
+    pages = pages_of_paragraphs()
+    print(f"{sum(len(p) for page in pages for p in page)} lines on {len(pages)} pages, paragraph-first lines left out")
+    print("each cell: real / chance (z); chance = the page's own lines in random order\n")
+    head = "text | " + " | ".join(f"{d} apart" for d in LINE_DISTANCES) + "\n" + "---|" * (len(LINE_DISTANCES) + 1)
+
+    def row(name, found):
+        print(f"{name} | " + " | ".join(f"{r:.2f} ({z:+.1f})" for r, z in found.values()), flush=True)
+    openings = keyed(pages, lambda line: first_letter(line[0]))
+    print("## 10a Same opening letter\n" + head)
+    row("Voynich openings", rhythm(openings))
+    row("Voynich, chance keeps the neighbour avoidance", rhythm(openings, keep_neighbours=True))
+    for noise in (0, .5, .8):
+        row(f"control: two kinds in turn, {noise:.0%} noise", rhythm(planted(pages, noise)))
+    print("\n## 10b Same first letter in the other places of the line\n" + head)
+    for name, i in (("2nd word", 1), ("3rd word", 2), ("4th word", 3), ("last word", -1)):
+        long_enough = [[[line for line in p if len(line) > 4] for p in page] for page in pages]
+        row(name, rhythm(keyed(long_enough, lambda line, i=i: first_letter(line[i]))))
+    row("last word, final letter", rhythm(keyed(pages, lambda line: line[-1][-1])))
+    print("\n## 10c Shared words of the two lines, opening word left out\n" + head)
+    controls = [[reordered(p) for p in pages] for _ in range(LINE_SHUFFLES)]
+    found = {}
+    for d in LINE_DISTANCES:
+        null = np.array([matches(c, d, body_overlap) for c in controls])
+        real = matches(pages, d, body_overlap)
+        found[d] = real / null.mean(), (real - null.mean()) / null.std()
+    row("Voynich bodies", found)
+    print("\n## 10d Each opening letter")
+    opening_letters(pages)
+    print("\n## 10e Same opening letter by Currier language\n" + head)
+    language = {t.folio: t.L for t in tokens()}
+    for name in "AB":
+        row(name, rhythm(keyed(pages_of_paragraphs({folio for folio, spoken in language.items() if spoken == name}), lambda line: first_letter(line[0]))))
+
+
 def main():
+    if "--lines" in sys.argv:
+        line_rhythm()
+        return
     units, vlines = voynich()
     latin_words = "".join(latin()).split()
     tibetan_syllables = "".join(tibetan()).replace("_", " ").split()

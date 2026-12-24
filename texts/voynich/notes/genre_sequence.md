@@ -70,7 +70,7 @@ Each Chinese line's first character is replaced by the initial consonant of its 
 
 - (C) No Chinese genre alternates its line-opening sound either. Verse, dharani and Buddhist text repeat it on neighbouring lines (d1 positive). Medical prose is at chance.  
 - The Voynich avoids the same first letter on the next line and favours it two lines on. None of these Chinese genres does that, whether read in Hakka or in Dunhuang spelling.  
-- This is a property of the script or the text layout that the Chinese corpora do not share. Candidates: two alternating line types (a verse/commentary or question/answer layout), or a writing convention such as alternating line-start glyphs.  
+- Corrected 2026-12-24: the Voynich lines do not alternate either; they only avoid the opening letter of the line above (notes/grammar.md). No Chinese genre does that. It looks like a writing habit at the left margin, not two kinds of line.  
 
 ## Verdict  
 The genre matters for the patterns, not for the key. Formulaic religious and verse text shares the Voynich's X a X b frames. A Buddhist, dharani or verse model gives no variety a significant fit, although the test detects a true key at 30 % noise with z ≥ 9 in every genre. Old Uyghur and Dunhuang Tibetan letter readings drift slightly upward under verse, but stay inside the noise.  
