@@ -1,46 +1,71 @@
-# The number 17 in Europe, about 1200–1640 (C, web search 2026-12-24)  
-Asked by the user: 17 is the one sure number we have (f57v ring, 17 units written 4×). Where does 17 occur in Europe?  
+# Lists of 17 things in Europe, for the f57v ring (C, web search 2026-12-24)  
+The ring has 17 separate signs in fixed order, written 4×. So we look for lists of 17 things, not for the bare number (user, 2026-12-24). Three lists: the alphabet (Isidore), ten commandments + seven, the tarot trumps.  
 
-## ★ Isidore: an alphabet of 17 letters  
-Isidore of Seville, Etymologiae I (7th c., a standard reference book all through the Middle Ages). Latin checked at LacusCurtius. He gives the number twice:  
-- **Latin, I.iv.10:** "Decem et septem autem Latinis litteris vetus scriptura constabat. Unde et legitimae nominantur": A B C D E F G I L M N O P R S T U. H, K, Q, X, Y, Z are treated as additions or Greek loans.  
-- **Greek, I.iii.6:** Cadmus brought "decem et septem" letters from Phoenicia: Α Β Γ Δ Ε Ζ Ι Κ Λ Μ Ν Ο Π Ρ C Τ Φ. Palamedes added three, Simonides three more.  
-- The neighbouring sections name the inventors of the alphabets: Moses, Abraham (Syrian and Chaldean), Isis (Egypt), the Phoenicians, Carmentis (Latin).  
+## All lists beside the ring (by position only)  
+| slot | ring | EVA | Latin | Greek | commandments + gifts | or + deadly sins | trumps, Steele sermon |  
+|---|---|---|---|---|---|---|---|  
+| 1 | 󿐔 | o | A | Α | one God | | Bagatella |  
+| 2 | 󿐚 | l | B | Β | God's name | | Empress |  
+| 3 | 󿐉 | d | C | Γ | holy day | | Emperor |  
+| 4 | 󿐃 | r | D | Δ | honour parents | | Popess |  
+| 5 | 󿐛 | v | E | Ε | do not kill | | Pope |  
+| 6 | 󿐜 | x | F | Ζ | no adultery | | Temperance |  
+| 7 | 󿐢 | k | G | Ι | do not steal | | Love |  
+| 8 | 󿐄 | m | I | Κ | no false witness | | Chariot |  
+| 9 | 󿐠/󿐡 | f/p | L | Λ | neighbour's wife | | Strength |  
+| 10 | 󿑩 | @169;v | M | Μ | neighbour's goods | | Wheel |  
+| 11 | 󿐣 | t | N | Ν | sapientia, wisdom | superbia, pride | Hunchback |  
+| 12 | 󿐃 | r | O | Ο | intellectus, understanding | invidia, envy | Hanged Man |  
+| 13 | 󿑪 | @170 | P | Π | consilium, counsel | ira, anger | Death |  
+| 14 | 󿑫 | @171 | R | Ρ | fortitudo, strength | acedia, sloth | Devil |  
+| 15 | 󿐗 | y | S | C (Σ) | scientia, knowledge | avaritia, greed | Arrow |  
+| 16 | 󿐅/󿐌 | c | T | Τ | pietas, piety | gula, gluttony | Star |  
+| 17 | 󿑀 | @172 | U | Φ | timor Domini, fear of the Lord | luxuria, lust | Moon |  
 
-Why it fits f57v: the ring is a list of 17 single, separate letter-like signs in fixed order, not 17 of something else. An invented script by a learned European could have 17 "legitimate" letters for exactly this reason.  
+Commandments in the Augustinian (Catholic) order; gifts in the Vulgate order of Isaiah 11:2–3. The order of the sins varied; this one is from memory, only pride first and lust seventh are confirmed by the Tuscan manual below.  
 
-### Laid on the ring (by position only)  
-| slot | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |  
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|  
-| ring | 󿐔 | 󿐚 | 󿐉 | 󿐃 | 󿐛 | 󿐜 | 󿐢 | 󿐄 | 󿐠/󿐡 | 󿑩 | 󿐣 | 󿐃 | 󿑪 | 󿑫 | 󿐗 | 󿐅/󿐌 | 󿑀 |  
-| EVA | o | l | d | r | v | x | k | m | f/p | @169;v | t | r | @170 | @171 | y | c | @172 |  
-| Latin | A | B | C | D | E | F | G | I | L | M | N | O | P | R | S | T | U |  
-| Cadmus | Α | Β | Γ | Δ | Ε | Ζ | Ι | Κ | Λ | Μ | Ν | Ο | Π | Ρ | C | Τ | Φ |  
+## 1. Isidore: an alphabet of 17 letters  
+Etymologiae I (7th c., a standard reference book all through the Middle Ages; Latin checked at LacusCurtius).  
+- **Latin, I.iv.10:** "Decem et septem autem Latinis litteris vetus scriptura constabat. Unde et legitimae nominantur". H, K, Q, X, Y, Z are treated as additions or Greek loans.  
+- **Greek, I.iii.6:** Cadmus brought "decem et septem" letters from Phoenicia. Palamedes added three, Simonides three more.  
+- **Side by side the two lists agree in 13 of 17 places** (counting C/Γ): 1–5 and 9–16. Only 6 F/Ζ, 7 G/Ι, 8 I/Κ and 17 U/Φ differ.  
+- The neighbouring sections name the inventors: Moses, Abraham (Syrian and Chaldean), Isis (Egypt), the Phoenicians, Carmentis (Latin).  
+- For: 󿐔 = A, first and commonest sign; 󿐗 = S, commonest word ending (the Latin 9-shaped sign also stands for -us).  
+- Against as a key to the running text: E would be 󿐛, and M, P, R, U signs almost absent from the text; 󿐃 (or a lookalike) stands in two slots. At most an alphabet list or dial.  
 
-- For: 󿐔 = A, the first and commonest sign; 󿐗 = S, the commonest word ending (the Latin 9-shaped sign also stands for -us).  
-- Against as a key to the running text: E would be 󿐛 and M, P, R, U would be signs almost absent from the text; 󿐃 (or a lookalike) stands in two slots. So at most an alphabet list or dial, not a simple letter-for-letter key.  
-- Open: why four copies. Guess: one per figure in the centre.  
+## 2. Ten commandments + seven  
+- **+ seven gifts of the Holy Spirit = 17, counted as such:** Augustine, Tractate 122 on John (checked): law 10 + Spirit 7 = 17, and 1+2+…+17 = the 153 fish. Gregory, Homily 24 on the Gospels: (10 + 7) × 3 × 3 = 153 (via a secondary page).  
+- **+ seven deadly sins, never found counted as 17, but the everyday list:** the examination of conscience for confession. A Tuscan(?) manual of about 1400–1450, exactly the Voynich's time, opens with the rubrics "De dieci comandamenti della leggie", "De septe pecchati mortali"; the senses, articles of faith, virtues and gifts follow. Durkin (1997) has Middle English forms in the same order, according to search excerpts.  
+- **As diagrams:** Speculum theologiae (late 13th c. on; Beinecke MS 416, Arundel 83, UPenn 2243). The commandments stand in a table with the ten plagues and ten abuses; the seven gifts on a **wheel** with petitions, sacraments, virtues, vices. Same picture set, but no single wheel with all 17 found.  
 
-## Other occurrences  
-| 17 | source | status |  
-|---|---|---|  
-| 10 commandments + 7 gifts of the Spirit; 1+2+…+17 = 153 fish (John 21) | Augustine, Tractate 122 on John | checked |  
-| Flood begins on the 17th of the 2nd month | Genesis 7:11 | checked; the Vulgate has the ark land on the 27th (from memory) |  
-| Osiris dies on the 17th, when the full moon visibly ends; Pythagoreans abhor 17, which separates 16 and 18 | Plutarch, Isis and Osiris 42 | checked; Greek text, so of little reach in the Latin West before the Renaissance (from memory) |  
-| Death number: XVII = VIXI "I have lived" | Pietro Bongo, 1584 | via a blog; no earlier source found |  
-| Tarot trump 17: the Moon in the Steele sermon (later 15th c.), the Star in the later Marseille order | Steele 1900 | number checked for the sermon |  
-| 17 men rise from the dead, each given one letter of God's Greatest Name | al-Mughira's sect, Iraq, 8th c. (Tucker 2007) | from search excerpts; no way into Europe found |  
-| 17 as base of the balance (1+3+5+8), alchemy | Jabir ibn Hayyan | Arabic; no Latin transmission found |  
-| Greek consonants: 9 mutes + 8 semivowels, beside 7 vowels | Dionysius Thrax (via Barry) | from search excerpts |  
+What fits the ring (seen after the fact, no test):  
+- The seam 10 | 7 falls right after 󿑩, the composite sign found nowhere surely outside the ring. It contains 󿐛, the sign of slot 5: two tables of five would be marked at 5 and 10.  
+- The two slots where the copies differ, 9 and 16, are both places where the lists themselves waver: Exodus and Deuteronomy swap house and wife in the coveting commandments (9/10); pietas (gift 6) is an addition of the Greek and Latin Bible, the Hebrew has "fear of the Lord" twice (from memory).  
+- @170, @171, @172, three of the rare signs, all lie in the last seven.  
 
-Not found: a medieval circle divided into 17, a charm or ritual using 17, an entry text for 17 in the Handwörterbuch des deutschen Aberglaubens (only the cross-reference "siebzehn s. Zahlen B 17").  
+Against: why four copies is unexplained, the commandments are usually split 3 + 7, not 5 + 5, and nothing in the drawings of f57v shows Moses, tablets or doves.  
+
+## 3. Tarot  
+- **No list of 17 found.** The Steele sermon (later 15th c.) has 21 trumps + the Fool; 17 is only one place in it, the Moon. In the later Marseille order it is the Star. Cutting the list at 17 drops Sun, Angel, Justice and World.  
+- **Seventeen cards survive of the "Charles VI" pack** (15 trumps, Fool, one Valet): an accident of survival, no list.  
+- **4 suits × 17 cards = 68:** the ring's layout looks like a pack, but no such pack found. Known: 4 × 13 (John of Rheinfelden 1377), 4 × 15 (same treatise), 4 × 16 without the trumps (Cary-Yale, 1440s).  
+- **Nearest in time:** the pack devised by Marziano da Tortona for Filippo Maria Visconti, Milan, about 1418–25: **16 gods in 4 groups of 4**: Virtues (eagle) Jupiter Apollo Mercury Hercules; Riches (phoenix) Juno Neptune Mars Aeolus; Virginities (turtledove) Pallas Diana Vesta Daphne; Pleasures (dove) Venus Bacchus Ceres Cupid. One short of 17.  
+- Trumps are first recorded about 1440 (from memory), after the parchment date 1404–38.  
+
+## Dropped (only a number, no list)  
+Flood on the 17th, death of Osiris, XVII = VIXI, Jabir's balance, the 17 raised men of al-Mughira.  
 
 ## Sources  
 - https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/1*.html  
 - https://www.newadvent.org/fathers/1701122.htm  
-- https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/C.html  
+- https://www.defendingthebride.com/ss/fish/father.html  
+- https://www.textmanuscripts.com/medieval/confessione-manual-confession-60583  
+- http://digital.library.leeds.ac.uk/341/1/LSE_1997_pp19-56_Durkin_article.pdf  
+- https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms416.htm  
+- https://brbl-archive.library.yale.edu/exhibitions/speculum/  
+- https://muse.jhu.edu/article/1005672  
+- https://www.thelatinlibrary.com/bible/isaiah.shtml  
 - https://www.tarock.info/steele.htm  
-- https://ludustriumphorum.blogspot.com/  
-- https://dokumen.pub/mahdis-and-millenarians-shiite-extremists-in-early-muslim-iraq-0521883849-9780521883849-9780511371424.html  
-- https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan  
-- https://idoc.pub/documents/the-greek-qabalah-alphabetical-mysticism-and-numerology-in-the-ancient-world-8x4e5exk0y43  
+- http://trionfi.com/analyses-michelino-deck  
+- https://tarotwheel.net/history/tarot%20development/the%20visconti%20di%20modrone.html  
+- https://forum.tarothistory.com/viewtopic.php?t=1154  

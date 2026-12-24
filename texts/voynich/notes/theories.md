@@ -44,7 +44,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Taurus pages: shor 'bull' and alef 'ox'](theories/taurus_shor_alef.md): char/shar labels and the only alef words sit on the Taurus pages  
 
 ## f57v ring  
-- [17 in Europe](theories/seventeen_europe.md): Isidore's 17 "legitimate" Latin letters and Cadmus' 17 Greek letters; also 10 + 7, Flood, death number  
+- [lists of 17 in Europe](theories/seventeen_europe.md): Isidore's 17 Latin and 17 Greek letters; ten commandments + seven gifts or deadly sins (seam after 󿑩); tarot has no list of 17  
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
 - [Chinese sets of 18](theories/eighteen_chinese.md): hou of a season, star names, yarrow oracle against the ring  
 - [72 names of God](theories/f57v_72_names.md): 4 × 18 = 72 as on the Sigillum Dei's ring of 72 single letters; but that ring does not repeat in quarters, so f57v could only be an index to 72 names  
