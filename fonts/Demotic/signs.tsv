@@ -1,0 +1,161 @@
+codepoint	character	sign	hieroglyph	note
+U+102600	􂘀	ꜣ		uniliteral phonogram for ꜣ.
+U+102601	􂘁	ꜣ-2		uniliteral phonogram for ꜣ.
+U+102602	􂘂	j		uniliteral phonogram for j.
+U+102603	􂘃	j-2		uniliteral phonogram for j and ḥ.
+U+102604	􂘄	j-3		uniliteral phonogram for j.
+U+102605	􂘅	e		uniliteral phonogram for e.
+U+102606	􂘆	ꜥ		uniliteral phonogram for ꜥ.
+U+102607	􂘇	ꜥ-2		uniliteral phonogram for ꜥ.
+U+102608	􂘈	ꜥ-3		uniliteral phonogram for ꜥ.
+U+102609	􂘉	y		uniliteral phonogram for y.
+U+10260A	􂘊	w		uniliteral phonogram for w.
+U+10260B	􂘋	w-2		uniliteral phonogram for w.
+U+10260C	􂘌	w-3		uniliteral phonogram for w.
+U+10260D	􂘍	w-4		uniliteral phonogram for w.
+U+10260E	􂘎	b		uniliteral phonogram for b.
+U+10260F	􂘏	b-2		uniliteral phonogram for b.
+U+102610	􂘐	p		uniliteral phonogram for p.
+U+102611	􂘑	p-2		uniliteral phonogram for p.
+U+102612	􂘒	f		uniliteral phonogram for f.
+U+102613	􂘓	f-2		uniliteral phonogram for f.
+U+102614	􂘔	m		uniliteral phonogram for m.
+U+102615	􂘕	m-2		uniliteral phonogram for m.
+U+102616	􂘖	n		uniliteral phonogram for n.
+U+102617	􂘗	n-2		uniliteral phonogram for n.
+U+102618	􂘘	r		uniliteral phonogram for r.
+U+102619	􂘙	r-2		uniliteral phonogram for r.
+U+10261A	􂘚	r-3		uniliteral phonogram for r.
+U+10261B	􂘛	r-4		uniliteral phonogram for r.
+U+10261C	􂘜	r-5		uniliteral phonogram for r.
+U+10261D	􂘝	l		uniliteral phonogram for l.
+U+10261E	􂘞	h		uniliteral phonogram for h.
+U+10261F	􂘟	ḥ		uniliteral phonogram for ḥ.
+U+102620	􂘠	ḥ-2		uniliteral phonogram for ḥ.
+U+102621	􂘡	ḥ-3		uniliteral phonogram for ḥ and for s when used as a pronoun.
+U+102622	􂘢	ḫ		uniliteral phonogram for ḫ.
+U+102623	􂘣	h̭		uniliteral phonogram for h̭.
+U+102624	􂘤	h̭-2		uniliteral phonogram for h̭.
+U+102625	􂘥	ẖ		uniliteral phonogram for ẖ.
+U+102626	􂘦	ẖ-2		uniliteral phonogram for ẖ.
+U+102627	􂘧	s		uniliteral phonogram for s.
+U+102628	􂘨	s-2		uniliteral phonogram for s.
+U+102629	􂘩	s-3		uniliteral phonogram for s.
+U+10262A	􂘪	s-4		uniliteral phonogram for s.
+U+10262B	􂘫	s-5		uniliteral phonogram for s.
+U+10262C	􂘬	š		uniliteral phonogram for š.
+U+10262D	􂘭	š-2		uniliteral phonogram for š.
+U+10262E	􂘮	š-3		uniliteral phonogram for š.
+U+10262F	􂘯	q		uniliteral phonogram for q.
+U+102630	􂘰	k		uniliteral phonogram for k.
+U+102631	􂘱	g		uniliteral phonogram for g.
+U+102632	􂘲	g-2		uniliteral phonogram for g.
+U+102633	􂘳	t		uniliteral phonogram for t.
+U+102634	􂘴	t-2		uniliteral phonogram for t. Also used as one common variation of glyph D54.
+U+102635	􂘵	t-3		uniliteral phonogram for t.
+U+102636	􂘶	d		uniliteral phonogram for d and biliteral phonogram for nt.
+U+102637	􂘷	ṱ		uniliteral phonogram for ṱ.
+U+102638	􂘸	ṱ-2		uniliteral phonogram for ṱ.
+U+102639	􂘹	ṱ-3		uniliteral phonogram for ṱ.
+U+10263A	􂘺	ṯ		uniliteral phonogram for ṯ and ideogram for ṯꜣj ‘to take’.
+U+10263B	􂘻	ḏ		uniliteral phonogram for ḏ.
+U+10263C	􂘼	ḏ-2		uniliteral phonogram for ḏ.
+U+10263D	􂘽	ḏ-3		uniliteral phonogram for ḏ.
+U+102680	􂚀	ꜣbt		
+U+102681	􂚁	jn-2		
+U+102682	􂚂	ꜥꜣ		
+U+102683	􂚃	ꜥꜥ		
+U+102684	􂚄	ꜥwy		
+U+102685	􂚅	ꜥf		
+U+102686	􂚆	ꜥ.w.s		
+U+102687	􂚇	wꜥb		
+U+102688	􂚈	wꜥb-2		
+U+102689	􂚉	wꜥb-Z1	𓏤	
+U+10268A	􂚊	wp-2		
+U+10268B	􂚋	wr		
+U+10268C	􂚌	w-Y1	𓏛	
+U+10268D	􂚍	bn		
+U+10268E	􂚎	bk		
+U+10268F	􂚏	pr		
+U+102690	􂚐	pr-2		
+U+102691	􂚑	pr-ꜥꜣ		
+U+102692	􂚒	pt		
+U+102693	􂚓	mw		
+U+102694	􂚔	nb		
+U+102695	􂚕	nb-2		
+U+102696	􂚖	nb-3		
+U+102697	􂚗	nb-4		
+U+102698	􂚘	nf		
+U+102699	􂚙	ns		
+U+10269A	􂚚	ns-2		
+U+10269B	􂚛	nkt		
+U+10269C	􂚜	nkt-Y1	𓏛	
+U+10269D	􂚝	ng		
+U+10269E	􂚞	ntr		
+U+10269F	􂚟	niwt		niwt/O49
+U+1026A0	􂚠	rmṯ		
+U+1026A1	􂚡	rt		
+U+1026A2	􂚢	ḥwt		
+U+1026A3	􂚣	ḥrj		
+U+1026A4	􂚤	ḥt		
+U+1026A5	􂚥	ẖn		
+U+1026A6	􂚦	ẖt		Used as a phonogram for both ẖt and mꜣꜥ, but not for sn, which scribes almost always distinguish from this character in some way or another.
+U+1026A7	􂚧	sn		Used as a phonogram for sn, but not for ẖt or mꜣꜥ, which scribes almost always distinguish from this character in some way or another.
+U+1026A8	􂚨	sn-2		
+U+1026A9	􂚩	sr		
+U+1026AA	􂚪	šr		Also the standard form of signs A17, A19, A24, and A26.
+U+1026AB	􂚫	šr-2		
+U+1026AC	􂚬	kꜣ		uniliteral phonogram for k and biliteral phonogram for kꜣ.
+U+1026AD	􂚭	km		
+U+1026AE	􂚮	kš		
+U+1026AF	􂚯	gš		
+U+1026B0	􂚰	tf		
+U+1026B1	􂚱	tr		
+U+1026B2	􂚲	tš		
+U+1026B3	􂚳	ṯꜣw		
+U+1026B4	􂚴	ḏj		uniliteral phonogram for d and biliteral phonogram/ideogram for ḏj ‘to give’.
+U+102700	􂜀	A1	𓀀	
+U+102701	􂜁	A1-Z2	𓀀𓏥	
+U+102702	􂜂	A2	𓀁	
+U+102703	􂜃	A2-2	𓀁	
+U+102704	􂜄	A7	𓀉	
+U+102705	􂜅	A14	𓀐	
+U+102706	􂜆	A28	𓀠	
+U+102707	􂜇	D6	𓁻	
+U+102708	􂜈	D40	𓂡	
+U+102709	􂜉	D40-2	𓂡	Used as both a variant of D40 and a variant of km.
+U+10270A	􂜊	D53	𓂺	
+U+10270B	􂜋	D53-2	𓂺	
+U+10270C	􂜌	D53-3	𓂺	
+U+10270D	􂜍	D54	𓂻	
+U+10270E	􂜎	F27	𓄛	
+U+10270F	􂜏	F27-2	𓄛	
+U+102710	􂜐	F51	𓄹	
+U+102711	􂜑	G7	𓅆	
+U+102712	􂜒	G38	𓅬	
+U+102713	􂜓	G38-2	𓅬	
+U+102714	􂜔	G38-3	𓅬	
+U+102715	􂜕	H8	𓆇	
+U+102716	􂜖	H8-2	𓆇	
+U+102717	􂜗	H8-3	𓆇	
+U+102718	􂜘	L2	𓆤	
+U+102719	􂜙	M2	𓆰	
+U+10271A	􂜚	M9	𓆸	
+U+10271B	􂜛	N14	𓇼	
+U+10271C	􂜜	N15	𓇽	
+U+10271D	􂜝	N34	𓈔	
+U+10271E	􂜞	N36-N23	𓈘𓈇	
+U+10271F	􂜟	O39	𓊌	
+U+102720	􂜠	T14-N25	𓌙𓈉	
+U+102721	􂜡	T30	𓌪	
+U+102722	􂜢	V11A	𓍹	
+U+102723	􂜣	V11B	𓍺	
+U+102724	􂜤	W24	𓏌	
+U+102725	􂜥	Y1	𓏛	
+U+102726	􂜦	Z1	𓏤	determinative Z1.
+U+102727	􂜧	Z2	𓏥	
+U+102728	􂜨	Z3	𓏪	determinative Z3 (plural marking/phonogram for w).
+U+102729	􂜩	Z3A	𓏫	
+U+10272A	􂜪	Z3A-3	𓏫	
+U+10272B	􂜫	Z3A-4	𓏫	
+U+10272C	􂜬	Z5-N5	𓏯𓇳	
