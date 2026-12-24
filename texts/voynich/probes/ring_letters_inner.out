@@ -1,0 +1,62 @@
+
+== f57v innermost ring: 13 readable neighbour pairs; vowel/consonant changes and different vowels per offset
+  0 AEBDI.CPTL.SBGFBDR changes 2 vowels 3  <- own line
+  1 UDACG.BOSI.RAFEACP changes 10 vowels 5  <- line before
+  2 TCUBF.ANRG.PUEDUBO changes 8 vowels 4
+  3 SBTAE.UMPF.OTDCTAN changes 5 vowels 4
+  4 RASUD.TLOE.NSCBSUM changes 7 vowels 4
+  5 PURTC.SIND.MRBARTL changes 6 vowels 3
+  6 OTPSB.RGMC.LPAUPSI changes 4 vowels 4
+  7 NSORA.PFLB.IOUTORG changes 6 vowels 4
+  8 MRNPU.OEIA.GNTSNPF changes 1 vowels 5
+  9 LPMOT.NDGU.FMSRMOE changes 4 vowels 3
+ 10 IOLNS.MCFT.ELRPLND changes 2 vowels 3
+ 11 GNIMR.LBES.DIPOIMC changes 8 vowels 3
+ 12 FMGLP.IADR.CGONGLB changes 3 vowels 3
+ 13 ELFIO.GUCP.BFNMFIA changes 5 vowels 5
+ 14 DIEGN.FTBO.AEMLEGU changes 7 vowels 5
+ 15 CGDFM.ESAN.UDLIDFT changes 6 vowels 4
+ 16 BFCEL.DRUM.TCIGCES changes 8 vowels 3
+random letter assignments with >= 10 changes: 0.023
+
+== f66r column: 20 readable neighbour pairs; vowel/consonant changes and different vowels per offset
+  0 SA..SCAL.F.C.SLLSAC.LTUFNA.BDNAFLC changes 10 vowels 2  <- own line
+  1 RU..RBUI.E.B.RIIRUB.ISTEMU.ACMUEIB changes 13 vowels 4  <- line before
+  2 PT..PATG.D.A.PGGPTA.GRSDLT.UBLTDGA changes 5 vowels 2
+  3 OS..OUSF.C.U.OFFOSU.FPRCIS.TAISCFU changes 11 vowels 4
+  4 NR..NTRE.B.T.NEENRT.EOPBGR.SUGRBET changes 8 vowels 3
+  5 MP..MSPD.A.S.MDDMPS.DNOAFP.RTFPADS changes 4 vowels 2
+  6 LO..LROC.U.R.LCCLOR.CMNUEO.PSEOUCR changes 8 vowels 3
+  7 IN..IPNB.T.P.IBBINP.BLMTDN.ORDNTBP changes 6 vowels 2
+  8 GM..GOMA.S.O.GAAGMO.AILSCM.NPCMSAO changes 8 vowels 3
+  9 FL..FNLU.R.N.FUUFLN.UGIRBL.MOBLRUN changes 10 vowels 3
+ 10 EI..EMIT.P.M.ETTEIM.TFGPAI.LNAIPTM changes 9 vowels 3
+ 11 DG..DLGS.O.L.DSSDGL.SEFOUG.IMUGOSL changes 9 vowels 4
+ 12 CF..CIFR.N.I.CRRCFI.RDENTF.GLTFNRI changes 6 vowels 2
+ 13 BE..BGEP.M.G.BPPBEG.PCDMSE.FISEMPG changes 10 vowels 2
+ 14 AD..AFDO.L.F.AOOADF.OBCLRD.EGRDLOF changes 8 vowels 3
+ 15 UC..UECN.I.E.UNNUCE.NABIPC.DFPCINE changes 13 vowels 4
+ 16 TB..TDBM.G.D.TMMTBD.MUAGOB.CEOBGMD changes 6 vowels 4
+random letter assignments with >= 13 changes: 0.047
+
+== f49v column: 9 readable neighbour pairs; vowel/consonant changes and different vowels per offset
+  0 LADS.EG.LA.S.E.LA.S.ECS.GS changes 6 vowels 2  <- own line
+  1 IUCR.DF.IU.R.D.IU.R.DBR.FR changes 1 vowels 2  <- line before
+  2 GTBP.CE.GT.P.C.GT.P.CAP.EP changes 4 vowels 2
+  3 FSAO.BD.FS.O.B.FS.O.BUO.DO changes 3 vowels 3
+  4 ERUN.AC.ER.N.A.ER.N.ATN.CN changes 7 vowels 3
+  5 DPTM.UB.DP.M.U.DP.M.USM.BM changes 2 vowels 1
+  6 COSL.TA.CO.L.T.CO.L.TRL.AL changes 6 vowels 2
+  7 BNRI.SU.BN.I.S.BN.I.SPI.UI changes 3 vowels 2
+  8 AMPG.RT.AM.G.R.AM.G.ROG.TG changes 5 vowels 2
+  9 ULOF.PS.UL.F.P.UL.F.PNF.SF changes 5 vowels 2
+ 10 TINE.OR.TI.E.O.TI.E.OME.RE changes 9 vowels 3
+ 11 SGMD.NP.SG.D.N.SG.D.NLD.PD changes 0 vowels 0
+ 12 RFLC.MO.RF.C.M.RF.C.MIC.OC changes 4 vowels 2
+ 13 PEIB.LN.PE.B.L.PE.B.LGB.NB changes 4 vowels 2
+ 14 ODGA.IM.OD.A.I.OD.A.IFA.MA changes 8 vowels 3
+ 15 NCFU.GL.NC.U.G.NC.U.GEU.LU changes 3 vowels 2
+ 16 MBET.FI.MB.T.F.MB.T.FDT.IT changes 4 vowels 2
+random letter assignments with >= 1 changes: 0.958
+
+== all lists: changes per offset [18, 24, 17, 19, 22, 12, 18, 15, 14, 19, 20, 17, 13, 19, 23, 22, 18]; line before 24, random >= 0.104

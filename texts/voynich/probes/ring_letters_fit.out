@@ -1,0 +1,99 @@
+
+== upright only
+  1 o    O 3.0  Omicron 3.0  0 3.0  Samekh 2.8  Sigma 1.0  Q 0.8  C 0.8  Theta 0.8  D 0.5
+  2 l    X 2.0  R 1.8  Alpha 1.5  Chi 1.5  4 1.2  8 1.2  A 1.0  Rho 1.0  Gamma 1.0
+  3 d    8 3.0  S 1.5  B 1.5  Beta 1.2  G 1.0  Theta 1.0  D 0.5  Xi 0.5  Delta 0.5
+  4 r1   2 3.0  Z 1.8  R 1.0  Q 1.0  Zeta 1.0  S 0.5  P 0.5  Rho 0.5  Xi 0.5
+  5 v    Lambda 3.0  7 2.0  A 1.5  1 1.0  Gimel 0.8  U 0.5  L 0.5  N 0.5  Alpha 0.5
+  6 x    Lambda 2.0  T 1.8  Tau 1.8  X 1.0  A 1.0  Y 1.0  Pi 1.0  Upsilon 1.0  I 0.8
+  7 k    Het 2.0  Pi 1.8  H 1.5  Tav 1.2  P 1.0  F 1.0  Eta 1.0  N 0.8  M 0.8
+  8 m    S 1.2  G 1.0  Lamed 1.0  Y 0.8  F 0.8  8 0.8  Ayin 0.8  P 0.5  I 0.5
+  9 f/p  4 1.2  Psi 1.0  F 0.8  T 0.8  X 0.8  Phi 0.8  Alef 0.8  P 0.5  Chi 0.5
+ 10 L9v  M 1.0  Omega 1.0  Shin 1.0  N 0.5  A 0.5  L 0.5  U 0.5  R 0.5  Lambda 0.5
+ 11 t    Pi 2.0  H 1.5  Het 1.2  4 1.0  Tav 1.0  P 0.8  F 0.8  Q 0.8  Phi 0.8
+ 12 r2   2 2.8  Z 1.5  Zeta 1.0  R 0.8  S 0.8  Q 0.8  9 0.8  Lamed 0.8  P 0.5
+ 13 @170 Z 1.2  L 1.0  Zeta 0.8  2 0.8  Nun 0.8  Lamed 0.8  S 0.5  I 0.5  Sigma 0.5
+ 14 @171 F 1.0  P 0.8  R 0.8  Phi 0.8  Qof 0.8  H 0.5  K 0.5  M 0.5  Pi 0.5
+ 15 y    9 2.5  Resh 1.2  Kaf 1.0  Vav 1.0  Q 0.8  G 0.8  Rho 0.8  Sigma 0.8  7 0.8
+ 16 c    Gamma 2.0  C 1.5  Sigma 1.0  7 1.0  R 0.8  T 0.8  Resh 0.8  Dalet 0.8  L 0.5
+ 17 @172 Y 2.2  Upsilon 2.0  Ayin 1.5  T 1.0  Tau 1.0  Gamma 1.0  U 0.8  R 0.8  X 0.8
+
+alphabet             best run offset dir  luck  share | in order  luck  share
+Isidore 17 both         10.25    16    1   9.95  0.383 |   13.25  12.66  0.343
+Isidore 17 Latin         7.75    16    1   7.79  0.511 |    9.25  10.24  0.835
+Isidore 17 Greek         7.25    16    1   7.43  0.558 |   12.00  10.63  0.185
+Latin 23                 8.00    13    1   8.61  0.731 |   11.75  12.62  0.752
+Greek 24                 7.00     5    1   7.37  0.645 |   13.25  12.13  0.234
+Greek 24 + Digamma       7.00     6    1   7.36  0.631 |   13.25  12.18  0.245
+Hebrew 22                5.75    21    1   5.60  0.426 |    9.25   8.95  0.421
+digits 0-9               9.25     0   -1   8.96  0.396 |   11.25  10.05  0.244
+Isidore, own line: 5.75, luck 5.27, share 0.379; by slot 0.0 0.2 0.0 0.2 0.0 0.2 0.0 0.5 0.0 1.0 0.5 0.0 0.0 0.8 0.8 0.8 0.8
+Isidore, line before: 10.25, luck 5.25, share 0.019; by slot 0.2 1.5 1.5 0.0 0.5 0.0 1.0 1.0 0.0 0.5 0.5 0.0 0.0 0.8 0.8 1.0 1.0
+
+== quarter turns and mirror images allowed
+  1 o    O 3.0  Omicron 3.0  0 3.0  Samekh 2.8  Sigma 1.2  C 1.0  Theta 1.0  D 0.8  Q 0.8
+  2 l    Alpha 2.8  4 2.2  X 2.0  Chi 2.0  R 1.8  Gamma 1.8  8 1.5  A 1.2  K 1.0
+  3 d    8 3.0  S 1.5  B 1.5  G 1.5  Beta 1.2  Theta 1.2  Delta 1.0  Samekh 1.0  Omega 0.8
+  4 r1   2 3.0  Z 2.0  R 1.2  Zeta 1.2  7 1.2  S 1.0  Q 1.0  Rho 0.8  3 0.8
+  5 v    Lambda 3.0  7 2.5  U 2.2  A 2.0  L 2.0  Gamma 2.0  C 1.2  Alpha 1.0  Upsilon 1.0
+  6 x    Y 2.2  Upsilon 2.2  Lambda 2.0  T 1.8  Tau 1.8  K 1.5  A 1.5  Kappa 1.5  Psi 1.2
+  7 k    Pi 2.0  Het 2.0  H 1.5  Tav 1.5  F 1.2  Eta 1.2  N 1.0  P 1.0  M 1.0
+  8 m    S 1.8  Lamed 1.5  Y 1.0  G 1.0  F 1.0  9 1.0  5 1.0  Psi 0.8  Zeta 0.8
+  9 f/p  F 1.5  4 1.5  X 1.0  Phi 1.0  Psi 1.0  T 0.8  Lamed 0.8  Alef 0.8  8 0.8
+ 10 L9v  M 1.5  Omega 1.5  Shin 1.5  N 1.2  Mu 1.0  L 0.8  U 0.8  Tet 0.8  Mem 0.8
+ 11 t    Pi 2.0  H 1.5  Het 1.5  F 1.0  4 1.0  Tav 1.0  P 0.8  M 0.8  Q 0.8
+ 12 r2   2 2.8  Z 2.0  S 1.5  Zeta 1.2  Lamed 1.2  Q 1.0  G 1.0  5 1.0  9 1.0
+ 13 @170 Z 2.0  N 1.5  Zeta 1.5  S 1.2  Nun 1.2  L 1.0  Nu 1.0  2 1.0  Lamed 1.0
+ 14 @171 P 1.0  F 1.0  Phi 1.0  8 1.0  Qof 1.0  R 0.8  H 0.5  K 0.5  M 0.5
+ 15 y    9 2.8  C 2.0  Rho 2.0  6 2.0  Sigma 1.8  G 1.5  Q 1.2  P 1.2  Kaf 1.2
+ 16 c    Gamma 2.8  L 2.5  7 2.2  Resh 2.2  C 2.0  Kaf 1.8  U 1.5  Dalet 1.5  Vav 1.5
+ 17 @172 Y 2.8  Upsilon 2.8  T 2.2  Tau 2.2  Lambda 2.2  Gamma 2.0  Ayin 1.8  Tsadi 1.5  K 1.2
+
+alphabet             best run offset dir  luck  share | in order  luck  share
+Isidore 17 both         15.25    16    1  13.69  0.151 |   18.50  16.77  0.152
+Isidore 17 Latin        11.00     3   -1  11.00  0.482 |   13.75  14.17  0.636
+Isidore 17 Greek        11.50    16    1   9.94  0.146 |   16.75  13.69  0.050
+Latin 23                10.75     2   -1  11.69  0.780 |   16.25  16.91  0.671
+Greek 24                 9.25     2    1  10.00  0.717 |   17.25  15.76  0.197
+Greek 24 + Digamma       9.50    15    1   9.97  0.634 |   17.25  15.81  0.204
+Hebrew 22                7.25    21    1   7.66  0.677 |   12.50  11.84  0.308
+digits 0-9              13.50     0   -1  11.84  0.157 |   12.75  12.35  0.414
+Isidore, own line: 7.50, luck 7.74, share 0.530; by slot 0.0 0.2 0.0 0.2 0.0 0.2 0.0 0.5 0.0 1.5 0.5 0.0 0.0 0.8 1.8 1.0 0.8
+Isidore, line before: 15.25, luck 7.71, share 0.009; by slot 0.2 2.8 1.5 0.0 0.5 0.0 1.2 1.0 0.0 0.8 0.8 0.0 0.0 1.0 2.0 1.2 2.2
+
+== blind one-to-one matching; 'before' = line before, the favourite
+  1 o     before UΦ: OΟ 3 plain circle | OΟ 3 Plain circle O | OΟ 3 Plain circle O | OΟ 3 small circle is O
+  2 l     before AΑ: *AΑ 2 small loop with crossing legs, cursive alpha | *AΑ 2 Cursive alpha ribbon, loop with crossing ends | *AΑ 2 Ribbon loop with crossed legs, like cursive alpha | *AΑ 2 crossed loop like turned alpha
+  3 d     before BΒ: *BΒ 3 two stacked closed bowls: B | *BΒ 3 Two stacked bowls of B, closed as 8 | *BΒ 3 Closed double bowl, B as 8 | *BΒ 3 figure eight is B or beta
+  4 r1    before CΓ: RΡ 2 2-shaped round r (r rotunda) | RΡ 1 Round r or rho bowl with short leg | RΡ 1 2-shape like round r (r rotunda) | RΡ 1 r rotunda shape with rho-like loop
+  5 v     before DΔ: LΛ 3 plain Lambda | LΛ 3 Plain capital Lambda | LΛ 3 Exact Lambda | LΛ 3 caret is capital lambda
+  6 x     before EΕ: TΤ 2 top bar on short stem, T with split foot | TΤ 2 T bar and stem, foot split in two | TΤ 2 Horizontal bar on stem, T with split foot | TΤ 2 T crossbar with splayed legs
+  7 k     before FΖ: NΝ 2 two stems joined by connecting stroke, N | NΝ 2 Two stems with connecting stroke, N | PΠ 2 Two legs joined by bar, Pi with P loop | PΠ 3 two legs with bowl: Pi joined P
+  8 m     before GΙ: DΔ 2 small triangle with looped ascender: Delta with d | DΔ 1 Small triangle Delta with looped d ascender | DΔ 1 Small triangle on looped stroke, like delta | DΔ 2 looped delta with flourished tail
+  9 f/p   before IΚ: FΖ 1 crossed stem with sweeping top arm, like cursive F | UΦ 1 Vertical stroke crossing loop, like Phi | UΦ 1 Loop crossed by vertical stem, like phi | UΦ 2 crossed stroke with loops resembles phi
+ 10 L9v   before LΛ: MΜ 2 joined arches ending in pointed M peak | MΜ 2 Wide sign with M-like peaks, joined strokes | MΜ 1 Wide compound with several peaks, like M | MΜ 1 multiple humps suggest M joined with mu
+ 11 t     before MΜ: PΠ 3 two stems under bar with P loops: Pi plus P | PΠ 2 Two stems joined on top, P loop: Pi | NΝ 1 Two verticals joined, N with looped heads | FΖ 1 flag like F plus loop on two stems
+ 12 r2    before NΝ: EΕ 0 two-part curve, mirrored epsilon; weak, by elimination | SC 1 Reversed S, two opposed curves | SC 1 Double curve, mirrored S | EΕ 1 curl with loop like epsilon
+ 13 @170  before OΟ: SC 1 angular zigzag, flattened S or Sigma | FΖ 2 Z shape with angular strokes, dot added | FΖ 1 Angular zigzag like flattened Z, dot added | GΙ 1 stroke with dot like dotted iota
+ 14 @171  before PΠ: UΦ 1 looped stroke crossing a stem, like ornamented cursive phi | EΕ 0 Looped cursive E with ornaments; mainly by elimination | EΕ 0 Leftover; stacked loops perhaps ornamented cursive epsilon | NΝ 0 ornate ligature, assigned by elimination
+ 15 y     before RΡ: GΙ 2 9-shape, small g with tail | GΙ 2 Small g as 9, bowl with descending tail | GΙ 1 9-shape like small g with open tail | SC 1 simple curl like C or sigma
+ 16 c     before SC: CΓ 3 horizontal bar with short left descender: Gamma | CΓ 2 Angular C, long top bar like Gamma | CΓ 2 Hook with top bar, Gamma and C joined | CΓ 2 small angle like gamma or C
+ 17 @172  before TΤ: IΚ 1 stem with two branches, simplified K | IΚ 1 K without upper stem, tilted: stroke with branching arm | IΚ 2 Stem with oblique arm, reduced K | IΚ 2 stem with arms like kappa
+hits per step (luck: 1 per judge and step), step -1 = line before:
+    0 [1, 1, 2, 2] sum 6
+    1 [0, 0, 0, 0] sum 0
+    2 [2, 1, 0, 0] sum 3
+    3 [1, 1, 1, 0] sum 3
+    4 [3, 3, 2, 2] sum 10
+    5 [0, 0, 0, 0] sum 0
+    6 [0, 0, 1, 1] sum 2
+    7 [0, 0, 0, 0] sum 0
+    8 [1, 3, 3, 2] sum 9
+   -8 [1, 1, 1, 0] sum 3
+   -7 [3, 3, 3, 3] sum 12
+   -6 [1, 1, 1, 2] sum 5
+   -5 [0, 0, 0, 1] sum 1
+   -4 [1, 1, 1, 1] sum 4
+   -3 [1, 0, 0, 1] sum 2
+   -2 [0, 0, 0, 0] sum 0
+   -1 [2, 2, 2, 2] sum 8
