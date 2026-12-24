@@ -16,17 +16,17 @@ from dictionary import ranked_senses, senses
 from homonyms import LONG_SHOT
 from homonyms import NOTE, glyphs
 from read_aloud import certain_syllables, shown
-from voynich_corpus import tokens
+from voynich_corpus import stem, stem_tokens
 
 SECTIONS = {"H": "herbal", "P": "pharma", "S": "stars", "B": "bath", "T": "text", "C": "cosmological", "A": "sky", "Z": "zodiac"}
 MIN_COUNT, MIN_PAGES, MIN_TOKENS, TOP, PRIOR = 5, 3, 500, 18, 500
-PREFIXED_FORMS = ("o", "qo")  # a bare syllable is also looked up with these prefixes
+PREFIXED_FORMS = ("o", "qo", "y")  # a stem or bare syllable is also looked up with these prefixes
 PLAIN_TOP = 12  # words per section in the page-order lists
 SECTION_PAGE = NOTE.parent.parent / "sections.md"  # our own words per section, with dictionary candidates (paper's clusters: topic-clusters.md)
 TOPICS = {"herbal": "H", "pharma": "P", "recipes": "S", "bath": "B", "astronomical": "CAZ", "text": "T"}  # cosmological, sky, zodiac together
 CONTRAST_TOP = 20
 LANGUAGES = ("A", "B")  # zodiac and sky pages have no Currier language and drop out
-PROFILE = ["qol", "ol", "sol", "lol", "chol", "qokain", "qokaiin", "qokeedy", "qokedy", "shedy", "chedy", "lchedy"]
+PROFILE = ["qol", "ol", "sol", "lol", "chol", *map(stem, ("qokain", "qokaiin", "qokeedy", "qokedy")), "shedy", "chedy", "lchedy"]
 
 
 def log_odds(own, rest):
@@ -47,6 +47,11 @@ def split_cells(w):
     """EVA and glyphs cut at the syllable breaks we trust"""
     parts = [eva for eva, _ in certain_syllables(w)]
     return "·".join(parts), "·".join(glyphs(p) for p in parts)
+
+
+def all_forms(w, table):
+    """dictionary entries of the stem and of its prefixed forms, each once"""
+    return list(dict.fromkeys(entry for form in (w, *(p + w for p in PREFIXED_FORMS)) for entry in table.get(form, [])))
 
 
 def syllable_candidates(w, ranked):
@@ -97,7 +102,7 @@ def page_order_lists(words):
             "other topic of the same language (log-odds of relative frequencies, in z; some topics are alike); the smallest gap, against the most similar topic, beside it: "
             f"high in both = unique to the topic. At least {MIN_COUNT} times on {MIN_PAGES} pages. "
             "Candidates from probes/homonyms.py (all uncertain, best lead first; ✗ = the ending disagrees). "
-            "EVA and glyphs are cut (·) at the o/qo prefix and between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' stronger candidates. "
+            "The forms with qo-, o-, y- and without are counted as one word, shown by its stem (facts.md → The prefix follows the ending before it). EVA and glyphs are cut (·) between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' stronger candidates. "
             "The paper's topic clusters: topic-clusters.md.", ""]
     for topic, (own, rows, pages) in topic_gaps(words).items():
         print(f"{topic} ({own.total()} words, {pages} pages)")
@@ -106,7 +111,7 @@ def page_order_lists(words):
         page += [f"## {topic} ({pages} pages, {own.total()} words)", "",
                  "| EVA | glyphs | reading | count | largest gap | smallest gap | candidates |", "|---|---|---|---|---|---|---|"]
         page += [f"| {' | '.join(split_cells(w))} | {shown(w)} | {own[w]} | {most_z:.1f} vs {most} | {least_z:.1f} vs {least} | "
-                 f"{', '.join(meaning.get(w, [])) or syllable_candidates(w, ranked)} |" for most_z, w, most, least_z, least in rows[:CONTRAST_TOP]]
+                 f"{', '.join(all_forms(w, meaning)) or syllable_candidates(w, ranked)} |" for most_z, w, most, least_z, least in rows[:CONTRAST_TOP]]
         page += ["", "most frequent overall: " + " · ".join(f"{w} {glyphs(w)} {own[w]}" for w, _ in own.most_common(PLAIN_TOP)), ""]
     SECTION_PAGE.write_text("\n".join(page) + "\n")
     print()
@@ -122,7 +127,7 @@ def contrast(words):
 
 
 def main():
-    words = [t for t in tokens() if re.fullmatch("[a-z]+", t.word)]
+    words = [t for t in stem_tokens() if re.fullmatch("[a-z]+", t.word)]
     if "--contrast" in sys.argv[1:]:
         return contrast(words)
     page_order_lists(words)

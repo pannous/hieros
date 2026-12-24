@@ -2,21 +2,16 @@
 Random frequent pairs in the Voynich (prefixes stripped) against the five Chinese texts, plus known compounds."""
 import random
 from collections import Counter
-from voynich_corpus import tokens
+from voynich_corpus import stem, tokens
 from bath_homophones import TEXTS
 from entropy_languages import body
 from homonyms import dialects, heard
 
 MIN_EXPECTED, SAMPLE, SEED = 5, 300, 1
 COMPOUNDS = ["青龍", "白虎", "朱雀", "玄武", "北風", "東風", "南風", "西風"]
-PREFIXES = ("qo", "o", "y")
 TOP_PAIRS, MIN_PAIR = 45, 6
 BY_SOUND = ["西遊記", "紅樓夢", "黃帝內經"]
 LISTENERS = ["Dunhuang", "Cantonese"]
-
-
-def strip(word):
-    return next((word[len(p):] for p in PREFIXES if word.startswith(p) and len(word) > len(p)), word)
 
 
 def ratios(units, pairs, min_count):
@@ -41,7 +36,7 @@ def summary(label, r):
 
 def voynich():
     toks = list(tokens())
-    for label, form in [("Voynich raw EVA", lambda w: w), ("Voynich prefixes stripped", strip)]:
+    for label, form in [("Voynich raw EVA", lambda w: w), ("Voynich prefixes stripped", stem)]:
         words = [form(t.word) for t in toks]
         pairs = Counter((words[i], words[i + 1]) for i in range(len(toks) - 1)
                         if (toks[i].folio, toks[i].line) == (toks[i + 1].folio, toks[i + 1].line))

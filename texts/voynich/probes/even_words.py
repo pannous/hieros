@@ -21,7 +21,7 @@ from homonyms import glyphs
 from isomorph_cribs import units
 from read_aloud import is_foreign, use_key
 from sound_similarity import similarity
-from voynich_corpus import tokens
+from voynich_corpus import stem_tokens
 
 BLOCKS = {("H", "A"): "herbal A", ("P", "A"): "pharma A", ("H", "B"): "herbal B", ("B", "B"): "bath B", ("S", "B"): "stars B",
           ("T", "B"): "text+cosmos B", ("C", "B"): "text+cosmos B", ("C", "?"): "sky", ("A", "?"): "sky", ("Z", "?"): "sky"}
@@ -138,7 +138,7 @@ def show_behaviour(title, pages, chosen, kind, label, extra=None):
 
 def voynich_pages():
     lines, labels = defaultdict(lambda: defaultdict(list)), Counter()
-    for t in tokens():
+    for t in stem_tokens():
         if not is_foreign(t.word) and t.word.isascii() and t.word.isalpha():
             if t.locus == "P":
                 lines[t.folio][t.line].append(t.word)
@@ -159,7 +159,7 @@ def main():
     use_key(chosen_key())
     words, syllables = defaultdict(Counter), defaultdict(Counter)
     behind = defaultdict(Counter)
-    for t in tokens():
+    for t in stem_tokens():
         block = BLOCKS.get((t.I, t.L))
         if not block or is_foreign(t.word) or not (t.word.isascii() and t.word.isalpha()):
             continue

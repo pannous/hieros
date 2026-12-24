@@ -15,12 +15,11 @@ from bath_homophones import TEXTS
 from calendar_names import F67R1_LABELS, ring_items
 from entropy_languages import body
 from homonyms import dialects
-from voynich_corpus import tokens
+from voynich_corpus import stem, tokens
 from year_spellings import spellings
 
 SEED, RANDOM_SETS, RANDOM_NAME_SETS = 1, 2000, 300
 COMMON_CHARACTERS = 600
-PREFIXES = ("qo", "o", "y")
 NAME_SETS = {
     "earthly branches": "子 丑 寅 卯 辰 巳 午 未 申 酉 戌 亥",
     "12 animals": "鼠 牛 虎 兔 龍 蛇 馬 羊 猴 雞 狗 豬",
@@ -34,16 +33,12 @@ NAME_SETS = {
 SOUNDS = dialects()
 
 
-def bare(word):
-    return next((word[len(p):] for p in PREFIXES if word.startswith(p) and len(word) > len(p)), word)
-
-
 @cache
 def character_forms(character):
     forms = set()
     for table in SOUNDS.values():
         if table.get(character):
-            forms |= {bare(s) for s in spellings(table[character], {})}
+            forms |= {stem(s) for s in spellings(table[character], {})}
     return frozenset(forms)
 
 
@@ -73,7 +68,7 @@ def label_pool(excluded):
     lines = defaultdict(list)
     for t in tokens():
         if t.locus.startswith(("L", "R")) and t.folio not in excluded:
-            lines[t.folio, t.line].append(bare(t.word))
+            lines[t.folio, t.line].append(stem(t.word))
     return list(lines.values())
 
 
@@ -86,7 +81,7 @@ def random_name_sets(rng, length):
 
 
 def test(title, labels, pool, rng):
-    labels = [[bare(w) for w in label.split()] for label in labels]
+    labels = [[stem(w) for w in label.split()] for label in labels]
     print(f"\n## {title}: summed similarity, best of 24 alignments (Bonferroni p < {0.05 / len(NAME_SETS):.4f})")
     print("   p = against random label lines; rank = against random common-character sets on these labels")
     chinese_null = {k: [best_alignment(s, labels)[0] for s in random_name_sets(rng, k)] for k in (1, 2)}

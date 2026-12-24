@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 from math import log
 
 from homonyms import glyphs
-from voynich_corpus import tokens
+from voynich_corpus import stem_tokens
 
 GROUPS = {"sun, moon and star pages (f67r1-f68v3)": lambda t: t.folio[:3] in ("f67", "f68"),
           "zodiac (f70v2-f73v)": lambda t: t.I == "Z",
@@ -21,7 +21,7 @@ def likelihood(a, n, b, m):
 
 
 def main():
-    everything = [t for t in tokens() if re.fullmatch("[a-z]+", t.word)]
+    everything = [t for t in stem_tokens() if re.fullmatch("[a-z]+", t.word)]
     for name, test in GROUPS.items():
         inside = [t for t in everything if test(t)]
         rest = [t for t in everything if not test(t) and (t.L == "B" or "recipes" not in name)]

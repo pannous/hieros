@@ -27,7 +27,7 @@ from homonyms import glyphs
 from read_aloud import O_SOUND, certain_syllables, is_foreign
 from section_keywords import MIN_TOKENS, log_odds
 from sound_similarity import MIN_SIMILARITY, ours, prefix_confidence, similarity
-from voynich_corpus import tokens
+from voynich_corpus import stem, stem_tokens
 
 OLD_VARIETIES = "NnWTCKDUSJZL"  # Old Mandarin left out: it lost the stop endings
 TOPICS = {"herbal": "H", "pharma": "P", "recipes": "S", "bath": "B", "astronomical": "CAZ"}
@@ -120,7 +120,7 @@ def hand_list():
             topic = next((t for key, t in HAND_TOPICS.items() if line[3:].startswith(key)), None)
         elif topic and line.startswith("| ") and not line.startswith("| EVA") and not line.startswith("|---"):
             cells = [c.strip() for c in line.strip("| ").split("|")]
-            words.update(w.strip() for w in cells[0].split(","))
+            words.update(stem(w.strip()) for w in cells[0].split(","))
             if len(cells) > 3:
                 chars[topic].update("".join(HAN.findall(cells[3])))
     return chars, words
@@ -232,7 +232,7 @@ def run(word_tokens, matcher, word_syllables, topic_chars, rng, np_rng, excluded
 
 
 def voynich_tokens():
-    return [(t.word, t.I, t.L, is_odd(t.folio)) for t in tokens() if re.fullmatch("[a-z]+", t.word) and not is_foreign(t.word) and t.L in LANGUAGES]
+    return [(t.word, t.I, t.L, is_odd(t.folio)) for t in stem_tokens() if re.fullmatch("[a-z]+", t.word) and not is_foreign(t.word) and t.L in LANGUAGES]
 
 
 def calibration_tokens(matcher, sounds, noise, rng, real_distribution):

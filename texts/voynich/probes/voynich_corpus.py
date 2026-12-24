@@ -13,7 +13,7 @@ usage: voynich_corpus.py REGEX [--by FIELD] [--where FIELD=VALUE ...] [--glyphs]
 import argparse
 import re
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 CORPUS = Path(__file__).resolve().parent.parent / "voynich.zl3b.txt"
@@ -26,6 +26,9 @@ INLINE_COMMENT = re.compile(r"<[^>]*>")
 ALTERNATIVE = re.compile(r"\[([^:\]]*):[^\]]*\]")  # keep the first reading of [a:b]
 WORD_SPLIT = re.compile(r"[.,\s]+")
 GLYPH = re.compile(r"@\d+;|.")
+# qo-, o-, y- are chosen by the ending of the word before and leave the word after unchanged: forms of one word (notes/facts.md → The prefix follows
+# the ending before it). Only before a consonant sign, with at least one more sign after it: ol, or, oaiin stay whole
+PREFIX = re.compile(r"^(qo|o|y)(?=[ktpfcsdlr].)")
 
 
 @dataclass
@@ -45,6 +48,17 @@ class Token:
     P: str  # page position within the quire (A = first page)
     locus_type: str = ""  # ZL locus code after the letter: Lz zodiac nymph, Ls star, Lp plant, Lf plant part, Lc jar,
     # Ln nymph, Lt tube, La astronomical, L0 other label, Lx outside; Cc circular; Ri/Ro radial inner/outer
+    prefix: str = ""  # filled by stem_tokens only
+
+
+def split_prefix(word):
+    """(prefix or "", stem): qokaiin, okaiin, ykaiin, kaiin all have the stem kaiin"""
+    prefix = m.group() if (m := PREFIX.match(word)) else ""
+    return prefix, word[len(prefix):]
+
+
+def stem(word):
+    return split_prefix(word)[1]
 
 
 def clean(text):
@@ -70,6 +84,13 @@ def tokens():
             yield Token(word, folio, int(number), locus, PARAGRAPH_START in text, PARAGRAPH_END in text, position,
                         page.get("I", "?"), page.get("L", "?"), page.get("H", "?"), page.get("Q", "?"),
                         page.get("B", "?"), page.get("P", "?"), locus + locus_type)
+
+
+def stem_tokens():
+    """tokens() with the forms of one word merged: word is the stem, prefix what stood before it. For everything that counts or compares words"""
+    for t in tokens():
+        prefix, rest = split_prefix(t.word)
+        yield replace(t, word=rest, prefix=prefix)
 
 
 def glyphs(word):

@@ -6,14 +6,14 @@ Chinese subjects (40 characters each): herbal: 味主名治生谷平毒久一輕
 
 | section | pages | own subject | herbal | recipes | sky | bath | excess | null mean ± sd | z |
 |---|---|---|---|---|---|---|---|---|---|
-| herbal A | 95 | herbal | 0.730 | 0.641 | 0.794 | 0.853 | -0.033 | +0.026 ± 0.041 | -1.4 |
-| herbal B | 32 | herbal | 0.830 | 0.698 | 0.752 | 0.742 | +0.100 | +0.017 ± 0.051 | +1.6 |
-| pharma A | 16 | herbal | 0.854 | 0.749 | 0.799 | 0.807 | +0.069 | +0.019 ± 0.036 | +1.4 |
-| recipes B | 23 | recipes | 0.798 | 0.802 | 0.909 | 0.762 | -0.021 | -0.045 ± 0.052 | +0.5 |
-| bath B | 19 | bath | 0.754 | 0.764 | 0.769 | 0.747 | -0.015 | -0.010 ± 0.038 | -0.1 |
-| sky (zodiac, astro, cosmo) | 13 | sky | 0.762 | 0.667 | 0.709 | 0.817 | -0.039 | +0.047 ± 0.048 | -1.8 |
+| herbal A | 95 | herbal | 0.749 | 0.680 | 0.797 | 0.844 | -0.025 | +0.018 ± 0.042 | -1.0 |
+| herbal B | 32 | herbal | 0.832 | 0.722 | 0.786 | 0.756 | +0.077 | +0.008 ± 0.043 | +1.6 |
+| pharma A | 16 | herbal | 0.793 | 0.740 | 0.768 | 0.775 | +0.032 | +0.028 ± 0.039 | +0.1 |
+| recipes B | 23 | recipes | 0.762 | 0.752 | 0.874 | 0.771 | -0.050 | -0.018 ± 0.050 | -0.6 |
+| bath B | 19 | bath | 0.729 | 0.806 | 0.789 | 0.807 | +0.033 | -0.000 ± 0.038 | +0.9 |
+| sky (zodiac, astro, cosmo) | 13 | sky | 0.767 | 0.633 | 0.768 | 0.809 | +0.031 | +0.025 ± 0.041 | +0.2 |
 
-Mean z over the 6 sections: +0.01 (rows share pages and words, so not independent)
+Mean z over the 6 sections: +0.18 (rows share pages and words, so not independent)
 
 ### Best pairs: each section's enriched words with their best character of the own subject
 
@@ -21,46 +21,46 @@ Mean z over the 6 sections: +0.01 (rows share pages and words, so not independen
 
 | EVA | glyphs | reading | character | fit | readings |
 |---|---|---|---|---|---|
-| qokchy | 󿐝󿐔󿐢󿐌󿐏󿐗 | (qo)Kʰiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
 | kchy | 󿐢󿐌󿐏󿐗 | Kʰiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| tor | 󿐣󿐔󿐃 | tUʳ | 除 | 1.00 | Hakka tʃʰu Min tu Wu dzʮ Cantonese ceoi Tang ɖˠɨ Dunhuang tɕi |
+| kchor | 󿐢󿐌󿐏󿐔󿐃 | KʰUʳ | 除 | 1.00 | Hakka tʃʰu Min tu Wu dzʮ Cantonese ceoi Tang ɖˠɨ Dunhuang tɕi |
 | chor | 󿐌󿐏󿐔󿐃 | HUʳ | 除 | 1.00 | Hakka tʃʰu Min tu Wu dzʮ Cantonese ceoi Tang ɖˠɨ Dunhuang tɕi |
 | cho | 󿐌󿐏󿐔 | HU | 除 | 1.00 | Hakka tʃʰu Min tu Wu dzʮ Cantonese ceoi Tang ɖˠɨ Dunhuang tɕi |
 | shy | 󿐊󿐏󿐗 | Šiⁿ | 辛 | 1.00 | Hakka sin Min sin Wu siŋ Cantonese san Tang sʲin Dunhuang sim |
 | chy | 󿐌󿐏󿐗 | Hiⁿ | 輕 | 1.00 | Hakka kʰiaŋ Min kʰin Wu cʰiʌŋ Cantonese hiŋ Tang kʲʰaŋ Dunhuang kʰjeŋ |
 | d | 󿐉 | N | 目 | 1.00 | Hakka muk Min bak Wu mɑk Cantonese muk Tang mɨwk Dunhuang ɦbog |
-| qoty | 󿐝󿐔󿐣󿐗 | (qo)tiⁿ | 澤 | 1.00 | Hakka tsʰet Min tik Wu dzʌʔ Cantonese zaak Tang ɖak |
-| oty | 󿐔󿐣󿐗 | ᴵtiⁿ | 澤 | 1.00 | Hakka tsʰet Min tik Wu dzʌʔ Cantonese zaak Tang ɖak |
-| cthol | 󿐌󿐣󿐏󿐔󿐚 | tʰUˡ | 毒 | 1.00 | Hakka tʰuk Min tak Wu dok Cantonese duk Tang duk Dunhuang tʰog |
+| ty | 󿐣󿐗 | tiⁿ | 澤 | 1.00 | Hakka tsʰet Min tik Wu dzʌʔ Cantonese zaak Tang ɖak |
+| tchol | 󿐣󿐌󿐏󿐔󿐚 | tʰUˡ | 毒 | 1.00 | Hakka tʰuk Min tak Wu dok Cantonese duk Tang duk Dunhuang tʰog |
 
 **herbal B** → herbal
 
 | EVA | glyphs | reading | character | fit | readings |
 |---|---|---|---|---|---|
-| oky | 󿐔󿐢󿐗 | ᴵKiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
 | ckhy | 󿐌󿐢󿐏󿐗 | kʰiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
 | chky | 󿐌󿐏󿐢󿐗 | H·Kiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
 | cheky | 󿐌󿐏󿐆󿐢󿐗 | Hə·Kiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
 | chckhy | 󿐌󿐏󿐌󿐢󿐏󿐗 | H·kʰiⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| chdam | 󿐌󿐏󿐉󿐐󿐄 | H·Nam | 除 | 1.00 | Hakka tʃʰu Min tu Wu dzʮ Cantonese ceoi Tang ɖˠɨ Dunhuang tɕi |
 | ar | 󿐐󿐃 | aʳ | 邪 | 1.00 | Hakka sia Min sia Wu ziɑ Cantonese ce Tang ja Dunhuang sja |
 | kchdy | 󿐢󿐌󿐏󿐉󿐗 | Kʰiang | 輕 | 1.00 | Hakka kʰiaŋ Min kʰin Wu cʰiʌŋ Cantonese hiŋ Tang kʲʰaŋ Dunhuang kʰjeŋ |
-| ytedy | 󿐗󿐣󿐆󿐉󿐗 | ŋ·teng | 蟲 | 1.00 | Hakka tʃʰuŋ Min tʰaŋ Wu dzoŋ Cantonese cuŋ Tang ɖˠɨwŋ |
-| ykar | 󿐗󿐢󿐐󿐃 | ŋ·Kaʳ | 瘕 | 1.00 | Hakka ha Cantonese gaa Tang qa |
-| okar | 󿐔󿐢󿐐󿐃 | ᴵKaʳ | 瘕 | 1.00 | Hakka ha Cantonese gaa Tang qa |
+| chody | 󿐌󿐏󿐔󿐉󿐗 | HUng | 蟲 | 1.00 | Hakka tʃʰuŋ Min tʰaŋ Wu dzoŋ Cantonese cuŋ Tang ɖˠɨwŋ |
+| keody | 󿐢󿐆󿐔󿐉󿐗 | Kong | 臟 | 1.00 | Hakka tsʰoŋ Min tsɔŋ Wu zɒŋ Cantonese zoŋ |
+| shee | 󿐊󿐏󿐆󿐆 | ŠE | 石 | 1.00 | Hakka ʃak Min tsioʔ Wu zɑk Cantonese sek Tang dʑak Dunhuang ɕeg |
 
 **pharma A** → herbal
 
 | EVA | glyphs | reading | character | fit | readings |
 |---|---|---|---|---|---|
-| qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
-| okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| keey | 󿐢󿐆󿐆󿐗 | KEⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
+| keeey | 󿐢󿐆󿐆󿐆󿐗 | Kiːⁿ | 鬼 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku |
 | cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 邪 | 1.00 | Hakka sia Min sia Wu ziɑ Cantonese ce Tang ja Dunhuang sja |
 | sheey | 󿐊󿐏󿐆󿐆󿐗 | ŠEⁿ | 辛 | 1.00 | Hakka sin Min sin Wu siŋ Cantonese san Tang sʲin Dunhuang sim |
-| qokol | 󿐝󿐔󿐢󿐔󿐚 | (qo)KUˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
-| qokeol | 󿐝󿐔󿐢󿐆󿐔󿐚 | (qo)Koˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
-| qockhol | 󿐝󿐔󿐌󿐢󿐏󿐔󿐚 | (qo)kʰUˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
 | ol | 󿐔󿐚 | ᴵˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
-| okol | 󿐔󿐢󿐔󿐚 | ᴵKUˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
-| okeol | 󿐔󿐢󿐆󿐔󿐚 | ᴵKoˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| kol | 󿐢󿐔󿐚 | KUˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| keol | 󿐢󿐆󿐔󿐚 | Koˡ | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| keo | 󿐢󿐆󿐔 | Ko | 谷 | 1.00 | Hakka kʰuk Min kɔk Wu koʔ Cantonese guk Tang qɨwk Dunhuang jog |
+| keody | 󿐢󿐆󿐔󿐉󿐗 | Kong | 臟 | 1.00 | Hakka tsʰoŋ Min tsɔŋ Wu zɒŋ Cantonese zoŋ |
+| cheody | 󿐌󿐏󿐆󿐔󿐉󿐗 | Hong | 臟 | 1.00 | Hakka tsʰoŋ Min tsɔŋ Wu zɒŋ Cantonese zoŋ |
 
 **recipes B** → recipes
 
@@ -70,42 +70,42 @@ Mean z over the 6 sections: +0.01 (rows share pages and words, so not independen
 | cho | 󿐌󿐏󿐔 | HU | 附 | 1.00 | Hakka fu Min hu Wu vu Cantonese fu Tang vu |
 | cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 解 | 1.00 | Hakka kai Min kai Wu kɑ Cantonese gaai Tang ʁaj Dunhuang he |
 | al | 󿐐󿐚 | aˡ | 藥 | 1.00 | Hakka iok Wu iɑk Cantonese joek Tang jɑk Dunhuang jag |
-| qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
-| okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
-| lkeey | 󿐚󿐢󿐆󿐆󿐗 | l·KEⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
 | keey | 󿐢󿐆󿐆󿐗 | KEⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
+| keeey | 󿐢󿐆󿐆󿐆󿐗 | Kiːⁿ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
 | chedal | 󿐌󿐏󿐆󿐉󿐐󿐚 | Hə·Naˡ | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
+| chedain | 󿐌󿐏󿐆󿐉󿐐󿐀󿐁 | Hə·Nuan | 自 | 1.00 | Hakka tsʰɿ Min tsu Wu zɿ Cantonese zi Tang dzʲi Dunhuang dzi |
 | cheeo | 󿐌󿐏󿐆󿐆󿐔 | HEU | 浮 | 1.00 | Hakka feu Min pʰu Wu vɤ Cantonese fau Tang vɨw Dunhuang ɦbu |
+| chol | 󿐌󿐏󿐔󿐚 | HUˡ | 欲 | 1.00 | Hakka iuk Wu ɦioʔ Cantonese juk Tang juk Dunhuang jog |
 
 **bath B** → bath
 
 | EVA | glyphs | reading | character | fit | readings |
 |---|---|---|---|---|---|
-| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 骨 | 1.00 | Hakka kut Min kut Wu kuəʔ Cantonese gwat Tang qwət Dunhuang kor |
+| checthy | 󿐌󿐏󿐆󿐌󿐣󿐏󿐗 | Hə·tʰiⁿ | 體 | 1.00 | Hakka tʰi Min tei Wu tʰi Cantonese tai Tang tʰej Dunhuang tʰe |
+| kal | 󿐢󿐐󿐚 | Kaˡ | 骨 | 1.00 | Hakka kut Min kut Wu kuəʔ Cantonese gwat Tang qwət Dunhuang kor |
 | sol | 󿐊󿐔󿐚 | SUˡ | 血 | 1.00 | Hakka hiet Min hueʔ Wu ɕioʔ Cantonese hyut Tang χwet Dunhuang hjar |
 | dal | 󿐉󿐐󿐚 | Naˡ | 脈 | 1.00 | Hakka mak Min meŋʔ Wu mɑk Cantonese mak Tang mak |
+| rol | 󿐃󿐔󿐚 | rUˡ | 肉 | 1.00 | Hakka ŋiuk Min baʔ Wu zok Cantonese juk Tang ɲɨwk Dunhuang ʑug |
 | ol | 󿐔󿐚 | ᴵˡ | 肉 | 1.00 | Hakka ŋiuk Min baʔ Wu zok Cantonese juk Tang ɲɨwk Dunhuang ʑug |
-| qoky | 󿐝󿐔󿐢󿐗 | (qo)Kiⁿ | 經 | 1.00 | Hakka kaŋ Min keŋ Wu ciʌŋ Cantonese giŋ Tang qeŋ Dunhuang kji |
-| qokeedy | 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 經 | 1.00 | Hakka kaŋ Min keŋ Wu ciʌŋ Cantonese giŋ Tang qeŋ Dunhuang kji |
+| ky | 󿐢󿐗 | Kiⁿ | 經 | 1.00 | Hakka kaŋ Min keŋ Wu ciʌŋ Cantonese giŋ Tang qeŋ Dunhuang kji |
+| keedy | 󿐢󿐆󿐆󿐉󿐗 | KEng | 經 | 1.00 | Hakka kaŋ Min keŋ Wu ciʌŋ Cantonese giŋ Tang qeŋ Dunhuang kji |
 | dol | 󿐉󿐔󿐚 | NUˡ | 目 | 1.00 | Hakka muk Min bak Wu mɑk Cantonese muk Tang mɨwk Dunhuang ɦbog |
 | shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 熱 | 1.00 | Hakka ŋiet Min dziat Wu zəʔ Cantonese jit Tang ɲet Dunhuang bʑer |
-| sheckhy | 󿐊󿐏󿐆󿐌󿐢󿐏󿐗 | Šə·kʰiⁿ | 熱 | 1.00 | Hakka ŋiet Min dziat Wu zəʔ Cantonese jit Tang ɲet Dunhuang bʑer |
-| oly | 󿐔󿐚󿐗 | ᴵliⁿ | 淋 | 1.00 | Hakka lim Min lim Wu liŋ Cantonese lam Tang lˠim |
 
 **sky (zodiac, astro, cosmo)** → sky
 
 | EVA | glyphs | reading | character | fit | readings |
 |---|---|---|---|---|---|
 | sheey | 󿐊󿐏󿐆󿐆󿐗 | ŠEⁿ | 辰 | 1.00 | Hakka ʃin Min sin Wu dzʌn Cantonese san Tang dʑin Dunhuang ɕin |
-| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 角 | 1.00 | Hakka kok Min kak Wu ciɑk Cantonese gok Tang lɨwk Dunhuang kʰag |
-| okol | 󿐔󿐢󿐔󿐚 | ᴵKUˡ | 角 | 1.00 | Hakka kok Min kak Wu ciɑk Cantonese gok Tang lɨwk Dunhuang kʰag |
+| kol | 󿐢󿐔󿐚 | KUˡ | 角 | 1.00 | Hakka kok Min kak Wu ciɑk Cantonese gok Tang lɨwk Dunhuang kʰag |
+| keol | 󿐢󿐆󿐔󿐚 | Koˡ | 角 | 1.00 | Hakka kok Min kak Wu ciɑk Cantonese gok Tang lɨwk Dunhuang kʰag |
+| kal | 󿐢󿐐󿐚 | Kaˡ | 角 | 1.00 | Hakka kok Min kak Wu ciɑk Cantonese gok Tang lɨwk Dunhuang kʰag |
 | cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 虛 | 1.00 | Hakka hi Min hi Wu ɕy Cantonese heoi Tang xˠɨ Dunhuang hu |
-| oteey | 󿐔󿐣󿐆󿐆󿐗 | ᴵtEⁿ | 氐 | 1.00 | Hakka ti Wu ti Cantonese dai Tang ʈˠi |
+| teey | 󿐣󿐆󿐆󿐗 | tEⁿ | 氐 | 1.00 | Hakka ti Wu ti Cantonese dai Tang ʈˠi |
 | shol | 󿐊󿐏󿐔󿐚 | ŠUˡ | 朔 | 1.00 | Hakka sok Min sɔk Wu soʔ Cantonese sok Tang ʂawk |
 | shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 時 | 1.00 | Hakka ʃi Min si Wu zɿ Cantonese si Tang dʑi Dunhuang ɕi |
 | s | 󿐊 | S | 時 | 1.00 | Hakka ʃi Min si Wu zɿ Cantonese si Tang dʑi Dunhuang ɕi |
-| ar | 󿐐󿐃 | aʳ | 夜 | 1.00 | Hakka ia Wu ɦiɑ Cantonese je Tang ja Dunhuang ja |
-| or | 󿐔󿐃 | ᴵʳ | 胃 | 0.80 | Hakka vui Wu ue Cantonese wai Tang ɰuj |
+| taiin | 󿐣󿐐󿐀󿐀󿐁 | tian | 天 | 1.00 | Hakka tʰien Min tʰiŋ Wu tʰieŋ Cantonese tin Tang tʰen Dunhuang tʰen |
 
 ## B  labels against the names their pictures suggest
 
@@ -194,116 +194,4 @@ Score = mean over the names of the best-fitting label. Null 1: labels of other k
 | dakocth | 󿐉󿐐󿐢󿐔󿐌󿐣󿐏 | Na·KU·tʰ | 鬼桃 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku · Hakka tʰau Min tʰo Wu dɔ Cantonese tou Tang dɑw Dunhuang tʰiɦu |
 | okockhy | 󿐔󿐢󿐔󿐌󿐢󿐏󿐗 | ᴵKU·kʰiⁿ | 鬼卿 | 1.00 | Hakka kʰui Min kui Wu cy Cantonese gwai Tang kˠuj Dunhuang ku · Hakka kʰin Min kʰiŋ Cantonese hiŋ Tang kˠʰaŋ Dunhuang keŋ |
 | opaldaiin | 󿐔󿐡󿐐󿐚󿐉󿐐󿐀󿐀󿐁 | ᴵpa·l·Nian | 馬陸 | 1.00 | Hakka ma Min bɛ Wu mo Cantonese maa Tang ma Dunhuang ɦbaɦ · Hakka liuk Min liɔk Cantonese luk Tang lˠɨwk |
-# strict: one variety at a time, ranks instead of raw similarity
 
-## A strict  section topic words, one variety at a time, rank among all characters
-
-Each word scores the expected number of a subject's characters among its 15 best-fitting characters of the variety (ties broken at random); a section scores its own subject minus the mean of the other subjects. Null: page draws as above.
-Calibration: in each row 8 of the 25 enriched words replaced by characters of the own subject written through our key in that variety with 30% noise (z planted).
-
-| section | Hakka z | planted z | Min 1604 z | planted z | Wu 1853 z | planted z | Cantonese z | planted z | Tang z | planted z | Dunhuang letters z | planted z |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| herbal A | -0.0 | +2.7 | -0.0 | +0.5 | -1.9 | +0.2 | -0.9 | +0.4 | -1.9 | -0.2 | -0.6 | +1.6 |
-| herbal B | +1.6 | +5.0 | -0.2 | +0.9 | -1.3 | -0.6 | +1.4 | +2.4 | +2.4 | +1.5 | +1.1 | +0.7 |
-| pharma A | +0.0 | +0.8 | -0.6 | -0.7 | +1.7 | +2.5 | +0.3 | +1.3 | +0.5 | +0.9 | +1.1 | +1.3 |
-| recipes B | +1.3 | +2.0 | +1.3 | +1.5 | +1.0 | +0.3 | +1.6 | +0.5 | +0.4 | +1.0 | +0.8 | +0.3 |
-| bath B | -1.3 | +1.5 | -1.2 | -0.2 | -0.4 | +0.2 | -0.2 | +0.7 | +1.0 | +2.2 | -1.5 | -1.0 |
-| sky (zodiac, astro, cosmo) | -1.1 | -1.4 | -0.5 | +0.3 | -2.2 | -1.1 | -1.3 | +1.5 | -0.9 | -0.3 | -1.8 | +0.2 |
-| mean z | +0.08 |  | -0.20 |  | -0.53 |  | +0.14 |  | +0.23 |  | -0.16 | |
-
-## B strict  labels, one variety at a time, rank among all names of the same length
-
-A name's best label fit is ranked among the best label fits of all names of its length (single characters: the 1500 most frequent; 2 and 3 characters: the 3000 and 1000 most frequent medical n-grams). Score = mean rank of the test names (0.5 = chance). z other: against labels of other kinds matched in syllable count; z scrambled: against the same labels with their syllables shuffled across the group (20 times).
-Calibration: 40 herb names written through our key in that variety with 30% noise replace 40 root and jar labels; planted = their mean rank and the share in the top 5 %, z = the whole test with them.
-
-| test | Hakka rank | z other | z scrambled | Min 1604 rank | z other | z scrambled | Wu 1853 rank | z other | z scrambled | Cantonese rank | z other | z scrambled | Tang rank | z other | z scrambled | Dunhuang letters rank | z other | z scrambled |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| zodiac × months | 0.519 | +1.6 | +0.6 | 0.396 | -2.5 | -3.0 | 0.736 | +0.2 | +0.6 | 0.415 | +0.6 | +0.1 | 0.425 | -0.9 | +0.3 | 0.690 | -0.6 | -0.7 |
-| zodiac × 二十八宿 | 0.500 | +0.5 | +nan | 0.587 | +3.1 | +nan | 0.490 | +0.1 | +nan | 0.466 | +0.8 | +nan | 0.472 | -1.8 | +nan | 0.522 | -0.3 | +nan |
-| zodiac × 十二辰 | 0.562 | +0.6 | +nan | 0.530 | +0.9 | +nan | 0.468 | +0.7 | +nan | 0.511 | +1.4 | +nan | 0.599 | +0.5 | +nan | 0.532 | +0.1 | +nan |
-| zodiac × 二十四節氣 | 0.532 | -0.6 | -0.4 | 0.585 | +2.2 | +2.3 | 0.639 | +0.6 | +1.4 | 0.499 | -0.5 | +0.1 | 0.574 | +1.3 | +1.9 | 0.429 | -2.6 | -0.7 |
-| plant/root/jar × 本草 herb names | 0.538 | +1.6 | -1.5 | 0.472 | +1.1 | -0.2 | 0.511 | +2.5 | -2.7 | 0.513 | +2.4 | -0.4 | 0.502 | +3.1 | -0.2 | 0.485 | +0.1 | +0.8 |
-
-Calibration (plant/root/jar × herb names, planted names):
-
-| variety | planted mean rank | planted in top 5 % | test score with planted | z other | z scrambled |
-|---|---|---|---|---|---|
-| Hakka | 0.778 | 50% | 0.550 | +2.5 | +0.6 |
-| Min 1604 | 0.664 | 35% | 0.494 | +2.9 | +1.5 |
-| Wu 1853 | 0.670 | 10% | 0.508 | +2.4 | -0.1 |
-| Cantonese | 0.729 | 32% | 0.502 | +1.6 | -0.6 |
-| Tang | 0.748 | 35% | 0.515 | +4.4 | +2.0 |
-| Dunhuang letters | 0.764 | 52% | 0.573 | +5.7 | +2.6 |
-# inventory: pharma label syllables against herb-name syllables
-
-Labels on the pharma pages (root and jar labels, Lf Lc Lp) against the syllables the 本草 herb names give through our key read backwards (each character spread over its best-fitting syllables in the variety). Both sides are divided by their baseline before comparing: label syllables by their frequency in the whole manuscript, herb syllables by what all medical characters (by frequency) give. Statistic: Jensen–Shannon divergence of the two adjusted distributions (smaller = closer), smoothing 0.5.
-z other labels / z running text: against 200 sets of zodiac, star and other labels, and of words from the running text of the same pharma pages, one per label with the same syllable count (positive = the pharma labels are closer to the herb names). z random words: the herb names against 50 sets of 535 random two-character words of the medical corpus (herb names left out), with the same pharma labels (positive = herb names closer than random words); the last column does the same for all other labels, to see whether a herb advantage is specific to the pharma labels. Only syllables seen at least 30 times in the manuscript and reachable from some character are compared.
-
-| variety | syllables compared | JSD pharma × herbs | z other labels | z running text | JSD with random words | z random words | z random words, other labels |
-|---|---|---|---|---|---|---|---|
-| Hakka | 171 | 0.3437 | -0.4 | -0.1 | 0.3256 | -3.4 | -1.8 |
-| Min 1604 | 158 | 0.4936 | +0.7 | -1.1 | 0.4458 | -10.7 | -8.8 |
-| Wu 1853 | 168 | 0.6061 | -1.5 | -2.1 | 0.5920 | -3.8 | -7.1 |
-| Cantonese | 148 | 0.4044 | +1.1 | +0.9 | 0.3987 | -1.2 | +1.7 |
-| Tang | 162 | 0.4178 | +0.5 | +0.9 | 0.4201 | +0.3 | -2.1 |
-| Dunhuang letters | 164 | 0.3861 | +0.8 | +3.0 | 0.3105 | -19.1 | -21.4 |
-
-### Syllables that drive it: enriched both in the pharma labels (against the manuscript) and in the herb names (against generic Chinese)
-
-**Hakka**
-
-| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
-|---|---|---|---|---|---|---|
-| rUˡ | otolarol (ᴵtU·la·rUˡ) | 󿐔󿐣󿐔󿐚󿐐󿐃󿐔󿐚 | 5 | 3.7 | 5.9 |  |
-| la | darolaly (Na·rU·la·liⁿ) | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 6 | 6.3 | 1.2 | 藜蓼蠟 |
-| rU | darolaly (Na·rU·la·liⁿ) | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 9 | 3.8 | 1.9 |  |
-| NUʳ | okeodor (ᴵKo·NUʳ) | 󿐔󿐢󿐆󿐔󿐉󿐔󿐃 | 3 | 1.6 | 3.5 | 母 |
-| ram | otoram (ᴵtU·ram) | 󿐔󿐣󿐔󿐃󿐐󿐄 | 5 | 3.3 | 1.4 |  |
-| pʰU | opchosam (ᴵpʰU·Sam) | 󿐔󿐡󿐌󿐏󿐔󿐊󿐐󿐄 | 3 | 2.6 | 1.7 | 蒲朴輔瓠符勃 |
-| NU | odory (ᴵNU·riⁿ) | 󿐔󿐉󿐔󿐃󿐗 | 7 | 3.0 | 1.3 | 木母幕莫目鶩 |
-| Nam | dam (Nam) | 󿐉󿐐󿐄 | 5 | 1.5 | 1.4 |  |
-
-**Min 1604**
-
-| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
-|---|---|---|---|---|---|---|
-| NU | odory (ᴵNU·riⁿ) | 󿐔󿐉󿐔󿐃󿐗 | 7 | 2.9 | 4.8 |  |
-| NUʳ | okeodor (ᴵKo·NUʳ) | 󿐔󿐢󿐆󿐔󿐉󿐔󿐃 | 3 | 1.5 | 4.8 |  |
-
-**Wu 1853**
-
-| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
-|---|---|---|---|---|---|---|
-| pʰiⁿ | ykocfhy (ŋ·KU·pʰiⁿ) | 󿐗󿐢󿐔󿐌󿐠󿐏󿐗 | 3 | 1.4 | 4.7 |  |
-
-**Cantonese**
-
-| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
-|---|---|---|---|---|---|---|
-| rUˡ | otolarol (ᴵtU·la·rUˡ) | 󿐔󿐣󿐔󿐚󿐐󿐃󿐔󿐚 | 5 | 3.4 | 4.4 |  |
-| rU | darolaly (Na·rU·la·liⁿ) | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 9 | 3.5 | 3.9 |  |
-| pʰU | opchosam (ᴵpʰU·Sam) | 󿐔󿐡󿐌󿐏󿐔󿐊󿐐󿐄 | 3 | 2.4 | 2.2 | 朴瓢 |
-| r | ddardsh (N·Na·r·N·Š) | 󿐉󿐉󿐐󿐃󿐉󿐊󿐏 | 7 | 1.4 | 2.7 | 涅 |
-| ram | otoram (ᴵtU·ram) | 󿐔󿐣󿐔󿐃󿐐󿐄 | 5 | 3.0 | 1.0 |  |
-| Nam | dam (Nam) | 󿐉󿐐󿐄 | 5 | 1.4 | 1.0 |  |
-
-**Tang**
-
-| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
-|---|---|---|---|---|---|---|
-| rUˡ | otolarol (ᴵtU·la·rUˡ) | 󿐔󿐣󿐔󿐚󿐐󿐃󿐔󿐚 | 5 | 3.6 | 6.8 | 蜀續 |
-| ra | okoraldy (ᴵKU·ra·liang) | 󿐔󿐢󿐔󿐃󿐐󿐚󿐉󿐗 | 15 | 7.6 | 1.7 | 石夕若酢麝 |
-| lU | salo (Sa·lU) | 󿐊󿐐󿐚󿐔 | 4 | 1.4 | 2.7 | 蔞鹵 |
-| ram | otoram (ᴵtU·ram) | 󿐔󿐣󿐔󿐃󿐐󿐄 | 5 | 3.2 | 1.1 | 蠶 |
-
-**Dunhuang letters**
-
-| our syllable | example EVA | glyphs | in pharma labels | label × | herb × | herb characters |
-|---|---|---|---|---|---|---|
-| Na | dararda (Na·ra·r·Na) | 󿐉󿐐󿐃󿐐󿐃󿐉󿐐 | 21 | 2.5 | 7.5 | 麥 |
-| pʰiⁿ | ykocfhy (ŋ·KU·pʰiⁿ) | 󿐗󿐢󿐔󿐌󿐠󿐏󿐗 | 3 | 1.3 | 10.8 |  |
-| la | darolaly (Na·rU·la·liⁿ) | 󿐉󿐐󿐃󿐔󿐚󿐐󿐚󿐗 | 6 | 5.6 | 2.1 | 落蘿 |
-| ruan | yorain (ŋU·ruan) | 󿐗󿐔󿐃󿐐󿐀󿐁 | 4 | 3.0 | 2.1 |  |
-| NU | odory (ᴵNU·riⁿ) | 󿐔󿐉󿐔󿐃󿐗 | 7 | 2.7 | 2.3 | 木 |
-| ram | otoram (ᴵtU·ram) | 󿐔󿐣󿐔󿐃󿐐󿐄 | 5 | 2.9 | 1.7 | 湛 |
-| NUʳ | okeodor (ᴵKo·NUʳ) | 󿐔󿐢󿐆󿐔󿐉󿐔󿐃 | 3 | 1.4 | 2.3 | 木 |

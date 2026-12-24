@@ -284,6 +284,24 @@ The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two sign
 
 Labels take o- more than running text does, and almost never take qo-.  
 
+## The prefix follows the ending before it (2026-12-24, probes/minimal_pairs.py, minimal_pairs_slots.out)  
+qo- 󿐝󿐔, o- 󿐔, y- 󿐗 and no prefix, before one and the same stem, on the same pages. Strength of the link in standard deviations above chance:  
+
+| pair of forms | with the word before | with the word after |  
+|---|---|---|  
+| qo- / o- | 119 | 2.5 |  
+| o- / none | 56 | 3.5 |  
+| qo- / none | 56 | 2.8 |  
+| y- / none | 29 | 2.7 |  
+
+- Before k/t stems in Currier B: after -y 󿐗 qo- 52 %, after -n 󿐁 o- 60 %, after -r 󿐃 o- 54 %, after -l 󿐚 no prefix 33 % and o- 29 %, after -o 󿐔 l- 45 %. Currier A has the same rule, weaker.  
+- It is a strong preference, not a law: the likeliest form takes 45 to 60 %.  
+- It works inside the line only: +0.205 bits there, +0.017 across the line break (A: +0.120, none). The published -y → qo- result agrees (arXiv 2612.17262).  
+- For comparison of words, the forms therefore count as one word: qokaiin, okaiin, ykaiin, kaiin = stem kaiin. Half of the running text is then 77 words instead of 141.  
+- Proven is the dependence on the word before. That the prefix is an article "the" is a reading of it (beliefs.md); a joining sound or a joining sign without meaning would give the same table.  
+- Best tested before k and t. Before d, l, r, ch, sh the same dependence is seen with fewer words; before p, f and the benched gallows there are too few pairs to tell.  
+- In the scripts: `voynich_corpus.stem_tokens()` and `stem()`; the written forms stay in `tokens()`.  
+
 # ENTROPY  
 The H1 and H2 entropy rule out all non-tonal languages for good. (Stop trying them!)  
 

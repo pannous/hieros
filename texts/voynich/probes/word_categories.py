@@ -15,7 +15,7 @@ import numpy as np
 from function_words import chinese_lines, latin_lines
 from homonyms import glyphs
 from read_aloud import is_foreign
-from voynich_corpus import tokens
+from voynich_corpus import stem, tokens
 
 SEED = 1
 CATEGORIES = (4, 8, 12)
@@ -39,8 +39,8 @@ def last_sign(w):
     return w[-1]
 
 
-def voynich(language, joined=False):
-    """pages of lines; joined: a one-sign word is put back in front of the next word"""
+def voynich(language, joined=False, merged=False):
+    """pages of lines; joined: a one-sign word is put back in front of the next word; merged: forms with and without prefix are one word"""
     pages = defaultdict(lambda: defaultdict(list))
     for t in tokens():
         if t.locus == "P" and t.L == language and not is_foreign(t.word) and t.word.isascii() and t.word.isalpha():
@@ -48,6 +48,8 @@ def voynich(language, joined=False):
     out = [[line for line in page.values()] for page in pages.values()]
     if joined:
         out = [[rejoined(line) for line in page] for page in out]
+    if merged:
+        out = [[[stem(w) for w in line] for line in page] for page in out]
     return out
 
 
@@ -290,7 +292,8 @@ def reach(text, rng):
 def main():
     rng = np.random.default_rng(SEED)
     texts = {"Voynich B": voynich("B"), "Voynich B, one-sign words joined": voynich("B", True), "Voynich A": voynich("A"),
-             "Voynich A, one-sign words joined": voynich("A", True), "Latin (Caesar)": sampled(latin_lines()), "Chinese (西遊記)": sampled(chinese_lines())}
+             "Voynich A, one-sign words joined": voynich("A", True), "Voynich B, prefixes merged": voynich("B", True, True), "Voynich A, prefixes merged": voynich("A", True, True),
+             "Latin (Caesar)": sampled(latin_lines()), "Chinese (西遊記)": sampled(chinese_lines())}
     texts = {n: Text(p) for n, p in texts.items()}
     names = ["junction"] + [f"{k} categories{j}" for k in CATEGORIES for j in ("", " + junction")]
     print("## 1 Bits per word saved on unseen pages, less the same in page-wise reordered text\n\ntext | words | " + " | ".join(names) + "\n" + "---|" * (len(names) + 1) + "---")

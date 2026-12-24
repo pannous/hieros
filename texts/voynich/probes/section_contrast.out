@@ -2,26 +2,26 @@
 herbal A (8003 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
-| cthy | 󿐌󿐣󿐏󿐗 | tʰiⁿ | 89 | 4.1 | pharma | 2.2 | recipes |
-| chy | 󿐌󿐏󿐗 | Hiⁿ | 101 | 4.0 | pharma | 1.6 | recipes |
-| shol | 󿐊󿐏󿐔󿐚 | ŠUˡ | 102 | 3.7 | pharma | 1.2 | recipes |
-| daiin | 󿐉󿐐󿐀󿐀󿐁 | Nian | 387 | 3.6 | recipes | 2.2 | pharma |
-| sho | 󿐊󿐏󿐔 | ŠU | 92 | 3.6 | pharma | 2.0 | recipes |
+| tchy | 󿐣󿐌󿐏󿐗 | tʰiⁿ | 108 | 4.4 | pharma | 2.0 | recipes |
+| kchy | 󿐢󿐌󿐏󿐗 | Kʰiⁿ | 98 | 4.2 | pharma | 2.3 | recipes |
+| cthy | 󿐌󿐣󿐏󿐗 | tʰiⁿ | 96 | 4.2 | pharma | 2.3 | recipes |
+| ty | 󿐣󿐗 | tiⁿ | 89 | 4.1 | pharma | 1.4 | recipes |
+| chy | 󿐌󿐏󿐗 | Hiⁿ | 109 | 4.1 | pharma | 1.8 | recipes |
+| shol | 󿐊󿐏󿐔󿐚 | ŠUˡ | 105 | 3.8 | pharma | 1.2 | recipes |
+| daiin | 󿐉󿐐󿐀󿐀󿐁 | Nian | 428 | 3.6 | recipes | 2.4 | pharma |
+| sho | 󿐊󿐏󿐔 | ŠU | 96 | 3.5 | pharma | 2.1 | recipes |
 | y | 󿐗 | ŋ | 79 | 3.1 | pharma | 0.4 | recipes |
-| chor | 󿐌󿐏󿐔󿐃 | HUʳ | 149 | 2.9 | pharma | 2.3 | recipes |
-| qotchy | 󿐝󿐔󿐣󿐌󿐏󿐗 | (qo)tʰiⁿ | 47 | 2.8 | pharma | 1.6 | recipes |
-| dy | 󿐉󿐗 | ng | 106 | 2.8 | pharma | 1.5 | recipes |
-| qokchy | 󿐝󿐔󿐢󿐌󿐏󿐗 | (qo)Kʰiⁿ | 40 | 2.7 | pharma | 1.5 | recipes |
-| cthor | 󿐌󿐣󿐏󿐔󿐃 | tʰUʳ | 40 | 2.7 | pharma | 1.5 | recipes |
-| shy | 󿐊󿐏󿐗 | Šiⁿ | 58 | 2.7 | pharma | 1.8 | recipes |
-| chaiin | 󿐌󿐏󿐐󿐀󿐀󿐁 | Hian | 37 | 2.7 | pharma | 1.0 | recipes |
-| oty | 󿐔󿐣󿐗 | ᴵtiⁿ | 39 | 2.7 | pharma | 0.7 | recipes |
-| shor | 󿐊󿐏󿐔󿐃 | ŠUʳ | 62 | 2.7 | pharma | 1.5 | recipes |
-| chol | 󿐌󿐏󿐔󿐚 | HUˡ | 217 | 2.7 | pharma | 2.2 | recipes |
-| d | 󿐉 | N | 35 | 2.5 | pharma | 1.4 | recipes |
-| qoty | 󿐝󿐔󿐣󿐗 | (qo)tiⁿ | 29 | 2.4 | pharma | 0.8 | recipes |
-| kchy | 󿐢󿐌󿐏󿐗 | Kʰiⁿ | 29 | 2.4 | pharma | 1.3 | recipes |
-| dain | 󿐉󿐐󿐀󿐁 | Nuan | 81 | 2.4 | pharma | 2.1 | recipes |
+| chor | 󿐌󿐏󿐔󿐃 | HUʳ | 164 | 3.1 | pharma | 2.5 | recipes |
+| taiin | 󿐣󿐐󿐀󿐀󿐁 | tian | 61 | 3.0 | pharma | -0.4 | recipes |
+| tchor | 󿐣󿐌󿐏󿐔󿐃 | tʰUʳ | 50 | 2.9 | pharma | 1.7 | recipes |
+| tchol | 󿐣󿐌󿐏󿐔󿐚 | tʰUˡ | 54 | 2.9 | pharma | 1.4 | recipes |
+| chol | 󿐌󿐏󿐔󿐚 | HUˡ | 228 | 2.9 | pharma | 2.3 | recipes |
+| kchor | 󿐢󿐌󿐏󿐔󿐃 | KʰUʳ | 43 | 2.8 | pharma | 1.5 | recipes |
+| shy | 󿐊󿐏󿐗 | Šiⁿ | 59 | 2.8 | pharma | 1.8 | recipes |
+| chaiin | 󿐌󿐏󿐐󿐀󿐀󿐁 | Hian | 38 | 2.7 | pharma | 1.1 | recipes |
+| cthor | 󿐌󿐣󿐏󿐔󿐃 | tʰUʳ | 42 | 2.6 | pharma | 1.5 | recipes |
+| shor | 󿐊󿐏󿐔󿐃 | ŠUʳ | 64 | 2.6 | pharma | 1.6 | recipes |
+| dy | 󿐉󿐗 | ng | 120 | 2.6 | pharma | 1.7 | recipes |
 
 recipes A (751 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
@@ -30,98 +30,98 @@ recipes A (751 words): largest gap against any one topic (z), and the smallest
 pharma A (2577 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
-| okeol | 󿐔󿐢󿐆󿐔󿐚 | ᴵKoˡ | 31 | 6.2 | herbal | 2.3 | recipes |
-| cheol | 󿐌󿐏󿐆󿐔󿐚 | Hoˡ | 37 | 5.5 | herbal | 1.8 | recipes |
-| qokeol | 󿐝󿐔󿐢󿐆󿐔󿐚 | (qo)Koˡ | 25 | 5.5 | herbal | 1.5 | recipes |
-| okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 23 | 5.2 | herbal | 1.7 | recipes |
+| keol | 󿐢󿐆󿐔󿐚 | Koˡ | 62 | 8.2 | herbal | 2.8 | recipes |
+| keey | 󿐢󿐆󿐆󿐗 | KEⁿ | 60 | 6.9 | herbal | 1.5 | recipes |
+| keody | 󿐢󿐆󿐔󿐉󿐗 | Kong | 29 | 6.0 | herbal | 2.0 | recipes |
+| cheol | 󿐌󿐏󿐆󿐔󿐚 | Hoˡ | 40 | 5.7 | herbal | 2.0 | recipes |
+| key | 󿐢󿐆󿐗 | Kəⁿ | 25 | 4.8 | herbal | 0.1 | recipes |
+| keeol | 󿐢󿐆󿐆󿐔󿐚 | KEUˡ | 18 | 4.7 | herbal | 1.8 | recipes |
 | cheody | 󿐌󿐏󿐆󿐔󿐉󿐗 | Hong | 19 | 4.6 | herbal | 1.5 | recipes |
-| qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 21 | 4.3 | herbal | 0.0 | recipes |
 | aiin | 󿐐󿐀󿐀󿐁 | yan | 35 | 4.2 | herbal | -0.2 | recipes |
-| qokeody | 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 | (qo)Kong | 16 | 4.2 | herbal | 1.7 | recipes |
-| okey | 󿐔󿐢󿐆󿐗 | ᴵKəⁿ | 12 | 3.7 | herbal | 0.2 | recipes |
-| sheol | 󿐊󿐏󿐆󿐔󿐚 | Šoˡ | 20 | 3.7 | herbal | 1.2 | recipes |
+| ckhey | 󿐌󿐢󿐏󿐆󿐗 | kʰəⁿ | 21 | 3.9 | herbal | 1.3 | recipes |
+| keo | 󿐢󿐆󿐔 | Ko | 11 | 3.7 | herbal | 0.9 | recipes |
 | ol | 󿐔󿐚 | ᴵˡ | 42 | 3.6 | herbal | 1.8 | recipes |
-| qokol | 󿐝󿐔󿐢󿐔󿐚 | (qo)KUˡ | 22 | 3.4 | herbal | 1.7 | recipes |
-| qokey | 󿐝󿐔󿐢󿐆󿐗 | (qo)Kəⁿ | 11 | 3.4 | herbal | 0.5 | recipes |
-| olaiin | 󿐔󿐚󿐐󿐀󿐀󿐁 | ᴵlian | 10 | 3.4 | herbal | 1.3 | recipes |
-| okol | 󿐔󿐢󿐔󿐚 | ᴵKUˡ | 21 | 3.4 | herbal | 1.9 | recipes |
-| qokeor | 󿐝󿐔󿐢󿐆󿐔󿐃 | (qo)Koʳ | 8 | 3.1 | herbal | 1.2 | recipes |
-| cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 18 | 3.1 | herbal | 1.4 | recipes |
-| sheey | 󿐊󿐏󿐆󿐆󿐗 | ŠEⁿ | 18 | 3.0 | herbal | 0.4 | recipes |
+| sheol | 󿐊󿐏󿐆󿐔󿐚 | Šoˡ | 20 | 3.6 | herbal | 1.2 | recipes |
+| keor | 󿐢󿐆󿐔󿐃 | Koʳ | 18 | 3.6 | herbal | 0.7 | recipes |
+| teol | 󿐣󿐆󿐔󿐚 | toˡ | 16 | 3.5 | herbal | 1.7 | recipes |
+| laiin | 󿐚󿐐󿐀󿐀󿐁 | lian | 10 | 3.4 | herbal | 0.9 | recipes |
+| cheo | 󿐌󿐏󿐆󿐔 | Ho | 16 | 3.3 | herbal | 1.7 | recipes |
+| kol | 󿐢󿐔󿐚 | KUˡ | 47 | 3.2 | herbal | 2.5 | recipes |
+| cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 20 | 3.1 | herbal | 1.5 | recipes |
 | qoor | 󿐝󿐔󿐔󿐃 | qoUʳ | 7 | 2.9 | herbal | 1.1 | recipes |
-| okeody | 󿐔󿐢󿐆󿐔󿐉󿐗 | ᴵKong | 7 | 2.9 | herbal | 0.5 | recipes |
+| sheey | 󿐊󿐏󿐆󿐆󿐗 | ŠEⁿ | 18 | 2.9 | herbal | 0.4 | recipes |
 
 herbal B (3466 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
-| dy | 󿐉󿐗 | ng | 39 | 6.9 | recipes | 1.6 | bath |
+| dy | 󿐉󿐗 | ng | 56 | 8.1 | recipes | 2.1 | text |
 | ar | 󿐐󿐃 | aʳ | 61 | 6.8 | bath | -0.6 | astronomical |
-| chdy | 󿐌󿐏󿐉󿐗 | Hiang | 52 | 6.6 | recipes | 2.0 | astronomical |
+| kar | 󿐢󿐐󿐃 | Kaʳ | 91 | 6.7 | recipes | 0.1 | text |
+| chdy | 󿐌󿐏󿐉󿐗 | Hiang | 52 | 6.5 | recipes | 2.0 | astronomical |
 | or | 󿐔󿐃 | ᴵʳ | 69 | 6.4 | recipes | -1.3 | astronomical |
+| kedy | 󿐢󿐆󿐉󿐗 | Keng | 88 | 6.2 | recipes | -2.5 | bath |
 | aiin | 󿐐󿐀󿐀󿐁 | yan | 71 | 6.2 | bath | -0.2 | astronomical |
 | s | 󿐊 | S | 41 | 6.0 | recipes | 1.9 | text |
-| dar | 󿐉󿐐󿐃 | Naʳ | 49 | 5.9 | recipes | 0.3 | text |
+| kchdy | 󿐢󿐌󿐏󿐉󿐗 | Kʰiang | 36 | 5.9 | recipes | 0.9 | astronomical |
+| dar | 󿐉󿐐󿐃 | Naʳ | 52 | 5.5 | recipes | 0.0 | text |
 | cheky | 󿐌󿐏󿐆󿐢󿐗 | Hə·Kiⁿ | 22 | 4.9 | recipes | 1.3 | astronomical |
 | chckhy | 󿐌󿐏󿐌󿐢󿐏󿐗 | H·kʰiⁿ | 37 | 4.6 | recipes | 1.9 | astronomical |
-| oky | 󿐔󿐢󿐗 | ᴵKiⁿ | 19 | 4.3 | recipes | 0.8 | text |
-| daiin | 󿐉󿐐󿐀󿐀󿐁 | Nian | 73 | 4.2 | recipes | 1.5 | astronomical |
-| ody | 󿐔󿐉󿐗 | Ung | 14 | 4.1 | recipes | 1.0 | text |
-| okar | 󿐔󿐢󿐐󿐃 | ᴵKaʳ | 33 | 4.0 | bath | 0.6 | text |
-| ykar | 󿐗󿐢󿐐󿐃 | ŋ·Kaʳ | 13 | 4.0 | recipes | 0.0 | text |
-| ytedy | 󿐗󿐣󿐆󿐉󿐗 | ŋ·teng | 13 | 3.8 | recipes | 1.7 | astronomical |
-| kchdy | 󿐢󿐌󿐏󿐉󿐗 | Kʰiang | 13 | 3.8 | recipes | 1.3 | astronomical |
-| qokedy | 󿐝󿐔󿐢󿐆󿐉󿐗 | (qo)Keng | 41 | 3.5 | recipes | -4.1 | bath |
-| shdy | 󿐊󿐏󿐉󿐗 | Šiang | 15 | 3.5 | bath | 0.1 | text |
-| dam | 󿐉󿐐󿐄 | Nam | 15 | 3.5 | recipes | 1.4 | text |
-| kar | 󿐢󿐐󿐃 | Kaʳ | 18 | 3.4 | bath | 1.2 | text |
+| keody | 󿐢󿐆󿐔󿐉󿐗 | Kong | 20 | 4.4 | recipes | 0.3 | text |
+| kam | 󿐢󿐐󿐄 | Kam | 21 | 3.9 | bath | 1.8 | astronomical |
+| dam | 󿐉󿐐󿐄 | Nam | 18 | 3.9 | recipes | 1.7 | astronomical |
+| daiin | 󿐉󿐐󿐀󿐀󿐁 | Nian | 82 | 3.8 | bath | -0.1 | astronomical |
+| tedy | 󿐣󿐆󿐉󿐗 | teng | 57 | 3.7 | recipes | -1.0 | bath |
+| shdy | 󿐊󿐏󿐉󿐗 | Šiang | 16 | 3.6 | bath | 0.2 | text |
+| tchdy | 󿐣󿐌󿐏󿐉󿐗 | tʰiang | 20 | 3.5 | bath | -1.1 | astronomical |
+| tam | 󿐣󿐐󿐄 | tam | 15 | 3.4 | bath | 0.0 | astronomical |
 
 text B (2137 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
 | ar | 󿐐󿐃 | aʳ | 37 | 6.2 | bath | -0.6 | astronomical |
+| kar | 󿐢󿐐󿐃 | Kaʳ | 55 | 5.4 | recipes | -0.1 | herbal |
 | or | 󿐔󿐃 | ᴵʳ | 40 | 5.0 | recipes | -1.4 | astronomical |
 | aiin | 󿐐󿐀󿐀󿐁 | yan | 39 | 4.8 | bath | -0.6 | astronomical |
-| dar | 󿐉󿐐󿐃 | Naʳ | 28 | 4.6 | recipes | -0.3 | herbal |
-| dal | 󿐉󿐐󿐚 | Naˡ | 18 | 3.9 | recipes | -0.6 | bath |
-| qokar | 󿐝󿐔󿐢󿐐󿐃 | (qo)Kaʳ | 24 | 3.8 | recipes | 1.2 | herbal |
-| dy | 󿐉󿐗 | ng | 12 | 3.7 | recipes | -2.0 | herbal |
-| ykar | 󿐗󿐢󿐐󿐃 | ŋ·Kaʳ | 8 | 3.6 | recipes | -0.0 | herbal |
-| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 23 | 3.5 | herbal | -0.9 | bath |
+| dar | 󿐉󿐐󿐃 | Naʳ | 32 | 4.6 | recipes | -0.0 | herbal |
+| dy | 󿐉󿐗 | ng | 19 | 4.4 | recipes | -2.1 | herbal |
+| taiin | 󿐣󿐐󿐀󿐀󿐁 | tian | 29 | 3.8 | bath | 0.2 | recipes |
+| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 25 | 3.8 | herbal | -0.8 | bath |
+| dal | 󿐉󿐐󿐚 | Naˡ | 19 | 3.7 | recipes | -0.4 | bath |
+| tar | 󿐣󿐐󿐃 | taʳ | 34 | 3.5 | bath | 1.1 | astronomical |
+| keody | 󿐢󿐆󿐔󿐉󿐗 | Kong | 11 | 3.4 | recipes | -0.3 | herbal |
 | d | 󿐉 | N | 7 | 3.4 | recipes | 0.3 | astronomical |
+| par | 󿐡󿐐󿐃 | paʳ | 8 | 3.3 | recipes | 0.1 | astronomical |
 | ol | 󿐔󿐚 | ᴵˡ | 42 | 3.3 | recipes | -3.2 | bath |
-| shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 43 | 3.3 | recipes | -3.0 | bath |
-| shdy | 󿐊󿐏󿐉󿐗 | Šiang | 9 | 3.2 | bath | -0.1 | herbal |
-| shor | 󿐊󿐏󿐔󿐃 | ŠUʳ | 8 | 3.2 | recipes | 0.5 | astronomical |
+| shdy | 󿐊󿐏󿐉󿐗 | Šiang | 9 | 3.2 | bath | -0.2 | herbal |
+| dair | 󿐉󿐐󿐀󿐃 | Niaʳ | 9 | 3.2 | bath | 0.3 | astronomical |
+| shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 43 | 3.1 | recipes | -3.2 | bath |
 | al | 󿐐󿐚 | aˡ | 17 | 3.1 | bath | -1.7 | recipes |
-| otam | 󿐔󿐣󿐐󿐄 | ᴵtam | 8 | 3.0 | bath | 0.7 | herbal |
-| okar | 󿐔󿐢󿐐󿐃 | ᴵKaʳ | 17 | 2.8 | bath | -0.6 | herbal |
-| chol | 󿐌󿐏󿐔󿐚 | HUˡ | 12 | 2.8 | bath | -0.1 | recipes |
-| dair | 󿐉󿐐󿐀󿐃 | Niaʳ | 7 | 2.7 | bath | 0.3 | astronomical |
-| ytar | 󿐗󿐣󿐐󿐃 | ŋ·taʳ | 6 | 2.7 | bath | 1.0 | astronomical |
+| lkar | 󿐚󿐢󿐐󿐃 | l·Kaʳ | 12 | 3.1 | bath | 0.1 | astronomical |
+| tal | 󿐣󿐐󿐚 | taˡ | 29 | 3.1 | recipes | 1.6 | bath |
 
 bath B (6375 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
+| kedy | 󿐢󿐆󿐉󿐗 | Keng | 223 | 10.6 | recipes | 2.5 | herbal |
 | ol | 󿐔󿐚 | ᴵˡ | 222 | 10.4 | recipes | 1.8 | astronomical |
-| shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 219 | 10.1 | recipes | 3.0 | text |
-| qokedy | 󿐝󿐔󿐢󿐆󿐉󿐗 | (qo)Keng | 158 | 9.8 | recipes | 3.8 | astronomical |
+| shedy | 󿐊󿐏󿐆󿐉󿐗 | Šeng | 225 | 10.2 | recipes | 3.2 | text |
 | qol | 󿐝󿐔󿐚 | qoˡ | 104 | 8.7 | recipes | 3.5 | astronomical |
-| qokain | 󿐝󿐔󿐢󿐐󿐀󿐁 | (qo)Kuan | 160 | 7.8 | recipes | 4.2 | astronomical |
-| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 103 | 7.8 | recipes | 2.4 | astronomical |
-| qokeedy | 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 148 | 6.4 | herbal | 4.1 | astronomical |
-| dal | 󿐉󿐐󿐚 | Naˡ | 63 | 6.1 | recipes | 0.6 | text |
-| dy | 󿐉󿐗 | ng | 50 | 6.0 | recipes | -1.6 | herbal |
-| qoky | 󿐝󿐔󿐢󿐗 | (qo)Kiⁿ | 60 | 5.4 | recipes | 1.9 | text |
+| kain | 󿐢󿐐󿐀󿐁 | Kuan | 217 | 7.0 | herbal | 4.9 | astronomical |
+| kal | 󿐢󿐐󿐚 | Kaˡ | 131 | 6.3 | recipes | 1.3 | astronomical |
+| dy | 󿐉󿐗 | ng | 59 | 6.0 | recipes | -2.9 | herbal |
+| tedy | 󿐣󿐆󿐉󿐗 | teng | 124 | 5.8 | recipes | 0.4 | astronomical |
+| dal | 󿐉󿐐󿐚 | Naˡ | 64 | 5.7 | recipes | 0.4 | text |
+| ly | 󿐚󿐗 | liⁿ | 42 | 5.7 | recipes | 1.7 | astronomical |
+| keedy | 󿐢󿐆󿐆󿐉󿐗 | KEng | 211 | 5.6 | herbal | 4.5 | astronomical |
 | sol | 󿐊󿐔󿐚 | SUˡ | 37 | 5.4 | recipes | 2.1 | astronomical |
-| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 86 | 4.8 | herbal | 0.9 | text |
-| qotedy | 󿐝󿐔󿐣󿐆󿐉󿐗 | (qo)teng | 46 | 4.5 | recipes | 2.1 | astronomical |
+| lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 82 | 5.0 | herbal | 2.2 | text |
+| ky | 󿐢󿐗 | Kiⁿ | 73 | 4.9 | recipes | 0.8 | herbal |
+| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 91 | 4.9 | herbal | 0.8 | text |
+| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 190 | 4.5 | recipes | 2.2 | text |
 | dol | 󿐉󿐔󿐚 | NUˡ | 28 | 4.5 | recipes | 1.1 | astronomical |
-| chedy | 󿐌󿐏󿐆󿐉󿐗 | Heng | 184 | 4.5 | recipes | 2.3 | text |
-| olkain | 󿐔󿐚󿐢󿐐󿐀󿐁 | ᴵl·Kuan | 26 | 4.5 | recipes | 1.7 | astronomical |
-| oly | 󿐔󿐚󿐗 | ᴵliⁿ | 27 | 4.4 | recipes | 0.8 | text |
-| qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 78 | 4.3 | herbal | -1.3 | recipes |
-| dar | 󿐉󿐐󿐃 | Naʳ | 59 | 4.1 | recipes | -2.1 | herbal |
-| lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 51 | 3.9 | herbal | 1.6 | text |
+| lshedy | 󿐚󿐊󿐏󿐆󿐉󿐗 | l·Šeng | 38 | 4.4 | recipes | 1.8 | astronomical |
+| lchey | 󿐚󿐌󿐏󿐆󿐗 | lʰəⁿ | 42 | 4.3 | recipes | 1.4 | text |
+| lol | 󿐚󿐔󿐚 | lUˡ | 31 | 4.3 | recipes | 1.9 | astronomical |
 
 astronomical B (1163 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
@@ -129,44 +129,44 @@ astronomical B (1163 words): largest gap against any one topic (z), and the smal
 | or | 󿐔󿐃 | ᴵʳ | 32 | 6.0 | recipes | 1.3 | herbal |
 | ar | 󿐐󿐃 | aʳ | 24 | 5.9 | bath | 0.6 | herbal |
 | aiin | 󿐐󿐀󿐀󿐁 | yan | 25 | 4.6 | bath | 0.2 | herbal |
+| tchdy | 󿐣󿐌󿐏󿐉󿐗 | tʰiang | 11 | 3.9 | bath | 1.1 | herbal |
+| shedaiin | 󿐊󿐏󿐆󿐉󿐐󿐀󿐀󿐁 | Šə·Nian | 6 | 3.8 | recipes | 2.1 | text |
 | am | 󿐐󿐄 | am | 8 | 3.7 | bath | 1.6 | herbal |
-| shedaiin | 󿐊󿐏󿐆󿐉󿐐󿐀󿐀󿐁 | Šə·Nian | 6 | 3.6 | recipes | 2.1 | text |
-| odaiin | 󿐔󿐉󿐐󿐀󿐀󿐁 | ᴵNian | 8 | 3.6 | bath | 1.7 | text |
-| olkar | 󿐔󿐚󿐢󿐐󿐃 | ᴵl·Kaʳ | 5 | 3.5 | recipes | 0.6 | text |
-| otedy | 󿐔󿐣󿐆󿐉󿐗 | ᴵteng | 18 | 3.3 | recipes | 2.2 | bath |
+| teey | 󿐣󿐆󿐆󿐗 | tEⁿ | 17 | 3.7 | herbal | 1.5 | recipes |
+| tedaiin | 󿐣󿐆󿐉󿐐󿐀󿐀󿐁 | tə·Nian | 5 | 3.4 | recipes | 2.0 | text |
 | os | 󿐔󿐊 | ᴵ·S | 5 | 3.3 | recipes | 1.9 | text |
 | ol | 󿐔󿐚 | ᴵˡ | 27 | 3.3 | recipes | -1.8 | bath |
-| oteedy | 󿐔󿐣󿐆󿐆󿐉󿐗 | ᴵtEng | 10 | 3.1 | herbal | 1.2 | recipes |
+| dar | 󿐉󿐐󿐃 | Naʳ | 16 | 3.1 | recipes | -0.3 | herbal |
 | chdar | 󿐌󿐏󿐉󿐐󿐃 | H·Naʳ | 5 | 2.9 | bath | 1.9 | text |
-| oteey | 󿐔󿐣󿐆󿐆󿐗 | ᴵtEⁿ | 9 | 2.7 | herbal | 0.7 | recipes |
-| otodar | 󿐔󿐣󿐔󿐉󿐐󿐃 | ᴵtU·Naʳ | 5 | 2.3 | bath | 2.0 | text |
-| dar | 󿐉󿐐󿐃 | Naʳ | 11 | 2.2 | recipes | -1.1 | herbal |
-| otar | 󿐔󿐣󿐐󿐃 | ᴵtaʳ | 9 | 2.0 | bath | 0.3 | text |
-| sar | 󿐊󿐐󿐃 | Saʳ | 5 | 1.6 | text | 0.5 | bath |
+| todar | 󿐣󿐔󿐉󿐐󿐃 | tU·Naʳ | 6 | 2.6 | herbal | 2.2 | text |
+| lkar | 󿐚󿐢󿐐󿐃 | l·Kaʳ | 6 | 2.6 | herbal | -0.1 | text |
+| daiin | 󿐉󿐐󿐀󿐀󿐁 | Nian | 28 | 2.5 | bath | 0.1 | herbal |
+| tedy | 󿐣󿐆󿐉󿐗 | teng | 20 | 2.4 | recipes | -0.4 | bath |
+| sar | 󿐊󿐐󿐃 | Saʳ | 7 | 2.3 | recipes | 1.3 | bath |
+| teedy | 󿐣󿐆󿐆󿐉󿐗 | tEng | 11 | 1.8 | text | -0.4 | bath |
 | chdy | 󿐌󿐏󿐉󿐗 | Hiang | 7 | 1.5 | bath | -2.0 | herbal |
-| qokal | 󿐝󿐔󿐢󿐐󿐚 | (qo)Kaˡ | 6 | 1.0 | herbal | -2.4 | bath |
-| ain | 󿐐󿐀󿐁 | yuan | 5 | 0.9 | bath | -0.4 | recipes |
+| kal | 󿐢󿐐󿐚 | Kaˡ | 16 | 1.5 | recipes | -1.3 | bath |
 
 recipes B (10875 words): largest gap against any one topic (z), and the smallest
 | EVA | glyphs | reading | count | largest gap | against | smallest gap | against |
 |---|---|---|---|---|---|---|---|
 | aiin | 󿐐󿐀󿐀󿐁 | yan | 206 | 6.7 | bath | -0.5 | herbal |
 | ar | 󿐐󿐃 | aʳ | 144 | 6.3 | bath | -1.8 | herbal |
+| keey | 󿐢󿐆󿐆󿐗 | KEⁿ | 290 | 6.2 | herbal | 4.1 | astronomical |
 | al | 󿐐󿐚 | aˡ | 137 | 6.1 | bath | 1.7 | text |
-| qokeey | 󿐝󿐔󿐢󿐆󿐆󿐗 | (qo)KEⁿ | 159 | 5.0 | herbal | 1.3 | bath |
-| okeey | 󿐔󿐢󿐆󿐆󿐗 | ᴵKEⁿ | 97 | 4.6 | bath | 2.6 | astronomical |
+| taiin | 󿐣󿐐󿐀󿐀󿐁 | tian | 142 | 5.0 | bath | -0.2 | text |
 | l | 󿐚 | l | 103 | 4.3 | herbal | 2.0 | astronomical |
-| otaiin | 󿐔󿐣󿐐󿐀󿐀󿐁 | ᴵtian | 77 | 4.2 | bath | 1.2 | astronomical |
-| qokeedy | 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | (qo)KEng | 136 | 4.2 | herbal | -5.1 | bath |
-| qokain | 󿐝󿐔󿐢󿐐󿐀󿐁 | (qo)Kuan | 100 | 3.9 | herbal | -7.8 | bath |
-| chol | 󿐌󿐏󿐔󿐚 | HUˡ | 64 | 3.8 | bath | 0.1 | text |
-| cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 81 | 3.5 | herbal | 0.6 | bath |
-| cheo | 󿐌󿐏󿐆󿐔 | Ho | 38 | 3.2 | bath | 1.6 | astronomical |
-| lkaiin | 󿐚󿐢󿐐󿐀󿐀󿐁 | l·Kian | 39 | 3.2 | bath | 1.1 | text |
-| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 84 | 3.2 | herbal | -3.6 | bath |
-| lkeey | 󿐚󿐢󿐆󿐆󿐗 | l·KEⁿ | 34 | 3.2 | bath | 1.5 | astronomical |
+| chol | 󿐌󿐏󿐔󿐚 | HUˡ | 66 | 3.9 | bath | 0.2 | text |
+| cheey | 󿐌󿐏󿐆󿐆󿐗 | HEⁿ | 93 | 3.6 | herbal | 1.1 | bath |
+| keedy | 󿐢󿐆󿐆󿐉󿐗 | KEng | 225 | 3.6 | text | -4.9 | bath |
+| kain | 󿐢󿐐󿐀󿐁 | Kuan | 190 | 3.6 | herbal | -6.7 | bath |
+| kchedy | 󿐢󿐌󿐏󿐆󿐉󿐗 | Kʰeng | 61 | 3.5 | bath | 1.1 | astronomical |
+| cheo | 󿐌󿐏󿐆󿐔 | Ho | 46 | 3.5 | bath | 1.8 | astronomical |
+| shey | 󿐊󿐏󿐆󿐗 | Šəⁿ | 93 | 3.5 | herbal | -3.4 | bath |
+| tain | 󿐣󿐐󿐀󿐁 | tuan | 97 | 3.4 | herbal | 1.0 | bath |
+| teey | 󿐣󿐆󿐆󿐗 | tEⁿ | 100 | 3.4 | herbal | -1.5 | astronomical |
 | air | 󿐐󿐀󿐃 | yaʳ | 34 | 3.2 | bath | -0.3 | herbal |
-| lkeedy | 󿐚󿐢󿐆󿐆󿐉󿐗 | l·KEng | 30 | 3.0 | bath | 1.0 | text |
-| cheody | 󿐌󿐏󿐆󿐔󿐉󿐗 | Hong | 33 | 3.0 | bath | -0.9 | herbal |
-| oteey | 󿐔󿐣󿐆󿐆󿐗 | ᴵtEⁿ | 64 | 3.0 | herbal | -0.7 | astronomical |
-| okaiin | 󿐔󿐢󿐐󿐀󿐀󿐁 | ᴵKian | 97 | 2.9 | bath | -0.0 | herbal |
+| cheody | 󿐌󿐏󿐆󿐔󿐉󿐗 | Hong | 35 | 3.0 | bath | -0.7 | herbal |
+| lkaiin | 󿐚󿐢󿐐󿐀󿐀󿐁 | l·Kian | 55 | 3.0 | bath | 1.0 | astronomical |
+| lchedy | 󿐚󿐌󿐏󿐆󿐉󿐗 | lʰeng | 61 | 3.0 | herbal | -4.8 | bath |
+| keeey | 󿐢󿐆󿐆󿐆󿐗 | Kiːⁿ | 39 | 3.0 | bath | 1.3 | astronomical |

@@ -99,3 +99,13 @@ or aiin 42:2 and ar aiin 22:2 are probably one word with a gap.
 ### What this suggests (U)  
 - qo-, o- and none may be forms of one word chosen by the neighbour, like English a/an, rather than three words. The vocabulary would then be much smaller.  
 - A rule of sound, or a habit of writing, that starts afresh with every line. A sound rule in running speech should not care about the line, unless each line is a verse or phrase of its own.  
+
+### With the prefixed forms counted as one word  
+- **saiin becomes the most even word of all** (spread 0.26 → 0.00: between 2.2 and 4.7 per 1000 in every section), then chey 0.27, r, dar, sheey, ky, tor, dal.  
+- Classes of words with the same neighbours are no longer spelling families more than in Latin: 1.59 times chance (written forms 2.39, Latin 1.62). Part of the drop is only that qo- no longer counts as a shared beginning.  
+- Topic words in sections.md: the gap to other sections grows in five of seven topics (herbal A 3.3 → 3.8, pharma 4.7 → 5.3, herbal B 5.9 → 6.4, text, astronomical), stays in recipes and shrinks a little in the baths (7.9 → 7.6; mean of the ten widest gaps). kedy and shedy for the baths, keol and keey for pharma, tchy, kchy and cthy for herbal A, teody and teos for the zodiac.  
+- Word groups do not get steadier: the groups of two halves of the pages agree 0.29 in B (written forms 0.41) and 0.10 in A (0.10). There is still no reliable list.  
+- What does come out in B is an order of three groups: kaiin kar kal ol → chedy shedy chey (2.0 times) → keedy kedy keey tedy (1.6 times), the reverse kaiin → keedy only 0.6 times.  
+- A word now tells more about the word after the next (B +0.012 → +0.028 bits, Latin +0.046).  
+- Chinese topic test (heldout_topics.py): herbal A still holds (hand list 1.11 times, above all controls); the bath words lose their lead (1.15 → 0.93), which came from the qo- and o- forms.  
+- The tables above this section were made with the written forms.  

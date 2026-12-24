@@ -81,43 +81,43 @@ classes (most frequent members):
    6: 山 門 手 馬 水 空 雲 洞 宮 朝 海 殿 城 石
    7: 即 而 急 徑 飛 快 跳
 
-Voynich: 38255 words, 5385 lines; classes as spelling families: 2.39× (1 = not at all); 25 most frequent, most even first
+Voynich: 39018 words, 5385 lines; classes as spelling families: 1.59× (1 = not at all); 25 most frequent, most even first
 word        share    DP class joins likes  start    end
-aiin        1.30%  0.36    10     0.68 ( 192)   0.0%   8.3%
-daiin       2.09%  0.36     2     1.36 ( 179)  20.2%  16.2%
-ol          1.44%  0.38     1     1.41 ( 237)   5.8%   7.4%
-chey        0.91%  0.39     1     0.98 ( 145)   1.7%   5.4%
-y           0.77%  0.39     2     0.98 (  67)  25.1%  15.9%
-dar         0.78%  0.41     1     1.75 (  85)  13.7%  15.3%
-ar          1.04%  0.42    10     1.05 ( 147)   1.0%   7.8%
-or          0.99%  0.42    10     0.89 ( 141)   8.7%   4.8%
-chedy       1.31%  0.43     1     1.55 ( 246)   1.4%   7.0%
-s           0.81%  0.47     5     1.13 ( 105)   9.4%  14.2%
-okaiin      0.56%  0.47     1     1.53 (  74)   8.9%   8.5%
-al          0.67%  0.48    10     0.99 (  96)   0.4%  11.3%
-dal         0.60%  0.48     1     1.10 (  65)   3.5%  21.2%
-chol        0.99%  0.48     7     1.40 ( 161)   5.0%   1.3%
-shey        0.71%  0.49     1     1.05 ( 102)   2.2%   4.8%
-qokeey      0.80%  0.49     4     1.62 ( 121)  10.4%   3.6%
-o           0.50%  0.50     5     0.69 (  52)  18.1%   8.3%
-dy          0.61%  0.51     0     1.85 (  45)   0.9%  42.9%
-qokaiin     0.69%  0.51     4     2.15 ( 116)  10.9%   4.5%
-shedy       1.13%  0.52     1     1.57 ( 227)   1.6%   5.1%
-qokal       0.51%  0.56     4     1.76 (  88)   8.7%   7.7%
-qokeedy     0.79%  0.56     4     2.09 ( 134)  10.6%   1.3%
-qokedy      0.70%  0.59     4     1.87 ( 127)   7.4%   3.7%
-qokain      0.73%  0.62     4     2.79 ( 130)   9.0%   3.6%
-chor        0.52%  0.66    10     1.64 (  58)   6.1%   3.5%
+daiin       2.50%  0.34     0     1.52 ( 324)  18.1%  14.5%
+aiin        1.29%  0.36     2     1.13 ( 250)   0.0%   8.1%
+ol          1.44%  0.38     2     1.50 ( 297)   5.7%   7.5%
+y           0.78%  0.38     0     1.64 ( 103)  24.2%  15.4%
+chey        0.98%  0.38     1     1.23 ( 200)   4.9%   5.2%
+keey        1.55%  0.39     1     1.87 ( 315)  11.4%   3.8%
+dar         0.93%  0.40     2     1.34 ( 142)  13.7%  14.0%
+or          1.00%  0.41     0     1.32 ( 187)   8.4%   4.6%
+kaiin       1.55%  0.41     2     1.55 ( 315)   9.9%   6.1%
+ar          1.03%  0.42     2     1.41 ( 178)   1.0%   7.9%
+kal         1.00%  0.42     2     1.37 ( 210)   6.9%   9.7%
+chedy       1.36%  0.42     1     1.69 ( 310)   3.0%   6.8%
+ky          0.76%  0.42     2     1.07 ( 134)   6.7%  22.2%
+dy          0.89%  0.43     4     1.25 ( 119)   2.0%  34.3%
+kar         1.01%  0.43     2     1.76 ( 225)   6.9%   4.3%
+tar         0.73%  0.44     2     1.50 ( 123)  12.7%   5.7%
+s           0.90%  0.47     0     1.15 ( 143)   8.2%  12.5%
+shey        0.76%  0.47     1     1.72 ( 152)   6.7%   4.4%
+chol        1.06%  0.48     4     1.55 ( 225)   8.0%   1.5%
+keedy       1.31%  0.49     1     1.97 ( 273)   8.6%   4.9%
+taiin       0.82%  0.51     2     1.35 ( 148)   9.4%   9.7%
+shedy       1.14%  0.52     1     1.49 ( 273)   3.4%   4.9%
+kain        1.22%  0.53     2     1.48 ( 261)   8.2%   5.7%
+tedy        0.82%  0.53     1     1.07 ( 154)   6.3%   7.9%
+kedy        1.19%  0.55     1     1.81 ( 261)   6.2%   5.6%
 classes (most frequent members):
-   1: ol chedy shedy chey dar shey dal okaiin cheol otedy okal otaiin sheey oteey
-   2: daiin y dain shol dol shor oky shy qoty otol okol qokchy dor odaiin
-   4: qokeey qokeedy qokain qokedy qokaiin qokal okeey qokar qoky qol lchedy qokey qokol qotedy
-  10: aiin ar or al chor cheey ain cheor air cheo cho chear sheo sheor
-   5: s o saiin sho dair sar sain sol qo sor taiin tol tar lor
-   0: dy cheody am dam oly otam chaiin ody olchedy okam otchdy olor oldy aly
-   7: chol chy cthy cthol cthor kchy tchy ckhey she kchol keol ckhol ty
-  11: l kaiin raiin keedy keey lchey lkaiin kedy lkeey lkeedy lkain ky okeeey qotchdy
-   9: r otar char qotar kar ches kain chees lkar kal chdar shear keody
-   6: olkeey pchedy tchedy dshedy otchedy ykeedy yteey yteedy qokchey okchdy dchedy olchey qotey olshedy
-   8: qotol qoteey okchey okeo
-   3: daly lkedy qokam ldy rol
+   2: kaiin ol aiin kain ar kar kal dar taiin ky tar dal al ty
+   1: keey chedy keedy kedy shedy chey tedy shey teey teedy cheey key cheol lchedy
+   0: daiin or s y dain chor kol o l tol r keol dair ain
+   4: chol dy shol chy cthy shy chody cheky ckhy cthey cthol kchol ckhey shody
+   6: saiin tor sar teody teol sain sol sal sor teeody paiin sair par pol
+  11: kchy tchy sho shor kchey tchol tchor pchey kchor choty dchy kcho kshy teo
+   9: dam am ly kam lol ldy rain sy ls rol lchdy ral ry lar
+   8: kchdy tchdy tam pchdy kaly lky kody taly daly dary lo kaldy tedar lchy
+   5: chckhy chcthy shckhy checkhy sheckhy shcthy chckhey checthy cheeky shecthy shal chdaiin sheeky
+   7: tchedy dshedy dchedy tshedy sh qoaiin kshedy kedar tshey dchey
+  10: kees os teos keos lkchedy teeos
+   3: oiin chs cheeor

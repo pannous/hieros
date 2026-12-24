@@ -41,3 +41,13 @@ Tests that would separate them:
 - Problem: a fused article explains labels (names), but not o- on about 18 % of running words. That needs grammar, not loans.  
 
 So there may be two layers: in labels o- = al- (Arabic names, fused); in running text o- = 一 yi or a classifier (Chinese grammar).  
+
+## Languages where the word before shapes the article (2026-12-24, from memory, not tested on the text)  
+Our prefix follows the ending of the word before (facts.md → The prefix follows the ending before it), only inside the line.  
+- **Old Italian, 13th-15th century (Gröber's law):** il / 'l after a vowel, lo after a consonant and at the start of a verse or sentence: vedere il, but per lo, messer lo re. Closest in time and place, and it has a rule for the start of a unit.  
+- Old Occitan, Catalan: lo becomes 'l after a vowel (no'l, que'l).  
+- Galician, Old Portuguese: o becomes lo after -r and -s (come-lo, todo-los), no after a nasal.  
+- Welsh: y / yr becomes 'r after a vowel.  
+- Arabic: al- loses its a after a vowel (wa-l-).  
+- Tibetan: the indefinite article cig / zhig / shig follows the last letter of the word before, but it belongs to that word.  
+- Against all of them: ours is a preference of 45-60 %, and it touches almost every k/t word, far more words than an article would.  

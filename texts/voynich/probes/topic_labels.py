@@ -33,7 +33,7 @@ from read_aloud import eva_to_unicode
 from section_keywords import MIN_COUNT, MIN_PAGES, log_odds
 from chinese_varieties import readings
 from sound_similarity import similarity
-from voynich_corpus import tokens
+from voynich_corpus import stem_tokens, tokens
 
 import numpy as np
 
@@ -123,7 +123,7 @@ def subjects():
 def pages():
     """folio → (illustration, language, word counts)"""
     found = {}
-    for t in tokens():
+    for t in stem_tokens():
         if t.locus == "P":
             found.setdefault(t.folio, (t.I, t.L, Counter()))[2][t.word] += 1
     return found

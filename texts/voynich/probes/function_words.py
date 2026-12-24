@@ -20,7 +20,7 @@ from collections import Counter, defaultdict
 import numpy as np
 
 from entropy_languages import CHINESE, LATIN, body
-from voynich_corpus import tokens
+from voynich_corpus import stem_tokens
 
 SEED = 1
 VOCABULARY = 300  # most frequent words clustered
@@ -37,7 +37,7 @@ LATIN_SENTENCE = re.compile(r"[.;:?!]")
 
 def voynich_lines():
     lines = defaultdict(list)
-    for t in tokens():
+    for t in stem_tokens():
         lines[(t.folio, t.line)].append(t.word)
     return [(folio, words) for (folio, _), words in lines.items()]
 
