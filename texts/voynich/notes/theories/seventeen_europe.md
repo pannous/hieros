@@ -46,7 +46,7 @@ Etymologiae I (7th c., a standard reference book all through the Middle Ages; La
 | letter | sign | EVA | look-alike? |  
 |---|---|---|---|  
 | (0) | 󿐔 | o | circle, zero or start |  
-| A Α | 󿐚 | l | no (looks like the medieval 4) |  
+| A Α | 󿐚 | l | yes, small α turned upright (U); also like the medieval 4 |  
 | B Β | 󿐉 | d | yes, 8-shape with two bowls |  
 | C Γ | 󿐃 | r | weak |  
 | D Δ | 󿐛 | v | yes, Δ without its base |  
@@ -63,7 +63,7 @@ Etymologiae I (7th c., a standard reference book all through the Middle Ages; La
 | T Τ | 󿐅/󿐌 | c | yes in Gothic hands, where c and t are easily confused |  
 | U Φ | 󿑀 | @172 | not judged |  
 
-- For: five fair look-alikes (B, D, L, M, T), two of them next to each other. This count is the one of number_abc_mapping.txt.  
+- For: six fair look-alikes (A, B, D, L, M, T), two of them next to each other. This count is the one of number_abc_mapping.txt.  
 - Against: with two alphabets to choose from, some look-alikes come free; 󿐢 has two legs like 󿐣 but would be F/Ζ; 󿐃 stands for two letters.  
 
 ### Each sign made from the line before (U, 2026-12-24; worked out by C on the Yale scan, by eye)  
@@ -71,7 +71,7 @@ Instead of a shift by one or a zero sign: sign n+1 is the result of line n (its 
 
 | line | Latin + Greek | gives sign | EVA | visible? |  
 |---|---|---|---|---|  
-| 1 | A + Α | 󿐚 | l | no |  
+| 1 | A + Α | 󿐚 | l | yes, small α turned upright: loop with crossing legs (U) |  
 | 2 | B + Β | 󿐉 | d | yes, 8-shape, two bowls |  
 | 3 | C + Γ | 󿐃 | r | weak |  
 | 4 | D + Δ | 󿐛 | v | yes, Δ without base |  
@@ -90,8 +90,15 @@ Instead of a shift by one or a zero sign: sign n+1 is the result of line n (its 
 | 17 | U + Φ | 󿐔 (next copy) | o | weak, ring of the Φ |  
 
 - Better than the zero count: the 9 is explained (it is the number of the line), 󿐔 needs no special role, 󿑫 need not be split, and 󿐅 = C is an exact shape. Up to sign 13 the pairing is the same as before, so those hits are not new evidence.  
-- Against: 5 good, 7 weak, 5 no. Only 󿑩 shows number and both letters; the rule is seen in full once. 󿑀 as Y would rather fit its own line 17 (U).  
+- Against: 6 good, 7 weak, 4 no. Only 󿑩 shows number and both letters; the rule is seen in full once. 󿑀 as Y would rather fit its own line 17 (U).  
 - **True Fibonacci (sign made from the signs before it): not seen.** 󿐛 returns in 󿐜, the next sign (Λ with a bar on top), and in 󿑩, but signs 8 and 9 do not go into 󿑩.  
+
+### ★ Alpha and omega at the seam (U, 2026-12-24; Isidore passage found by C)  
+- (U) 󿐚 looks like a small a / α; with the 󿐔 before it the ring opens O, A: omega and alpha. Checked on the scan: loop with crossing legs in all four copies.  
+- (C) Isidore I.iii.9, a few lines after the 17 Greek letters, on Christ's "Ego sum Α et Ω": **"Concurrentibus enim in se invicem Α ad Ω usque devolvitur, et rursus Ω ad Α replicatur"**, A rolls on to Ω and Ω folds back to A, "to show the course of the beginning to the end and of the end to the beginning". That is an alphabet as a circle: what the ring does, end 󿐔 meeting beginning 󿐚, copy after copy.  
+- number_abc_mapping.txt already had 󿐔 = ω and 󿐚 = α (U, earlier).  
+- (C) Isidore's five mystic letters in the same passage are Υ, Θ, Τ, Α, Ω. The sign before 󿐔 is 󿑀, a small Y (Υ) on the scan, or T by its line. So Υ/Τ, Ω, Α would stand side by side at the seam. Θ not seen.  
+- Against: Ω is not one of the 17 letters of Cadmus (Isidore: added by Palamedes), so 󿐔 stands outside the list or replaces U/Φ; the sign is a plain o, not an ω; any ring that opens with a circle can be read as O.  
 
 ### Place 6: F against Ζ, and 󿐜 against 󿐢 (U, extended by C, 2026-12-24)  
 - Our two sign lists part at 6: the f57v ring has 󿐜 (x) there, the f49v column goes straight on to 󿐢 (k). Isidore's two alphabets also part at 6: Latin F, Greek Ζ.  
