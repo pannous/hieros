@@ -40,3 +40,11 @@ Theories we don't follow (with the reason) and refuted ones. Good ones: ../theor
 - zodiac nymph labels as a counting sequence: positional agreement equals chance (0.358 vs 0.358)  
 - f67r1 labels as numeral month names (十一 = 十 + 一 …): isomorph test at chance (p 0.27) → Negatives/theories/f67r1_numeral_months.md  
 - star-circle names (f67r1 sectors, f68r stars) as herbal captions: 0 herbal labels / page- / paragraph-initial uses; pharma label reuse is general to all label sets (~3×) → Negatives/theories/star_labels_as_herbal_captions.md  
+
+## daiin 󿐉󿐐󿐀󿐀󿐁 / daiim 󿐉󿐐󿐀󿐀󿐄 = German den / dem (2026-12-24)  
+Reasons other than entropy, counted on the ZL 3b transcription:  
+- daiim hardly exists: 3 times against 849 daiin; daim 11 times. German dem is a common word.  
+- dam (88) cannot stand in for dem: in running text 54 of its 84 places are the end of a line. An article needs its noun after it.  
+- daiin is the last word of a paragraph 30 times and stands twice in a row 11 times. "… den." and "den den" are not German.  
+- The ending -iim does not alternate with -iin in any common word (okaiin 216 : 0, qokaiin 265 : 0, saiin 127 : 1), so there is no n/m case ending.  
+- Left open: daiin as some other function word.  

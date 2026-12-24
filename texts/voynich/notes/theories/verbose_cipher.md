@@ -9,7 +9,8 @@ One plaintext letter is written as several glyphs (aiin, ch, qo …).
 2. A table gives each one a stem (row: k/t, ch/sh, d/s …) and an ending (column: -y, -dy, -aiin, -ain, -al, -ar …).  
 3. k or t, e or ee are free choices.  
 4. qo-, o- or nothing carries no message; the scribe picks it to join onto the word before and starts afresh on each line.  
-- For: k/t and e/ee behave alike; the prefix follows the ending before it and stops at the line break; 77 stems cover half the text, about the size of a syllable table; one small table can be known by heart, so several scribes write fluently.  
+- For: k/t and e/ee behave alike; the prefix follows the ending before it and stops at the line break; one small table can be known by heart, so several scribes write fluently.  
+- Against: a table of that size would give about as many different words as it has cells; the text has over 5,000 stems, 3,600 of them once. It would need many free variants or words made of several pieces.  
 - Against: the plaintext runs on across lines, so whatever comes from the plaintext should not stop there. Italian il / lo would be hidden by such a cipher, so the article reading and this cipher exclude each other.  
 - Test: write an Old Italian text with such a table and compare word counts, the ending → prefix table and the number of repeats with the Voynich text.  
 - To check: the "Naibbe" cipher (Greshko 2025), Italian or Latin turned into Voynich-like text with dice and playing cards (from memory).  
