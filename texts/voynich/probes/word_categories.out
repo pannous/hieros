@@ -6,175 +6,231 @@ Voynich B | 23110 | +0.343 | +0.199 | +0.385 | +0.287 | +0.408 | +0.322 | +0.403
 Voynich B, one-sign words joined | 22563 | +0.335 | +0.206 | +0.382 | +0.296 | +0.401 | +0.337 | +0.412
 Voynich A | 11263 | +0.187 | +0.130 | +0.232 | +0.164 | +0.255 | +0.171 | +0.264
 Voynich A, one-sign words joined | 10827 | +0.174 | +0.140 | +0.218 | +0.159 | +0.237 | +0.161 | +0.251
-Latin (Caesar) | 22014 | +0.110 | +0.182 | +0.211 | +0.284 | +0.284 | +0.325 | +0.336
-Chinese (西遊記) | 22005 | +0.366 | +0.164 | +0.457 | +0.260 | +0.537 | +0.326 | +0.601
+Voynich B, prefixes merged | 22563 | +0.220 | +0.153 | +0.278 | +0.220 | +0.305 | +0.252 | +0.313
+Voynich A, prefixes merged | 10827 | +0.119 | +0.113 | +0.167 | +0.130 | +0.181 | +0.140 | +0.188
+Latin (Caesar) | 22014 | +0.110 | +0.188 | +0.213 | +0.277 | +0.294 | +0.322 | +0.343
+Chinese (西遊記) | 22005 | +0.367 | +0.176 | +0.453 | +0.253 | +0.528 | +0.326 | +0.578
 
 ## 2 Reach: bits saved by 8 categories 1, 2 and 3 words apart, less reordered text
 
-- Voynich B: +0.285, +0.009, +0.007
-- Voynich B, one-sign words joined: +0.293, +0.006, +0.011
-- Voynich A: +0.171, +0.001, +0.003
-- Voynich A, one-sign words joined: +0.169, -0.004, +0.021
-- Latin (Caesar): +0.259, +0.046, +0.005
-- Chinese (西遊記): +0.243, +0.118, +0.031
+- Voynich B: +0.306, +0.029, +0.006
+- Voynich B, one-sign words joined: +0.303, +0.023, +0.016
+- Voynich A: +0.151, +0.030, +0.026
+- Voynich A, one-sign words joined: +0.152, +0.009, +0.005
+- Voynich B, prefixes merged: +0.225, +0.012, +0.001
+- Voynich A, prefixes merged: +0.125, +0.023, -0.004
+- Latin (Caesar): +0.263, +0.047, +0.010
+- Chinese (西遊記): +0.251, +0.106, +0.037
 
 ## 3 The categories
 
-### Voynich B, neighbours as they are: agreement between categories learnt on odd and even pages 0.39; with first sign 0.20, with last sign 0.16
+### Voynich B, neighbours as they are: agreement between categories learnt on odd and even pages 0.38; with first sign 0.21, with last sign 0.17
 
-- A (4298 words): o…y ch…y sh…y o…l ch…n otedy k…y dal chdy dy okedy okeedy ch…l l…l
-- B (3565 words): chedy shedy chey shey cheey chckhy cheol sheey oteey oteedy sheedy o sheol keedy
-- C (3154 words): daiin d…y y…y y t…y p…y dain s…y p…r saiin y…r y…l d…l sain
-- D (3104 words): q…y qokeedy qokedy qokeey l…y okeey lchedy q…l qokey qotedy qoteedy r…y qoty q…d
-- E (2770 words): ol aiin ar al okaiin otar a…y otal ain okal air a…r a…l sh…r
-- F (2687 words): or o…r dar o…n okain ch…r otaiin okar s chol otain r o…s kaiin
-- G (2644 words): qokain qokaiin qokal qokar l qol q…r q…n qoky l…r qotaiin qotar raiin qotain
+- A (3778 words): o…y ch…y sh…y otedy k…y dal chdy dy okedy okeedy ch…l l…l o…d keedy
+- B (3382 words): chedy shedy chey shey cheey chckhy cheol sheey oteedy sheedy o sheol shol chcthy
+- C (3235 words): daiin d…y y…y y t…y p…y dain s…y p…r saiin y…r y…l d…l sain
+- D (3224 words): q…y qokeedy qokedy qokeey l…y okeey lchedy oteey q…l qokey qotedy qoteedy r…y qoty
+- E (3112 words): ol o…r okaiin o…n o…l ch…n okain otaiin okar otal chol okal otain sh…n
+- F (3095 words): qokain qokaiin dar qokal qokar l qol q…r q…n qoky r l…r qotaiin qotar
+- G (2396 words): aiin ar or al ch…r otar a…y s ain o…s air a…r a…l char
 - H (888 words): o…m am oly ch…m otam dam a…m l…m d…m okam ldy qokam a…d oldy
-- sought: ¶→C 5.0× (1542), H→¶ 8.0× (676), F→E 3.1× (892), B→G 2.2× (811), D→D 2.2× (817), G→B 2.1× (772), B→D 1.9× (821), D→G 1.7× (557), E→E 1.7× (499), A→A 1.4× (1009), E→B 1.5× (577), E→F 1.4× (417)
-- avoided: F→D 0.2× (77), G→D 0.3× (97), ¶→A 0.4× (167), E→D 0.3× (112), ¶→E 0.3× (69), F→C 0.3× (114), ¶→B 0.4× (127), D→E 0.4× (125), A→E 0.5× (220), E→G 0.4× (114), F→G 0.4× (111), E→C 0.5× (163)
+- sought: ¶→C 5.0× (1558), H→¶ 8.0× (676), G→G 3.1× (703), D→D 2.1× (871), B→F 2.1× (869), F→B 2.0× (814), B→D 1.9× (797), D→F 1.7× (662), E→E 1.7× (627), E→B 1.6× (662), F→G 1.5× (447), A→A 1.4× (760)
+- avoided: F→D 0.3× (116), E→D 0.3× (135), ¶→A 0.4× (136), ¶→B 0.3× (112), G→D 0.3× (98), E→C 0.4× (173), G→F 0.4× (104), ¶→G 0.3× (66), F→C 0.5× (177), D→G 0.4× (120), A→G 0.5× (164), G→C 0.4× (128)
 
-### Voynich B, beyond the junction: agreement between categories learnt on odd and even pages 0.03; with first sign 0.07, with last sign 0.07
+### Voynich B, beyond the junction: agreement between categories learnt on odd and even pages 0.03; with first sign 0.09, with last sign 0.04
 
-- A (5030 words): chedy shedy qokeedy qokain qokedy qokeey sh…y qokal qokar otedy qol okeey okeedy cheol
-- B (3838 words): ar al dar l…y dal chdy chckhy lchedy otar dy qoky otaiin okar okedy
-- C (3469 words): o…y ch…y o…r d…y y…y o…l ch…n k…y q…r t…y o…s o…d dair chody
-- D (3288 words): daiin qokaiin shey okaiin o…n okain q…n dain chol s…y saiin o l…l l…r
-- E (2282 words): aiin cheey p…y sheey ain y…r keedy d…l t…r p…n air y…n k…r cheo
-- F (2116 words): ol or chey y l s r kaiin raiin char tar chy pchedy lor
-- G (1959 words): q…y p…r ch…l qotedy qotaiin qotar q…d cheody qokchdy opchedy lchey olkeedy shdy qokchedy
-- H (1128 words): ch…r a…y r…y sar oky a…r oly a…l lol olor oraiin ldy rain a…d
-- sought: H→¶ 4.2× (439), F→E 2.4× (497), A→A 1.6× (1741), B→B 1.6× (865), G→G 2.1× (339), C→C 1.6× (722), ¶→E 1.5× (587), D→F 1.6× (448), E→D 1.4× (379), F→F 1.5× (254), C→¶ 1.3× (442), ¶→D 1.3× (605)
-- avoided: ¶→B 0.3× (90), A→¶ 0.5× (217), A→E 0.5× (195), H→A 0.4× (97), F→C 0.5× (152), B→G 0.5× (142), E→¶ 0.4× (82), G→E 0.4× (57), D→C 0.7× (347), B→A 0.8× (551), H→G 0.4× (33), ¶→F 0.6× (165)
+- A (4566 words): chedy shedy qokeedy qokedy qokeey qokaiin qokal qokar qol okeey cheol oteey q…l qokey
+- B (3417 words): o…y ch…y o…r d…y y…y o…n o…l ch…n k…y ch…r l…r o…d y…l o…o
+- C (3248 words): qokain ar al l…y okaiin okain chckhy q…n lchedy s…y otain saiin l…l r…y
+- D (3243 words): ol aiin or chey shey l cheey s sheey ain r keedy kaiin air
+- E (2919 words): otedy chdy otar otaiin okar okedy otal okal ch…l oteedy qotedy qotaiin qotar oty
+- F (2522 words): q…y daiin sh…y dar y q…r t…y okeedy p…r o…m cheky dol p…l sh…r
+- G (2007 words): p…y dain chol o y…r o…s d…l t…r p…n kar qokchdy k…r dair cheo
+- H (1188 words): dal dy qoky a…y oly a…l lol l…d olor ldy a…d oldy lo r…n
+- sought: H→¶ 3.9× (479), E→E 2.1× (666), D→D 1.9× (870), A→A 1.6× (1437), C→C 1.7× (621), ¶→G 1.5× (641), G→G 1.8× (249), B→¶ 1.5× (483), B→B 1.4× (624), G→F 1.6× (258), ¶→A 1.3× (456), G→D 1.3× (404)
+- avoided: ¶→E 0.3× (66), A→¶ 0.4× (187), A→G 0.5× (155), ¶→H 0.2× (29), E→D 0.6× (191), G→¶ 0.4× (69), H→E 0.4× (48), H→A 0.5× (118), B→A 0.7× (463), ¶→D 0.5× (120), E→A 0.7× (380), C→G 0.6× (123)
 
-### Voynich B, one-sign words joined, neighbours as they are: agreement between categories learnt on odd and even pages 0.45; with first sign 0.23, with last sign 0.19
+### Voynich B, one-sign words joined, neighbours as they are: agreement between categories learnt on odd and even pages 0.40; with first sign 0.22, with last sign 0.17
 
-- A (4654 words): ol aiin or ar o…r al okaiin o…n ch…n okain ch…r otar okar otaiin
-- B (3932 words): o…y ch…y sh…y o…l otedy chdy dal dy okedy okeedy chol ch…l oteedy l…l
-- C (3560 words): q…y qokeedy qokedy qokeey l…y k…y lchedy qoky q…l qokey qotedy r…y qoteedy qoty
-- D (3307 words): chedy shedy chey shey cheey okeey chckhy sheey oteey cheol sheedy sheol chcthy shol
-- E (2863 words): qokain qokaiin dar qokal qokar qol q…n q…r l…r l…n raiin qotaiin qotar qotain
-- F (1878 words): daiin saiin dain p…r y…r y…n sar sain t…r p…n t…n s…n d…r dair
-- G (1437 words): d…y y…y t…y s…y p…y y…l d…l t…l pchedy tchedy dshedy yteedy dchedy shor
-- H (932 words): o…m am ch…m oly otam dam a…m l…m d…m ldy okam y qokam a…d
-- sought: H→¶ 7.8× (713), ¶→F 4.8× (897), ¶→G 4.9× (694), A→A 1.8× (1588), C→C 2.0× (990), D→E 2.1× (792), E→D 2.0× (772), D→C 1.9× (878), F→A 1.7× (590), F→D 1.8× (441), E→A 1.5× (794), A→D 1.4× (852)
-- avoided: A→C 0.3× (203), E→C 0.3× (106), ¶→A 0.4× (177), ¶→D 0.3× (98), F→C 0.3× (77), ¶→B 0.4× (161), C→A 0.6× (365), A→E 0.5× (275), A→F 0.4× (148), H→C 0.1× (17), E→F 0.3× (70), F→E 0.3× (73)
+- A (3872 words): o…y ch…y sh…y otedy k…y chdy dal dy okedy okeedy ch…l l…l o…d oty
+- B (3344 words): q…y qokeedy qokedy qokeey l…y lchedy okeey oteey q…l qokey qotedy r…y qoteedy qoty
+- C (3258 words): daiin d…y y…y saiin t…y s…y p…y dain p…r y…r y…n y…l sar sain
+- D (3228 words): ol o…r okaiin o…n o…l ch…n okain ch…r okar otaiin otal okal chol otain
+- E (2973 words): chedy shedy chey shey cheey chckhy sheey cheol oteedy sheedy sheol chcthy shckhy cheedy
+- F (2855 words): qokain qokaiin dar qokal qokar qol q…n q…r qoky l…r l…n raiin qotaiin qotar
+- G (2082 words): aiin or ar al otar a…y ain o…s a…r air char a…l aiiin sh…s
+- H (951 words): o…m am ch…m oly otam dam a…m l…m d…m ldy okam y qokam a…d
+- sought: ¶→C 4.9× (1575), H→¶ 7.7× (720), G→G 3.2× (556), B→B 2.1× (947), F→E 2.2× (739), E→F 2.1× (728), E→B 1.9× (745), D→D 1.6× (677), B→F 1.7× (632), D→E 1.6× (621), F→D 1.4× (516), A→A 1.3× (775)
+- avoided: F→B 0.3× (112), D→B 0.4× (151), ¶→E 0.3× (77), D→C 0.4× (180), B→G 0.3× (84), F→C 0.4× (158), ¶→A 0.4× (168), G→B 0.3× (96), G→F 0.4× (84), H→C 0.1× (13), ¶→D 0.4× (142), F→F 0.5× (148)
 
-### Voynich B, one-sign words joined, beyond the junction: agreement between categories learnt on odd and even pages 0.04; with first sign 0.07, with last sign 0.03
+### Voynich B, one-sign words joined, beyond the junction: agreement between categories learnt on odd and even pages 0.03; with first sign 0.03, with last sign 0.04
 
-- A (4760 words): chedy shedy qokeedy qokain qokedy qokeey qokaiin qokal qokar qol okeey sheey oteey cheol
-- B (3728 words): o…y ch…y daiin o…r d…y o…n o…l ch…n k…y ch…r r…y l…r o…d y…n
-- C (3440 words): ol or chey shey okain q…n lchedy cheey saiin s…y dain ain l…n sh…n
-- D (3203 words): q…y sh…y y…y t…y p…y chol p…r y…r qotaiin o…s t…r p…n t…n sh…r
-- E (2971 words): aiin ar l…y al okaiin dal chckhy qoky raiin qoty am keedy kaiin lkaiin
-- F (1809 words): chdy otar okar otaiin otal otain l…l o…m oty chcthy oky qokchdy ch…m char
-- G (1795 words): dar otedy q…r okedy okeedy okal ch…l qotedy q…d opchedy sh…l lkeedy dol olchedy
-- H (857 words): dy a…y oly a…l lol lor olor ldy y a…d oldy lo d…d r…l
-- sought: H→¶ 4.6× (406), F→F 2.7× (335), A→A 1.6× (1593), D→D 1.8× (657), C→E 1.6× (686), G→G 2.0× (254), B→¶ 1.6× (541), C→C 1.4× (664), E→H 1.8× (172), ¶→B 1.3× (517), B→B 1.3× (703), ¶→D 1.2× (796)
-- avoided: A→¶ 0.4× (188), ¶→E 0.3× (69), ¶→F 0.3× (47), C→G 0.5× (121), D→¶ 0.5× (163), ¶→G 0.5× (93), E→A 0.7× (371), ¶→H 0.2× (19), B→A 0.7× (540), H→A 0.4× (78), C→F 0.6× (150), F→A 0.6× (174)
+- A (4772 words): o…y ch…y q…y o…r d…y y…y l…y o…n o…l ch…n k…y q…n lchedy ch…r
+- B (4547 words): chedy daiin qokain qokaiin chey shey dar okaiin qokal qokar okain chckhy saiin okar
+- C (3800 words): shedy qokeedy qokedy qokeey sh…y okeey q…r p…y okedy p…r q…l oteedy qotedy qoteedy
+- D (3143 words): ar al chdy dal otar dy qoky otaiin otal okal otain l…l o…m oty
+- E (2874 words): ol or qol cheey dain chol sheey y…r sheedy o…s sain shol cheedy s…n
+- F (1471 words): otedy t…y oteey cheol q…d p…n opchedy t…n sh…r dair q…o ykaiin otey tar
+- G (1095 words): aiin ain raiin qokchdy air kedy pchedy ch…s qodaiin l…d qokchy e…y ckh…y keey
+- H (861 words): a…y sar a…r oly lol lor rol olor ldy y a…d oldy lo ral
+- sought: H→¶ 4.9× (395), E→G 2.5× (390), C→C 1.6× (978), D→D 1.7× (633), ¶→E 1.6× (637), B→B 1.4× (1173), A→¶ 1.4× (636), E→E 1.4× (460), A→A 1.2× (1146), E→B 1.3× (662), F→D 1.5× (282), C→F 1.4× (305)
+- avoided: ¶→D 0.1× (41), C→¶ 0.4× (150), B→G 0.3× (65), D→C 0.6× (224), B→F 0.5× (136), E→¶ 0.5× (138), H→A 0.4× (70), H→B 0.4× (67), E→A 0.7× (380), H→C 0.4× (55), F→¶ 0.5× (64), D→A 0.7× (393)
 
-### Voynich A, neighbours as they are: agreement between categories learnt on odd and even pages 0.11; with first sign 0.11, with last sign 0.09
+### Voynich A, neighbours as they are: agreement between categories learnt on odd and even pages 0.05; with first sign 0.14, with last sign 0.07
 
-- A (2141 words): daiin o…y d…y sh…y dain dar dol sh…n chody oty oky d…n d…l okaiin
-- B (1829 words): s chor chy ch…r chey aiin shy shey cho r ar cheor ch…s sheey
-- C (1434 words): y…y o…r o…l o…n t…y q…r o…s s…y o…o dair y…n q…n d…r k…n
-- D (1387 words): chol shol q…l cheol cthol qokol sh…l cthor okol qokeey okeol otol okal qokeol
-- E (1184 words): sho y…r y…l qotchy q…o dor qokchy p…y t…l t…r y…o otchol p…r p…n
-- F (1177 words): dy cthy dal ch…n o…m dam d ch…m a…y o…d ckhy sy cth…y d…m
-- G (1094 words): ch…y q…y ch…l k…y cthey saiin otaiin q…d chodaiin ckhey choty ckh…y keey sh…s
-- H (1017 words): ol or y shor o k…r sh…r q…s otchy kol l ch…o sheor ykeey
-- sought: ¶→E 3.9× (572), F→¶ 3.5× (494), ¶→C 2.2× (377), A→¶ 1.8× (453), D→D 2.0× (301), H→B 1.9× (282), G→G 2.1× (194), B→B 1.5× (390), D→A 1.5× (348), E→B 1.6× (265), H→H 1.6× (134), D→F 1.4× (186)
-- avoided: ¶→B 0.1× (32), ¶→F 0.1× (13), D→¶ 0.3× (47), E→¶ 0.3× (39), G→H 0.2× (17), C→E 0.4× (48), H→¶ 0.3× (40), B→E 0.5× (77), A→B 0.6× (186), F→E 0.4× (40), ¶→D 0.5× (84), ¶→G 0.5× (68)
+- A (2553 words): ch…y chol s chor sh…y ch…l ch…r aiin q…l cheol ar cthol cheor chody
+- B (2373 words): daiin o…y d…y o…r o…l dain dar o…n o…s sh…n y…n d…r oty oky
+- C (1290 words): q…y k…y t…y r qokol k…r k…n qokeol k…l q…s q…d kchy kol l
+- D (1224 words): shol ol or q…r shor dol y…l dair dor sh…l qokeey otol okaiin otchol
+- E (1191 words): chy y chey o shy shey cho sheey chaiin cheey sheol cthey okeey otchy
+- F (1168 words): dy cthy dal ch…n o…m dam d ch…m a…y o…d ckhy sy cth…y d…m
+- G (734 words): y…r q…n p…y t…l t…r p…r p…n dchor qotol t…n p…l s…r sor t…o
+- H (730 words): y…y sho s…y o…o qotchy q…o qokchy y…o ch…o qokaiin qo d…o sh…o okchy
+- sought: ¶→G 4.6× (422), F→¶ 3.5× (484), E→C 3.1× (379), H→C 2.9× (215), ¶→H 2.7× (238), B→¶ 1.8× (512), A→A 1.5× (756), ¶→B 1.4× (392), D→D 1.6× (185), D→A 1.4× (336), G→E 1.7× (115), G→A 1.4× (211)
+- avoided: ¶→A 0.3× (88), ¶→F 0.1× (9), ¶→E 0.3× (39), D→¶ 0.3× (45), A→C 0.5× (126), F→C 0.3× (33), A→G 0.4× (64), B→C 0.6× (135), B→G 0.5× (63), G→¶ 0.3× (29), C→G 0.3× (21), D→C 0.5× (61)
 
-### Voynich A, beyond the junction: agreement between categories learnt on odd and even pages 0.01; with first sign 0.06, with last sign 0.04
+### Voynich A, beyond the junction: agreement between categories learnt on odd and even pages 0.01; with first sign 0.06, with last sign 0.02
 
-- A (2698 words): daiin ch…y o…y d…y o…r o…l dain ch…l cthy ch…r y…r t…y q…r y…l
-- B (1492 words): q…y y…y sh…y shol shor qotchy sh…l qokchy p…y saiin qoky q…d qoty otchy
-- C (1446 words): chy ol y chey aiin k…y o shey cho qokol y…n cheey k…n char
-- D (1412 words): chol chor q…l cheol cthol o…m chody cthor qokeey okeol otol okaiin qokeol okeey
-- E (1388 words): dy dar dal ch…n ar dair oty dam oky okal d…l ch…m a…y cheody
-- F (1138 words): s shy r cheor ch…s sheey chaiin sheol cthey d q…s otaiin kchy kol
-- G (872 words): sho o…o q…o q…n y…o otchol ch…o dchor sheor qo s…r sor kchor t…o
-- H (817 words): or o…n dol dor d…r d…n k…r s…n t…r p…r p…n qotol p…l c…y
-- sought: ¶→G 2.5× (392), E→¶ 2.0× (464), B→B 2.0× (339), D→D 2.0× (329), H→C 2.3× (218), F→C 2.0× (259), C→F 1.9× (253), E→E 1.7× (244), A→¶ 1.3× (495), ¶→H 1.5× (235), A→E 1.2× (361), G→D 1.3× (135)
-- avoided: ¶→F 0.2× (29), ¶→E 0.3× (48), E→G 0.3× (23), A→C 0.6× (185), B→¶ 0.6× (113), E→A 0.6× (173), C→¶ 0.6× (101), E→D 0.5× (83), D→G 0.4× (38), B→C 0.6× (95), ¶→D 0.5× (65), C→G 0.5× (49)
+- A (1841 words): chol s chor chy y o shy cho o…m chody oky otol d okaiin
+- B (1682 words): daiin shol dain cthy k…y ch…n cthol sh…n dam ch…s cthor chaiin k…n qoty
+- C (1465 words): o…y d…y dy dar ch…r dal oty okal d…l o…d ckhy sy cth…y d…m
+- D (1442 words): o…r o…l or ch…l o…n y…r s…y o…o ar dair q…n d…r d…n d…s
+- E (1441 words): ch…y ol aiin t…y q…r cheol dol o…s qokol cthey saiin t…l k…l t…r
+- F (1305 words): q…y chey q…l shey r cheor sh…l okol qokeey okeol cheey sheol qokeol char
+- G (1168 words): y…y sh…y shor y…l y…n dor sheey p…y k…r qoky sh…r q…s chodaiin otchol
+- H (919 words): sho qotchy q…o qokchy s…n y…o ch…o choty p…n dchor qotol s…r sor t…o
+- sought: ¶→H 2.3× (407), C→¶ 2.1× (450), F→F 2.2× (293), A→A 1.8× (464), F→E 1.8× (267), G→G 1.8× (180), A→B 1.5× (355), ¶→D 1.5× (294), E→D 1.4× (229), E→C 1.4× (230), B→B 1.3× (290), D→¶ 1.3× (232)
+- avoided: ¶→A 0.4× (94), ¶→F 0.4× (58), F→¶ 0.4× (58), A→H 0.3× (43), C→E 0.5× (77), G→D 0.4× (55), D→H 0.4× (37), ¶→C 0.6× (112), H→¶ 0.4× (36), A→F 0.6× (111), C→H 0.5× (48), C→B 0.6× (125)
 
-### Voynich A, one-sign words joined, neighbours as they are: agreement between categories learnt on odd and even pages 0.08; with first sign 0.22, with last sign 0.03
+### Voynich A, one-sign words joined, neighbours as they are: agreement between categories learnt on odd and even pages 0.09; with first sign 0.10, with last sign 0.05
 
-- A (2417 words): ch…y chol chor sh…y chy ch…l chey shy cheol cho cthol ar cheor cthor
-- B (1829 words): daiin o…y d…y dar dain s…y k…y sh…n oty d…n d…l k…l d…s qoty
-- C (1628 words): y…y sho t…y q…r shor y…l y…n o…o qotchy s…n q…o dor q…n qokchy
-- D (1362 words): q…y shol q…l dol shey qokol dair sh…l okeol qokeey okal cthey qokeol qoky
-- E (1326 words): o…r o…l ol or ch…r o…n saiin o…s aiin d…r oky okol okaiin otaiin
-- F (1106 words): dy cthy ch…n dal chody chaiin o…d r…y ckhy choky l…y a…y cheody cth…y
-- G (644 words): y…r p…y t…l y…o t…r p…r p…n dchor p…l t…n qo tol qotor t…o
-- H (515 words): o…m dam sy d…m ch…m s y…m s…m d…d y…d dan a…m d…g chom
-- sought: ¶→G 4.7× (391), H→¶ 5.1× (327), ¶→C 2.3× (478), F→¶ 2.3× (309), D→D 2.0× (305), B→¶ 1.8× (415), E→E 2.1× (292), C→A 1.5× (474), G→A 1.7× (208), A→A 1.3× (606), D→F 1.4× (176), E→A 1.3× (328)
-- avoided: ¶→A 0.3× (78), ¶→F 0.1× (9), D→¶ 0.4× (67), A→¶ 0.5× (164), G→¶ 0.2× (18), F→C 0.5× (69), C→¶ 0.6× (112), A→G 0.5× (58), E→C 0.5× (93), ¶→H 0.3× (17), B→G 0.4× (40), H→B 0.3× (25)
+- A (1946 words): daiin o…y d…y sh…y dain s…y k…y sh…n oty d…n d…l qoky okaiin odaiin
+- B (1640 words): ch…y q…y ch…l q…l dol saiin oky sh…l okol okeol qokeey cthey qokeol okeey
+- C (1472 words): y…y y…r t…y y…l qotchy q…o dor q…n qokchy p…y k…r t…l y…o t…r
+- D (1398 words): o…r o…l dar or o…n q…r o…s y…n o…o s…n dair d…r s…r q…s
+- E (1200 words): chor ol chey cheol shey aiin ar cheor sheey ch…s sheol cheey char sh…r
+- F (1114 words): chy cthy ch…r shy cho cthol chody cthor okal chaiin qoty chodaiin kchy ckhy
+- G (1065 words): dy ch…n dal o…m dam o…d r…y sy d…m ch…m s y…m cth…y q…m
+- H (992 words): chol shol sho shor qokol otol otchy ch…o kol k…o kchol tchy s…o tchol
+- sought: ¶→C 3.6× (668), G→¶ 3.9× (511), B→B 1.9× (409), D→E 2.1× (288), H→H 2.3× (181), A→¶ 1.6× (395), ¶→D 1.7× (300), E→E 1.8× (212), C→F 1.6× (218), C→E 1.6× (226), F→F 1.6× (160), H→A 1.4× (216)
+- avoided: ¶→G 0.1× (20), H→¶ 0.1× (16), ¶→E 0.2× (34), ¶→F 0.2× (31), A→E 0.4× (68), D→C 0.4× (63), B→F 0.4× (55), G→C 0.3× (42), ¶→B 0.5× (101), C→¶ 0.5× (84), G→B 0.4× (59), G→H 0.3× (27)
 
-### Voynich A, one-sign words joined, beyond the junction: agreement between categories learnt on odd and even pages 0.06; with first sign 0.02, with last sign 0.03
+### Voynich A, one-sign words joined, beyond the junction: agreement between categories learnt on odd and even pages 0.02; with first sign 0.01, with last sign 0.01
 
-- A (1662 words): q…y y…y ol chey dol shey qokol cheor sh…l sheey okeol qokeey ch…s p…y
-- B (1661 words): daiin k…y t…y q…r y…n o…m cthol aiin dair chaiin otchy char kchy odaiin
-- C (1653 words): d…y o…r dain or s…y ch…r ch…n o…s sh…n ar d…r oty d…n s…r
-- D (1460 words): o…y cthy q…l y…l shy cheol cho oky chody dam cthor okol okal okaiin
-- E (1431 words): ch…y sh…y o…l ch…l o…n saiin o…o s…n q…n q…s qoty sh…r chodaiin k…n
-- F (1327 words): chol chor shol chy sho dor otol kol chos qotol sol kchol t…n kchor
-- G (841 words): y…r shor qotchy q…o qokchy t…l y…o t…r otchol p…n dchor p…l qo sh…m
-- H (792 words): dy dar dal r…y sy ckhy s a…y shody cth…y sar r…n otal sal
-- sought: H→¶ 2.8× (341), A→A 2.1× (466), F→B 2.1× (370), ¶→G 1.9× (394), E→E 1.7× (282), F→F 1.7× (267), D→D 1.7× (269), G→D 1.6× (166), B→H 1.6× (163), C→¶ 1.4× (321), B→D 1.4× (266), ¶→F 1.4× (202)
-- avoided: A→¶ 0.4× (89), F→¶ 0.3× (37), ¶→H 0.2× (24), ¶→D 0.5× (103), G→¶ 0.3× (30), A→C 0.6× (134), F→G 0.4× (28), H→B 0.4× (45), ¶→A 0.7× (185), C→F 0.6× (115), H→D 0.5× (42), F→E 0.6× (102)
+- A (2217 words): daiin o…y dain cthy ch…n q…r y…l shy o…m aiin ar oky chody oty
+- B (2013 words): ch…y d…y o…l ch…l s…y ch…r k…y o…n t…y o…s cho sh…n o…o q…n
+- C (1263 words): q…y q…l saiin dair sh…l okol okeol ch…s cthey sheol qoky q…d o…d kchy
+- D (1188 words): y…y o…r sh…y shor y…n qotchy s…n otol sh…r sor okor p…n dchor sheor
+- E (1095 words): ol chey dol cheol shey qokol cheor sheey qokeey qokeol cheey okeey k…r q…s
+- F (1079 words): chor shol chy y…r cthol qokchy cthor p…y t…l otchy okaiin char chcthy t…n
+- G (1009 words): chol sho or q…o dor y…o otchol choty k…o kchor otchor oaiin tchor ychor
+- H (963 words): dy dar dal dam d…l okal sy ckhy s a…y y…m cth…y sar r…n
+- sought: H→¶ 2.4× (395), E→E 2.7× (267), C→C 2.3× (296), ¶→G 2.0× (288), G→F 2.1× (189), F→A 1.6× (326), A→H 1.7× (279), D→D 1.7× (188), ¶→D 1.4× (331), ¶→B 1.4× (350), G→A 1.4× (268), B→B 1.3× (417)
+- avoided: ¶→H 0.3× (32), ¶→C 0.4× (84), E→¶ 0.3× (40), F→¶ 0.4× (42), G→¶ 0.3× (26), A→C 0.6× (119), G→D 0.4× (34), H→A 0.5× (90), B→F 0.6× (98), F→E 0.5× (45), ¶→A 0.7× (210), G→B 0.6× (108)
 
-### Latin (Caesar), neighbours as they are: agreement between categories learnt on odd and even pages 0.24; with first sign 0.00, with last sign 0.10
+### Voynich B, prefixes merged, neighbours as they are: agreement between categories learnt on odd and even pages 0.34; with first sign 0.18, with last sign 0.19
 
-- A (6049 words): p…e a…s p…m c…e c…m i…s a…m s…s m…s a…e non s…e s…m d…e
-- B (3611 words): c…s p…s d…s c…i v…s est m…m p…i esse f…t i…i t…m a…o o…s
-- C (2679 words): c…t p…t d…t a…t i…t e…t r…t v…t s…t p…r a…r t…t c…r m…t
-- D (2177 words): et atque ut quod qui quae neque ne aut ac quam quo quos tamen
-- E (2103 words): se i…o omnibus loco castra castris re eum eis t…o caesarem g…m parte suis
-- F (2028 words): in ad cum ex ab de a per pro inter sub sine apud contra
-- G (1690 words): caesar his si eo sed hoc erat haec p…o quibus id q…m qua ipse
-- H (1677 words): omnes c…o eius e…m rebus n…o r…o ante die res quid etiam l…i partem
-- sought: C→¶ 6.3× (938), F→E 4.9× (912), ¶→G 6.1× (580), A→C 1.8× (1235), G→H 2.7× (337), H→B 2.2× (568), C→D 2.1× (531), B→A 1.3× (1243), D→F 1.7× (318), E→C 1.6× (383), D→H 1.7× (266), B→C 1.3× (552)
-- avoided: C→B 0.3× (126), F→C 0.1× (17), F→D 0.0× (9), C→C 0.3× (91), F→F 0.1× (24), A→E 0.5× (285), D→¶ 0.0× (0), C→E 0.3× (78), F→¶ 0.0× (2), A→H 0.5× (242), E→¶ 0.1× (16), B→G 0.4× (114)
+- A (4522 words): kaiin kain kar kal taiin tar dar tal tain ch…n qol chol raiin l…r
+- B (4083 words): chedy shedy chey sh…y shey cheey chdy chckhy cheol sheey ch…l sheedy lkeey sheol
+- C (3957 words): keedy kedy keey tedy teedy lchedy teey key pchedy lkeedy kchedy kchdy q…y lchey
+- D (2825 words): ch…y l…y k…y ky dy dal ty l…n r…y l…l tchdy pchdy lol kchy
+- E (2645 words): ol aiin or ar al ch…r a…y ain sh…r a…r air char a…n a…l
+- F (2198 words): daiin dain saiin t…r p…r t…n tol sh…n sain sar t…s dair s…n sol
+- G (1411 words): d…y t…y p…y s…y tchedy t…l d…l p…n p…l keeo dshedy d…n dchedy t…o
+- H (922 words): ly tam am kam ch…m ldy dam a…m l…m k…m t…m d…m ls y
+- sought: H→¶ 7.9× (711), ¶→F 3.6× (796), ¶→G 4.0× (559), E→E 2.3× (640), C→C 1.9× (1158), A→B 1.7× (1250), F→E 2.2× (501), D→¶ 2.0× (550), B→C 1.5× (996), F→B 1.7× (616), A→E 1.6× (773), B→A 1.5× (1084)
+- avoided: A→C 0.5× (371), B→E 0.4× (190), C→E 0.4× (184), ¶→E 0.3× (90), H→A 0.2× (30), C→¶ 0.5× (191), H→C 0.2× (25), A→F 0.5× (209), B→¶ 0.5× (211), B→B 0.6× (424), F→C 0.5× (176), ¶→H 0.1× (7)
 
-### Latin (Caesar), beyond the junction: agreement between categories learnt on odd and even pages 0.15; with first sign 0.00, with last sign 0.22
+### Voynich B, prefixes merged, beyond the junction: agreement between categories learnt on odd and even pages 0.06; with first sign 0.04, with last sign 0.02
 
-- A (4740 words): c…s p…s a…s s…s m…s d…s t…s v…s est l…s f…s i…o e…s omnes
-- B (3968 words): p…e c…e i…s a…e non s…e c…i d…e m…e p…i i…e f…t e…e i…i
-- C (2772 words): et cum atque ut quod qui quae neque ne aut ac quam quo quos
-- D (2761 words): c…t p…t d…t a…t i…t e…t r…t v…t s…t p…r t…t c…r m…t o…t
-- E (2665 words): p…m c…m a…m s…m i…m m…m d…m esse t…m v…m n…m r…m o…m e…m
-- F (1948 words): in ad ex ab de a per pro inter ante circiter post sub sine
-- G (1732 words): caesar omnibus his si eo sed hoc erat v…i haec p…o quibus id qua
-- H (1428 words): se castra castris re eum eis caesarem die c…u eos o…o suos bello gallia
-- sought: F→H 5.2× (697), ¶→G 3.7× (550), B→D 2.0× (984), E→E 2.1× (668), D→C 1.8× (614), D→¶ 1.6× (889), C→F 1.8× (419), G→A 1.6× (566), H→D 1.7× (300), E→D 1.5× (488), F→E 1.5× (371), A→A 1.3× (1258)
-- avoided: F→D 0.0× (11), C→¶ 0.0× (0), F→C 0.0× (4), F→F 0.1× (11), C→D 0.4× (125), E→A 0.6× (324), D→A 0.5× (241), F→B 0.5× (171), D→D 0.4× (104), A→G 0.5× (174), E→H 0.3× (55), E→G 0.4× (75)
+- A (4411 words): ch…y daiin d…y k…y t…y ch…n p…y ch…r t…r tchedy chol p…r l…r t…n
+- B (4155 words): chedy keedy kedy shedy tedy sh…y teedy lchedy lkeedy ch…l sheedy kol tol lshedy
+- C (4013 words): kaiin kain ol ar l…y al teey dain saiin raiin l…n r…y q…y lkaiin
+- D (3165 words): kar kal taiin tar dar tal tain dal ty chdy chckhy tam chcthy kam
+- E (2388 words): aiin chey shey cheey cheol sheey lkeey ain kchey cheo air tchey char l…o
+- F (1823 words): keey or qol key s…y keeey t…s sol keol sor qo q…r sh…s lcheey
+- G (1313 words): ky dy a…y ly lor lol ldy a…l rol lchdy r…n ral kaly ls
+- H (1295 words): pchedy kchedy kchdy tchdy sh…r pchdy keody chody pchey teol kor sheody fchedy sheo
+- sought: G→¶ 4.0× (549), B→B 1.7× (1176), ¶→A 1.7× (1006), D→D 1.8× (635), F→E 2.1× (391), H→H 2.7× (180), A→H 1.8× (395), E→C 1.6× (616), H→A 1.7× (375), C→C 1.3× (785), E→F 1.5× (253), ¶→E 1.5× (228)
+- avoided: ¶→D 0.3× (123), B→¶ 0.5× (215), B→E 0.5× (150), ¶→G 0.2× (29), E→B 0.6× (231), E→¶ 0.4× (93), D→E 0.6× (198), ¶→H 0.5× (103), G→A 0.5× (118), G→F 0.3× (29), C→A 0.7× (518), C→H 0.5× (101)
+
+### Voynich A, prefixes merged, neighbours as they are: agreement between categories learnt on odd and even pages 0.07; with first sign 0.08, with last sign 0.06
+
+- A (2115 words): chol chor kol keey ol keol chey cheol kor shey cheor dor key sheey
+- B (1964 words): daiin d…y k…y t…y dar dain s…y taiin k…n sh…n s…n d…n d…l r…y
+- C (1397 words): sho tol p…y t…n k…r tchor tor t…r t…l d…r kchor s…r p…n t…s
+- D (1264 words): sh…y chy cthy ty ch…l kaiin shy cthol cthor k…s chaiin chodaiin cth…y shody
+- E (1193 words): or ch…r dal l…y kal dair aiin ar ckhy kar tal sh…r ckh…y chos
+- F (1138 words): ch…y ky dol saiin k…l chody ch…s ckhey cthey cheody l…r e…y ctho k…d
+- G (992 words): shol tchy kchy shor cho tchol kchol tchey ch…o kchey dchy choty kcho dchol
+- H (764 words): dy ch…n dam k…m sy ch…m s d…m t…m s…m dan a…m tam chal
+- sought: H→¶ 4.4× (416), ¶→C 3.2× (566), E→E 2.5× (292), A→A 1.8× (665), B→¶ 1.9× (452), G→G 2.1× (168), F→F 1.7× (174), A→F 1.5× (287), ¶→B 1.4× (333), D→D 1.5× (188), C→D 1.4× (202), G→B 1.4× (217)
+- avoided: A→¶ 0.2× (58), G→¶ 0.2× (30), ¶→H 0.2× (20), ¶→D 0.4× (67), A→C 0.5× (130), C→¶ 0.5× (82), B→C 0.5× (121), H→E 0.2× (16), H→B 0.4× (54), H→C 0.4× (33), D→A 0.6× (132), H→A 0.5× (67)
+
+### Voynich A, prefixes merged, beyond the junction: agreement between categories learnt on odd and even pages 0.01; with first sign 0.02, with last sign 0.07
+
+- A (2000 words): ch…y d…y k…y sh…y t…y s…y ch…l ch…r ch…n l…y cho t…l ckhy chody
+- B (1793 words): daiin ky dain cthy ty kaiin taiin shy kchol dam ar chaiin sor choky
+- C (1436 words): ol keol dol cheol saiin shey aiin key ch…s sheey sh…l cthey q…y sheol
+- D (1326 words): kol keey or chey k…l kor cheor dair kar cheey ckhey keor t…s char
+- E (1200 words): shol tchy chy kchy shor p…y tchol tor p…n tchey sh…r kchey dchy choty
+- F (1128 words): sho k…n t…n k…r sh…n t…r s…n d…n d…r s…r d…s t…o p…l p…r
+- G (978 words): dy dar dal kal d…l tal sy s a…y l…r sar al r…n sal
+- H (966 words): chol chor tol cthol tchor dor kchor cthor dchor qo koiin chockhy cthaiin doiin
+- sought: G→¶ 2.8× (389), C→C 2.4× (380), ¶→F 2.0× (405), E→E 2.3× (262), D→D 1.9× (273), H→H 2.2× (179), H→B 1.8× (259), B→G 1.7× (216), ¶→H 1.7× (190), D→C 1.4× (232), F→E 1.5× (153), E→B 1.3× (237)
+- avoided: E→¶ 0.4× (55), ¶→C 0.5× (93), C→B 0.5× (107), B→C 0.5× (95), ¶→G 0.4× (57), D→¶ 0.5× (69), D→E 0.4× (55), H→¶ 0.4× (33), ¶→B 0.7× (165), G→H 0.4× (34), E→D 0.6× (75), H→F 0.5× (44)
+
+### Latin (Caesar), neighbours as they are: agreement between categories learnt on odd and even pages 0.24; with first sign 0.02, with last sign 0.12
+
+- A (6072 words): c…s p…s p…e a…s p…m c…e c…m i…s a…m s…s m…s a…e s…e s…m
+- B (2838 words): d…s non c…i d…e p…i i…e esse i…i o…s a…i r…e r…m causa s…i
+- C (2732 words): c…t p…t d…t a…t i…t e…t r…t v…t s…t f…t p…r a…r t…t c…r
+- D (2320 words): et atque ut quod qui quae neque ne aut ac quam quo quos tamen
+- E (2269 words): est i…a c…o a…o eius g…s e…m rebus eorum sunt n…o p…o d…a r…o
+- F (2127 words): in ad cum ex ab de a per pro inter post sub sine apud
+- G (2117 words): se i…o omnibus loco castra castris re eum eis caesarem g…m parte suis ea
+- H (1539 words): caesar his si eo sed hoc erat haec quibus id q…m qua ipse h…m
+- sought: C→¶ 6.2× (943), F→G 4.8× (931), ¶→H 6.4× (562), B→C 2.2× (729), C→D 2.1× (576), E→E 2.1× (462), H→E 2.1× (317), A→C 1.5× (1037), D→F 1.7× (366), G→B 1.7× (431), G→C 1.6× (398), F→A 1.4× (757)
+- avoided: F→C 0.1× (20), F→D 0.0× (10), C→C 0.3× (95), A→G 0.5× (282), C→G 0.3× (70), D→¶ 0.0× (0), F→F 0.2× (37), F→B 0.3× (83), C→B 0.4× (138), F→¶ 0.0× (2), C→E 0.4× (105), D→C 0.4× (116)
+
+### Latin (Caesar), beyond the junction: agreement between categories learnt on odd and even pages 0.10; with first sign -0.01, with last sign 0.15
+
+- A (4234 words): c…s p…s a…s s…s m…s v…s l…s f…s i…o e…s omnes p…a r…s i…a
+- B (3979 words): p…e p…m c…e c…m a…m s…e s…m d…e t…s m…e i…m m…m d…m i…e
+- C (2803 words): c…t p…t d…t a…t i…t e…t r…t v…t s…t p…r t…t c…r m…t o…t
+- D (2723 words): i…s a…e d…s non c…i p…i esse f…t i…i a…r o…s a…i r…m s…i
+- E (2714 words): et cum atque ut quod qui quae est neque ne aut ac sunt quos
+- F (2055 words): caesar his si eo sed hoc re erat v…i haec p…o quibus id qua
+- G (1981 words): in ad ex ab de a rebus per pro inter post sub sine eam
+- H (1525 words): se castra castris eum eis caesarem suis c…u eos fines o…o suos rem bello
+- sought: G→H 5.0× (727), ¶→F 3.5× (585), D→C 2.0× (690), B→C 1.7× (844), C→E 1.7× (598), C→¶ 1.6× (909), E→G 1.7× (390), E→A 1.5× (702), F→F 1.8× (321), H→C 1.7× (333), G→A 1.5× (553), H→D 1.6× (291)
+- avoided: E→¶ 0.1× (21), G→C 0.1× (13), G→E 0.0× (5), G→G 0.1× (18), E→C 0.4× (126), G→D 0.3× (82), B→H 0.4× (105), C→C 0.4× (108), B→F 0.5× (179), B→A 0.7× (503), D→F 0.4× (102), A→F 0.6× (214)
 
 ### Chinese (西遊記), neighbours as they are: agreement between categories learnt on odd and even pages 0.11; with first sign 0.00, with last sign 0.00
 
-- A (3792 words): 有 天 上 他 此 在 三 眾 與 金 著 地 四 麼
-- B (3511 words): 不 一 我 你 那 這 祖 又 只 自 就 乃 都 如
-- C (2827 words): 道 了 中 也 說 時 果 處 外 前 間 言 界 事
-- D (2821 words): 個 是 的 得 見 日 小 裏 會 等 知 至 做 些
-- E (2489 words): 王 空 來 去 下 子 仙 頭 看 身 孫 手 心 兒
-- F (2295 words): 大 人 無 山 生 聖 雲 名 字 高 長 變 行 寶
-- G (2238 words): 之 師 門 洞 海 好 花 玉 兵 馬 聽 叫 過 聞
-- H (2032 words): 猴 悟 神 出 將 龍 水 老 石 妖 進 起 弟 跳
-- sought: H→E 6.1× (1162), C→¶ 3.5× (1673), B→D 3.8× (1398), G→C 4.3× (1037), ¶→B 2.8× (1712), F→F 3.5× (709), A→A 2.5× (1348), E→¶ 1.8× (749), ¶→H 1.8× (632), F→¶ 1.5× (560), ¶→A 1.3× (826), E→C 1.4× (375)
-- avoided: B→¶ 0.3× (180), G→B 0.2× (73), C→A 0.4× (161), H→B 0.3× (72), B→C 0.4× (150), H→D 0.2× (42), F→B 0.3× (99), ¶→C 0.5× (244), H→A 0.3× (95), ¶→E 0.5× (200), G→A 0.4× (124), C→E 0.3× (91)
+- A (4843 words): 天 來 之 了 上 的 去 中 下 仙 神 山 門 時
+- B (3590 words): 一 有 是 得 在 見 無 金 著 何 裏 花 等 打
+- C (3524 words): 不 我 你 那 他 這 與 又 只 自 就 乃 都 如
+- D (2408 words): 道 王 也 子 麼 聖 字 兒 喜 事 聲 風 法 火
+- E (2347 words): 個 此 人 出 說 海 果 為 會 手 名 心 言 些
+- F (2058 words): 師 三 祖 日 四 十 萬 千 做 高 二 百 五 叫
+- G (1853 words): 猴 大 空 龍 孫 甚 妖 兵 弟 怎 笑 魔 鐵 太
+- H (1382 words): 悟 眾 將 老 小 好 石 馬 傳 美 似 降 請 故
+- sought: G→D 5.7× (959), H→G 6.7× (655), F→F 5.2× (845), D→¶ 3.3× (1321), C→B 3.1× (1457), ¶→C 2.8× (1730), B→E 3.3× (1067), A→A 2.2× (1958), ¶→H 2.3× (576), A→¶ 1.6× (1323), E→¶ 1.3× (519), E→A 1.2× (527)
+- avoided: C→¶ 0.3× (196), A→C 0.4× (284), C→D 0.3× (103), F→C 0.3× (71), A→F 0.4× (147), ¶→D 0.4× (179), ¶→A 0.6× (507), G→A 0.4× (129), A→E 0.5× (201), H→B 0.2× (38), A→B 0.6× (379), G→F 0.1× (18)
 
-### Chinese (西遊記), beyond the junction: agreement between categories learnt on odd and even pages 0.02; with first sign 0.00, with last sign 0.00
+### Chinese (西遊記), beyond the junction: agreement between categories learnt on odd and even pages 0.00; with first sign 0.00, with last sign 0.00
 
-- A (5038 words): 不 有 我 是 你 他 得 也 在 見 與 看 又 只
-- B (3207 words): 王 天 個 來 去 山 門 洞 麼 十 千 即 兵 兒
-- C (2881 words): 一 那 此 人 三 出 自 果 四 都 石 為 打 甚
-- D (2729 words): 道 無 說 時 頭 身 生 處 雲 心 間 言 通 變
-- E (2307 words): 大 了 上 中 子 將 地 聖 外 高 起 過 風 後
-- F (2288 words): 之 的 下 仙 神 會 聽 長 喜 叫 界 聞 面 笑
-- G (1801 words): 猴 空 師 龍 日 裏 孫 等 前 妖 馬 般 星 靈
-- H (1754 words): 悟 這 眾 金 祖 水 老 海 小 好 美 火 忽 近
-- sought: H→G 5.8× (967), C→B 3.1× (1209), F→D 3.4× (854), B→E 2.8× (817), A→A 1.8× (1856), D→¶ 1.8× (1348), E→F 2.0× (383), F→F 1.9× (385), E→¶ 1.5× (737), A→C 1.5× (846), D→D 1.7× (423), G→B 1.7× (414)
-- avoided: H→A 0.2× (64), A→B 0.4× (263), C→A 0.4× (221), A→G 0.4× (129), F→A 0.4× (192), E→A 0.5× (209), H→B 0.3× (69), F→G 0.2× (35), B→G 0.3× (73), F→B 0.4× (116), C→E 0.4× (107), E→G 0.2× (33)
+- A (3490 words): 個 之 了 上 的 此 人 山 出 身 水 老 海 十
+- B (3336 words): 是 來 去 得 也 在 見 無 說 與 看 麼 裏 等
+- C (3275 words): 不 我 你 那 他 這 又 只 自 好 就 乃 都 卻
+- D (2705 words): 道 王 下 子 仙 神 日 果 何 會 高 言 界 聞
+- E (2521 words): 有 眾 時 金 頭 生 小 著 玉 間 做 兵 真 通
+- F (2506 words): 天 空 悟 中 將 門 洞 地 四 孫 千 外 字 後
+- G (2204 words): 一 猴 三 龍 花 妖 二 馬 叫 兩 星 弟 靈 帝
+- H (1968 words): 大 師 祖 如 聖 處 多 喜 變 父 今 化 曰 問
+- sought: C→B 3.2× (1525), G→D 3.9× (1077), H→H 4.6× (705), F→F 3.4× (915), E→G 3.1× (692), A→E 2.4× (832), B→A 1.7× (729), D→¶ 1.5× (1069), E→¶ 1.4× (655), ¶→C 1.3× (1496), E→A 1.4× (468), H→¶ 1.4× (479)
+- avoided: C→F 0.3× (90), C→D 0.3× (105), A→C 0.4× (169), F→C 0.3× (91), G→C 0.3× (80), E→F 0.3× (60), E→D 0.4× (90), G→B 0.4× (109), F→G 0.3× (60), G→E 0.3× (68), H→B 0.4× (85), H→C 0.4× (82)
 
 ## 4 Words with steady neighbours of their own, beyond frequency and junction
 
@@ -182,106 +238,106 @@ Chinese (西遊記) | 22005 | +0.366 | +0.164 | +0.457 | +0.260 | +0.537 | +0.32
 
 word, side | steadiness z | seeks | avoids
 ---|---|---|---
-(half of them above 1.5)
-¶ before | 47.2 | oly 35, y 22, ary 14, ldy 17 | qokeedy 4, shedy 18, qokedy 10, p…y 0
-¶ after | 20.5 | dshedy 29, shor 7, qokshedy 6, cheeo 4 | dy 0, dal 5, tedy 1, dar 24
-aiin 󿐐󿐀󿐀󿐁 before | 10.5 | or 42, o…s 14, ol 11, e…s 4 | qokar 0, okar 0, aiin 0, daiin 0
-or 󿐔󿐃 after | 10.4 | aiin 42, aiiin 9, ain 11, air 7 | ¶ 11, otedy 0, o…y 4, sh…y 1
-okedy 󿐔󿐢󿐆󿐉󿐗 after | 6.4 | okedy 4, otedy 4, qoky 4, okam 2 | q…y 0, qokain 0, ¶ 7, ol 0
-qol 󿐝󿐔󿐚 after | 6.3 | chedy 15, sheedy 6, cheedy 4, shedy 10 | daiin 0, ch…y 1, ¶ 9, d…y 0
-chedy 󿐌󿐏󿐆󿐉󿐗 before | 6.2 | qol 15, otol 5, qokol 6, lchedy 7 | aiin 3, otaiin 0, chey 0, d…y 0
-shey 󿐊󿐏󿐆󿐗 after | 6.0 | qokain 16, qokey 6, q…y 12, kar 3 | ¶ 8, qol 0, or 0, chey 0
-dy 󿐉󿐗 after | 5.9 | ¶ 33, olshedy 2, keedy 2, qotal 2 | o…y 0, qokain 0, qokaiin 0, l…y 0
-qoky 󿐝󿐔󿐢󿐗 after | 5.9 | ¶ 25, daiin 6, chedy 6, saiin 3 | q…y 0, qokeedy 0, qokain 0, qokeey 0
-chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 before | 5.6 | qokain 11, okaiin 6, qokar 4, lchedy 3 | o…y 0, shedy 0, ar 0, ch…y 0
-chey 󿐌󿐏󿐆󿐗 after | 5.6 | kain 5, tal 4, kal 3, ral 3 | o…y 0, ¶ 15, chedy 0, qokedy 1
-ol 󿐔󿐚 after | 5.3 | olaiin 5, aiin 11, sheey 9, kaiin 9 | o…y 3, sh…y 2, qokain 0, qokedy 0
-shedy 󿐊󿐏󿐆󿐉󿐗 before | 5.2 | qokal 13, qokar 11, qokedy 9, qotal 6 | ¶ 7, aiin 3, chedy 1, ar 2
-qokar 󿐝󿐔󿐢󿐐󿐃 after | 4.3 | shedy 11, okar 5, qokal 3, checkhy 3 | aiin 0, ¶ 3, a…y 0, ain 0
-qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 after | 4.3 | qokeedy 18, olkeedy 4, lol 4, okeey 5 | ¶ 4, ol 0, or 0, o…l 0
-qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 before | 4.2 | qokedy 16, shedy 20, qolkeedy 3, chdaiin 2 | chey 1, chdy 0, ol 0, a…y 0
-p…y after | 4.2 | t…y 4, o…y 7, o…r 4, sh…l 2 | ¶ 0, qokain 0, qokaiin 0, ol 0
-a…y after | 4.1 | ¶ 36, cph…y 2, al 2, sh…n 2 | qokain 0, qokedy 0, qokeey 0, ol 0
-qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 after | 4.0 | qokedy 16, otedy 7, dal 7, qokeedy 15 | ¶ 10, o…y 2, q…r 0, qokeey 2
-aiin 󿐐󿐀󿐀󿐁 after | 4.0 | okal 9, otar 9, a…l 4, y 3 | chedy 3, aiin 0, shedy 3, sh…y 1
-okal 󿐔󿐢󿐐󿐚 before | 3.8 | aiin 9, checthy 2, shody 2, dair 2 | ¶ 1, ol 0, or 0, ar 0
+(half of them above 1.7)
+¶ before | 50.5 | oly 35, y 22, ary 14, ldy 17 | qokeedy 4, shedy 18, qokedy 10, p…y 0
+¶ after | 21.1 | dshedy 29, shor 7, qokshedy 6, cheeo 4 | dy 0, dal 5, tedy 1, dar 24
+aiin 󿐐󿐀󿐀󿐁 before | 14.7 | or 42, o…s 14, ol 11, e…s 4 | qokar 0, okar 0, aiin 0, daiin 0
+or 󿐔󿐃 after | 8.3 | aiin 42, aiiin 9, ain 11, air 7 | ¶ 11, otedy 0, o…y 4, sh…y 1
+ol 󿐔󿐚 after | 6.1 | olaiin 5, aiin 11, sheey 9, kaiin 9 | o…y 3, sh…y 2, qokain 0, qokedy 0
+qol 󿐝󿐔󿐚 after | 5.9 | chedy 15, sheedy 6, cheedy 4, shedy 10 | daiin 0, ch…y 1, ¶ 9, d…y 0
+chey 󿐌󿐏󿐆󿐗 after | 5.9 | kain 5, tal 4, kal 3, ral 3 | o…y 0, ¶ 15, chedy 0, qokedy 1
+chedy 󿐌󿐏󿐆󿐉󿐗 before | 5.8 | qol 15, otol 5, qokol 6, lchedy 7 | aiin 3, otaiin 0, chey 0, d…y 0
+dy 󿐉󿐗 after | 5.8 | ¶ 33, olshedy 2, keedy 2, qotal 2 | o…y 0, qokain 0, qokaiin 0, l…y 0
+chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 before | 5.7 | qokain 11, okaiin 6, qokar 4, lchedy 3 | o…y 0, shedy 0, ar 0, ch…y 0
+qokar 󿐝󿐔󿐢󿐐󿐃 after | 5.6 | shedy 11, okar 5, qokal 3, checkhy 3 | aiin 0, ¶ 3, a…y 0, ain 0
+qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 after | 5.0 | qokedy 16, otedy 7, dal 7, qokeedy 15 | ¶ 10, o…y 2, q…r 0, qokeey 2
+okedy 󿐔󿐢󿐆󿐉󿐗 after | 4.9 | okedy 4, otedy 4, qoky 4, okam 2 | q…y 0, qokain 0, ¶ 7, ol 0
+shedy 󿐊󿐏󿐆󿐉󿐗 before | 4.7 | qokal 13, qokar 11, qokedy 9, qotal 6 | ¶ 7, aiin 3, chedy 1, ar 2
+shey 󿐊󿐏󿐆󿐗 after | 4.7 | qokain 16, qokey 6, q…y 12, kar 3 | ¶ 8, qol 0, or 0, chey 0
+qoky 󿐝󿐔󿐢󿐗 after | 4.5 | ¶ 25, daiin 6, chedy 6, saiin 3 | q…y 0, qokeedy 0, qokain 0, qokeey 0
+qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 after | 4.1 | qokeedy 18, olkeedy 4, lol 4, okeey 5 | ¶ 4, ol 0, or 0, o…l 0
+aiin 󿐐󿐀󿐀󿐁 after | 4.1 | okal 9, otar 9, a…l 4, y 3 | chedy 3, aiin 0, shedy 3, sh…y 1
+ch…y after | 3.9 | ch…y 13, okeody 3, sal 3, cth…y 3 | qokeedy 1, qokain 2, qotedy 0, shedy 1
+qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 before | 3.9 | qokedy 16, shedy 20, qolkeedy 3, chdaiin 2 | chey 1, chdy 0, ol 0, a…y 0
+ar 󿐐󿐃 before | 3.8 | al 8, otain 6, q…d 4, ch…p 2 | sh…r 0, a…r 0, ar 6, d…r 0
+chedy 󿐌󿐏󿐆󿐉󿐗 after | 3.7 | qol 13, sar 5, qokeey 19, t…m 3 | ¶ 34, o…y 3, shedy 1, k…y 0
+p…y after | 3.7 | t…y 4, o…y 7, o…r 4, sh…l 2 | ¶ 0, qokain 0, qokaiin 0, ol 0
+cheey 󿐌󿐏󿐆󿐆󿐗 before | 3.6 | ol 9, or 6, ch…r 4, qol 4 | chedy 0, o…n 0, shedy 0, q…y 0
 ch…y before | 3.6 | ch…y 13, ckh…y 3, chkaiin 3, chedy 13 | chey 0, otal 0, q…n 1, ol 5
-ar 󿐐󿐃 before | 3.5 | al 8, otain 6, q…d 4, ch…p 2 | sh…r 0, a…r 0, ar 6, d…r 0
-okedy 󿐔󿐢󿐆󿐉󿐗 before | 3.5 | otedy 5, okedy 4, okar 4, oteedy 3 | ¶ 1, o…y 0, aiin 0, qokaiin 0
-cheey 󿐌󿐏󿐆󿐆󿐗 before | 3.5 | ol 9, or 6, ch…r 4, qol 4 | chedy 0, o…n 0, shedy 0, q…y 0
+a…y after | 3.5 | ¶ 36, cph…y 2, al 2, sh…n 2 | qokain 0, qokedy 0, qokeey 0, ol 0
 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 before | 3.5 | qokeedy 18, shedain 3, qokedy 15, sheedy 7 | ch…y 1, cheey 0, qoky 0, y…y 2
-qokal 󿐝󿐔󿐢󿐐󿐚 after | 3.4 | dar 7, shedy 13, shed 3, dol 3 | k…y 0, ¶ 11, d…y 0, o…r 0
-daiin 󿐉󿐐󿐀󿐀󿐁 before | 3.4 | qoky 6, ytedy 3, qokchedy 3, ch…l 4 | shedy 0, al 0, o…l 0, q…y 2
-dy 󿐉󿐗 before | 3.3 | qoky 3, f…y 2, y…o 2, k…o 2 | ¶ 0, ol 0, q…y 0, qokeey 0
+okedy 󿐔󿐢󿐆󿐉󿐗 before | 3.4 | otedy 5, okedy 4, okar 4, oteedy 3 | ¶ 1, o…y 0, aiin 0, qokaiin 0
+otar 󿐔󿐣󿐐󿐃 before | 3.4 | aiin 9, okar 5, p…n 3, qokchdy 2 | ¶ 2, daiin 0, ol 0, qokaiin 0
+sheey 󿐊󿐏󿐆󿐆󿐗 after | 3.4 | qokain 6, f…y 2, chol 2, or 3 | ¶ 2, chedy 0, ch…y 0, shedy 0
 
 ### Voynich A, one-sign words joined
 
 word, side | steadiness z | seeks | avoids
 ---|---|---|---
-(half of them above 1.2)
-¶ before | 25.2 | s 26, dal 24, dar 27, dy 46 | chol 3, chy 4, shol 1, chey 3
-¶ after | 19.9 | sho 29, qotchor 9, dchor 11, l…r 6 | dy 2, dal 0, q…l 3, q…y 16
-dar 󿐉󿐐󿐃 after | 6.4 | ¶ 27, om 2, qoty 2, chear 2 | chol 0, o…y 0, sh…y 0, y…y 0
-dy 󿐉󿐗 after | 5.7 | ¶ 46, dy 5, chckhy 2, oty 2 | k…y 0, o…r 0, o…y 1, q…r 0
-or 󿐔󿐃 after | 5.3 | aiin 10, cheey 3, ol 4, om 2 | ch…y 1, y…y 0, o…l 0, ar 0
-sho 󿐊󿐏󿐔 before | 5.3 | ¶ 29, chodaiin 3, k…y 3, ch…y 5 | daiin 1, dar 0, ch…r 0, y…r 0
-chol 󿐌󿐏󿐔󿐚 after | 4.7 | chol 22, cthol 6, daiin 31, ctho 3 | ¶ 3, ch…y 3, o…y 2, s…y 0
-q…y before | 4.4 | sheo 3, o…y 13, sheol 3, q…y 8 | ¶ 16, daiin 2, cthy 0, o…l 0
-q…y after | 4.4 | s…l 4, sh…l 3, q…m 3, ch…s 3 | ¶ 14, chor 0, daiin 4, dar 0
-chy 󿐌󿐏󿐗 after | 3.3 | kchy 5, taiin 3, ky 3, chaiin 3 | ¶ 4, chol 0, o…r 0, q…l 0
+(half of them above 1.0)
+¶ before | 24.3 | s 26, dal 24, dar 27, dy 46 | chol 3, chy 4, shol 1, chey 3
+¶ after | 19.8 | sho 29, qotchor 9, dchor 11, l…r 6 | dy 2, dal 0, q…l 3, q…y 16
+or 󿐔󿐃 after | 6.9 | aiin 10, cheey 3, ol 4, om 2 | ch…y 1, y…y 0, o…l 0, ar 0
+dar 󿐉󿐐󿐃 after | 5.9 | ¶ 27, om 2, qoty 2, chear 2 | chol 0, o…y 0, sh…y 0, y…y 0
+dy 󿐉󿐗 after | 4.8 | ¶ 46, dy 5, chckhy 2, oty 2 | k…y 0, o…r 0, o…y 1, q…r 0
+chol 󿐌󿐏󿐔󿐚 after | 4.5 | chol 22, cthol 6, daiin 31, ctho 3 | ¶ 3, ch…y 3, o…y 2, s…y 0
+q…y before | 4.5 | sheo 3, o…y 13, sheol 3, q…y 8 | ¶ 16, daiin 2, cthy 0, o…l 0
+q…y after | 4.2 | s…l 4, sh…l 3, q…m 3, ch…s 3 | ¶ 14, chor 0, daiin 4, dar 0
+sho 󿐊󿐏󿐔 before | 3.9 | ¶ 29, chodaiin 3, k…y 3, ch…y 5 | daiin 1, dar 0, ch…r 0, y…r 0
+chy 󿐌󿐏󿐗 after | 3.5 | kchy 5, taiin 3, ky 3, chaiin 3 | ¶ 4, chol 0, o…r 0, q…l 0
+sho 󿐊󿐏󿐔 after | 3.4 | ykeey 3, shol 4, k…y 6, otor 2 | ¶ 0, daiin 1, r…y 0, o…y 0
+ol 󿐔󿐚 before | 3.4 | sheol 3, k…r 3, or 4, dol 3 | daiin 1, o…r 0, y…y 0, d…y 0
+chol 󿐌󿐏󿐔󿐚 before | 3.2 | chol 22, otol 7, s…o 3, dor 5 | dar 0, o…r 1, shor 0, chy 0
 chor 󿐌󿐏󿐔󿐃 after | 3.1 | cheky 3, o…m 4, k…r 2, cth…m 2 | ¶ 7, shol 0, o…n 0, shy 0
-chol 󿐌󿐏󿐔󿐚 before | 2.9 | chol 22, otol 7, s…o 3, dor 5 | dar 0, o…r 1, shor 0, chy 0
-sho 󿐊󿐏󿐔 after | 2.8 | ykeey 3, shol 4, k…y 6, otor 2 | ¶ 0, daiin 1, r…y 0, o…y 0
-d…y after | 2.6 | ¶ 42, ytor 2, d…r 3, qot 2 | k…y 0, daiin 4, dar 0, t…y 0
-ol 󿐔󿐚 before | 2.5 | sheol 3, k…r 3, or 4, dol 3 | daiin 1, o…r 0, y…y 0, d…y 0
-d…y before | 2.2 | dchy 3, y…a 2, dshor 2, ch…d 2 | y…y 0, sho 0, s…y 0, ch…y 2
+sh…y before | 2.7 | sh…y 6, qokeol 4, f…n 2, y…y 4 | ¶ 10, dar 0, q…y 0, d…y 0
+d…y before | 2.7 | dchy 3, y…a 2, dshor 2, ch…d 2 | y…y 0, sho 0, s…y 0, ch…y 2
+y…y after | 2.5 | okey 3, dam 4, kchol 3, s…d 2 | d…y 0, ¶ 18, k…y 0, o…r 0
 or 󿐔󿐃 before | 2.2 | q…r 4, dair 3, o…s 3, a…r 2 | o…y 0, ch…y 0, q…y 0, or 0
-y…y after | 2.2 | okey 3, dam 4, kchol 3, s…d 2 | d…y 0, ¶ 18, k…y 0, o…r 0
-sh…y before | 1.9 | sh…y 6, qokeol 4, f…n 2, y…y 4 | ¶ 10, dar 0, q…y 0, d…y 0
-daiin 󿐉󿐐󿐀󿐀󿐁 before | 1.7 | chol 31, qoteey 3, okeey 5, shor 5 | daiin 8, dal 0, o…n 0, sho 1
-o…l before | 1.5 | sheol 4, cfh…y 2, y…r 4, tchol 2 | chol 1, dar 0, or 0, ol 0
-chor 󿐌󿐏󿐔󿐃 before | 1.5 | ch…t 2, t…l 3, doiin 2, qokchor 2 | o…y 0, o…l 0, shol 0, q…y 0
-o…y after | 1.5 | q…y 13, o…y 12, qokal 3, p…y 3 | chor 0, dain 0, cthy 0, or 0
+d…y after | 2.0 | ¶ 42, ytor 2, d…r 3, qot 2 | k…y 0, daiin 4, dar 0, t…y 0
+daiin 󿐉󿐐󿐀󿐀󿐁 before | 1.8 | chol 31, qoteey 3, okeey 5, shor 5 | daiin 8, dal 0, o…n 0, sho 1
+o…y after | 1.4 | q…y 13, o…y 12, qokal 3, p…y 3 | chor 0, dain 0, cthy 0, or 0
+chor 󿐌󿐏󿐔󿐃 before | 1.2 | ch…t 2, t…l 3, doiin 2, qokchor 2 | o…y 0, o…l 0, shol 0, q…y 0
+o…l before | 1.1 | sheol 4, cfh…y 2, y…r 4, tchol 2 | chol 1, dar 0, or 0, ol 0
+dain 󿐉󿐐󿐀󿐁 after | 1.0 | d…l 3, or 3, otchy 2, y…r 2 | q…y 0, o…r 0, shol 0, o…y 1
 sh…y after | 0.9 | sh…y 6, okol 3, qoty 3, d…y 5 | k…y 0, ¶ 16, dain 0, shol 0
-daiin 󿐉󿐐󿐀󿐀󿐁 after | 0.8 | chckhy 4, dam 6, cth…n 4, chkaiin 3 | daiin 8, y…r 0, q…y 2, sho 1
-dain 󿐉󿐐󿐀󿐁 after | 0.7 | d…l 3, or 3, otchy 2, y…r 2 | q…y 0, o…r 0, shol 0, o…y 1
+daiin 󿐉󿐐󿐀󿐀󿐁 after | 0.9 | chckhy 4, dam 6, cth…n 4, chkaiin 3 | daiin 8, y…r 0, q…y 2, sho 1
+cthy 󿐌󿐣󿐏󿐗 before | 0.8 | okaiin 3, ychor 2, chol 5, shaiin 2 | o…y 0, ¶ 0, q…y 0, o…r 0
+ol 󿐔󿐚 after | 0.6 | chey 4, ydaiin 2, oiin 2, sheody 2 | ¶ 4, dain 0, shol 0, o…l 0
+shol 󿐊󿐏󿐔󿐚 after | 0.6 | shol 5, tchol 2, kaiin 2, ody 2 | ¶ 1, o…y 0, chor 0, dar 0
 dy 󿐉󿐗 before | 0.6 | ty 3, dy 5, k…l 2, okal 2 | ¶ 2, dal 0, s…y 0, y…l 0
-cthy 󿐌󿐣󿐏󿐗 before | 0.5 | okaiin 3, ychor 2, chol 5, shaiin 2 | o…y 0, ¶ 0, q…y 0, o…r 0
-o…r after | 0.4 | okor 3, oky 3, c…y 2, qokeol 2 | chol 1, shol 0, ch…l 0, ol 0
-o…y before | 0.4 | p…y 6, sh…m 3, ch…y 12, o…y 12 | chol 2, dar 0, shol 0, ch…n 0
 
 ### Latin (Caesar)
 
 word, side | steadiness z | seeks | avoids
 ---|---|---|---
-(half of them above 3.6)
-ad after | 82.0 | caesarem 29, eum 24, se 24, a…m 14 | et 0, c…t 0, in 0, ex 0
-ex after | 53.3 | oppido 12, castris 12, parte 10, captivis 8 | ¶ 0, c…t 0, et 0, cum 0
-¶ after | 47.3 | at 15, nam 23, itaque 18, sed 24 | et 1, in 18, hostium 0, se 1
-in after | 38.2 | gallia 13, castra 15, longitudinem 7, itinere 6 | p…t 0, in 0, et 0, c…t 0
-¶ before | 31.9 | posse 7, c…r 32, civitatibus 5, iubet 23 | et 0, ut 0, caesar 1, aut 0
-ab after | 26.8 | eis 14, nostris 5, eo 9, i…o 7 | et 0, in 0, ex 0, ¶ 0
-et after | 25.1 | de 7, cum 11, p…m 10, p…e 10 | ¶ 0, ut 0, et 0, atque 0
-se before | 24.9 | inter 15, ad 24, per 7, circum 5 | ¶ 1, c…t 0, non 0, atque 0
-atque after | 17.3 | omnibus 9, eis 6, in 22, ea 5 | ¶ 0, et 0, c…t 0, c…s 0
-et before | 14.4 | e…t 12, a…t 13, c…t 19, f…a 6 | ¶ 1, ad 0, in 0, ab 0
-ut after | 13.6 | supra 6, si 7, sibi 5, erat 4 | ¶ 0, ut 0, et 0, atque 0
-caesar before | 13.5 | ¶ 22, n…a 5, cognitis 4, cognita 3 | in 0, ad 0, ex 0, atque 0
-de after | 13.2 | bello 5, re 4, causa 4, suo 3 | in 0, ¶ 0, et 0, ad 0
-cum after | 12.9 | venisset 6, legionibus 7, periculo 6, equitatu 6 | ¶ 0, atque 0, et 1, cum 0
-qui before | 10.4 | eis 9, ei 6, si 5, eos 3 | ¶ 9, c…t 1, a…t 0, cum 0
-est before | 9.7 | v…m 7, profectus 3, c…a 3, c…m 4 | ¶ 1, ad 0, in 0, ab 0
-c…t before | 9.3 | captivis 5, ibi 5, arma 4, r…m 5 | in 0, ad 0, ex 0, atque 0
-in before | 9.2 | atque 22, sua 4, etiam 5, ut 11 | ¶ 18, in 0, ad 0, ab 0
-ut before | 9.0 | m…t 10, o…t 5, h…r 3, o…r 3 | et 0, in 0, ut 0, ad 0
-a…m before | 8.9 | ad 14, per 4, in 10, i…m 4 | ¶ 3, a…s 0, cum 0, c…e 0
-i…o before | 8.7 | ab 7, eodem 3, atque 6, hoc 3 | ¶ 2, p…e 0, c…t 0, p…s 0
-ne after | 8.1 | qua 7, quis 4, quid 3, se 4 | in 0, ¶ 0, et 0, c…t 0
-non after | 8.1 | posse 7, d…t 7, possent 4, p…t 9 | et 0, se 0, ad 0, s…s 0
-m…m after | 7.0 | numerum 4, galliae 3, n…m 3, g…t 2 | ad 0, c…s 0, p…s 0, cum 0
-neque after | 6.9 | ab 6, quisquam 3, multum 3, f…m 3 | ¶ 0, et 0, c…t 0, c…s 0
-cum before | 6.9 | eo 9, ipse 6, et 11, die 4 | in 0, ad 0, ex 0, atque 0
-t…s after | 6.6 | militum 6, rhenum 5, n…t 3, partes 3 | c…s 0, p…s 0, quod 0, c…m 0
-ad before | 6.5 | legatos 8, ipse 5, u…e 4, nuntiis 3 | in 0, ad 0, ab 0, a…m 0
-r…t before | 6.4 | exercitum 4, praesidio 3, d…m 4, militum 3 | ¶ 1, in 0, c…s 0, ab 0
-i…o after | 6.2 | loco 6, spatio 4, neque 3, habere 2 | d…t 0, d…s 0, p…s 0, p…t 0
+(half of them above 3.3)
+ad after | 87.1 | caesarem 29, eum 24, se 24, a…m 14 | et 0, c…t 0, in 0, ex 0
+¶ after | 67.2 | at 15, nam 23, itaque 18, sed 24 | et 1, in 18, hostium 0, se 1
+ex after | 43.4 | oppido 12, castris 12, parte 10, captivis 8 | ¶ 0, c…t 0, et 0, cum 0
+in after | 40.5 | gallia 13, castra 15, longitudinem 7, itinere 6 | p…t 0, in 0, et 0, c…t 0
+¶ before | 30.0 | posse 7, c…r 32, civitatibus 5, iubet 23 | et 0, ut 0, caesar 1, aut 0
+ab after | 29.6 | eis 14, nostris 5, eo 9, i…o 7 | et 0, in 0, ex 0, ¶ 0
+se before | 23.2 | inter 15, ad 24, per 7, circum 5 | ¶ 1, c…t 0, non 0, atque 0
+et after | 19.1 | de 7, cum 11, p…m 10, p…e 10 | ¶ 0, ut 0, et 0, atque 0
+caesar before | 17.2 | ¶ 22, n…a 5, cognitis 4, cognita 3 | in 0, ad 0, ex 0, atque 0
+atque after | 16.1 | omnibus 9, eis 6, in 22, ea 5 | ¶ 0, et 0, c…t 0, c…s 0
+cum after | 13.6 | venisset 6, legionibus 7, periculo 6, equitatu 6 | ¶ 0, atque 0, et 1, cum 0
+de after | 12.9 | bello 5, re 4, causa 4, suo 3 | in 0, ¶ 0, et 0, ad 0
+et before | 12.1 | e…t 12, a…t 13, c…t 19, f…a 6 | ¶ 1, ad 0, in 0, ab 0
+c…t before | 11.6 | captivis 5, ibi 5, arma 4, r…m 5 | in 0, ad 0, ex 0, atque 0
+ut after | 11.6 | supra 6, si 7, sibi 5, erat 4 | ¶ 0, ut 0, et 0, atque 0
+qui before | 11.0 | eis 9, ei 6, si 5, eos 3 | ¶ 9, c…t 1, a…t 0, cum 0
+i…o before | 10.7 | ab 7, eodem 3, atque 6, hoc 3 | ¶ 2, p…e 0, c…t 0, p…s 0
+non after | 8.9 | posse 7, d…t 7, possent 4, p…t 9 | et 0, se 0, ad 0, s…s 0
+ne after | 8.6 | qua 7, quis 4, quid 3, se 4 | in 0, ¶ 0, et 0, c…t 0
+i…o after | 8.2 | loco 6, spatio 4, neque 3, habere 2 | d…t 0, d…s 0, p…s 0, p…t 0
+est before | 7.9 | v…m 7, profectus 3, c…a 3, c…m 4 | ¶ 1, ad 0, in 0, ab 0
+a…m before | 7.9 | ad 14, per 4, in 10, i…m 4 | ¶ 3, a…s 0, cum 0, c…e 0
+in before | 7.7 | atque 22, sua 4, etiam 5, ut 11 | ¶ 18, in 0, ad 0, ab 0
+ut before | 7.4 | m…t 10, o…t 5, h…r 3, o…r 3 | et 0, in 0, ut 0, ad 0
+ad before | 7.3 | legatos 8, ipse 5, u…e 4, nuntiis 3 | in 0, ad 0, ab 0, a…m 0
+m…s before | 6.5 | rei 6, per 4, in 11, a 4 | p…m 0, p…t 0, atque 0, a…s 0
+r…t before | 6.5 | exercitum 4, praesidio 3, d…m 4, militum 3 | ¶ 1, in 0, c…s 0, ab 0
+neque after | 6.4 | ab 6, quisquam 3, multum 3, f…m 3 | ¶ 0, et 0, c…t 0, c…s 0
+c…t after | 6.4 | et 19, ¶ 125, atque 10, f…e 4 | c…t 0, ab 0, a…t 0, se 0
+t…s after | 6.2 | militum 6, rhenum 5, n…t 3, partes 3 | c…s 0, p…s 0, quod 0, c…m 0
