@@ -1,0 +1,111 @@
+key min; 49905 syllables, 5287 lines, 1913 paragraphs and labels
+
+## 1 Plausible spellings
+
+character | read as | best-sounding Voynich words (count, mean fit over the varieties)
+---|---|---
+地 | K thi, n te, N te, W di, C tei, T di, D di | ot 󿐔󿐣 ᴵ·t (15, 0.90), t 󿐣 t (14, 0.90), qot 󿐝󿐔󿐣 qo·t (13, 0.90), oteey 󿐔󿐣󿐆󿐆󿐗 ᴵtiⁿ (145, 0.79), oty 󿐔󿐣󿐗 ᴵtiⁿ (118, 0.79), qoty 󿐝󿐔󿐣󿐗 (qo)tiⁿ (89, 0.79)
+水 | K sui, n sui, N tsui, W sɿ, C soi, T swi, D su | s 󿐊 S (353, 0.84), os 󿐔󿐊 ᴵ·S (33, 0.84), sh 󿐊󿐏 Š (22, 0.84), x 󿐜 S (11, 0.84), qos 󿐝󿐔󿐊 qo·S (4, 0.84), shcthhy 󿐊󿐏󿐌󿐣󿐏󿐏󿐗 Š·tʰhiⁿ (4, 0.84)
+火 | K fo, n hue, N hue, W hu, C fo, T hwɑ, D hwa | chor 󿐌󿐏󿐔󿐃 HUʳ (211, 0.89), cho 󿐌󿐏󿐔 HU (80, 0.89), choy 󿐌󿐏󿐔󿐗 HUⁿ (9, 0.89), ochor 󿐔󿐌󿐏󿐔󿐃 ᴵHUʳ (6, 0.89), chodchy 󿐌󿐏󿐔󿐉󿐌󿐏󿐗 HU·Lʰiⁿ (4, 0.89), ch 󿐌󿐏 H (10, 0.84)
+風 | K fuŋ, n hoŋ, N hɔŋ, W foŋ, C fuŋ, T fɨwŋ, D phuŋ | chody 󿐌󿐏󿐔󿐉󿐗 HUng (92, 0.59), choy 󿐌󿐏󿐔󿐗 HUⁿ (9, 0.59), fcheody 󿐠󿐌󿐏󿐆󿐔󿐉󿐗 fʰong (3, 0.49), cheody 󿐌󿐏󿐆󿐔󿐉󿐗 Hong (91, 0.45), pchody 󿐡󿐌󿐏󿐔󿐉󿐗 pʰUng (6, 0.44), poiin 󿐡󿐔󿐀󿐀󿐁 pUn (3, 0.44)
+木 | K mu·stop, n ba·stop, N ba·stop, W mɒ·stop, C mu·stop, T mɨw·stop, D mo | d 󿐉 L (67, 0.56), dl 󿐉󿐚 Lˡ (21, 0.53), odl 󿐔󿐉󿐚 ᴵLˡ (4, 0.53), do 󿐉󿐔 LU (16, 0.48), dol 󿐉󿐔󿐚 LUˡ (109, 0.43), dor 󿐉󿐔󿐃 LUʳ (68, 0.38)
+土 | K thu, n tho, N thou, W thu, C thou, T thu, D tho | cthor 󿐌󿐣󿐏󿐔󿐃 tʰUʳ (43, 0.94), otor 󿐔󿐣󿐔󿐃 ᴵtUʳ (40, 0.94), qotor 󿐝󿐔󿐣󿐔󿐃 (qo)tUʳ (26, 0.94), tchor 󿐣󿐌󿐏󿐔󿐃 tʰUʳ (22, 0.94), tor 󿐣󿐔󿐃 tUʳ (22, 0.94), ctho 󿐌󿐣󿐏󿐔 tʰU (20, 0.94)
+金 | K kim, n kim, N kim, W ciʌn, C kam, T kim, D kim | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 (qo)Kiⁿ (307, 0.83), okeey 󿐔󿐢󿐆󿐆󿐗 ᴵKiⁿ (184, 0.83), qoky 󿐝󿐔󿐢󿐗 (qo)Kiⁿ (146, 0.83), qokey 󿐝󿐔󿐢󿐆󿐗 (qo)Kiⁿ (108, 0.83), oky 󿐔󿐢󿐗 ᴵKiⁿ (104, 0.83), okey 󿐔󿐢󿐆󿐗 ᴵKiⁿ (65, 0.83)
+東 | K tuŋ, n taŋ, N taŋ, W tʌŋ, C tuŋ, T tɨwŋ, D toŋ | otody 󿐔󿐣󿐔󿐉󿐗 ᴵtUng (26, 0.52), qotody 󿐝󿐔󿐣󿐔󿐉󿐗 (qo)tUng (11, 0.52), tody 󿐣󿐔󿐉󿐗 tUng (10, 0.52), otoy 󿐔󿐣󿐔󿐗 ᴵtUⁿ (4, 0.52), toy 󿐣󿐔󿐗 tUⁿ (3, 0.52), oteody 󿐔󿐣󿐆󿐔󿐉󿐗 ᴵtong (41, 0.38)
+南 | K nam, n lam, N lam, W neŋ, C nam, T nɑm, D nam | dam 󿐉󿐐󿐄 Lam (88, 0.83), odam 󿐔󿐉󿐐󿐄 ᴵLam (7, 0.83), qodam 󿐝󿐔󿐉󿐐󿐄 (qo)Lam (3, 0.83), ram 󿐃󿐐󿐄 ram (12, 0.71), oram 󿐔󿐃󿐐󿐄 ᴵram (11, 0.71), lam 󿐚󿐐󿐄 lam (5, 0.61)
+西 | K si, n sai, N si, W si, C sai, T sej, D se | s 󿐊 S (353, 0.78), os 󿐔󿐊 ᴵ·S (33, 0.78), sh 󿐊󿐏 Š (22, 0.78), x 󿐜 S (11, 0.78), qos 󿐝󿐔󿐊 qo·S (4, 0.78), shcthhy 󿐊󿐏󿐌󿐣󿐏󿐏󿐗 Š·tʰhiⁿ (4, 0.78)
+北 | K pe·stop, n pa·stop, N pa·stop, W pɒ·stop, C pa·stop, T pɨ·stop, D pu·stop | f 󿐠 fᵊ (10, 0.59), p 󿐡 pᵊ (7, 0.59), qop 󿐝󿐔󿐡 qo·pᵊ (5, 0.59), opal 󿐔󿐡󿐐󿐚 ᴵpaˡ (10, 0.53), ofal 󿐔󿐠󿐐󿐚 ᴵfaˡ (3, 0.53), opar 󿐔󿐡󿐐󿐃 ᴵpaʳ (13, 0.37)
+春 | K tshun, n tshun, N tshun, W tshʌŋ, C tshon, T tshwin, D tshun | choy 󿐌󿐏󿐔󿐗 HUⁿ (9, 0.87), choiin 󿐌󿐏󿐔󿐀󿐀󿐁 HUn (13, 0.86), chody 󿐌󿐏󿐔󿐉󿐗 HUng (92, 0.62), okchody 󿐔󿐢󿐌󿐏󿐔󿐉󿐗 ᴵKʰUng (6, 0.62), kchody 󿐢󿐌󿐏󿐔󿐉󿐗 KʰUng (4, 0.62), chom 󿐌󿐏󿐔󿐄 HUm (13, 0.52)
+夏 | K ha, n ha, W hiɑ, C ka, T ha, D kha | char 󿐌󿐏󿐐󿐃 Haʳ (84, 0.75), cha 󿐌󿐏󿐐 Ha (3, 0.75), ofar 󿐔󿐠󿐐󿐃 ᴵfaʳ (7, 0.63), far 󿐠󿐐󿐃 faʳ (3, 0.63), okchar 󿐔󿐢󿐌󿐏󿐐󿐃 ᴵKʰaʳ (4, 0.58), ckhar 󿐌󿐢󿐏󿐐󿐃 kʰaʳ (3, 0.58)
+秋 | K tshiu, n tshiu, N tshiu, W tshiɤ, C tshau, T tshɨw, D tshiu | ch 󿐌󿐏 H (10, 0.85), chr 󿐌󿐏󿐃 Hʳ (8, 0.85), chckhhy 󿐌󿐏󿐌󿐢󿐏󿐏󿐗 H·kʰhiⁿ (8, 0.85), chckhd 󿐌󿐏󿐌󿐢󿐏󿐉 H·kʰN (4, 0.85), chcthhy 󿐌󿐏󿐌󿐣󿐏󿐏󿐗 H·tʰhiⁿ (4, 0.85), chcphhy 󿐌󿐏󿐌󿐡󿐏󿐏󿐗 H·pʰhiⁿ (3, 0.85)
+冬 | K tuŋ, n taŋ, N taŋ, W toŋ, C tuŋ, T tuŋ, D toŋ | otody 󿐔󿐣󿐔󿐉󿐗 ᴵtUng (26, 0.72), qotody 󿐝󿐔󿐣󿐔󿐉󿐗 (qo)tUng (11, 0.72), tody 󿐣󿐔󿐉󿐗 tUng (10, 0.72), otoy 󿐔󿐣󿐔󿐗 ᴵtUⁿ (4, 0.72), toy 󿐣󿐔󿐗 tUⁿ (3, 0.72), oteody 󿐔󿐣󿐆󿐔󿐉󿐗 ᴵtong (41, 0.53)
+
+## 2 Together: z against shuffled text (share of 300 random sets that gather less)
+
+set | scope | Hakka | Min today | Min 1604 | Wu 1853 | Cantonese | Tang | Dunhuang, Tibetan letters
+---|---|---|---|---|---|---|---|---|
+四大 four elements | line | +0.9 (92%) | -1.0 (45%) | -0.9 (45%) | -1.0 (31%) | -0.8 (48%) | -1.9 (24%) | -2.4 (14%)
+四大 four elements | paragraph | -0.0 (72%) | +0.0 (84%) | -0.0 (67%) | +1.1 (94%) | -1.7 (25%) | +0.0 (78%) | -1.2 (34%)
+五行 today's order | line | -3.2 (4%) | -3.0 (8%) | -0.9 (58%) | +0.2 (73%) | -1.9 (31%) | -1.8 (30%) | -3.3 (6%)
+五行 today's order | paragraph | -0.0 (76%) | -0.0 (78%) | +1.1 (98%) | -0.0 (68%) | +0.7 (96%) | +0.0 (83%) | -10.9 (0%)
+四方 directions | line | -1.6 (26%) | -2.5 (13%) | -2.3 (15%) | -0.4 (48%) | -2.0 (22%) | -1.7 (25%) | -1.2 (36%)
+四方 directions | paragraph | -4.6 (1%) | -1.5 (26%) | -1.7 (20%) | -0.5 (43%) | -5.9 (1%) | -0.0 (73%) | -3.9 (5%)
+四時 seasons | line | -0.1 (75%) | +0.1 (79%) | -0.3 (66%) | +0.9 (86%) | -0.4 (73%) | -1.2 (32%) | -1.1 (47%)
+四時 seasons | paragraph | -1.9 (19%) | -1.5 (33%) | -0.0 (61%) | -1.0 (29%) | -2.9 (8%) | -2.9 (8%) | +0.2 (92%)
+control: 四大 planted 5× | line | +1.1 (97%) | -0.4 (65%) | -0.9 (54%) | -0.7 (42%) | -0.4 (68%) | -1.4 (36%) | -1.9 (24%)
+control: 四大 planted 5× | paragraph | -0.0 (72%) | +0.0 (88%) | -0.0 (66%) | +0.9 (94%) | -1.7 (28%) | +0.0 (76%) | -1.5 (29%)
+control: 四大 planted 20× | line | +1.7 (99%) | +2.1 (100%) | +1.4 (96%) | +0.1 (67%) | +1.5 (96%) | -2.1 (15%) | -1.7 (26%)
+control: 四大 planted 20× | paragraph | -0.0 (78%) | +0.0 (85%) | -0.0 (68%) | +1.1 (98%) | -1.2 (36%) | +0.0 (78%) | -1.1 (39%)
+
+## 3 In order: share of the other orders that score lower (chance 50 %, top 95 %+)
+
+set | every … syllable | Hakka | Min today | Min 1604 | Wu 1853 | Cantonese | Tang | Dunhuang, Tibetan letters
+---|---|---|---|---|---|---|---|---|
+四大 four elements | 1 | 39% | 57% | 4% | 87% | 52% | 52% | 70%
+四大 four elements | 2 | 48% | 87% | 78% | 74% | 57% | 17% | 13%
+四大 four elements | 3 | 22% | 70% | 61% | 0% | 9% | 52% | 0%
+五行 generating order | 1 | 12% | 0% | 37% | 57% | 71% | 4% | 78%
+五行 generating order | 2 | 37% | 76% | 84% | 83% | 57% | 47% | 9%
+五行 generating order | 3 | 79% | 79% | 66% | 87% | 73% | 71% | 57%
+五行 counting order | 1 | 39% | 71% | 84% | 22% | 49% | 24% | 84%
+五行 counting order | 2 | 3% | 44% | 66% | 38% | 49% | 33% | 19%
+五行 counting order | 3 | 18% | 42% | 42% | 57% | 66% | 3% | 52%
+五行 today's order | 1 | 76% | 44% | 33% | 37% | 88% | 96% | 32%
+五行 today's order | 2 | 88% | 31% | 8% | 88% | 69% | 97% | 83%
+五行 today's order | 3 | 28% | 61% | 25% | 2% | 5% | 29% | 39%
+四方 directions | 1 | 22% | 48% | 48% | 57% | 48% | 4% | 74%
+四方 directions | 2 | 39% | 4% | 4% | 30% | 4% | 87% | 52%
+四方 directions | 3 | 13% | 4% | 17% | 74% | 4% | 13% | 0%
+四時 seasons | 1 | 57% | 96% | 74% | 100% | 30% | 22% | 52%
+四時 seasons | 2 | 0% | 17% | 43% | 70% | 87% | 13% | 9%
+四時 seasons | 3 | 57% | 65% | 17% | 57% | 74% | 26% | 13%
+control: 四大 planted 5× | 1 | 100% | 100% | 35% | 100% | 100% | 100% | 74%
+control: 四大 planted 5× | 2 | 43% | 87% | 78% | 74% | 57% | 17% | 13%
+control: 四大 planted 5× | 3 | 13% | 52% | 48% | 0% | 4% | 48% | 0%
+control: 四大 planted 20× | 1 | 100% | 100% | 100% | 100% | 100% | 83% | 74%
+control: 四大 planted 20× | 2 | 39% | 78% | 78% | 74% | 43% | 13% | 13%
+control: 四大 planted 20× | 3 | 17% | 48% | 43% | 4% | 4% | 52% | 4%
+
+## 5 One spelling each: the best combination of candidate spellings
+
+set | scope | best score | shuffled texts reach (mean, max) | random sets scoring lower | best combinations: count (expected)
+---|---|---|---|---|---
+四大 four elements | 8 syllables | 4.7 | 2.0, 2.7 | 93% | 地 tʰiⁿ 水 S 火 Ho 風 Hong: 5 (0.1); 地 tiⁿ 水 Kiⁿ 火 HU 風 HUng: 3 (0.4); 地 tʰiⁿ 水 ŠU 火 H 風 HUⁿ: 2 (0.1); 地 tiⁿ 水 Kiⁿ 火 H 風 KʰUng: 1 (0.0)
+四大 four elements | line | 2.2 | 2.3, 3.3 | 37% | 地 tiⁿ 水 Siⁿ 火 HU 風 HUng: 3 (0.4); 地 tiː 水 Ši 火 Ho 風 Hong: 2 (0.1); 地 tʰiⁿ 水 Kiⁿ 火 H 風 HUⁿ: 2 (0.1); 地 tiː 水 Šiⁿ 火 Ho 風 Hong: 2 (0.1)
+四大 four elements | paragraph | 2.7 | 3.0, 3.7 | 72% | 地 tʰiⁿ 水 ŠUʳ 火 Ha 風 fʰiⁿ: 4 (0.6); 地 tʰiⁿ 水 Siⁿ 火 HUʳ 風 HUⁿ: 4 (0.9); 地 tiⁿ 水 ŠUʳ 火 Ho 風 fʰiⁿ: 5 (1.5); 地 t 水 ŠUʳ 火 Ho 風 fʰiⁿ: 4 (1.1)
+五行 today's order | 8 syllables | 1.0 | 1.3, 1.9 | 17% | 金 Kian 木 L 水 Šiⁿ 火 H 土 tU: 1 (0.0); 金 kʰiⁿ 木 LUˡ 水 Šiⁿ 火 HU 土 tUˡ: 1 (0.0); 金 kʰiⁿ 木 L 水 ŠUʳ 火 H 土 toʳ: 1 (0.0); 金 King 木 L 水 K 火 HU 土 tUˡ: 1 (0.0)
+五行 today's order | line | 2.4 | 2.4, 3.2 | 70% | 金 kʰiⁿ 木 L 水 S 火 H 土 to: 3 (0.3); 金 Kiⁿ 木 L 水 ŠU 火 Ho 土 to: 3 (0.3); 金 King 木 L 水 Kiⁿ 火 HU 土 tʰU: 2 (0.0); 金 King 木 LUˡ 水 Kiⁿ 火 HU 土 to: 2 (0.0)
+五行 today's order | paragraph | 3.0 | 3.6, 4.5 | 70% | 金 King 木 LU 水 S 火 Ho 土 tʰU: 5 (0.9); 金 Kiⁿ 木 L 水 S 火 Ho 土 to: 20 (11.1); 金 kʰiⁿ 木 L 水 SU 火 Ho 土 to: 6 (1.9); 金 kʰiⁿ 木 L 水 S 火 Ho 土 to: 14 (7.2)
+四方 directions | 8 syllables | 1.0 | 1.2, 3.5 | 3% | 東 tiⁿ 南 ran 西 Š 北 pU: 1 (0.0); 東 tong 南 Liːⁿ 西 Ši 北 paʳ: 1 (0.0); 東 tiⁿ 南 ram 西 Sa 北 pa: 1 (0.0); 東 tam 南 Lam 西 Sa 北 pa: 1 (0.0)
+四方 directions | line | 1.8 | 2.0, 2.7 | 25% | 東 ting 南 ram 西 Šiⁿ 北 pU: 2 (0.1); 東 tiⁿ 南 ram 西 Šiⁿ 北 pU: 2 (0.2); 東 tiⁿ 南 ram 西 Siⁿ 北 pa: 2 (0.2); 東 tiⁿ 南 Lam 西 S 北 pU: 2 (0.6)
+四方 directions | paragraph | 1.8 | 2.9, 3.4 | 5% | 東 tiⁿ 南 Liⁿ 西 Siⁿ 北 pUʳ: 2 (0.1); 東 tong 南 Lam 西 Siⁿ 北 paʳ: 2 (0.3); 東 tiⁿ 南 ram 西 Saʳ 北 fU: 2 (0.3); 東 tiⁿ 南 Liⁿ 西 Sa 北 pU: 3 (1.0)
+四時 seasons | 8 syllables | 2.0 | 1.8, 2.8 | 37% | 春 Kʰiⁿ 夏 Hiⁿ 秋 HU 冬 tUng: 2 (0.0); 春 Kiⁿ 夏 Kaʳ 秋 H 冬 tam: 2 (0.3); 春 Kiⁿ 夏 Hiⁿ 秋 HU 冬 tʰUng: 2 (0.3); 春 Kiⁿ 夏 Haʳ 秋 Hiⁿ 冬 tʰUng: 1 (0.0)
+四時 seasons | line | 2.5 | 2.2, 3.1 | 67% | 春 Kiⁿ 夏 Ha 秋 HU 冬 tam: 3 (0.2); 春 KʰUng 夏 Hi 秋 HU 冬 tong: 2 (0.1); 春 Hiⁿ 夏 H 秋 KʰU 冬 tong: 2 (0.2); 春 Hiⁿ 夏 H 秋 Hi 冬 tong: 6 (2.9)
+四時 seasons | paragraph | 2.6 | 2.7, 3.6 | 57% | 春 HUⁿ 夏 H 秋 HU 冬 tong: 3 (0.2); 春 HUⁿ 夏 Hi 秋 H 冬 tong: 3 (0.2); 春 HUⁿ 夏 H 秋 Hi 冬 tong: 3 (0.2); 春 Kiⁿ 夏 H 秋 HUⁿ 冬 tong: 3 (0.2)
+control: 四大 planted 5× | 8 syllables | 4.3 | 2.0, 2.9 | 92% | 地 tʰiⁿ 水 S 火 Ho 風 Hong: 5 (0.2); 地 tiⁿ 水 Kiⁿ 火 HU 風 HUng: 3 (0.6); 地 tʰiⁿ 水 ŠU 火 H 風 HUⁿ: 2 (0.1); 地 t 水 S 火 HU 風 HUng: 2 (0.3)
+control: 四大 planted 5× | line | 2.6 | 2.2, 2.9 | 73% | 地 tiⁿ 水 Siⁿ 火 HU 風 HUng: 3 (0.2); 地 tiⁿ 水 S 火 HU 風 HUng: 5 (1.7); 地 ti 水 Siⁿ 火 HU 風 HUng: 2 (0.1); 地 tiⁿ 水 Ši 火 HU 風 HUng: 3 (0.6)
+control: 四大 planted 5× | paragraph | 2.6 | 2.9, 3.5 | 63% | 地 tʰiⁿ 水 ŠUʳ 火 Ha 風 fʰiⁿ: 4 (0.6); 地 tʰiⁿ 水 Kiⁿ 火 H 風 HUⁿ: 8 (3.0); 地 tʰiⁿ 水 Ki 火 HU 風 HUng: 18 (10.1); 地 tiⁿ 水 Kiːⁿ 火 HUʳ 風 HUn: 3 (0.3)
+control: 四大 planted 20× | 8 syllables | 6.8 | 2.1, 3.1 | 98% | 地 t 水 S 火 HU 風 HUng: 8 (0.3); 地 tʰiⁿ 水 S 火 Ho 風 Hong: 5 (0.2); 地 tiⁿ 水 Kiⁿ 火 HU 風 HUng: 3 (0.4); 地 tiⁿ 水 S 火 HU 風 pʰong: 2 (0.0)
+control: 四大 planted 20× | line | 5.1 | 2.2, 3.7 | 100% | 地 t 水 S 火 HU 風 HUng: 9 (1.3); 地 t 水 ŠU 火 HU 風 HUng: 4 (0.5); 地 ti 水 Ši 火 HU 風 HUng: 3 (0.2); 地 ti 水 S 火 HU 風 HUng: 4 (0.7)
+control: 四大 planted 20× | paragraph | 2.6 | 3.1, 4.1 | 67% | 地 tʰiⁿ 水 Ki 火 HU 風 HUng: 20 (10.9); 地 tʰiⁿ 水 ŠUʳ 火 Ha 風 fʰiⁿ: 4 (0.8); 地 t 水 Ki 火 HU 風 HUng: 14 (7.6); 地 tiⁿ 水 Kiːⁿ 火 HUʳ 風 HUn: 3 (0.4)
+
+## 4 Best places (highest summed rarity; for reading, not evidence)
+
+- 四大 four elements, f89r1.10, Cantonese (jyutping), step 2, 7.2: 地 tdain 󿐣󿐉󿐐󿐀󿐁 t, 水 s 󿐊 S, 火 cheoky 󿐌󿐏󿐆󿐔󿐢󿐗 Ho, 風 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 Hong
+- 四大 four elements, f70r1.2, Wu 1853 (IPA), step 1, 6.0: 地 oteeshs 󿐔󿐣󿐆󿐆󿐊󿐏󿐊 ti, 水 oteeshs 󿐔󿐣󿐆󿐆󿐊󿐏󿐊 Š, 火 oteeshs 󿐔󿐣󿐆󿐆󿐊󿐏󿐊 S, 風 opcheody 󿐔󿐡󿐌󿐏󿐆󿐔󿐉󿐗 pʰong
+- 四大 four elements, f65v.3, Min 1604 (IPA), step 2, 5.9: 地 cheot 󿐌󿐏󿐆󿐔󿐣 t, 水 shky 󿐊󿐏󿐢󿐗 Kiⁿ, 火 sas 󿐊󿐐󿐊 Sa, 風 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 Hong
+- 五行 generating order, f10r.1, Min 1604 (IPA), step 2, 6.8: 木 chopchal 󿐌󿐏󿐔󿐡󿐌󿐏󿐐󿐚 pʰaˡ, 火 ypch 󿐗󿐡󿐌󿐏 pʰ, 土 cthoor 󿐌󿐣󿐏󿐔󿐔󿐃 tʰUUʳ, 金 chty 󿐌󿐏󿐣󿐗 H, 水 os 󿐔󿐊 S
+- 五行 generating order, f37v.2, Dunhuang, Tibetan letters, step 1, 6.2: 木 dor 󿐉󿐔󿐃 LUʳ, 火 chol 󿐌󿐏󿐔󿐚 HUˡ, 土 cthor 󿐌󿐣󿐏󿐔󿐃 tʰUʳ, 金 orchochor 󿐔󿐃󿐌󿐏󿐔󿐌󿐏󿐔󿐃 rʰU, 水 orchochor 󿐔󿐃󿐌󿐏󿐔󿐌󿐏󿐔󿐃 HUʳ
+- 五行 generating order, fRos.2, Wu 1853 (IPA), step 2, 6.2: 木 dal 󿐉󿐐󿐚 Laˡ, 火 chdar 󿐌󿐏󿐉󿐐󿐃 H, 土 otdar 󿐔󿐣󿐉󿐐󿐃 t, 金 chefchs 󿐌󿐏󿐆󿐠󿐌󿐏󿐊 Hi, 水 chefchs 󿐌󿐏󿐆󿐠󿐌󿐏󿐊 S
+- 五行 counting order, f10r.1, Cantonese (jyutping), step 3, 7.3: 水 pchocthy 󿐡󿐌󿐏󿐔󿐌󿐣󿐏󿐗 tʰiⁿ, 火 chorchy 󿐌󿐏󿐔󿐃󿐌󿐏󿐗 HU, 木 pchodol 󿐡󿐌󿐏󿐔󿐉󿐔󿐚 LUˡ, 金 ypch 󿐗󿐡󿐌󿐏 ŋ, 土 cthoor 󿐌󿐣󿐏󿐔󿐔󿐃 tʰUUʳ
+- 五行 counting order, f72v1.22, Min today (Tâi-lô), step 1, 6.7: 水 opcheolfy 󿐔󿐡󿐌󿐏󿐆󿐔󿐚󿐠󿐗 l, 火 opcheolfy 󿐔󿐡󿐌󿐏󿐆󿐔󿐚󿐠󿐗 fᵊiⁿ, 木 opar 󿐔󿐡󿐐󿐃 paʳ, 金 cheockey 󿐌󿐏󿐆󿐔󿐌󿐢󿐆󿐗 Kiⁿ, 土 otolopaiin 󿐔󿐣󿐔󿐚󿐔󿐡󿐐󿐀󿐀󿐁 tU
+- 五行 counting order, f70r2.15, Cantonese (jyutping), step 1, 6.6: 水 alekeey 󿐐󿐚󿐆󿐢󿐆󿐆󿐗 li, 火 alekeey 󿐐󿐚󿐆󿐢󿐆󿐆󿐗 Kiⁿ, 木 ar 󿐐󿐃 aʳ, 金 kam 󿐢󿐐󿐄 Kam, 土 oteoodalry 󿐔󿐣󿐆󿐔󿐔󿐉󿐐󿐚󿐃󿐗 toU
+- 五行 today's order, f10r.1, Cantonese (jyutping), step 2, 7.0: 金 chorchy 󿐌󿐏󿐔󿐃󿐌󿐏󿐗 rʰiⁿ, 木 pchodol 󿐡󿐌󿐏󿐔󿐉󿐔󿐚 LUˡ, 水 chopchal 󿐌󿐏󿐔󿐡󿐌󿐏󿐐󿐚 pʰaˡ, 火 ypch 󿐗󿐡󿐌󿐏 pʰ, 土 cthoor 󿐌󿐣󿐏󿐔󿐔󿐃 tʰUUʳ
+- 五行 today's order, f49v.8, Cantonese (jyutping), step 1, 6.5: 金 okeodsho 󿐔󿐢󿐆󿐔󿐉󿐊󿐏󿐔 Ko, 木 okeodsho 󿐔󿐢󿐆󿐔󿐉󿐊󿐏󿐔 L, 水 okeodsho 󿐔󿐢󿐆󿐔󿐉󿐊󿐏󿐔 ŠU, 火 chotshol 󿐌󿐏󿐔󿐣󿐊󿐏󿐔󿐚 HU, 土 chotshol 󿐌󿐏󿐔󿐣󿐊󿐏󿐔󿐚 t
+- 五行 today's order, f104v.16, Dunhuang, Tibetan letters, step 2, 6.1: 金 qockheey 󿐝󿐔󿐌󿐢󿐏󿐆󿐆󿐗 kʰiⁿ, 木 chdor 󿐌󿐏󿐉󿐔󿐃 LUʳ, 水 as 󿐐󿐊 S, 火 chcthhy 󿐌󿐏󿐌󿐣󿐏󿐏󿐗 H, 土 chdy 󿐌󿐏󿐉󿐗 Hiang
+- 四方 directions, fRos.87, Dunhuang, Tibetan letters, step 2, 6.2: 東 otody 󿐔󿐣󿐔󿐉󿐗 tUng, 南 otody 󿐔󿐣󿐔󿐉󿐗 tUng, 西 otas 󿐔󿐣󿐐󿐊 S, 北 chfol 󿐌󿐏󿐠󿐔󿐚 fUˡ
+- 四方 directions, f57v.2, Dunhuang, Tibetan letters, step 1, 6.0: 東 rkedam 󿐃󿐢󿐆󿐉󿐐󿐄 Ki, 南 rkedam 󿐃󿐢󿐆󿐉󿐐󿐄 Lam, 西 sh 󿐊󿐏 Š, 北 ofol 󿐔󿐠󿐔󿐚 fUˡ
+- 四方 directions, f42v.5, Wu 1853 (IPA), step 3, 5.8: 東 chetan 󿐌󿐏󿐆󿐣󿐐󿐁 tan, 南 ary 󿐐󿐃󿐗 riⁿ, 西 chetaiin 󿐌󿐏󿐆󿐣󿐐󿐀󿐀󿐁 tian, 北 cheotchar 󿐌󿐏󿐆󿐔󿐣󿐌󿐏󿐐󿐃 Ho
+- 四時 seasons, f43v.2, Cantonese (jyutping), step 2, 6.6: 春 okeody 󿐔󿐢󿐆󿐔󿐉󿐗 Kong, 夏 okaldy 󿐔󿐢󿐐󿐚󿐉󿐗 Ka, 秋 kchdy 󿐢󿐌󿐏󿐉󿐗 Kʰiang, 冬 tody 󿐣󿐔󿐉󿐗 tUng
+- 四時 seasons, f45v.5, Dunhuang, Tibetan letters, step 1, 6.5: 春 choiin 󿐌󿐏󿐔󿐀󿐀󿐁 HUn, 夏 okchar 󿐔󿐢󿐌󿐏󿐐󿐃 Kʰaʳ, 秋 dar 󿐉󿐐󿐃 Laʳ, 冬 oty 󿐔󿐣󿐗 tiⁿ
+- 四時 seasons, fRos.87, Cantonese (jyutping), step 3, 6.3: 春 shekal 󿐊󿐏󿐆󿐢󿐐󿐚 Kaˡ, 夏 cheykar 󿐌󿐏󿐆󿐗󿐢󿐐󿐃 Kaʳ, 秋 okchr 󿐔󿐢󿐌󿐏󿐃 Kʰʳ, 冬 otody 󿐔󿐣󿐔󿐉󿐗 tUng
