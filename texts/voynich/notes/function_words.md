@@ -106,6 +106,6 @@ or aiin 42:2 and ar aiin 22:2 are probably one word with a gap.
 - Topic words in sections.md: the gap to other sections grows in five of seven topics (herbal A 3.3 → 3.8, pharma 4.7 → 5.3, herbal B 5.9 → 6.4, text, astronomical), stays in recipes and shrinks a little in the baths (7.9 → 7.6; mean of the ten widest gaps). kedy and shedy for the baths, keol and keey for pharma, tchy, kchy and cthy for herbal A, teody and teos for the zodiac.  
 - Word groups do not get steadier: the groups of two halves of the pages agree 0.29 in B (written forms 0.41) and 0.10 in A (0.10). There is still no reliable list.  
 - What does come out in B is an order of three groups: kaiin kar kal ol → chedy shedy chey (2.0 times) → keedy kedy keey tedy (1.6 times), the reverse kaiin → keedy only 0.6 times.  
-- A word now tells more about the word after the next (B +0.012 → +0.028 bits, Latin +0.046).  
+- What a word tells about the word after the next stays small and varies from run to run (B 0.01 to 0.03 bits, written or merged; Latin 0.05, Chinese 0.11).  
 - Chinese topic test (heldout_topics.py): herbal A still holds (hand list 1.11 times, above all controls); the bath words lose their lead (1.15 → 0.93), which came from the qo- and o- forms.  
 - The tables above this section were made with the written forms.  
