@@ -39,6 +39,7 @@ Candidates kept open, best first:
 | f25v.5-7 木火土金水 | dol … qokcho … qotoral … chkey … shckh | generating order | spread over three lines |  
 | f10v.1-3 水土金火木 | sheo … cthor … ckhy … chodaiin … dsho | daiin beside several members | daiin is everywhere; 木 = half of dsho |  
 
-- No place has a clean 四大 or 五行 heading (numeral directly followed by 大 or 行) that stands out.  
+- **Headings:** in f1v.8 the word before the set, kechy (Kə·Hiⁿ), can itself be read 五行 (Dunhuang letters gu·heŋ), directly before chol ky chol cthol. The same heading stands beside f7r.7-8 (qokechy, f7r.9; 木土火水金: dshoy otchol chotchy deeeese keey) and, as keor chey, beside f14r.10-11 (f14r.12; 土木水金火: qotchor dol shey ykeeyky; but chey is also the 火 there). All three use the Dunhuang sounds. For 四大 the word sheet (ŠE·t) and chees oteey (f41r.4) fit.  
+- Against it: the vowel is loose (Kə for gu, Hiⁿ for heŋ), and the heading was part of the ranking, so these places were partly chosen for it. kechy, okechy and qokechy occur 25 times in the book; the other places are the next thing to read: f30r.4 f32v.1 f68r3.5 f70r2.13 f85r1.4 fRos.39 f86v4.4 f89r1.8 f99v.26 f103r.8 f103r.27 f104r.14 f104v.37 f107v.4 f108r.2 f108r.36 f108r.43 f111r.32 f111r.41 f111v.8 f113v.4 f115v.14 f115v.29.  
 - Only as a note: shuffled text gives places as good as the first ones (f1v.8: 1 to 4 per shuffled text, depending on the key). A single real list would stand among the first 100 in 20-48 % of the cases, so a true one may also lie further down.  
 - The earlier tests in this note asked whether lists are frequent. They say nothing about a single list.  
