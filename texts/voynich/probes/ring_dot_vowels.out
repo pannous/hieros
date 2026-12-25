@@ -1,32 +1,42 @@
- 35.3%  Boniface I A E     o and a as O, U    Latin endings    ol=L chedy=SIT aiin=UM shedy=SCIT chol=SOL chey=SIUS ar=UR qokeey=FAUS qokedy=FIT shey=SCIUS shol=SCOL cheey=SAUS
- 34.4%  E I A              o and a as O, U    Latin endings    ol=L aiin=UM shedy=SCET chol=SOL chey=SEUS ar=UR qokeedy=FIT qokeey=FIUS shey=SCEUS shol=SCOL cheey=SIUS l=L
- 33.2%  Boniface I A E     o and a as O, A    Latin endings    ol=L chedy=SIT shedy=SCIT chol=SOL chey=SIUS qokeey=FAUS qokedy=FIT shey=SCIUS dal=BAL shol=SCOL cheey=SAUS l=L
- 32.5%  Boniface I A E     o and a as U, A    Latin endings    ol=L chedy=SIT shedy=SCIT chey=SIUS qokeey=FAUS qokedy=FIT shey=SCIUS dal=BAL chor=SUR shol=SCUL cheey=SAUS l=L
- 32.1%  E I A              o and a as O, A    Latin endings    ol=L shedy=SCET chol=SOL chey=SEUS qokeedy=FIT qokeey=FIUS shey=SCEUS dal=BAL shol=SCOL cheey=SIUS l=L cheol=SEOL
- 32.1%  A I E              o and a as O, U    Latin endings    ol=L aiin=UM shedy=SCAT chol=SOL chey=SAUS ar=UR qokeedy=FIT qokeey=FIUS shol=SCOL cheey=SIUS l=L cheol=SAOL
- 31.3%  A I E              o and a as U, A    Latin endings    ol=L shedy=SCAT chey=SAUS qokeedy=FIT qokeey=FIUS dal=BAL chor=SUR shol=SCUL cheey=SIUS l=L cheol=SAUL okeey=FIUS
- 31.1%  E I A              o and a as U, A    Latin endings    ol=L shedy=SCET chey=SEUS qokeedy=FIT qokeey=FIUS shey=SCEUS dal=BAL chor=SUR shol=SCUL cheey=SIUS l=L cheol=SEUL
- 31.0%  E I A              o and a as O, A    ending dropped   ol=L chedy=SE aiin=A chol=SO chey=SE ar=A al=A chor=SO cheey=SI l=L chy=S qoky=F
- 29.8%  A I E              o and a as O, A    Latin endings    ol=L shedy=SCAT chol=SOL chey=SAUS qokeedy=FIT qokeey=FIUS dal=BAL shol=SCOL cheey=SIUS l=L cheol=SAOL okeey=FIUS
- 29.4%  alphabetic A E I   o and a as O, U    Latin endings    ol=L aiin=UM shedy=SCAT chol=SOL chey=SAUS ar=UR qokeey=FEUS shol=SCOL cheey=SEUS l=L cheol=SAOL okeey=FEUS
- 28.6%  alphabetic A E I   o and a as U, A    Latin endings    ol=L shedy=SCAT chey=SAUS qokeey=FEUS dal=BAL chor=SUR shol=SCUL cheey=SEUS l=L cheol=SAUL okeey=FEUS sheey=SCEUS
- 27.9%  Boniface I A E     o and a as O, A    ending dropped   ol=L chedy=SI aiin=A chol=SO chey=SI ar=A al=A chor=SO l=L chy=S qoky=F qol=L
- 27.1%  alphabetic A E I   o and a as O, A    Latin endings    ol=L shedy=SCAT chol=SOL chey=SAUS qokeey=FEUS dal=BAL shol=SCOL cheey=SEUS l=L cheol=SAOL okeey=FEUS sheey=SCEUS
- 27.1%  E I A              o and a as U, A    ending dropped   ol=L chedy=SE aiin=A chol=SU chey=SE ar=A al=A chor=SU cheey=SI l=L chy=S qoky=F
- 26.0%  E I A              o and a as O, U    ending dropped   ol=L chedy=SE chol=SO chey=SE chor=SO cheey=SI l=L chy=S qoky=F qol=L otedy=ME chdy=S
- 25.3%  alphabetic A E I   o and a as O, A    ending dropped   ol=L aiin=A chol=SO ar=A al=A chor=SO cheey=SE l=L chy=S qoky=F qol=L chdy=S
- 25.3%  A I E              o and a as O, A    ending dropped   ol=L aiin=A chol=SO ar=A al=A chor=SO cheey=SI l=L chy=S qoky=F qol=L chdy=S
- 25.2%  Boniface I A E     o and a as U, A    ending dropped   ol=L chedy=SI aiin=A chol=SU chey=SI ar=A al=A chor=SU l=L chy=S qoky=F qol=L
- 22.9%  Boniface I A E     o and a as O, U    ending dropped   ol=L chedy=SI chol=SO chey=SI chor=SO l=L chy=S qoky=F qol=L otedy=MI chdy=S sheol=SCIO
- 21.7%  A I E              o and a as U, A    ending dropped   ol=L aiin=A chol=SU ar=A al=A chor=SU cheey=SI l=L chy=S qoky=F qol=L chdy=S
- 21.6%  alphabetic A E I   o and a as U, A    ending dropped   ol=L aiin=A chol=SU ar=A al=A chor=SU cheey=SE l=L chy=S qoky=F qol=L chdy=S
- 20.3%  alphabetic A E I   o and a as O, U    ending dropped   ol=L chol=SO chor=SO cheey=SE l=L chy=S qoky=F qol=L chdy=S oteey=ME sheol=SCAO oky=F
- 20.3%  A I E              o and a as O, U    ending dropped   ol=L chol=SO chor=SO cheey=SI l=L chy=S qoky=F qol=L chdy=S oteey=MI sheol=SCAO oky=F
 
-best: Boniface I A E, o and a as O, U, Latin endings
+## Latin (sorted by gain over stirred consonants)
+ 25.2% stirred  19.4%  Boniface I A E, o and a as U, A, ending dropped, bare consonant silent ol=L chedy=SI aiin=A chol=SU chey=SI ar=A al=A chor=SU l=L chy=S
+ 31.0% stirred  25.4%  E I A, o and a as O, A, ending dropped, bare consonant silent  ol=L chedy=SE aiin=A chol=SO chey=SE ar=A al=A chor=SO cheey=SI l=L
+ 27.1% stirred  22.2%  E I A, o and a as U, A, ending dropped, bare consonant silent  ol=L chedy=SE aiin=A chol=SU chey=SE ar=A al=A chor=SU cheey=SI l=L
+ 27.9% stirred  23.2%  Boniface I A E, o and a as O, A, ending dropped, bare consonant silent ol=L chedy=SI aiin=A chol=SO chey=SI ar=A al=A chor=SO l=L chy=S
+ 22.6% stirred  18.3%  alphabetic A E I, o and a as U, A, ending dropped, bare = E    aiin=A chol=SU ar=A s=NE dy=BE al=A chor=SU cheey=SE chy=SE chdy=SE
+ 26.3% stirred  23.3%  A I E, o and a as O, A, ending dropped, bare = E               aiin=A chol=SO ar=A s=NE dy=BE al=A chor=SO cheey=SI chy=SE chdy=SE
+ 25.3% stirred  22.8%  A I E, o and a as O, A, ending dropped, bare consonant silent  ol=L aiin=A chol=SO ar=A al=A chor=SO cheey=SI l=L chy=S qoky=F
+ 32.0% stirred  29.5%  E I A, o and a as O, A, ending dropped, bare = E               chedy=SE aiin=A chol=SO chey=SE ar=A s=NE dy=BE al=A chor=SO cheey=SI
+ 26.2% stirred  23.8%  Boniface I A E, o and a as U, A, ending dropped, bare = E      chedy=SI aiin=A chol=SU chey=SI ar=A s=NE dy=BE al=A chor=SU chy=SE
+ 26.3% stirred  24.0%  alphabetic A E I, o and a as O, A, ending dropped, bare = E    aiin=A chol=SO ar=A s=NE dy=BE al=A chor=SO cheey=SE chy=SE chdy=SE
+ 20.3% stirred  18.1%  alphabetic A E I, o and a as O, U, ending dropped, bare consonant silent ol=L chol=SO chor=SO cheey=SE l=L chy=S qoky=F qol=L chdy=S oteey=ME
+ 28.1% stirred  26.1%  E I A, o and a as U, A, ending dropped, bare = E               chedy=SE aiin=A chol=SU chey=SE ar=A s=NE dy=BE al=A chor=SU cheey=SI
+best: Boniface I A E, o and a as U, A, ending dropped, bare consonant silent
   f1r    fachys ykal ar ataiin shol shory cthres y kor sholdy sory ckhar or y kair chtaiin
-         ? FUL UR ? SCOL ? ? ? FOR ? ? SCUR R ? FU ?
+         ? FA A ? SCU ? ? ? FU ? ? SCA R ? FA ?
   f78r   tshedor shedy qopchedy qokedy dy qokol oky qokeedy qokedy shedy tchedy otar olkedy dam qckhedy cheky
-         ? SCIT IT FIT BUS FOL FUS FAT FIT SCIT IT MUR ? BUM ? ?
+         ? SCI I FI B FU F FA FI SCI I MA ? BA ? ?
   f103r  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy dain shek chcphhdy daloky
-         ? SCT ? MIUS ? MAUS MUL SCIT ? BUN FUL ? BUN ? ? ?
+         ? SC ? MI ? MA MA SCI ? BA FA ? BA ? ? ?
+
+## Bavarian (sorted by gain over stirred consonants)
+ 52.4% stirred  47.2%  alphabetic A E I, o and a as O, U, ending dropped, bare = E    ol=LE chedy=SA aiin=U shedy=SCA chol=SO or=RE chey=SA ar=U s=NE qokeedy=FE
+ 50.5% stirred  48.9%  A I E, o and a as O, A, German endings, bare = E               ol=LE chedy=SAT aiin=AN shedy=SCAT chol=SOL or=RE chey=SAE ar=AR s=NE qokeedy=FIT
+ 64.4% stirred  63.7%  alphabetic A E I, o and a as O, A, ending dropped, bare consonant silent daiin=BA ol=L chedy=SA aiin=A shedy=SCA chol=SO or=R chey=SA ar=A s=N
+ 50.6% stirred  50.2%  E I A, o and a as U, A, German endings, bare = E               ol=LE chedy=SET aiin=AN shedy=SCET or=RE chey=SEE ar=AR s=NE qokeedy=FIT dar=BAR
+ 46.1% stirred  46.1%  A I E, o and a as O, U, ending dropped, bare = E               ol=LE chedy=SA aiin=U shedy=SCA chol=SO or=RE chey=SA ar=U s=NE shey=SCA
+ 51.2% stirred  51.2%  alphabetic A E I, o and a as O, U, ending dropped, bare consonant silent ol=L chedy=SA aiin=U shedy=SCA chol=SO or=R chey=SA ar=U s=N qokeedy=FE
+ 54.0% stirred  54.1%  E I A, o and a as U, A, German endings, bare consonant silent  ol=L chedy=SET aiin=AN shedy=SCET or=R chey=SEE ar=AR s=N qokeedy=FIT dar=BAR
+ 43.2% stirred  43.4%  E I A, o and a as O, U, ending dropped, bare consonant silent  ol=L chedy=SE aiin=U chol=SO or=R chey=SE ar=U s=N qokedy=FE dy=B
+ 65.5% stirred  65.8%  alphabetic A E I, o and a as U, A, ending dropped, bare = E    daiin=BA ol=LE chedy=SA aiin=A shedy=SCA chol=SU or=RE chey=SA ar=A s=NE
+ 44.5% stirred  45.8%  E I A, o and a as O, U, ending dropped, bare = E               ol=LE chedy=SE aiin=U chol=SO or=RE chey=SE ar=U s=NE qokedy=FE dy=BE
+ 60.5% stirred  62.0%  E I A, o and a as U, A, ending dropped, bare = E               daiin=BA ol=LE chedy=SE aiin=A chol=SU or=RE chey=SE ar=A s=NE dar=BA
+ 47.7% stirred  49.2%  A I E, o and a as U, A, German endings, bare = E               ol=LE chedy=SAT aiin=AN shedy=SCAT or=RE chey=SAE ar=AR s=NE qokeedy=FIT dar=BAR
+best: alphabetic A E I, o and a as O, U, ending dropped, bare = E
+  f1r    fachys ykal ar ataiin shol shory cthres y kor sholdy sory ckhar or y kair chtaiin
+         ? FU U ? SCO ? ? ? FO ? ? SCU RE ? FU ?
+  f78r   tshedor shedy qopchedy qokedy dy qokol oky qokeedy qokedy shedy tchedy otar olkedy dam qckhedy cheky
+         ? SCA A FA BE FO FE FE FA SCA A MU ? BU ? ?
+  f103r  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy dain shek chcphhdy daloky
+         ? SCE ? MA ? ME MU SCA ? BU FU ? BU ? ? ?
