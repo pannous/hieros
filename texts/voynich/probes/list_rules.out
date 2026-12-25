@@ -24,6 +24,11 @@ f103r paragraphs (18): pchedal pocharal daroal podar dshol polchedy pcheam tchok
   f101v labels: 2.06 pieces per entry; commonest ar 6, y 5, or 3, al 2, dy 2, otol 2, ol 2, sair 1, otal 1, tal 1, dokor 1, otar 1
   f103r paragraphs: 1.33 pieces per entry; commonest pchedal 2, pol 2, qokeey 2, ar 2, pochar 1, al 1, dar 1, oal 1, podar 1, dshol 1, chedy 1, pcheam 1
 
+## How many different pieces are there? Pieces closed by l r n m y, in running text
+  as written: 4447 different; 50% of the text needs 51, 80% of the text needs 332, 90% of the text needs 1010; commonest y 6%, ol 4%, l 3%, daiin 2%, or 2%, chedy 2%, aiin 2%, dy 1%, ar 1%, al 1%
+  without first qo, o, y: 3631 different; 50% of the text needs 36, 80% of the text needs 205, 90% of the text needs 650; commonest l 8%, r 3%, daiin 2%, aiin 2%, chedy 2%, kaiin 2%, keey 2%, dy 2%, y 2%, ar 2%
+  without first qo, o, y; f=p, e-runs and i-runs as one: 3007 different; 50% of the text needs 26, 80% of the text needs 151, 90% of the text needs 444; commonest l 8%, kain 3%, dain 3%, kedy 3%, r 3%, ain 3%, key 2%, chedy 2%, chey 2%, dy 2%
+
 ## Order: likeness of entry n with entry n (best shift by 0 or 1), and of neighbours inside a list, against shuffled lists
   f67v1 rays ~ f100r labels: 0.282, shuffled 0.279, as large 0.396
   f67v1 rays ~ f101v labels: 0.254, shuffled 0.238, as large 0.147

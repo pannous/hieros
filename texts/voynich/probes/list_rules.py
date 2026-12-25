@@ -17,6 +17,8 @@ from voynich_corpus import tokens
 LISTS = {"f67v1 rays": ("f67v1", "R"), "f100r labels": ("f100r", "L"), "f101v labels": ("f101v", "L"), "f103r paragraphs": ("f103r", "P")}
 ENDINGS = "ylrn"
 PIECE = re.compile(r"[^lrnmyg]*[lrnmyg]")  # up to and including the next closing sign
+CLOSED_OR_REST = re.compile(r"[^lrnmy]*[lrnmy]|[^lrnmy]+$")
+COVERAGE = (0.5, 0.8, 0.9)
 AFTER_A = re.compile(r"a(i*[nlrm])$")
 LATIN = Path(__file__).parent / "data" / "latin"
 ROUNDS = 5000
@@ -120,6 +122,22 @@ def after_a(_lists):
         print(f"  {place} ({n}): " + ", ".join(f"a{e} {k / n:.0%}" for e, k in c.most_common(6)))
 
 
+def inventory(_lists):
+    print("\n## How many different pieces are there? Pieces closed by l r n m y, in running text")
+    words = [t.word for t in tokens() if t.locus == "P"]
+    for name, change in (("as written", lambda w: w), ("without first qo, o, y", RULES["drop first o, y, qo"]),
+                         ("without first qo, o, y; f=p, e-runs and i-runs as one", lambda w: re.sub("i+", "i", re.sub("e+", "e", RULES["drop first o, y, qo"](w).replace("f", "p"))))):
+        counts = Counter(piece for w in words for piece in CLOSED_OR_REST.findall(change(w)))
+        total, covered, needed = sum(counts.values()), 0, {}
+        for rank, (_, n) in enumerate(counts.most_common(), 1):
+            covered += n
+            for goal in COVERAGE:
+                if goal not in needed and covered >= goal * total:
+                    needed[goal] = rank
+        print(f"  {name}: {len(counts)} different; " + ", ".join(f"{goal:.0%} of the text needs {rank}" for goal, rank in needed.items()) +
+              "; commonest " + ", ".join(f"{piece} {n / total:.0%}" for piece, n in counts.most_common(10)))
+
+
 def circle_pages(lists):
     print("\n## Pages with 5 or more paragraphs whose last paragraph opens with the word of the first")
     pages = {k[0]: v for k, v in lists.items() if k[1] == "P" and len(v) >= 5}
@@ -163,7 +181,7 @@ def main():
     for name, key in LISTS.items():
         print(f"{name} ({len(lists[key])}): " + " ".join(lists[key]))
     print()
-    for part in (endings, after_a, pieces, order, circle_pages, rules, latin_endings):
+    for part in (endings, after_a, pieces, inventory, order, circle_pages, rules, latin_endings):
         part(lists)
 
 

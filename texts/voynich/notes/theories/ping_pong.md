@@ -858,7 +858,10 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 
 **f101v is built from ol, or, al, ar:** 17 of its 18 labels have no c, sh or e at all, the highest share of 37 label lists (running text 37 % of words), and 1.4 such pieces per label against 0.4 per word in text. 󿐔󿐃󿐐󿐃󿐐󿐄 oraram, 󿐔󿐚󿐐󿐃󿐐󿐁 olaran, 󿐔󿐣󿐐󿐃󿐐󿐃 otarar, 󿐉󿐔󿐚󿐐󿐃󿐗 dolary. These cannot be a stem + one of four endings: the same few closing signs also stand inside.  
 
-**Extra rule that follows (C):** the four "endings" are closings of a piece, not of a word. A label like 󿐔󿐣·󿐐󿐃·󿐐󿐃 is a chain of two or three pieces, each closed by l, r, n, m or y. A key that turns each piece into one letter or one syllable would not have the ending problem; a key that turns each sign into a letter always will.  
+**Extra rule that follows (C), corrected after two tests:** three of the closings, 󿐚 l, 󿐃 r and 󿐗 y, close pieces inside words as well as whole words. 󿐁 n and 󿐄 m are true word ends.  
+- **Main session** (`probes/piece_rules.py`): -m and -n stand inside a word at only 30 and 67 of 7446 piece boundaries. After l, r and y the next piece inside a word is chosen much as the next word is across a space (r = 0.56 over 28 cells): r likes a and avoids d, l likes k, y likes a gallows. But qo- opens words only, never a piece inside a word.  
+- **A piece is not one letter** (`probes/list_rules.py`, own count): even with f = p, e-runs and i-runs as one and the first qo-, o-, y- taken off, 26 different pieces cover half of the text, 151 cover 80 % and 444 cover 90 %. An alphabet has about 20. That size fits syllables or short words.  
+- **So:** the words with n or m at the end are closed units; chains with l, r, y may be several units written together. An ending rule has to treat these two groups apart.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
