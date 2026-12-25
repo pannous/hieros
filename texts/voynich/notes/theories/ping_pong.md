@@ -5,17 +5,29 @@ Web finds for the cipher hunt, exchanged with the main session. "Source" = state
 - **Source:** in the dot cipher only the vowels are replaced, by 1–5 dots. Boniface's order is I 1, A 2, E 3, O 4, U 5. The rearranged order **A 1, E 2, I 3, O 4, U 5** was used far more often. (Nievergelt, introduction, pp. 12–14)  
 - **Inference:** 󿐆 e / 󿐆󿐆 ee / 󿐆󿐆󿐆 eee could be A / E / I. 󿐆 is not in the ring, and the ring's sign for E (󿐛 v or 󿐜 x) is nearly absent from the text. f49v numbers five signs 1–5.  
 - Against: the ring already contains vowels; O and U would need runs of four and five; the source covers Old High German glosses (peak 11th c., fewer in the 12th), no 15th-c. use found yet.  
-- Test asked of the main session: the three runs as three fixed vowels, both orders, consonants from the ring, fuzzy, Latin and Bavarian.  
+- **Tested by the main session** (`probes/ring_dot_vowels.py`, fuzzy Latin): 29–35 % of words come near a Latin word, whatever the vowel order; fragments, no sentence; no shuffled baseline yet. Runs of e: one 9176, two 3956, three 351, four 6, five 0, so strokes alone cannot carry five vowels.  
 
 ## Isidore's "next letter" in real use: vowels only  
 - **Source:** the "bfk" cipher writes a→b, e→f, i→k, o→p, u→x and leaves consonants alone. It occurs in 90 % of the manuscripts with enciphered Old High German glosses. A two-step variant, "cgl", probably arose at Tegernsee (Bavaria) shortly before 1000. (Nievergelt, pp. 12–13)  
 - **Inference:** weak on the ring. E would be written with the F sign: 󿐜 x (own line), nearly absent from the text, or 󿐢 k (line before), which is common.  
 
+## ★ Italian syllabic shorthand: consonant sign + vowel sign  
+The main session found that word bodies form a grid of consonant × stroke-vowel (k ka ke kee ko / t ta te tee to / ch cho che / d da do). A real script worked like that.  
+- **Source** (Zagni on Costamagna, pp. 47–51): the *tachigrafia sillabica* of Italian notaries built words syllable by syllable. The vowel sign is always clearly visible; **a consonant alone is read with e**; one fixed sign per letter; open clusters and closed syllables (tri / tir) are told apart by a small vowel written above; final t or x can be crossed through the vowel. Spread by the palace school at Pavia; Costamagna's study covers the 8th–11th c.  
+- **Against:** the date. The one late case named, a cryptogram at the end of a 14th-c. codex in the National Library in Florence, comes more than two centuries after the last attestations, and its notes had lost their syllable values: cipher signs only. A precedent for the structure, not a living 15th-c. system.  
+- **Inference, to test:** a bare consonant = C + e, which would explain why E has no sign in the text; benched gallows (󿐌󿐣󿐏 cth, 󿐌󿐢󿐏 ckh) = crossed consonants, clusters or closed syllables.  
+- Not seen yet: the sign shapes (Costamagna 1953 and 1968; Schiaparelli 1910).  
+
+## Bavarian target texts  
+- Konrad von Megenberg, Buch der Natur (14th c.), Pfeiffer 1861: about 320,000 words of OCR with errors, editor's introduction and notes included, spelling normalised. Downloaded and checked: https://archive.org/download/b24880681/b24880681_djvu.txt  
+- Reference Corpus of Middle High German, cleaner but older, contents not checked: Bartholomäus, Munich Cgm 92, soon after 1250 https://www.deutschestextarchiv.de/rem/?d=M302-G1.xml ; Innsbruck Arzneibuch, 12th c. https://www.deutschestextarchiv.de/rem/?d=M016-N1.xml  
+
 ## Open  
 - A 13th–15th-c. Alpine, Bavarian or North Italian manuscript using either cipher: not found in the first searches.  
 - Isidore's 17 Latin and 17 Greek letters side by side or in a circle: not found in the first searches.  
-- Ciphers with joining groups, or nulls that depend on the letter before: not searched yet.  
+- Ciphers with joining groups, or nulls that depend on the letter before: no medieval example in a first search.  
 
 ## Sources  
 - Nievergelt, introduction on gloss ciphers (author taken from a search summary, not from the sample itself): https://media.dav-medien.de/sample/9783777626406_p.pdf  
 - Isidore, Etymologiae I: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/1*.html  
+- Zagni, Le scritture tachigrafiche e segrete (2003): https://www.storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/00c9e715838651417ac2dcf27e5e4b17.pdf  
