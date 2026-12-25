@@ -202,7 +202,8 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 ### Kemly again: ciphers and charms in one hand  
 - A charm against pestilence by the same Gallus Kemly mixes languages, sets words of power between crosses, and hides its purpose in the vowel cipher (Voynich Portal blog, no shelfmark given).  
 - The last page of the Voynich, f116v, also sets odd words between crosses ("oladabas + multas + te +"; see prison_charm_f116v.md).  
-- So one 15th-c. monk from St Gallen joined three things: a list of eight ciphers, one of them with regular filler; charms with crosses; medical recipes. **A profile of the kind of person, not evidence for authorship.** The manuscript, Zürich C 101, is to be looked at next.  
+- So one 15th-c. monk from St Gallen joined three things: a list of eight ciphers, one of them with regular filler; charms with crosses; medical recipes. **A profile of the kind of person, not evidence for authorship.**  
+- **Zürich C 101** (paper, 178 leaves, St Gallen, 15th c.): from f. 8r calendar reckoning, recipes, chant, verses, exorcisms and "rules of writing". Mohlberg's catalogue names no cipher; the rules of writing may be the eight ciphers (inference). Most pieces stand also in St Gallen 692. Folio of the cipher list: not found; Werner 1905, p. 163 is not online.  
 
 ### Lull's table: a pool per column  
 - The full table of the Ars generalis has 84 columns of 20 cells. Each column takes three of nine letters, in two meanings (T marks the change), and writes all 20 triples: bcd, bctb, bctc, bctd, bdtb …  
@@ -270,3 +271,4 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 - Semiphoras, manuscripts: https://en.wikipedia.org/wiki/Semiphoras_and_Schemhamphorash  
 - Lull's table: https://zoboko.com/text/vgrm8656/doctor-illuminatus-a-ramon-llull-reader/34 ; Cusanus and Lull: https://shs.cairn.info/revue-archives-d-histoire-doctrinale-et-litteraire-du-moyen-age-2017-1-page-91?lang=en (both from search summaries)  
 - Kemly's charm: https://voynichportal.com/2016/01/04/voynich-folio-116v-a-charming-discovery/ (postscript of 2018)  
+- Mohlberg on Zürich C 101: https://www.e-codices.unifr.ch/de/description/zbz/C0101/  
