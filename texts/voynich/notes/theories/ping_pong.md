@@ -18,7 +18,19 @@ The main session found that word bodies form a grid of consonant × stroke-vowel
 - **Inference, to test:** a bare consonant = C + e, which would explain why E has no sign in the text; benched gallows (󿐌󿐣󿐏 cth, 󿐌󿐢󿐏 ckh) = crossed consonants, clusters or closed syllables.  
 - **Confirmed by Costamagna himself** (1990, pp. 42–48): the vowel e is not marked; the older Tironian notes left out i instead. After a cluster with r or l the vowel stands above as a small sign: a like h, e two dots, i a short stroke, o a small ring, u like v.  
 - **The shapes do not match** (by eye, tables pp. 44 and 46): angular, joined zigzag strokes, nothing like gallows or benches. The latest dated notices he lists are 1065 and 1075. So only the principle is useful, not the signs.  
-- Test asked of the main session: how often each consonant stands bare. With one unwritten vowel the share should be similar for all consonants.  
+- **Tested by the main session, weakened:** the bare share runs from 6 % (󿐢 k) to 86 % (󿐚 l), so one unwritten vowel does not fit all consonants; it could still hold for gallows and benches (6–35 %). New clue: 󿐉 d, 󿐊 s, 󿐃 r, 󿐚 l, 󿐡 p never take 󿐆 e.  
+
+## ★ Milanese ciphers: one sign for vowel + consonant, also across word spaces  
+- **Source** (Tomokiyo, Cryptiana): 15th-c. Milanese ciphers had signs for vowel + consonant: al-t-r-e, h-ab-i-am-o, con-f-or-t-i-am-o. Seen in keys used 1446–47. A Milanese cipher of 1424 already had syllable signs and several signs per letter; the page does not say whether those were vowel + consonant.  
+- **Source:** Giovanni Bianco's letter to the Duke of Milan (1466) uses them across word limits: c-i-g-o-ed-ar-el-af-ig-l-i-ad = "cioè dare la figlia d…".  
+- **Fits:** place and date; the main session's idea that the real unit is ending + space + prefix; Cham's conclusion that 󿐔󿐚 ol, 󿐔󿐃 or, 󿐐󿐚 al, 󿐐󿐃 ar act as single units.  
+- **Against:** diplomatic ciphers with many arbitrary signs (237 reported for Bianco's key); that alone would not give such repetitive text.  
+- Test asked of the main session: these pairs as one sign each, spaces dropped; does the text move toward Latin? Control: Latin or Megenberg enciphered the same way.  
+
+## Two consonant series  
+- No cipher found in which one series takes vowel marks and the other does not.  
+- Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
+- **Inference:** r and l close a unit rather than open one, hence mostly bare.  
 
 ## Bavarian target texts  
 - Konrad von Megenberg, Buch der Natur (14th c.), Pfeiffer 1861: about 320,000 words of OCR with errors, editor's introduction and notes included, spelling normalised. Downloaded and checked: https://archive.org/download/b24880681/b24880681_djvu.txt  
@@ -27,10 +39,14 @@ The main session found that word bodies form a grid of consonant × stroke-vowel
 ## Open  
 - A 13th–15th-c. Alpine, Bavarian or North Italian manuscript using either cipher: not found in the first searches.  
 - Isidore's 17 Latin and 17 Greek letters side by side or in a circle: not found in the first searches.  
-- Ciphers with joining groups, or nulls that depend on the letter before: no medieval example in a first search.  
+- Nulls that depend on the letter before: no medieval example in a first search. Joining groups across the space: yes, Milan 1466 (above).  
+- Mark Knowles, "Before the Battle of Aquila", on the 1424 Milanese cipher: not read yet.  
 
 ## Sources  
 - Nievergelt, introduction on gloss ciphers (author taken from a search summary, not from the sample itself): https://media.dav-medien.de/sample/9783777626406_p.pdf  
 - Isidore, Etymologiae I: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/1*.html  
 - Zagni, Le scritture tachigrafiche e segrete (2003): https://www.storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/00c9e715838651417ac2dcf27e5e4b17.pdf  
 - Costamagna, Il segno vocalico soprascritto nella tachigrafia notarile italiana (1990): https://www.anai.org/wp-content/uploads/2023/02/ANAI-Archivi-per-la-Storia_03_02.pdf  
+- Tomokiyo, Italian Cryptography: https://cryptiana.web.fc2.com/code/italian.htm ; post of 2026-11-20: http://cryptiana.blogspot.com/  
+- Bianco key, sign count: https://fofr.ai/bianco-1466-cipher (from a search summary)  
+- Cham, Curve-Line System (2014): https://briancham1994.com/2014/12/17/curve-line-system/  
