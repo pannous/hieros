@@ -956,6 +956,14 @@ Share found bare in the middle of lines on the same page, against other pages of
   - otal stands between a plant with curled leaves and one with lobed leaves, otaldy at the plant before. No shared feature seen.  
   - So on this page the ending seems to separate **different plants**, if the labels name plants at all. One page, and which label belongs to which plant is not always certain.  
 
+**Do neighbouring zodiac labels share a stem?** (idea of the main session from f70v2; a one-off check by me over 26 runs of labels, 290 labels, the words dealt out anew within each ring)  
+
+- f70v2 (Pisces): 󿐔󿐣󿐐󿐚󿐉 otald next to 󿐔󿐣󿐐󿐚󿐉󿐐󿐃 otaldar; 󿐔󿐣󿐐󿐚󿐗 otaly, 󿐔󿐣󿐐󿐚.󿐐󿐃󿐐󿐃 otal.arar, 󿐔󿐣󿐐󿐚󿐉󿐗 otaldy in a row; 󿐔󿐣󿐐󿐚󿐐󿐃 otalar next to 󿐔󿐣󿐐󿐚󿐐󿐄 otalam. Neighbours with the same first four signs: 17 % of the pairs, 7 % expected (by chance 2 in 100).  
+- The other zodiac pages: 6.1 %, 4.5 % expected (8 in 100). Candidates: f72r2 󿐔󿐢󿐐󿐚󿐐󿐃 okalar, 󿐔󿐢󿐐󿐚 okal, 󿐔󿐢󿐐󿐚󿐗 okaly, okal in a row; f72v3 󿐔󿐢󿐐󿐚󿐗 okaly, 󿐔󿐢󿐐󿐚󿐉󿐗 okaldy; f73r 󿐔󿐢󿐆󿐆󿐗 okeey, 󿐔󿐢󿐆󿐆󿐉󿐗 okeedy.  
+- Nine other measures (likeness, first three signs, last sign, second sign, next but one) show nothing. So this is a weak lead, strongest on the page where it was noticed.  
+- **Figures on f70v2** ([Yale scan](https://collections.library.yale.edu/iiif/2/1006200/full/1900,/0/default.jpg)): the barrels at otaly, otal.arar and otaldy have different patterns (stripes, small rings, dashes), and I see no feature that sets the otal figures apart. The blue caps run along the right side past labels of every kind.  
+- **Reading (C):** a common stem with a changing end for neighbours would suit a **count or a series** (number words, degrees) better than names of single stars or people. Equally possible: the writer varied the label just written.  
+
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
 **f103r closes like a circle (C, seen afterwards, one case):** paragraph 18 opens with the same word as paragraph 1, 󿐡󿐌󿐏󿐆󿐉󿐐󿐚 pchedal, a word found only 5 times in the manuscript. Of 38 pages with five or more paragraphs it is the only one. So 18 = 17 + the first one again, like Isidore's cipher that returns to a after z. Against: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey also opens two of the paragraphs, so only 16 openings differ; with two such pairs, the chance that one is first and last is about 1 in 75.  
