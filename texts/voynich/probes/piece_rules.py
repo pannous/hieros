@@ -9,7 +9,7 @@ import random
 import re
 from collections import Counter
 
-from voynich_corpus import tokens
+from voynich_corpus import CORPUS, LINE, clean, tokens
 
 UNIT = re.compile(r"ch|sh|e+|i*n|i+|.")
 ENDS = {"l": "l", "r": "r", "m": "m", "y": "y"}
@@ -17,6 +17,7 @@ MIN_CELL = 20
 SEED = 17
 SHOWN = 8
 CONTROL_ROUNDS = 20
+DOUBTFUL_SPACE = re.compile(r"([a-z]+)([.,])(?=([a-z]+))")
 
 
 def end_class(unit):
@@ -82,6 +83,31 @@ def divergence_by_ending(pairs):
     return out
 
 
+def spaces_by_kind():
+    """(separator, ending, opening) for neighbouring paragraph words in the raw ZL lines; ',' = doubtful space"""
+    for raw in CORPUS.read_text().splitlines():
+        if not (m := LINE.match(raw)) or m.group(4) != "P":
+            continue
+        for left, sep, right in DOUBTFUL_SPACE.findall(clean(m.group(6))):
+            if cls := end_class(UNIT.findall(left)[-1]):
+                yield sep, cls, opening(UNIT.findall(right))
+
+
+def doubtful_spaces():
+    rows = list(spaces_by_kind())
+    print("\nDoubtful spaces (ZL comma) by ending and next opening: share of commas among the spaces")
+    for cls in "lrmyn":
+        cells = Counter((o, sep) for sep, e, o in rows if e == cls)
+        opens = Counter(o for sep, e, o in rows if e == cls)
+        total_comma = sum(c for (o, sep), c in cells.items() if sep == ",")
+        print(f"  -{cls}: all {total_comma / sum(opens.values()):.1%} of {sum(opens.values())}; " + "  ".join(
+            f"{o} {cells[(o, ',')] / n:.1%} of {n}" for o, n in opens.most_common(SHOWN)))
+    for kind in (".", ","):
+        pairs = [(e, o) for sep, e, o in rows if sep == kind]
+        print(f"  steering with only '{kind}' spaces: " + "  ".join(
+            f"-{c} {v:.3f}" for c, v in divergence_by_ending(pairs).items()) + f"  ({len(pairs)} spaces)")
+
+
 def show(name, pairs, lift):
     print(f"\n{name}: {len(pairs)} boundaries; strongest preferences (log2 lift, count)")
     joint = Counter(pairs)
@@ -125,3 +151,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    doubtful_spaces()

@@ -36,3 +36,12 @@ How much each word ending steers the next word's opening across the space (KL bi
   -m: real 0.182  shuffled 0.029  net +0.153
   -y: real 0.134  shuffled 0.005  net +0.128
   -n: real 0.175  shuffled 0.006  net +0.169
+
+Doubtful spaces (ZL comma) by ending and next opening: share of commas among the spaces
+  -l: all 13.9% of 4889; ch 12.2% of 1080  o 7.7% of 921  sh 15.7% of 605  d 13.6% of 603  qo 1.8% of 399  k 43.1% of 341  l 6.9% of 188  a 32.9% of 143
+  -r: all 10.2% of 4786; o 5.8% of 1251  ch 5.3% of 987  a 28.2% of 877  sh 7.2% of 607  qo 1.2% of 240  y 15.9% of 214  d 6.9% of 202  c 0.0% of 141
+  -m: all 5.1% of 256; ch 4.2% of 72  o 6.2% of 64  sh 3.4% of 29  qo 0.0% of 25  d 18.2% of 22  s 0.0% of 12  y 0.0% of 10  c 0.0% of 7
+  -y: all 3.6% of 12303; qo 1.0% of 3394  o 0.6% of 2273  ch 3.3% of 1555  d 5.1% of 1160  l 5.8% of 799  sh 3.4% of 716  k 18.3% of 526  t 18.8% of 356
+  -n: all 1.9% of 5029; o 1.5% of 1469  ch 0.5% of 1271  sh 0.9% of 649  qo 0.0% of 377  d 5.5% of 362  a 9.4% of 244  y 5.8% of 242  c 0.0% of 206
+  steering with only '.' spaces: -l 0.076  -r 0.286  -m 0.172  -y 0.124  -n 0.171  (25538 spaces)
+  steering with only ',' spaces: -l 0.165  -r 0.657  -m 1.170  -y 0.566  -n 0.747  (1725 spaces)
