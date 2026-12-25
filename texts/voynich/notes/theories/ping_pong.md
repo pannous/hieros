@@ -433,6 +433,22 @@ Question: did cipher clerks set meaningless signs before words at the line start
 
 The small lean (󿐗 y before a next word in o-, 󿐉 d before qo-) is not caused by the marked word's ending, as I had supposed. With marks dealt again only among words of equal ending it is still as strong by chance in just 3.5 % of draws; ending and hand held 1.0 %, ending and section held 4.0 % (`probes/line_marks.py`). A pure filler should not care about the next word, so this speaks weakly against it.  
 
+## The first word of a line belongs to its page  
+Question (with the main session): the first word of a line is of its own kind (`probes/line_start_bodies.py`); is the whole word empty, like Alberti's nonsense words?  
+Test (`probes/first_word_pool.py`): how often does a word also stand inside another line of the same page, against the same words dealt again among pages of equal section, language and hand. An empty word chosen without regard to the page should give a ratio of 1.0.  
+
+| place in line | exact: real / dealt | ratio | as body | fuzzy (one sign off) |  
+|---|---|---|---|---|  
+| first | 25.4 % / 23.2 % | 1.09 | 1.10 | 1.10 |  
+| second | 46.9 % / 44.7 % | 1.05 | 1.06 | 1.05 |  
+| middle | 44.7 % / 42.9 % | 1.04 | 1.05 | 1.06 |  
+| last | 26.8 % / 22.8 % | 1.17 | 1.14 | 1.11 |  
+
+- First words are found inside the page's lines less often (25 % against 45 %) because their *forms* are special; but they are tied to their page at least as much as inside words are.  
+- Marked words (󿐗 y, 󿐉 d, 󿐄 s before ch/sh) almost never occur whole inside lines (1.2 %), but with the mark and prefix off 52 % do, more than dealt (47 %; ratio 1.10), and 1.11 fuzzy. So the body under the mark is a word of the page: the mark is an addition to a page word.  
+- Empty first words chosen freely: weakened. Not excluded: empty words made up by copying from the page just written; they would belong to the page too.  
+- The last word is the most page-bound of all in exact form (1.17).  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
