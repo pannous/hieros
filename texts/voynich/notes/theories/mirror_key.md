@@ -56,6 +56,12 @@ Probe: `probes/mirror_page.py [folio]` → `probes/mirror_page_f44v.out`, `probe
 - Control 1, letters shuffled inside each line: 14 on average. Control 2, word order shuffled inside each line (keeps each word's reading, changes only the joins): 19–37 in 20 runs, mean 29. The real order (38) is above all 20 shuffles, a small excess (about 9 words), carried by nostra (2 against 0.2), auerte (4 against 1.8) and the single 7-letter words.  
 - Scale: in Latin about a third of all words have 6+ letters, so a Latin text of this length would give thousands; the key gives 38. The excess over word-order shuffles can come from any structure between neighbouring Voynich words (repeats, line ends), not only from Latin.  
 
+## Joining the in-between pieces: best cut into Latin words (`probes/mirror_segment.py` → `mirror_segment.out`)  
+- Each line's right-to-left run cut into Vulgate words of 3+ letters so that the fewest letters are left over.  
+- Letters covered by Latin words: **21.4 %** in the real order, 20.4–20.7 % with the word order shuffled (5 runs). A Latin text would be covered almost fully; word order adds about one point.  
+- The leftovers are the readings of the commonest Voynich words: d 209, a 188, t 152, i 146, r 135, o 131, od 111, ino 95, inod 64 (daiin), inot 45, dem 47, des 19, der 19, duet 26, aur 24, cot 24, aom 23 … So the gap is not between words: the frequent words themselves read as non-Latin.  
+- Sample, f103r.2 cut: "d EST ino CORE taaorsmcoi ESAU reide SIT uaodd ISTE rinod"; f38v.6: "inodinodinodinodemetetur" (no cut possible).  
+
 ## Next  
 - Read a third page, chosen at random, with the best key untouched (no new tuning) and look for et / de- / -um / -us by eye.  
 - Decide the o/a split by place in the word instead of by sign.  
