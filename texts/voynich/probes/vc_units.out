@@ -1,0 +1,7 @@
+text                                    signs     h2  boundary bits
+Voynich, raw                               96   2.53         +0.167
+Voynich, vowel+consonant as one sign      103   3.03         +0.181
+Latin, raw                                 24   3.47         +0.029
+Latin, vowel+consonant as one sign         39   3.95         +0.070
+Bavarian (Megenberg), raw                  26   3.39         +0.087
+Bavarian (Megenberg), vowel+consonant as one sign     41   3.86         +0.203

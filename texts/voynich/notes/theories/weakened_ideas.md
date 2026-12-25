@@ -53,3 +53,6 @@ Seven rules for the carrying piece (first sign, first after qo-/o-/y-, last sign
 
 ## Ring consonant + counted e-strokes as vowels (dot cipher), bare consonant silent or = E (2026-12-25)  
 Partner session's idea (Nievergelt's dot cipher; North Italian syllabic shorthand reads a bare consonant with e). `probes/ring_dot_vowels.py`, fuzzy matching on the 400 commonest words against Latin and Megenberg's Buch der Natur (Bavarian). The ring consonants beat the same consonants stirred by only 2-6 points (Latin 25 % vs 19 %; Bavarian about level); most matches are 1-2 letter readings. By eye f78r "SCI I FI B FU F FA FI SCI" (Latin) or "SCA A FA BE FO FE FE" (Bavarian). Weakened with the ring's consonant values; the dot-vowel idea with other consonant values stays open. e-runs: 1 9176, 2 3956, 3 351, 4 6, 5 0, so five vowels by strokes alone do not fit.  
+
+## Joint (ending + next prefix) or body as one Latin letter (2026-12-25)  
+`probes/ring_joint_letters.py`, free key, Latin checks recovered (57 %, 67 % letters right, real-Latin score -3.15/-3.12). Joint stream -3.73, body stream (40 commonest) -3.81, both reading as runs of S I U. Weakened for Latin letters.  

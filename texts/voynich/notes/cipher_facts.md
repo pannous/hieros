@@ -23,6 +23,7 @@ Hard facts only. Sources and numbers: [facts.md](facts.md); the ring alphabet: [
 - Two series: 󿐉 󿐊 󿐃 openings prefer -aiin/-air/-m; the bench family prefers -y/-ey/-o.  
 - Positions: q 99 % word-initial, y 87 % final, m 95 % final (mostly line-final), k t 84–88 % medial, c never final.  
 - The prefix depends on the ending of the word before (after -y → qo-, after -n/-r → o-, after -l → none), inside the line only, a strong preference (45–60 %). The word boundary carries more information than in any natural control (Voynich +0.178 bits, Latin +0.037).  
+- The boundary link is not unique to the Voynich (probes/vc_units.py, 2026-12-25): Bavarian prose (Megenberg) has +0.087 bits raw, and +0.203 when its vowel+consonant pairs (EN ER AN …) are written as single signs, as Milanese ciphers of 1446-66 did across word spaces; the Voynich has +0.167 raw, +0.181 with ol or al ar am ain aiin as single signs. h2: Voynich 2.53 → 3.03 with those units; Latin 3.47 → 3.95; Bavarian 3.39 → 3.86.  
 - With the prefix forms merged, half the running text is 77 words.  
 - Very low second-order entropy (h2 ≈ 2); words repeat up to 5 times in a row (daiin daiin, qokeedy qokeedy), so any running shift can only be small or fixed.  
 - Lines are units: the first word is longer, 󿐄 m and 󿐉 d gather at line ends, the prefix rule stops at the line break.  
