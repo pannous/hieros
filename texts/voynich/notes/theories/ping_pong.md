@@ -405,6 +405,23 @@ So a real sound rule, written out, brings German up to the level of Currier A. B
 **Celtic mutation:** Irish nasal mutation is set off by certain small grammar words (possessives, numbers, "in"), not by every word with a nasal ending (from general knowledge, no source read). The Voynich rule follows the ending of any word, so this fits less well. Irish monks were there: the Vienna Schottenstift was Irish until 1418, Regensburg longer (search summaries). No Irish-language manuscript written on the continent in the 15th c. found.  
 **Ciphers:** none found in which the end of a word decides the start of the next (one search, summaries only).  
 
+## Line start: not a pause form, but signs put in front  
+**Does the word above steer the next line?** (question of the main session) **No.** `probes/across_lines.py`, line ends inside paragraphs, against line beginnings dealt again within the page. qo- 󿐝󿐔 at line start after a line ending in -y 󿐗: A 14.4 % (chance 13.0–17.4), B 15.8 % (chance 14.8–17.9); inside the line B 31.7 %. Whole link across the line end: A −0.006, B +0.001 bits. Eight of 90 single cells fall outside the 90 % range, as many as chance gives (9). So the qo- at line start is its own thing.  
+
+**Is y- the pause form of qo- and o-?** (idea of the main session: y- after a pause, qo- after -y, o- after -n/-r.) `probes/pause_prefix.py`, what stands after the prefix:  
+
+| place | y- before k, t | y- before ch, sh | o- before ch, sh | qo- before ch, sh |  
+|---|---|---|---|---|  
+| line start | 44 % | 45 % | 10 % | 1 % |  
+| after a drawing | 80 % | 7 % | 1 % | 4 % (1 of 23) |  
+| inside the line | 80 % | 5 % | 1 % | 1 % |  
+
+- After a drawing the idea may hold: y- stands before the gallows, as qo- and o- do.  
+- **At line start it does not:** nearly half of the y- stand before ch/sh, where qo- never goes and o- seldom.  
+- **What happens at line start:** ch-/sh- words are 29 % of the words inside a line, but bare only 9.5 % at line start; another 15.4 % have y-, d- or s- in front (ych, dch, ysh …; inside the line 0.6 %). Together 25 %, nearly all are back. So the scribe puts a sign y, d or s in front of a finished word. Taken away, the rest is a common word in 66 % (y-), 86 % (d-), 80 % (s-) of cases, but for these prefixes that is hardly more than inside the line (64, 83, 77 %), so this last figure proves nothing by itself.  
+- Known before: first words of a line are about one sign longer (Vogt 2012); FAKTA has "marks y/s/d at the line start" in 36–52 % of lines.  
+- For a reading: line-initial y, d, s before ch/sh should be taken off before words are compared or read. What picks y, d or s is open.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
