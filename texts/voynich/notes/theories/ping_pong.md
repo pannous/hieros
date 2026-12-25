@@ -211,7 +211,7 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 - **Test** (`probes/paragraph_key.py`): 651 paragraphs, 41,912 pairs on different leaves in the same section, language and hand. Paragraphs that open with the same sign share 1.691 % equal or twin word pairs, 1.660 % if the openings are shuffled (14 of 200 shuffles as high). First two signs, the gallows or the ending of the first word: no clearer.  
 - **So** the opening does not name the pool. Weakened; a key kept elsewhere, or pools that simply arise by copying from the lines just written, stay open.  
 
-### ★★ The likeness fades down the page, slowly, as in copying  
+### ★★ The likeness fades down the page, slowly, as in ordinary texts too  
 All pairs of lines of a page, first lines of paragraphs left out (`probes/line_distance.py`). Equal or near-twin word pairs, divided by the page's own average = 1:  
 
 | | next line | 2 on | 3–4 | 5–7 | 8–12 | 13–20 | 21–40 |  
@@ -220,12 +220,14 @@ All pairs of lines of a page, first lines of paragraphs left out (`probes/line_d
 | Voynich, different paragraphs | – | 1.05 | 1.04 | 1.00 | 0.99 | 0.96 | 0.94 |  
 | Baths, same paragraph | 1.23 | 1.17 | 1.09 | 1.05 | 0.97 | 0.86 | 0.62 |  
 | Timm's generator, same page | 1.14 | 1.04 | 1.03 | 1.02 | 0.98 | 0.97 | 0.90 |  
+| German cookery books, manuscript lines, same page | 1.15 | 1.07 | 1.00 | 1.00 | 0.98 | 0.96 | 0.94 |  
+| Macer, Latin herbal in verse, same plant | 1.10 | 1.24 | 1.25 | 1.05 | 0.96 | 0.94 | 0.88 |  
 
 - Errors are about ±0.02 to 0.05 in the first five columns, larger at the end (all in the .out file).  
-- **The Voynich fades with distance much as Timm's copy-and-alter text does.** A key, topic or table held fixed for a whole paragraph would stay level.  
+- **The Voynich, Timm's copy-and-alter text and real recipes all fade alike.** So the fade tells nothing for or against copying; plain text does it by itself. It speaks only against words drawn from one fixed pool for a whole paragraph, in any order.  
 - **The paragraph itself adds little** once the distance is equal: 1.12 against 1.05 two lines on, 1.07 against 1.04 at three to four. Most of the pool belongs to the page and its section.  
 - The main session's drift probe found the Voynich level (`probes/pool_drift.py`); it compares with one line per paragraph, 444 words. In plain rates the mix of page types also hides the fade: the long paragraphs stand on the bath pages, which have more alike words.  
-- **Limit:** a slow fade does not prove copying. A topic that drifts would do it too; not measured on a real text by lines.  
+- **What stays unusual** is the amount, not the fade: 3.3 % alike word pairs in neighbouring lines, against 2.0 % in the cookery books, 0.4 % in Macer and 4.2 % in Timm's text. In the cookery books many of these are expected to be small words such as "vnd" (not counted apart).  
 
 ### Lull's table: a pool per column  
 - The full table of the Ars generalis has 84 columns of 20 cells. Each column takes three of nine letters, in two meanings (T marks the change), and writes all 20 triples: bcd, bctb, bctc, bctd, bdtb …  
