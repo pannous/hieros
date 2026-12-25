@@ -318,6 +318,46 @@ Search for syllables written apart (search summaries only): no cipher or shortha
 
 Four short ciphers in 14th/15th-c. books, solved on a public site, unreviewed: all simple. Vowel → next letter (Clm 28178, Lichtenthal 77), vowels as figures (Cgm 824, c. 1400), pigpen (Frankfurt Ms. germ. qu. 8, c. 1482), one line of invented signs, only partly read (Lichtenthal 77).  
 
+## The link from word end to next word: known since 1976, stronger in B  
+Question of the main session: is a stronger edge rule in Currier B known? **Yes.**  
+
+- **Currier 1976** (read): the effect is "almost exclusively" in language B, above all in the bath pages; words in -y are followed about four times as often by qo-. "In no language I know of does the suffix of a word have anything to do with the beginning of the next word."  
+- **Smith & Ponzi 2019** (preprint, read in part): both languages have it, B deviates more. y.q and n.o are frequent across spaces but nearly absent inside words (yq 7 times, no 18 times), so the spaces are not simply cuts in a running text. In A n.o is about as expected; in B o- rises just after -n: they conclude, tentatively, that the ending decides the next beginning.  
+- **arXiv 2608.17096 (2026)** (read in part): A 0.137 bits, B 0.248; texts in real languages 0.018–0.120, only a catalogue (Linnaeus) higher, 0.322. Order sits at the word edges, not in whole words, the reverse of every language text. Same picture as our `edge_order.py`.  
+- **FAKTA tables, voynich.rfox.eu (2026)** (public measuring project, largely done with AI, unreviewed; read in part): A 0.13, B 0.24; across a line end the link vanishes (B 0.247 → 0.005 bits); the last sign decides, not the word; words between which an optional space can fall make up about half of it; no published text generator makes it. Languages with sound rules at word edges behave alike in type: Greek movable n, Sanskrit and Tamil sandhi. Claims that the link follows the hand, not the language.  
+
+**Own check, `probes/edge_by_hand.py`** (hands after Davis as marked in ZL 3b, 400 pairs per draw, ± = spread of 200 draws):  
+
+```
+hand and language             pairs      link, bits  qo- after -y  after others
+  hand 1, A                    9106    0.094 ± 0.043          14%            6%
+  hand 2, B                    9618    0.216 ± 0.053          32%            6%
+  hand 3, A                     673    0.126 ± 0.030          21%           10%
+  hand 3, B                    9864    0.209 ± 0.049          31%            8%
+  hand 4, ?                     416    0.106 ± 0.028          11%            3%
+  hand 5, B                     780    0.111 ± 0.038          16%            5%
+  hand ?, B                     416    0.297 ± 0.025          47%           13%
+
+hand, language and section    pairs      link, bits  qo- after -y  after others
+  hand 1, A, H                 6804    0.096 ± 0.048          12%            6%
+  hand 1, A, P                 2115    0.129 ± 0.045          21%            8%
+  hand 2, B, B                 5514    0.253 ± 0.049          40%            7%
+  hand 2, B, H                 2107    0.195 ± 0.047          13%            6%
+  hand 2, B, T                 1622    0.208 ± 0.043          28%            7%
+  hand 3, A, S                  673    0.128 ± 0.031          21%           10%
+  hand 3, B, H                  474    0.117 ± 0.024          24%            8%
+  hand 3, B, S                 9390    0.214 ± 0.049          32%            8%
+  hand 5, B, H                  518    0.122 ± 0.034          14%            3%
+  hand ?, B, S                  416    0.301 ± 0.028          47%           13%
+```  
+
+- Hands 2 and 3 are alike in B, about twice hand 1 in A.  
+- Small groups are all weak (0.11–0.13): hand 3 in A (f58r, f58v), hand 3 in B on herbal pages, hand 5 in B. So neither "the hand decides" (FAKTA) nor "the language decides" fits everything; hand 3 is weak in A and on herbal pages, strong in the stars section.  
+- Not separated yet: drawings that cut the line (the link is said to break there) and short lines, which both weaken the figure on herbal pages.  
+- A writing habit alone would not need to vanish at the line end only; but joined writing within a line, or a sound rule spoken in one breath, both would.  
+
+FAKTA has some 30 entries on f57v (`FAKTA` page, search "f57v"), e.g. the 17 signs repeat in 49 of 51 places, and its stock of signs matches the single signs at the margins. Worth reading before any new ring test.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -377,3 +417,6 @@ Four short ciphers in 14th/15th-c. books, solved on a public site, unreviewed: a
 - Empty signs in 16th-c. ciphers: Benavent: https://revistes.uab.cat/medievalia/article/download/v28-n1-benavent/pdf-es/3223 (search summary)  
 - Sillibicare: https://sites.nd.edu/manuscript-studies/tag/nuns/ ; hyphens in the Fribourg antiphonary: https://scholarlypublications.universiteitleiden.nl/access/item:2892883/view (search summaries)  
 - Four short ciphers: https://github.com/dbourdeau/cyphersolver/issues/3486  
+- Currier 1976: https://voynich.nu/extra/img/curr_main.pdf  
+- Smith & Ponzi, Glyph combinations across word breaks: https://agnosticvoynich.wordpress.com/wp-content/uploads/2019/06/glyph-combinations-across-word-breaks-in-the-voynich-manuscript-preprint.pdf  
+- A Glyph Is Not a Letter…: https://arxiv.org/pdf/2608.17096 ; FAKTA: https://voynich.rfox.eu/site/d/docs/FAKTA.html  

@@ -1,0 +1,21 @@
+hand and language             pairs      link, bits  qo- after -y  after others
+  hand 1, A                    9106    0.094 ± 0.043          14%            6%
+  hand 2, B                    9618    0.216 ± 0.053          32%            6%
+  hand 3, A                     673    0.126 ± 0.030          21%           10%
+  hand 3, B                    9864    0.209 ± 0.049          31%            8%
+  hand 4, ?                     416    0.106 ± 0.028          11%            3%
+  hand 5, B                     780    0.111 ± 0.038          16%            5%
+  hand ?, B                     416    0.297 ± 0.025          47%           13%
+
+hand, language and section    pairs      link, bits  qo- after -y  after others
+  hand 1, A, H                 6804    0.096 ± 0.048          12%            6%
+  hand 1, A, P                 2115    0.129 ± 0.045          21%            8%
+  hand 2, B, B                 5514    0.253 ± 0.049          40%            7%
+  hand 2, B, H                 2107    0.195 ± 0.047          13%            6%
+  hand 2, B, T                 1622    0.208 ± 0.043          28%            7%
+  hand 3, A, S                  673    0.128 ± 0.031          21%           10%
+  hand 3, B, H                  474    0.117 ± 0.024          24%            8%
+  hand 3, B, S                 9390    0.214 ± 0.049          32%            8%
+  hand 5, B, H                  518    0.122 ± 0.034          14%            3%
+  hand ?, B, S                  416    0.301 ± 0.028          47%           13%
+
