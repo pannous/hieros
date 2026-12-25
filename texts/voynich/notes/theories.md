@@ -51,6 +51,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
 - [★ Greek letter-numerals on the ring](theories/f57v_dial.md): Cadmus' 17 lacks Η Θ, so the ring jumps 7 → 10; an/ain/aiin = 10/20/30 at Ι Κ Λ, y = Ρ 100; "oteos aiin" = "… 30" weakened (a cut oteo saiin), -laiin = 31 untested  
 - [Word totals point to names (isopsephy / onomancy)](theories/f57v_dial.md): a word's Greek total stands for every name with the same total, as in Pompeii's "I love her whose number is 545" and the Sphere of Apuleius (name + moon day, mod 30); label totals mod 30 at chance, lead kept (user, 2026-12-25)  
+- [★ Spelled-out numbers](theories/spelled_numbers.md): numbers 1–9,999 written as one word (Italian/English) match the Voynich h2 (2.07 against 2.19), share of distinct words (18 % against 21 %) and start-end independence; word length 3× too long unless one sign = one syllable (user's idea)  
 - [Chinese sets of 18](theories/eighteen_chinese.md): hou of a season, star names, yarrow oracle against the ring  
 - [72 names of God](theories/f57v_72_names.md): 4 × 18 = 72 as on the Sigillum Dei's ring of 72 single letters; but that ring does not repeat in quarters, so f57v could only be an index to 72 names  
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  

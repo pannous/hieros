@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""User's idea (2026-12-25): low-entropy words as spelled-out numbers (21, 22, 23, 24 …: one stem, changing endings;
+German puts the unit first, ein-und-zwanzig). Spelled-out numbers in Latin, Italian, German and English, drawn as
+running text (sequential counting, and random numbers with small ones commoner, 1/n), are measured the same way as the
+Voynich text and Caesar's Latin: h1, h2 (entropy_languages.entropies), word length, share of distinct words, and how
+much the first two letters of a word tell about its last two (start-end dependence; Voynich is nearly independent)."""
+import math
+import random
+from collections import Counter
+
+from entropy_languages import entropies, latin, voynich
+
+SEED, WORDS, TOP_NUMBER, TOP_BIG = 7, 30_000, 100, 9_999
+UNITS = {"Latin": "unus duo tres quattuor quinque sex septem octo novem".split(),
+         "Italian": "uno due tre quattro cinque sei sette otto nove".split(),
+         "German": "eins zwei drei vier fuenf sechs sieben acht neun".split(),
+         "English": "one two three four five six seven eight nine".split()}
+TEENS = {"Latin": "decem undecim duodecim tredecim quattuordecim quindecim sedecim septendecim duodeviginti "
+                  "undeviginti".split(),
+         "Italian": "dieci undici dodici tredici quattordici quindici sedici diciassette diciotto diciannove".split(),
+         "German": "zehn elf zwoelf dreizehn vierzehn fuenfzehn sechzehn siebzehn achtzehn neunzehn".split(),
+         "English": "ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()}
+TENS = {"Latin": "viginti triginta quadraginta quinquaginta sexaginta septuaginta octoginta nonaginta".split(),
+        "Italian": "venti trenta quaranta cinquanta sessanta settanta ottanta novanta".split(),
+        "German": "zwanzig dreissig vierzig fuenfzig sechzig siebzig achtzig neunzig".split(),
+        "English": "twenty thirty forty fifty sixty seventy eighty ninety".split()}
+HUNDRED = {"Latin": "centum", "Italian": "cento", "German": "hundert", "English": "hundred"}
+THOUSAND = {"Italian": ("mille", "mila"), "German": ("tausend", "tausend"), "English": ("thousand", "thousand")}
+ONE_PREFIX = {"Italian": "", "German": "ein", "English": "one"}
+
+
+def spell(language, n):
+    """the number as it is written: Latin as two words (viginti unus), the others as one word"""
+    if n == TOP_NUMBER:
+        return HUNDRED[language]
+    if n < 10:
+        return UNITS[language][n - 1]
+    if n < 20:
+        return TEENS[language][n - 10]
+    tens, unit = TENS[language][n // 10 - 2], n % 10
+    if not unit:
+        return tens
+    if language == "Latin":
+        return f"duode{TENS['Latin'][n // 10 - 1]}" if unit == 8 and n < 90 else \
+            f"unde{TENS['Latin'][n // 10 - 1]}" if unit == 9 and n < 90 else f"{tens} {UNITS['Latin'][unit - 1]}"
+    if language == "German":
+        return f"{'ein' if unit == 1 else UNITS['German'][unit - 1]}und{tens}"
+    if language == "Italian":
+        return (tens[:-1] if unit in (1, 8) else tens) + UNITS["Italian"][unit - 1]
+    return tens + UNITS["English"][unit - 1]
+
+
+def spell_big(language, n):
+    """numbers up to 9,999 written as one word (Italian, German, English run together)"""
+    thousands, rest = divmod(n, 1000)
+    hundreds, rest = divmod(rest, 100)
+    word = ""
+    if thousands:
+        one, many = THOUSAND[language]
+        word += one if thousands == 1 and language == "Italian" else \
+            (ONE_PREFIX[language] if thousands == 1 else spell(language, thousands)) + many
+    if hundreds:
+        word += (ONE_PREFIX[language] if hundreds == 1 else spell(language, hundreds)) + HUNDRED[language]
+    return word + (spell(language, rest) if rest else "")
+
+
+def dependence(words):
+    """mutual information between the first two and the last two letters of words of 4+ letters, over H(end)"""
+    pairs = Counter((w[:2], w[-2:]) for w in words if len(w) >= 4)
+    n = sum(pairs.values())
+    first, last = Counter(), Counter()
+    for (a, b), c in pairs.items():
+        first[a] += c
+        last[b] += c
+    mi = sum(c / n * math.log2(c * n / (first[a] * last[b])) for (a, b), c in pairs.items())
+    h_last = -sum(c / n * math.log2(c / n) for c in last.values())
+    return mi / h_last
+
+
+def row(title, chars):
+    words = "".join(chars).split()
+    h1, h2, _ = entropies(chars)
+    print(f"{title:34} h1 {h1:.2f}  h2 {h2:.2f}  word length {sum(map(len, words)) / len(words):4.1f}  "
+          f"distinct words {len(set(words)) / len(words):5.1%}  start-end dependence {dependence(words):.2f}")
+
+
+def main():
+    rng = random.Random(SEED)
+    numbers = range(1, TOP_NUMBER + 1)
+    weights = [1 / n for n in numbers]
+    row("Voynich EVA", voynich())
+    row("Latin, Caesar", latin())
+    for language in UNITS:
+        counting = " ".join(spell(language, numbers[i % TOP_NUMBER]) for i in range(WORDS // 2))
+        drawn = " ".join(spell(language, n) for n in rng.choices(numbers, weights, k=WORDS // 2))
+        row(f"{language} numbers, counting 1-100", list(counting))
+        row(f"{language} numbers, random (1/n)", list(drawn))
+    big = range(1, TOP_BIG + 1)
+    for language in THOUSAND:
+        drawn = " ".join(spell_big(language, n) for n in rng.choices(big, [1 / n for n in big], k=WORDS))
+        uniform = " ".join(spell_big(language, n) for n in rng.choices(big, k=WORDS // 3))
+        row(f"{language} 1-9999 as one word, 1/n", list(drawn))
+        row(f"{language} 1-9999 as one word, even", list(uniform))
+
+
+if __name__ == "__main__":
+    main()
