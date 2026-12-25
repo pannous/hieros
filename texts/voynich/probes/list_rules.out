@@ -91,21 +91,56 @@ f103r paragraphs (18): pchedal pocharal daroal podar dshol polchedy pcheam tchok
   inside the line, -n (5038) -> qo: 7.5%, expected 15.7%, as low 0.000
   inside the line, -n (5038) -> o: 29.2%, expected 21.5%, as low 1.000
   inside the line, -n (5038) -> ch: 25.2%, expected 17.7%, as low 1.000
-  over the line break, -am (452) -> qo: 7.5%, expected 10.3%, as low 0.009
-  over the line break, -am (452) -> o: 15.5%, expected 14.5%, as low 0.771
-  over the line break, -am (452) -> ch: 3.1%, expected 2.8%, as low 0.736
-  over the line break, -y (1278) -> qo: 15.6%, expected 16.1%, as low 0.264
-  over the line break, -y (1278) -> o: 14.1%, expected 14.6%, as low 0.267
-  over the line break, -y (1278) -> ch: 4.8%, expected 4.2%, as low 0.950
-  over the line break, -l (394) -> qo: 15.7%, expected 16.0%, as low 0.448
-  over the line break, -l (394) -> o: 14.7%, expected 15.2%, as low 0.421
-  over the line break, -l (394) -> ch: 2.5%, expected 4.2%, as low 0.044
-  over the line break, -r (284) -> qo: 14.1%, expected 14.3%, as low 0.515
-  over the line break, -r (284) -> o: 19.4%, expected 16.2%, as low 0.947
-  over the line break, -r (284) -> ch: 4.6%, expected 3.7%, as low 0.829
-  over the line break, -n (476) -> qo: 16.2%, expected 15.3%, as low 0.751
-  over the line break, -n (476) -> o: 16.0%, expected 17.6%, as low 0.156
-  over the line break, -n (476) -> ch: 3.8%, expected 4.9%, as low 0.107
+  over a drawing gap, -am (13) -> qo: 0.0%, expected 5.3%, as low 0.469
+  over a drawing gap, -am (13) -> o: 46.2%, expected 29.1%, as low 0.958
+  over a drawing gap, -am (13) -> ch: 7.7%, expected 8.2%, as low 0.718
+  over a drawing gap, -y (340) -> qo: 3.8%, expected 3.4%, as low 0.797
+  over a drawing gap, -y (340) -> o: 22.6%, expected 23.9%, as low 0.246
+  over a drawing gap, -y (340) -> ch: 15.9%, expected 14.4%, as low 0.896
+  over a drawing gap, -l (100) -> qo: 3.0%, expected 2.5%, as low 0.772
+  over a drawing gap, -l (100) -> o: 25.0%, expected 29.6%, as low 0.127
+  over a drawing gap, -l (100) -> ch: 11.0%, expected 15.1%, as low 0.106
+  over a drawing gap, -r (52) -> qo: 5.8%, expected 4.4%, as low 0.849
+  over a drawing gap, -r (52) -> o: 23.1%, expected 27.4%, as low 0.263
+  over a drawing gap, -r (52) -> ch: 23.1%, expected 19.0%, as low 0.861
+  over a drawing gap, -n (93) -> qo: 1.1%, expected 1.6%, as low 0.539
+  over a drawing gap, -n (93) -> o: 26.9%, expected 23.5%, as low 0.878
+  over a drawing gap, -n (93) -> ch: 17.2%, expected 19.0%, as low 0.356
+  over the line break, -am (452) -> qo: 7.5%, expected 10.3%, as low 0.013
+  over the line break, -am (452) -> o: 15.5%, expected 14.5%, as low 0.767
+  over the line break, -am (452) -> ch: 3.1%, expected 2.8%, as low 0.739
+  over the line break, -y (1278) -> qo: 15.6%, expected 16.1%, as low 0.286
+  over the line break, -y (1278) -> o: 14.1%, expected 14.6%, as low 0.272
+  over the line break, -y (1278) -> ch: 4.8%, expected 4.1%, as low 0.945
+  over the line break, -l (394) -> qo: 15.7%, expected 16.1%, as low 0.453
+  over the line break, -l (394) -> o: 14.7%, expected 15.1%, as low 0.454
+  over the line break, -l (394) -> ch: 2.5%, expected 4.2%, as low 0.039
+  over the line break, -r (284) -> qo: 14.1%, expected 14.2%, as low 0.511
+  over the line break, -r (284) -> o: 19.4%, expected 16.1%, as low 0.963
+  over the line break, -r (284) -> ch: 4.6%, expected 3.8%, as low 0.829
+  over the line break, -n (476) -> qo: 16.2%, expected 15.3%, as low 0.775
+  over the line break, -n (476) -> o: 16.0%, expected 17.5%, as low 0.182
+  over the line break, -n (476) -> ch: 3.8%, expected 4.8%, as low 0.137
+
+## The sign in front of the same body, by place (first lines of paragraphs left out at their start)
+  a..., after a gap (82): bare 12%  qo 0%  o 1%  y 1%  d 63%  s 22%
+  a..., inside (2542): bare 45%  qo 1%  o 1%  y 0%  d 46%  s 6%
+  a..., line start (443): bare 2%  qo 2%  o 5%  y 2%  d 61%  s 29%
+  ch..., after a gap (158): bare 75%  qo 1%  o 1%  y 4%  d 17%  s 3%
+  ch..., inside (5567): bare 97%  qo 0%  o 0%  y 1%  d 2%  s 0%
+  ch..., line start (497): bare 27%  qo 0%  o 6%  y 34%  d 28%  s 5%
+  k..., after a gap (110): bare 1%  qo 18%  o 42%  y 37%  d 2%  s 0%
+  k..., inside (5781): bare 18%  qo 45%  o 30%  y 6%  d 0%  s 0%
+  k..., line start (550): bare 5%  qo 51%  o 22%  y 22%  d 0%  s 0%
+  l..., after a gap (16): bare 19%  qo 0%  o 75%  y 0%  d 6%  s 0%
+  l..., inside (2020): bare 55%  qo 4%  o 40%  y 0%  d 0%  s 0%
+  l..., line start (138): bare 46%  qo 5%  o 47%  y 0%  d 1%  s 0%
+  sh..., after a gap (75): bare 87%  qo 0%  o 0%  y 1%  d 8%  s 4%
+  sh..., inside (2838): bare 98%  qo 0%  o 0%  y 0%  d 1%  s 0%
+  sh..., line start (391): bare 47%  qo 0%  o 3%  y 18%  d 25%  s 5%
+  t..., after a gap (105): bare 1%  qo 0%  o 60%  y 39%  d 0%  s 0%
+  t..., inside (3285): bare 16%  qo 27%  o 48%  y 9%  d 0%  s 0%
+  t..., line start (519): bare 42%  qo 20%  o 17%  y 19%  d 0%  s 0%
 
 ## Latin for comparison: how much the four commonest last letters cover
   genesis.html (20842): 65%, s 21%, m 19%, t 14%, e 10%, i 9%, a 6%, o 5%, r 5%

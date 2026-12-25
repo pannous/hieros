@@ -28,6 +28,9 @@ SHORT_LINE = 0.7  # signs, as a share of the page's median line: room was left a
 PAGE_ROUNDS = 1000
 LAST_SIGNS = ("am", "y", "l", "r", "n")
 OPENINGS = ("qo", "o", "ch")
+FRONTS = ("qo", "o", "y", "d", "s")
+BODY_STARTS = ("k", "t", "a", "ch", "sh", "l")
+MIN_BODY = 3
 L_R_STEM = re.compile(r".*[lr](y|dy|am|s)?")
 SEED = 17
 RULES = {
@@ -209,11 +212,12 @@ def line_ends(_lists):
 def across_the_break(_lists):
     """does a word's ending steer the next word's opening over a line break as it does inside the line?"""
     rng = random.Random(SEED)
-    pairs = {"inside the line": defaultdict(list), "over the line break": defaultdict(list)}
+    pairs = {place: defaultdict(list) for place in ("inside the line", "over a drawing gap", "over the line break")}
     running = [t for t in tokens() if t.locus == "P"]
     for a, b in zip(running, running[1:]):
-        if a.folio == b.folio and not (b.after_gap or b.para_start and a.para_end):
-            pairs["inside the line" if a.line == b.line else "over the line break"][a.folio].append((a.word, b.word))
+        if a.folio == b.folio and not (b.para_start and a.para_end):
+            place = "over the line break" if a.line != b.line else "over a drawing gap" if b.after_gap else "inside the line"
+            pairs[place][a.folio].append((a.word, b.word))
     print("\n## Ending and next opening; expected = same page, partners dealt out at random")
     for place, pages in pairs.items():
         for last in LAST_SIGNS:
@@ -226,12 +230,31 @@ def across_the_break(_lists):
                 print(f"  {place}, -{last} ({size}) -> {opening}: {real / size:.1%}, expected {sum(chance) / PAGE_ROUNDS / size:.1%}, as low {rarer:.3f}")
 
 
+
+def fresh_starts(_lists):
+    """what stands in front of the same body inside a stretch of writing, after a drawing gap and at a line start"""
+    shares = defaultdict(Counter)
+    for t in tokens():
+        if t.locus != "P" or t.para_start and t.line_pos in ("first", "only"):
+            continue
+        place = "after a gap" if t.after_gap else "line start" if t.line_pos in ("first", "only") else "inside"
+        front = next((f for f in FRONTS if t.word.startswith(f) and t.word[len(f):].startswith(BODY_STARTS)), "")
+        body = t.word[len(front):]
+        start = next((b for b in BODY_STARTS if body.startswith(b)), None)
+        if start and len(body) >= MIN_BODY:
+            shares[start, place][front or "bare"] += 1
+    print("\n## The sign in front of the same body, by place (first lines of paragraphs left out at their start)")
+    for (start, place), count in sorted(shares.items()):
+        total = sum(count.values())
+        print(f"  {start}..., {place} ({total}): " + "  ".join(f"{f} {count[f] / total:.0%}" for f in ("bare",) + FRONTS))
+
+
 def main():
     lists = entries()
     for name, key in LISTS.items():
         print(f"{name} ({len(lists[key])}): " + " ".join(lists[key]))
     print()
-    for part in (endings, after_a, pieces, inventory, order, circle_pages, rules, line_ends, across_the_break, latin_endings):
+    for part in (endings, after_a, pieces, inventory, order, circle_pages, rules, line_ends, across_the_break, fresh_starts, latin_endings):
         part(lists)
 
 

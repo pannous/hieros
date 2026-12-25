@@ -903,6 +903,24 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 - **Reading (C):** if the link were sound (as in French liaison), it should carry on over the break in running prose. So either each line is a unit of the text (verse, entry), or the writing rule **starts afresh at each line**.  
 - **For the key (C):** if signs depend on the word before (a filler, a changing table), begin anew at every line. Test a reading line by line, never across the break.  
 
+**★ The unit is the unbroken stretch of writing: the link stops at a drawing too** (main session, `probes/line_break_join.py`; the bits over all openings: a one-off check by me, not kept as a probe)  
+
+- Over a drawing gap the ending says nothing about the next opening: 0.00 bits (585 cases), against 0.12 inside the line. Samples of the same size cut from inside the line, on the same pages, show the link in 100 of 100 trials, so it would have been seen.  
+- Openings after a gap, after -y / after -l, -r, -n: qo- 4 / 3 %, o- 23 / 25 %, ch- 16 / 16 %, d- 21 / 14 %, y- 15 / 16 %.  
+- **Both ends of a stretch have forms of their own.** At the start a mark stands in front (󿐗 y-, 󿐉 d-, 󿐊 s-; known here as the line-start rule, `probes/line_start_rule.py`, and before us from Emma May Smith for ych/dch, as reported (search excerpt only) by [Griffonage](https://griffonagedotcom.wordpress.com/2020/08/24/ruminations-on-the-voynich-manuscript/)). At the end, after l and r, stand y, dy, am. Bare words stand in between.  
+- **A gap is not quite a line start** (`probes/list_rules.py`, "The sign in front of the same body"):  
+
+| body | bare inside | bare after a gap | bare at a line start |  
+|---|---|---|---|  
+| 󿐐 a... (aiin, ar) | 45 % | 12 % | 2 % |  
+| 󿐌󿐏 ch... | 97 % | 75 % | 27 % |  
+| 󿐊󿐏 sh... | 98 % | 87 % | 47 % |  
+| 󿐢 k... | 18 % | 1 % | 5 % |  
+
+- And qo- is common at line starts (16 %) but rare after a gap (3-4 %).  
+- **Reading (C):** a drawing cuts a sentence at any point, so a rule of speech (liaison) should run on behind it. That it does not speaks for a **rule of writing**: the writer looks at the sign just written on the left, and at an edge there is none. Speech stays possible only if the text was fitted to the drawings phrase by phrase.  
+- **For the key (C):** in each stretch, try the first word without its y-, d-, s- and the last one without -y, -dy, -am. What is left are the bare words of the middle. Open: a word such as 󿐉󿐐󿐀󿐀󿐁 daiin also stands inside lines, so the d- is not a mark everywhere.  
+
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
 **f103r closes like a circle (C, seen afterwards, one case):** paragraph 18 opens with the same word as paragraph 1, 󿐡󿐌󿐏󿐆󿐉󿐐󿐚 pchedal, a word found only 5 times in the manuscript. Of 38 pages with five or more paragraphs it is the only one. So 18 = 17 + the first one again, like Isidore's cipher that returns to a after z. Against: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey also opens two of the paragraphs, so only 16 openings differ; with two such pairs, the chance that one is first and last is about 1 in 75.  
