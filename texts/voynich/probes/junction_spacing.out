@@ -8,3 +8,18 @@ Italian numbers, random spaces                       junction information above 
 Hebrew numbers, and as its own word                  junction information above shuffled +0.580 bits
 Hebrew numbers, and moved to the word before         junction information above shuffled +0.382 bits
 Hebrew numbers, plural ending moved to the next word junction information above shuffled +1.277 bits
+
+Voynich junction excess by sign pair (total 0.169 bits):
+  y|q  seen  3483  stirred  2213.5  ratio 1.57  cumulative share  44%
+  r|a  seen   878  stirred   335.1  ratio 2.62  cumulative share  67%
+  n|c  seen  1496  stirred  1018.0  ratio 1.47  cumulative share  83%
+  n|o  seen  1494  stirred  1096.8  ratio 1.36  cumulative share  96%
+  s|a  seen   287  stirred    78.6  ratio 3.65  cumulative share 106%
+  r|c  seen  1140  stirred   865.7  ratio 1.32  cumulative share 114%
+  l|c  seen  1213  stirred   945.2  ratio 1.28  cumulative share 123%
+  y|l  seen   801  stirred   571.5  ratio 1.40  cumulative share 130%
+  r|o  seen  1263  stirred  1021.2  ratio 1.24  cumulative share 138%
+  o|l  seen   197  stirred    55.5  ratio 3.55  cumulative share 145%
+  l|k  seen   341  stirred   173.4  ratio 1.97  cumulative share 151%
+  l|s  seen   760  stirred   600.1  ratio 1.27  cumulative share 156%
+rejoined pairs above ratio 2.0: o|k o|l o|r r|a s|a; words 35044 -> 33454, junction +0.132

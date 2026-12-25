@@ -171,3 +171,14 @@ Idea: fix the Hebrew route by cutting only where Hebrew itself has seams, never 
 - plural -ים/-ות moved to the next word: +1.28.  
 - But every variant keeps the closed number vocabulary: 0.1-0.3 % distinct words against the Voynich's 21 %, and h2 1.8-2.0.  
 - The dilemma remains: variety needs cuts inside units, which raises the junction; a low junction needs true boundaries, which keeps the vocabulary closed. Hebrew numbers would only fit if each word joined several number words into one unit (e.g. a whole date or measure), which the next round should try.  
+
+## Where the false-looking spaces sit (night, 2026-12-25, partner's question)  
+
+Are the false-looking spaces spread over all word pairs or concentrated? (probes/junction_spacing.py, report_pairs)  
+- Concentrated. Of the excess of 0.169 bits, four pairs (last sign | first sign of the next word) carry 96 %. Many avoided pairs pull the total back down, so the running share passes 100 %.  
+  - 󿐗|󿐝 y|q 44 %, i.e. "-y qo-" (1.57× the stirred lines). It is frequent and only mildly raised: a rule between words, like a liaison.  
+  - 󿐃|󿐐 r|a 2.6×, 󿐁|󿐅 n|c 1.5×, 󿐁|󿐔 n|o 1.4×.  
+  - Highest ratios, the likely cut words: 󿐊|󿐐 s|a 3.7× ("oteo saiin"), 󿐔|󿐚 o|l 3.6×, 󿐔|󿐃 o|r 4.9×, 󿐃|󿐐 r|a 2.6×, 󿐔|󿐢 o|k 2.3×.  
+  - Most avoided: 󿐗|󿐐 y|a 0.20×, 󿐃|󿐝 r|q 0.42×, 󿐁|󿐝 n|q 0.55×, 󿐗|󿐗 y|y 0.60×, 󿐗|󿐊 y|s 0.72×.  
+- Rejoining the five high-ratio pairs (above 2×, more than 100 cases) removes 1,590 spaces (4.5 %). The junction falls from +0.180 to +0.132 (Latin prose +0.037). Distinct words rise from 20 % to 23 %, h2 stays at 2.12.  
+- So about a quarter of the junction excess is cut words; the rest is the y|q, n|c, n|o kind, which looks more like rules for which ending may meet which start.  

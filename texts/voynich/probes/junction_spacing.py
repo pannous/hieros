@@ -15,6 +15,7 @@ from spelled_numbers import respaced, spell_big, spell_semitic
 from voynich_corpus import glyphs, tokens
 
 SEED, LINE_WORDS, SHUFFLES, NUMBERS, LATIN_CHARS = 11, 9, 5, 20_000, 200_000
+TOP_PAIRS, PAIR_SHUFFLES, CUT_RATIO = 12, 20, 2.0  # pairs seen 2x more often than in stirred lines look like cut words
 HEBREW_MORPHEME_CUTS = {  # night shift: cut Hebrew number words only at morpheme boundaries, never at random
     "and as its own word": (re.compile(r"(?<!\S)ו(?=\S)"), "ו "),
     "and moved to the word before": (re.compile(r" ו(?=\S)"), "ו "),
@@ -35,6 +36,51 @@ def junction(lines, rng):
     real = information(pairs(lines))
     shuffled = sum(information(pairs([rng.sample(w, len(w)) for w in lines])) for _ in range(SHUFFLES)) / SHUFFLES
     return real - shuffled
+
+
+def pair_counts(lines):
+    return Counter((a[-1], b[0]) for words in lines for a, b in zip(words, words[1:]))
+
+
+def junction_pairs(lines, rng):
+    """Ping-pong question: is the junction excess spread over all word pairs or concentrated at a few? Returns
+    each (last sign, first sign) pair's observed count, count in stirred lines, and share of the excess."""
+    observed, expected = pair_counts(lines), Counter()
+    for _ in range(PAIR_SHUFFLES):
+        expected.update(pair_counts([rng.sample(w, len(w)) for w in lines]))
+    total = sum(observed.values())
+    rows = [(pair, count, expected[pair] / PAIR_SHUFFLES) for pair, count in observed.items() if expected[pair]]
+    return sorted(((pair, count, e, count / total * math.log2(count / e)) for pair, count, e in rows),
+                  key=lambda r: -r[3])
+
+
+def rejoined(lines, pairs):
+    out = []
+    for words in lines:
+        joined = [list(words[0])]
+        for word in words[1:]:
+            if (joined[-1][-1], word[0]) in pairs:
+                joined[-1] += word
+            else:
+                joined.append(list(word))
+        out.append(joined)
+    return out
+
+
+def report_pairs(rng):
+    lines = voynich_lines()
+    ranked = junction_pairs(lines, rng)
+    excess = sum(r[3] for r in ranked)
+    print(f"\nVoynich junction excess by sign pair (total {excess:.3f} bits):")
+    running = 0
+    for (a, b), count, expected, bits in ranked[:TOP_PAIRS]:
+        running += bits
+        print(f"  {a}|{b}  seen {count:5}  stirred {expected:7.1f}  ratio {count / expected:4.2f}  "
+              f"cumulative share {running / excess:4.0%}")
+    cuts = {pair for pair, count, expected, _ in ranked if count / expected > CUT_RATIO and count > 100}
+    joined = rejoined(lines, cuts)
+    print(f"rejoined pairs above ratio {CUT_RATIO}: {' '.join(a + '|' + b for a, b in sorted(cuts))}; "
+          f"words {sum(map(len, lines))} -> {sum(map(len, joined))}, junction {junction(joined, rng):+.3f}")
 
 
 def as_lines(chars):
@@ -67,6 +113,7 @@ def main():
         rows[f"Hebrew numbers, {name}"] = as_lines(pattern.sub(replacement, hebrew_text))
     for title, lines in rows.items():
         print(f"{title:52} junction information above shuffled {junction(lines, rng):+.3f} bits")
+    report_pairs(rng)
 
 
 if __name__ == "__main__":
