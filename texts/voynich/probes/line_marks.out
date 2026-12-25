@@ -5,4 +5,8 @@
   section            0.051 bits (chance 90 %: 0.019-0.050)  y/d/s: SB: 59%/36%/5%  HA: 44%/46%/10%  BB: 31%/52%/17%  HB: 33%/61%/6%  PA: 59%/38%/3%  TB: 38%/52%/10%
   line in paragraph  0.009 bits (chance 90 %: 0.004-0.019)  y/d/s: 6: 42%/46%/12%  2: 46%/48%/6%  3: 47%/45%/7%  4: 50%/42%/8%  5: 51%/37%/12%
   next word opening  0.091 bits (chance 90 %: 0.042-0.082)  y/d/s: qo: 32%/58%/10%  o: 58%/31%/12%  ch: 51%/40%/9%  sh: 40%/56%/4%  k: 47%/41%/12%  d: 39%/54%/7%  l: 64%/24%/12%  y: 42%/54%/4%  cth: 33%/60%/7%
-down a page: next mark equal 46% (marks shuffled in page, 90 %: 44%-50%); steps yy 92 dy 75 dd 67 yd 57 sd 19 ds 17 ys 12 sy 10 ss 2
+  next word opening, ending held: 0.091 bits (chance 90 %: 0.047-0.088); as high by chance in 3.5%
+  next word opening, hand held: 0.091 bits (chance 90 %: 0.044-0.085); as high by chance in 1.5%
+  next word opening, ending and hand held: 0.091 bits (chance 90 %: 0.050-0.084); as high by chance in 1.0%
+  next word opening, ending and section held: 0.091 bits (chance 90 %: 0.047-0.089); as high by chance in 4.0%
+down a page: next mark equal 46% (marks shuffled in page, 90 %: 44%-51%); steps yy 92 dy 75 dd 67 yd 57 sd 19 ds 17 ys 12 sy 10 ss 2

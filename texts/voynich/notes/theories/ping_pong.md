@@ -422,6 +422,17 @@ So a real sound rule, written out, brings German up to the level of Currier A. B
 - Known before: first words of a line are about one sign longer (Vogt 2012); FAKTA has "marks y/s/d at the line start" in 36–52 % of lines.  
 - For a reading: line-initial y, d, s before ch/sh should be taken off before words are compared or read. What picks y, d or s is open.  
 
+## Nulls at line starts: no 15th-century rule found  
+Question: did cipher clerks set meaningless signs before words at the line start, as 󿐗 y, 󿐉 d, 󿐄 s stand before ch/sh?  
+- Láng and others (2024, p. 418) report that Alberti wanted nulls "particularly at the onset of line composition". His Latin (*De componendis cifris*, chapter X, about 1466) does not say that: "confert utique **maxime principiis et alibi per epistolam** aliquas exscribere veluti **dictiones** vocalibus non intermissis aut consonantibus sublatis aut demum quae **penitus nihil significent**".  
+  My reading: it helps, chiefly at the beginnings and elsewhere in the letter, to write some would-be *words* without vowels, or without consonants, or meaning nothing at all. Lines are not named; "beginnings" most naturally means of the letter or its parts.  
+- So Alberti attests **whole nonsense words** mixed into the text, not a filler sign fixed to a real word.  
+- The same article (after Meister, p. 49): instructions with papal keys from the 1560s on forbid nulls at the start and end of lines and want 8 to 10 scattered per line. A ban suggests that clerks did it, but it is 130 years after the parchment.  
+- Florence 1424 and Modena 1435 list nulls in the key; I found no source that says where they were placed.  
+- All of this is later than the parchment (1404–38) or silent on place: the filler reading of y/d/s has no direct parallel yet. That is a missing parallel, not evidence against it.  
+
+The small lean (󿐗 y before a next word in o-, 󿐉 d before qo-) is not caused by the marked word's ending, as I had supposed. With marks dealt again only among words of equal ending it is still as strong by chance in just 3.5 % of draws; ending and hand held 1.0 %, ending and section held 4.0 % (`probes/line_marks.py`). A pure filler should not care about the next word, so this speaks weakly against it.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -486,3 +497,5 @@ So a real sound rule, written out, brings German up to the level of Currier A. B
 - A Glyph Is Not a Letter…: https://arxiv.org/pdf/2608.17096 ; FAKTA: https://voynich.rfox.eu/site/d/docs/FAKTA.html  
 - Notker's law: Lahiri & Kraehenmann: https://www.ling-phil.ox.ac.uk/files/notkers_anlautgesetz1.pdf (read in part); examples: https://www.bubenhofer.com/rechtschreibung/strang101000.html (search summary); text: https://www.tha.de/~harsch/germanica/Chronologie/10Jh/Notker/not_boet.html  
 - Irish in Vienna: https://elim.univie.ac.at/en/schedule/vienna/schottenstift/index.htm ; https://en.wikipedia.org/wiki/Scots_Monastery,_Regensburg (search summaries)  
+- Láng et al. 2024, Cipher key instructions in early modern Europe, Cryptologia: https://doi.org/10.1080/01611194.2024.2396800 (open copy: https://uu.diva-portal.org/smash/get/diva2:1997149/FULLTEXT01.pdf)  
+- Alberti, De componendis cifris, Latin text with variants: http://www.apprendre-en-ligne.net/crypto/alberti/decifris.pdf  
