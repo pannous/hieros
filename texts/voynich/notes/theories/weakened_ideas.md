@@ -59,3 +59,6 @@ Partner session's idea (Nievergelt's dot cipher; North Italian syllabic shorthan
 
 ## Milanese vowel+consonant signs across word spaces as the source of the repeats (2026-12-25)  
 Latin and Megenberg written with 15 vowel+consonant signs, spaces dropped, cut after each such sign (`probes/vc_units.py --follow-ups`): neighbouring pieces repeat 0.05-0.08 % (stirred 0.40 %), far below the Voynich's 0.90 % (stirred 0.38 %). The model explains the word-boundary link but not the repeats.  
+
+## Lossy writing (part of each word) as the source of the repeats (2026-12-25)  
+Latin and Megenberg reduced to first letter, first+last, consonant skeleton, vowels only, first or last syllable, length+first letter, syllables, first letter of each syllable (`probes/lossy_repeats.py`): neighbours stay below stirred order (ratio 0.15-0.88). Only the word ending repeats a little above chance (Latin 1.20, Bavarian 1.09: agreement of case endings); the Voynich has 2.4. Weakened; a cipher word that mostly writes the ending, or a slowly changing key state, is the remaining way to get repeats.  
