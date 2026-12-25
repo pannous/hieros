@@ -221,11 +221,13 @@ Test: the final n (or the whole i-run + n) moved before the next word, read with
 - Share of Latin words barely moves (0.4 → 0.4 %, 1.7 → 1.5 %). The only rise (unshifted, ring vowels, -iin spilled: 0.6 → 1.4 %) is ana / vana / ada / ira, the stumps of daiin / aiin once -iin is cut off: an artefact, not text.  
 - A run-together longest-word check cannot see the spill at all, because it only moves a letter across a space.  
 Still open: n as a separate word or sign (P = "per/pro" sigla), or the spill backwards (n to the front of the same word when read right to left = daiin → pob, already seen without Latin).  
+- Caveat (user, 2026-12-25): scored one Voynich word = one Latin word, which the low entropy rules out; the verdict covers only that reading, not the idea with words joined.  
 
 ## Alberti disk: every line its own ring shift, forwards or backwards (C, 2026-12-25, night shift, probes/alberti_shift.py)  
 Alberti (1467) turns the disk every few words and signals the new setting with a capital (method 1) or a hidden enciphered number (method 2). Test: best of 17 shifts × 2 directions per line, scored by letters in whole Latin words.  
 - Real 9.6 %, signs shuffled within the line 7.5 %, but whole words shuffled across lines 9.2 %: the small lift is the repeated words inside a line, not a line setting.  
 - Best lines are repeats: cthar cthar → MEOS MEOS, col col col → SVA SVA SVA, ckheody ckhody → PATER PATER.  
+- Caveat (user, 2026-12-25): scored one Voynich word = one Latin word, which the low entropy rules out; the verdict covers only that reading, not the idea with words joined.  
 
 ## 󿐀 i / 󿐀󿐀 ii as shift markers (up/down) in the letter distribution (C, 2026-12-25, user's idea, probes/letter_distribution.py)  
 The marker is dropped and moves the next sign one place (or run length) up or down the ring. Compared only as letter shares, against Vulgate, Hildegard's Physica, Megenberg, Hebrew, Arabic.  
