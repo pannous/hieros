@@ -215,3 +215,14 @@ The commonest adjacent letter pair is merged into one new sign, repeatedly, unti
 - **Control, sobering:** German and Italian numbers with the same ligatures also come close (h2 2.04/2.09, 25 % distinct). So the fit mostly says "numbers 1-9,999 written compactly". Hebrew's own advantage is the small inventory: 20 signs, h1 near 3.9-4.0.  
 - The distinct share depends on the chosen number spread (1/n over 1-9,999), so it can be tuned and is not independent evidence.  
 - Next: the Voynich's ranked word frequencies against Hebrew ligature words (chd 1,504, shnm 744 … against daiin, ol, chedy …), and whether the commonest Voynich words are short like חד and שנם.  
+
+### The gallows test on the ligature numbers (night, 2026-12-25)  
+
+Partner's test (probes/shared_roots.py, best_class): the Voynich has four signs, the gallows k t p f, that stand in 49.3 % of the words, but two of them in only 1.1 %. Does a number text grow such a one-per-word class?  
+- Merging the commonest pair first (count order): German and Italian grow one (-zig, -anta, place words), Hebrew none, for numbers up to 99, 999 or 9,999.  
+- Merging the most bound pair first (ligatures(..., bound=True)):  
+  - Hebrew up to 9,999 grows one: חד one, נם (שנים two), רבע four, בע (שבע seven), in 49 % of the words, two in 0.3 %. These are digit roots, once per number.  
+  - But the other measures get worse: 32 signs, h1 3.60, h2 2.47 (Voynich 2.19). Start-end 0.11 and distinct 21 % match.  
+  - Long ligatures like רבעתלפם "four thousand" appear.  
+  - German with the bound order: class eins vi fue eintause (36 %), but 121 signs, h2 2.67. Italian: uno ro a acinque (39 %), 80 signs, h2 2.59.  
+- No version fits everything yet: the count order gives the right entropy without the class (Hebrew), or the class with too many signs (German, Italian); the bound order gives Hebrew the class at the cost of h2.  

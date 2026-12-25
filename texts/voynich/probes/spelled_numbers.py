@@ -115,13 +115,17 @@ def syllable_signs(text, halves=False, signs={}):
                          for word in text.split()))
 
 
-def ligatures(words, target_length):
+def ligatures(words, target_length, bound=False):
     """Merge the commonest adjacent sign pair into one new sign until words average target_length signs
-    (night shift: a compact writing of long number words, like scribal ligatures)."""
+    (night shift: a compact writing of long number words, like scribal ligatures); bound=True merges instead the
+    pair most bound together (count against the counts of its two signs), among pairs seen at least 1 % of words."""
     words = [list(w) for w in words]
     while sum(map(len, words)) / len(words) > target_length:
         pairs = Counter((a, b) for w in words for a, b in zip(w, w[1:]))
-        (a, b), _ = pairs.most_common(1)[0]
+        signs = Counter(x for w in words for x in w)
+        frequent = [p for p, c in pairs.items() if c >= len(words) / 100] or list(pairs)
+        a, b = (max(frequent, key=lambda p: pairs[p] / (signs[p[0]] * signs[p[1]])) if bound
+                else pairs.most_common(1)[0][0])
         merged = a + b
         for w in words:
             i = 0
