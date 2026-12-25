@@ -808,6 +808,30 @@ The ring writes 󿐠 and 󿐡 on the same place (9). Test in running text: `prob
 - **Limits:** the word test sees only word frames that occur 5 times or more; the words with 󿐚 l or 󿐆 e before the gallows are mostly rarer. Two letters with the same job and the same company would look the same.  
 - **Status:** candidate, supported.  
 
+## ★ Which signs can be joined? The word test on eight pairs  
+Probe `probes/gallows_frames.py` + `.out`, all paragraph text, the pairs chosen with the main session. No language is assumed.  
+- **Idea:** if two signs are free forms of one letter, neither the word nor the neighbours decide between them. If they are forms ruled by their neighbours (like long and round s), the neighbours decide and the word adds nothing. If they are two letters, the word still decides when both neighbours are fixed.  
+- **Effect:** 0 = decides nothing, 1 = decides everything. In brackets: how many of 1000 shuffles are as uneven; a high number means no effect.  
+
+| pair | words | word | sign before | word, both neighbours fixed | reading (C) |  
+|---|---|---|---|---|---|  
+| 󿐠 f / 󿐡 p | 1867 | 0.06 | 0.17 | 0.00 (70.2%) | the word adds nothing, the sign before tilts it: can be joined |  
+| 󿐃 r / 󿐊 s | 7717 | 0.64 | 0.70 | 0.10 (3.8%) | neighbours decide nearly all |  
+| 󿐐 a / 󿐔 o | 12836 | 0.80 | 0.71 | 0.10 (0.0%) | neighbours decide nearly all |  
+| 󿐆󿐆 ee / 󿐆󿐆󿐆 eee | 4249 | 0.25 | 0.26 | 0.11 (3.0%) | neighbours decide most |  
+| 󿐚 l / 󿐃 r | 9508 | 0.30 | 0.30 | 0.12 (0.0%) | neighbours decide most |  
+| 󿐆 e / 󿐆󿐆 ee | 12225 | 0.49 | 0.39 | 0.13 (0.0%) | neighbours decide most |  
+| 󿐌󿐏 ch / 󿐊󿐏 sh | 13504 | 0.27 | 0.18 | 0.18 (0.0%) | the word decides |  
+| 󿐀󿐁 in / 󿐀󿐀󿐁 iin | 5550 | 0.19 | 0.07 | 0.20 (0.0%) | the word decides, neighbours hardly |  
+| 󿐢 k / 󿐣 t | 15688 | 0.30 | 0.19 | 0.21 (0.0%) | the word decides (control) |  
+
+- **f/p is the only pair where the word adds nothing at all**, and of these pairs the only one the ring writes on the same place.  
+- **r/s:** 󿐃 stands after 󿐔 and 󿐐 (94–99 % r), 󿐊 at the word start (as a word of its own 69 % s). What is left once the neighbours are fixed is small (0.10, 3.8 % of shuffles). So r and s can be one letter in two positions. That fits the user's s on ring place 12, the second r. At the word end alone a small clear rest stays (0.14): after cheo- s is commoner (30 %) than after o- (6 %).  
+- **a/o:** the same picture inside words (󿐐 before i-runs, l and r after d and k; 󿐔 after ch and before k, t), but a small clear rest stays.  
+- **in/iin is not a pen habit:** 󿐀󿐁 is 51 % after qoka-, 40 % after oka-, 21 % after da-. The start of the word goes with the length of the run. Merging them by default loses something.  
+- **ch/sh and k/t should stay apart.**  
+- **Limits:** signs ruled by neighbours can still be two letters: in many languages some letters rarely meet. So "neighbours decide" allows joining, it does not prove it. Words with both signs of a pair are left out, and so are frames found fewer than 5 times.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  

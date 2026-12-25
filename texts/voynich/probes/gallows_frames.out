@@ -1,55 +1,137 @@
 
-## f or p, paragraph-first lines: 1499 words, f 21%
-  frame: spread 47.6, shuffled mean 51.1, share as large 0.6235
+## f or p anywhere, paragraph-first lines: 1499 words, f 21%
+  frame: effect 0.00, shuffles as uneven 0.595
     o_chedy 5/46 11%, qo_chedy 8/34 24%, o_chey 3/26 12%, _chedy 6/26 23%, o_chdy 3/18 17%, qo_chdy 3/16 19%, _ol 3/15 20%, o_chy 2/13 15%, _chor 1/12 8%, qo_chy 0/10 0%, y_chedy 0/10 0%, _cheol 1/9 11%, c_hol 2/9 22%, o_y 2/9 22%
-  sign before: spread 56.3, shuffled mean 13.8, share as large 0.0000
-    o 96/531 18%, ^ 81/515 16%, c 44/168 26%, y 20/82 24%, e 29/77 38%, l 30/66 45%, h 4/24 17%, i 4/12 33%, d 0/7 0%, a 0/5 0%, r 1/5 20%, s 1/3 33%, q 1/2 50%, ; 0/1 0%
-  sign after: spread 7.9, shuffled mean 8.8, share as large 0.5200
-    c 137/705 19%, o 48/236 20%, h 44/178 25%, a 35/160 22%, s 17/81 21%, y 19/74 26%, $ 8/32 25%, d 2/31 6%, e 1/2 50%
+  sign before: effect 0.18, shuffles as uneven 0.000
+    o 96/531 18%, ^ 81/515 16%, c 44/168 26%, y 20/82 24%, e 24/68 35%, l 30/66 45%, ch 2/22 9%, i 4/11 36%, ee 5/8 62%, d 0/7 0%, a 0/5 0%, r 1/5 20%, s 1/3 33%, sh 2/2 100%
+  sign after: effect 0.00, shuffles as uneven 0.529
+    ch 137/705 19%, o 48/236 20%, h 44/178 25%, a 35/160 22%, sh 16/79 20%, y 19/74 26%, $ 8/32 25%, d 2/31 6%, s 1/2 50%, eee 0/1 0%, ee 1/1 100%
+  frame with both neighbours and the kind of page fixed: effect 0.00, shuffles as uneven 0.876
 
-## f or p, all paragraph text: 1867 words, f 21%
-  frame: spread 70.9, shuffled mean 67.9, share as large 0.3725
+## f or p anywhere, all paragraph text: 1867 words, f 21%
+  frame: effect 0.06, shuffles as uneven 0.363
     o_chedy 6/55 11%, _chedy 9/45 20%, qo_chedy 9/40 22%, o_chey 3/31 10%, o_chdy 5/23 22%, _ol 3/21 14%, qo_chdy 3/19 16%, c_hy 7/18 39%, c_hol 4/17 24%, o_chy 4/17 24%, _chor 3/15 20%, o_ar 6/14 43%, qo_chy 0/13 0%, y_chedy 1/13 8%
-  sign before: spread 62.8, shuffled mean 12.6, share as large 0.0000
-    o 119/631 19%, ^ 105/624 17%, c 64/261 25%, e 38/102 37%, y 22/95 23%, l 36/76 47%, h 6/33 18%, i 6/18 33%, d 0/7 0%, a 0/6 0%, r 1/5 20%, s 2/4 50%, ; 0/2 0%, q 1/2 50%
-  sign after: spread 15.8, shuffled mean 10.0, share as large 0.1155
-    c 167/852 20%, h 66/275 24%, o 53/271 20%, a 57/216 26%, s 17/89 19%, y 21/83 25%, $ 15/44 34%, d 2/31 6%, e 1/4 25%, i 0/1 0%, m 1/1 100%
-
-## k or t, paragraph-first lines: 2817 words, k 55%
-  frame: spread 196.3, shuffled mean 118.5, share as large 0.0000
-    qo_edy 49/78 63%, qo_eedy 43/59 73%, qo_aiin 33/53 62%, qo_eey 38/49 78%, o_edy 16/46 35%, qo_ar 26/45 58%, qo_ain 31/44 70%, o_eey 23/42 55%, qo_y 18/41 44%, o_aiin 18/39 46%, qo_al 25/37 68%, o_eedy 19/36 53%, o_ar 14/33 42%, o_y 10/31 32%
-  sign before: spread 139.0, shuffled mean 17.0, share as large 0.0000
-    o 783/1504 52%, ^ 275/545 50%, l 208/239 87%, c 98/203 48%, y 59/135 44%, e 57/84 68%, h 30/55 55%, i 9/14 64%, a 9/10 90%, d 9/10 90%, q 7/8 88%, s 3/4 75%, r 3/3 100%, ; 1/2 50%
-  sign after: spread 70.9, shuffled mean 32.4, share as large 0.0005
-    e 553/885 62%, a 372/613 61%, c 192/425 45%, o 131/289 45%, h 100/207 48%, y 107/199 54%, s 71/153 46%, $ 16/24 67%, d 2/10 20%, i 4/6 67%, l 4/6 67%
-
-## k or t, all paragraph text: 15688 words, k 63%
-  frame: spread 1652.0, shuffled mean 553.1, share as large 0.0000
-    qo_eedy 307/383 80%, qo_edy 276/363 76%, o_aiin 204/345 59%, qo_aiin 265/344 77%, qo_eey 303/344 88%, qo_ain 279/339 82%, o_eey 159/267 60%, o_al 134/259 52%, qo_al 191/250 76%, o_ar 123/249 49%, o_edy 109/249 44%, qo_y 146/233 63%, o_ain 136/230 59%, qo_ar 157/220 71%
-  sign before: spread 627.0, shuffled mean 46.1, share as large 0.0000
-    o 5472/8629 63%, ^ 1174/2082 56%, c 881/1794 49%, y 603/1110 54%, l 968/1061 91%, e 392/558 70%, h 192/279 69%, i 34/57 60%, a 26/33 79%, d 24/29 83%, q 20/21 95%, s 16/17 94%, r 8/9 89%, ; 5/8 62%
-  sign after: spread 485.3, shuffled mean 103.5, share as large 0.0000
-    e 3529/4939 71%, a 2829/4248 67%, c 947/1835 52%, h 896/1789 50%, o 630/1205 52%, y 651/1083 60%, s 198/362 55%, $ 79/139 57%, l 30/40 75%, d 11/26 42%, i 11/16 69%, @ 3/3 100%, u 0/1 0%, g 1/1 100%
+  sign before: effect 0.17, shuffles as uneven 0.000
+    o 119/631 19%, ^ 105/624 17%, c 64/261 25%, y 22/95 23%, e 32/89 36%, l 36/76 47%, ch 4/31 13%, i 6/17 35%, ee 6/12 50%, d 0/7 0%, a 0/6 0%, r 1/5 20%, s 2/4 50%, sh 2/2 100%
+  sign after: effect 0.06, shuffles as uneven 0.127
+    ch 167/852 20%, h 66/275 24%, o 53/271 20%, a 57/216 26%, sh 16/86 19%, y 21/83 25%, $ 15/44 34%, d 2/31 6%, s 1/3 33%, e 0/2 0%, eee 0/1 0%, iin 0/1 0%, ee 1/1 100%, m 1/1 100%
+  frame with both neighbours and the kind of page fixed: effect 0.00, shuffles as uneven 0.702
+  frame effect too few words to cut down
 
 ## f or p at the word start, by the end of the word before: 227 words, f 33%
-  after y: 38/139 27%, shuffled 31%, share as large 0.9915
-  after l: 11/29 38%, shuffled 29%, share as large 0.1285
-  after r: 8/20 40%, shuffled 30%, share as large 0.1530
-  after o: 7/17 41%, shuffled 45%, share as large 0.8350
-  after n: 5/13 38%, shuffled 36%, share as large 0.5600
+  after y: 38/139 27%, shuffled 31%, share as large 0.989
+  after l: 11/29 38%, shuffled 29%, share as large 0.132
+  after r: 8/20 40%, shuffled 30%, share as large 0.158
+  after o: 7/17 41%, shuffled 45%, share as large 0.835
+  after n: 5/13 38%, shuffled 36%, share as large 0.560
+
+## k or t anywhere, paragraph-first lines: 2817 words, k 55%
+  frame: effect 0.23, shuffles as uneven 0.000
+    qo_edy 49/78 63%, qo_eedy 43/59 73%, qo_aiin 33/53 62%, qo_eey 38/49 78%, o_edy 16/46 35%, qo_ar 26/45 58%, qo_ain 31/44 70%, o_eey 23/42 55%, qo_y 18/41 44%, o_aiin 18/39 46%, qo_al 25/37 68%, o_eedy 19/36 53%, o_ar 14/33 42%, o_y 10/31 32%
+  sign before: effect 0.21, shuffles as uneven 0.000
+    o 783/1504 52%, ^ 275/545 50%, l 208/239 87%, c 98/203 48%, y 59/135 44%, e 44/65 68%, ch 19/35 54%, sh 10/19 53%, ee 11/17 65%, i 7/12 58%, a 9/10 90%, d 9/10 90%, q 7/8 88%, s 3/4 75%
+  sign after: effect 0.14, shuffles as uneven 0.000
+    a 372/613 61%, e 256/460 56%, ch 192/424 45%, ee 278/399 70%, o 131/289 45%, h 100/207 48%, y 107/199 54%, sh 69/151 46%, eee 18/25 72%, $ 16/24 67%, d 2/10 20%, l 4/6 67%, i 2/3 67%, s 2/2 100%
+  frame with both neighbours and the kind of page fixed: effect 0.12, shuffles as uneven 0.097
+
+## k or t anywhere, all paragraph text: 15688 words, k 63%
+  frame: effect 0.30, shuffles as uneven 0.000
+    qo_eedy 307/383 80%, qo_edy 276/363 76%, o_aiin 204/345 59%, qo_aiin 265/344 77%, qo_eey 303/344 88%, qo_ain 279/339 82%, o_eey 159/267 60%, o_al 134/259 52%, qo_al 191/250 76%, o_ar 123/249 49%, o_edy 109/249 44%, qo_y 146/233 63%, o_ain 136/230 59%, qo_ar 157/220 71%
+  sign before: effect 0.19, shuffles as uneven 0.000
+    o 5472/8629 63%, ^ 1174/2082 56%, c 881/1794 49%, y 603/1110 54%, l 968/1061 91%, e 308/439 70%, ch 146/214 68%, ee 79/110 72%, sh 45/63 71%, i 29/50 58%, a 26/33 79%, d 24/29 83%, q 20/21 95%, s 16/17 94%
+  sign after: effect 0.17, shuffles as uneven 0.000
+    a 2829/4248 67%, ee 1834/2418 76%, e 1532/2319 66%, ch 943/1829 52%, h 896/1789 50%, o 630/1205 52%, y 651/1083 60%, sh 193/354 55%, eee 160/199 80%, $ 79/139 57%, l 30/40 75%, d 11/26 42%, s 5/8 62%, i 4/7 57%
+  frame with both neighbours and the kind of page fixed: effect 0.21, shuffles as uneven 0.000
+  frame effect clear in 100 of 100 samples of 1867 words
 
 ## k or t at the word start, by the end of the word before: 1673 words, k 66%
-  after y: 526/882 60%, shuffled 65%, share as large 1.0000
-  after l: 341/447 76%, shuffled 66%, share as large 0.0000
-  after o: 119/163 73%, shuffled 68%, share as large 0.0800
-  after r: 51/76 67%, shuffled 68%, share as large 0.6120
-  after n: 27/54 50%, shuffled 67%, share as large 0.9985
-  after e: 13/16 81%, shuffled 72%, share as large 0.2705
-  after s: 5/8 62%, shuffled 74%, share as large 0.8995
-  after h: 7/8 88%, shuffled 73%, share as large 0.3015
-  after d: 5/7 71%, shuffled 68%, share as large 0.6140
-  after m: 4/5 80%, shuffled 68%, share as large 0.4505
+  after y: 526/882 60%, shuffled 65%, share as large 1.000
+  after l: 341/447 76%, shuffled 66%, share as large 0.000
+  after o: 119/163 73%, shuffled 68%, share as large 0.078
+  after r: 51/76 67%, shuffled 68%, share as large 0.595
+  after n: 27/54 50%, shuffled 67%, share as large 0.999
+  after e: 13/16 81%, shuffled 72%, share as large 0.264
+  after s: 5/8 62%, shuffled 74%, share as large 0.894
+  after h: 7/8 88%, shuffled 73%, share as large 0.305
+  after d: 5/7 71%, shuffled 68%, share as large 0.616
+  after m: 4/5 80%, shuffled 69%, share as large 0.467
 
-## Could so few words show it? k/t cut down to f/p, all paragraph text
-  k as the rare sign: word effect found in 98 of 100 samples of 1867
-  t as the rare sign: word effect found in 98 of 100 samples of 1867
+## r or s anywhere, all paragraph text: 7717 words, r 76%
+  frame: effect 0.64, shuffles as uneven 0.000
+    _ 139/452 31%, o_ 366/390 94%, a_ 331/343 97%, da_ 286/289 99%, cho_ 208/245 85%, _aiin 63/185 34%, qoka_ 157/160 98%, ota_ 126/128 98%, oka_ 123/126 98%, cheo_ 83/119 70%, sho_ 95/105 90%, dai_ 93/94 99%, _ain 22/86 26%, _ol 20/84 24%
+  sign before: effect 0.70, shuffles as uneven 0.000
+    a 2558/2618 98%, o 2230/2570 87%, ^ 405/1341 30%, i 443/455 97%, ee 0/134 0%, l 23/131 18%, ii 120/127 94%, e 10/116 9%, ch 12/78 15%, eee 2/46 4%, y 16/35 46%, d 6/21 29%, sh 1/12 8%, h 1/10 10%
+  sign after: effect 0.28, shuffles as uneven 0.000
+    $ 4829/5908 82%, a 412/753 55%, o 211/439 48%, y 170/251 68%, ch 92/138 67%, sh 37/65 57%, d 30/45 67%, e 3/26 12%, k 6/21 29%, l 10/13 77%, g 5/9 56%, iin 6/8 75%, in 5/6 83%, ee 1/6 17%
+  frame with both neighbours and the kind of page fixed: effect 0.10, shuffles as uneven 0.038
+  frame effect clear in 100 of 100 samples of 1867 words
+
+## r or s at the word end, all paragraph text: 5908 words, r 82%
+  frame: effect 0.63, shuffles as uneven 0.000
+    _ 139/452 31%, o_ 366/390 94%, a_ 331/343 97%, da_ 286/289 99%, cho_ 208/245 85%, qoka_ 157/160 98%, ota_ 126/128 98%, oka_ 123/126 98%, cheo_ 83/119 70%, sho_ 95/105 90%, dai_ 93/94 99%, cha_ 76/76 100%, do_ 66/66 100%, ai_ 64/66 97%
+  sign before: effect 0.68, shuffles as uneven 0.000
+    a 2234/2285 98%, o 1916/2209 87%, ^ 139/452 31%, i 375/384 98%, ee 0/120 0%, ii 107/113 95%, l 19/112 17%, e 8/85 9%, eee 2/42 5%, ch 10/41 24%, y 9/23 39%, d 6/19 32%, h 1/6 17%, sh 1/5 20%
+  sign after: effect 0.00, shuffles as uneven 1.000
+    $ 4829/5908 82%
+  frame with both neighbours and the kind of page fixed: effect 0.14, shuffles as uneven 0.000
+  frame effect clear in 100 of 100 samples of 1867 words
+
+## ch or sh anywhere, all paragraph text: 13504 words, ch 70%
+  frame: effect 0.27, shuffles as uneven 0.000
+    _edy 494/919 54%, _ey 337/606 56%, _ol 379/558 68%, _eey 176/320 55%, _or 208/303 69%, _eol 165/269 61%, _y 148/244 61%, _ckhy 136/195 70%, _o 73/191 38%, _dy 139/182 76%, l_edy 116/156 74%, _ody 87/140 62%, _eedy 57/139 41%, _eor 83/129 64%
+  sign before: effect 0.18, shuffles as uneven 0.000
+    ^ 5374/8320 65%, k 858/1044 82%, t 836/985 85%, l 679/959 71%, p 623/688 91%, d 277/423 65%, y 220/307 72%, o 119/168 71%, f 150/163 92%, r 105/149 70%, e 97/128 76%, s 57/83 69%, ee 31/45 69%, ; 10/11 91%
+  sign after: effect 0.12, shuffles as uneven 0.000
+    e 3831/5758 67%, o 2232/3104 72%, ee 686/1151 60%, y 730/952 77%, d 707/865 82%, a 440/572 77%, c 423/572 74%, k 132/171 77%, s 68/81 84%, t 62/75 83%, l 53/60 88%, $ 23/54 43%, eee 22/33 67%, r 15/17 88%
+  frame with both neighbours and the kind of page fixed: effect 0.18, shuffles as uneven 0.000
+  frame effect clear in 99 of 100 samples of 1867 words
+
+## l or r at the word end, all paragraph text: 9508 words, l 52%
+  frame: effect 0.30, shuffles as uneven 0.000
+    o_ 532/898 59%, cho_ 379/587 65%, a_ 216/547 39%, da_ 214/500 43%, qoka_ 191/348 55%, _ 166/305 54%, sho_ 179/274 65%, oka_ 134/257 52%, ota_ 125/251 50%, cheo_ 165/248 67%, do_ 105/171 61%, qo_ 142/163 87%, sheo_ 104/150 69%, qoko_ 96/128 75%
+  sign before: effect 0.30, shuffles as uneven 0.000
+    o 3021/4815 63%, a 1591/3734 43%, i 21/399 5%, ^ 166/305 54%, ii 5/106 5%, d 39/43 91%, ch 32/41 78%, y 10/17 59%, k 13/14 93%, e 1/9 11%, sh 4/6 67%, t 6/6 100%, s 2/3 67%, ee 2/2 100%
+  sign after: effect 0.00, shuffles as uneven 1.000
+    $ 4919/9508 52%
+  frame with both neighbours and the kind of page fixed: effect 0.12, shuffles as uneven 0.000
+  frame effect clear in 100 of 100 samples of 1867 words
+
+## e or ee anywhere, all paragraph text: 12225 words, e 69%
+  frame: effect 0.49, shuffles as uneven 0.000
+    qok_dy 276/583 47%, ch_dy 494/551 90%, ch_y 337/513 66%, sh_dy 425/507 84%, sh_y 269/413 65%, qok_y 108/411 26%, ot_dy 140/230 61%, ok_y 55/214 26%, ok_dy 109/214 51%, ch_ol 165/174 95%, qot_dy 87/163 53%, ot_y 43/151 28%, lch_dy 116/125 93%, sh_ol 104/117 89%
+  sign before: effect 0.39, shuffles as uneven 0.000
+    ch 3762/4434 85%, k 1433/3210 45%, sh 1881/2343 80%, t 747/1316 57%, h 431/478 90%, o 81/220 37%, ^ 38/63 60%, d 17/58 29%, q 28/37 76%, l 6/23 26%, s 14/21 67%, r 5/6 83%, a 3/4 75%, i 2/3 67%
+  sign after: effect 0.24, shuffles as uneven 0.000
+    d 3314/4596 72%, y 1821/3346 54%, o 2147/2699 80%, a 314/390 81%, k 235/301 78%, s 103/241 43%, c 169/182 93%, t 105/130 81%, ch 74/99 75%, $ 49/72 68%, p 46/49 94%, sh 25/36 69%, f 26/32 81%, g 7/15 47%
+  frame with both neighbours and the kind of page fixed: effect 0.13, shuffles as uneven 0.000
+  frame effect clear in 100 of 100 samples of 1867 words
+
+## ee or eee anywhere, all paragraph text: 4249 words, ee 92%
+  frame: effect 0.25, shuffles as uneven 0.000
+    qok_y 303/331 92%, qok_dy 307/312 98%, ch_y 176/184 96%, ok_y 159/183 87%, sh_y 144/148 97%, ot_y 108/115 94%, ok_dy 105/112 94%, ot_dy 90/92 98%, sh_dy 82/82 100%, qot_dy 76/79 96%, k_dy 62/68 91%, k_y 50/60 83%, yk_y 52/57 91%, ch_dy 57/57 100%
+  sign before: effect 0.26, shuffles as uneven 0.000
+    k 1848/2009 92%, ch 689/712 97%, t 583/623 94%, sh 469/481 98%, o 145/190 76%, d 50/65 77%, h 48/52 92%, ^ 27/50 54%, l 20/31 65%, q 9/13 69%, s 8/11 73%, r 1/5 20%, y 1/2 50%, i 2/2 100%
+  sign after: effect 0.16, shuffles as uneven 0.000
+    y 1577/1745 90%, d 1303/1375 95%, o 570/603 95%, s 146/192 76%, a 79/82 96%, k 76/81 94%, ch 31/32 97%, t 28/31 90%, $ 23/25 92%, c 17/17 100%, b 7/15 47%, sh 14/14 100%, g 7/10 70%, p 7/8 88%
+  frame with both neighbours and the kind of page fixed: effect 0.11, shuffles as uneven 0.030
+  frame effect clear in 83 of 100 samples of 1867 words
+
+## in or iin anywhere, all paragraph text: 5550 words, in 30%
+  frame: effect 0.19, shuffles as uneven 0.000
+    da_ 211/1028 21%, a_ 111/571 19%, qoka_ 279/544 51%, oka_ 136/340 40%, ota_ 94/235 40%, sa_ 64/186 34%, qota_ 60/139 43%, ka_ 43/120 36%, ra_ 22/85 26%, lka_ 34/82 41%, oda_ 17/75 23%, cha_ 19/67 28%, olka_ 34/62 55%, yka_ 12/58 21%
+  sign before: effect 0.07, shuffles as uneven 0.000
+    a 1649/5333 31%, o 23/189 12%, r 5/11 45%, k 0/5 0%, s 1/3 33%, d 1/3 33%, ; 0/1 0%, ch 0/1 0%, e 0/1 0%, g 0/1 0%, ^ 0/1 0%, p 0/1 0%
+  sign after: effect 0.00, shuffles as uneven 0.401
+    $ 1655/5489 30%, o 7/21 33%, y 6/12 50%, a 6/12 50%, d 2/6 33%, ch 1/3 33%, l 1/2 50%, sh 0/1 0%, g 0/1 0%, s 0/1 0%, k 1/1 100%, p 0/1 0%
+  frame with both neighbours and the kind of page fixed: effect 0.20, shuffles as uneven 0.000
+  frame effect clear in 93 of 100 samples of 1867 words
+
+## a or o inside the word, all paragraph text: 12836 words, a 40%
+  frame: effect 0.80, shuffles as uneven 0.000
+    d_iin 817/829 99%, ch_l 47/426 11%, d_r 286/352 81%, d_l 214/319 67%, q_keedy 0/307 0%, q_keey 0/303 0%, ch_r 76/284 27%, q_kedy 0/276 0%, d_in 211/211 100%, sh_l 15/194 8%, che_l 28/193 15%, q_ky 0/146 0%, q_l 0/142 0%, s_iin 122/141 87%
+  sign before: effect 0.71, shuffles as uneven 0.000
+    d 2510/2829 89%, q 4/2650 0%, ch 335/1833 18%, e 219/1434 15%, k 713/907 79%, sh 115/684 17%, s 399/631 63%, t 346/552 63%, h 117/387 30%, ee 34/265 13%, r 160/228 70%, l 55/189 29%, p 53/134 40%, f 22/36 61%
+  sign after: effect 0.72, shuffles as uneven 0.000
+    l 901/3195 28%, r 1147/2322 49%, iin 1654/1747 95%, k 5/1745 0%, d 13/797 2%, t 1/660 0%, in 613/621 99%, m 263/330 80%, i 294/312 94%, c 3/236 1%, s 21/227 9%, p 3/125 2%, ii 67/77 87%, y 4/67 6%
+  frame with both neighbours and the kind of page fixed: effect 0.10, shuffles as uneven 0.000
+  frame effect clear in 100 of 100 samples of 1867 words
