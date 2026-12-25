@@ -153,7 +153,6 @@ If ∟ is a borrowed L, the text should still spell 兩 "two" (also the weight �
 - Against: a ring of words lies between the two rings; the outer row is written four times and the inner once; aiin has to be dropped by hand. Next: compare with the number rows of the known spheres (Apuleius, Pythagoras, Petosiris).  
 
 ## qol 󿐝󿐔󿐚 closes the ring (U idea, 2026-12-25)  
-- The ring runs o l d r … @172 and starts again with o l; qol = q (not on the ring, 99 % word-initial) + the first two ring signs = the joint where the end meets the beginning. Unshifted: q = U (Isidore's last letter), o = A, l = B → U A B; shifted: T U A.  
-- q as an 18th, closing place: 4 × 18 = 72; Irish 18 = Isidore's 17 + h.  
+- 󿑀 @172 (ring place 17) ≈ q 󿐝, so qol = the ring's last sign + its first two: every copy of the ring is written "… c @172 o l d …", qol is the joint where one round ends and the next begins. Unshifted: q = U (Isidore's last letter), o = A, l = B → U A B; shifted (17.md): T U A.  
 - Parallels: Latin abecedaries closed with the et sign (Tironian ⁊ / &, "and per se and"), often + ꝯ con, est; q 󿐝 is shaped like ⁊. Alpha and Omega (Revelation 1:8, 21:6, 22:13). Sefer Yetzirah 1:7 "their end fixed in their beginning", 22 letters on a wheel turning forwards and backwards (2:4-5). Aleph-tav את, emet. Ouroboros.  
 - Behaviour (C, probes/space_reliability.lines): qol 142×, after a hard-ended (-y) word 101/125 = 81 %, followed by chedy/shedy/sheedy/chey, avoids line ends (6 % vs 12 %); bath pages 16.3 per 1000 words vs 0.4 herbal (facts.md). So it opens a unit like "et", rather than closing a text; fits the mirror reading qokey → et.  
