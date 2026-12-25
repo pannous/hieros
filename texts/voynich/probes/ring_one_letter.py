@@ -19,6 +19,7 @@ from word_kinds import STEPS as KIND_STEPS
 from voynich_corpus import tokens
 
 LENGTH, STEPS, STARTS, SEED, SHOWN, TOP_WORDS = 6000, 60000, 3, 1, 150, 60
+SYLLABLE_STEPS, SYLLABLE_STARTS = 200000, 6  # the one-to-one syllable search depends on its start
 MAX_PIECES, WORKERS, TOP_KINDS, TOP_SYLLABLES, REAL_OFFSET = 200, 8, 60, 60, 30000
 LETTERS = "ABCDEFGHIKLMNOPQRSTUWXZ"
 GLYPHS = re.compile(r"c[ktpf]h|[cs]h|[ktpf]|e+|i*n|i*r|qo|@\d+;|.")
@@ -79,7 +80,8 @@ def solve(job):
     read = lambda: [key[p] for p in pieces]
     now = best = score(read(), scale)
     best_key = dict(key)
-    for step in range(STEPS):
+    steps = SYLLABLE_STEPS if one_to_one else STEPS
+    for step in range(steps):
         kind, other = rng.sample(kinds, 2)
         old = key[kind], key[other]
         if one_to_one:
@@ -87,7 +89,7 @@ def solve(job):
         else:
             key[kind] = rng.choice(choices)
         new = score(read(), scale)
-        heat = 0.05 * (1 - step / STEPS) + 1e-4
+        heat = 0.05 * (1 - step / steps) + 1e-4
         if new >= now or rng.random() < math.exp((new - now) / heat):
             now = new
             if now > best:
@@ -149,7 +151,8 @@ def main():
             if "backwards" not in name:
                 check, plain = plain_check(len(set(pieces)), target, choices_for(name, target), rng)
                 truth[f"{target} check for: {name}"], runs[f"{target} check for: {name}"] = plain, check
-        jobs += [(name, target, SEED + s, pieces, choices_for(name, target)) for name, pieces in runs.items() for s in range(STARTS)]
+        jobs += [(name, target, SEED + s, pieces, choices_for(name, target)) for name, pieces in runs.items()
+                 for s in range(SYLLABLE_STARTS if "syllable" in name else STARTS)]
     with Pool(WORKERS) as pool:
         found = pool.map(solve, jobs, chunksize=1)
     best = {}
