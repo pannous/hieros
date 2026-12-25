@@ -196,7 +196,8 @@ s y 󿐊󿐗 is the one pair that stands in all three text rings of f57v: Ν Ρ 
 - **Five books,** like the five books of Moses: Psalms 1–41, 42–72, 73–89, 90–106, 107–150.  
 - **Two numberings:**  
   - Hebrew (Masoretic) and Greek/Latin (Septuagint, Vulgate) number the Psalms differently. The Vulgate joins 9+10 and 114+115, and splits 116 and 147.  
-  - So from Psalm 10 to 147 the Latin number is one lower: Miserere is 50 in the Vulgate and 51 in Hebrew.  
+  - So whatever we need, find out, we need to be very careful With the alignment  
+  - So from Psalm 10 to 147 the Latin number is one lower: Miserere is 50 in the Vulgate and 51 in Hebrew.  THE SHIFT! just A shift  
   - A reader around 1400 in Latin Europe used the Vulgate numbers.  
   - The Greek Bible has a Psalm 151, "outside the number" (David and Goliath).  
 - **Names of single Psalms:**  
@@ -218,8 +219,19 @@ One coincidence to note: 32 + 30 = 62, which is בני "sons". 62 is the first h
 Hebrew numbers: א1 ב2 ג3 ד4 ה5 ו6 ז7 ח8 ט9 י10 כ20 ל30 מ40 נ50 ס60 ע70 פ80 צ90 ק100 ר200 ש300 ת400.  
 - 16 of the ring's places carry a Hebrew value: l 1, d 2, r 3, v 4, x 5, k 7, m 10, f/p 20, @169 30, t 40, 󿑏 50, @170 70, @171 80, y 100, c 200, @172 300.  
 - The 17th place, o 󿐔 = 500, has no letter among the 22. It does have one among the five final forms: final kaf ך = 500 in the long count.  
-- The values with no place on the ring are 6 8 9 60 90 400: ו ח ט ס צ ת.  
-- These are exactly the values Cadmus' Greek lacks (ϛ Η Θ Ξ ϙ Υ). Greek and Hebrew lose the same six numbers, so there is a single gap, not two.  
+- The values with no place on the ring are 6 8 9 60 90 400. These are exactly the values Cadmus' Greek lacks, so they pair up by value:  
+
+| value | Greek | Hebrew |  
+|---|---|---|  
+| 6 | ϛ stigma (old digamma) | ו vav |  
+| 8 | Η eta | ח het |  
+| 9 | Θ theta | ט tet |  
+| 60 | Ξ xi | ס samekh |  
+| 90 | ϙ koppa | צ tsadi |  
+| 400 | Υ upsilon | ת tav |  
+
+- By origin, ϙ koppa is the letter qof ק, and Υ comes from vav ו. By value, they pair with tsadi and tav.  
+- Greek and Hebrew lose the same six numbers, so there is a single gap, not two.  
 - So there is room for 5 or 6 off-ring signs. Shape and sound candidates, untested:  
 
 | value | Hebrew | sound | candidate Voynich sign | why |  
@@ -228,7 +240,7 @@ Hebrew numbers: א1 ב2 ג3 ד4 ה5 ו6 ז7 ח8 ט9 י10 כ20 ל30 מ40 נ50 ס6
 | 8 | ח het | ch | h 󿐏 in ch 󿐌󿐏 | the ch sound |  
 | 9 | ט tet | t | ? (e 󿐆, the bench) | open |  
 | 60 | ס samekh | s | s 󿐊 (plain, off the ring) | the s sound; 󿑏 at place 11/12 stays nun 50 |  
-| 90 | צ tsadi | ts | ? (q 󿐝 or i 󿐀) | open |  
+| 90 | צ tsadi | ts | ? (q 󿐝 ) | open |  
 | 400 | ת tav | t | q 󿐝 ≈ @172 | the last letter; @172 sits at the end of the ring |  
 
 - The five final forms ך ם ן ף ץ give a second "five extra" (500–900). Final n 󿐁 = ן is one of them.  
