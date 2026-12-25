@@ -6,7 +6,10 @@ ray or label (a key that moves on item by item, Alberti-like), forwards and back
 line-before start; the fixed table for comparison. Read by eye only.
 --lists-of-17: each f67v1 ray beside the item of the same place in known lists of 17 (Latin, medieval wording), with
 word counts and the gallows and twin words of the ray, so that shapes (twins, shared words, short items) can be
-compared by eye."""
+compared by eye.
+--label-pieces: multi-word labels that contain a free-standing ar, al, or, ol or am, f101v and the zodiac pages first,
+with the place (first, middle, last) each piece takes in its label."""
+from collections import Counter, defaultdict
 import sys
 import re
 
@@ -32,6 +35,8 @@ SEVENS = {"gifts (Isaiah 11)": "sapientia intellectus consilium fortitudo scient
           "virtues": "fides spes caritas prudentia iustitia fortitudo temperantia"}
 ISIDORE_NAMES = "a be ce de e ef ge i el em en o pe er es te u".split()
 GALLOWS = re.compile(r"[ktpf]")
+FREE_PIECES = ("ar", "al", "or", "ol", "am")
+ZODIAC = re.compile(r"f7[0-3]")
 WORD_SPLIT = re.compile(r"[.,\s]+")
 RING_CODES = {"@169;": "\U000ff469", "@170;": "\U000ff46a", "@171;": "\U000ff46b", "@172;": "\U000ff440"}
 TABLE = eva_to_unicode() | RING_CODES
@@ -94,6 +99,24 @@ def lists_of_17():
         print(f"{ray}{ISIDORE_NAMES[place - 1]:7}  {shared}")
 
 
-MODES = {"--moving-key": moving_key, "--lists-of-17": lists_of_17}
+def label_pieces():
+    rows = []
+    for raw in CORPUS.read_text().splitlines():
+        if (m := LINE.match(raw)) and m.group(4) == "L":
+            words = [w for w in WORD_SPLIT.split(clean(m.group(6))) if w]
+            if len(words) > 1 and set(words) & set(FREE_PIECES):
+                rows.append((m.group(1), m.group(2), words))
+    places = defaultdict(Counter)
+    for folio, number, words in sorted(rows, key=lambda r: (r[0] != "f101v", not ZODIAC.match(r[0]))):
+        for i, word in enumerate(words):
+            if word in FREE_PIECES:
+                places[word]["first" if i == 0 else "last" if i == len(words) - 1 else "middle"] += 1
+        print(f"{folio:7} {number:>3}  {' '.join(words):28} {' '.join(glyphs(w) for w in words)}")
+    print()
+    for piece in FREE_PIECES:
+        print(piece, glyphs(piece), dict(places[piece]))
+
+
+MODES = {"--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
