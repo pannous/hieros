@@ -554,6 +554,20 @@ Backward turn 0 is weakened by the main session's own test: rank 20 of 34 (`prob
 
 **Result:** letters or signs as pure labels are well attested, in calendars, indexes and wheels, but not in script tables. A ring that repeats its signs four times is closer to a calendar or wheel than to an abecedary.  
 
+## A cycle of 17, or 4 × 17 = 68 places round a circle: not found in the calendar  
+Settled with the main session before: the ring is **not** a list of word-edge signs (`probes/edge_signs.py`: ring signs 53 %, others 34 %, both from 0 to 99 %). New view there: the ring holds the free-standing signs and leaves out the parts of fixed groups (ch, sh, qo, aiin).  
+
+**Church calendar (computus):** the cycles in use are 7 (Sunday letters), 19 (golden numbers), 28 (sun), 15 (indiction), 12, 30, 59 (moon) and 532. None is a multiple of 17, so 17 or 68 places cannot come from them. The epact 17 is just one value, for golden number 8, not a cycle. (My arithmetic; the search found no table of 17 either.)  
+- Letter rows that do exist beside the calendar: a–u with dots (59 days), A–K and the vowels A E I O V as lunar letters ([Strasbourg 326](https://ivanadob.github.io/aratea-data/desc__strasbourg_bnu_326.html), [BL Cotton Tib. B V](https://ivanadob.github.io/aratea-data/desc__london_bl_cotton_tib_b_v.html); search summaries).  
+**Dials and winds:** 8, 12, 16, 24, 32 parts. No circle of 68 found. Lettered dials are attested: 16-part wind roses, 24 lettered hours ([paper on the Norfolk horologium](http://www.flowton-dials.co.uk/wp-content/uploads/2013/07/Portable-Horologium-Bull-24i.pdf), search summary).  
+**A wheel with letters, in quarters:** the *rota alphabetalis* described in the pseudo-Lullian *Codicillus* (alchemy): 22 compartments, one alphabet A–Y, letters at the four cardinal points divide the work into stages. One run, not four, and no manuscript drawing known ([paper](https://philarchive.org/archive/GORRTB), search summary; the site refused the full text).  
+
+**Seventeen and the four natures: Jabir ibn Hayyan** (Arabic alchemy, 9th–10th century). In his "balance" everything rests on 17: hot, cold, dry, moist stand as 1 : 3 : 5 : 8, together 17, and the 28 letters of the alphabet are shared out among the four natures and their degrees (Haq, *Names, Natures and Things*; search summaries, [text](https://pdfcoffee.com/names-natures-and-things-the-alchemist-jbir-ibn-hayyn-and-his-kitb-al-ahjr-book-of-stones-pdfdrivecom-pdf-pdf-free.html)).  
+- For: the only system found that joins the number 17, a fourfold division and letters.  
+- Against: 17 is the sum over all four, **not 17 for each**, so it gives no 4 × 17; the letters are 28; and I found nothing that says this doctrine reached Latin readers.  
+
+**Result:** the ring's 17 does not come from a calendar cycle I know of. Its best source is still a list of 17 things (Isidore's letters, see seventeen_europe.md); the fourfold repeat needs its own reason (four quarters, four figures in the middle).  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
