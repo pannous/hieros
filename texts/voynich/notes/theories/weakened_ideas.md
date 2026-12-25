@@ -368,3 +368,9 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Seven of the eight variants fall below their control (the letters of each word shuffled before decoding).  
 - The one lift is -2n read forwards: 10.4 % against 7.6-7.7 %. Even that stays far below the plain key without any shift (16.5 %).  
 - The samples are letter salad. The only words are short chance hits: SIT, NOS, IBO, VIA.  
+
+## Long labels read through the ring key (C, 2026-12-25, user's lead, probes/long_labels.py)  
+- Idea: labels have no word before them, so they show the default form (o- 58 % against 23 % in running text; qo-, ch- and sh- almost gone). Only the 112 labels with 9 or more signs were read: forwards through the shifted ring with the front o- dropped, and mirrored through the filled key.  
+- Nothing readable came out. The Latin hits are short chance words: SCIO, VINO, VIDE, AVRA, DOTE.  
+- Structure seen by eye: most long labels are a short core plus a chain of small a-words, not longer content. Examples: otar ar aly, oaiin ar ary, oteos arar, dair ar yteey chdy, ykaraiin airal. Single long words mostly end in -aiin (oeeodaiin, olkalaiin, opaldaiin).  
+- So the length of a label comes from its endings. The core is still o + t/k + a little.  
