@@ -50,8 +50,9 @@ Near twin = one letter changed, words of four or more letters.
 | text | real order | stirred inside the line | inside the page | everywhere |  
 |---|---|---|---|---|  
 | Voynich | 0.84 / 2.22 | 0.91 / 2.07 | 0.73 / 1.75 | 0.35 / 1.10 |  
-| Latin | 0.19 / 0.05 | 1.46 / 0.11 | 1.52 / 0.08 | 1.26 / 0.05 |  
-| Bavarian (Megenberg) | 0.16 / 0.02 | 1.86 / 0.07 | 2.25 / 0.08 | 1.08 / 0.04 |  
+| Timm's generated sample | 0.95 / 2.81 | 1.31 / 2.52 | 1.28 / 2.36 | 0.61 / 1.34 |  
+| Latin | 0.19 / 0.05 | 1.50 / 0.11 | 1.51 / 0.07 | 1.22 / 0.05 |  
+| Bavarian (Megenberg) | 0.16 / 0.02 | 1.88 / 0.07 | 2.21 / 0.07 | 1.09 / 0.04 |  
 
 - In real language grammar keeps equal words apart; stirring a line raises repeats 8–12 times. In the Voynich it changes almost nothing: for repeats, the word order inside a line looks free.  
 - "Twice chance" is a difference between lines and pages: each draws on its own small pool of similar words.  
@@ -59,12 +60,31 @@ Near twin = one letter changed, words of four or more letters.
 - **Shortened words do not either** (main session, `probes/lossy_repeats.py`): only writing the last two letters goes above chance (Latin 1.20, Bavarian 1.09 times), with a few hundred forms at most.  
 - **Inference:** the words of a line are unordered (list, table, sorted) or made by varying each other.  
 
+## Copy and alter: Timm's generator, measured  
+- Timm's sample text (10,834 words, default settings) is the only text tested so far that behaves like the Voynich in the table above. Per 3000 words: 902 different words (Voynich 1180), top ten 21 % (17 %), equal neighbours 0.96 % (0.86), near twins 2.62 % (2.24).  
+- **Limits:** one sample, by a program designed to imitate the Voynich, with a rule on how often a word may repeat. It shows that copying is enough for the repeats, not that the text is empty: a scribe could fill the gaps between meaningful words this way.  
+- **Which words are originals?** In the program only one seed line, taken from f103v; the rest is copied and altered, with a nudge when -in, -ol or -dy words get rare. In the 2014 paper the first line of a paragraph starts the process, from a source elsewhere.  
+- **Testable:** if so, new words should crowd in paragraph-first lines and thin out below. A message hidden among filler need not do that.  
+- Timm & Schinner 2020 itself was not read, only its repository: the graphs link words that differ by one glyph.  
+
+## ★ Filler in real Italian keys  
+From Somogyi 2016, who counts the signs of keys printed by Meister 1902:  
+- **Many null signs:** Lavinde's papal keys (late 14th c.) have 5–6 nulls beside 20–23 letters; Florence 1424 has 17 beside 43; Modena 1435 has 44 beside 67; Milan 1448 has 14 beside 44.  
+- **Marked stretches of filler:** Milan 1483 has warning signs for beginning and end; whatever stands between them means nothing ("Quicquid positum fuerit inter hec signa … nihil importabit").  
+- **Dots switch signs off:** a Mantua key (Ma7, undated) says that its dotted signs mean nothing without the dot, and its undotted signs mean nothing with one.  
+- **Whole words as nulls:** a Siena key (Si2, undated) lists ordinary words such as arbor, fons as meaningless.  
+- **Placing:** Petrus de Gratia, archbishop of Naples (late 14th c.), put meaningless signs after each letter, or after every two or three at whim (Medievalia 2025). The same article says nulls often stand at the beginning and end of a text (about 16th-c. ciphers).  
+- **Not found:** filler made by copying nearby words.  
+- **Idea for the Voynich:** look for a pair of signs or words that opens and closes stretches of near-copies.  
+
 ## Changing the key in mid-text  
-- Alberti, De cifris (1466/67), is the earliest European case found: turn the disk after three or four words. Too late for 1404–38; short search only.  
+- Alberti, De cifris (1466/67), is the earliest clear European case found: turn the disk after three or four words. Too late for 1404–38; short search only.  
+- Possibly earlier: the publisher's text for Kranz & Oberschelp 2009 credits Fontana (about 1430) with anticipating several-alphabet ciphers by discs and cylinders. From a search summary, not checked; his devices are described as memory aids.  
 
 ## Giovanni Fontana, Venice and Padua, about 1420–30  
 - **Source** (Neal): his two books are the only known manuscripts of the period written mainly in cipher; illustrated, invented signs, chapter headings in clear. Munich Cod. icon. 242 (machines) and Paris NAL 635 (memory machines).  
-- Alphabet wheels among the memory machines: from a search summary, not checked.  
+- **Five alphabet rings** about one pivot, each in normal order from A, hold any five-letter string along a radius (review by Hogendijk, from a search summary). Letters per ring: not found.  
+- A wheel with 30 cells of Latin, Greek and Hebrew letters is reported by Crupi 2019 (search summary; the PDF could not be opened).  
 - **Against:** the cipher is a simple substitution, which the Voynich is not.  
 
 ## Two consonant series  
@@ -78,7 +98,7 @@ Near twin = one letter changed, words of four or more letters.
 
 ## Open  
 - The vowel ciphers in 15th-c. South German use: **found**. Munich Cgm 811, Jakob Kebicz of Wemding (secondary sources: second quarter of the century, or before 1450): each vowel is a p with one to five cross-strokes, in an invisibility charm. Munich Cgm 734 (late 15th c.): gunner's recipes in bfk. The readings are by an AI and unreviewed by people; the Cgm 811 key was explained by Keinz in 1891.  
-- Fontana's letter wheels: how many letters, in which order?  
+- Fontana's letter wheels: how many letters? The order is reported as the normal alphabet. Next source: the edition by Kranz & Oberschelp 2009.  
 - Isidore's 17 Latin and 17 Greek letters side by side or in a circle: not found in the first searches.  
 - Nulls that depend on the letter before: no medieval example in a first search. Joining groups across the space: yes, Milan 1466 (above).  
 - Mark Knowles, "Before the Battle of Aquila", on the 1424 Milanese cipher: not read yet.  
@@ -95,3 +115,8 @@ Near twin = one letter changed, words of four or more letters.
 - Six coded passages, Cgm 734 and 811: https://github.com/dbourdeau/cyphersolver/issues/3457  
 - Neal on Fontana: http://philipneal.net/voynichsources/fontana_cipher_manuscripts/  
 - Alberti cipher: https://en.wikipedia.org/wiki/Alberti_cipher  
+- Timm, self-citation generator and graphs (MIT): https://github.com/TorstenTimm/SelfCitationTextgenerator ; paper of 2014: https://arxiv.org/abs/1407.6639  
+- Somogyi, Caratteristiche strutturali di cifrari monoalfabetici italiani (2016): https://www.epa.oszk.hu/05200/05289/00028/pdf/EPA05289_verbum_2016_1-2_195-217.pdf  
+- Medievalia 28.1 (2025) on secret writing in the 16th century: https://ddd.uab.cat/pub/medievalia/medievalia_a2025v28n1/medievalia_a2025v28n1p47.pdf  
+- Hogendijk's review of Kranz & Oberschelp: https://research-portal.uu.nl/en/publications/book-review-h-kranz-w-oberschelp-mechanisches-memorieren-und-chif/  
+- Crupi, Volvelles of knowledge (2019): https://iris.uniroma1.it/retrieve/e3835321-1611-15e8-e053-a505fe0a3de9/Crupi_Volvelles-of-knowledge_2019.pdf  
