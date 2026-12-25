@@ -381,3 +381,21 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 | 16/17 | 󿑀≈󿐝 | @172 | ת tav "mark", the last letter | ש shin 300 | 𐤕 × / +; the Y shape = Υ upsilon from ו vav (the U of T/U) |  
 | 10× | 󿐀 | i | י yod | 10 | the smallest stroke, "jot" |  
 | final | 󿐁 | n | ן final nun | 50 (700 final) | long i-stroke |  
+
+### Demotic numerals beside the Voynich signs (C, eyeballed on Sethe's table, 2026-12-25)  
+- Source: Kurt Sethe's table in Cajori, *A History of Mathematical Notations* I, fig. 5 (Wikimedia Commons). Local copy: probes/data/demotic_numerals/sethe_numerals.png.  
+- Demotic writes one sign for each of 1–9, 10–90, 100–900 and 1000–9000. The tens look like letters; the hundreds and thousands are a long stroke with a small sign at its end.  
+- Correction to the earlier reply: the hieratic and demotic 100 is a long stroke with a hook, not a curl. The 9-shaped coil 𓍢 is the hieroglyphic 100 only.  
+- Look-alikes, by eye only:  
+
+  | demotic value | demotic shape | Voynich sign |  
+  |---|---|---|  
+  | 1 | a short upright stroke | i 󿐀 |  
+  | 2 | a "4" shape | q 󿐝, the Voynich "4" |  
+  | 3 | ν / ɣ | v 󿐛? |  
+  | 4 | ɼ, an r with a hook | r 󿐃, ring place 3/4 |  
+  | 10 | λ | the Λ part of @169 󿑩, also v 󿐛 |  
+  | 30 | ϰ / x | x 󿐜? |  
+  | 50, 80, 90 | 3-shapes (ʒ) | none clear |  
+
+- If q 󿐝 = demotic 2 and i 󿐀 = demotic 1, the commonest word openings (qo-) and the i-runs would be number shapes. Not tested.  
