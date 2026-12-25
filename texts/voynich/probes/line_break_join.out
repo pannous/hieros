@@ -1,0 +1,13 @@
+First word of the next line by the ending of the line before (inside paragraphs)
+
+  all           3388  d 18%  y 18%  o 16%  qo 13%  s 12%  t 7%  sh 5%  ch 4%
+  other         1932  d 17%  y 17%  o 16%  qo 14%  s 11%  t 6%  sh 6%  ch 4%
+  bare l/r       678  d 19%  y 18%  o 17%  qo 13%  s 12%  t 5%  sh 5%  ch 3%
+  -am            452  d 19%  y 20%  o 15%  qo 7%  s 15%  t 10%  sh 4%  ch 3%
+  l/r + y/dy     326  d 23%  y 15%  o 9%  qo 13%  s 15%  t 10%  sh 4%  ch 5%
+
+Last word + next line's first word (also with -am/-y/-dy taken off) exists as a word: real / dealt at random
+  other        10.7% / 10.6% of  1932   e.g. shody|dain dy|ochey dy|qotoeey chy|tar dy|ytchos cthy|y dy|ytchocthol dy|choteeeb
+  bare l/r      5.8% /  5.8% of   678   e.g. dar|or ar|ol or|y ol|daiin al|daiin ol|daiin dal|shdy ol|sain
+  -am          21.9% / 20.9% of   452   e.g. am|yteey cham|ochor otcham|daiin odam|or kam|or ckham|or am|qotchor kam|sho
+  l/r + y/dy   12.3% / 11.1% of   326   e.g. choldy|sho daly|daiin ldy|shedy daly|or choly|daiin daldy|o oly|daiin opaldy|daiin
