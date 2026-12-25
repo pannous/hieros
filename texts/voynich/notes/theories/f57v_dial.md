@@ -210,3 +210,30 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - aiiin = 42, the 42-letter name.  
 - Post hoc numerology. It is not yet a test.  
 - Counts as words ending -an / -ain / -aiin / -aiiin: 103 / 1,623 / 3,643 / 113.  
+
+### Why i (10) is not on the ring: Greek I, K, Λ at m, f/p, @169 (2026-12-25)  
+- The user settles an = 10, so a = 0 (a = 2 is dropped). Then i = 10 (yod, iota), ain = 20, aiin = 30.  
+- In the Greek 17 of the before column, the places are:  
+  - Ι (10) at m 󿐄 (7/8);  
+  - Κ (20) at f/p 󿐠󿐡 (8/9);  
+  - Λ (30) at @169 󿑩 (9/10, the "L9Λ WOW" row).  
+- So an / ain / aiin = 10 / 20 / 30 would match m / f,p / @169.  
+- m is drawn as joined minims with a tail, so it may be the joined form of the i stroke. That would explain why i is not a ring sign of its own.  
+- The innermost ring has no @169 and an extra aiin. With aiin = Λ = 30, the numeral form stands in for the sign.  
+- Word-end counts back am ≈ an:  
+
+  | ending | words |  
+  |---|---|  
+  | -an | 103 |  
+  | -am | 682 |  
+  | -ain | 1,623 |  
+  | -aiin | 3,643 |  
+  | -aim | 36 |  
+  | -aiim | 10 |  
+  | -ar | 2,400 |  
+  | -air | 411 |  
+  | -aiir | 94 |  
+
+  - "-an" is rare, but "-am" is common, as if m usually writes the 10.  
+  - -r has its own family, -ar / -air / -aiir.  
+- Untested: do -am and -an words stand in the same contexts?  
