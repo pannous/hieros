@@ -47,3 +47,6 @@ There is no hard criterion: the dialect is unknown and may be unknowable, and ea
 
 ## Carry-over shift by word ending, letter by letter (2026-12-25)  
 Ring table turned for each word by a step set by the previous word's ending (y n r l other), all steps tried, forwards and backwards (`probes/ring_carry.py`). Best: only -l moves the ring (5 steps); Latin-likeness rises from -5.84 to -5.78, about as much as with stirred word order (-5.86). Output stays unreadable (f78r "GITFFME GIRFME ME"). Weakened only for one sign = one letter; carry-over in a syllable or wordy cipher is untested.  
+
+## One word = one Latin letter, rest decoration, fixed key (2026-12-25)  
+Seven rules for the carrying piece (first sign, first after qo-/o-/y-, last sign, gallows, number of signs, first+last, whole word for the 60 commonest), each with a free searched key, several pieces per letter allowed (`probes/ring_one_letter.py`). Check: Latin written the same way is brought up to real-Latin level (-3.12) every time and read 61-99 % right. Voynich stays far below with every rule (-3.66 to -4.08) and reads as runs of I S U. Weakened for Latin as the target; Bavarian/German not yet tried, and pieces worth two letters not covered.  
