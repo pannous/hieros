@@ -1,0 +1,80 @@
+
+# recipes (stars): 292 paragraphs
+  i-run words at inside        1979/9299  = 21.3 %   shuffled mean 21.1 %, as high or higher 0.194
+  i-run words at line end        67/872   =  7.7 %   shuffled mean 20.9 %, as high or higher 1.000
+  i-run words at line start     340/1163  = 29.2 %   shuffled mean 21.0 %, as high or higher 0.000
+  i-run words at paragraph end   66/292   = 22.6 %   shuffled mean 21.5 %, as high or higher 0.332
+  run lengths: i: 986 (40 %), ii: 1412 (58 %), iii: 54 (2 %); final n 2174, r 278
+  semis-like words (s alone, ss): 44 of 11626
+  words before an i-run word (count, share of that word's uses):
+    lkeody     󿐚󿐢󿐆󿐔󿐉󿐗       4  100 %
+    opal       󿐔󿐡󿐐󿐚         4   80 %
+    okeeey     󿐔󿐢󿐆󿐆󿐆󿐗       7   58 %
+    sor        󿐊󿐔󿐃          4   57 %
+    qor        󿐝󿐔󿐃          4   57 %
+    qodaiin    󿐝󿐔󿐉󿐐󿐀󿐀󿐁     10   56 %
+    oteody     󿐔󿐣󿐆󿐔󿐉󿐗       5   56 %
+    olkaiin    󿐔󿐚󿐢󿐐󿐀󿐀󿐁      7   54 %
+    s          󿐊           19   53 %
+    r          󿐃           19   46 %
+    sair       󿐊󿐐󿐀󿐃         4   44 %
+    sar        󿐊󿐐󿐃         10   43 %
+    qotey      󿐝󿐔󿐣󿐆󿐗        5   42 %
+    lor        󿐚󿐔󿐃          8   40 %
+    ycheey     󿐗󿐌󿐏󿐆󿐆󿐗       4   40 %
+  paragraph ends (last 2 words), first paragraphs:
+    f58r    dy shedy             󿐉󿐗 󿐊󿐏󿐆󿐉󿐗
+    f58r    or aldar             󿐔󿐃 󿐐󿐚󿐉󿐐󿐃
+    f58r    s alchey             󿐊 󿐐󿐚󿐌󿐏󿐆󿐗
+    f58v    sheey shekealy       󿐊󿐏󿐆󿐆󿐗 󿐊󿐏󿐆󿐢󿐆󿐐󿐚󿐗
+    f58v    okeor sheey          󿐔󿐢󿐆󿐔󿐃 󿐊󿐏󿐆󿐆󿐗
+    f58v    ar chey              󿐐󿐃 󿐌󿐏󿐆󿐗
+    f58v    cher sarols          󿐌󿐏󿐆󿐃 󿐊󿐐󿐃󿐔󿐚󿐊
+    f103r   loty chedaraly       󿐚󿐔󿐣󿐗 󿐌󿐏󿐆󿐉󿐐󿐃󿐐󿐚󿐗
+    f103r   ol shedy             󿐔󿐚 󿐊󿐏󿐆󿐉󿐗
+    f103r   aiin otedy           󿐐󿐀󿐀󿐁 󿐔󿐣󿐆󿐉󿐗
+    f103r   qotey shkaiin        󿐝󿐔󿐣󿐆󿐗 󿐊󿐏󿐢󿐐󿐀󿐀󿐁
+    f103r   or aiin              󿐔󿐃 󿐐󿐀󿐀󿐁
+    f103r   shedy olor           󿐊󿐏󿐆󿐉󿐗 󿐔󿐚󿐔󿐃
+    f103r   chckhy shol          󿐌󿐏󿐌󿐢󿐏󿐗 󿐊󿐏󿐔󿐚
+    f103r   shey lotor           󿐊󿐏󿐆󿐗 󿐚󿐔󿐣󿐔󿐃
+
+# herbal: 247 paragraphs
+  i-run words at inside        1261/8275  = 15.2 %   shuffled mean 16.4 %, as high or higher 1.000
+  i-run words at line end       262/1361  = 19.3 %   shuffled mean 16.6 %, as high or higher 0.004
+  i-run words at line start     309/1603  = 19.3 %   shuffled mean 16.7 %, as high or higher 0.002
+  i-run words at paragraph end   64/247   = 25.9 %   shuffled mean 16.9 %, as high or higher 0.000
+  run lengths: i: 388 (20 %), ii: 1468 (77 %), iii: 40 (2 %); final n 1760, r 136
+  semis-like words (s alone, ss): 194 of 11486
+  words before an i-run word (count, share of that word's uses):
+    chan       󿐌󿐏󿐐󿐁         4   40 %
+    cthaiin    󿐌󿐣󿐏󿐐󿐀󿐀󿐁      4   36 %
+    qotol      󿐝󿐔󿐣󿐔󿐚        7   33 %
+    choty      󿐌󿐏󿐔󿐣󿐗        7   33 %
+    okchor     󿐔󿐢󿐌󿐏󿐔󿐃       4   33 %
+    ykar       󿐗󿐢󿐐󿐃         5   31 %
+    ckhey      󿐌󿐢󿐏󿐆󿐗        4   31 %
+    qokol      󿐝󿐔󿐢󿐔󿐚       10   30 %
+    or         󿐔󿐃          38   30 %
+    tar        󿐣󿐐󿐃          4   29 %
+    air        󿐐󿐀󿐃          4   29 %
+    chaiin     󿐌󿐏󿐐󿐀󿐀󿐁      11   28 %
+    otchol     󿐔󿐣󿐌󿐏󿐔󿐚       7   28 %
+    okol       󿐔󿐢󿐔󿐚         7   28 %
+    ykeey      󿐗󿐢󿐆󿐆󿐗        5   28 %
+  paragraph ends (last 2 words), first paragraphs:
+    f1v     sochey chokody       󿐊󿐔󿐌󿐏󿐆󿐗 󿐌󿐏󿐔󿐢󿐔󿐉󿐗
+    f1v     pol chodar           󿐡󿐔󿐚 󿐌󿐏󿐔󿐉󿐐󿐃
+    f2r     chol dan             󿐌󿐏󿐔󿐚 󿐉󿐐󿐁
+    f2r     daiin chcthy         󿐉󿐐󿐀󿐀󿐁 󿐌󿐏󿐌󿐣󿐏󿐗
+    f2v     cheor chodaiin       󿐌󿐏󿐆󿐔󿐃 󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁
+    f2v     chol dolody          󿐌󿐏󿐔󿐚 󿐉󿐔󿐚󿐔󿐉󿐗
+    f3r     ydar cholcthom       󿐗󿐉󿐐󿐃 󿐌󿐏󿐔󿐚󿐌󿐣󿐏󿐔󿐄
+    f3r     okeey qokeey         󿐔󿐢󿐆󿐆󿐗 󿐝󿐔󿐢󿐆󿐆󿐗
+    f3r     qokeeodal sam        󿐝󿐔󿐢󿐆󿐆󿐔󿐉󿐐󿐚 󿐊󿐐󿐄
+    f3r     or am                󿐔󿐃 󿐐󿐄
+    f3v     chodaly chom         󿐌󿐏󿐔󿐉󿐐󿐚󿐗 󿐌󿐏󿐔󿐄
+    f3v     y keam               󿐗 󿐢󿐆󿐐󿐄
+    f4r     okaiin cthy          󿐔󿐢󿐐󿐀󿐀󿐁 󿐌󿐣󿐏󿐗
+    f4r     daiin cthey          󿐉󿐐󿐀󿐀󿐁 󿐌󿐣󿐏󿐆󿐗
+    f4v     shokchy cphody       󿐊󿐏󿐔󿐢󿐌󿐏󿐗 󿐌󿐡󿐏󿐔󿐉󿐗
