@@ -530,6 +530,30 @@ Question from the main session: is a reversed alphabet (A with the last letter, 
 - Backward turn 0 is *exactly* the mirror (A–U, B–T, C–S …) of the main session's older "line before" reading (forward turn 1: 󿐢 k = F, 󿐣 t = M). Every backward placing mirrors one forward placing, so that these two belong together is a 1 in 17 matter: a hint, not proof.  
 - Not found: a ring or wheel whose letters run backwards, or Isidore's 17 letters listed in reverse. The reversed alphabet is attested as a *row under a row*, not as a ring.  
 
+## Letters beside a script's signs: values or only labels?  
+Backward turn 0 is weakened by the main session's own test: rank 20 of 34 (`probes/ring_vowel_homophones.py`). Its new idea: the ring lists the signs that stand at word edges, and Latin letters go with them only as labels. Is there a 15th-century table like that?  
+
+**Tables of foreign scripts: the Latin letters are meant as values**  
+- **Clm 14684, last leaf, verso (f. 100v)**, from St Emmeram in Regensburg, 15th century, [picture](https://www.digitale-sammlungen.de/en/view/bsb00086348?page=202). I read it from the picture: four alphabets, each sign with its Latin letter above.  
+  1. "Debossia": Cyrillic, *re-sorted by sound* into the Latin order (о under o, п under p, р under r, с under s, т under t). So the letters above are values.  
+  2. "Derassia": a second Slavic script, Glagolitic according to the [list of Glagolitic manuscripts](https://en.wikipedia.org/wiki/List_of_Glagolitic_manuscripts_(1400%E2%80%931499)). After z come signs for abbreviations. I cannot say whether its order is by sound.  
+  3. "kaldeorum": Chaldean.  
+  4. No name: invented-looking signs (circles, crosses, hooks), a to z, then again signs for abbreviations. It looks like a **secret alphabet** standing among the foreign ones, and it includes signs for abbreviations.  
+- Mandeville manuscripts: Latin letter on top, its name below, then the foreign sign (search summary).  
+- So this kind of table does **not** back "labels only".  
+
+**A cluster near the parchment in time and place** (from the same list; not checked further):  
+- Codex Gigas, Břevnov, 1385–1409; Beinecke MS 650, Austria or Bohemia, early 15th c.; Prague XI A 14, 1434; Prague M 125, 1442; Tegernsee, 1474 (listed as "CLM 188891", surely a misprint).  
+- **Sigmund Gotzkircher**, town physician of Munich 1440–1475: foreign alphabets on ff. 41–56v of a Latin manuscript in the University Library Munich (listed as quarto 1810; probably 4° Cod. ms. 810, which other sources connect with Gotzkircher). A physician with 16 leaves of alphabets: worth seeing.  
+
+**Real cases of labels without sound value**  
+- **Bede's lunar letters** (*De temporum ratione* 23): the alphabet a–u runs through the whole calendar year, three times in 59 days: plain (a), with a dot after (a.), with a dot before (.a), the last run without u. A letter there means only "this day", and one looks up the moon's age. In use since at least the calendar of Willibrord (about 703–717). [Wallis's translation](https://dokumen.pub/bede-the-reckoning-of-time-9780853236931-0853236933.html)  
+  Nearest to the ring in kind: **a run of letters repeated several times round a cycle as position marks**. The number does not fit (59 or 20, not 17 × 4 = 68).  
+- **Grosseteste's index**: 440 topics, each with its own invented sign, put in the margins of books and listed in a key (Lyon 414, 13th c.). Signs that stand for matters, not sounds. [Description](https://indexhistory.wordpress.com/2016/04/13/robert-grossetestes-symbolic-search-engine/)  
+- Lull's wheels: letters B–K stand for concepts (see above).  
+
+**Result:** letters or signs as pure labels are well attested, in calendars, indexes and wheels, but not in script tables. A ring that repeats its signs four times is closer to a calendar or wheel than to an abecedary.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
