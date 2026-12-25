@@ -1,94 +1,53 @@
-#!/usr/bin/env python3
-"""Gallows open a word after -y in Currier A, after -l in Currier B (link_cells). Does the swap follow the hand or the section?
-observed/expected of -y|gallows and -l|gallows, 90 % range from pages drawn with return; once for all spaces and once
-without the doubtful ones (comma in the transcription). Beside it the same signs joined in one word (lk, lt; yk, yt),
-for l|k may be a word with lk that got a space. Stricter views: without first lines of paragraphs (rich in gallows),
-and only after words of 3+ signs (no lone y, ol, al)."""
-import random
+"""Are f and p two forms of one letter, as the f57v ring (place 9: f in two copies, p in two) suggests?
+Swap one gallows for another in every word type and count how often the swapped form is also a word.
+k and t serve as controls; the rate is shown raw and divided by how many word types hold the target sign."""
 import sys
-from collections import defaultdict
+from collections import Counter
 
-from repeat_pool import SEED
-from seed_words import SIGN
-from voynich_corpus import CORPUS, GAP_MARK, LINE, clean, tokens
+from voynich_corpus import tokens
 
-GALLOWS = "ktpf"
-ENDINGS = "yl"
-LONG = 3
-MIN_PAIRS = 400
-DRAWS = 1000
-RANGE = (0.05, 0.95)
+GALLOWS = "kftp"
+SHOWN = 25
+MIN_COUNT = 1
 
 
-def doubtful_words():
-    """(folio, line, place) of words with a doubtful space before them"""
-    found = set()
-    for raw in CORPUS.read_text().splitlines():
-        if not (line := LINE.match(raw)):
-            continue
-        folio, number, *_, text = line.groups()
-        place = 0
-        for certain in clean(text).replace(GAP_MARK, ".").split("."):
-            for i, word in enumerate(w for w in certain.replace(" ", ",").split(",") if w):
-                if i:
-                    found.add((folio, int(number), place))
-                place += 1
+def word_counts(paragraph_first=None):
+    counts = Counter()
+    for t in tokens():
+        if t.locus == "P" and (paragraph_first is None or t.para_start == paragraph_first):
+            counts[t.word] += 1
+    return counts
+
+
+def swaps(source, target, words, everywhere):
+    found = []
+    for word, n in words.items():
+        if source in word and n >= MIN_COUNT:
+            swapped = word.replace(source, target)
+            if swapped in everywhere:
+                found.append((word, n, swapped, everywhere[swapped]))
     return found
 
 
-def pairs_by_page(wanted):
-    """group -> page -> [(last sign, first sign)]"""
-    lines, groups = defaultdict(list), defaultdict(lambda: defaultdict(list))
-    for t in tokens():
-        lines[t.folio, t.line].append(t)
-    for (folio, number), words in lines.items():
-        if words[0].locus != "P":
-            continue
-        for i, (a, b) in enumerate(zip(words, words[1:]), 1):
-            if not b.after_gap and wanted((folio, number, i), a):
-                groups[f"hand {a.H}, {a.L}, {a.I}"][folio].append((SIGN.findall(a.word)[-1], SIGN.findall(b.word)[0]))
-    return groups
-
-
-def lift(pairs, ending):
-    after = [b in GALLOWS for a, b in pairs if a == ending]
-    overall = sum(b in GALLOWS for _, b in pairs) / len(pairs)
-    return sum(after) / len(after) / overall if after and overall else 0.0
-
-
-def spread(pages, ending, rng):
-    pages = list(pages.values())
-    values = sorted(lift([p for page in rng.choices(pages, k=len(pages)) for p in page], ending) for _ in range(DRAWS))
-    return [values[int(q * DRAWS)] for q in RANGE]
-
-
 def main():
-    rng = random.Random(SEED)
-    doubtful = doubtful_words()
-    views = {"all spaces": lambda place, before: True,
-             "certain spaces": lambda place, before: place not in doubtful,
-             "no first lines": lambda place, before: not before.para_start,
-             "after 3+ signs": lambda place, before: len(SIGN.findall(before.word)) >= LONG}
-    words = defaultdict(list)
-    for t in tokens():
-        if t.locus == "P":
-            words[f"hand {t.H}, {t.L}, {t.I}"].append(t.word)
-    for title, wanted in views.items():
-        print(f"{title:18}{'pages':>6}{'pairs':>7}{'gallows first':>15}" + "".join(f"{'-' + e + '|gallows':>22}{'n':>5}" for e in ENDINGS)
-              + "".join(f"{'joined ' + e + 'k,' + e + 't':>15}" for e in ENDINGS))
-        for name, pages in sorted(pairs_by_page(wanted).items()):
-            pairs = [p for page in pages.values() for p in page]
-            if len(pairs) < MIN_PAIRS:
-                continue
-            cells = f"{name:18}{len(pages):6}{len(pairs):7}{sum(b in GALLOWS for _, b in pairs) / len(pairs):15.1%}"
-            for ending in ENDINGS:
-                low, high = spread(pages, ending, rng)
-                cells += f"{lift(pairs, ending):9.2f} ({low:4.2f}-{high:4.2f}){sum(a == ending and b in GALLOWS for a, b in pairs):5}"
-            for ending in ENDINGS:
-                joined = sum(ending + g in w for w in words[name] for g in "kt")
-                cells += f"{joined / len(words[name]):15.1%}"
-            print(cells)
-        print()
+    everywhere = word_counts()
+    firsts = word_counts(paragraph_first=True)
+    holders = {g: sum(g in w for w in everywhere) for g in GALLOWS}
+    print("word types holding each gallows:", holders)
+    for name, words in (("all paragraph words", everywhere), ("paragraph-first lines", firsts)):
+        print(f"\n## {name}")
+        for source in GALLOWS:
+            total = sum(source in w for w in words)
+            row = []
+            for target in GALLOWS:
+                if target != source:
+                    hits = len(swaps(source, target, words, everywhere))
+                    row.append(f"{source}→{target} {hits}/{total} = {hits / total:.0%} (per 1000 target types {1000 * hits / total / holders[target]:.1f})")
+            print("  " + "   ".join(row))
+    for source, target in (("p", "f"), ("f", "p"), ("p", "k"), ("p", "t")):
+        found = sorted(swaps(source, target, firsts, everywhere), key=lambda f: -f[1] * f[3])
+        print(f"\n## paragraph-first {source}→{target}, commonest pairs: " +
+              ", ".join(f"{w} {n} ~ {s} {m}" for w, n, s, m in found[:SHOWN]))
 
 
 if __name__ == "__main__":
