@@ -1,0 +1,45 @@
+
+u → an
+  u:      9 uses: start  11% mid   0% end  88%
+  an:    122 uses: start   4% mid   2% end  92%
+  3 of 8 word types become known words: du→dan (19), u→an (5), tu→tan (1)
+
+u → a
+  u:      9 uses: start  11% mid   0% end  88%
+  a:  14829 uses: start  14% mid  84% end   0%
+  2 of 8 word types become known words: u→a (12), du→da (12)
+
+g → d
+  g:    154 uses: start  10% mid   6% end  83%
+  d:  13215 uses: start  27% mid  67% end   4%
+  31 of 125 word types become known words: g→d (67), cheg→ched (18), okegal→okedal (10), chog→chod (9), og→od (8), oteeg→oteed (8), qokeg→qoked (7), qokeog→qokeod (7)
+
+j → d
+  j:     14 uses: start  14% mid  57% end  28%
+  d:  13215 uses: start  27% mid  67% end   4%
+  7 of 13 word types become known words: arojy→arody (12), chetejy→chetedy (4), cthoj→cthod (3), jajy→dady (2), cheojam→cheodam (2), aiijy→aiidy (1), ajam→adam (1)
+
+z → k
+  z:      9 uses: start  22% mid  66% end  11%
+  k:  11095 uses: start  11% mid  87% end   0%
+  2 of 9 word types become known words: zar→kar (59), olz→olk (1)
+
+z → m
+  z:      9 uses: start  22% mid  66% end  11%
+  m:   1071 uses: start   1% mid   3% end  95%
+  1 of 9 word types become known words: azg→amg (1)
+
+b → y
+  b:     15 uses: start   0% mid   0% end 100%
+  y:  17919 uses: start  11% mid   2% end  86%
+  12 of 13 word types become known words: cheeb→cheey (185), ykeeb→ykeey (57), qokeeeb→qokeeey (28), ctheeb→ctheey (15), cheeeb→cheeey (9), oteeeb→oteeey (7), tcheeb→tcheey (6), sheeeb→sheeey (5)
+
+x → k
+  x:     41 uses: start  51% mid  29% end  19%
+  k:  11095 uses: start  11% mid  87% end   0%
+  11 of 30 word types become known words: oxar→okar (140), xar→kar (59), xol→kol (38), xor→kor (26), x→k (16), chxar→chkar (11), ox→ok (10), xoiin→koiin (5)
+
+v → d
+  v:     15 uses: start  73% mid   0% end  26%
+  d:  13215 uses: start  27% mid  67% end   4%
+  4 of 5 word types become known words: vor→dor (68), v→d (67), vo→do (16), vs→ds (2)
