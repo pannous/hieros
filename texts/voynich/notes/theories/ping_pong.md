@@ -25,7 +25,24 @@ The main session found that word bodies form a grid of consonant × stroke-vowel
 - **Source:** Giovanni Bianco's letter to the Duke of Milan (1466) uses them across word limits: c-i-g-o-ed-ar-el-af-ig-l-i-ad = "cioè dare la figlia d…".  
 - **Fits:** place and date; the main session's idea that the real unit is ending + space + prefix; Cham's conclusion that 󿐔󿐚 ol, 󿐔󿐃 or, 󿐐󿐚 al, 󿐐󿐃 ar act as single units.  
 - **Against:** diplomatic ciphers with many arbitrary signs (237 reported for Bianco's key); that alone would not give such repetitive text.  
-- Test asked of the main session: these pairs as one sign each, spaces dropped; does the text move toward Latin? Control: Latin or Megenberg enciphered the same way.  
+- **Tested by the main session** (`probes/vc_units.py`): the link across the word limit does not shrink in the Voynich (+0.167 → +0.181 bits), but Bavarian written with such signs reaches the same strength (+0.203), so the link is no longer stronger than any language. Not yet compared with random merges. The next-sign entropy h2 rises from 2.53 to 3.03, still about 0.9 below Latin and Bavarian.  
+
+## ★ Recipes: repetitive vocabulary, but never repeated neighbours  
+Question: could formulas ("nim … vnd …", "item") make a text as repetitive as the Voynich? Measured on 15th-c. German cookery books (CoReMA) with `probes/recipe_repetition.py`, windows of 3000 words; in brackets the same words in stirred order.  
+
+| text | different words | ten commonest | same word twice running | near twin next |  
+|---|---|---|---|---|  
+| Voynich | 1180 | 17 % | 0.86 % (0.40) | 2.24 % (1.12) |  
+| Latin | 1209 | 22 % | 0.12 % (0.92) | 0.10 % (0.05) |  
+| Bavarian (Megenberg) | 1075 | 26 % | 0.21 % (0.66) | 0.12 % (0.03) |  
+| most 15th-c. recipe books | 530–970 | 23–35 % | 0.04–0.3 % (0.7–2.4) | 0–0.2 % |  
+
+Near twin = one letter changed, words of four or more letters.  
+- **No.** Recipes have fewer different words than the Voynich, yet avoid repeating a word at once. The Voynich does it twice as often as chance, in Currier A and B alike. The oddity is the order, not the vocabulary.  
+- **For any cipher:** a fixed key for letters or words keeps the low rate of the plain text, so it cannot be the whole story. The cipher must make different neighbours look alike.  
+- One recipe book (er2) reaches 0.91 % repeats, apparently copying slips ("macht macht"); near twins stay at 0.21 %.  
+- Commonest recipe words: vnd (often 9–12 %), ein, in, das, es, die, mit, so, von, nym. No Voynich word gets above 2.3 % overall (󿐉󿐐󿐀󿐀󿐁 daiin).  
+- Limits: cookery, not medicine; no downloadable 15th-c. German Arzneibuch or full Latin Antidotarium found.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
@@ -50,3 +67,4 @@ The main session found that word bodies form a grid of consonant × stroke-vowel
 - Tomokiyo, Italian Cryptography: https://cryptiana.web.fc2.com/code/italian.htm ; post of 2026-11-20: http://cryptiana.blogspot.com/  
 - Bianco key, sign count: https://fofr.ai/bianco-1466-cipher (from a search summary)  
 - Cham, Curve-Line System (2014): https://briancham1994.com/2014/12/17/curve-line-system/  
+- CoReMA, Cooking Recipes of the Middle Ages (CC BY 4.0): https://gams.uni-graz.at/context:corema  
