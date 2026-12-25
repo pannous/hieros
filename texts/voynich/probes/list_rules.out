@@ -59,6 +59,22 @@ f103r paragraphs (18): pchedal pocharal daroal podar dshol polchedy pcheam tchok
   join e-runs: 8, random 2.7, as few 0.999, as many 0.001; in f100r, f101v: none
   join in and iin: 0, random 0.2, as few 0.807, as many 1.000; in f100r, f101v: none
 
+## Line ends and paragraph ends
+  all words, first (4104): other 99.7%  -am 0.3%
+  all words, last but one (4045): other 98.6%  -am 1.4%
+  all words, line end, full line (3267): other 86.4%  -am 13.6%
+  all words, line end, room left (123): other 92.7%  -am 7.3%
+  all words, middle (22791): other 99.5%  -am 0.5%
+  all words, paragraph end, full line (292): other 92.5%  -am 7.5%
+  all words, paragraph end, room left (448): other 94.2%  -am 5.8%
+  l/r stems, first (1468): bare 96.8%  y 1.7%  s 0.7%  dy 0.7%  am 0.1%
+  l/r stems, last but one (1350): bare 93.3%  y 3.6%  dy 2.3%  s 0.7%  am 0.1%
+  l/r stems, line end, full line (1086): bare 60.4%  y 20.3%  dy 8.6%  am 7.9%  s 2.9%
+  l/r stems, line end, room left (39): bare 56.4%  y 25.6%  dy 10.3%  s 5.1%  am 2.6%
+  l/r stems, middle (7532): bare 94.9%  y 2.9%  dy 1.4%  s 0.6%  am 0.1%
+  l/r stems, paragraph end, full line (75): bare 61.3%  y 28.0%  dy 8.0%  am 2.7%
+  l/r stems, paragraph end, room left (123): bare 69.1%  y 20.3%  dy 4.9%  am 3.3%  s 2.4%
+
 ## Latin for comparison: how much the four commonest last letters cover
   genesis.html (20842): 65%, s 21%, m 19%, t 14%, e 10%, i 9%, a 6%, o 5%, r 5%
   isaiah.html (19781): 64%, s 23%, m 18%, t 14%, e 10%, i 9%, a 8%, r 5%, o 5%

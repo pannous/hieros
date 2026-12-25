@@ -24,6 +24,8 @@ LATIN = Path(__file__).parent / "data" / "latin"
 ROUNDS = 5000
 MIN_LIST = 8
 MIN_SIGNS = 3
+SHORT_LINE = 0.7  # signs, as a share of the page's median line: room was left at the right
+L_R_STEM = re.compile(r".*[lr](y|dy|am|s)?")
 SEED = 17
 RULES = {
     "drop the last sign": lambda w: w[:-1],
@@ -176,12 +178,36 @@ def rules(lists):
               + ("" if rule is None else "; in f100r, f101v: " + (", ".join("=".join(p) for p in collapsing_pairs(small, rule)) or "none")))
 
 
+
+def line_ends(_lists):
+    """is the ending chosen by the end of a paragraph, of any line, or by a lack of room?"""
+    lines, lengths, shares = defaultdict(list), defaultdict(list), defaultdict(Counter)
+    for t in tokens():
+        if t.locus == "P":
+            lines[t.folio, t.line].append(t)
+    for (folio, _), words in lines.items():
+        lengths[folio].append(sum(len(t.word) for t in words))
+    for (folio, _), words in lines.items():
+        usual = sorted(lengths[folio])[len(lengths[folio]) // 2]
+        room = "room left" if sum(len(t.word) for t in words) < SHORT_LINE * usual else "full line"
+        end = "paragraph end" if any(t.para_end for t in words) else "line end"
+        places = ["first"] + ["middle"] * (len(words) - 3) + ["last but one"]
+        for t, place in zip(words, places[:len(words) - 1] + [f"{end}, {room}"]):
+            if stem := L_R_STEM.fullmatch(t.word):
+                shares["l/r stems", place][stem[1] or "bare"] += 1
+            shares["all words", place]["-am" if t.word.endswith("am") else "other"] += 1
+    print("\n## Line ends and paragraph ends")
+    for (group, place), count in sorted(shares.items()):
+        total = sum(count.values())
+        print(f"  {group}, {place} ({total}): " + "  ".join(f"{k} {n / total:.1%}" for k, n in count.most_common()))
+
+
 def main():
     lists = entries()
     for name, key in LISTS.items():
         print(f"{name} ({len(lists[key])}): " + " ".join(lists[key]))
     print()
-    for part in (endings, after_a, pieces, inventory, order, circle_pages, rules, latin_endings):
+    for part in (endings, after_a, pieces, inventory, order, circle_pages, rules, line_ends, latin_endings):
         part(lists)
 
 

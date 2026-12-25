@@ -869,6 +869,23 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 - **For the key (C):** after l or r, at a line end or in a label, try the word without y, dy, am.  
 - **Limits:** only for these stems. Over all words -y does not rise at the line end (38 % against 45 % in the middle), so the y of 󿐌󿐏󿐆󿐉󿐗 chedy or 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey is another matter. The common short words ol, ar, or carry most of the bare cases; a count per stem is still to come.  
 
+**★ A pause in speech, or a form at the end of the line?** (all 11,646 words with a body in l or r: main session, `probes/ending_choice.py`; full and short lines: `probes/list_rules.py`)  
+
+| place | bare | + y | + dy | + am |  
+|---|---|---|---|---|  
+| middle of a line | 96 % | 3 % | 1 % | 0 % |  
+| before a drawing gap | 75 % | 13 % | 8 % | 0 % |  
+| line end | 68 % | 17 % | 7 % | 6 % |  
+| paragraph end | 69 % | 23 % | 5 % | 1 % |  
+| label | 63 % | 24 % | 7 % | 4 % |  
+
+- The rule holds stem by stem: 󿐢󿐐󿐃 kar is bare 99 % in the middle and 50 % at the line end, 󿐉󿐐󿐚 dal 88 and 61 %, 󿐣󿐔󿐚 tol 92 and 29 %.  
+- **A drawing gap does not decide between the two** (my question was badly put): a gap is also an edge for the pen.  
+- **Paragraph ends do.** In running prose a line breaks anywhere, so a spoken pause should show much more at paragraph ends than at ordinary line ends. It does not: 69 and 68 % bare.  
+- **Reading (C):** the form belongs to the **end of the written line** or to a word standing alone, like a final form of a letter. It is a spoken pause only if each line is a unit of its own, as in verse or a list of entries.  
+- **󿐐󿐄 am behaves differently: it marks a line that goes on.** Over all words it closes 13.6 % of full lines inside a paragraph, but 7.5 % of full lines at a paragraph end (5.8 % where room is left), against 0.5 % in the middle of a line. Candidate (C): a sign for "the text continues", or a squeezed form at the margin; the 4 % in labels speak against the first. y and dy after l or r come just as often where room is left, so lack of room does not explain them.  
+- **For the key (C):** read 󿐉󿐐󿐚 dal and 󿐉󿐐󿐚󿐗 daly as one word first. That they are one word is likely, not shown: place explains only part, and one third of the words at the line end carry the ending, two thirds do not.  
+
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
 **f103r closes like a circle (C, seen afterwards, one case):** paragraph 18 opens with the same word as paragraph 1, 󿐡󿐌󿐏󿐆󿐉󿐐󿐚 pchedal, a word found only 5 times in the manuscript. Of 38 pages with five or more paragraphs it is the only one. So 18 = 17 + the first one again, like Isidore's cipher that returns to a after z. Against: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey also opens two of the paragraphs, so only 16 openings differ; with two such pairs, the chance that one is first and last is about 1 in 75.  
