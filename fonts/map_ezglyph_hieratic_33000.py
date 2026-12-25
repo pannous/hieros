@@ -63,6 +63,8 @@ DRAWN_ELSEWHERE = {
     0x133E5: "D40",  # Z2
     0x133EA: "uniF763",  # Z3
 }
+# EZGlyph classes 140 signs as combining marks, which text engines draw with zero width.
+MARK_TABLES = ("GDEF", "GPOS", "GSUB")
 NUMERAL_GLYPHS_START = 0xF8B1  # EZGlyph's 1; + 0x10 per power of ten
 HIEROGLYPHIC_UNITS = (0x133FA, 0x13386, 0x13362, 0x131BC)  # 1, 10, 100, 1000; the multiples follow each
 
@@ -443,6 +445,8 @@ def map_font(
 
     zero_width_fix_count = fix_zero_width_encoded_glyphs(font, cmap)
     font["cmap"].tables = [make_format_12_cmap(cmap)]
+    for table in MARK_TABLES:
+        del font[table]
     set_font_names(font)
     font.save(output_path)
     return matched, original_append_count, zero_width_fix_count
