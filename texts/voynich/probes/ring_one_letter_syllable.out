@@ -18,27 +18,27 @@
   94.5% of the words split without loss, the rest left out
 ======== Latin: real text scores letters -3.05, Latin syllables -3.99
 
-### word kind = syllable (150 commonest kinds, rest dropped): 150 pieces, -5.89
-  I·TU·A·A·TU·I·LI·TE·I·I·NE·A·I·I·ET·A·E·NI·I·A·E·I·I·U·I·A·ET·US·SI·E·LI·SI·U·IN·U·IN·A·I·I·QUI·A·I·LI·TU·LI·TU·TU·ME·IN·NI·A·SI·I·IN·I·A·A·A·E·U·I·I·
-  tedy=A chedy=I toin=A l=A chey=I tol=ET tey=A lchedy=I tor=A ty=I doin=I r=A chcthy=ME dol=I checthy=I lchey=I oin=I soin=U dor=U dy=LI cheol=ME chety=I ltedy=A fchedy=DE ltoin=I chol=A sol=E tchedy=I ly=I y=I
+### word kind = syllable (60 commonest kinds, rest dropped): 60 pieces, -7.09
+  BI·TA·TA·FI·O·O·O·TA·O·TE·E·BUS·DI·TIS·BUS·AM·TE·QUI·LI·DE·E·RUM·NE·RUM·QUI·SA·UM·SE·O·CU·DE·NI·NE·FI·DE·RUM·AM·O·DE·TA·DE·SU·PE·O·O·O·ME·E·TIS·TE·O·E
+  tedy=I chedy=A toin=ET l=ME chey=O tol=E tey=DE lchedy=U tor=TU ty=DI doin=TE r=RI chcthy=RE dol=NI lchey=US checthy=IS oin=LI soin=TI dor=QUI dy=NE chety=AM cheol=NON ltedy=AD ltoin=IN fchedy=TUR chol=TA sol=SU tchedy=BI ly=SI y=TEM
 
-### word kind = syllable (150 commonest kinds, rest dropped), read backwards: 150 pieces, -5.52
-  IN·IN·I·U·A·U·I·U·I·A·I·U·I·I·U·I·U·I·E·U·I·U·DI·U·AM·I·U·I·I·IN·AM·I·I·U·I·I·IN·NI·AM·I·IN·DE·U·AM·I·I·U·I·U·I·E·AM·I·I·I·U·A·U·U·I·U·US·I·A·I·NI·U·I
-  tedy=I chedy=U toin=I l=I chey=U tol=I tey=I lchedy=A tor=DI ty=U doin=A r=U chcthy=U dol=I checthy=U lchey=U oin=U soin=I dor=U dy=U cheol=A chety=E ltedy=DE fchedy=I ltoin=I chol=U sol=AM tchedy=IN ly=U y=E
+### word kind = syllable (60 commonest kinds, rest dropped), read backwards: 60 pieces, -7.04
+  I·A·IN·A·E·TU·DE·OS·E·A·I·DE·CUM·I·A·ME·RA·UM·BI·A·LI·UM·I·A·E·I·IS·TIS·I·ME·A·I·IS·DO·I·IS·QUI·A·RUM·I·I·BI·TU·I·RA·RUM·I·DE·I·DI·O·A·U·A·BI·DO·NA·RI
+  tedy=I chedy=A toin=ME l=ET chey=O tol=E tey=DE lchedy=DI tor=LI ty=TU doin=IN r=NE chcthy=RE dol=U lchey=CUM checthy=UM oin=MI soin=BI dor=TI dy=AM chety=RA cheol=TE ltedy=QUI fchedy=US ltoin=NON chol=AD sol=RUM tchedy=IS ly=SI y=TUR
 
-### Latin check for: word kind = syllable (150 commonest kinds, rest dropped): 150 pieces, -5.83, units right 5%
-  RE·E·U·O·LI·E·I·E·NI·TE·I·E·DE·I·E·O·E·I·E·A·A·E·RE·A·E·U·A·I·E·E·I·E·I·US·AM·I·U·U·A·RE·I·LI·E·AM·O·E·O·A·E·AM·I·I·A·QUI·U·I·A·E·AM·I·I·LI·U·ET·I·ET·
+### Latin check for: word kind = syllable (60 commonest kinds, rest dropped): 60 pieces, -5.75, units right 99%
+  ET·TA·RI·A·ET·A·ET·TE·A·MI·NA·ET·A·ET·CU·ET·DO·ET·U·IT·ET·ET·E·SU·AU·I·O·DO·RE·ET·NA·NI·CU·ET·TI·NE·CA·I·TI·UM·ET·CI·A·RA·LI·CI·LI·CI·UM·MI·QUE·U·I·RI
 
 ======== Bavarian: real text scores letters -2.87, Bavarian syllables -4.37
 
-### word kind = syllable (150 commonest kinds, rest dropped): 150 pieces, -4.35
-  E·E·A·A·I·I·SEL·A·I·I·E·A·I·I·I·U·I·A·A·I·I·I·I·I·E·I·I·O·A·A·A·A·I·O·U·O·A·I·I·I·I·I·A·A·HAIZT·A·I·I·O·BER·I·A·I·O·I·I·A·I·A·U·I·I·I·A·O·I·I·I·I·A·I·
-  tedy=I chedy=I toin=A l=A chey=I tol=I tey=I lchedy=I tor=I ty=A doin=I r=A chcthy=A dol=I checthy=I lchey=A oin=E soin=I dor=I dy=A cheol=I chety=I ltedy=I fchedy=A ltoin=LI chol=A sol=A tchedy=E ly=I y=A
+### word kind = syllable (60 commonest kinds, rest dropped): 60 pieces, -7.52
+  LI·DE·DE·NIHT·SI·SI·SI·DE·SI·ER·O·ZEN·UND·SO·ZEN·DEM·ER·NE·EZ·E·O·AUCH·DIE·AUCH·NE·TER·CHEN·KEN·SI·GEL·E·RE·DIE·NIHT·E·AUCH·DEM·SI·E·DE·E·UN·WAN·SI·SI
+  tedy=A chedy=DER toin=IN l=DAZ chey=SI tol=O tey=E lchedy=I tor=AN ty=UND doin=ER r=MAN chcthy=DEN dol=RE lchey=U checthy=SICH oin=EZ soin=VON dor=NE dy=DIE chety=DEM cheol=AIN ltedy=BER ltoin=IST fchedy=BE chol=DE sol=UN tchedy=LI ly=GE y=BEN
 
-### word kind = syllable (150 commonest kinds, rest dropped), read backwards: 150 pieces, -4.44
-  I·I·A·A·I·A·I·I·I·I·I·A·A·I·U·A·A·A·E·I·U·A·I·I·EN·A·A·I·A·U·E·A·A·A·I·A·U·I·U·A·U·I·A·A·A·A·ME·U·I·A·E·A·A·I·A·ME·I·A·A·I·A·E·U·DER·I·I·I·U·A·I·A·I·A
-  tedy=A chedy=A toin=A l=A chey=A tol=I tey=I lchedy=I tor=I ty=I doin=I r=I chcthy=I dol=I checthy=I lchey=U oin=I soin=U dor=E dy=I cheol=A chety=E ltedy=I fchedy=I ltoin=I chol=I sol=A tchedy=U ly=A y=A
+### word kind = syllable (60 commonest kinds, rest dropped), read backwards: 60 pieces, -7.54
+  A·DAZ·MIT·DAZ·ER·DEN·E·TEN·ER·DAZ·A·E·I·A·DAZ·IN·AUF·UND·MAN·DAZ·EZ·UND·A·DAZ·ER·A·DEM·NEN·A·IN·DAZ·A·DEM·SINT·A·DEM·DE·DAZ·BE·A·A·MAN·DEN·A·AUF·BE·A·
+  tedy=A chedy=DAZ toin=IN l=SI chey=DER tol=ER tey=E lchedy=AN tor=EZ ty=DEN doin=MIT r=RE chcthy=DIE dol=IST lchey=I checthy=UND oin=GE soin=MAN dor=O dy=SEI chety=AUF cheol=U ltedy=DE fchedy=NE ltoin=SICH chol=NIHT sol=BE tchedy=DEM ly=AIN y=DES
 
-### Bavarian check for: word kind = syllable (150 commonest kinds, rest dropped): 150 pieces, -4.64, units right 0%
-  A·I·A·LI·A·I·I·A·O·A·E·A·I·I·I·A·I·A·HAIZT·E·E·A·A·A·I·A·I·A·RI·I·A·A·I·A·I·A·A·I·I·I·A·I·A·I·A·A·E·E·A·I·I·A·E·A·I·E·I·A·E·A·A·A·I·I·A·E·A·E·I·U·I·I·
+### Bavarian check for: word kind = syllable (60 commonest kinds, rest dropped): 60 pieces, -7.52, units right 15%
+  SI·GE·GEN·VON·I·DER·AIN·VER·TER·GE·GEN·BE·DAZ·SO·SEI·E·DES·UN·UND·BEN·WAN·DER·DEN·GE·GEN·U·SAM·DES·GE·GEN·GE·GEN·UN·GES·WAN·DEN·DAZ·NIHT·ER·NE·NIHT·ZE
 

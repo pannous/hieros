@@ -19,7 +19,7 @@ from word_kinds import STEPS as KIND_STEPS
 from voynich_corpus import tokens
 
 LENGTH, STEPS, STARTS, SEED, SHOWN, TOP_WORDS = 6000, 60000, 3, 1, 150, 60
-MAX_PIECES, WORKERS, TOP_KINDS, TOP_SYLLABLES, REAL_OFFSET = 200, 8, 150, 150, 30000
+MAX_PIECES, WORKERS, TOP_KINDS, TOP_SYLLABLES, REAL_OFFSET = 200, 8, 60, 60, 30000
 LETTERS = "ABCDEFGHIKLMNOPQRSTUWXZ"
 GLYPHS = re.compile(r"c[ktpf]h|[cs]h|[ktpf]|e+|i*n|i*r|qo|@\d+;|.")
 GALLOWS = re.compile(r"c[ktpf]h|[ktpf]")
@@ -71,13 +71,21 @@ def solve(job):
     rng, choices = random.Random(seed), CHOICES[choice_name]
     kinds = sorted(set(pieces))
     key = {k: rng.choice(choices) for k in kinds}
+    one_to_one = choice_name != "letters"  # syllables: many-to-one keys collapse onto a few frequent syllables
+    if one_to_one:  # start from frequency rank, move by swapping two pieces' syllables
+        ranked = [k for k, _ in Counter(pieces).most_common()]
+        key = {k: choices[i] for i, k in enumerate(ranked)}
     scale = (target, choice_name)
     read = lambda: [key[p] for p in pieces]
     now = best = score(read(), scale)
     best_key = dict(key)
     for step in range(STEPS):
-        kind = rng.choice(kinds)
-        old, key[kind] = key[kind], rng.choice(choices)
+        kind, other = rng.sample(kinds, 2)
+        old = key[kind], key[other]
+        if one_to_one:
+            key[kind], key[other] = key[other], key[kind]
+        else:
+            key[kind] = rng.choice(choices)
         new = score(read(), scale)
         heat = 0.05 * (1 - step / STEPS) + 1e-4
         if new >= now or rng.random() < math.exp((new - now) / heat):
@@ -85,7 +93,7 @@ def solve(job):
             if now > best:
                 best, best_key = now, dict(key)
         else:
-            key[kind] = old
+            key[kind], key[other] = old
     return name, target, best, best_key
 
 
