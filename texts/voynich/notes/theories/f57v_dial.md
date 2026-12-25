@@ -256,3 +256,14 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 - Missing values: 8, 9, 60 (Ξ), 90 (ϙ), 400 (Υ).  
 - Not a sexagesimal system: there is no 60.  
 - The tens i / ii / iii (an, ain, aiin) are additive strokes. That works like Babylonian 10-wedges, Egyptian 𓎆𓎆𓎆 or Roman XXX.  
+
+### y 󿐗 = Ρ = 100 and the 100-coil (user, 2026-12-25)  
+- The ring place of y is Ρ, which is 100 as a Greek number.  
+- The user lines up shapes that all look alike: 𓅱 G43 ≈ 𓍢 V1 ≈ 𓏲 Z7 ≈ 𐢯 ≈ ρ, and they look like 󿐗.  
+  - 𓍢 V1, the coil of rope, is the Egyptian hieroglyph for 100.  
+  - 𐢯 is Unicode NABATAEAN NUMBER ONE HUNDRED.  
+  - 𓏲 Z7 is the cursive coil that stands for the quail chick 𓅱 (w).  
+- History: ρ gets its value 100 from its place in the alphabet. Its shape comes from Phoenician resh (a head), not from the Egyptian coil, so the likeness to ρ is probably convergent.  
+- Coptic Egypt wrote 100 as ρ, so an Egyptian reader saw the same curl for 100 across the scripts.  
+- The Voynich scribe needed only the shape. A 9-like curl at the 100 place fits either way.  
+- Untested: y is the commonest word-final sign. Is there anything number-like about the words that end in it?  
