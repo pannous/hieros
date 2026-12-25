@@ -141,3 +141,8 @@ If ∟ is a borrowed L, the text should still spell 兩 "two" (also the weight �
 - With d = N covering l (n and l merge in Min, Gan, Sichuan and Nanjing): dchdy 9 (兩), dody 7 (龍).  
 - Against: in our key ch after a consonant marks aspiration, so lchdy may be lʰ + rhyme rather than l + iaŋ. And free l (189×) is too frequent and too short to be a clean onset.  
 - Status: (U) lchdy for 兩 is the best spelling found, at a fitting frequency for a recipe weight. Next: does lchdy stand next to number words or near the 錢 candidates (kaiin)?  
+
+## Places 4 and 12, both transcribed r, are drawn differently (C by eye, all four copies, 2026-12-25; probes/data/ring_eye/slots_4_12_16_17.png)  
+- **Place 4:** a closed "2" in one stroke in all four copies. The head curls round into the stem and the foot runs on without a lift: the plain 󿐃 r of the text.  
+- **Place 12:** in all four copies, a separate head, a small hook or curl, sits above a "<"-shaped foot. Where the two meet there is only a thin hairline, or a gap (copies 1 and 4). That is two pen movements, as in 󿐊 s, which is r with an extra lead-in stroke on top.  
+- So the ring itself backs the r/s split of the key (r = place 4, s = place 12): the transcription's two r's are not the same sign. Still to check: whether the head of place 12 has the same form as the head of s in running text on the same page.  
