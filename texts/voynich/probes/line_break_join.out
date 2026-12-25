@@ -11,3 +11,9 @@ Last word + next line's first word (also with -am/-y/-dy taken off) exists as a 
   bare l/r      5.8% /  5.8% of   678   e.g. dar|or ar|ol or|y ol|daiin al|daiin ol|daiin dal|shdy ol|sain
   -am          21.9% / 20.9% of   452   e.g. am|yteey cham|ochor otcham|daiin odam|or kam|or ckham|or am|qotchor kam|sho
   l/r + y/dy   12.3% / 11.1% of   326   e.g. choldy|sho daly|daiin ldy|shedy daly|or choly|daiin daldy|o oly|daiin opaldy|daiin
+
+qo- after -y and after -l/-r/-n, inside the line and across a drawing gap (expected: same page, dealt at random)
+  plain -y     → qo-: 27.6% (expected 17.1%) of 12315
+  plain -l/r/n → qo-:  6.9% (expected 15.7%) of 14716
+  gap   -y     → qo-:  3.8% (expected  3.7%) of 340
+  gap   -l/r/n → qo-:  2.9% (expected  3.0%) of 245

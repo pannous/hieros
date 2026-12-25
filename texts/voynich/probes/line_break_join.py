@@ -49,6 +49,34 @@ def exists_joined(left, right, words):
     return left + right in words or (stripped != left and stripped + right in words)
 
 
+def neighbours():
+    """(page, left word, right word, kind) for paragraph neighbours on one line; kind = gap when a drawing stands between"""
+    previous = None
+    for t in tokens():
+        if t.locus == "P" and previous is not None and (previous.folio, previous.line) == (t.folio, t.line):
+            yield t.folio, previous.word, t.word, "gap" if t.after_gap else "plain"
+        previous = t if t.locus == "P" else None
+
+
+def qo_over_gaps(rng):
+    """-y against -l/-r/-n (pooled) → qo-, across a drawing gap and inside the line, against right words dealt at random
+    within the same page and kind"""
+    print("\nqo- after -y and after -l/-r/-n, inside the line and across a drawing gap (expected: same page, dealt at random)")
+    rows = [(page, "y" if left.endswith("y") else "l/r/n" if left[-1:] in "lrn" else None, right, kind)
+            for page, left, right, kind in neighbours()]
+    rows = [r for r in rows if r[1]]
+    for kind in ("plain", "gap"):
+        subset = [r for r in rows if r[3] == kind]
+        by_page = defaultdict(list)
+        for page, _, right, _ in subset:
+            by_page[page].append(right.startswith("qo"))
+        for ending in ("y", "l/r/n"):
+            cases = [r for r in subset if r[1] == ending]
+            real = sum(r[2].startswith("qo") for r in cases) / len(cases)
+            expected = sum(sum(by_page[r[0]]) / len(by_page[r[0]]) for r in cases) / len(cases)
+            print(f"  {kind:5} -{ending:5} → qo-: {real:5.1%} (expected {expected:5.1%}) of {len(cases)}")
+
+
 def main():
     rng = random.Random(SEED)
     words = {t.word for t in tokens()}
@@ -71,6 +99,7 @@ def main():
                     for _ in range(ROUNDS)) / (ROUNDS * len(pairs))
         examples = [f"{l}|{r}" for l, r in pairs if exists_joined(l, r, words)][:SHOWN]
         print(f"  {cls:12} {real:5.1%} / {dealt:5.1%} of {len(pairs):5}   e.g. {' '.join(examples)}")
+    qo_over_gaps(rng)
 
 
 if __name__ == "__main__":
