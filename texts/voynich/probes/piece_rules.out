@@ -1,0 +1,31 @@
+
+Inside words (piece → piece): 7446 boundaries; strongest preferences (log2 lift, count)
+  after -l: ee +0.73 (20)  s +0.57 (128)  sh +0.31 (293)  d +0.30 (415)  ch +0.29 (711)  y +0.20 (383)  k +0.16 (1020)  f +0.16 (36)
+  after -r: a +1.73 (574)  o +0.98 (325)  y +0.88 (206)  ch -0.72 (119)  sh -0.80 (46)  d -1.70 (35)
+  after -m: 
+  after -y: t +1.72 (530)  p +1.30 (78)  l +0.65 (26)  k +0.58 (635)  f +0.55 (22)  d -0.03 (154)  ch -0.25 (229)  sh -0.27 (92)
+  after -n: o +1.52 (23)
+
+Across word spaces (word → word, same line): 27890 boundaries; strongest preferences (log2 lift, count)
+  after -l: k +1.01 (341)  d +0.49 (617)  sh +0.37 (615)  ch +0.27 (1091)  s +0.26 (145)  t +0.20 (106)  r +0.04 (64)  l -0.03 (190)
+  after -r: a +1.87 (878)  sh +0.41 (610)  y +0.40 (223)  o +0.25 (1263)  ch +0.19 (999)  c +0.10 (141)  s -0.85 (65)  d -1.02 (210)
+  after -m: ch +0.55 (73)  o +0.28 (73)  sh +0.20 (30)  d -0.13 (22)  qo -0.81 (25)
+  after -y: qo +0.75 (3407)  q +0.72 (76)  r +0.71 (257)  l +0.70 (801)  p +0.68 (101)  t +0.61 (356)  f +0.43 (38)  k +0.29 (526)
+  after -n: c +0.58 (209)  y +0.51 (256)  ch +0.47 (1287)  sh +0.44 (661)  o +0.41 (1494)  a -0.06 (244)  d -0.27 (375)  s -0.66 (79)
+
+What follows each ending, inside vs across (share of the row)
+  -l (in 4072, across 4989): ch 17%/22%  o 12%/19%  k 25%/7%  d 10%/12%  sh 7%/12%  y 9%/3%  a 8%/3%  qo 0%/8%
+  -r (in 1375, across 4841): o 24%/26%  a 42%/18%  ch 9%/21%  sh 3%/13%  y 15%/5%  d 3%/4%  qo 0%/5%  c 0%/3%
+  -m (in 30, across 274): o 30%/27%  ch 10%/27%  sh 3%/11%  d 20%/8%  qo 0%/9%  y 13%/5%  s 0%/5%  a 17%/2%
+  -y (in 1902, across 12655): qo 1%/27%  o 2%/19%  ch 12%/13%  d 8%/10%  k 33%/4%  t 28%/3%  sh 5%/6%  l 1%/6%
+  -n (in 67, across 5131): o 34%/29%  ch 4%/25%  sh 1%/13%  d 10%/7%  qo 0%/7%  y 19%/5%  a 19%/5%  c 0%/4%
+
+Correlation of log lifts, inside vs across: r = +0.60 over 28 cells
+Inside vs what adjacency adds across (net of line-shuffled words): r = +0.56 over 28 cells
+
+Across, net of line-shuffled words: 27890 boundaries; strongest preferences (log2 lift, count)
+  after -l: k +0.92 (341)  d +0.36 (617)  sh +0.32 (615)  t +0.27 (106)  s +0.26 (145)  ch +0.19 (1091)  r +0.14 (64)  l +0.07 (190)
+  after -r: a +1.40 (878)  sh +0.44 (610)  y +0.22 (223)  ch +0.18 (999)  o +0.15 (1263)  c -0.16 (141)  s -0.67 (65)  d -0.98 (210)
+  after -m: ch +0.49 (73)  sh +0.29 (30)  o +0.25 (73)  d -0.04 (22)  qo -0.61 (25)
+  after -y: q +0.62 (76)  qo +0.58 (3407)  r +0.58 (257)  l +0.56 (801)  p +0.54 (101)  t +0.51 (356)  f +0.38 (38)  k +0.26 (526)
+  after -n: sh +0.47 (661)  y +0.47 (256)  c +0.45 (209)  o +0.36 (1494)  ch +0.33 (1287)  a -0.12 (244)  d -0.20 (375)  s -0.67 (79)
