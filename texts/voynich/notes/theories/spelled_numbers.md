@@ -244,3 +244,12 @@ Partner's suggestion: one word = one whole value. Every distinct Latin word (Cae
 - Hebrew by rank comes close with the fewest signs (24) but a higher h2 (2.44).  
 - Random code numbers are worse everywhere: start-end too strong (0.25), h2 higher.  
 - Still wrong everywhere: the junction stays near 0 against the Voynich's 0.13-0.18. A codebook does not explain why one word's ending predicts the next word's start. Distinct is 27 % here because Caesar has more types than the Voynich text.  
+
+## The ending chooses the next start: qo- after -dy, o- after -n/-r (night shift, 2026-12-25)  
+
+Next word's start after each ending, observed / expected (probes/junction_spacing.py, report_endings):  
+- After -dy 󿐉󿐗, qo- 󿐝󿐔 2.25× and p- 2.0×. After -aiin, -ain, -r, -s, -n, -m, qo- only 0.2-0.5×, while o- 󿐔 rises to 1.2-1.4×. qo- and o- behave like one prefix in two forms, chosen by the ending before it (sandhi, like Latin ab/a).  
+- After -aiin, -ain, -n, -m, the next word almost never starts with a gallows or l/r (k 0.08-0.41, r 0.00-0.22, l 0.00-0.31). After -y the gallows are favoured (k 1.6, t 1.9).  
+- After -o, the next word starts with r 6.4×, l 4.1×, k 3.0×. After -r and -s, it starts with a 3.1× and 4.9×. These look like one word cut in two ("o r", "s aiin").  
+- Writing qo- as o- lowers the junction from +0.179 to +0.140: a fifth of the "ending influences the next beginning" effect is this one alternation. sh/ch is not involved (+0.187).  
+- For the night-shift cipher idea: the carry over the space looks like a choice between two word classes (after -y/-dy: qo-/gallows words; after -n/-r/-l: o-/ch-/sh-/y- words), not a numeric shift.  
