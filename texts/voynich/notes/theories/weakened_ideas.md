@@ -395,3 +395,8 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Calibration: Latin prose with extra false spaces reaches the Voynich value when about a third of all spaces are false cuts (11 % → +0.067, 20 % → +0.099, 27 % → +0.127, 34 % → +0.166).  
   - The carry-over between words is about as strong as if roughly one Voynich space in three fell inside a word.  
   - This fits the known unreliable spaces (lone s / r detached from the next word).  
+
+## Spelled-out numbers read directly through our keys (C, 2026-12-25, user's request, probes/number_eyeball.py)  
+- The 400 commonest words were read through the ring keys (shifted, unshifted) and three filled mirror keys, and matched against number words (Latin, Italian, German, English up to 100; Hebrew romanized) by edit distance ≤ 1 or by consonant skeleton.  
+- 93 words get a hit, but only from short chance matches across five languages and five keys at once. Examples: -aiin → "ino" ~ uno; okar/qokar → "cot", skeleton ct = acht; sheky → "ten"; dar → "cad", skeleton cd = echad.  
+- No single key and language gives a run of numbers, and the commonest words (daiin, ol, chedy) give nothing. Nothing reads as spelled-out numbers by eye.  
