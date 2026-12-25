@@ -1,0 +1,23 @@
+f70v2     7  oty ar                       󿐔󿐣󿐗 󿐐󿐃
+f70v2    22  otar am                      󿐔󿐣󿐐󿐃 󿐐󿐄
+f70v2    23  otar al                      󿐔󿐣󿐐󿐃 󿐐󿐚
+f70v1     2  otalchy tar am dy            󿐔󿐣󿐐󿐚󿐌󿐏󿐗 󿐣󿐐󿐃 󿐐󿐄 󿐉󿐗
+f71v      9  otar ar aly                  󿐔󿐣󿐐󿐃 󿐐󿐃 󿐐󿐚󿐗
+f71v     10  opalar am dan                󿐔󿐡󿐐󿐚󿐐󿐃 󿐐󿐄 󿐉󿐐󿐁
+f71v     11  opalor ar                    󿐔󿐡󿐐󿐚󿐔󿐃 󿐐󿐃
+f72r1     4  oaiin ar ary                 󿐔󿐐󿐀󿐀󿐁 󿐐󿐃 󿐐󿐃󿐗
+f72r3     7  opoiiinoin al ches           󿐔󿐡󿐔󿐀󿐀󿐀󿐁󿐔󿐀󿐁 󿐐󿐚 󿐌󿐏󿐆󿐊
+f67r2    28  okain am                     󿐔󿐢󿐐󿐀󿐁 󿐐󿐄
+f67v2    22  okchos am                    󿐔󿐢󿐌󿐏󿐔󿐊 󿐐󿐄
+f69r      6  ar odair chtaly              󿐐󿐃 󿐔󿐉󿐐󿐀󿐃 󿐌󿐏󿐣󿐐󿐚󿐗
+f69r      9  dcho char ar                 󿐉󿐌󿐏󿐔 󿐌󿐏󿐐󿐃 󿐐󿐃
+f69r     10  ytal air al                  󿐗󿐣󿐐󿐚 󿐐󿐀󿐃 󿐐󿐚
+f69r     14  dair ar yteey chdy           󿐉󿐐󿐀󿐃 󿐐󿐃 󿐗󿐣󿐆󿐆󿐗 󿐌󿐏󿐉󿐗
+f84r      2  or shekar                    󿐔󿐃 󿐊󿐏󿐆󿐢󿐐󿐃
+f88r     24  otor am                      󿐔󿐣󿐔󿐃 󿐐󿐄
+
+ar 󿐐󿐃 {'last': 3, 'middle': 3, 'first': 1}
+al 󿐐󿐚 {'last': 2, 'middle': 1}
+or 󿐔󿐃 {'first': 1}
+ol 󿐔󿐚 {}
+am 󿐐󿐄 {'last': 4, 'middle': 2}
