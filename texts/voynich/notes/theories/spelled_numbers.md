@@ -271,4 +271,28 @@ Partner's question: for a fixed body, does the ending (y against n/r/l) follow t
 - Before a gallows, 57 % of these words end in -y; before a bench 31 %, before anything else 36 %.  
 - che 󿐌󿐏󿐆: next opening +0.041, word before -0.003, place +0.001. che-y before a gallows 84 %, before a bench 53 %.  
 - she, oke, okee go the same way. qoke is the exception: the word before counts more (+0.018 against +0.008).  
-- Reading: the writer knew the next word and chose the ending to fit its opening. -y against -n/-r/-l is then partly a joining form (spelling, not grammar), which answers part of the user's "four endings, un-Latin-like" question. Under the number assumption a value would sit in the body alone (che, qoke, okee …).  
+- Size (partner, probes/body_stock.py): once the body is known, the ending still holds 1.81 bits, and the next opening explains only 0.025 of them (1.4 %). For y against n/r/l: 0.0124 of 0.50 bits, about 2.5 %. So the look-ahead is real but small.  
+- Reading: the writer knew the next word and chose the ending partly to fit its opening. Only a small part of the ending is a joining form; the rest (about 1.8 bits) is a second free choice per word. Under the number assumption that means two values per word (body and ending, the two blocks), not a value in the body alone.  
+
+### Endings along the lists, by eye (night, 2026-12-25)  
+
+Partner's request: the endings alone in list order (probes/eyeball_lists.py --endings, output eyeball_lists_endings.out).  
+- f67v1 rays: almost all -y, with a few -dy, -aiin, -ar/-or/-al. Rim labels: mixed (al al y ar al ol dy y ar ol am dy).  
+- Zodiac labels: no running sequence inside a page, but a clear break between two groups of pages:  
+
+| page (month) | labels | -ar -al -am -aiin | -y -dy | none |  
+|---|---|---|---|---|  
+| f70v2 (3) | 35 | 51 % | 34 % | 14 % |  
+| f70v1 (4) | 25 | 40 % | 40 % | 20 % |  
+| f71r (4) | 17 | 35 % | 47 % | 12 % |  
+| f71v (5) | 22 | 55 % | 27 % | 14 % |  
+| f72r1 (5) | 23 | 43 % | 39 % | 13 % |  
+| f72r2 (6) | 31 | 45 % | 45 % | 10 % |  
+| f72r3 (7) | 41 | 54 % | 27 % | 17 % |  
+| f72v3 (8) | 34 | 21 % | 62 % | 15 % |  
+| f72v2 (9) | 31 | 26 % | 48 % | 19 % |  
+| f72v1 (10) | 30 | 7 % | 63 % | 27 % |  
+| f73r (11) | 30 | 20 % | 67 % | 13 % |  
+| f73v (12) | 31 | 16 % | 52 % | 23 % |  
+
+- The break falls between f72r3 and f72v3, the two sides of one leaf. It could be a change of scribe or of sheet rather than of meaning; the bodies stay alike (ot-, ok-, otal, okal on both sides). To check against the scribe attributions.  

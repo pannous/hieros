@@ -422,6 +422,27 @@ def mirror_starts():
                     print(f"{number:3} {' '.join(mirror_starts_spell(w, values) for w in words):45} {' '.join(words)}")
 
 
-MODES = {"--mirror-starts": mirror_starts, "--mirror-ring": mirror_ring, "--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+ZODIAC_LABEL_PAGES = ("f70v2", "f70v1", "f71r", "f71v", "f72r1", "f72r2", "f72r3", "f72v3", "f72v2", "f72v1", "f73r",
+                      "f73v")
+ENDING_LISTS = LISTS[:2] + tuple((f"{page} zodiac labels", page, range(1, 80)) for page in ZODIAC_LABEL_PAGES)
+
+
+def endings():
+    """Partner (ping-pong): the endings alone in list order, one line per list, then the bodies, to see whether the
+    ending runs or stays constant like a second small digit. Body and ending split as in ending_or_class.body.
+    Read by eye only."""
+    from ending_or_class import body
+    for title, folio, numbers in ENDING_LISTS:
+        words = [w for _, locus, ws in lines(folio, numbers) if title.startswith("f67v1") or locus.startswith("L")
+                 for w in ws]
+        if not words:
+            continue
+        split = [(body(w), w[len(body(w)):]) for w in words]
+        print(f"\n## {title} ({len(words)} words)")
+        print("endings: " + "  ".join(f"{e or '-'} {glyphs(e)}" for _, e in split))
+        print("bodies:  " + "  ".join(f"{b or '-'} {glyphs(b)}" for b, _ in split))
+
+
+MODES = {"--endings": endings, "--mirror-starts": mirror_starts, "--mirror-ring": mirror_ring, "--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
