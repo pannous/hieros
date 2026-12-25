@@ -28,7 +28,7 @@ The alphabet rhyme number “radicals”
 7  󿐢  EVA k(13) /k/ /q/ qi  
 8  󿐄/󿐟 EVA m(11) mba? ⚠️ ≠ k 󿐞 󿑰 󿑮 󿑘 󿐷    ≈  󿐡	八 pat / ba in f49v ☑  
 9  󿐠/󿐡/󿑒  EVA p(5)/f(8)/?  󿓘 󿓙 󿓚 󿑟 󿑡 󿑺  𓊪𓋴𓆓   􂯝  /j/ ??  
-10 󿑩  EVA @169;v  (2×5 L󿐚·󿐛) ≈ L󿐗󿐛  liǎng-wu 兩五 ≈ ニ五    hva h?    隅  
+10 󿑩  EVA @169;v  (2×5 L󿐚·󿐛) ≈ L󿐗󿐛  liǎng-wu 兩五 ≈ ニ五    hva h?    隅   𓎆 ≈ 𐘠  
 11 󿐣  EVA t(8) (11 󿐚󿐚 󿐔󿐔 2ˣ1) /tsap-yi/    󿑧 󿑨  第一 tē-it "first"  
 12  󿑏≈󿐃 EVA 's'? shi-er 󿑏󿐃 ⚠️ ≆ 󿐃 4 EVA r(98) ≆ 7 󿐞 󿐟 󿑠 ≠ 󿑤 󿐊  ⚠️  
 13  󿑪  EVA @170  󿐀 + ?  also in  
