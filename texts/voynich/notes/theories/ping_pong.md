@@ -775,6 +775,21 @@ The first medieval parallel found for the ring's layout.
   - For: a scale has a special mark on the axis, and 󿑩 is a sign found only in the ring. With 18 steps the 10th falls exactly on the axis; then 17 other places lie between one 󿑩 and the next. With 17 steps the middle is place 9, 󿐠/󿐡.  
 - Innichen's Llull manuscript of 1423: place of writing not found in a search.  
 
+## The four copies of the ring: A first, and the two variants change once each  
+Transcription ZL 3b, line f57v.3; copy A starts at 10:30. Variants found by the main session, checked here.  
+
+| place | A | B | C | D |  
+|---|---|---|---|---|  
+| 9 | 󿐠 f | 󿐠 f | 󿐡 p | 󿐡 p |  
+| 16 | 󿐅 (ZL "I") | 󿐌 c | 󿐌 c | 󿐌 c |  
+
+- **Reading (C):** each form changes once and then stays. That fits a writer who goes from A to D and copies the last run each time; then A is the best witness: place 9 = 󿐠, place 16 = 󿐅.  
+- **How strong:** weak. If the same variants fell on the four copies at random, both would look this orderly in 1 of 6 cases (own count). The narrowing of the copies and the closing gap say more.  
+- **Not simply haste:** the later form is not the shorter one. 󿐡 p has one loop more than 󿐠 f.  
+- **Ink at the seam** (`probes/data/ring_eye/close_304.png`, by eye): the last signs of D are pale, the first two of A dark. So the pen was fresh at A, which fits a start there.  
+- **The upright at about 304°:** very pale and thin, not 󿐀 i (main session). In the enlarged picture I see perhaps two faint parallel lines, less than 1° apart; they may mark the start of the circle, or be ruling or a fold of the skin.  
+- **Consequence:** 󿐠/󿐡 at place 9 can be one letter in two forms. That is one more case for asking whether f and p differ at all.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
