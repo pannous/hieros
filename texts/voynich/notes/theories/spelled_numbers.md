@@ -321,3 +321,9 @@ The pages carry about 30 labels, so the count tried is the degrees of the circle
   - Spelled numbers only add pieces when crossing a hundred; no letter disappears. The Voynich's a falls from 78 % to 35 % while e rises.  
 - A count of degrees within the sign (1-30 on every page) gives identical pages.  
 - So a running count does not explain the switch. The late pages look like a different word stock (okeody, oteody, ykeedy against otal, okal, otar), as if the labels changed from one noun or series to another between Cancer and Leo.  
+- Partner's read of Leo (f72v3) in ring order: a- and e-labels alternate around the ring with no hand-over point, so there is no count crossing a figure there either.  
+- Ring text against labels (early = Pisces-Cancer, late = Leo-Sagittarius):  
+  - the ring text is alike in both groups: a 44 / 42 %, e 50 / 56 %;  
+  - the labels switch: a 78 → 35 %, e 17 → 62 %;  
+  - the late e-labels are ordinary ring-text words. They occur in the early ring text (okeody, oteody, okeey, okeos, ykeody, sheeos …) as often as in the late ring text. The label types found: early labels in the early/late ring 23/18 %, late labels 23/16 %.  
+- So both word stocks run through the whole ring text, and only the labels pick from a different part of it after Cancer: the label lists choose words, the running text does not follow the page.  
