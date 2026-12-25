@@ -715,6 +715,13 @@ Looked at on [Yale's full-size scans](https://collections.library.yale.edu/catal
 - On f68r1 none of the 10 labels has an a 󿐐, against 6 of the other 19 (chance 6 %, seen after looking). On f68r2 it is 2 of 7 against 5 of 17: nothing. Both pages 12 %. Weak.  
 - shdar 󿐊󿐏󿐉󿐐󿐃 on f68r2 has a tiny speck, not counted.  
 
+**Does the centre mark better-known stars?** Weakened. Asked of the main session, then recounted here with all 17 labels (its count missed one, probably oeeodchy 󿐔󿐆󿐆󿐔󿐉󿐌󿐏󿐗, written with special codes in ZL 3b):  
+
+| label found again in | marked | plain | by chance |  
+|---|---|---|---|  
+| running text | 10 of 17 | 16 of 36 | 25 % |  
+| zodiac pages | 3 of 17 | 4 of 36 | 40 % |  
+
 **Open:** do ringed stars also occur among the star-holding figures of the zodiac pages, and with which labels?  
 
 ## Two consonant series  
