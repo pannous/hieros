@@ -1,0 +1,82 @@
+words cut into 1 / 2 / 3+ syllables: [24955, 8052] 665
+  EVA:
+  f1r   fachys ykal ar ataiin shol shory cthres y kor sholdy
+  f3r   tsheos qopal chol cthol
+  f78r  tshedor shedy qopchedy qokedy dy qokol oky
+  f103r pchedal shdy ytechypchy otey qoteey qotal shedy yshdal dain okal daldy
+
+real Latin scores -3.58 (0 is best)
+
+### by hand: ring openings, dot vowels, ring endings: -6.33
+  f1r   IUSRN FUA UC UMUM SCOA SCOC SMCIN - FOC SCOABR
+  f3r   MSION IUA SOA SMOA
+  f78r  MSIBC SCIBR ISIBR FIBR BR FOA FR
+  f103r ISIBUA SCBR MISRISR MIR MAR MUA SCIBR SCBUA BUN FUA BUABR
+
+### by hand: ring openings, dot vowels, y = -us, dy = -bus: -4.81
+  f1r   IUSUSN FUL UR UMUM SCOL SCOR SMRIS - FOR SCOLBUS
+  f3r   MSIOS IUL SOL SMOL
+  f78r  MSIDC SCIBUS ISIBUS FIBUS BUS FOL FUS
+  f103r ISIDUL SCBUS MISUSISUS MIUS MAUS MUL SCIBUS SCDUL BUN FUL BULBUS
+
+### by hand: ring openings, e/i/a/o vowels, y = -us, dy = -bus: -4.75
+  f1r   IASUSN FAL AR AMAM SCOL SCOR SMRES - FOR SCOLBUS
+  f3r   MSEOS IAL SOL SMOL
+  f78r  MSEDC SCEBUS ISEBUS FEBUS BUS FOL FUS
+  f103r ISEDAL SCBUS MESUSISUS MEUS MIUS MAL SCEBUS SCDAL BAN FAL BALBUS
+
+### by hand: same, y- and qo- = con-: -4.40
+  f1r   IASUSN CONFAL AR AMAM SCOL SCORCON SMRES CON FOR SCOLBUS
+  f3r   MSEOS CONIAL SOL SMOL
+  f78r  MSEDC SCEBUS CONISEBUS CONFEBUS BUS CONFOL FUS
+  f103r ISEDAL SCBUS CONMESUSISUS MEUS CONMIUS CONMAL SCEBUS CONSCDAL BAN FAL BALBUS
+
+### by hand: only vowels shifted (k = E), t = T, p = P: -4.31
+  f1r   PRASUSN EAL AR ATAM SCOL SCOR STRES - EOR SCOLBUS
+  f3r   TSEOS PAL SOL STOL
+  f78r  TSEDC SCEBUS PSEBUS EEBUS BUS EOL EUS
+  f103r PSEDAL SCBUS TESUSPSUS TEUS TIUS TAL SCEBUS SCDAL BAN EAL BALBUS
+
+### by hand: benches = aspirates (ch = H, cth = TH, ckh = CH, cph = PH), y = -us: -4.95
+  f1r   IAHUSN FAL AR AMAM SHOL SHOR THRES - FOR SHOLBUS
+  f3r   MHEOS IAL HOL THOL
+  f78r  MHEDC SHEBUS PHEBUS FEBUS BUS FOL FUS
+  f103r PHEDAL SHBUS MEHUSPHUS MEUS MIUS MAL SHEBUS SHDAL BAN FAL BALBUS
+
+### by hand: benches = aspirates, ring endings: -6.48
+  f1r   IUHRN FUA UC UMUM SHOA SHOC THCIN - FOC SHOABR
+  f3r   MHION IUA HOA THOA
+  f78r  MHIBC SHIBR PHIBR FIBR BR FOA FR
+  f103r PHIBUA SHBR MIHRPHR MIR MAR MUA SHIBR SHBUA BUN FUA BUABR
+
+### searched: Latin in this system: -2.87, on unseen words -2.89; all starts [-2.87, -2.9, -2.9, -2.91]
+  pieces found again (openings, vowels, endings): 2/17 0/12 0/12
+  QUIASQUIBUSQUIABUSDOBUSLIBUSQUABUSPROBUSNAEUIBUSDIABUSTRABUSQUOBUSLAURTEUBUSABUSHIBUSQUATURTIBUSDIABUSTRABUSQUEBUSPRIBUSQUIBUSQUABUSTETQUIABUSTRIBUSQUIBUSQUAEBUSPRITURQUIBUSDIBUSTIABUSTEMPROSTEBUSPRAQUOBUSSINDIBUSQUEBUSPRIABUSQUATIBUSQUIOBUSIABUSQUOBUSLAURUIBUSQUETURTREBUSNABUSQUIBUSQUIBUSDIBUSQUIBUSNANTTOBUSTRITURTRIOBUS
+
+### searched: Voynich: -2.82, on unseen words -3.05; all starts [-2.82, -2.9, -2.94, -2.94]
+  qo=IN  o=ET  y=CON  -=T  k=QU  t=D  p=GR  f=G  ch=TR  sh=-  cth=ST  ckh=CR  cph=B  kch=S  tch=L  pch=C  d=M  s=N  l=PR  r=R  -=I  e=A  ee=IA  eee=-  a=E  o=EU  ea=UI  eo=AE  eea=AU  eeo=O  eeea=IO  eeeo=IU  -=BUS  y=TUR  dy=M  n=R  in=US  iin=UM  r=NT  ir=T  l=S  m=-  s=C  d=N
+  f1r   GEBUSTRITURNIBUS CONQUES TENT TEBUSDEUM EUS EUNTCONTIBUS STINTTAC CONTIBUS QUEUNT EUSMITUR
+  f3r   LAEC INGRES TREUS STEUS
+  f78r  LANETRIBUS AM INCAM INQUAM MITUR INQUEUS ETQUITUR
+  f103r CANTES IM CONDABUSTRITURCITUR ETDATUR INDIATUR INDES AM CONINTES MEUS ETQUES MESMITUR
+
+### searched: Voynich backwards: -2.99, on unseen words -2.96; all starts [-2.99, -3.01, -3.01, -3.02]
+  qo=IN  o=CON  y=ET  -=QU  k=D  t=PR  p=H  f=CR  ch=TR  sh=R  cth=U  ckh=N  cph=P  kch=L  tch=C  pch=GR  d=T  s=-  l=S  r=ST  -=I  e=E  ee=EU  eee=IU  a=IA  o=AE  ea=UI  eo=A  eea=AU  eeo=O  eeea=IO  eeeo=U  -=BUS  y=S  dy=NT  n=UR  in=N  iin=M  r=-  ir=D  l=TUR  m=C  s=US  d=T
+  f1r   CRIABUSTRISIBUS ETDIATUR QUIA QUIABUSPRIAM RAETUR RAEETQUIBUS UIQUEUS ETQUIBUS DAE RAETURTIS
+  f3r   CAUS INHIATUR TRAETUR UAETUR
+  f78r  CETCONSTIBUS RENT INGRENT INDENT TIS INDAETUR CONDIS
+  f103r GRETQUIATUR RINT ETPREBUSTRISGRIS CONPRES INPREUS INPRIATUR RENT ETRITQUIATUR TIAN CONDIATUR TIATURTIS
+
+### searched: Voynich, words stirred: -2.93, on unseen words -2.93; all starts [-2.93, -2.94, -2.98, -2.99]
+  qo=ET  o=CON  y=IN  -=-  k=D  t=S  p=M  f=U  ch=QU  sh=TR  cth=B  ckh=N  cph=P  kch=L  tch=H  pch=C  d=T  s=R  l=PR  r=CR  -=I  e=A  ee=IA  eee=O  a=E  o=AE  ea=UI  eo=IU  eea=EU  eeo=AU  eeea=-  eeeo=U  -=TUR  y=BUS  dy=M  n=N  in=US  iin=UM  r=T  ir=R  l=S  m=-  s=NT  d=D
+  f1r   UETURQUIBUSRITUR INDES ET ETURSEUM TRAES TRAETINITUR BITANT INITUR DAET TRAESTIBUS
+  f3r   HIUNT ETMES QUAES BAES
+  f78r  HADCONCRITUR TRAM ETCAM ETDAM TIBUS ETDAES CONDIBUS
+  f103r CADES TRIM INSATURQUIBUSCIBUS CONSABUS ETSIABUS ETSES TRAM INTRIDES TEUS CONDES TESTIBUS
+
+### searched: Voynich, fronts silent: -2.94, on unseen words -3.18; all starts [-2.94, -2.98, -2.98, -3.01]
+  qo=NE  o=A  y=ET  -=D  k=QU  t=TR  p=L  f=C  ch=-  sh=S  cth=G  ckh=GR  cph=P  kch=R  tch=N  pch=CR  d=T  s=PR  l=M  r=U  -=E  e=IU  ee=AE  eee=EU  a=I  o=A  ea=O  eo=IA  eea=-  eeo=U  eeea=IO  eeeo=UI  -=NT  y=M  dy=S  n=D  in=T  iin=US  r=BUS  ir=N  l=TUR  m=C  s=R  d=-
+  f1r   CINTEMPRENT ETQUITUR DIBUS DINTTRIUS SATUR SABUSETDENT GEBUSDIUR ETDENT QUABUS SATURTEM
+  f3r   NIAR NELITUR ATUR GATUR
+  f78r  NIUAUENT SIUS NECRIUS NEQUIUS TEM NEQUATUR AQUEM
+  f103r CRIUDITUR SES ETTRIUNTEMCREM ATRIUM NETRAEM NETRITUR SIUS ETSEDITUR TIT AQUITUR TITURTEM
