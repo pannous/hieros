@@ -127,7 +127,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - trigram repetition 1.2% vs 23% in a genre-matched medieval herbal (anomaly audit)  
 - a bigram chain on the vocabulary regenerates 28.8% of word types vs 3.5–6.6% for matched natural languages (anomaly audit)  
 
-## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py; counts from backup/voynich.eva.2017.txt unless marked ZL 3b; forum claims, 2026-12-20)  
+## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py; counts from backup/voynich.2017.eva.txt unless marked ZL 3b; forum claims, 2026-12-20)  
 - totals: daiin 848, ol 559, chedy 508, aiin 500, or 396, qokeedy 307, qokedy 276, qokaiin 266, dain 216, otedy 163, okedy 119, ain 118  
 - daiin thins out from A to B: herbal A 1 word in 21, pharma A 1 in 27, herbal B 1 in 47, bio B 1 in 85, stars B 1 in 91 (Zandbergen)  
 - B marker words: chedy 498× in B, 1× in A; okedy 114× in B, 0× in A; bigram ed 40.4 vs 0.57 per 1000 glyphs (~70×); lk 8.2 vs 0.7 (~12×)  

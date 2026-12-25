@@ -1,7 +1,7 @@
 # f67v1: sun wheel with 17 rays, beside the f57v ring (C, eyeballed 2026-12-25)  
 Scan: https://voynich.site/manuscript/f67v?lang=en (local crops: probes/data/f67v1_*.jpg, git-ignored).  
 Layout: 12 boxed labels on the rim (transcription lines 1-12), 17 rays of 2-5 words from the sun to the stars (lines 13-29).  
-Soft patterns only, no test. Words from voynich.zl3b.txt (ZL 3b, 2025), the transcription voynich_corpus.py uses; the older backup/voynich.eva.2017.txt (1b) differs in places.  
+Soft patterns only, no test. Words from voynich.zl3b.txt (ZL 3b, 2025), the transcription voynich_corpus.py uses; the older backup/voynich.2017.eva.txt (1b) differs in places.  
 
 - **12 + 17 on both pages.** f57v: the 17-sign ring, and 12 single-sign types in rings 2 and 4 (FAKTA). f67v1: 12 rim labels, 17 rays.  
 - **dairal 󿐉󿐐󿐀󿐃󿐐󿐚 links them.** It is the outside start word of the f57v ring and the last word of ray 15 here. Rim label 2 is dairkal 󿐉󿐐󿐀󿐃󿐢󿐐󿐚. The word occurs only 5 times in the whole text.  

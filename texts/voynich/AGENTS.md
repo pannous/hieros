@@ -18,7 +18,7 @@ Many elements are certainly European, but might be understood as a conversion be
 
 # Structure  
 voynich.zl3b.txt               Zandbergen ZL 3b (2025), IVTFF 2.0 with paragraph markup <%> … <$>; used by probes  
-voynich.eva.txt                older IVTFF transcription with page variables ($I illustration, $L Currier language, $H hand, $Q quire) and locus types (P paragraph, L label, C circular, R radial)  
+voynich.eva.txt                the default transcription: link to voynich.zl3b.txt; the 2017 one and its derived files are in backup/voynich.2017.*  
 number_abc_mapping.txt         "the alphabet" (our name): the 17/18 f57v ring signs dividing a season; the user's tentative letter values (󿐔=0 󿐚=a 󿐉=b 󿐃=c …)  
 
 probes/                        scripts only, no findings  
