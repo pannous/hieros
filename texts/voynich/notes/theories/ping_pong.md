@@ -921,6 +921,24 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 - **Reading (C):** a drawing cuts a sentence at any point, so a rule of speech (liaison) should run on behind it. That it does not speaks for a **rule of writing**: the writer looks at the sign just written on the left, and at an edge there is none. Speech stays possible only if the text was fitted to the drawings phrase by phrase.  
 - **For the key (C):** in each stretch, try the first word without its y-, d-, s- and the last one without -y, -dy, -am. What is left are the bare words of the middle. Open: a word such as 󿐉󿐐󿐀󿐀󿐁 daiin also stands inside lines, so the d- is not a mark everywhere.  
 
+**★ Without their edge signs, are the first and last words the same words as in the middle?** (main session, `probes/edge_words.py`; the control by section is a one-off check by me)  
+
+Share found bare in the middle of lines on the same page, against other pages of the same section, language and similar size:  
+
+| words | same page | like pages | page adds |  
+|---|---|---|---|  
+| first words, y-, d-, s- off | 45.3 % | 40.8 % | +4.5 |  
+| middle words, y-, d-, s- off | 40.3 % | 36.6 % | +3.7 |  
+| yardstick: the same bodies truly bare, another copy | 59.2 % | 52.0 % | +7.2 |  
+| last words, y, dy, am off | 53.5 % | 45.2 % | +8.3 |  
+| middle words, y, dy, am off | 43.2 % | 39.1 % | +4.1 |  
+| yardstick: the same bodies truly bare, another copy | 59.7 % | 53.2 % | +6.5 |  
+
+- Against any random page the lead looks large (44 against 24 %), but most of it is the section and the size of the page.  
+- **End of a stretch:** 󿐉󿐐󿐚󿐗 daly without y is tied to its page as much as a real 󿐉󿐐󿐚 dal is. That fits one word in two forms.  
+- **Start of a stretch:** the tie is weaker, and no clearer than for 󿐉󿐐󿐀󿐀󿐁 daiin in the middle, which is an ordinary word there. This test does not show that the mark can be dropped. The better argument is the balance of the line-start rule: about 1,010 bare words are missing at line starts and about 1,150 marked ones are too many.  
+- **For the key (C):** drop y, dy, am after l or r at the end of a stretch first; y-, d-, s- at the start second; inside the line keep both as written until something else speaks for dropping them.  
+
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
 **f103r closes like a circle (C, seen afterwards, one case):** paragraph 18 opens with the same word as paragraph 1, 󿐡󿐌󿐏󿐆󿐉󿐐󿐚 pchedal, a word found only 5 times in the manuscript. Of 38 pages with five or more paragraphs it is the only one. So 18 = 17 + the first one again, like Isidore's cipher that returns to a after z. Against: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey also opens two of the paragraphs, so only 16 openings differ; with two such pairs, the chance that one is first and last is about 1 in 75.  
