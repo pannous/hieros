@@ -577,6 +577,28 @@ But the groups were chosen by hand with the ring in view. Counter-test without a
 
 **Result:** the idea is weakened, not dead. What is left: q, n, i, h are tied to one neighbour and absent from the ring; e and a need another reason (both are frequent and choose their neighbours freely).  
 
+## ★ Vowels written as counted strokes: Munich Cgm 811, seen on the page  
+Jakob Kebicz's song and recipe book (East Swabian, before 1450), f. 35r, end of a charm for invisibility: [scan](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00103129_00077/full/full/0/default.jpg). Charm lines 8 and 9, looked at enlarged:  
+- plain consonants stay; each vowel is a **p whose tail is crossed by 1–5 bars**. Reading ([public post](https://github.com/dbourdeau/cyphersolver/issues/3457), AI-made): *quando tu vis transire invisibiliter*, "when you want to pass invisibly".  
+- Checked by eye: the i's in "-sibili-" have three bars, so I = 3 as in the order a 1, e 2, i 3, o 4, u 5. The bars of the other vowels are too faint for me to count safely.  
+- Keinz explained the code in 1891 (*Ein Meistersinger des XV. Jahrhunderts und sein Liederbuch*, [Bavarian Academy](https://publikationen.badw.de/en/007458827); not seen by me).  
+
+So counting strokes for vowels was in use in the right region and time. It is the dot cipher with bars.  
+
+**Do our runs behave like that?** (`probes/counted_vowels.py`)  
+
+| | per word | words without any | shares |  
+|---|---|---|---|  
+| e- and i-runs | 0.58 | 45 % | e 45.5, ii 20.2, ee 19.6, i 12.0, eee 1.7, iii 0.9 % |  
+| runs + o, a, y | 2.05 | 3 % | o 31, y 23, a 18, e 13, ii 6, ee 6, i 3 % |  
+| Latin vowels | 2.52 | 0 % | e 26, i 25, u 21, a 17, o 11 % |  
+| Bavarian vowels | 1.70 | 6 % | e 39, i 22, a 21, u 12, o 7 % |  
+
+- Against: runs stop at 3 (four or more: almost none), a five-vowel count needs 4 and 5; 45 % of words have no run at all; three e's are far too rare for i, the third vowel.  
+- For: runs together with o 󿐔, a 󿐐, y 󿐗 fill nearly every word, about as often as vowels do.  
+
+**Result:** the e/i-runs alone are not the five vowels (weakened). They could be a part of the vowels, or lengths/variants of one sound, beside o, a, y.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  

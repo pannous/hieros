@@ -1,0 +1,6 @@
+Voynich runs  0.58 per word, none in  45% of words   e 45.5%  ii 20.2%  ee 19.6%  i 12.0%  eee 1.7%  iii 0.9%  eeee 0.0%  iiii 0.0%
+  e-runs      0.38 per word, none in  63% of words   e 68.0%  ee 29.3%  eee 2.6%  eeee 0.0%
+  i-runs      0.19 per word, none in  81% of words   ii 61.1%  i 36.3%  iii 2.6%  iiii 0.0%
+  with o,a,y  2.05 per word, none in   3% of words   o 31.3%  y 22.5%  a 18.0%  e 12.8%  ii 5.7%  ee 5.5%  i 3.4%  eee 0.5%
+Latin         2.52 per word, none in   0% of words   e 26.3%  i 25.0%  u 20.9%  a 16.7%  o 11.2%
+Bavarian      1.70 per word, none in   6% of words   e 38.6%  i 21.7%  a 21.1%  u 12.0%  o 6.6%
