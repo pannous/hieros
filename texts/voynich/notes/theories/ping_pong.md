@@ -297,6 +297,27 @@ Short units tie letters to places by themselves, so the same at equal length. "K
 - Tang Chinese is still the nearest row for the tie. Caution: it depends on the spelling (pinyin far above, Tibetan far below), and Timm's meaningless text is near for short units. A lead, no proof of Chinese.  
 - Weakens melodies in letters further: chant has 0.02 (main session, `probes/positional_ties.py`).  
 
+## Latin under chant notes: written syllable by syllable  
+Idea of the main session: Voynich words may be the syllables of longer words, as in the text under neumes. Test `probes/underlay_syllables.py`, texts of the 9,130 GregoBase chants; the division is the modern editors', not that of a medieval scribe.  
+
+| | Voynich words | chant syllables |  
+|---|---|---|  
+| average length | 4.5 | 2.3 |  
+| kinds in 30,000 | 6397 | 890 |  
+| tie at 3 / 4 signs | 0.88 / 0.78 | 0.57 / 0.59 (scribal signs 0.68 / 0.69) |  
+| link end → next beginning | 7.0 % | 8.5 % |  
+| equal neighbours | 0.84 % | 0.38 % |  
+| near twins (4+ signs) | 2.22 % | 0.00 % |  
+
+- Only the link agrees. It comes from inside the words: 19.2 % to the next syllable of the same word, 2.8 % to the next word.  
+- **New test: do neighbours come back?** Syllables of longer words must keep their neighbours (do-mi, mi-ni). Share of neighbouring pairs seen more than once in the first 10,000 units, real / shuffled: chant syllables 71 / 40 %, Latin syllables 68 / 42, Bavarian syllables 50 / 28, pinyin 51 / 34, Tang 40 / 11, Tibetan 44 / 17, Latin words 26 / 15, Bavarian words 39 / 28. **Voynich 14 / 11**, Timm's generated text 19 / 15.  
+- Merging the spelling variants (steps of `probes/word_kinds.py`) does not bring the pairs back: 23 / 19, 26 / 22, 30 / 26, 37 / 33, 42 / 38 %. The gain over chance stays at about 4–5 points; every syllable text gains 16–28 points.  
+- So the endings of neighbours are linked, but whole words hardly choose each other. This weakens "Voynich words = syllables of longer words", European or Chinese, for a fixed spelling. Way out: a changing key or free spelling beyond these merges. Limit: only the first 10,000 words (mostly herbal pages) tested.  
+
+Search for syllables written apart (search summaries only): no cipher or shorthand of the 15th c. found that does it. Beginners read by spelling out syllables (*sillibicare*) from Pater noster, Ave and Creed; no medieval manuscript with the text split into syllables found. A Fribourg antiphonary marks split words with thin hyphens.  
+
+Four short ciphers in 14th/15th-c. books, solved on a public site, unreviewed: all simple. Vowel → next letter (Clm 28178, Lichtenthal 77), vowels as figures (Cgm 824, c. 1400), pigpen (Frankfurt Ms. germ. qu. 8, c. 1482), one line of invented signs, only partly read (Lichtenthal 77).  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -354,3 +375,5 @@ Short units tie letters to places by themselves, so the same at equal length. "K
 - Tironian notes and Trithemius: M. Gamer, Writing the History of the Tironian Notes in the Sixteenth Century: https://www.zora.uzh.ch/server/api/core/bitstreams/2571fef4-0090-49cf-a06a-6bed7f3cb24c/content (read in part)  
 - Ars notaria: J. Haines, Did John of Tilbury write an Ars notaria?: https://www.persee.fr/doc/scrip_0036-9772_2008_num_62_1_3985 (first page only)  
 - Empty signs in 16th-c. ciphers: Benavent: https://revistes.uab.cat/medievalia/article/download/v28-n1-benavent/pdf-es/3223 (search summary)  
+- Sillibicare: https://sites.nd.edu/manuscript-studies/tag/nuns/ ; hyphens in the Fribourg antiphonary: https://scholarlypublications.universiteitleiden.nl/access/item:2892883/view (search summaries)  
+- Four short ciphers: https://github.com/dbourdeau/cyphersolver/issues/3486  
