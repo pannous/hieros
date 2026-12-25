@@ -5,6 +5,7 @@ running text (sequential counting, and random numbers with small ones commoner, 
 Voynich text and Caesar's Latin: h1, h2 (entropy_languages.entropies), word length, share of distinct words, and how
 much the first two letters of a word tell about its last two (start-end dependence; Voynich is nearly independent)."""
 import math
+import re
 import random
 from collections import Counter
 
@@ -27,6 +28,45 @@ TENS = {"Latin": "viginti triginta quadraginta quinquaginta sexaginta septuagint
 HUNDRED = {"Latin": "centum", "Italian": "cento", "German": "hundert", "English": "hundred"}
 THOUSAND = {"Italian": ("mille", "mila"), "German": ("tausend", "tausend"), "English": ("thousand", "thousand")}
 ONE_PREFIX = {"Italian": "", "German": "ein", "English": "one"}
+
+NUCLEUS = re.compile(r"ae|au|oe|[aeiouy]", re.I)  # diphthongs ae au oe are one syllable, other vowel pairs two
+GLIDE_U = re.compile(r"(?<=[qg])u(?=[aeiou])", re.I)  # qu, gu before a vowel: u is not a syllable
+
+
+def syllables(line):
+    out = []
+    for word in GLIDE_U.sub("w", line).split():
+        nuclei = [m.span() for m in NUCLEUS.finditer(word)]
+        cuts = [0]
+        for (_, end), (start, _) in zip(nuclei, nuclei[1:]):
+            gap = start - end  # consonants between two vowels: one goes to the next syllable, of two the second
+            cuts.append(end + max(gap - 1, 0) if gap < 2 else end + gap - 1)
+        out += [word[a:b].replace("w", "u") for a, b in zip(cuts, cuts[1:] + [len(word)])]
+    return out
+
+
+VOYNICH_WORD_LENGTH = 5.0
+
+
+def respaced(chars, rng):
+    """user: the attachment of syllables to words is somewhat random; the number boundaries are dropped and a space
+    falls after any sign with the chance that gives the Voynich word length"""
+    stream = [c for c in chars if c != " "]
+    chance = 1 / VOYNICH_WORD_LENGTH
+    return [x for c in stream for x in ((c, " ") if rng.random() < chance else (c,))]
+
+
+ONSET = re.compile(r"^([^aeiouy]*)(.*)$", re.I)
+
+
+def syllable_signs(text, halves=False, signs={}):
+    """one sign per syllable (user: whole number words written short), or with halves=True one sign for the onset and
+    one for the rest of the syllable; the same piece always gets the same sign"""
+    def pieces(word):
+        for syllable in syllables(word.lower()):
+            yield from (p for p in ONSET.match(syllable).groups() if p) if halves else (syllable,)
+    return list(" ".join("".join(signs.setdefault((halves, p), chr(0x4E00 + len(signs))) for p in pieces(word))
+                         for word in text.split()))
 
 
 def spell(language, n):
@@ -92,7 +132,7 @@ def dependence(words):
 def row(title, chars):
     words = "".join(chars).split()
     h1, h2, _ = entropies(chars)
-    print(f"{title:34} h1 {h1:.2f}  h2 {h2:.2f}  word length {sum(map(len, words)) / len(words):4.1f}  "
+    print(f"{title:38} signs {len(set(chars)) - 1:4}  h1 {h1:.2f}  h2 {h2:.2f}  word length {sum(map(len, words)) / len(words):4.1f}  "
           f"distinct words {len(set(words)) / len(words):5.1%}  start-end dependence {dependence(words):.2f}")
 
 
@@ -116,6 +156,14 @@ def main():
         for split in ("big", "all"):
             cut = " ".join(spell_big(language, n, split) for n in rng.choices(big, [1 / n for n in big], k=WORDS))
             row(f"{language} 1-9999 cut ({split}), 1/n", list(cut))
+        row(f"{language} 1-9999 one sign per syllable, 1/n", syllable_signs(drawn))
+        row(f"{language} 1-9999 onset + rest signs, 1/n", syllable_signs(drawn, halves=True))
+        row(f"{language} 1-9999 per syllable, random spaces", respaced(syllable_signs(drawn), rng))
+        row(f"{language} 1-9999 onset + rest, random spaces", respaced(syllable_signs(drawn, halves=True), rng))
+    row("Latin prose, one sign per syllable", syllable_signs("".join(latin())))
+    row("Latin prose, onset + rest signs", syllable_signs("".join(latin()), halves=True))
+    row("Latin prose, per syllable, random spaces", respaced(syllable_signs("".join(latin())), rng))
+    row("Latin prose letters, random spaces", respaced(latin(), rng))
 
 
 if __name__ == "__main__":

@@ -1,22 +1,38 @@
-Voynich EVA                        h1 3.88  h2 2.19  word length  5.0  distinct words 21.1%  start-end dependence 0.11
-Latin, Caesar                      h1 4.02  h2 3.31  word length  6.3  distinct words 27.1%  start-end dependence 0.27
-Latin numbers, counting 1-100      h1 3.83  h2 1.81  word length  8.0  distinct words  0.2%  start-end dependence 0.50
-Latin numbers, random (1/n)        h1 3.84  h2 1.95  word length  6.4  distinct words  0.2%  start-end dependence 0.58
-Italian numbers, counting 1-100    h1 3.53  h2 1.91  word length  9.9  distinct words  0.7%  start-end dependence 0.09
-Italian numbers, random (1/n)      h1 3.60  h2 1.94  word length  6.3  distinct words  0.7%  start-end dependence 0.24
-German numbers, counting 1-100     h1 3.87  h2 1.77  word length 12.2  distinct words  0.7%  start-end dependence 0.35
-German numbers, random (1/n)       h1 3.82  h2 2.01  word length  7.6  distinct words  0.7%  start-end dependence 0.58
-English numbers, counting 1-100    h1 3.70  h2 1.93  word length  8.6  distinct words  0.7%  start-end dependence 0.05
-English numbers, random (1/n)      h1 3.63  h2 1.91  word length  5.8  distinct words  0.7%  start-end dependence 0.21
-Italian 1-9999 as one word, 1/n    h1 3.71  h2 2.07  word length 13.3  distinct words 17.8%  start-end dependence 0.08
-Italian 1-9999 as one word, even   h1 3.71  h2 1.96  word length 25.1  distinct words 63.2%  start-end dependence 0.00
-Italian 1-9999 cut (big), 1/n      h1 3.69  h2 2.00  word length  8.0  distinct words  0.2%  start-end dependence 0.24
-Italian 1-9999 cut (all), 1/n      h1 3.67  h2 1.97  word length  6.2  distinct words  0.1%  start-end dependence 0.44
-German 1-9999 as one word, 1/n     h1 3.86  h2 2.09  word length 17.2  distinct words 18.2%  start-end dependence 0.28
-German 1-9999 as one word, even    h1 3.82  h2 1.97  word length 32.6  distinct words 63.8%  start-end dependence 0.01
-German 1-9999 cut (big), 1/n       h1 3.86  h2 2.07  word length 10.3  distinct words  0.2%  start-end dependence 0.24
-German 1-9999 cut (all), 1/n       h1 3.84  h2 2.06  word length  8.0  distinct words  0.1%  start-end dependence 0.57
-English 1-9999 as one word, 1/n    h1 3.89  h2 2.06  word length 14.6  distinct words 17.9%  start-end dependence 0.06
-English 1-9999 as one word, even   h1 3.89  h2 1.92  word length 29.1  distinct words 63.0%  start-end dependence 0.00
-English 1-9999 cut (big), 1/n      h1 3.87  h2 1.98  word length  8.7  distinct words  0.2%  start-end dependence 0.10
-English 1-9999 cut (all), 1/n      h1 3.84  h2 1.91  word length  6.8  distinct words  0.1%  start-end dependence 0.33
+Voynich EVA                            signs  111  h1 3.88  h2 2.19  word length  5.0  distinct words 21.1%  start-end dependence 0.11
+Latin, Caesar                          signs   23  h1 4.02  h2 3.31  word length  6.3  distinct words 27.1%  start-end dependence 0.27
+Latin numbers, counting 1-100          signs   17  h1 3.83  h2 1.81  word length  8.0  distinct words  0.2%  start-end dependence 0.50
+Latin numbers, random (1/n)            signs   17  h1 3.84  h2 1.95  word length  6.4  distinct words  0.2%  start-end dependence 0.58
+Italian numbers, counting 1-100        signs   13  h1 3.53  h2 1.91  word length  9.9  distinct words  0.7%  start-end dependence 0.09
+Italian numbers, random (1/n)          signs   13  h1 3.60  h2 1.94  word length  6.3  distinct words  0.7%  start-end dependence 0.24
+German numbers, counting 1-100         signs   19  h1 3.87  h2 1.77  word length 12.2  distinct words  0.7%  start-end dependence 0.35
+German numbers, random (1/n)           signs   19  h1 3.82  h2 2.01  word length  7.6  distinct words  0.7%  start-end dependence 0.58
+English numbers, counting 1-100        signs   17  h1 3.70  h2 1.93  word length  8.6  distinct words  0.7%  start-end dependence 0.05
+English numbers, random (1/n)          signs   17  h1 3.63  h2 1.91  word length  5.8  distinct words  0.7%  start-end dependence 0.21
+Italian 1-9999 as one word, 1/n        signs   15  h1 3.71  h2 2.07  word length 13.3  distinct words 17.8%  start-end dependence 0.08
+Italian 1-9999 as one word, even       signs   15  h1 3.71  h2 1.96  word length 25.1  distinct words 63.2%  start-end dependence 0.00
+Italian 1-9999 cut (big), 1/n          signs   15  h1 3.69  h2 2.00  word length  8.0  distinct words  0.2%  start-end dependence 0.24
+Italian 1-9999 cut (all), 1/n          signs   15  h1 3.67  h2 1.97  word length  6.2  distinct words  0.1%  start-end dependence 0.44
+Italian 1-9999 one sign per syllable, 1/n signs   60  h1 5.06  h2 1.77  word length  5.6  distinct words 17.8%  start-end dependence 0.07
+Italian 1-9999 onset + rest signs, 1/n signs   40  h1 4.49  h2 1.74  word length 10.2  distinct words 17.8%  start-end dependence 0.09
+Italian 1-9999 per syllable, random spaces signs   60  h1 5.01  h2 2.80  word length  5.0  distinct words 44.8%  start-end dependence 0.24
+Italian 1-9999 onset + rest, random spaces signs   40  h1 4.37  h2 2.52  word length  5.0  distinct words 27.0%  start-end dependence 0.12
+German 1-9999 as one word, 1/n         signs   19  h1 3.86  h2 2.09  word length 17.2  distinct words 18.0%  start-end dependence 0.28
+German 1-9999 as one word, even        signs   19  h1 3.82  h2 1.97  word length 32.5  distinct words 63.1%  start-end dependence 0.01
+German 1-9999 cut (big), 1/n           signs   19  h1 3.85  h2 2.07  word length 10.2  distinct words  0.2%  start-end dependence 0.24
+German 1-9999 cut (all), 1/n           signs   19  h1 3.85  h2 2.06  word length  8.0  distinct words  0.1%  start-end dependence 0.57
+German 1-9999 one sign per syllable, 1/n signs   74  h1 5.18  h2 1.61  word length  6.4  distinct words 18.0%  start-end dependence 0.04
+German 1-9999 onset + rest signs, 1/n  signs   42  h1 4.82  h2 1.69  word length 10.5  distinct words 18.0%  start-end dependence 0.05
+German 1-9999 per syllable, random spaces signs   74  h1 5.09  h2 2.73  word length  5.0  distinct words 41.6%  start-end dependence 0.23
+German 1-9999 onset + rest, random spaces signs   42  h1 4.65  h2 2.62  word length  5.0  distinct words 27.4%  start-end dependence 0.17
+English 1-9999 as one word, 1/n        signs   18  h1 3.88  h2 2.06  word length 14.5  distinct words 17.8%  start-end dependence 0.05
+English 1-9999 as one word, even       signs   18  h1 3.88  h2 1.93  word length 29.2  distinct words 62.9%  start-end dependence 0.00
+English 1-9999 cut (big), 1/n          signs   18  h1 3.87  h2 1.98  word length  8.7  distinct words  0.2%  start-end dependence 0.10
+English 1-9999 cut (all), 1/n          signs   18  h1 3.85  h2 1.91  word length  6.8  distinct words  0.1%  start-end dependence 0.33
+English 1-9999 one sign per syllable, 1/n signs   52  h1 4.96  h2 1.64  word length  5.8  distinct words 17.8%  start-end dependence 0.07
+English 1-9999 onset + rest signs, 1/n signs   43  h1 4.59  h2 1.69  word length 10.2  distinct words 17.8%  start-end dependence 0.06
+English 1-9999 per syllable, random spaces signs   52  h1 4.91  h2 2.71  word length  5.0  distinct words 42.3%  start-end dependence 0.21
+English 1-9999 onset + rest, random spaces signs   43  h1 4.46  h2 2.55  word length  5.0  distinct words 26.8%  start-end dependence 0.14
+Latin prose, one sign per syllable     signs 1125  h1 6.60  h2 4.06  word length  2.7  distinct words 27.1%  start-end dependence 0.75
+Latin prose, onset + rest signs        signs  321  h1 5.21  h2 3.46  word length  4.7  distinct words 27.1%  start-end dependence 0.48
+Latin prose, per syllable, random spaces signs 1125  h1 7.24  h2 5.17  word length  4.9  distinct words 77.5%  start-end dependence 0.89
+Latin prose letters, random spaces     signs   23  h1 3.98  h2 3.57  word length  5.0  distinct words 51.2%  start-end dependence 0.21

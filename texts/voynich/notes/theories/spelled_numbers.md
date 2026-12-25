@@ -62,3 +62,23 @@ Idea (user): "21, 22, 23, 24, spelled out". Number words are built from a few pi
 - But the vocabulary collapses: only about 50 pieces remain, 0.1-0.2 % distinct words against the Voynich's 21 %. The start-end dependence also rises (0.33-0.57).  
 - Uncut numbers match the vocabulary, cut numbers match the word length; no version matches both. That leaves one sign = one syllable (uncut words, written short) as the version that could fit.  
 - The Cisiojanus does not help: its h2 is Latin-like (3.19), see weakened_ideas.md.  
+
+## Written with syllable signs, spaces at random (2026-12-25, probes/spelled_numbers.py)  
+Signs: one per syllable, or one for the onset and one for the rest of the syllable ("onset + rest"). Spaces: at the number boundaries, or (the user's suggestion: syllables attach to words somewhat at random) after any sign, with the chance that gives the Voynich word length.  
+
+| text | signs | h1 | h2 | word length | distinct | start-end |  
+|---|---|---|---|---|---|---|  
+| Voynich EVA | 15 above 1 % | 3.88 | 2.19 | 5.0 | 21 % | 0.11 |  
+| Italian numbers, onset + rest, random spaces | 40 | 4.37 | 2.52 | 5.0 | 27 % | 0.12 |  
+| English numbers, same | 43 | 4.46 | 2.55 | 5.0 | 27 % | 0.14 |  
+| German numbers, same | 42 | 4.65 | 2.62 | 5.0 | 27 % | 0.17 |  
+| Italian numbers, one sign per syllable, spaces at numbers | 60 | 5.06 | 1.77 | 5.6 | 18 % | 0.07 |  
+| Latin prose letters, random spaces | 23 | 3.98 | 3.57 | 5.0 | 51 % | 0.21 |  
+| Latin prose, onset + rest, random spaces | 321 | — | — | — | — | — |  
+| Latin prose, one sign per syllable | 1,125 | 6.60 | 4.06 | 2.7 | 27 % | 0.75 |  
+
+- Number text in onset + rest signs, with random spaces, comes close to the Voynich on word length, distinct words and start-end dependence, and fairly close on h2.  
+- Latin prose treated the same way does not: it has twice as many distinct words, a high h2, and hundreds of syllable signs. So the closeness comes from the number content, not from the writing system or the spacing.  
+- What is still off: about 40 signs against the Voynich's 15-18 common ones, so h1 is too high by about 0.5 bits.  
+  - Fewer signs would follow if the scribe wrote sounds rather than syllable halves, or merged similar syllables (as in sloppy dialect spelling).  
+  - The rest of the plan: try a number vocabulary with fewer pieces, and other compositional lists as controls.  

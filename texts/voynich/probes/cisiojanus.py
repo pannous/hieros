@@ -11,7 +11,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from entropy_languages import entropies, latin, voynich
-from spelled_numbers import spell_big
+from spelled_numbers import spell_big, syllables
 from voynich_corpus import tokens
 from eyeball_lists import glyphs
 
@@ -21,22 +21,6 @@ DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 # month written on each zodiac page (Aries and Taurus have two pages of 15 figures each)
 PAGES = {"f70v2": 3, "f70v1": 4, "f71r": 4, "f71v": 5, "f72r1": 5, "f72r2": 6, "f72r3": 7, "f72v3": 8, "f72v2": 9,
          "f72v1": 10, "f73r": 11, "f73v": 12}
-NUCLEUS = re.compile(r"ae|au|oe|[aeiouy]", re.I)  # diphthongs ae au oe are one syllable, other vowel pairs two
-GLIDE_U = re.compile(r"(?<=[qg])u(?=[aeiou])", re.I)  # qu, gu before a vowel: u is not a syllable
-
-
-def syllables(line):
-    out = []
-    for word in GLIDE_U.sub("w", line).split():
-        nuclei = [m.span() for m in NUCLEUS.finditer(word)]
-        cuts = [0]
-        for (_, end), (start, _) in zip(nuclei, nuclei[1:]):
-            gap = start - end  # consonants between two vowels: one goes to the next syllable, of two the second
-            cuts.append(end + max(gap - 1, 0) if gap < 2 else end + gap - 1)
-        out += [word[a:b].replace("w", "u") for a, b in zip(cuts, cuts[1:] + [len(word)])]
-    return out
-
-
 def entropy_row(months):
     chars = list(" ".join(" ".join(months).lower().split()))
     rng = random.Random(SEED)
