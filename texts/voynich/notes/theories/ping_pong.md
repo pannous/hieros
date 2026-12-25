@@ -679,6 +679,22 @@ Order of Bede's table, read on the plate of St Gall 1395, p. 454a (9th c., [Hawk
 
 **Result:** as a row of Greek numbers the ring fits worse than as Isidore's 17 letters. Weakened; only the end sign stays interesting.  
 
+## Do the 17 rays of f67v1 follow the 17 signs of the f57v ring? No sign of it  
+**󿑫 is one sign** (main session, looking at all four copies): its first two parts are one pen unit; only the small tail stands apart, in 2 of 4 copies. So the ring keeps 17 places, and the 18-place readings lose their ground.  
+
+**Test** (`probes/ray_ring_match.py`): the first word of ray n against ring sign n, all 17 turns, both directions.  
+
+| compared | best | as good: words dealt again | as good: words of other wheels |  
+|---|---|---|---|  
+| first sign | 3 of 17 | 81 % | 59 % |  
+| last sign | 3 of 17 | 74 % | 84 % |  
+| first or last | 4 of 17 | 92 % | 85 % |  
+| first or last, missing signs in the user's places | 5 of 17 | 51 % | 42 % |  
+
+The main session found the same for the whole text of a ray (8 of 17, usual 6). Weakened: the two pages share the number 17 and the word dairal 󿐉󿐐󿐀󿐃󿐐󿐚, but the ring does not label the rays by their first or last sign.  
+
+**Misreading in voynich.eva.txt:** ray 9 begins with ykeeo 󿐗󿐢󿐆󿐆󿐔, not ykeey; the scan shows a closed circle at the end, and voynich.zl3b.txt and the v101 file agree. So "rays 5, 9 and 11 have the same shape" holds only for 5 and 11.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
