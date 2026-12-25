@@ -750,6 +750,14 @@ Source for all of Llull's figures here: Bonner, The Art and Logic of Ramon Llull
 - **Status:** candidate for the number 17 only; as a key to the signs weakened.  
 - Links: https://uberty.org/wp-content/uploads/2015/12/Anthony_Bonner_The_art_and_logic_of_Ramon_Llull.pdf ; https://manuscripta.at/lib.php?libcode=IT4000 ; https://manuscripta.at/lib.php?libcode=AT1700 ; memory hands: https://ojs.uv.es/index.php/scripta/article/view/4494 (abstract) ; Pol's book: https://www.textmanuscripts.com/medieval/raimundus-lullus-illuminated-61008 (search summary)  
 
+## The strokes of 󿑫 at ring place 14: joined in all four copies, by eye  
+Image: `probes/data/ring_eye/slot14_all.png`; copies 1, 2 = top row, 3, 4 = bottom row (order assumed). By eye only, no ink measurement.  
+- **Stem to 8:** the arch runs into the 8 in all four copies (main session sees the same).  
+- **8 to tail loop:** clearly joined in 1, 2 and 4; in copy 1 the dark stroke goes on as a pale one down into the loop. In copy 3 only a pale trace leads towards the tail. The main session read 1 and 3 as separate.  
+- **Were the joins added later?** In copies 1 and 2 the arch, the 8 and the join from the 8 are darker than the stem, so a second pass with darker ink is possible there. In copy 4 the join from the 8 to the tail has the same tone as the 8 and the tail, which speaks against adding it later. Dark and pale can also come from a fresh and a nearly dry pen.  
+- **The break that does show is elsewhere:** the straight stem is pale in all four copies, and in copy 2 a small gap parts it from the arch. If the sign has two parts, stem | arch + 8 + tail is as good a cut as 8 | tail.  
+- **For the count:** on this ring 󿑫 is one sign, so 17. An 18 needs an earlier model (C).  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
