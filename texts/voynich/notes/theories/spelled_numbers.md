@@ -33,20 +33,29 @@ Idea (user): "21, 22, 23, 24, spelled out". Number words are built from a few pi
   - a code list where each number word stands for a word;  
   - a "wordy cipher" built from word tables. Trithemius' Polygraphia (1508) turns each letter into a whole word taken from tables, so the cipher reads like a prayer. That is a century later, but the same kind of thing.  
 
-## Traditions of reciting numbers (from memory, to be checked against sources)  
-- **Cisiojanus** (Central Europe, 13th–16th c., Latin and German):  
-  - A calendar poem in which each syllable stands for one day of the month. Two hexameters per month have exactly as many syllables as the month has days.  
-  - The words are saints' names cut down to a syllable or two, so the verses look like nonsense: "Cisio Janus Epi sibi vendicat Oc Feli Mar An…".  
-  - It is low-entropy, syllable-counted and tied to the days of the month, like the zodiac pages with their 30 figures. Strongest candidate here.  
-- **Counting of the Omer** (Jewish, every evening for 49 days): "Today is N days, which are W weeks and D days of the Omer". The same spelled-out number formula, recited for seven weeks.  
-- **Vedic number litanies** (Taittiriya Samhita, horse sacrifice): offerings "to one svāhā, to two svāhā … to a hundred svāhā", and powers of ten up to 10^12 recited by name.  
-- **Numbers written as ordinary words** (number tables that read as text):  
-  - Sanskrit bhūtasaṃkhyā: "moon" = 1, "eyes" = 2, "Vedas" = 4.  
-  - Katapayadi: consonants as digits, so astronomical tables read as verses (Kerala).  
-  - Hebrew and Arabic abjad chronograms; Latin chronograms (later).  
-- **Counted prayers:** the 150 Aves of the Marian psalter and the rosary, the 33×3 tasbih, mantra counts. These count repetitions; the numbers are not spoken.  
-- **Masoretic counts:** notes giving the number of verses, words and letters of each book (the "soferim" as counters).  
-- **Number verses for teaching:** Alexander de Villa Dei's Carmen de algorismo (c. 1240); computus verses for the golden number and the Easter tables.  
+## Traditions of reciting numbers (checked against web sources, 2026-12-25)  
+- **Cisiojanus** (Latin and German):  
+  - A calendar verse with one syllable per day, two hexameters per month. Probably composed around Cologne/Aachen in the 12th c.; the oldest copies date from about 1200. From the late 14th c. it was used to date documents in Silesia, Saxony, Bohemia and Poland, and it was printed into the 16th c. ([de.wikipedia](https://de.wikipedia.org/wiki/Cisiojanus), [Grotefend](https://bilder.manuscripta-mediaevalia.de/gaeste/grotefend/g_c.htm)).  
+  - German versions near the Voynich's date: the Monk of Salzburg (late 14th c., "Besniten wirdigleichen"); Oswald von Wolkenstein (d. 1445); Konrad Dankrotzheim's Heiliges Namenbuch (1435, without one syllable per day).  
+  - An illustrated Latin Cisiojanus is in a Speculum humanae salvationis of about 1430 (Copenhagen GKS 79).  
+  - Each syllable stands for a feast, not a number. Its h2 is Latin-like (see weakened_ideas.md).  
+- **Counting of the Omer:** every evening for 49 days, "Today is N days, which are W weeks and D days of (Sephardic: to) the Omer".  
+- **Vedic number litanies** (Taittiriya Samhita, book 7 = horse sacrifice) ([text](https://sanskritdocuments.org/doc_veda/taittirIyasamhitA.itx)):  
+  - 7.2.11 "ekasmai svāhā, dvābhyāṃ svāhā …" counts up to "śatāya svāhā" (100);  
+  - 7.2.12-13 count the odd and the even numbers;  
+  - 7.2.20 names the powers of ten from śata to parārdha (10^12). TS 4.4.11 has the same series in the fire-altar rite.  
+- **Numbers written as words:**  
+  - Sanskrit bhūtasaṃkhyā (from about the 3rd-4th c.; "moon" = 1, "eyes" = 2).  
+  - Katapayadi (first secure date Haridatta 683, Kerala) ([Wikipedia](https://en.wikipedia.org/wiki/Katapayadi_system)).  
+  - Hebrew chronograms (al-Ḥarizi 1205).  
+  - Latin chronograms: the earliest reliable one is a Paris bell of 1371; claims of about 1210 are doubtful ([Chrisomalis](https://www.researchgate.net/publication/354068501_Numerals_as_Letters_Ludic_Language_in_Chronographic_Writing)).  
+- **Bede, De temporum ratione ch. 1** (c. 725): spoken and finger counting up to 9,999, copied everywhere ([Thayer](https://penelope.uchicago.edu/Thayer/E/Journals/CJ/23/8/De_Loquela_Digitorum*.html)).  
+- **Vernacular algorisms** that write numbers out in words: the Old Norse Algorismus, the Middle English Crafte of Nombrynge ([archive.org](https://archive.org/details/earliestarithmet00alexrich)).  
+- **Counted prayers:** the 150 Aves of the rosary, the 33×3 tasbih. These count repetitions; the numbers are not spoken.  
+- **Masoretic counts:**  
+  - The "soferim = counters" pun and the middle letter of the Torah: Kiddushin 30a.  
+  - The notes at the end of each book give verse totals and the middle verse. Word and letter totals come from Tractate Soferim and later lists, and they do not agree with the text.  
+- **Alexander de Villa Dei, Carmen de algorismo:** about 1200-1203 (Beaujouan), not 1240.  
 
 ## Splitting the number words where numbers are added (user: then word length is no problem)  
 - Cutting each number at its additions gives the right word length, 6-8 letters. Examples: cento | vent | otto, mille | novecento | novanta | nove.  
