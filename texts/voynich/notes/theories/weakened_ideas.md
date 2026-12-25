@@ -283,3 +283,14 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Pieces per unit 1 / 2 / 3 / 4: 64.9 / 21.5 / 8.1 / 3.4 %, mean 1.58; Latin syllables per word 38.3 / 31.1 / 20.4 / 7.6 %, mean 2.05.  
 - Random cuts at the same rate give the same shape (64.7 / 22.4 / 8.3 / 2.9 %, mean 1.55): the piece count only mirrors how often a word ends hard. German (1.42) sits near both, so that says nothing.  
 - Commonest two-piece units: or aiin, s aiin, qol chedy, ol shedy, chol daiin, qokal shedy: an -l/-r piece + ch/sh-edy or aiin, more like prefix + body than syllable + syllable.  
+
+## -an/-ain/-aiin ending as the shift for the next word (night shift, 2026-12-25)  
+- Idea: the ending of one word is a number, and that number shifts the next word along the ring.  
+  - Numbers from the user's aiin = 2 + 30: an 12, ain 22, aiin 32 (taken mod 17).  
+  - Second variant: count the minims of the ending (n 2, in 3, iin 4).  
+- Test: `probes/carry_joined.py` (extended), lines joined and cut into Vulgate words, against the same rule with the words shuffled.  
+- Result: no gain over no carry at all (16.5 %, lift +1.5).  
+  - numeral: 15.3 %, lift +1.3; read backwards 14.5 %, lift +1.2.  
+  - minims: 13.7 %, lift +1.1; read backwards 13.9 %, lift +1.1.  
+- Eyeballed sample lines (f1r, f38v, f75r, f103r): only stray CVM / FVI, nothing readable.  
+- Caveat: the shift used only the key "shifted, e = E". Gallows and e/h stay unshifted.  

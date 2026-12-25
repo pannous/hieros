@@ -5,6 +5,7 @@ gap_vowels.py), its ring letters moved by a shift that the word before sets; the
 Vulgate words. Control: the same carry rule applied to the line with its words shuffled (the carry is broken, the
 letters stay). A real carry must lift the true order above its control more than the no-carry baseline does."""
 import random
+import re
 
 from eyeball_lists import ISIDORE, SCHEMA_UNSHIFTED, schema_spell
 from gap_vowels import KEYS, corpus_lines
@@ -32,8 +33,23 @@ RULES = {"no carry": lambda before, index: 0,
          "last ring sign of the word before, backwards": lambda before, index: -last_place(before),
          "ending class of the word before (y1 n2 r3 l4 m5)": lambda before, index: ENDING_CLASS.get(before[-1], 0),
          "ending class, backwards": lambda before, index: -ENDING_CLASS.get(before[-1], 0),
+         "numeral ending of the word before (an 12, ain 22, aiin 32)": lambda before, index: ending_numeral(before),
+         "numeral ending, backwards": lambda before, index: -ending_numeral(before),
+         "minims of the -i*n ending before (n 2, in 3, iin 4)": lambda before, index: ending_minims(before),
+         "minims, backwards": lambda before, index: -ending_minims(before),
          "one place more each word (progressive)": lambda before, index: index,
          "one place less each word": lambda before, index: -index}
+
+
+def ending_numeral(word):
+    """user 2026-12-25: a ≈ l = 2, n = 10 and each i before it +10, so an 12, ain 22, aiin 32"""
+    match = re.search(r"(a?)(i*)n$", word)
+    return (2 * len(match[1]) + 10 * (len(match[2]) + 1)) if match else 0
+
+
+def ending_minims(word):
+    match = re.search(r"i*n$", word)
+    return len(match[0]) + 1 if match else 0
 
 
 def shifted(word, shift):
