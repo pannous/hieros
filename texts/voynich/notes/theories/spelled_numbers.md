@@ -197,3 +197,21 @@ One Hebrew number (1-9,999, drawn log-uniformly) per word, the pieces run togeth
 - Without the matres lectionis (the consonant skeleton, as in old spelling), Hebrew numbers hit the Voynich h2 and distinct share almost exactly. There is no junction problem, because the spaces are true number boundaries.  
 - Still off: words are 1.5× too long (7.7 against 5.0), the start-end dependence is too weak (0.04 against 0.11), and the junction is too low (0 against 0.13-0.18).  
 - Next: a slightly more compact writing (a ligature for common pairs like מא, שלש, ים), and a few cut words to bring the junction up to the Voynich's.  
+
+### Compact writing: ligatures (night, 2026-12-25)  
+
+The commonest adjacent letter pair is merged into one new sign, repeatedly, until words average 5 signs (probes/spelled_numbers.py, ligatures(); rows "Hebrew skeleton, ligatures to …").  
+
+| text | signs | h1 | h2 | length | distinct | start-end | junction |  
+|---|---|---|---|---|---|---|---|  
+| Voynich | ~20-25 common (111 EVA incl. rare) | 3.88 | 2.19 | 5.0 | 21 % | 0.11 | +0.18 / +0.13 |  
+| Hebrew skeleton, ligatures to 5 | 20 | 3.97-4.00 | 2.20-2.23 | 4.8-5.0 | 24 % | 0.08-0.09 | 0.00 |  
+| same, 3 % of sign gaps cut | 20 | 3.95 | 2.34 | 4.5 | 24 % | 0.11 | +0.26 |  
+| German numbers, ligatures to 5 | 29 | 4.35 | 2.04 | 4.9 | 25 % | 0.14 | – |  
+| Italian numbers, ligatures to 5 | 34 | 4.58 | 2.09 | 5.0 | 25 % | 0.17 | – |  
+
+- The ligatures formed are real number pieces: עשר ten, חמש five, רבע four, שלש three, בע (seven, four), מת/מנ (hundreds, eight), לש, מש. Commonest words: חד (one) 1,504, שנם (two) 744, שלש 488, רבע 388, חמש 300.  
+- A junction like the Voynich's would need about 1.5-2 % of the sign gaps cut (3 % already overshoots, +0.26).  
+- **Control, sobering:** German and Italian numbers with the same ligatures also come close (h2 2.04/2.09, 25 % distinct). So the fit mostly says "numbers 1-9,999 written compactly". Hebrew's own advantage is the small inventory: 20 signs, h1 near 3.9-4.0.  
+- The distinct share depends on the chosen number spread (1/n over 1-9,999), so it can be tuned and is not independent evidence.  
+- Next: the Voynich's ranked word frequencies against Hebrew ligature words (chd 1,504, shnm 744 … against daiin, ol, chedy …), and whether the commonest Voynich words are short like חד and שנם.  

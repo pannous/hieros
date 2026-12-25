@@ -61,6 +61,7 @@ SEMITIC = {  # written forms, masculine; Hebrew without niqqud, Arabic without v
                "thousands": ["ألف", "ألفان"] + [f"{u} آلاف" for u in "ثلاثة أربعة خمسة ستة سبعة ثمانية تسعة".split()],
                "unit first": True},
 }
+LIGATURE_LENGTHS = (6.5, 5.0)
 VOWEL_LETTERS = str.maketrans("", "", "יוהא")  # matres lectionis: Hebrew spelled as its consonant skeleton
 AND = "ו"
 AND_ARABIC = "و"
@@ -112,6 +113,27 @@ def syllable_signs(text, halves=False, signs={}):
             yield from (p for p in ONSET.match(syllable).groups() if p) if halves else (syllable,)
     return list(" ".join("".join(signs.setdefault((halves, p), chr(0x4E00 + len(signs))) for p in pieces(word))
                          for word in text.split()))
+
+
+def ligatures(words, target_length):
+    """Merge the commonest adjacent sign pair into one new sign until words average target_length signs
+    (night shift: a compact writing of long number words, like scribal ligatures)."""
+    words = [list(w) for w in words]
+    while sum(map(len, words)) / len(words) > target_length:
+        pairs = Counter((a, b) for w in words for a, b in zip(w, w[1:]))
+        (a, b), _ = pairs.most_common(1)[0]
+        merged = a + b
+        for w in words:
+            i = 0
+            while i < len(w) - 1:
+                if w[i] == a and w[i + 1] == b:
+                    w[i:i + 2] = [merged]
+                i += 1
+    return words
+
+
+def signs_as_text(words, signs={}):
+    return list(" ".join("".join(signs.setdefault(g, chr(0x4E00 + len(signs))) for g in w) for w in words))
 
 
 def spell(language, n):
@@ -212,7 +234,10 @@ def main():
         whole = [w.replace(" ", "") for w in spelled]
         row(f"{language} 1-9999, one word per number", list(" ".join(whole)))
         if language == "Hebrew":
-            row("Hebrew 1-9999, one word, no vowel letters", list(" ".join(w.translate(VOWEL_LETTERS) for w in whole)))
+            skeleton = [w.translate(VOWEL_LETTERS) for w in whole]
+            row("Hebrew 1-9999, one word, no vowel letters", list(" ".join(skeleton)))
+            for length in LIGATURE_LENGTHS:
+                row(f"Hebrew skeleton, ligatures to {length} signs", signs_as_text(ligatures(skeleton, length)))
         row(f"{language} 1-9999, random spaces", respaced(list(drawn), rng))
     row("Latin prose, one sign per syllable", syllable_signs("".join(latin())))
     row("Latin prose, onset + rest signs", syllable_signs("".join(latin()), halves=True))
