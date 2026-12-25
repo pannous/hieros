@@ -86,10 +86,31 @@ def power(pair, control, first_lines_only):
         print(f"  {name}: word effect found in {found} of {POWER_SAMPLES} samples of {size}")
 
 
+def across_space(pair):
+    """Words that open with the pair, by the last sign of the word before in the same line: a pen effect needs contact, a sound effect does not"""
+    rng = random.Random(SEED)
+    rows, previous = [], None
+    for t in tokens():
+        if t.locus == "P" and t.word[0] in pair and previous and (previous.folio, previous.line) == (t.folio, t.line) and not t.after_gap:
+            rows.append((t.folio, previous.word[-1], t.word[0]))
+        previous = t
+    pages, endings, signs = zip(*rows)
+    share = signs.count(pair[0]) / len(signs)
+    print(f"\n## {pair[0]} or {pair[1]} at the word start, by the end of the word before: {len(rows)} words, {pair[0]} {share:.0%}")
+    seen, hits = Counter(endings), Counter(e for e, s in zip(endings, signs) if s == pair[0])
+    shuffles = [Counter(e for e, s in zip(endings, shuffled_in_pages(pages, signs, rng)) if s == pair[0]) for _ in range(ROUNDS)]
+    for ending, n in seen.most_common(SHOWN):
+        if n >= MIN_FRAME:
+            as_large = sum(c[ending] >= hits[ending] for c in shuffles) / ROUNDS
+            print(f"  after {ending}: {hits[ending]}/{n} {hits[ending] / n:.0%}, shuffled {sum(c[ending] for c in shuffles) / ROUNDS / n:.0%}, share as large {as_large:.4f}")
+
+
 def main():
     for pair in PAIRS:
         for first_lines_only in (True, False):
             report(pair, first_lines_only)
+    for pair in PAIRS:
+        across_space(pair)
     print("\n## Could so few words show it? k/t cut down to f/p, all paragraph text")
     power(*PAIRS, False)
 

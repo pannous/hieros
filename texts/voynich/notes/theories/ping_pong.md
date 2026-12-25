@@ -800,6 +800,10 @@ The ring writes 󿐠 and 󿐡 on the same place (9). Test in running text: `prob
 - **The sign before does** (none of 2000 shuffles): f 47 % after 󿐚 l, 37 % after 󿐆 e, but 19 % after 󿐔 o and 17 % at the word start. With k/t the same two signs raise k: 91 % after 󿐚 l, 70 % after 󿐆 e, against 63 % on average.  
 - **Reading (C):** f and p look like one letter whose form depends on the sign written just before. A letter form that changes with its left neighbour is known from ordinary handwriting (round r after o). Open: after l and e the plain left leg (󿐠, 󿐢) is preferred over the looped one (󿐡, 󿐣), so the loop itself may be the thing that changes, in both pairs.  
 - **Against the swap count as proof** (main session, `probes/gallows_swap.py`): in all text p→f gives 14 % words, t→f 9 %. But f and p stand mostly on paragraph-first lines, and there it is 15 % against 14 %. In the other direction a lead stays: f→p 36 %, t→p 26 %.  
+- **Is it the pen?** Probably not only. On f66r the main session found full loops right after 󿐚 l (lpchees, ltsholy) and one plain leg touched by the l (alkey); three cases.  
+  - Across a word space, where the pen need not touch, a word opening with k or t still takes k more often after a word in -l: 76 % against 66 % by chance inside the page (none of 2000 shuffles); inside a word it is 91 %. So part of the effect is spelling or sound, or the space is not a real one.  
+  - f/p goes the same way after -l, but with too few cases to tell: 11 of 29 (38 %), chance 29 %.  
+  - After -n it turns round: k 27 of 54 (50 %) against 67 % (at most 0.15 % of shuffles so low).  
 - **Hands and pages:** all five hands use both forms (f 18–33 %), and so do languages A (25 %) and B (21 %). Pages differ a little more than chance (chi-square 135 at 74 degrees of freedom, 75 pages with 8 or more), but none of these pages uses f only. So it is not a habit of one writer.  
 - **Limits:** the word test sees only word frames that occur 5 times or more; the words with 󿐚 l or 󿐆 e before the gallows are mostly rarer. Two letters with the same job and the same company would look the same.  
 - **Status:** candidate, supported.  

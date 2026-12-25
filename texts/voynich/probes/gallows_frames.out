@@ -31,6 +31,25 @@
   sign after: spread 485.3, shuffled mean 103.5, share as large 0.0000
     e 3529/4939 71%, a 2829/4248 67%, c 947/1835 52%, h 896/1789 50%, o 630/1205 52%, y 651/1083 60%, s 198/362 55%, $ 79/139 57%, l 30/40 75%, d 11/26 42%, i 11/16 69%, @ 3/3 100%, u 0/1 0%, g 1/1 100%
 
+## f or p at the word start, by the end of the word before: 227 words, f 33%
+  after y: 38/139 27%, shuffled 31%, share as large 0.9915
+  after l: 11/29 38%, shuffled 29%, share as large 0.1285
+  after r: 8/20 40%, shuffled 30%, share as large 0.1530
+  after o: 7/17 41%, shuffled 45%, share as large 0.8350
+  after n: 5/13 38%, shuffled 36%, share as large 0.5600
+
+## k or t at the word start, by the end of the word before: 1673 words, k 66%
+  after y: 526/882 60%, shuffled 65%, share as large 1.0000
+  after l: 341/447 76%, shuffled 66%, share as large 0.0000
+  after o: 119/163 73%, shuffled 68%, share as large 0.0800
+  after r: 51/76 67%, shuffled 68%, share as large 0.6120
+  after n: 27/54 50%, shuffled 67%, share as large 0.9985
+  after e: 13/16 81%, shuffled 72%, share as large 0.2705
+  after s: 5/8 62%, shuffled 74%, share as large 0.8995
+  after h: 7/8 88%, shuffled 73%, share as large 0.3015
+  after d: 5/7 71%, shuffled 68%, share as large 0.6140
+  after m: 4/5 80%, shuffled 68%, share as large 0.4505
+
 ## Could so few words show it? k/t cut down to f/p, all paragraph text
   k as the rare sign: word effect found in 98 of 100 samples of 1867
   t as the rare sign: word effect found in 98 of 100 samples of 1867
