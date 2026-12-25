@@ -237,3 +237,22 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - "-an" is rare, but "-am" is common, as if m usually writes the 10.  
   - -r has its own family, -ar / -air / -aiir.  
 - Untested: do -am and -an words stand in the same contexts?  
+
+### Why the ring does not count to ten: Cadmus' 16 lack Η Θ (2026-12-25)  
+- Greek letters as numbers:  
+  - units: Α1 Β2 Γ3 Δ4 Ε5 ϛ6 Ζ7 Η8 Θ9;  
+  - tens: Ι10 Κ20 Λ30 Μ40 Ν50 Ξ60 Ο70 Π80 ϙ90;  
+  - hundreds: Ρ100 Σ200 Τ300 Υ400 Φ500 …  
+- Isidore (Etym. I.iii.6) gives the old 16/17 letters of Cadmus and Palamedes. Η Θ Ξ Υ Χ Ψ Ω were added later.  
+- Without Η and Θ, the list jumps from Ζ 7 straight to Ι 10.  
+- Ring values read as Greek numbers:  
+
+  | sign | l | d | r | v | x | k | m | f/p | @169 | t | r | @170 | @171 | y | c | @172 | o |  
+  |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|  
+  | value | 1 | 2 | 3 | 4 | 5 | 7 (ϛ6) | 10 | 20 | 30 | 40 | 50 | 70 | 80 | 100 | 200 | 300 | 500 |  
+
+  - k stands at Latin F. F comes from digamma ϛ = 6, so k may be 6.  
+  - o = Φ 500 is the wrap-around.  
+- Missing values: 8, 9, 60 (Ξ), 90 (ϙ), 400 (Υ).  
+- Not a sexagesimal system: there is no 60.  
+- The tens i / ii / iii (an, ain, aiin) are additive strokes. That works like Babylonian 10-wedges, Egyptian 𓎆𓎆𓎆 or Roman XXX.  
