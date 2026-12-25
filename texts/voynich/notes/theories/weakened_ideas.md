@@ -420,3 +420,9 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Several per word: digit roots should come back inside the word (vier, vier-zig). Shared part 0.14 against 0.30-0.60 in German and Italian numbers. probes/shared_roots.py.  
 - One per word: digit words follow in a fixed order, 0.78 bits from one word to the next in German; Voynich 0.05. probes/top_number_words.py.  
 - What survives: one word = one whole value from a flat range. Details in ping_pong.md, the sections "If the words are numbers".  
+
+## The -y ending as Isidore's shift carried to the next word (night shift, 2026-12-25)  
+
+- Idea: the ending chooses the next word's opening (gallows after -y, bench after -n/-r/-l; spelled_numbers.md). Perhaps -y means "read the next word one ring place on".  
+- Test: the stem's first f57v ring place after -y against after -n/-r/-l, with the second moved by -3 … +3 places (probes/junction_spacing.py, report_ring_shift).  
+- Result: shift 0 fits best by far (distance 0.50, every other shift 1.52-1.84). After -y the same signs open the next stem, only weighted differently (k 32 % against 17 %, t 16 against 11, c 19 against 30, o 5 against 12). A reweighting, not a move along the ring.  

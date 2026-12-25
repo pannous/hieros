@@ -53,3 +53,12 @@ next word's start after each ending, observed / expected:
 junction with qo -> o            +0.140
 junction with sh -> ch           +0.187
 junction with qo -> o, sh -> ch  +0.146
+
+stem's first ring place after -y against after -n/-r/-l, moved by a shift (distance, lower = closer):
+  shift -3: 1.825
+  shift -2: 1.521
+  shift -1: 1.604
+  shift +0: 0.496
+  shift +1: 1.681
+  shift +2: 1.561
+  shift +3: 1.835

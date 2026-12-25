@@ -20,6 +20,9 @@ WORD_STARTS = ("qo", "o", "ch", "sh", "d", "y", "a", "s", "l", "k", "t", "p", "r
 WORD_ENDS = ("aiin", "ain", "dy", "y", "r", "l", "s", "m", "n", "d", "o")
 SHOWN_ENDS = 11
 START_MERGES = {"qo -> o": (("qo", "o"),), "sh -> ch": (("sh", "ch"),), "qo -> o, sh -> ch": (("qo", "o"), ("sh", "ch"))}
+RING = "o l d r v x k m f @169 t s @170 @171 y c @172".split()  # f57v ring order; p shares f's place
+RING_CODES = ("@169", "@170", "@171", "@172")
+SHIFTS_TRIED = range(-3, 4)
 HEBREW_MORPHEME_CUTS = {  # night shift: cut Hebrew number words only at morpheme boundaries, never at random
     "and as its own word": (re.compile(r"(?<!\S)ו(?=\S)"), "ו "),
     "and moved to the word before": (re.compile(r" ו(?=\S)"), "ו "),
@@ -129,6 +132,31 @@ def report_endings(rng):
         print(f"junction with {name:18} {junction(merged_starts(lines, merges), rng):+.3f}")
 
 
+def ring_place(stem):
+    places = {sign: i for i, sign in enumerate(RING)} | {"p": RING.index("f")}
+    return places.get(next((code for code in RING_CODES if stem.startswith(code)), stem[:1]))
+
+
+def report_ring_shift():
+    """Night shift: if a -y ending meant "read the next word one ring place on" (Isidore's next letter carried over),
+    the stems' first ring places after -y would be those after -n/-r/-l moved by one place. Distance between the
+    two distributions for each shift; the best shift wins."""
+    from codebook_numbers import front  # imported here: codebook_numbers imports this module
+    counts = {"y": Counter(), "n/r/l": Counter()}
+    for words in voynich_lines():
+        for a, b in zip(words, words[1:]):
+            word = "".join(b)
+            place = ring_place(word[len(front(word)):] or word)
+            kind = "y" if a[-1] == "y" else "n/r/l" if a[-1] in "nrl" else None
+            if kind and place is not None:
+                counts[kind][place] += 1
+    after_y, after_nrl = ([c[i] / sum(c.values()) for i in range(len(RING))] for c in counts.values())
+    print("\nstem's first ring place after -y against after -n/-r/-l, moved by a shift (distance, lower = closer):")
+    for shift in SHIFTS_TRIED:
+        distance = sum(abs(after_y[(i + shift) % len(RING)] - after_nrl[i]) for i in range(len(RING)))
+        print(f"  shift {shift:+d}: {distance:.3f}")
+
+
 def as_lines(chars):
     words = "".join(chars).split()
     return [[list(w) for w in words[i:i + LINE_WORDS]] for i in range(0, len(words) - LINE_WORDS, LINE_WORDS)]
@@ -161,6 +189,7 @@ def main():
         print(f"{title:52} junction information above shuffled {junction(lines, rng):+.3f} bits")
     report_pairs(rng)
     report_endings(rng)
+    report_ring_shift()
 
 
 if __name__ == "__main__":
