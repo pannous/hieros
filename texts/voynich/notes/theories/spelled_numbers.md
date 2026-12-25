@@ -22,3 +22,13 @@ Idea (user): "21, 22, 23, 24, spelled out". Number words are built from a few pi
 - Open:  
   - The user's earlier objection still holds for digit numerals (codebook test, probes/word_numbers.py). It does not hold for spelled-out numbers.  
   - Any low-entropy, compositional word stock might match the same way, for example a nomenclature or degree-and-minute tables. Before this counts as evidence, other compositional lists should be measured as a control.  
+
+## Vocabulary size (user's question)  
+- The Voynich text (ZL) has 39,018 words, 8,247 different, 5,746 of them seen only once (70 % of the types).  
+- 38,000 Italian numbers between 1 and 9,999 (small ones commoner) give 5,969 different words, 2,730 seen once (46 %).  
+- So the size of the vocabulary fits. The Voynich has more one-off words, as if its numbers ran higher or some words were not numbers.  
+- What a text with 5,000–8,000 different spelled numbers could be:  
+  - tables written out in words: days, degrees and minutes, years;  
+  - number values of names (the onomancy lead);  
+  - a code list where each number word stands for a word;  
+  - a "wordy cipher" built from word tables. Trithemius' Polygraphia (1508) turns each letter into a whole word taken from tables, so the cipher reads like a prayer. That is a century later, but the same kind of thing.  
