@@ -8,7 +8,10 @@ line-before start; the fixed table for comparison. Read by eye only.
 word counts and the gallows and twin words of the ray, so that shapes (twins, shared words, short items) can be
 compared by eye.
 --label-pieces: multi-word labels that contain a free-standing ar, al, or, ol or am, f101v and the zodiac pages first,
-with the place (first, middle, last) each piece takes in its label."""
+with the place (first, middle, last) each piece takes in its label.
+--schema: the lists read with the user's sign table of 17.md (2026-12-25): rare forms with their common sign
+(a with o, g j with d, z with k, b with y), i kept as the vowel i, e and h as breathing marks (h), ch/sh as one unit;
+shifted (Isidore's line before) and unshifted. Read by eye only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -37,6 +40,13 @@ ISIDORE_NAMES = "a be ce de e ef ge i el em en o pe er es te u".split()
 GALLOWS = re.compile(r"[ktpf]")
 FREE_PIECES = ("ar", "al", "or", "ol", "am")
 ZODIAC = re.compile(r"f7[0-3]")
+SCHEMA_SHIFTED = {"o": "U", "a": "U", "l": "A", "d": "B", "g": "B", "j": "B", "r": "C", "v": "D", "x": "E", "k": "F",
+                  "z": "F", "m": "G", "f": "I", "p": "I", "t": "M", "s": "N", "n": "P", "y": "R", "b": "R", "c": "S",
+                  "q": "T", "i": "i", "e": "h", "h": "h", "u": "UP"}
+SCHEMA_UNSHIFTED = {"o": "A", "a": "A", "l": "B", "d": "C", "g": "C", "j": "C", "r": "D", "v": "E", "x": "F", "k": "G",
+                    "z": "G", "m": "I", "f": "L", "p": "L", "t": "N", "s": "O", "n": "R", "y": "S", "b": "S", "c": "T",
+                    "q": "U", "i": "i", "e": "h", "h": "h", "u": "AR"}
+SCHEMA_LISTS = LISTS + (("f70v2 zodiac labels", "f70v2", range(2, 34)), ("f101v labels", "f101v", range(1, 40)))
 WORD_SPLIT = re.compile(r"[.,\s]+")
 RING_CODES = {"@169;": "\U000ff469", "@170;": "\U000ff46a", "@171;": "\U000ff46b", "@172;": "\U000ff440"}
 TABLE = eva_to_unicode() | RING_CODES
@@ -117,6 +127,20 @@ def label_pieces():
         print(piece, glyphs(piece), dict(places[piece]))
 
 
-MODES = {"--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+def schema_spell(word, table):
+    word = re.sub(r"[cs]h", lambda m: m.group(0)[0], re.sub(r"(?<=[cs])h", "h", word))
+    return "".join(table.get(sign, sign) for sign in word)
+
+
+def schema():
+    for name, table in (("shifted", SCHEMA_SHIFTED), ("unshifted", SCHEMA_UNSHIFTED)):
+        for title, folio, numbers in SCHEMA_LISTS:
+            print(f"\n## {title}, {name}")
+            for number, locus, words in lines(folio, numbers):
+                if len(words) <= 20:
+                    print(f"{number:3} {' '.join(schema_spell(w, table) for w in words):45} {' '.join(words)}")
+
+
+MODES = {"--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
