@@ -267,3 +267,22 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 - Coptic Egypt wrote 100 as ρ, so an Egyptian reader saw the same curl for 100 across the scripts.  
 - The Voynich scribe needed only the shape. A 9-like curl at the 100 place fits either way.  
 - Untested: y is the commonest word-final sign. Is there anything number-like about the words that end in it?  
+
+### Words as backwards Greek numerals: units, then tens, then hundreds (night shift, 2026-12-25)  
+- Probe: `probes/greek_numerals.py`.  
+- Valued signs: the Greek ring values plus the tens group a(i*)n. 7,596 of 34,956 words have a value on every sign.  
+- In a Greek numeral each rank (hundreds, tens, units) appears at most once:  
+
+  | order | real | signs shuffled |  
+  |---|---|---|  
+  | smallest first (backwards writing) | 1,681 | 1,448–1,550 |  
+  | largest first (normal Greek) | 1,063 | 1,454–1,561 |  
+
+- The backwards order is driven by the commonest words:  
+  - **daiin = 2 + 30 = 32** (817×), dy = 102 (246×), dain = 22 (211×);  
+  - kaiin = 37, raiin = 33, dan = 12.  
+- The Voynich word grammar fits a backwards numeral: [unit sign d k r l] [tens a·i*·n] [hundred y].  
+- daiin = 32 is the commonest valued word. It brings back the user's 32 (Lot pound, 32 paths), but with d = Β = 2 in place of a = 2.  
+- Caveats:  
+  - Shuffling signs breaks the known word-slot grammar, so the control only shows that the slot order matches the numeral order. It does not show that the words are numbers.  
+  - o- words (ol 501, or 503) go largest first.  
