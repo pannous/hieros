@@ -855,6 +855,20 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 - Without the last sign all 17 labels of f100r and all 18 of f101v still differ. The lists do not need the endings to tell the entries apart.  
 - Over all 40 label lists, 21 pairs in the same list differ only in the last sign; labels dealt out at random give 7.8. Other small changes are raised as well (one more or less e 8 against 2.7), since pages repeat their own words. The last sign gives the most pairs. So one list likes to use **the same body with two endings**, as a language does with cases, or a list with sub-numbers.  
 
+**★ What chooses the ending after a stem in l or r? Mostly the place** (main session, `probes/ending_choice.py`; 3193 cases of kal, dal, al, chol, tal, tol, ol, ar, or, opening qo-/o- taken off).  
+
+| place | bare | + y | + dy | + am |  
+|---|---|---|---|---|  
+| line start | 97 % | 2 % | 0 % | 0 % |  
+| middle of a line | 94 % | 3 % | 2 % | 0 % |  
+| line end | 66 % | 17 % | 9 % | 7 % |  
+| one-word label | 47 % | 29 % | 13 % | 9 % |  
+
+- The place decides most (0.049 bits net), the section a little (0.021), the next word hardly (0.008).  
+- **Reading (C):** 󿐗 y, 󿐉󿐗 dy and 󿐐󿐄 am are here **forms at a stop**: 󿐉󿐐󿐚 dal in the line, 󿐉󿐐󿐚󿐗 daly or 󿐉󿐐󿐚󿐉󿐗 daldy where nothing follows. Whether they are added at the stop or left off inside the line cannot be told from the counts.  
+- **For the key (C):** after l or r, at a line end or in a label, try the word without y, dy, am.  
+- **Limits:** only for these stems. Over all words -y does not rise at the line end (38 % against 45 % in the middle), so the y of 󿐌󿐏󿐆󿐉󿐗 chedy or 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey is another matter. The common short words ol, ar, or carry most of the bare cases; a count per stem is still to come.  
+
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
 **f103r closes like a circle (C, seen afterwards, one case):** paragraph 18 opens with the same word as paragraph 1, 󿐡󿐌󿐏󿐆󿐉󿐐󿐚 pchedal, a word found only 5 times in the manuscript. Of 38 pages with five or more paragraphs it is the only one. So 18 = 17 + the first one again, like Isidore's cipher that returns to a after z. Against: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey also opens two of the paragraphs, so only 16 openings differ; with two such pairs, the chance that one is first and last is about 1 in 75.  
