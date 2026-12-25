@@ -296,3 +296,14 @@ Partner's request: the endings alone in list order (probes/eyeball_lists.py --en
 | f73v (12) | 31 | 16 % | 52 % | 23 % |  
 
 - The break falls between f72r3 and f72v3, the two sides of one leaf. It could be a change of scribe or of sheet rather than of meaning; the bodies stay alike (ot-, ok-, otal, okal on both sides). To check against the scribe attributions.  
+
+### The a/e break in the zodiac labels: drawings and other label sets (night, 2026-12-25)  
+
+Partner (probes/zodiac_drift.py): whole zodiac labels move from a 󿐐 to e 󿐆 between Cancer and Leo, while the ring text on the same pages does not.  
+- **Drawings, by eye** (contact sheet of voynichviewer/data/panels): the coloured, clothed figures standing in tubs fill Pisces to Taurus-light (f70v2-f71v). From Taurus-dark (f72r1) onward the figures are naked, mostly without tubs, and barely coloured. So the drawing change is at f71v → f72r1, two pages before the label change at f72r3 → f72v3. The label change is about the words, not the pictures. (Small images; tubs on the late pages to check at full size.)  
+- **Other label sets** (share of labels containing a / e, pages with 8+ labels): almost all lean to a.  
+  - Pharma and plant-part labels: f88r 69/6 %, f88v 64/21, f89v1 67/11, f89v2 62/31, f99r 53/19, f101v 61/6.  
+  - f67v1 75/31, f67v2 67/0; bath labels f78r 62/12, f82r 62/8.  
+  - The f68 star labels lean somewhat to e (21-32 % a, 12-44 % e).  
+  - Only the late zodiac pages are clear e-lists: f72v1 20/60, f72v2 45/71, f73r 33/67, f73v 26/68 (f72v3 50/44 is in between).  
+- So the e-labels are a property of the autumn zodiac pages (and partly the star labels), not a general second series of lists.  
