@@ -1,0 +1,33 @@
+3193 stem tokens; endings [('-', 2872), ('y', 172), ('dy', 91), ('am', 36), ('s', 22)]
+
+Net bits the ending shares with each feature
+  opening of the next word                2704 words  real 0.0310  chance 0.0230  net +0.0080 bits  shuffles >= real 0.0%
+  place (line start/mid/end, label)       3193 words  real 0.0817  chance 0.0330  net +0.0487 bits  shuffles >= real 0.0%
+  section (shuffled within stem only)     3193 words  real 0.0291  chance 0.0083  net +0.0208 bits  shuffles >= real 0.0%
+  next opening, mid-line words only       2524 words  real 0.0308  chance 0.0243  net +0.0065 bits  shuffles >= real 2.0%
+
+Place (share of each ending by place)
+  first      180  -  97%  y   2%  dy   0%  am   0%  s   2%
+  mid       2586  -  94%  y   3%  dy   2%  am   0%  s   0%
+  last       328  -  66%  y  17%  dy   9%  am   7%  s   2%
+  label       99  -  47%  y  29%  dy  13%  am   9%  s   1%
+
+Opening of the next word (share of each ending by next)
+  ch         611  -  96%  y   2%  dy   1%  am   0%  s   0%
+  o          524  -  95%  y   2%  dy   2%  am   0%  s   0%
+  a          322  -  98%  y   1%  dy   0%  am   0%  s   1%
+  sh         289  -  97%  y   2%  dy   1%  am   0%  s   0%
+  d          288  -  92%  y   6%  dy   2%  am   0%  s   0%
+  k          161  -  96%  y   4%  dy   1%  am   0%  s   0%
+  qo         121  -  83%  y   9%  dy   7%  am   1%  s   1%
+  y           90  -  92%  y   2%  dy   6%  am   0%  s   0%
+
+Section (share of each ending by section)
+  A           28  -  79%  y   7%  dy  11%  am   4%  s   0%
+  B          658  -  93%  y   5%  dy   2%  am   0%  s   0%
+  C          109  -  85%  y   7%  dy   2%  am   5%  s   1%
+  H          917  -  90%  y   4%  dy   4%  am   0%  s   1%
+  P          213  -  88%  y   4%  dy   6%  am   0%  s   1%
+  S          962  -  90%  y   6%  dy   2%  am   2%  s   1%
+  T          266  -  94%  y   4%  dy   2%  am   1%  s   0%
+  Z           40  -  45%  y  40%  dy   8%  am   8%  s   0%
