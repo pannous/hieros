@@ -10,8 +10,8 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 FOLDER = Path(__file__).parent.parent / "fonts/Demotic"
-HEIGHT = 1100  # ascent + descent, so one pixel is one font unit
-ASCENT = 750
+HEIGHT = 1540  # ascent + descent, so one pixel is one font unit
+ASCENT = 1050
 FONT_SIZE = 1000
 MIN_OVERLAP = 0.93
 
