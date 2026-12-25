@@ -1,0 +1,73 @@
+
+# recipes (stars): next word on the line is an i-run word, 20.2 % on average; p = share of 1000 paragraph shuffles with as many
+  lone s   󿐊   19/34  =   56 %  p = 0.000
+  lone r   󿐃   19/40  =   48 %  p = 0.000
+  lone l   󿐚   21/101 =   21 %  p = 0.340
+  lone d   󿐉    1/1   =  100 %  p = 0.227
+  lone y   󿐗   19/70  =   27 %  p = 0.243
+  lone o   󿐔    9/43  =   21 %  p = 0.489
+  strongest words before an i-run word:
+    or         󿐔󿐃            30/76   =   39 %  p = 0.000
+    qodaiin    󿐝󿐔󿐉󿐐󿐀󿐀󿐁       10/18   =   56 %  p = 0.000
+    r          󿐃             19/40   =   48 %  p = 0.000
+    s          󿐊             19/34   =   56 %  p = 0.000
+    shey       󿐊󿐏󿐆󿐗          26/83   =   31 %  p = 0.005
+    sar        󿐊󿐐󿐃           10/22   =   45 %  p = 0.007
+    cheo       󿐌󿐏󿐆󿐔          15/38   =   39 %  p = 0.010
+    ol         󿐔󿐚            32/110  =   29 %  p = 0.010
+    chody      󿐌󿐏󿐔󿐉󿐗          9/22   =   41 %  p = 0.012
+    qokeey     󿐝󿐔󿐢󿐆󿐆󿐗        35/158  =   22 %  p = 0.026
+    sheey      󿐊󿐏󿐆󿐆󿐗         16/51   =   31 %  p = 0.027
+    lor        󿐚󿐔󿐃            8/18   =   44 %  p = 0.037
+    cheedy     󿐌󿐏󿐆󿐆󿐉󿐗         7/23   =   30 %  p = 0.047
+    keey       󿐢󿐆󿐆󿐗           7/21   =   33 %  p = 0.063
+    qokedy     󿐝󿐔󿐢󿐆󿐉󿐗        14/59   =   24 %  p = 0.075
+    chey       󿐌󿐏󿐆󿐗          31/122  =   25 %  p = 0.088
+    qokeeey    󿐝󿐔󿐢󿐆󿐆󿐆󿐗        6/18   =   33 %  p = 0.095
+    ar         󿐐󿐃            39/166  =   23 %  p = 0.104
+    chal       󿐌󿐏󿐐󿐚           8/26   =   31 %  p = 0.127
+    air        󿐐󿐀󿐃           11/38   =   29 %  p = 0.140
+    cheey      󿐌󿐏󿐆󿐆󿐗         20/78   =   26 %  p = 0.170
+    aiiin      󿐐󿐀󿐀󿐀󿐁          6/20   =   30 %  p = 0.204
+    qoteey     󿐝󿐔󿐣󿐆󿐆󿐗         6/22   =   27 %  p = 0.213
+    d          󿐉              1/1    =  100 %  p = 0.227
+    y          󿐗             19/70   =   27 %  p = 0.243
+  s / r + i-run word, commonest pairs: r aiin 13, s aiin 12, r ain 4, s air 2, r aiiin 2, s ain 2, s arain 1, s oiiin 1, s araiin 1
+
+# herbal: next word on the line is an i-run word, 16.0 % on average; p = share of 1000 paragraph shuffles with as many
+  lone s   󿐊   45/159 =   28 %  p = 0.000
+  lone r   󿐃   12/42  =   29 %  p = 0.054
+  lone l   󿐚    6/24  =   25 %  p = 0.144
+  lone d   󿐉    9/26  =   35 %  p = 0.101
+  lone y   󿐗   18/92  =   20 %  p = 0.315
+  lone o   󿐔    6/63  =   10 %  p = 0.964
+  lone m   󿐄    0/1   =    0 %  p = 1.000
+  lone k   󿐢    1/4   =   25 %  p = 0.756
+  lone t   󿐣    0/6   =    0 %  p = 1.000
+  strongest words before an i-run word:
+    chol       󿐌󿐏󿐔󿐚          55/225  =   24 %  p = 0.000
+    or         󿐔󿐃            38/120  =   32 %  p = 0.000
+    s          󿐊             45/159  =   28 %  p = 0.000
+    qokol      󿐝󿐔󿐢󿐔󿐚         10/33   =   30 %  p = 0.011
+    chy        󿐌󿐏󿐗           26/107  =   24 %  p = 0.012
+    choty      󿐌󿐏󿐔󿐣󿐗          7/19   =   37 %  p = 0.024
+    otchol     󿐔󿐣󿐌󿐏󿐔󿐚         7/25   =   28 %  p = 0.033
+    shol       󿐊󿐏󿐔󿐚          24/114  =   21 %  p = 0.039
+    okol       󿐔󿐢󿐔󿐚           7/22   =   32 %  p = 0.042
+    qotol      󿐝󿐔󿐣󿐔󿐚          7/21   =   33 %  p = 0.042
+    ar         󿐐󿐃            18/68   =   26 %  p = 0.054
+    r          󿐃             12/42   =   29 %  p = 0.054
+    oky        󿐔󿐢󿐗           13/45   =   29 %  p = 0.058
+    otol       󿐔󿐣󿐔󿐚           8/29   =   28 %  p = 0.070
+    qoky       󿐝󿐔󿐢󿐗           8/30   =   27 %  p = 0.091
+    shy        󿐊󿐏󿐗           13/62   =   21 %  p = 0.099
+    d          󿐉              9/26   =   35 %  p = 0.101
+    tol        󿐣󿐔󿐚            4/16   =   25 %  p = 0.102
+    ykar       󿐗󿐢󿐐󿐃           5/15   =   33 %  p = 0.111
+    chaiin     󿐌󿐏󿐐󿐀󿐀󿐁        11/29   =   38 %  p = 0.116
+    ykeey      󿐗󿐢󿐆󿐆󿐗          5/17   =   29 %  p = 0.126
+    cheol      󿐌󿐏󿐆󿐔󿐚          7/35   =   20 %  p = 0.128
+    cheey      󿐌󿐏󿐆󿐆󿐗          6/24   =   25 %  p = 0.135
+    chody      󿐌󿐏󿐔󿐉󿐗          9/41   =   22 %  p = 0.137
+    l          󿐚              6/24   =   25 %  p = 0.144
+  s / r + i-run word, commonest pairs: s aiin 26, r aiin 3, s air 3, s chain 2, r daiin 2, s dain 2, r chaiin 2, s oin 2, s ain 1, s daiin 1, s soaiin 1, s sheaiin 1

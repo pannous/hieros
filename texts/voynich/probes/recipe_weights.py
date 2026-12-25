@@ -6,6 +6,7 @@ paragraph text of the recipe section ($I=S, f103-f116) against the herbal pages 
 before them (candidate quantity phrases)? Control: word order shuffled inside each paragraph."""
 import random
 import re
+import sys
 from collections import Counter
 
 from eyeball_lists import glyphs
@@ -16,6 +17,7 @@ I_RUN_WORD = re.compile(r"(i+)[nr]$")
 SEMIS_LIKE = re.compile(r"^s+$|ss")
 PARAGRAPH_START, PARAGRAPH_END = "<%>", "<$>"
 SHUFFLES, SEED, SHOWN = 500, 3, 15
+UNIT_MIN_COUNT, UNIT_SHUFFLES, UNIT_SHOWN, LONE_SIGNS = 15, 1000, 25, ("s", "r", "l", "d", "y", "o", "m", "k", "t")
 
 
 def paragraphs():
@@ -71,6 +73,45 @@ def shuffled(paras, rng):
     return out
 
 
+def followed(paras, section):
+    """per word: (times followed by an i-run word on the same line, times followed by any word on the same line)"""
+    hits, totals = Counter(), Counter()
+    for sec, _, lines in paras:
+        if sec == section:
+            for words in lines:
+                for a, b in zip(words, words[1:]):
+                    totals[a] += 1
+                    hits[a] += bool(I_RUN_WORD.search(b))
+    return hits, totals
+
+
+def units():
+    """the lone signs s and r before an i-run word ('unit + number', recipe_weights lead) against shuffled paragraphs"""
+    paras = list(paragraphs())
+    rng = random.Random(SEED)
+    for section, title in SECTIONS.items():
+        hits, totals = followed(paras, section)
+        base = sum(hits.values()) / sum(totals.values())
+        controls = [followed(shuffled(paras, rng), section)[0] for _ in range(UNIT_SHUFFLES)]
+        words = [w for w in totals if totals[w] >= UNIT_MIN_COUNT or w in LONE_SIGNS and totals[w]]
+        rows = []
+        for w in words:
+            above = sum(c[w] >= hits[w] for c in controls) / UNIT_SHUFFLES
+            rows.append((above, w))
+        print(f"\n# {title}: next word on the line is an i-run word, {100 * base:.1f} % on average; "
+              f"p = share of {UNIT_SHUFFLES} paragraph shuffles with as many")
+        for w in LONE_SIGNS:
+            if totals[w]:
+                above = dict((x, a) for a, x in rows)[w]
+                print(f"  lone {w:3} {glyphs(w)}  {hits[w]:3}/{totals[w]:<3} = {100 * hits[w] / totals[w]:4.0f} %  p = {above:.3f}")
+        print("  strongest words before an i-run word:")
+        for above, w in sorted(rows)[:UNIT_SHOWN]:
+            print(f"    {w:10} {glyphs(w):12} {hits[w]:3}/{totals[w]:<4} = {100 * hits[w] / totals[w]:4.0f} %  p = {above:.3f}")
+        pairs = Counter((a, b) for sec, _, lines in paras if sec == section for words in lines
+                        for a, b in zip(words, words[1:]) if a in ("s", "r") and I_RUN_WORD.search(b))
+        print("  s / r + i-run word, commonest pairs:", ", ".join(f"{a} {b} {n}" for (a, b), n in pairs.most_common(12)))
+
+
 def main():
     paras = list(paragraphs())
     rng = random.Random(SEED)
@@ -106,4 +147,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    units() if "--units" in sys.argv else main()

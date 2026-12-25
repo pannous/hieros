@@ -267,3 +267,9 @@ Redo of the autokey / ending-carry ideas under the joined-words rule: key shifte
 - Last ring sign of the word before: lift -0.8 / -0.1. Progressive ±1 per word: -0.2 / -0.3.  
 - Ending class (y1 n2 r3 l4 m5): lift +1.8 but coverage down to 12.5 %; lines unreadable (f1r.1 → IVS rnrfvadgcpcnntpbc… GAD rcdev). Backwards +0.5.  
 - No carry rule beats reading without a carry.  
+
+## Lone s / r before an i-run word as unit + number (ʒ + numeral) (C, 2026-12-25, user's lead, probes/recipe_weights.py --units)  
+- The pairing is real: in the recipes lone s 󿐊 is followed by an i-run word 19/34 = 56 %, lone r 󿐃 19/40 = 48 %, average 20 %; no paragraph shuffle in 1000 reaches it. Herbal: s 28 % against 16 % (p < 0.001), r 29 % (p = 0.05).  
+- But it is a split word, not a quantity: saiin 󿐊󿐐󿐀󿐀󿐁 and raiin 󿐃󿐐󿐀󿐀󿐁 stand as one word 37× and 41× in the recipes, split "s aiin" 12×, "r aiin" 13×. After a lone s/r the next word starts with a in 62-65 % (all words: 9 %); the i-run words after them are nearly all a-words (aiin, ain, air).  
+- The same junction after -r words: or, ar → a-word 47-55 %. After -l (ol, chol) the i-run word does not start with a (daiin, chaiin...).  
+- Kept as fact for the joined-words rule: a lone s / r is usually the detached first sign of the next word; -r / -s + a- is where the space is unreliable.  
