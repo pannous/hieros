@@ -399,3 +399,15 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   | 50, 80, 90 | 3-shapes (ʒ) | none clear |  
 
 - If q 󿐝 = demotic 2 and i 󿐀 = demotic 1, the commonest word openings (qo-) and the i-runs would be number shapes. Not tested.  
+
+### Ring 4 through both numberings (user's request, C, 2026-12-25)  
+- Ring 4: daiin · o d l o s y · chedaiin · k x @172 · daiin aiin · v (lone signs and -aiin words only; the other words left out).  
+- Place numbers (o = 1, s at 12): 1 3 2 1 12 15 7 6 17 5, sum 69. With o = 0: sum 59.  
+- Greek values (o 500, d 2, l 1, s 50, y 100, k 7, x 5, @172 300, v 4; daiin = d + 30 = 32, aiin 30): 32 500 2 1 500 50 100 30 7 5 300 32 30 4, sum 1,593. With o = 0: 593.  
+- Observations, none tested:  
+  - s y = 12 15 (Greek 50 100) stands in all three text rings: ring 2 has it twice, and ring 4 and the innermost ring once each.  
+  - Ring 4's run 12 15 7 6 (s y k x) is the innermost ring's 12 15 (2) 7 6 (s y l k x) without the l.  
+  - Ring 4 opens with daiin and closes with daiin aiin. Greek gives 32 … 32 30. 32 is the pound of 32 Lot, or 2 + 30 (the user's).  
+  - As Greek numerals written backwards (smallest first), only s y = Ν Ρ → 150 and x @172 → 305 form valid groups.  
+  - No doubling or tripling row, and no 153.  
+- Ring 2 for comparison: place numbers 5 15 1 3 2 9 1 12 15 4 5 4 3 1 2 1 7 12, sum 102.  

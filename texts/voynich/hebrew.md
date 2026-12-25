@@ -139,3 +139,53 @@ No skipping: the nth ring place gets the nth Hebrew letter (א1 ב2 ג3 ד4 ה5 
 - 36 = lamed-vav, with lamed (30) again.  
 - Albam and atbash are shift and mirror ciphers inside the Hebrew tradition. Jeremiah's leb-kamai even starts with לב = 32.  
 - Ordinal gematria (mispar siduri) is the place-number count your weight rows already use.  
+
+### For our ring  LONG VERSION  
+17 = tov טוב, "good". Joseph is 17 when his story begins (Gen 37:2), and Jacob lives 17 years in Egypt (Gen 47:28).  
+18 = chai חי, "life". So the 17-or-18 question has a ready Hebrew pair: good / life.  
+32 = lev לב, "heart". It gives the 32 paths of wisdom, because Elohim appears 32 times in the creation story. The Torah begins with ב and ends with ל.  
+153 = בני האלהים "sons of God" (62 + 91). The same number as the 153 fish and as the sum of your innermost-ring row.  
+36 = lamed-vav ל״ו, the 36 hidden righteous people. Lamed (30) again.  
+Ciphers inside the Bible:  
+Atbash folds the alphabet back on itself (א↔ת). Jeremiah 51:1 has לב קמי = Kasdim, a cipher word that starts with לב = 32.  
+Albam is a shift by 11, half the alphabet: the same kind of cipher as Isidore's next-letter shift.  
+Sefer Yetzirah 2:4 has the 22 letters on a wheel that "turns forwards and backwards".  
+Ordinal counting (mispar siduri) numbers the letters 1–22 by position. That's exactly the place-number count your weight rows use.  
+300 = ש shin. Christian Kabbalah (Reuchlin, 1494) puts ש into the Name of God to spell Jesus, which fits the ✝ / T on the ring.  
+
+
+Semjaza (Shemihazah), the chief  
+Arakiba  
+Rameel  
+Kokabiel  
+Tamiel  
+Ramiel  
+Danel  
+Ezeqeel  
+Baraqijal  
+Asael  
+Armaros  
+Batarel  
+Ananel  
+Zaqiel  
+Samsapeel  
+Satarel  
+Turel  
+Jomjael  
+Sariel  
+
+The Ethiopic text has 19 names. The Aramaic fragments from Qumran (4Q201) have about 20. So the list isn't 17, although Turel is 17th.  
+
+Chapter 8 of Enoch says what each one taught people:  
+
+Asael (Azazel): metalwork and weapons, cosmetics ?  
+Semjaza: spells and root-cutting.  
+Armaros: undoing spells ?  
+Baraqijal: astrology "houses"  
+Kokabiel: the signs of the stars.  
+Ezeqeel: the knowledge of the clouds.  𓋴 𓄿 𓋷 𓀁  / 𓋴 𓏇 𓇋 𓀁  
+Arakiba: the signs of the earth  
+Shamsiel: the signs of the sun  
+Sariel: the course of the moon  
+
+That's herbs, stars, sun and moon: much the same subjects as the Voynich sections (plants, astronomy, pharmacy). (blah?)  
