@@ -414,3 +414,9 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - A test with the ring's Greek values as the digit map was invalid and has been removed. The key has no sign for 6, 8 and 9, so their 0 % came from the key, not from the text.  
 - So Benford can only be tested once a sign-to-digit map covers all nine digits. The edge test above cannot reject or support numbers.  
 - Caveat (user): false word breaks ("vier undzwanzig") move the leading digit away from the word edge.  
+
+## Several digit words in one Voynich word, or one digit word per Voynich word (2026-12-25)  
+
+- Several per word: digit roots should come back inside the word (vier, vier-zig). Shared part 0.14 against 0.30-0.60 in German and Italian numbers. probes/shared_roots.py.  
+- One per word: digit words follow in a fixed order, 0.78 bits from one word to the next in German; Voynich 0.05. probes/top_number_words.py.  
+- What survives: one word = one whole value from a flat range. Details in ping_pong.md, the sections "If the words are numbers".  

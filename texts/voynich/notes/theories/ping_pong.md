@@ -1120,6 +1120,33 @@ Idea: number words use one root twice (vier, vier-zig; drei-und-drei-ßig). So t
 - This speaks against the Hebrew skeleton with ligatures, which otherwise fits well (spelled_numbers.md): it offers no such class.  
 - Caveats: the four signs were searched for, so a text with many signs has more chances to offer a class. The Voynich pieces depend on where we cut the word. Numbers above 9,999 or with other wording were not tried.  
 
+## If the words are numbers: the commonest words by eye, and numbers over several words  
+Same assumption. Probe: probes/top_number_words.py + .out. Numbers 1-9,999, drawn log-uniformly.  
+
+| text | top word | top 10 together | length of the top 24 / of all words |  
+|---|---|---|---|  
+| Voynich | 2.3 % | 13 % | 4.0 / 5.0 |  
+| Hebrew, German, Italian numbers with ligatures | 7.6 % | 26 % | 2.2-2.3 / 4.9 |  
+| Latin prose | 2.4 % | 12 % | 2.9 / 6.3 |  
+
+- By eye: the common number words are the bare digits (one, two, three …), and the longer ones are built on them (four, fourteen, twenty-four). They fall off steeply.  
+- The common Voynich words are not a short base row. Full-length words such as chedy 󿐌󿐏󿐆󿐉󿐗, shedy 󿐊󿐏󿐆󿐉󿐗, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 stand among them, all close in frequency (0.6-1.5 % after daiin 󿐉󿐐󿐀󿐀󿐁). They form families with one part changed: chedy 󿐌󿐏󿐆󿐉󿐗 / shedy 󿐊󿐏󿐆󿐉󿐗, chol 󿐌󿐏󿐔󿐚 / chor 󿐌󿐏󿐔󿐃, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 / qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁, ol 󿐔󿐚 / or 󿐔󿐃 / al 󿐐󿐚 / ar 󿐐󿐃.  
+- So small whole numbers written as words are weakened. Values spread evenly over a range (codes, name values) would have a flatter top; that was not tried here.  
+
+Numbers over several words (one Voynich word = one digit word): what a word tells about the next one, above chance:  
+
+| text | bits |  
+|---|---|  
+| Voynich, words / inner words of the line | 0.05 / 0.06 |  
+| Voynich, only which gallows or none | 0.03 |  
+| German, one digit word per written word | 0.78 |  
+| German, one whole number per word | 0.00 |  
+| Latin prose | 0.04 |  
+
+- Digit words follow in a fixed order (thousands, hundreds, units, tens), so each one tells much about the next. Voynich words do not. **One word = one digit word is weakened too**; a third of the spaces being false was not added to this control.  
+- The gallows alone cannot be the digit: k 󿐢 t 󿐣 p 󿐡 f 󿐠 are four values (six with ckh 󿐌󿐢󿐏, cth 󿐌󿐣󿐏), and a digit needs nine. A key with holes must not be tested against digit shares.  
+- What stays open: one word = one whole value, written with one place sign (the gallows), from a flat range rather than small numbers first.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
