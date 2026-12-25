@@ -260,3 +260,10 @@ Whole words, marks kept, lines joined and cut into Vulgate words, forwards and b
 1,016 labels, six readings (shifted / unshifted / filled mirror key, forwards and mirrored, multi-word labels joined), 159 names (signs, months, planets, weekdays, stars, astrolabe stars, ~60 herbal plants), normalized edit distance.  
 - Mean best distance 0.503 against 0.509-0.512 with signs shuffled; 23 pairs within 0.25 against 20-27; 0 exact.  
 - Closest: opchdain 󿐔󿐡󿐌󿐏󿐉󿐐󿐀󿐁 → altcair ~ altair (fRos), opal 󿐔󿐡󿐐󿐚 → vioa ~ viola (Leo), sachy 󿐊󿐐󿐌󿐏󿐗 → rosr ~ rosa (f102v2). The repeats are made by the key (o…ain → "a…air"); the zodiac labels sit nowhere near their own sign's names or stars.  
+
+## Shift carried from word to word, on joined lines (C, 2026-12-25, night shift, probes/carry_joined.py)  
+Redo of the autokey / ending-carry ideas under the joined-words rule: key shifted with e = E, the word before sets the shift, line joined and cut into Vulgate words; control = same rule after shuffling the words (carry broken).  
+- No carry: 16.5 % against 14.9-15.0 % (lift +1.5, the y → qo junction).  
+- Last ring sign of the word before: lift -0.8 / -0.1. Progressive ±1 per word: -0.2 / -0.3.  
+- Ending class (y1 n2 r3 l4 m5): lift +1.8 but coverage down to 12.5 %; lines unreadable (f1r.1 → IVS rnrfvadgcpcnntpbc… GAD rcdev). Backwards +0.5.  
+- No carry rule beats reading without a carry.  
