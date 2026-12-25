@@ -1,3 +1,4 @@
+Voynich: 740 paragraphs on 207 pages
   line 1 vs last line of the paragraph above        17.4% of 3788
   line 1 vs first line of another paragraph         20.7% of 3788
   line 1 vs a middle line of another paragraph      19.5% of 3788
@@ -6,3 +7,12 @@
   line 3 vs first line of another paragraph         21.1% of 3545
   line 3 vs a middle line of another paragraph      25.4% of 3545
   line 1 vs last line above, only full last lines   23.1% of 1838
+German cookery books (CoReMA): 6768 paragraphs on 3074 pages
+  line 1 vs last line of the paragraph above         9.4% of 16979
+  line 1 vs first line of another paragraph         14.2% of 16979
+  line 1 vs a middle line of another paragraph      12.0% of 16979
+  line 1 vs last line above, only full last lines   13.4% of 8233
+  line 2 vs line 1 (same paragraph, full line 1)    19.7% of 9145
+  line 3 vs line 2 (same paragraph)                 18.1% of 26261
+  line 3 vs first line of another paragraph          4.5% of 26261
+  line 3 vs a middle line of another paragraph      17.4% of 26261
