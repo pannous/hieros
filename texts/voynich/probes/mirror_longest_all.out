@@ -1,0 +1,30 @@
+# key: filled, s/sh = R, e-run = one E, d = D; all Latin words of 6+ letters in the right-to-left runs, whole corpus
+
+length  real  letters-shuffled  word-order-shuffled   (controls: mean of 20)
+     6    36              13.2                 26.6
+     7     2               0.8                  2.2
+     8     0               0.0                  0.1
+
+all long words: real 38, word-order-shuffled runs [19, 23, 24, 27, 27, 27, 27, 28, 28, 28, 28, 29, 30, 31, 31, 32, 33, 35, 35, 37]
+
+word            real  word-order-shuffled (mean)
+eiusdem            1      0.1
+minorem            1      0.3
+uester             8      4.8
+testes             7      5.1
+auerte             4      1.8
+nostra             2      0.2
+uestri             2      0.6
+aestus             1      0.6
+asinos             1      0.6
+austri             1      0.1
+cetera             1      0.1
+currus             1      0.4
+domino             1      0.5
+iuraui             1      0.0
+nocere             1      0.3
+oderat             1      0.6
+odisti             1      0.1
+reddet             1      0.2
+turrem             1      0.1
+uestem             1      0.3

@@ -51,6 +51,11 @@ Probe: `probes/mirror_page.py [folio]` → `probes/mirror_page_f44v.out`, `probe
 - Control, the same runs with their letters shuffled inside each line: 6-letter words as well (saccos, rectos, durius, rursum, domina, centum …).  
 - So the key's runs give Latin words about one letter longer than shuffled letters, and only once each. User's verdict: garbage. Weakened as a reading.  
 
+## All long words, whole corpus, against two controls (`probes/mirror_longest.py --all` → `mirror_longest_all.out`)  
+- 39,018 words read; Latin words of 6+ letters inside the right-to-left runs: **38** (36 of 6 letters, 2 of 7, none of 8+). The full list is the 20 words above (eiusdem, minorem, uester 8×, testes 7×, auerte 4×, nostra 2×, uestri 2×, then single hits).  
+- Control 1, letters shuffled inside each line: 14 on average. Control 2, word order shuffled inside each line (keeps each word's reading, changes only the joins): 19–37 in 20 runs, mean 29. The real order (38) is above all 20 shuffles, a small excess (about 9 words), carried by nostra (2 against 0.2), auerte (4 against 1.8) and the single 7-letter words.  
+- Scale: in Latin about a third of all words have 6+ letters, so a Latin text of this length would give thousands; the key gives 38. The excess over word-order shuffles can come from any structure between neighbouring Voynich words (repeats, line ends), not only from Latin.  
+
 ## Next  
 - Read a third page, chosen at random, with the best key untouched (no new tuning) and look for et / de- / -um / -us by eye.  
 - Decide the o/a split by place in the word instead of by sign.  
