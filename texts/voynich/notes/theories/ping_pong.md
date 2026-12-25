@@ -1072,6 +1072,30 @@ Known before (`notes/grammar.md`, "Lines do not rhyme"): a line seldom opens wit
 
 **a and o in labels** (11 pairs such as 󿐔󿐢󿐐󿐚 okal / 󿐔󿐢󿐔󿐚 okol, list of the main session): joining a and o makes 8 pairs of labels equal in 40 lists, 5.7 expected, no clear excess (`probes/list_rules.py`). Okal and okol name two of the 12 rim fields of f67v1, which speaks for keeping them apart, weakly.  
 
+## If the words are numbers, are they counted off?  
+Assumption for this round (user, 2026-12-25): words are spelled-out numbers, one syllable = one digit word. Probe: probes/number_order.py + .out.  
+Idea: a count (21, 22, 23 …) keeps one block of the word and moves the other in one direction. That would give the order of the digits without any sign-to-digit key. A count also stays one-way at distance 2 and 3 (21 → 23), while a habit between neighbours does not.  
+Measure: mid-line words sharing one block; how one-sided the changes x → y are against y → x. Stirring the words in each line gives about 1.  
+
+| text | distance 1 | 2 | 3 |  
+|---|---|---|---|  
+| Voynich, end kept, start changes | 1.15 | 1.05 | 1.06 |  
+| Voynich, start kept, end changes | 1.17 | 1.03 | 1.03 |  
+| German numbers, random order, true spaces (end kept) | 0.80 | 1.10 | 1.09 |  
+| same, 5 % of lines counted | 2.48 | 2.24 | 1.45 |  
+| German numbers, random order, a third of spaces false (end kept) | 2.91 | 1.04 | 0.99 |  
+| same, 5 % of lines counted | 3.22 | 1.18 | 1.16 |  
+
+- **No sign of counting off.** The Voynich is one-way between neighbours (0 of 200 stirred texts reach it), but at distance 2 and 3 almost nothing is left (reached by 9 to 45 of 200). If it holds numbers, they mostly do not stand in rising order in the lines: values or codes, not a counting table.  
+- The Voynich has the same shape as uncounted numbers with false spaces: a step between neighbours, then nothing. There the step comes from syllables of one number torn apart. But it is much weaker (1.15 against 2.91), and ordinary grammar between neighbours could give the same shape; no prose control was run.  
+- By eye, the strongest steps (there : back, at distance 1, 2, 3):  
+  - sh 󿐊󿐏 → qok 󿐝󿐔󿐢 44:14, 9:12, 9:4;  
+  - o 󿐔 → l 󿐚 17:2, 0:0, 1:3;  
+  - ar 󿐐󿐃 → aiin 󿐐󿐀󿐀󿐁 28:14, 9:15, 7:14;  
+  - aiin 󿐐󿐀󿐀󿐁 → al 󿐐󿐚 20:8, 11:9, 12:7.  
+  - sh 󿐊󿐏 → qok 󿐝󿐔󿐢 and o 󿐔 → l 󿐚 are the candidates for one unit cut in two.  
+- Caveats: the Voynich blocks have more kinds than German syllables, so each pair is seen less often and a small counted share could hide. Lists (labels, rings) were not in this test.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
