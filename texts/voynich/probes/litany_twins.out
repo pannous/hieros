@@ -1,23 +1,30 @@
                  runs  words  different   equal neighbours % / near twins %: real order, stirred in run, stirred everywhere
 Voynich          4130  35070       7170    0.84 /  2.22    0.91 /  2.07    0.35 /  1.09
 Timm's sample    1200  10832       2228    0.95 /  2.81    1.34 /  2.58    0.65 /  1.37
-Ars notoria        17    262        181    0.77 /  1.15    0.19 /  0.34    0.19 /  0.04
-Liber Juratus     170   5236       3837    0.00 /  1.13    0.10 /  0.24    0.02 /  0.03
-Lull's table       84   1680        816    0.00 / 60.04    0.06 / 15.13    0.22 /  2.52
+Ars notoria        13   1252       1193    0.00 /  0.56    0.02 /  0.11    0.01 /  0.05
+Liber Juratus     170   5236       3837    0.00 /  1.13    0.10 /  0.19    0.02 /  0.03
+Lull's table       84   1680        816    0.00 / 60.04    0.04 / 14.97    0.20 /  2.46
 
 near twins % by distance inside a run or line
                      1      2      3      4      5      6
 Voynich           2.38   2.38   2.10   2.15   2.02   1.88
 Timm's sample     2.99   2.41   2.47   2.41   2.40   2.50
-Ars notoria       1.22   0.00   0.00   1.03   0.56   0.62
+Ars notoria       0.56   0.57   0.33   0.67   0.42   0.34
 Liber Juratus     1.16   0.71   0.38   0.35   0.18   0.17
 Lull's table     63.16  16.67  35.29   0.00   0.00  42.86
 
+pairs of words, equal % / near twins %: neighbours, 10 or more apart in the same paragraph, in different paragraphs
+Voynich          740 paragraphs    0.85 /  2.25    0.83 /  2.05    0.41 /  1.17
+Ars notoria       13 paragraphs    0.00 /  0.56    0.02 /  0.07    0.16 /  0.00
+Liber Juratus    170 paragraphs    0.00 /  1.16    0.10 /  0.12    0.04 /  0.00
+Timm's pages      42 paragraphs    0.95 /  2.82    1.23 /  2.39    0.60 /  1.16
+Macer             77 paragraphs    0.01 /  0.01    0.33 /  0.06    0.31 /  0.02
+
 Ars notoria, longest runs:
-  philosophy gezemothon oromathian hayatha aygyay lethasihel lechizliel gegohay gerhonay samasatel samasathel gessiomo hatel segomasay azomathon helomathon gerochor hejazay samin heliel sanihelyel siloth silerech garamathal gesemathal
-  proferantur hanazay sazhaon hubi sene hay ginbar ronail selmora hyramay lohal yzazamael amathomatois yaboageyors sozomcrat ampho delmedos geroch agalos meihatagiel secamai saheleton mechogrisces lerirencrhon hanazay
-  logomothay zathana lachanma legomezon legornozon lembdemachon zegomaday hathanayos hatamam helesymom vagedaren vadeyabar lamnanath lamadai gomongchor gemecher ellemay gecromal gecrohahi colomanos colomaythos
-  logomothay zathana lachanma legomezon legornozon lembdemachon zegomaday hathanayos hatamam helesymom vagedaren vadeyabar lamnanath lamadai gomongchor gemecher ellemay gecromal gecrohahi colomanos colomaythos
+  geolym hazenethon ysistos eloy sephei manay helyhotas ierobalym semalet gonay heliothos domathamos hathamyr seryhon hamynyr senoz magamagol sethar senam magel hel helymothos helseron zeron phamal
+  genathores sanamathotos gnanatores zanothoros genomos ienazar seuma marathos senather sematheher senachar gerub iamam exihel chublalaman hesihel sethei semylihel zomyhel genocomel thanyham machar hachay hazanathay theos
+  semoht lamen lezahel salmatihal zamatihel mahazihel zamazihal ezeleaz mahatihoten helzoleam megos hemol hemnoleha methos hazamegos halzamyhol alzamoy menmanittos memomittos zely marayhathol zolmazathol zemeney iemenay lameley
+  genealogon reealologon tenealogo saphay zazaiham saphia zede zemoziham zomonrihel sanaman samna gegnognal samyhel ieremyhel horaciotos hetha siothos sepharaym henemos genozabal ieremabal hethemel genotheram genorabal semyha
 
 Liber Juratus, longest runs:
   geromol iezemon sycromal iezabal samua zama hatanathos theos helyhene zelym helyhem hezelym cromemon henethemos gegenol hemthemos iamam harathamam megon megnon cemon strymay hethemel hemel sethor

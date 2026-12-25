@@ -170,7 +170,7 @@ From Beck 2021; the shelfmarks are his, the manuscripts themselves not seen.
 ## ★★ Medieval methods that make near-twins in a row  
 Measured with `probes/litany_twins.py`; near twins = one letter changed, added or dropped, words of four letters or more.  
 - **Magic name litanies do it.** Ars notoria: "Samasatel, Samasathel", "Garamathal, Gesemathal, Gecoromay, Gecorenay". Liber Juratus: "gamasgay semagar semalgay semasgyy", "cemon … hethemel hemel".  
-- Liber Juratus, 5,236 names: neighbours are near twins in 1.13 %, against 0.24 % with the run stirred and 0.03 % everywhere. The first real medieval text in our tests with this habit; Latin, Bavarian and recipes stay below 0.1 %.  
+- Liber Juratus, 5,236 names (partly given twice, manuscript and edited text): neighbours are near twins in 1.13 %, against about 0.2 % with the run stirred and 0.03 % everywhere. The first real medieval text in our tests with this habit; Latin, Bavarian and recipes stay below 0.1 %.  
 - **But they do it differently from the Voynich.** Near twins by distance inside a run or line, in %:  
 
 | text | next word | 2 on | 3 on | 4 on | 5 on | 6 on |  
@@ -181,14 +181,34 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 
   - In the litany each name grows out of the one before, so the likeness fades fast. In the Voynich it stays almost level across the line: **a pool per line, not a chain.**  
   - Two more differences: litanies have almost no equal neighbours (0.00 % against 0.84 %) and mostly new words (3,837 different of 5,236).  
-  - Ars notoria itself is too short here (262 words, some in both the Latin and the English text) to say more.  
 - **So** names invented by ear one after another are weakened as a model.  
+
+### The Ars notoria prayers have no pool  
+- **Sample:** 13 prayers of invented words, 1,252 words, that Liber Juratus takes over from the Ars notoria, in Peterson's edited text: `probes/data/litanies/ars_notoria_prayers.txt`, one prayer per line. A critical edition (Véronèse 2007) is not online.  
+- "Helysemath hazaram hemel saduch theon", "semoth gehel helymoht hemeb sabahel zerothay".  
+- Pairs of words, equal % / near twins %:  
+
+| text | neighbours | 10 or more apart, same paragraph | different paragraphs |  
+|---|---|---|---|  
+| Voynich | 0.85 / 2.25 | 0.83 / 2.05 | 0.41 / 1.17 |  
+| Timm's generator (pages) | 0.95 / 2.82 | 1.23 / 2.39 | 0.60 / 1.16 |  
+| Ars notoria prayers | 0.00 / 0.56 | 0.02 / 0.07 | about 0 |  
+| Liber Juratus, all runs | 0.00 / 1.16 | 0.10 / 0.12 | 0.04 / 0.00 |  
+| Macer, Latin herbal | 0.01 / 0.01 | 0.33 / 0.06 | 0.31 / 0.02 |  
+
+- **The prayers do not behave like Voynich paragraphs.** The 1,252 words have 1,193 different forms; a word hardly ever returns. Likeness exists only between close neighbours. As a genre lead for the word patterns: weakened.  
+- **The Voynich paragraph holds twice as many equal words and twin words as pairs from different paragraphs, at any distance.** A Latin herbal, one plant per entry, shows almost none of this: the topic of an entry alone does not make such a pool.  
+
+### Kemly again: ciphers and charms in one hand  
+- A charm against pestilence by the same Gallus Kemly mixes languages, sets words of power between crosses, and hides its purpose in the vowel cipher (Voynich Portal blog, no shelfmark given).  
+- The last page of the Voynich, f116v, also sets odd words between crosses ("oladabas + multas + te +"; see prison_charm_f116v.md).  
+- So one 15th-c. monk from St Gallen joined three things: a list of eight ciphers, one of them with regular filler; charms with crosses; medical recipes. **A profile of the kind of person, not evidence for authorship.** The manuscript, Zürich C 101, is to be looked at next.  
 
 ### Lull's table: a pool per column  
 - The full table of the Ars generalis has 84 columns of 20 cells. Each column takes three of nine letters, in two meanings (T marks the change), and writes all 20 triples: bcd, bctb, bctc, bctd, bdtb …  
 - Every column is thus **its own small pool of parts, combined in all ways**. That is the kind of structure the Voynich line shows. The table itself is far too regular (near twins 60 % in order, 15 % stirred in the column) and never repeats a cell inside a column.  
 - **15th c.:** Nicholas of Cusa owned at least 68 texts by Lull (a count by Stork, from a search summary) and copied some in Paris in 1428. He was bishop of Brixen from 1450. No Lull manuscript from the Alps or Bavaria found yet.  
-- **Prediction to test:** if a line is a column, its words come from a few beginnings × a few endings, freely combined. Then one line should hold "squares" (beginning 1 and 2, each with ending 1 and 2) more often than lines stirred inside the page.  
+- **Tested by the main session** (`probes/squares.py`), weakened as a way to tell the two models apart: the Voynich has 1.67 times as many squares as lines stirred in the page, Timm's sample 1.45 times. The idea was: if a line is a column, its words come from a few beginnings × a few endings, freely combined. Then one line should hold "squares" (beginning 1 and 2, each with ending 1 and 2) more often than lines stirred inside the page.  
 
 ### The 72 three-letter names in Latin before 1450  
 - **Not found.** Latin magic knew the great name as a ring of 72 single letters (Liber Juratus; see f57v_72_names.md), and a book Semiphoras by 1260 (Roger Bacon). No source seen gives the 72 triples from Exodus in Latin before Reuchlin, 1517. This is a first search, not proof.  
@@ -249,3 +269,4 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 - Castle, manuscripts of the Ars notoria: https://www.matthiascastle.com/post/where-are-the-original-latin-texts-of-the-ars-notoria-tradition  
 - Semiphoras, manuscripts: https://en.wikipedia.org/wiki/Semiphoras_and_Schemhamphorash  
 - Lull's table: https://zoboko.com/text/vgrm8656/doctor-illuminatus-a-ramon-llull-reader/34 ; Cusanus and Lull: https://shs.cairn.info/revue-archives-d-histoire-doctrinale-et-litteraire-du-moyen-age-2017-1-page-91?lang=en (both from search summaries)  
+- Kemly's charm: https://voynichportal.com/2016/01/04/voynich-folio-116v-a-charming-discovery/ (postscript of 2018)  
