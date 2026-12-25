@@ -16,7 +16,9 @@ The main session found that word bodies form a grid of consonant × stroke-vowel
 - **Source** (Zagni on Costamagna, pp. 47–51): the *tachigrafia sillabica* of Italian notaries built words syllable by syllable. The vowel sign is always clearly visible; **a consonant alone is read with e**; one fixed sign per letter; open clusters and closed syllables (tri / tir) are told apart by a small vowel written above; final t or x can be crossed through the vowel. Spread by the palace school at Pavia; Costamagna's study covers the 8th–11th c.  
 - **Against:** the date. The one late case named, a cryptogram at the end of a 14th-c. codex in the National Library in Florence, comes more than two centuries after the last attestations, and its notes had lost their syllable values: cipher signs only. A precedent for the structure, not a living 15th-c. system.  
 - **Inference, to test:** a bare consonant = C + e, which would explain why E has no sign in the text; benched gallows (󿐌󿐣󿐏 cth, 󿐌󿐢󿐏 ckh) = crossed consonants, clusters or closed syllables.  
-- Not seen yet: the sign shapes (Costamagna 1953 and 1968; Schiaparelli 1910).  
+- **Confirmed by Costamagna himself** (1990, pp. 42–48): the vowel e is not marked; the older Tironian notes left out i instead. After a cluster with r or l the vowel stands above as a small sign: a like h, e two dots, i a short stroke, o a small ring, u like v.  
+- **The shapes do not match** (by eye, tables pp. 44 and 46): angular, joined zigzag strokes, nothing like gallows or benches. The latest dated notices he lists are 1065 and 1075. So only the principle is useful, not the signs.  
+- Test asked of the main session: how often each consonant stands bare. With one unwritten vowel the share should be similar for all consonants.  
 
 ## Bavarian target texts  
 - Konrad von Megenberg, Buch der Natur (14th c.), Pfeiffer 1861: about 320,000 words of OCR with errors, editor's introduction and notes included, spelling normalised. Downloaded and checked: https://archive.org/download/b24880681/b24880681_djvu.txt  
@@ -31,3 +33,4 @@ The main session found that word bodies form a grid of consonant × stroke-vowel
 - Nievergelt, introduction on gloss ciphers (author taken from a search summary, not from the sample itself): https://media.dav-medien.de/sample/9783777626406_p.pdf  
 - Isidore, Etymologiae I: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/1*.html  
 - Zagni, Le scritture tachigrafiche e segrete (2003): https://www.storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/00c9e715838651417ac2dcf27e5e4b17.pdf  
+- Costamagna, Il segno vocalico soprascritto nella tachigrafia notarile italiana (1990): https://www.anai.org/wp-content/uploads/2023/02/ANAI-Archivi-per-la-Storia_03_02.pdf  
