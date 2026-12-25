@@ -182,3 +182,18 @@ Are the false-looking spaces spread over all word pairs or concentrated? (probes
   - Most avoided: 󿐗|󿐐 y|a 0.20×, 󿐃|󿐝 r|q 0.42×, 󿐁|󿐝 n|q 0.55×, 󿐗|󿐗 y|y 0.60×, 󿐗|󿐊 y|s 0.72×.  
 - Rejoining the five high-ratio pairs (above 2×, more than 100 cases) removes 1,590 spaces (4.5 %). The junction falls from +0.180 to +0.132 (Latin prose +0.037). Distinct words rise from 20 % to 23 %, h2 stays at 2.12.  
 - So about a quarter of the junction excess is cut words; the rest is the y|q, n|c, n|o kind, which looks more like rules for which ending may meet which start.  
+
+## ★ Hebrew number words without vowel letters (night, 2026-12-25)  
+
+One Hebrew number (1-9,999, drawn log-uniformly) per word, the pieces run together. True spaces only, no false cuts. (Run inline; to be moved into spelled_numbers.py.)  
+
+| text | signs | h2 | length | distinct | start-end | junction |  
+|---|---|---|---|---|---|---|  
+| Voynich (glyph count) | 37 | 2.13 | 5.0 | 20.4 % | 0.11 | +0.18 (+0.13 after rejoining cut words) |  
+| Hebrew, one word per number | 17 | 1.93 | 12.3 | 21.7 % | 0.12 | 0.00 |  
+| **Hebrew, same, without י ו ה א** | 13 | **2.12** | 7.7 | **21.7 %** | 0.04 | 0.00 |  
+| Hebrew, one sign per letter pair | 81 | 1.79 | 6.4 | 21.7 % | 0.12 | 0.00 |  
+
+- Without the matres lectionis (the consonant skeleton, as in old spelling), Hebrew numbers hit the Voynich h2 and distinct share almost exactly. There is no junction problem, because the spaces are true number boundaries.  
+- Still off: words are 1.5× too long (7.7 against 5.0), the start-end dependence is too weak (0.04 against 0.11), and the junction is too low (0 against 0.13-0.18).  
+- Next: a slightly more compact writing (a ligature for common pairs like מא, שלש, ים), and a few cut words to bring the junction up to the Voynich's.  
