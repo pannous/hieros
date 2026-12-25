@@ -167,6 +167,38 @@ From Beck 2021; the shelfmarks are his, the manuscripts themselves not seen.
 - Vienna 1134 (12th c.): 89 leaves, a lectionary, capital and small cipher alphabets. Paris NAL 635 (Italian, 15th c.): the whole book except contents list, title and end, in lines and circles (Fontana's Secretum).  
 - So a whole book in invented signs has little known company. Bischoff left the Voynich out as probably post-medieval, before the vellum was dated.  
 
+## ★★ Medieval methods that make near-twins in a row  
+Measured with `probes/litany_twins.py`; near twins = one letter changed, added or dropped, words of four letters or more.  
+- **Magic name litanies do it.** Ars notoria: "Samasatel, Samasathel", "Garamathal, Gesemathal, Gecoromay, Gecorenay". Liber Juratus: "gamasgay semagar semalgay semasgyy", "cemon … hethemel hemel".  
+- Liber Juratus, 5,236 names: neighbours are near twins in 1.13 %, against 0.24 % with the run stirred and 0.03 % everywhere. The first real medieval text in our tests with this habit; Latin, Bavarian and recipes stay below 0.1 %.  
+- **But they do it differently from the Voynich.** Near twins by distance inside a run or line, in %:  
+
+| text | next word | 2 on | 3 on | 4 on | 5 on | 6 on |  
+|---|---|---|---|---|---|---|  
+| Liber Juratus | 1.16 | 0.71 | 0.38 | 0.35 | 0.18 | 0.17 |  
+| Voynich | 2.38 | 2.38 | 2.10 | 2.15 | 2.02 | 1.88 |  
+| Timm's generator | 2.99 | 2.41 | 2.47 | 2.41 | 2.40 | 2.50 |  
+
+  - In the litany each name grows out of the one before, so the likeness fades fast. In the Voynich it stays almost level across the line: **a pool per line, not a chain.**  
+  - Two more differences: litanies have almost no equal neighbours (0.00 % against 0.84 %) and mostly new words (3,837 different of 5,236).  
+  - Ars notoria itself is too short here (262 words, some in both the Latin and the English text) to say more.  
+- **So** names invented by ear one after another are weakened as a model.  
+
+### Lull's table: a pool per column  
+- The full table of the Ars generalis has 84 columns of 20 cells. Each column takes three of nine letters, in two meanings (T marks the change), and writes all 20 triples: bcd, bctb, bctc, bctd, bdtb …  
+- Every column is thus **its own small pool of parts, combined in all ways**. That is the kind of structure the Voynich line shows. The table itself is far too regular (near twins 60 % in order, 15 % stirred in the column) and never repeats a cell inside a column.  
+- **15th c.:** Nicholas of Cusa owned at least 68 texts by Lull (a count by Stork, from a search summary) and copied some in Paris in 1428. He was bishop of Brixen from 1450. No Lull manuscript from the Alps or Bavaria found yet.  
+- **Prediction to test:** if a line is a column, its words come from a few beginnings × a few endings, freely combined. Then one line should hold "squares" (beginning 1 and 2, each with ending 1 and 2) more often than lines stirred inside the page.  
+
+### The 72 three-letter names in Latin before 1450  
+- **Not found.** Latin magic knew the great name as a ring of 72 single letters (Liber Juratus; see f57v_72_names.md), and a book Semiphoras by 1260 (Roger Bacon). No source seen gives the 72 triples from Exodus in Latin before Reuchlin, 1517. This is a first search, not proof.  
+- Copies to check: Vatican Reg. lat. 1300 (Liber Razielis, second half of the 14th c.), **Munich Clm 51, ff. 120v–123v (Semiphoras, 1487)**.  
+- The triples are all different, so they give no equal neighbours, and three letters are short for Voynich words.  
+
+### ★ Clm 276 holds the Ars notoria and the 17 rune names  
+- The Munich codex with the strange alphabets on f. 96v (above) also holds the Ars notoria on ff. 1–47 and John of Morigny on ff. 48–68 (Castle's list, after Véronèse). Rows of invented names, sets of figures with writing inside, and strange alphabets stand in one Munich volume. Dates given: 14th c. (RuneS, for the runes), 15th c. (Castle).  
+- Where it was in the 15th c.: not found. Scans: https://www.digitale-sammlungen.de/en/view/bsb00069152  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -213,3 +245,7 @@ From Beck 2021; the shelfmarks are his, the manuscripts themselves not seen.
 - Ivanov 2018, vowel ciphers in recipes: https://tronsky.iling.spb.ru/static/tronsky2018_01.pdf  
 - Cpg 597: https://handschriftencensus.de/10300 ; images https://digi.ub.uni-heidelberg.de/diglit/cpg597 ; Lang 2024 https://sarahalang.com/assets/pdf/publ/slang2024-histocrypt.pdf ; AI reading https://cyphersolver.com/heidelberg597.html  
 - Kemly's Zürich C 101 on e-codices (from a search summary): https://www.e-codices.ch/en/search/?iCurrentPage=1&sQueryString=&sSearchField=fullText&sSortField=score&aSelectedFacets%5Bdecoration_facet%5D%5B%5D=schematic  
+- Ars notoria, Latin and English of 1657: https://www.esotericarchives.com/notoria/notoria.htm ; Liber Juratus: https://www.esotericarchives.com/juratus/juratus.htm  
+- Castle, manuscripts of the Ars notoria: https://www.matthiascastle.com/post/where-are-the-original-latin-texts-of-the-ars-notoria-tradition  
+- Semiphoras, manuscripts: https://en.wikipedia.org/wiki/Semiphoras_and_Schemhamphorash  
+- Lull's table: https://zoboko.com/text/vgrm8656/doctor-illuminatus-a-ramon-llull-reader/34 ; Cusanus and Lull: https://shs.cairn.info/revue-archives-d-histoire-doctrinale-et-litteraire-du-moyen-age-2017-1-page-91?lang=en (both from search summaries)  

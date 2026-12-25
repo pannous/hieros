@@ -1,0 +1,32 @@
+                 runs  words  different   equal neighbours % / near twins %: real order, stirred in run, stirred everywhere
+Voynich          4130  35070       7170    0.84 /  2.22    0.91 /  2.07    0.35 /  1.09
+Timm's sample    1200  10832       2228    0.95 /  2.81    1.34 /  2.58    0.65 /  1.37
+Ars notoria        17    262        181    0.77 /  1.15    0.19 /  0.34    0.19 /  0.04
+Liber Juratus     170   5236       3837    0.00 /  1.13    0.10 /  0.24    0.02 /  0.03
+Lull's table       84   1680        816    0.00 / 60.04    0.06 / 15.13    0.22 /  2.52
+
+near twins % by distance inside a run or line
+                     1      2      3      4      5      6
+Voynich           2.38   2.38   2.10   2.15   2.02   1.88
+Timm's sample     2.99   2.41   2.47   2.41   2.40   2.50
+Ars notoria       1.22   0.00   0.00   1.03   0.56   0.62
+Liber Juratus     1.16   0.71   0.38   0.35   0.18   0.17
+Lull's table     63.16  16.67  35.29   0.00   0.00  42.86
+
+Ars notoria, longest runs:
+  philosophy gezemothon oromathian hayatha aygyay lethasihel lechizliel gegohay gerhonay samasatel samasathel gessiomo hatel segomasay azomathon helomathon gerochor hejazay samin heliel sanihelyel siloth silerech garamathal gesemathal
+  proferantur hanazay sazhaon hubi sene hay ginbar ronail selmora hyramay lohal yzazamael amathomatois yaboageyors sozomcrat ampho delmedos geroch agalos meihatagiel secamai saheleton mechogrisces lerirencrhon hanazay
+  logomothay zathana lachanma legomezon legornozon lembdemachon zegomaday hathanayos hatamam helesymom vagedaren vadeyabar lamnanath lamadai gomongchor gemecher ellemay gecromal gecrohahi colomanos colomaythos
+  logomothay zathana lachanma legomezon legornozon lembdemachon zegomaday hathanayos hatamam helesymom vagedaren vadeyabar lamnanath lamadai gomongchor gemecher ellemay gecromal gecrohahi colomanos colomaythos
+
+Liber Juratus, longest runs:
+  geromol iezemon sycromal iezabal samua zama hatanathos theos helyhene zelym helyhem hezelym cromemon henethemos gegenol hemthemos iamam harathamam megon megnon cemon strymay hethemel hemel sethor
+  iemeamor letahemor saromegall haemor giseleccor gihelerathon glereleon gamasgay semagar semalgay semasgyy balna atheton iesamahel gegemahelay hala hela iemay semethay may semnay geles syney iolehelney iesmar
+  lemoth lamen lezahel salmatihal zamatihel mahaziel zamazihal ezeleaz mahatioten hezole helzoleam megos hemol hemuoleha methos hazamegos halzamyhol alzamoy memmamiccos memomiccos zely marayhathol zolmazathol zemeney iemenay
+  hasaylemath lemaht azac gessemon thelamoht hazab habatal haebal sezior sicromagal gigoro mogal gielotheon samagoy haphiles pamphilos sicragalmon lanpda iothun halnal hailos halna genenogal samanlay tacayhel
+
+Lull's table, longest runs:
+  bcd bctb bctc bctd bdtb bdtc bdtd btbc btbd btcd cdtb cdtc cdtd ctbc ctbd ctcd dtbc dtbd dtcd tbcd
+  bce bctb bctc bcte betb betc bete btbc btbe btce cetb cetc cete ctbc ctbe ctce etbc etbe etce tbce
+  bcf bctb bctc bctf bftb bftc bftf btbc btbf btcf cftb cftc cftf ctbc ctbf ctcf ftbc ftbf ftcf tbcf
+  bcg bctb bctc bctg bgtb bgtc bgtg btbc btbg btcg cgtb cgtc cgtg ctbc ctbg ctcg gtbc gtbg gtcg tbcg
