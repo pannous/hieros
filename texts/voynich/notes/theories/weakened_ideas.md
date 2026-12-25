@@ -344,3 +344,8 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 
 - Eyeballed: only repeats like VIIS and SVI (from daiin), no sentence.  
 - Caveat: this is still letter for letter, which axiom zero (the entropy) already speaks against.  
+
+## Greek numeral value of the word before as the shift (night shift, 2026-12-25)  
+- Idea: each word is a Greek letter-numeral (ring values; an/ain/aiin 10/20/30). Its sum, mod 17, shifts the ring letters of the next word.  
+- probes/carry_joined.py: forwards 7.8 % Latin coverage against 7.9-8.1 % with the words shuffled; backwards 7.5 % against 7.4-7.6 %. No carry at all gives 16.5 %.  
+- The sample lines read as letter salad. A carried word value breaks the text instead of helping it.  

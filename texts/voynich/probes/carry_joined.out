@@ -107,7 +107,31 @@
   f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
             rsebrtvfebrvfebrtvfeervfersbvcvaavmrsebvcvar
 
-# one place more each word (progressive): real 6.4 %, words shuffled then carried 6.5-6.7 %, lift -0.2
+# Greek numeral value of the word before (sum), mod 17: real 7.8 %, words shuffled then carried 7.9-8.1 %, lift -0.2
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            IVS rnncrsflcpcnntpbcbinefanpbbdsanvabr
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            nvcrfrinflgdsfaicmaaflsac RIS mvccseigea
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            tvfe ERO nflbviipsdcoavvlgeppavsfagep PAL
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            bnvc NOE osioggamrsdsfnll VIT NVM erdtpigdnic
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsebrmnvtpiirpmeprcbbnfoncm ROS ab LIA e MVROS opl
+
+# Greek numeral value, backwards: real 7.5 %, words shuffled then carried 7.4-7.6 %, lift -0.0
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            IVS rnvlcdnrrgreemlstclofgborclibenvabr
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            nvcrgslonrdibmeevgsscpberibsmvc MEOS roi
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            tvfeervtnrbviipbigtnmmbroccidbm ERO ccip
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            bnvcdeseieldslaabibmsd DOCE vvmertnicoltpi
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsebrefoniclsrnfbcliivnvticgeitvmlbfcmgeiefb
+
+# one place more each word (progressive): real 6.4 %, words shuffled then carried 6.7-6.8 %, lift -0.4
   f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
             IVS rnsgabbecpcnnts DET eibdtlnvdrinclmnf
   f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
@@ -119,7 +143,7 @@
   f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
             rsebrvagfcsbigdtbcli IVD m LAC geifgigvdfpminile
 
-# one place less each word: real 8.1 %, words shuffled then carried 8.3-8.5 %, lift -0.3
+# one place less each word: real 8.1 %, words shuffled then carried 8.3-8.7 %, lift -0.4
   f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
             IVS rnpe TVS argreemgprfoslldrtegslobilme
   f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan

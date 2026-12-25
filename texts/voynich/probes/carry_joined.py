@@ -9,6 +9,7 @@ import re
 
 from eyeball_lists import ISIDORE, SCHEMA_UNSHIFTED, schema_spell
 from gap_vowels import KEYS, corpus_lines
+from greek_numerals import TOKEN, value
 from mirror_page import as_v
 from mirror_segment import MAX_WORD, MIN_COUNT, MIN_WORD, coverage, cut
 from ring_mapping import latin_words
@@ -37,6 +38,8 @@ RULES = {"no carry": lambda before, index: 0,
          "numeral ending, backwards": lambda before, index: -ending_numeral(before),
          "minims of the -i*n ending before (n 2, in 3, iin 4)": lambda before, index: ending_minims(before),
          "minims, backwards": lambda before, index: -ending_minims(before),
+         "Greek numeral value of the word before (sum), mod 17": lambda before, index: word_value(before),
+         "Greek numeral value, backwards": lambda before, index: -word_value(before),
          "one place more each word (progressive)": lambda before, index: index,
          "one place less each word": lambda before, index: -index}
 
@@ -45,6 +48,11 @@ def ending_numeral(word):
     """user 2026-12-25: a ≈ l = 2, n = 10 and each i before it +10, so an 12, ain 22, aiin 32"""
     match = re.search(r"(a?)(i*)n$", word)
     return (2 * len(match[1]) + 10 * (len(match[2]) + 1)) if match else 0
+
+
+def word_value(word):
+    """the word before as a Greek letter-numeral (ring values, an/ain/aiin 10/20/30); signs without a value add 0"""
+    return sum(value(token) or 0 for token in TOKEN.findall(word))
 
 
 def ending_minims(word):
