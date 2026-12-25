@@ -244,6 +244,25 @@ All pairs of lines of a page, first lines of paragraphs left out (`probes/line_d
 - The Munich codex with the strange alphabets on f. 96v (above) also holds the Ars notoria on ff. 1–47 and John of Morigny on ff. 48–68 (Castle's list, after Véronèse). Rows of invented names, sets of figures with writing inside, and strange alphabets stand in one Munich volume. Dates given: 14th c. (RuneS, for the runes), 15th c. (Castle).  
 - Where it was in the 15th c.: not found. Scans: https://www.digitale-sammlungen.de/en/view/bsb00069152  
 
+## ★★ Melodies written in letters: real material that repeats neighbours  
+- **Idea (ours):** a melody written with one letter per pitch gives strings such as "ghg gh g ghghf". Singers do repeat a figure at once; writers of prose avoid it.  
+- **History:** the Dijon tonary (Montpellier H 159, 11th c.) writes letters beside the neumes of whole chants; German keyboard tablatures write lower parts in letters from the early 15th c. Notes as a cipher: friar Nicholas Philip in the 1430s, London Sloane 351 in the late 15th c. (all from search summaries).  
+- **Measured** (`probes/chant_letters.py`) on 9,130 chants of the GregoBase corpus (modern editions of medieval chant), letters a–m, the notes over one Latin word = one word:  
+
+| | word length | h2, bits | equal neighbours % | same, stirred in line | stirred everywhere | near twins next % |  
+|---|---|---|---|---|---|---|  
+| Voynich (EVA) | 5.0 | 2.12 | 0.84 | 0.91 | 0.35 | **2.22** |  
+| responsories | 6.0 | 2.45 | 1.03 | 1.06 | 0.55 | 0.23 |  
+| alleluias | 9.9 | 2.47 | 0.92 | 0.76 | 0.20 | 0.18 |  
+| graduals | 10.4 | 2.49 | 0.78 | 0.70 | 0.41 | 0.06 |  
+| antiphons | 3.3 | 2.44 | 2.48 | 2.15 | 1.06 | 0.18 |  
+| Latin prose | 5.3 | 3.29 | 0.19 | 1.47 | 1.22 | 0.05 |  
+
+- **Fits:** equal neighbours are as common as in the Voynich, and not avoided as in prose; each line has its own pool; the next letter is easy to guess (h2 about 2.4–2.5 against 3.3 in Latin).  
+- **Does not fit:** near twins are ten times too rare. Not measured, but a clear worry: Voynich words have fixed places for signs (q first, y and n last); a melody has no such rule that we know of.  
+- **State:** a candidate as a kind of content, not a reading. The pages show no staves and nothing musical. If the notes of one syllable are taken as a word, equal neighbours are far too common (6–35 %).  
+- **Next test:** do certain letters stand only at the start or end of note groups, as in the Voynich?  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -296,3 +315,5 @@ All pairs of lines of a page, first lines of paragraphs left out (`probes/line_d
 - Lull's table: https://zoboko.com/text/vgrm8656/doctor-illuminatus-a-ramon-llull-reader/34 ; Cusanus and Lull: https://shs.cairn.info/revue-archives-d-histoire-doctrinale-et-litteraire-du-moyen-age-2017-1-page-91?lang=en (both from search summaries)  
 - Kemly's charm: https://voynichportal.com/2016/01/04/voynich-folio-116v-a-charming-discovery/ (postscript of 2018)  
 - Mohlberg on Zürich C 101: https://www.e-codices.unifr.ch/de/description/zbz/C0101/  
+- GregoBase corpus 0.4 (CC0): https://github.com/bacor/gregobasecorpus  
+- Notes as cipher: https://ericsams.org/index.php/on-cryptography/333-musical-cryptography ; https://en.wikipedia.org/wiki/Music_cipher ; tablature: https://en.wikipedia.org/wiki/Keyboard_tablature  
