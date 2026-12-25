@@ -1239,6 +1239,21 @@ Probe: probes/zodiac_drift.py + .out. The main session saw the endings change af
 - **Candidate for the meaning: the two halves of the zodiac.** Ptolemy, Tetrabiblos I 17: "the semicircle from Leo to Capricorn to be solar and that from Aquarius to Cancer to be lunar" ([Robbins' translation](https://astrolibrary.org/library/tetrabiblos/tetrabiblos-19/), read as a search excerpt). The change falls exactly on that border. If so, the a-labels would be lunar and the e-labels solar.  
 - Other explanations: summer turns there (Cancer/Leo, the solstice months); the scribe turned the big fold-out over at that very point (f72r3 → f72v3) and may have worked from another source or on another day; or the labels simply drift.  
 - Caveats: one border on twelve pages can fall on a known one by luck, about 1 in 11. Capricorn and Aquarius, which would test the other border, are on the lost leaf.  
+- **The drawings do not change there.** The main session sees the change of the figures at f71v → f72r1 (clothed in tubs → naked). By eye on the page images (small size, f71v to f72v2): on f72r1 the inner circle still has tubs, the outer one not; from f72r2 on no tubs; between Cancer and Leo nothing stands out.  
+- **Other label lists are not split into a-lists and e-lists** (main session, spelled_numbers.md → "The a/e break in the zodiac labels"): most lean to a, only the late zodiac leans to e.  
+
+**Are the star labels of f68r the "other half"? No, they are a third kind.** (probes/zodiac_drift.py, star_labels)  
+
+| labels | words | with a | with e | with ch or sh | in -y |  
+|---|---|---|---|---|---|  
+| stars f68r1-3 | 70 | 27 % | 33 % | 47 % | 49 % |  
+| early zodiac | 194 | 78 % | 17 % | 18 % | 36 % |  
+| late zodiac | 156 | 35 % | 62 % | 17 % | 58 % |  
+| plants, jars, baths | 641 | 46 % | 20 % | 21 % | 39 % |  
+
+- The star labels have few a and few e; they are rich in ch 󿐌󿐏, sh 󿐊󿐏 and o 󿐔: okchor 󿐔󿐢󿐌󿐏󿐔󿐃, dchol 󿐉󿐌󿐏󿐔󿐚, ochory 󿐔󿐌󿐏󿐔󿐃󿐗.  
+- Of their 22 longer labels with e, 6.0 have a near match (one sign off) among the late zodiac labels, 3.4 among as many early ones. By eye these are otcheody 󿐔󿐣󿐌󿐏󿐆󿐔󿐉󿐗 (the same on both), okeeeody 󿐔󿐢󿐆󿐆󿐆󿐔󿐉󿐗 ~ okeeody 󿐔󿐢󿐆󿐆󿐔󿐉󿐗, dcheoldy 󿐉󿐌󿐏󿐆󿐔󿐚󿐉󿐗 ~ cheoldy 󿐌󿐏󿐆󿐔󿐚󿐉󿐗, ofcheody 󿐔󿐠󿐌󿐏󿐆󿐔󿐉󿐗 ~ otcheody 󿐔󿐣󿐌󿐏󿐆󿐔󿐉󿐗. A small lean, too few to build on.  
+- So the solar/lunar idea gets no support from the stars. It stays a candidate resting on the one border.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  

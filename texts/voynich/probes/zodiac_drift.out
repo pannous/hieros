@@ -1,30 +1,67 @@
 labels: share of words with …
-page               words        a        e       eo a-ending       -y      ot-      ok-   ee/oe-
-f70v2 Pisces          35      71%       9%       6%      51%      34%      46%      23%       0%
-f70v1 Aries           25      72%      24%       8%      40%      40%      44%      16%       0%
-f71r Aries            17      71%      47%      35%      35%      47%      71%      12%       0%
-f71v Taurus           22      91%       0%       0%      55%      27%      27%       9%       0%
-f72r1 Taurus          23      83%       9%       0%      43%      39%      30%       9%       0%
-f72r2 Gemini          31      90%      13%       0%      45%      45%      26%      52%       0%
-f72r3 Cancer          41      73%      24%       7%      54%      27%       5%       5%       7%
-f72v3 Leo             34      50%      44%      12%      21%      62%      18%      29%       6%
-f72v2 Virgo           31      45%      71%      48%      26%      48%       6%      23%      13%
-f72v1 Libra           30      20%      60%      40%       7%      63%      10%      30%      23%
-f73r Scorpio          30      33%      67%      23%      20%      67%      27%      30%       0%
-f73v Sagittarius      31      26%      68%      35%      16%      52%      13%      23%      10%
+page               words        a        e       eo a-ending       -y      -dy    ch/sh      ot-      ok-   ee/oe-
+f70v2 Pisces          35      71%       9%       6%      51%      34%      14%       3%      46%      23%       0%
+f70v1 Aries           25      72%      24%       8%      40%      40%      12%      28%      44%      16%       0%
+f71r Aries            17      71%      47%      35%      35%      47%      12%      18%      71%      12%       0%
+f71v Taurus           22      91%       0%       0%      55%      27%      14%      23%      27%       9%       0%
+f72r1 Taurus          23      83%       9%       0%      43%      39%      13%      35%      30%       9%       0%
+f72r2 Gemini          31      90%      13%       0%      45%      45%      13%      16%      26%      52%       0%
+f72r3 Cancer          41      73%      24%       7%      54%      27%       5%      15%       5%       5%       7%
+f72v3 Leo             34      50%      44%      12%      21%      62%       9%      26%      18%      29%       6%
+f72v2 Virgo           31      45%      71%      48%      26%      48%      23%      26%       6%      23%      13%
+f72v1 Libra           30      20%      60%      40%       7%      63%      20%       3%      10%      30%      23%
+f73r Scorpio          30      33%      67%      23%      20%      67%      27%      20%      27%      30%       0%
+f73v Sagittarius      31      26%      68%      35%      16%      52%      26%       6%      13%      23%      10%
 
 ring text: share of words with …
-page               words        a        e       eo a-ending       -y      ot-      ok-   ee/oe-
-f70v2 Pisces          96      53%      48%      23%      39%      33%      29%       3%       0%
-f70v1 Aries           61      39%      56%      33%      31%      34%      20%      10%       2%
-f71r Aries            73      32%      53%      29%      26%      42%      27%      18%       4%
-f71v Taurus           78      49%      47%      23%      40%      32%      24%      15%       0%
-f72r1 Taurus          82      52%      43%      22%      44%      23%      21%      16%       0%
-f72r2 Gemini          82      52%      37%      13%      41%      30%      20%      12%       0%
-f72r3 Cancer         123      30%      62%      27%      24%      37%      15%      13%       2%
-f72v3 Leo             84      25%      71%      30%      17%      52%      23%      19%       0%
-f72v2 Virgo           77      40%      56%      25%      27%      42%      21%      13%       1%
-f72v1 Libra           74      61%      38%      12%      42%      39%      30%       7%       0%
-f73r Scorpio          66      52%      64%      11%      35%      36%      15%       3%       0%
-f73v Sagittarius      68      37%      47%      12%      21%      65%      19%       7%       1%
+page               words        a        e       eo a-ending       -y      -dy    ch/sh      ot-      ok-   ee/oe-
+f70v2 Pisces          96      53%      48%      23%      39%      33%      11%      27%      29%       3%       0%
+f70v1 Aries           61      39%      56%      33%      31%      34%      13%      39%      20%      10%       2%
+f71r Aries            73      32%      53%      29%      26%      42%      15%      27%      27%      18%       4%
+f71v Taurus           78      49%      47%      23%      40%      32%       4%      35%      24%      15%       0%
+f72r1 Taurus          82      52%      43%      22%      44%      23%       5%      35%      21%      16%       0%
+f72r2 Gemini          82      52%      37%      13%      41%      30%       2%      27%      20%      12%       0%
+f72r3 Cancer         123      30%      62%      27%      24%      37%      12%      35%      15%      13%       2%
+f72v3 Leo             84      25%      71%      30%      17%      52%      23%      39%      23%      19%       0%
+f72v2 Virgo           77      40%      56%      25%      27%      42%      10%      38%      21%      13%       1%
+f72v1 Libra           74      61%      38%      12%      42%      39%      11%      31%      30%       7%       0%
+f73r Scorpio          66      52%      64%      11%      35%      36%       5%      42%      15%       3%       0%
+f73v Sagittarius      68      37%      47%      12%      21%      65%      24%      31%      19%       7%       1%
 
+group                            words        a        e       eo a-ending       -y      -dy    ch/sh      ot-      ok-   ee/oe-
+star labels f68r                    70      27%      33%      19%      14%      49%      17%      47%      23%      19%       0%
+early zodiac (Pisces-Cancer)       194      78%      17%       7%      47%      36%      11%      18%      32%      19%       2%
+late zodiac (Leo-Sagittarius)      156      35%      62%      31%      18%      58%      21%      17%      15%      27%      10%
+plant, jar and bath labels         641      46%      20%       5%      22%      39%      15%      21%      15%      13%       1%
+
+star labels of 4+ signs with a near match among 156 labels of the group:
+   early zodiac (Pisces-Cancer)     with e      3.4 of 22
+   early zodiac (Pisces-Cancer)     without e  16.9 of 44
+   late zodiac (Leo-Sagittarius)    with e      6.0 of 22
+   late zodiac (Leo-Sagittarius)    without e  11.0 of 44
+   plant, jar and bath labels       with e      2.5 of 22
+   plant, jar and bath labels       without e  15.5 of 44
+
+star labels with e and their near matches (early | late):
+   odchecthy      - | -
+   otcheody       otchody | otcheody
+   octhey         ochey | octhy
+   otshey         - | -
+   okear          okeal otear | okeary okeor
+   ofcheor        - | -
+   @167;oeeodc@196;hy - | -
+   okeeodal       - | -
+   otochedy       - | -
+   dolchedy       - | -
+   cheorol        - | -
+   olcheesey      - | -
+   oteool         oteeol | -
+   okeeeody       - | okeeody
+   dcheoldy       - | cheoldy
+   oteeear        - | -
+   otoeeo         - | -
+   ofcheody       - | otcheody
+   otcheodar      - | -
+   sheey          - | -
+   okeeeeor       - | -
+   oalcheol       - | -
