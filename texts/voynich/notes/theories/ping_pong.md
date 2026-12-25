@@ -867,6 +867,8 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 - **Doubtful spaces gather at these joins** (main session, `probes/piece_rules.py`; share of commas among the spaces in ZL): l|k 43 %, l|a 33 %, r|a 28 %, y|t 19 %, y|k 18 %; all spaces after r 10 %, after y 4 %, after n 2 %. These are the same pairs that also stand inside words.  
 - **But the link is not only word division:** with the certain spaces alone, r still steers the next opening by 0.29 bits (about 0.32 with all spaces; both raw, not net of shuffled lines).  
 - **For the key (C):** at l|k, l|a, r|a and y|k/t a space in the transcription is no safe word border; try both, joined and apart.  
+- **No rule to close them** (main session, `probes/piece_rules.py`, last block): closing a doubtful space gives a word known elsewhere in 31–57 % of cases at these joins, but halves dealt at random, with the same end, opening and kind of space, do it just as often (r|a 56 against 53 %, l|k 56 against 58 %, y|t 34 against 34 %). A known joined word is therefore no proof that the space is false.  
+- **What this shows:** at these joins short pieces combine freely; many words exist simply because both pieces exist.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
