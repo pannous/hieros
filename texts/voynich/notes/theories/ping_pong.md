@@ -722,7 +722,7 @@ Looked at on [Yale's full-size scans](https://collections.library.yale.edu/catal
 | running text | 10 of 17 | 16 of 36 | 25 % |  
 | zodiac pages | 3 of 17 | 4 of 36 | 40 % |  
 
-**Open:** do ringed stars also occur among the star-holding figures of the zodiac pages, and with which labels?  
+**Zodiac:** on the Aries page with "abril" (f70v1, 15 figures) all stars have a plain yellow centre, no ring or dot and no green. The other zodiac pages are not checked yet.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
