@@ -411,3 +411,14 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - As Greek numerals written backwards (smallest first), only s y = Ν Ρ → 150 and x @172 → 305 form valid groups.  
   - No doubling or tripling row, and no 153.  
 - Ring 2 for comparison: place numbers 5 15 1 3 2 9 1 12 15 4 5 4 3 1 2 1 7 12, sum 102.  
+
+### The number 30 on the zodiac pages (user's request, C, 2026-12-25)  
+- Labels per page (ZL &Lz lines): 30 on f70v2, f72r3, f72v1, f72v2, f72v3, f73r, f73v; 29 on f72r2; 15 on f70v1, f71r, f71v, f72r1 (the half-pages of Aries and Taurus).  
+- So the 30 days stand as 30 nymphs. The number 30 itself is not written there:  
+  - no @169 󿑩 (Λ, 30) on any zodiac page;  
+  - no label is aiin 󿐐󿐀󿐀󿐁 alone, and label 30 is never an -aiin word;  
+  - -ai*n endings are rarer in the labels (7.4 %) than in the circle texts (11.0 %) and the whole MS (14.7 %).  
+- Small candidates:  
+  - Label 29 is an -aiin word on two pages: f70v2 ykolaiin, f72v2 onaiin.  
+  - In the circle texts, aiin follows oteos 󿐔󿐣󿐆󿐔󿐊 4 times (plus oteeos aiin once). Elsewhere in the MS, oteos never stands before aiin. oteos itself is a zodiac word (17× there, 8× elsewhere).  
+  - If aiin = 30, "oteos aiin" could be "… 30", a day count. Untested.  
