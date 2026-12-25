@@ -273,3 +273,8 @@ Redo of the autokey / ending-carry ideas under the joined-words rule: key shifte
 - But it is a split word, not a quantity: saiin 󿐊󿐐󿐀󿐀󿐁 and raiin 󿐃󿐐󿐀󿐀󿐁 stand as one word 37× and 41× in the recipes, split "s aiin" 12×, "r aiin" 13×. After a lone s/r the next word starts with a in 62-65 % (all words: 9 %); the i-run words after them are nearly all a-words (aiin, ain, air).  
 - The same junction after -r words: or, ar → a-word 47-55 %. After -l (ol, chol) the i-run word does not start with a (daiin, chaiin...).  
 - Kept as fact for the joined-words rule: a lone s / r is usually the detached first sign of the next word; -r / -s + a- is where the space is unreliable.  
+
+## Units up to a hard ending (-y/-n/-m) read as one Latin word each (C, 2026-12-25, follow-up of the soft/hard ends fact, probes/space_reliability.py)  
+Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit read through four keys, forwards and mirrored, matched as one Vulgate word.  
+- Real units hit Latin no more than units from shuffled order: shifted e = E 101 vs 124 (mirrored 243 vs 293, mostly res 189 from -dy… units), unshifted 46-85 vs 50-94.  
+- Longest hits are single: renvm, noctes, iacet, stent, voces. The units themselves (fact) stand; the key does not read them.  

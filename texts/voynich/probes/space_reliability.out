@@ -1,0 +1,85 @@
+2713 of 30826 adjacent pairs (8.8 %) also occur joined as one word
+
+# junctions (end of word | start of next) by share of pairs that also exist joined
+  o|r         61/108     56.5 %
+  s|a        136/287     47.4 %
+  o|l         90/197     45.7 %
+  o|k         52/119     43.7 %
+  r|a        377/874     43.1 %
+  l|k        142/340     41.8 %
+  o|d         50/121     41.3 %
+  l|a         56/146     38.4 %
+  l|s         43/144     29.9 %
+  l|d        160/616     26.0 %
+  l|sh       148/612     24.2 %
+  l|ch       250/1090    22.9 %
+  s|ch        31/163     19.0 %
+  l|y         23/134     17.2 %
+  s|o         42/245     17.1 %
+  s|y          9/56      16.1 %
+  r|y         32/223     14.3 %
+  l|o        133/945     14.1 %
+  o|ch        14/108     13.0 %
+  o|o         10/84      11.9 %
+  y|k         62/524     11.8 %
+  l|t         12/106     11.3 %
+  r|o        121/1259     9.6 %
+  l|r          6/64       9.4 %
+  r|ch        90/998      9.0 %
+  y|t         30/356      8.4 %
+  n|s          6/79       7.6 %
+  n|y         19/256      7.4 %
+  d|o          6/88       6.8 %
+  d|ch         4/66       6.1 %
+
+# split pairs: written apart vs written as one word (pairs seen 8+ times apart)
+         s aiin     apart   58  joined saiin         122  󿐊 󿐐󿐀󿐀󿐁
+        or aiin     apart   54  joined oraiin         31  󿐔󿐃 󿐐󿐀󿐀󿐁
+      chol daiin    apart   33  joined choldaiin       3  󿐌󿐏󿐔󿐚 󿐉󿐐󿐀󿐀󿐁
+        ar aiin     apart   25  joined araiin          9  󿐐󿐃 󿐐󿐀󿐀󿐁
+        ol shedy    apart   24  joined olshedy        22  󿐔󿐚 󿐊󿐏󿐆󿐉󿐗
+         r aiin     apart   22  joined raiin          63  󿐃 󿐐󿐀󿐀󿐁
+        ol chedy    apart   22  joined olchedy        36  󿐔󿐚 󿐌󿐏󿐆󿐉󿐗
+         o l        apart   21  joined ol            532  󿐔 󿐚
+         s ar       apart   16  joined sar            69  󿐊 󿐐󿐃
+        ar al       apart   16  joined aral           16  󿐐󿐃 󿐐󿐚
+       qol chedy    apart   15  joined qolchedy       11  󿐝󿐔󿐚 󿐌󿐏󿐆󿐉󿐗
+         r ain      apart   13  joined rain           22  󿐃 󿐐󿐀󿐁
+     qokal shedy    apart   13  joined qokalshedy      1  󿐝󿐔󿐢󿐐󿐚 󿐊󿐏󿐆󿐉󿐗
+         s or       apart   12  joined sor            50  󿐊 󿐔󿐃
+        or ain      apart   12  joined orain          15  󿐔󿐃 󿐐󿐀󿐁
+        ol aiin     apart   12  joined olaiin         43  󿐔󿐚 󿐐󿐀󿐀󿐁
+        ol sheey    apart   11  joined olsheey         7  󿐔󿐚 󿐊󿐏󿐆󿐆󿐗
+     daiin daiin    apart   11  joined daiindaiin      1  󿐉󿐐󿐀󿐀󿐁 󿐉󿐐󿐀󿐀󿐁
+         l chedy    apart   11  joined lchedy        116  󿐚 󿐌󿐏󿐆󿐉󿐗
+     qokal chedy    apart   11  joined qokalchedy      1  󿐝󿐔󿐢󿐐󿐚 󿐌󿐏󿐆󿐉󿐗
+        ol cheey    apart   11  joined olcheey        11  󿐔󿐚 󿐌󿐏󿐆󿐆󿐗
+        or ol       apart   10  joined orol           10  󿐔󿐃 󿐔󿐚
+       qol shedy    apart   10  joined qolshedy        2  󿐝󿐔󿐚 󿐊󿐏󿐆󿐉󿐗
+        ol kaiin    apart   10  joined olkaiin        28  󿐔󿐚 󿐢󿐐󿐀󿐀󿐁
+        ol chey     apart    9  joined olchey         25  󿐔󿐚 󿐌󿐏󿐆󿐗
+       chy daiin    apart    9  joined chydaiin        1  󿐌󿐏󿐗 󿐉󿐐󿐀󿐀󿐁
+      shol daiin    apart    9  joined sholdaiin       2  󿐊󿐏󿐔󿐚 󿐉󿐐󿐀󿐀󿐁
+      chol ol       apart    9  joined cholol          1  󿐌󿐏󿐔󿐚 󿐔󿐚
+        ol daiin    apart    9  joined oldaiin        10  󿐔󿐚 󿐉󿐐󿐀󿐀󿐁
+        ol ol       apart    9  joined olol           16  󿐔󿐚 󿐔󿐚
+
+# where a lone sign (s r l d y o) stands when its pair also exists joined: {'inside': 531, 'line end': 59, 'line start': 73}
+
+# closing the spaces after lone signs: 34956 -> 34335 words, 7058 -> 7052 types; lone-sign words left: s 313->113, r 139->57, l 166->43, d 46->23, y 258->123, o 147->30
+
+# units up to a hard ending (y n m); 60 % of words end hard
+  plain words                             34956 tokens   7058 types  mean length  5.0  once-only types 68.1 %  top: daiin 817, ol 532, chedy 494, aiin 460, shedy 425, chol 379, or 366, chey 337
+  units up to y/n/m                       22133 tokens  10122 types  mean length  7.9  once-only types 86.0 %  top: daiin 543, qokeedy 285, qokeey 267, chedy 255, qokedy 248, qokain 246, qokaiin 226, shedy 191
+  same, words shuffled in the line first  22550 tokens  10505 types  mean length  7.7  once-only types 86.7 %  top: daiin 494, chedy 336, shedy 293, aiin 263, chey 233, qokeedy 232, qokeey 216, qokedy 214
+  same number of cuts, at random words    22512 tokens  11591 types  mean length  7.7  once-only types 87.2 %  top: daiin 378, ol 215, chedy 198, aiin 176, shedy 156, or 155, chol 153, s 136
+
+# units up to y/n/m read as one Latin word each (3+ letters, any Vulgate word)
+  shifted, e = E                       forwards  real   101  shuffled   124  longest: aser 37, aner 19, seir 1, ava 14, tva 9, vir 7, svr 4, sva 4, nvn 1, svb 1
+  shifted, e = E                       mirrored  real   243  shuffled   293  longest: renvm 1, aves 3, avis 1, avsi 1, res 189, ava 14, ris 13, avt 9, rem 7, cvm 1
+  shifted, e = E, a = O                forwards  real    98  shuffled   115  longest: aser 37, aner 19, seir 1, ava 14, tva 9, vir 6, svr 4, sva 2, nvn 1, svb 1
+  shifted, e = E, a = O                mirrored  real   241  shuffled   288  longest: renvm 1, aves 2, res 189, ava 14, ris 13, avt 9, rem 7, cof 2, cvm 1, nvn 1
+  unshifted, e = E, o = O              forwards  real    46  shuffled    50  longest: noctes 1, tenes 4, notos 1, stes 15, adar 1, adad 1, vos 7, nos 6, abs 4, bos 2
+  unshifted, e = E, o = O              mirrored  real    50  shuffled    60  longest: iacet 4, stent 1, sens 7, seon 7, sono 5, bono 3, seni 1, stet 1, dono 1, dans 1
+  unshifted, e-run = E, o = O, a = A   forwards  real    72  shuffled    70  longest: noctes 1, tenes 8, voces 2, notos 1, stes 34, adar 1, adad 1, vos 7, nos 6, abs 4
+  unshifted, e-run = E, o = O, a = A   mirrored  real    85  shuffled    94  longest: iacet 4, stent 1, sens 27, seon 8, sono 5, bono 3, seni 1, stet 1, dono 1, dans 1
