@@ -15,6 +15,7 @@ SIGNS = "Pisces Aries Aries Taurus Taurus Gemini Cancer Leo Virgo Libra Scorpio 
 LAST_EARLY = "f72r3"
 STAR_PAGES, SEED, ROUNDS, SHORTEST = ("f68r1", "f68r2", "f68r3"), 11, 500, 4
 RING_ROUNDS = 40
+SKY = ("f67", "f68", "f69")
 KINDS = {"L": "labels", "C": "ring text"}
 MEASURES = {"a": lambda w: "a" in w, "e": lambda w: "e" in w, "eo": lambda w: "eo" in w,
             "a-ending": lambda w: w.endswith(("ar", "al", "am", "aiin", "ain")), "-y": lambda w: w.endswith("y"),
@@ -39,7 +40,7 @@ def star_labels():
     stars = [w for p in STAR_PAGES for w in labels[p]]
     groups = {"early zodiac (Pisces-Cancer)": [w for p in PAGES[:border] for w in labels[p]],
               "late zodiac (Leo-Sagittarius)": [w for p in PAGES[border:] for w in labels[p]],
-              "plant, jar and bath labels": [w for p, x in labels.items() if p not in PAGES and not p.startswith(("f67", "f68", "f69"))
+              "plant, jar and bath labels": [w for p, x in labels.items() if p not in PAGES and not p.startswith(SKY)
                                              for w in x]}
     print(f"{'group':32}{'words':>6}" + "".join(f"{m:>9}" for m in MEASURES))
     for name, seen in {"star labels f68r": stars, **groups}.items():
@@ -80,6 +81,27 @@ def labels_in_ring_text():
         print(f"   {half} labels that also stand in ring text: " + " ".join(sorted({w for w in words["L", half] if w in ring})))
 
 
+def label_or_text():
+    """are the early labels written like other labels, the late ones like running text?"""
+    border = PAGES.index(LAST_EARLY) + 1
+    long_words = [t for t in tokens() if len(t.word) >= SHORTEST]
+    zodiac = {"early": PAGES[:border], "late": PAGES[border:]}
+    sources = {"plant, jar and bath labels": [t.word for t in long_words if t.locus == "L" and t.folio not in PAGES
+                                              and not t.folio.startswith(SKY)],
+               "zodiac ring text": [t.word for t in long_words if t.locus == "C" and t.folio in PAGES],
+               "running text": [t.word for t in long_words if t.locus == "P"]}
+    rng, size = random.Random(SEED), min(map(len, sources.values()))
+    print(f"\nzodiac labels with a near match among {size} words of:")
+    for name, source in sources.items():
+        shares = []
+        for pages in zodiac.values():
+            seen = [t.word for t in long_words if t.locus == "L" and t.folio in pages]
+            hits = sum(any(near(w, v) for v in ring) for _ in range(RING_ROUNDS)
+                       for ring in [set(rng.sample(source, size))] for w in seen)
+            shares.append(hits / RING_ROUNDS / len(seen))
+        print(f"   {name:28} early {shares[0]:4.0%}   late {shares[1]:4.0%}")
+
+
 def main():
     words = defaultdict(list)
     for t in tokens():
@@ -94,6 +116,7 @@ def main():
         print()
     star_labels()
     labels_in_ring_text()
+    label_or_text()
 
 
 if __name__ == "__main__":
