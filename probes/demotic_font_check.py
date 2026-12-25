@@ -10,16 +10,17 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 FOLDER = Path(__file__).parent.parent / "fonts/Demotic"
-HEIGHT = 400
-ASCENT = 750 / 1100 * HEIGHT
-FONT_SIZE = 1000 / 1100 * HEIGHT
+HEIGHT = 1100  # ascent + descent, so one pixel is one font unit
+ASCENT = 750
+FONT_SIZE = 1000
 MIN_OVERLAP = 0.93
 
 
 def drawing(file: Path) -> Image.Image:
     if file.suffix == ".svg":
         file = BytesIO(subprocess.run(["rsvg-convert", "-h", str(HEIGHT), file], capture_output=True, check=True).stdout)
-    return Image.open(file).convert("RGBA").getchannel("A")
+    alpha = Image.open(file).convert("RGBA").getchannel("A")
+    return alpha.resize((round(alpha.width * HEIGHT / alpha.height), HEIGHT), Image.Resampling.BICUBIC)
 
 
 def ink(image: Image.Image) -> int:

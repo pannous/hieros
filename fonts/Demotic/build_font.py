@@ -10,7 +10,6 @@ from pathlib import Path
 
 from fontTools.fontBuilder import FontBuilder
 from fontTools.misc.transform import Transform
-from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.cu2quPen import Cu2QuPen
 from fontTools.pens.recordingPen import RecordingPen
 from fontTools.pens.transformPen import TransformPen
@@ -65,10 +64,10 @@ def traced_glyph(image_file: Path):
     pen = TTGlyphPen(None)
     to_font = Transform(scale, 0, 0, scale, 0, DESCENT)
     outline.replay(TransformPen(Cu2QuPen(pen, MAX_CURVE_ERROR, reverse_direction=True), to_font))
-    bounds = BoundsPen(None)
-    outline.replay(TransformPen(bounds, to_font))
-    assert bounds.bounds, f"{image_file.name} is empty"
-    return pen.glyph(), round(width * UNITS_PER_PIXEL), round(bounds.bounds[0])
+    glyph = pen.glyph()
+    assert glyph.numberOfContours, f"{image_file.name} is empty"
+    glyph.recalcBounds(None)
+    return glyph, round(width * UNITS_PER_PIXEL), glyph.xMin
 
 
 def notdef_glyph():
