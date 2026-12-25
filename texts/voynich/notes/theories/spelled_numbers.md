@@ -74,7 +74,6 @@ Signs: one per syllable, or one for the onset and one for the rest of the syllab
 | German numbers, same | 42 | 4.65 | 2.62 | 5.0 | 27 % | 0.17 |  
 | Italian numbers, one sign per syllable, spaces at numbers | 60 | 5.06 | 1.77 | 5.6 | 18 % | 0.07 |  
 | Latin prose letters, random spaces | 23 | 3.98 | 3.57 | 5.0 | 51 % | 0.21 |  
-| Latin prose, onset + rest, random spaces | 321 | — | — | — | — | — |  
 | Latin prose, one sign per syllable | 1,125 | 6.60 | 4.06 | 2.7 | 27 % | 0.75 |  
 
 - Number text in onset + rest signs, with random spaces, comes close to the Voynich on word length, distinct words and start-end dependence, and fairly close on h2.  
