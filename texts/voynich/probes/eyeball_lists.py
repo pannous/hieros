@@ -14,7 +14,10 @@ with the place (first, middle, last) each piece takes in its label.
 shifted (Isidore's line before) and unshifted. Read by eye only.
 --autokey: o/a, e/h and i taken as marks (no letter), the rest as ring places; each word moves the table on by the
 place of the last letter of the word before it (the shift carries over, autokey), read forwards and backwards, with
-the line start unshifted or one back. Read by eye only."""
+the line start unshifted or one back. Read by eye only.
+--ending-carry: vowels kept as vowels (o a e i), consonants from the ring; the word after a stop form (-y, -dy, -am)
+is read with the shifted table (Isidore's line before), every other word unshifted, or the other way round. Read by eye
+only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -169,6 +172,26 @@ def autokey():
                         print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
 
 
-MODES = {"--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+VOWELS = {"o": "o", "a": "a", "e": "e", "i": "i", "h": ""}
+STOP_ENDING = re.compile(r"(y|am)$")
+
+
+def ending_carry():
+    tables = {"stop form shifts the next word": (SCHEMA_UNSHIFTED, SCHEMA_SHIFTED),
+              "stop form keeps the next word unshifted": (SCHEMA_SHIFTED, SCHEMA_UNSHIFTED)}
+    for name, (plain, after_stop) in tables.items():
+        print(f"\n# {name}")
+        for title, folio, numbers in SCHEMA_LISTS:
+            print(f"\n## {title}")
+            for number, locus, words in lines(folio, numbers):
+                read, table = [], plain
+                for w in words:
+                    read.append(schema_spell(w, table | VOWELS).lower())
+                    table = after_stop if STOP_ENDING.search(w) else plain
+                if len(words) <= 20:
+                    print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
+
+
+MODES = {"--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()

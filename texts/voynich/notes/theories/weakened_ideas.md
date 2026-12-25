@@ -140,3 +140,8 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - Test (`probes/eyeball_lists.py --autokey` → `eyeball_autokey.out`): 󿐔 o, 󿐐 a, 󿐆 e, 󿐏 h, 󿐀 i read as marks without a letter; the other signs as ring places (user's 17.md table); each word's table moved back by the ring place of the last letter of the word before it; forwards and backwards; line start unshifted or one back. Lists: f67v1 rim and rays, f57v, f70v2 zodiac labels, f101v.  
 - Result by eye: consonant clusters only, no Latin skeleton. otal 󿐔󿐣󿐐󿐚 → mab / nb, okol → gb / fa, f67v1 rim damamm → ciii / bggg. The repeated labels (otal, otaldy, okol) keep a repeated reading only where the word before is the same, so the carry adds noise, not words.  
 - Weakens: an autokey carry from the last letter. Still open: carry from the ending *class* (-y, -l, -r, -in) rather than its ring place, and o/a as vowels with the carry.  
+
+## Stop form sets the table of the next word (C, 2026-12-25, night shift)  
+- Test (`probes/eyeball_lists.py --ending-carry` → `eyeball_ending_carry.out`): 󿐔 o, 󿐐 a, 󿐆 e, 󿐀 i kept as plain vowels, 󿐏 h silent, the other signs from the ring (user's 17.md table). After a word ending in -y or -am the next word is read with the shifted table (Isidore's line before), otherwise unshifted; and the other way round.  
+- Result by eye: nothing Latin. f70v2 otal / otar / otaldy → onab / onad / onabcs (shifted) or omaa / omac / omaabr (unshifted); f67v1 rays like "sgeees tofeer oaofeer". Most labels stand alone, so the carry seldom acts there; in the rays it changes single letters, not words.  
+- Weakens: an ending-class carry with literal vowels. Together with the autokey test above and ring_step_carry: no carried shift found so far gives words.  
