@@ -1,0 +1,33 @@
+Latin as in positional_ties (with capitals): 78707 words, tie 0.181 bits, stirred 0.002
+  most bound to first : F 73% Q 60% H 46% D 45%
+  most bound to last  : M 52% S 47% T 29% O 16%
+Latin words, lower case: 78707 words, tie 0.181 bits, stirred 0.002
+  most bound to first : f 73% q 60% h 46% d 45%
+  most bound to last  : m 52% s 47% t 29% o 16%
+Latin words, v/u and long s: 78707 words, tie 0.307 bits, stirred 0.002
+  most bound to first : v 100% f 73% q 60% h 46%
+  most bound to last  : s 100% m 52% t 29% o 16%
+Latin words, abbreviated: 77242 words, tie 0.407 bits, stirred 0.003
+  most bound to first : ꝯ 100% ꝙ 100% ꝓ 100% ꝑ 100%
+  most bound to last  : ꝰ 100% ꝫ 100% ꝝ 100% ꝗ 100%
+Latin syllables, lower case: 73450 words, tie 0.702 bits, stirred 0.001
+  most bound to first : q 98% f 98% b 92% p 82%
+  most bound to last  : m 77% s 72% n 62% r 31%
+Latin syllables, v/u and long s: 73450 words, tie 0.782 bits, stirred 0.001
+  most bound to first : q 98% f 98% ſ 98% b 92%
+  most bound to last  : s 100% m 77% n 62% r 31%
+Latin syllables, abbreviated: 56851 words, tie 0.808 bits, stirred 0.001
+  most bound to first : ꝙ 100% m 100% f 98% ſ 97%
+  most bound to last  : ꝫ 100% s 100% n 63% t 28%
+  kTang: 90% of characters covered
+
+tie at length                            3             4             5             6             7
+Voynich                        0.88 (5945)   0.78 (7905)   0.74 (7952)   0.74 (5453)   0.76 (2713)
+Latin words                   0.56 (11225)  0.37 (13201)  0.21 (13515)  0.28 (10852)   0.24 (9436)
+Latin words, abbreviated      0.78 (14644)  0.54 (12724)  0.47 (12975)  0.52 (11673)   0.41 (8572)
+Latin syllables               0.73 (66262)   0.79 (6974)             -             -             -
+Timm's generated text          0.85 (2249)   0.66 (2944)   0.66 (2590)   0.52 (1305)             -
+Mandarin, pinyin              1.02 (19433)  1.04 (11575)   1.22 (3518)             -             -
+Cantonese, jyutping           1.03 (27089)  0.98 (14222)   1.11 (2145)             -             -
+Tang Chinese                  0.91 (11181)  0.69 (14636)  0.71 (10114)   0.71 (4074)   0.84 (1805)
+Tibetan, Wylie                 0.70 (6377)   0.48 (8359)   0.48 (4784)   0.39 (1414)             -

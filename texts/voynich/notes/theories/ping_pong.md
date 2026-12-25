@@ -263,6 +263,36 @@ All pairs of lines of a page, first lines of paragraphs left out (`probes/line_d
 - **State:** a candidate as a kind of content, not a reading. The pages show no staves and nothing musical. If the notes of one syllable are taken as a word, equal neighbours are far too common (6–35 %).  
 - **Next test:** do certain letters stand only at the start or end of note groups, as in the Voynich?  
 
+## Fixed opening and closing marks: who wrote like that?  
+Question of the main session: is there a notation where each unit has a fixed opening mark and a fixed closing mark around a free middle?  
+
+**Tironian notes: base sign + small ending sign, but unreadable in the 15th c.** A large sign ("radical") gives the stem, a small one ("auxiliary") the ending, only if needed; where the small sign sits can change the meaning (Gamer 2024, p. 86). So there is a closing mark, but no opening mark; prefixes are built into the large sign.  
+Trithemius reports it himself: in 1496 he saved a lexicon of the notes from monks about to scrape it for its parchment, and about two years later found a psalter in Strasbourg cathedral library labelled "Psalter in Armenian". He knew it was Latin shorthand, yet could not explain the system; he printed an "alphabet" of 36 signs drawn from a few of them, which Gamer calls largely fictitious (p. 81; text and translation pp. 99–100). (Gamer links the find to his Mainz visit from 1494 and dates Strasbourg 1498.) An ordinary 15th-c. scribe hardly knew the notes. The label is a nice parallel: a script nobody could read was simply called a foreign language.  
+**Ars notaria (12th/13th c. shorthand):** three copies, all 14th–15th c., so it was still copied in the Voynich's time (search summary only). How its signs are built: not found. To read: Haines, The Notory Art of Shorthand, 2014; Mentz, Zwei Stenographiesysteme des späteren Mittelalters, 1912.  
+**Ciphers:** one search for signs that mark the start and end of every word: none found. Empty signs cluster at the start and end of whole letters, not of words (Benavent, search summary).  
+
+**Ordinary Latin handwriting has such marks:** ꝯ con- only at the start, ꝰ -us only at the end, v first and u inside, long ſ inside and round s last. Test `probes/scribal_ties.py`: bits a letter gives about its place (first/middle/last), units of 3+ letters. The abbreviation rules are my simplified set, applied always.  
+Latin words 0.18, with v/u and ſ/s 0.31, with abbreviations 0.41; Voynich 0.73. Scribal habits go half the way. Latin cut into syllables: 0.70, without any scribal signs.  
+
+Short units tie letters to places by themselves, so the same at equal length:  
+
+| signs in the unit | 3 | 4 | 5 | 6 | 7 |  
+|---|---|---|---|---|---|  
+| Voynich | 0.88 | 0.78 | 0.74 | 0.74 | 0.76 |  
+| Tang Chinese in letters (Unihan kTang) | 0.91 | 0.69 | 0.71 | 0.71 | 0.84 |  
+| Mandarin, pinyin | 1.02 | 1.04 | 1.22 | – | – |  
+| Cantonese, jyutping | 1.03 | 0.98 | 1.11 | – | – |  
+| Tibetan, Wylie | 0.70 | 0.48 | 0.48 | 0.39 | – |  
+| Latin syllables | 0.73 | 0.79 | – | – | – |  
+| Latin words, abbreviated | 0.78 | 0.54 | 0.47 | 0.52 | 0.41 |  
+| Latin words | 0.56 | 0.37 | 0.21 | 0.28 | 0.24 |  
+| Timm's generated text | 0.85 | 0.66 | 0.66 | 0.52 | – |  
+
+- The frame needs no special notation: opening consonant, vowel, closing consonant is what a syllable is.  
+- Whole Latin words are far below at every length. The Voynich stays high up to 7 signs, longer than Latin syllables get.  
+- Tang Chinese is the nearest row. Caution: the value depends on the spelling (pinyin far above, Tibetan far below), on how signs are counted (󿐀󿐀󿐁 iin as three), and Timm's meaningless text is near for short units. A lead for syllables, no proof of Chinese.  
+- Weakens melodies in letters further: chant has 0.02 (main session, `probes/positional_ties.py`).  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -317,3 +347,6 @@ All pairs of lines of a page, first lines of paragraphs left out (`probes/line_d
 - Mohlberg on Zürich C 101: https://www.e-codices.unifr.ch/de/description/zbz/C0101/  
 - GregoBase corpus 0.4 (CC0): https://github.com/bacor/gregobasecorpus  
 - Notes as cipher: https://ericsams.org/index.php/on-cryptography/333-musical-cryptography ; https://en.wikipedia.org/wiki/Music_cipher ; tablature: https://en.wikipedia.org/wiki/Keyboard_tablature  
+- Tironian notes and Trithemius: M. Gamer, Writing the History of the Tironian Notes in the Sixteenth Century: https://www.zora.uzh.ch/server/api/core/bitstreams/2571fef4-0090-49cf-a06a-6bed7f3cb24c/content (read in part)  
+- Ars notaria: J. Haines, Did John of Tilbury write an Ars notaria?: https://www.persee.fr/doc/scrip_0036-9772_2008_num_62_1_3985 (first page only)  
+- Empty signs in 16th-c. ciphers: Benavent: https://revistes.uab.cat/medievalia/article/download/v28-n1-benavent/pdf-es/3223 (search summary)  
