@@ -83,3 +83,6 @@ Partner's idea. Squares = two beginnings x two endings with all four words withi
 
 ## Chant melodies written one letter per pitch as the content (2026-12-25)  
 Partner's find: melodies in letters (GregoBase responsories, word = notes over one Latin word) repeat neighbours like the Voynich (equal neighbours 1.03 % against 0.84 %, pool per line, low h2). But letters are not tied to word places (`probes/positional_ties.py`, words of 3+ letters, information the letter gives about first/middle/last place): Voynich 0.73 bits (󿐝 q 99 % first, 󿐁 n 99 % and 󿐄 m 96 % last), Latin prose 0.18, chant 0.02 (no letter above 24 % at either end), stirred 0.00. Near twins are also ten times too rare. Melody could only be a layer under some fixed word frame, not the text itself.  
+
+## One Voynich word = one Chinese syllable (2026-12-25)  
+Chinese syllables written in letters show almost no link between the end of one syllable and the start of the next (`probes/syllable_contact.py`, share of the possible: pinyin 0.4 %, jyutping 0.3 %, kTang 0.7 %), while Voynich words show 5.8-7.0 %, like syllables inside Latin (8.6 %) and Bavarian (5.3 %) words, Tibetan 4.0 %. The Voynich link could still come from a cipher rule (ending carries into the next opening) laid over Chinese, or from tone sandhi written out; untested.  

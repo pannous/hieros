@@ -1,0 +1,19 @@
+Voynich words, by sign division
+  every stroke (ch sh cth one sign)             0.176 bits    7.0% of the possible  (35070 units)
+  i-runs + final, e-runs as one                 0.178 bits    6.4% of the possible  (35070 units)
+  also ch/sh + e, a/o + iin, qo                 0.189 bits    6.6% of the possible  (35070 units)
+  also ol or al ar am dy as one                 0.211 bits    5.8% of the possible  (35070 units)
+  Timm's copying generator, every stroke        0.021 bits    0.8% of the possible  (10832 units)
+European words and syllables (letters)
+  Latin words                                   0.026 bits    0.8% of the possible  (97016 units)
+  99.7% of the words split without loss, the rest left out
+  Latin syllables                               0.297 bits    8.6% of the possible  (231973 units)
+  Bavarian words (Megenberg)                    0.053 bits    1.4% of the possible  (240820 units)
+  94.7% of the words split without loss, the rest left out
+  Bavarian syllables                            0.197 bits    5.3% of the possible  (340809 units)
+Syllable scripts (one unit = one syllable)
+  kTang: 90% of characters covered
+  Mandarin, pinyin                              0.010 bits    0.4% of the possible  (50000 units)
+  Cantonese, jyutping                           0.010 bits    0.3% of the possible  (50000 units)
+  Tang Chinese                                  0.025 bits    0.7% of the possible  (44798 units)
+  Tibetan, Wylie                                0.139 bits    4.0% of the possible  (30009 units)
