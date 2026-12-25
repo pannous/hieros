@@ -42,6 +42,38 @@ VISUAL_REJECTED_TRAY_MAPPINGS = {
     0x13332,  # T36: tray placeholder renders as a dash.
 }
 
+# What the Font Tray DOCX yielded before it was lost: used whenever the DOCX is not there.
+RECORDED_TRAY_MAPPINGS = {
+    0x13022: "uniE0DB", 0x13041: "uniE106", 0x13047: "uniE161", 0x13048: "uniE162", 0x1304A: "A59a",
+    0x1304B: "uniE165", 0x1304C: "uniE166", 0x13059: "B8a", 0x130FB: "uniE741", 0x130FC: "uniE742",
+    0x130FD: "uniE743", 0x1313E: "uniE8D4", 0x13197: "uniEB86", 0x13198: "uniEB87", 0x13199: "uniEB88",
+    0x1319A: "uniEB8A", 0x131AC: "uniEC79", 0x132CE: "uniF231", 0x132CF: "uniF232", 0x132D0: "uniF233",
+    0x133F7: "uniF770", 0x133F8: "Z1a", 0x133F9: "Z2a", 0x13404: "Z3a",
+}  # fmt: skip
+# EZGlyph's own glyph of these names is an empty stub; the drawing sits under another name.
+DRAWN_ELSEWHERE = {
+    0x13000: "F22",  # A1
+    0x13076: "uniE521",  # D1
+    0x13077: "uniE522",  # D2
+    0x13079: "uniE524",  # D4
+    0x13212: "uniEE63",  # N33
+    0x13213: "uniEE64",  # N33a
+    0x133DB: "uniF721",  # Y1
+    0x133E4: "D37",  # Z1
+    0x133E5: "D40",  # Z2
+    0x133EA: "uniF763",  # Z3
+}
+NUMERAL_GLYPHS_START = 0xF8B1  # EZGlyph's 1; + 0x10 per power of ten
+HIEROGLYPHIC_UNITS = (0x133FA, 0x13386, 0x13362, 0x131BC)  # 1, 10, 100, 1000; the multiples follow each
+
+
+def numeral_mappings() -> dict[int, str]:
+    return {
+        unit + index: f"uni{NUMERAL_GLYPHS_START + 0x10 * power + index:X}"
+        for power, unit in enumerate(HIEROGLYPHIC_UNITS)
+        for index in range(9)
+    }
+
 
 def normalized_sign_code(value: str) -> str:
     match = re.fullmatch(r"([A-Z][a-z]?)(\d+)([A-Za-z]*)", value)
@@ -353,10 +385,16 @@ def map_font(
     input_path: Path, unikemet_path: Path, output_path: Path, tray_path: Path | None
 ) -> tuple[dict[int, tuple[str, str]], int]:
     font = TTFont(input_path, lazy=False)
-    source_glyphs = {glyph_name.upper(): glyph_name for glyph_name in font.getGlyphOrder()}
+    source_glyphs = {
+        glyph_name.upper(): glyph_name
+        for glyph_name in font.getGlyphOrder()
+        if font["glyf"][glyph_name].numberOfContours
+    }
     candidates_by_codepoint = read_unikemet_sign_names(unikemet_path)
     tray_mappings = (
-        infer_tray_mappings(font, tray_path, unikemet_path) if tray_path is not None else {}
+        infer_tray_mappings(font, tray_path, unikemet_path)
+        if tray_path is not None
+        else RECORDED_TRAY_MAPPINGS
     )
 
     matched: dict[int, tuple[str, str]] = {}
@@ -395,6 +433,14 @@ def map_font(
             matched[codepoint] = (target, tray_glyph)
             continue
 
+    # The signs EZGlyph names V20, V1 and M12 keep the places of 10, 100 and 1000.
+    for codepoint, glyph_name in {**numeral_mappings(), **DRAWN_ELSEWHERE}.items():
+        if codepoint in matched:
+            continue
+        target = codepoint + TARGET_OFFSET
+        cmap[target] = glyph_name
+        matched[codepoint] = (target, glyph_name)
+
     zero_width_fix_count = fix_zero_width_encoded_glyphs(font, cmap)
     font["cmap"].tables = [make_format_12_cmap(cmap)]
     set_font_names(font)
@@ -431,7 +477,7 @@ def main() -> int:
         args.input, args.unikemet, args.output, tray_path
     )
     if tray_path is None:
-        print("Font Tray DOCX not found; used glyph-name mapping only")
+        print("Font Tray DOCX not found; used its recorded mappings")
     else:
         print(f"Used Font Tray order: {tray_path}")
     print(f"Mapped {len(matched)} EZGlyph Hieratic glyphs")
