@@ -33,7 +33,10 @@ letter back (Isidore's line before). Read by eye only.
 as vowels, shifted and unshifted; and the same pieces spelt with Isidore's letter names (l = el, m = em …). Read by eye
 only.
 --shift-sweep: the ring with vowels plain, every sign moved by -2 … +2 places (+1 = Isidore's line before, -1 = the
-letter after), forwards and with each word backwards. Read by eye only."""
+letter after), forwards and with each word backwards. Read by eye only.
+--skeleton: a scribe dropping vowels (abbreviation): each item read with the ring, shifted and unshifted, all vowel
+letters and marks dropped, and the most common Latin words (Vulgate pages in data/latin) with the same consonant
+skeleton listed beside it, forwards and backwards. Candidates to read by eye, not a score."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -337,6 +340,37 @@ def shift_sweep():
                         print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
 
 
-MODES = {"--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+SKELETON_DROP = re.compile(r"[AEIOUH]")
+SKELETON_MIN, SKELETON_SHOWN = 2, 4
+
+
+def skeleton_candidates():
+    from ring_mapping import latin_words
+    by_skeleton = defaultdict(list)
+    for word, count in latin_words().most_common():
+        by_skeleton[SKELETON_DROP.sub("", word)].append(word.lower())
+    return by_skeleton
+
+
+def skeleton():
+    candidates = skeleton_candidates()
+    for name, table in (("shifted", SCHEMA_SHIFTED), ("unshifted", SCHEMA_UNSHIFTED)):
+        for backwards in (False, True):
+            print(f"\n# consonant skeleton, {name}{', backwards' if backwards else ''}")
+            for title, folio, numbers in SCHEMA_LISTS:
+                print(f"\n## {title}")
+                for number, locus, words in lines(folio, numbers):
+                    if len(words) > 20:
+                        continue
+                    shown = []
+                    for w in words:
+                        bone = SKELETON_DROP.sub("", schema_spell(w, table).upper().replace("I", ""))
+                        bone = bone[::-1] if backwards else bone
+                        found = candidates.get(bone, [])[:SKELETON_SHOWN] if len(bone) >= SKELETON_MIN else []
+                        shown.append(f"{bone.lower() or '·'}({'/'.join(found)})" if found else bone.lower() or "·")
+                    print(f"{number:3} {' '.join(shown):60} {' '.join(words)}")
+
+
+MODES = {"--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()

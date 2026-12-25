@@ -183,3 +183,9 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - Test (`probes/eyeball_lists.py --shift-sweep` → `eyeball_shift_sweep.out`): vowels plain, consonants from the ring (user's 17.md table) moved by -2, -1 or +2 places (0 and +1 were read before), each word also reversed.  
 - Result by eye: no Latin. f70v2 otal / otar / otaldy → opad / opaf / opadeu (-2), ooac / ooae / ooacdt (-1), olau / olab / olauap (+2); reversed: dapo / fapo, paualo. The a-heavy labels give vowel runs (ooacae, oeauaau) under every shift.  
 - Weakens: any fixed shift of the ring from -2 to +2 with plain vowels. The shift is not where the fault lies; the o/a problem stays.  
+
+## Vowels dropped like a scribe's abbreviation: consonant skeleton beside Latin words (C, 2026-12-25, night shift)  
+- Test (`probes/eyeball_lists.py --skeleton` → `eyeball_skeleton.out`): each item read with the ring (user's 17.md table), shifted and unshifted, forwards and backwards; all vowel letters and marks dropped; the most common Vulgate words (data/latin) with the same consonant skeleton listed beside it.  
+- Candidates by eye. Shifted and backwards gives the most Latin-looking list, because t 󿐣 = M at the start of ot- lands at the end: oty → rm (eorum, aurum), otar → cm (cum), otaldy / otody → rbm (uerbum, urbem, orbem), oteosal → nm (enim, anima, unum), odor → cb (Iacob); f67v1 ray 22 opcheey chso cheey chedaly → rs ns rs rbs (oris nos oris orbis).  
+- Against: a skeleton of two or three consonants matches some Latin word almost always, so single hits say nothing; the same label (otar, otaldy) has to give the same word in every picture, and the zodiac labels sit beside naked figures, not words like verbum or cum. No line gives a sentence.  
+- Weakens: plain vowel dropping with the ring. Keep in mind: the shifted, backwards ring makes Latin-like -m endings from the ot- front; if o/a ever get a reading, recheck this direction first.  
