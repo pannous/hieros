@@ -669,3 +669,4 @@ dary is 4 to 10 times more frequent on the astronomical pages than anywhere else
 
 CURRENT STATUS: magic.md  
 - f57v ring 2, measured (probes/ring_gaps.py, 2026-12-23): @172 (slot 17) is darker than its neighbours in only two of the four copies (quarters 2 and 3), and fainter in the other two. The dark blob of @171 (slot 14) is strong in quarters 1 and 2 only. @172 is not squeezed in: its gaps match the other gaps of the ring, so the first hand left room for it. No double lines show, so it isn't a visible retouch either; the cause is open.  
+- The month list in voynich.md (Ziuariz January … Denizimo December) is Hildegard of Bingen's Lingua Ignota, glossary entries 466–477 (May = Tiriszinthio in Higley; November also read Nolischa). Hildegard's litterae ignotae have 23 letters (web agent, 2026-12-25; https://en.wikipedia.org/wiki/Lingua_ignota, philipneal.net/voynichsources/lingua_ignota_hildegard).  
