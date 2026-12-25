@@ -12,7 +12,7 @@ from read_aloud import eva_to_unicode
 from ring_mapping import HOMES, PEN_GROUPS, RING, latin_words
 from ring_syllables import chance
 
-TRANSCRIPTION = Path(__file__).parent.parent / "voynich.eva.txt"
+TRANSCRIPTION = Path(__file__).parent.parent / "voynich.zl3b.txt"  # same file as voynich_corpus.py (ZL 3b, 2025)
 FOLIO, RING_LINE = "f57v", 3
 NAMES = {
     "Isidore Latin": "A B C D E F G I L M N O P R S T U",
