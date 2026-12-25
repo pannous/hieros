@@ -3,11 +3,11 @@
 **No list of 16 that I found explains the order of the inner f57v ring: it is not a magic square, and it gives no  
 geomantic chart or known figure order. The best parallel is now a letter circle in Vienna Cod. 2352 (Prague, 1392/93),  
 seen on the scan: a ring of letters in order next to a ring of numbers out of order and with repeats, so the inner f57v  
-ring could be a table of values for the 17 outer signs.**  
+ring could be a table of values for the 17 outer signs. Sixteen known number rows of such circles do not match it.**  
 
 Marks: **[C]** checked in the source named, **[S]** seen only as a search excerpt or quoted by someone else,  
-**[M]** from memory, **[I]** my own inference or arithmetic. Probes: `probes/sixteen_geomancy.py` and  
-`probes/sixteen_cod2352.py`, each with `.out`.  
+**[M]** from memory, **[I]** my own inference or arithmetic. Probes: `probes/sixteen_geomancy.py`,  
+`probes/sixteen_cod2352.py` and `probes/sixteen_spheres.py`, each with `.out`.  
 
 ## The ring  
 
@@ -190,8 +190,52 @@ keep their own number (󿐔 o, 󿐃 r, 󿐠 f) (about one would by luck). Such c
 **Against:** in Vienna each number stands right beside its letter; on f57v a ring of words lies between the two rings,  
 the quarter row is written four times and the inner row once. 󿐐󿐀󿐀󿐁 aiin must be left out by hand. The Vienna numbers go  
 up to 28 and do not match these: no value row in this circle resembles 1 5 2 4 8.  
-**Next step:** compare the row 1 5 2 4 8 3 13 16 9 12 15 2 7 6 2 4 14 with the number rows of other such spheres  
-(Apuleius, Pythagoras, Petosiris); there are many versions with different numbers **[M]**.  
+
+### 14 more number rows, beside the two from Vienna  
+
+Collected in `probes/sixteen_spheres.py` + `.out`. ? = I could not read it, or the cell is empty.  
+
+| sphere | a | b | c | d | e | f | g | h | i | k | l | m | n | o | p | q | r | s | t | v | x | y | z |  
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|  
+| Red. 1, England 10th-11th c. | 3 | 3 | 22 | 24 | 15 | 3 | 7 | 6 | 15 | 15 | 21 | 23 | 15 | 8 | 14 | 21 | 13 | 9 | 8 | 5 | 6 | 3 | 3 |  
+| Red. 2, England 10th-11th c. | 3 | 3 | 22 | 23 | 15 | 3 | 7 | 6 | 15 | 15 | 21 | 26 | 15 | 9 | 14 | 21 | 13 | 9 | 8 | 5 | 6 | 3 | 3 |  
+| Red. 3, England 10th-11th c. | 3 | 3 | 28 | 24 | 15 | 3 | 7 | 6 | 15 | 6 | 21 | 26 | 15 | 8 | 14 | 21 | 13 | 9 | 8 | 5 | 10 | 3 | 3 |  
+| Red. 4, England 10th-11th c. | 3 | 3 | 28 | 24 | 15 | 3 | 7 | 6 | 15 | 15 | 21 | 23 | 15 | 9 | 14 | 21 | 12 | 9 | 9 | 6 | 16 | 6 | 3 |  
+| Red. 5, England 10th-11th c. | 3 | 3 | 28 | 24 | 25 | 3 | 7 | 6 | 15 | 16 | 21 | 23 | 15 | 9 | 14 | 21 | 12 | 9 | 9 | 16 | 10 | 6 | 3 |  
+| Red. 6, England 10th-11th c. | 3 | 3 | 22 | 23 | 15 | 3 | 7 | 6 | 15 | 16 | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | 6 | 3 | 3 |  
+| Red. 7, England 10th-11th c. | 3 | 3 | 22 | 24 | 15 | 3 | 7 | 6 | 15 | 6 | 21 | 26 | 15 | 8 | 14 | 21 | 13 | 9 | 8 | 5 | 10 | 3 | 3 |  
+| Large numbers, England 10th-11th c. | 900 | 300 | 100 | 500 | 250 | 40 | 400 | 200 | 1000 | 100 | 50 | 1000 | 90 | 40 | 400 | 500 | 80 | 60 | 160 | 5000 | 10000 | 150 | 1000 |  
+| Harley 3017 f. 58r, France 9th-10th c. | 3 | 3 | 27 | 24 | 15 | 3 | 7 | 6 | 15 | 15 | 21 | 23 | 15 | 9 | 14 | 21 | 12 | 9 | 9 | 6 | 6 | 6 | 3 |  
+| Digby 46 f. 107r, England c. 1375 | 3 | 3 | 27 | 24 | 15 | 3 | 7 | 6 | 15 | 15 | 21 | 23 | 15 | 9 | 14 | 21 | 13 | ? | ? | 6 | 6 | 6 | 3 |  
+| Rawlinson D. 939, England 1389 | 3 | 3 | 17 | 14 | 11 | 3 | 8 | 6 | 15 | 15 | 16 | 23 | 20 | 9 | 18 | 21 | 12 | 9 | 9 | 5 | 26 | 6 | 3 |  
+| Cod. 2352 maius, Prague 1392/93 | 3 | 3 | 28 | 24 | 25 | 3 | 7 | 6 | 15 | 16 | 21 | 23 | 16 | 9 | 13 | 21 | 12 | 9 | 9 | 15 | 15 | 6 | 3 |  
+| Cod. 2352 minus, Prague 1392/93 | 3 | 3 | 22 | 24 | 15 | 3 | 7 | 6 | 11 | 16 | 22 | 13 | 15 | 8 | 13 | 20 | 13 | 9 | 9 | 5 | 6 | 3 | 4 |  
+| Harley 5311, England 15th c. | 3 | 3 | 17 | 24 | 15 | 3 | 7 | 6 | 14 | 16 | 12 | 23 | 15 | 9 | 18 | 21 | 15 | 9 | 8 | 5 | 15 | 6 | 3 |  
+| Lambeth 562 f. 17v, 16th c. | 3 | 3 | 23 | 23 | 25 | 3 | 7 | 7 | 15 | 16 | 21 | 23 | 25 | 9 | 14 | 21 | 13 | 9 | 9 | 15 | 3 | 9 | ? |  
+| Fludd p. 150, printed 1624 | 3 | 3 | 34 | 24 | 25 | 3 | 9 | 3 | 25 | 16 | 21 | 23 | 25 | 9 | 14 | 21 | 14 | ? | 9 | 16 | 13 | 9 | ? |  
+
+- The seven "Red." rows and the large numbers: **[C]** Chardonnens 2006, table A3.3, p. 460. The others are read by me  
+  from photos **[C]**; Digby 46 and Harley 5311 are small pictures, so single numbers there may be wrong. The date of Harley 5311 is **[M]**.  
+- "Pythagoras", "Apuleius" and "Life and Death" are names for the same circle. The Latin rows with small numbers are  
+  **one family**: most go 3 3 (17–28) 24 15 3 7 6 15, with changes. The Greek Petosiris circles use the ordinary Greek letter  
+  numbers 1–800 **[M]**, so they have no row of their own.  
+- Our numbers 1–17 for f57v are only our count along the outer ring. So the values cannot be compared directly. What can  
+  be compared is **which places share a number**: on f57v places 3, 12 and 15 (󿐚 l) and places 4 and 16 (󿐃 r).  
+
+**Against:** in every small-number row the first two letters share a number (a = b = 3), and four or five letters share  
+that 3. On f57v the first two places differ and no neighbours are equal. So f57v is not a sign-for-sign copy of this family. **Weakened.**  
+**For [I]:** the row of **large numbers** (England, 10th–11th c.) does behave like f57v: a and b differ, no neighbours are  
+equal, one number stands three times (i m z) and others twice. But it has 23 letters and four pairs, not 17 and one. The  
+values also changed freely from copy to copy, so a private table is still possible.  
+
+**Number signs instead of numerals [C]:** Rawlinson D. 939 (England, 1389) writes the numbers in this sphere with its own  
+signs: a round o = 10, a hook = 5, a dot = 1. So a sphere with signs where the numbers belong did exist near the time.  
+It adds signs up, though; it does not use one sign per number.  
+
+**Someone was near this before:** voynich.ninja thread 3308 (2020) proposed the Sphere of Life and Death as a key for the  
+Voynich text **[C]** first post; the replies need a login and are not read. I did not see the pairing of the two f57v rings there.  
+
+**Next step:** a sphere with 17 letters, or a Greek, Hebrew or Arabic one cut down to 17. I have none.  
 
 ### The 16 questions and the 16 kings **[C]** scan  
 
@@ -268,7 +312,7 @@ Laid on the ring in number order and read by eye. None gives anything readable.
 ## Ranking  
 
 1. Letter ring + number ring, as in Vienna Cod. 2352 f. 95r: best parallel for the *object*; the inner ring as values of  
-   the 17 outer signs. Compare with other spheres.  
+   the 17 outer signs. Not a copy of the known Latin number rows; a private table stays possible.  
 2. Llull's A + 16: best parallel for *17 = 16 + 1*.  
 3. The weights 1 2 4 8, as figures or as ounces: explains at most the first five signs.  
 4. Geomantic chart or figure order: weakened.  
@@ -303,6 +347,12 @@ Laid on the ring in number order and read by eye. None gives anything readable.
 - Vienna Cod. 2352, catalogue: https://austriaca.at/0xc1aa5572%200x00314c04.pdf  
 - Vienna Cod. 2352, scan: https://viewer.onb.ac.at/10001FE5 (f. 95r = image 193; ff. 84r–85v = 171–174; kings = 188–193);  
   record https://manuscripta.at/?ID=7119  
+- Chardonnens 2006, Anglo-Saxon prognostics, table A3.3: https://hdl.handle.net/1887/4439  
+- Harley 3017: https://rylandscollections.com/2022/06/27/if-you-wanted-to-know-number-letter-divination-in-a-jewish-miscellany/  
+- Rawlinson D. 939 and Lambeth 562: https://monumentoffame.org/2025/03/28/the-sphere-of-life-and-death/  
+- Digby 46 and Harley 5311: https://dmnes.wordpress.com/2019/08/23/whats-really-in-a-name-onomancy-in-the-middle-ages-part-1/  
+- Fludd 1624, p. 150: picture in the Rylands post above  
+- Voynich.ninja thread: https://www.voynich.ninja/thread-3308.html  
 - Sandkunst der 16 Richter: https://kdih.badw.de/datenbank/stoffgruppe/80  
 - Pliny 2.143: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/2*.html  
 - Pliny 7.192: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/7*.html  
