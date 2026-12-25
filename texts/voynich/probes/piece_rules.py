@@ -70,6 +70,18 @@ def correlation(a, b):
     return cov / math.sqrt(sum((x - mx) ** 2 for x in xs) * sum((y - my) ** 2 for y in ys)), cells
 
 
+def divergence_by_ending(pairs):
+    """bits by which each ending's next-opening distribution differs from the overall one (KL)"""
+    opens = Counter(o for _, o in pairs)
+    n = len(pairs)
+    out = {}
+    for cls in "lrmyn":
+        row = Counter(o for e, o in pairs if e == cls)
+        total = sum(row.values())
+        out[cls] = sum(c / total * math.log2(c / total * n / opens[o]) for o, c in row.items())
+    return out
+
+
 def show(name, pairs, lift):
     print(f"\n{name}: {len(pairs)} boundaries; strongest preferences (log2 lift, count)")
     joint = Counter(pairs)
@@ -102,6 +114,13 @@ def main():
     print(f"\nCorrelation of log lifts, inside vs across: r = {r:+.2f} over {len(cells)} cells")
     print(f"Inside vs what adjacency adds across (net of line-shuffled words): r = {r_net:+.2f} over {len(net_cells)} cells")
     show("Across, net of line-shuffled words", across, lift_adjacent)
+    real = divergence_by_ending(across)
+    chance = Counter()
+    for _ in range(CONTROL_ROUNDS):
+        chance.update(divergence_by_ending(list(across_pairs([rng.sample(line, len(line)) for line in all_lines]))))
+    print("\nHow much each word ending steers the next word's opening across the space (KL bits, real vs line-shuffled)")
+    for cls in "lrmyn":
+        print(f"  -{cls}: real {real[cls]:.3f}  shuffled {chance[cls] / CONTROL_ROUNDS:.3f}  net {real[cls] - chance[cls] / CONTROL_ROUNDS:+.3f}")
 
 
 if __name__ == "__main__":
