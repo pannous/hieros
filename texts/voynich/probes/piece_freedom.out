@@ -1,4 +1,9 @@
-Voynich (cut after l r y)      5163 words    379 first /   612 second halves  MI 1.664 chance 1.629 net +0.035 bits = 0.5% of H(second) 6.72
-                             commonest: l+chedy 163  r+aiin 95  l+keedy 88  l+chey 85  l+keey 82  l+kaiin 79  l+y 75  l+kain 73  l+or 66  l+shedy 64
-Latin Bible, two syllables     5163 words    459 first /   552 second halves  MI 5.604 chance 4.836 net +0.767 bits = 10.0% of H(second) 7.69
-                             commonest: au+tem 130  su+per 91  eo+rum 77  mi+hi 62  qo+niam 60  si+cut 59  ter+ra 52  om+nes 51  e+nim 49  ter+ram 47
+Voynich tokens (cut after l r y)     2431    376 first /   354 second halves  MI 2.602  H(second) 6.13  join kept: net +0.022 =  0.4%   plain re-deal: net +0.204 =  3.3%
+                             commonest: kal+y 39  dal+y 28  kal+dy 20  al+y 19  tal+y 19  dal+dy 18  ar+y 18  dar+y 18  kol+dy 17  ar+al 16
+Latin Bible tokens, two syllables    2431    370 first /   385 second halves  MI 5.761  H(second) 7.47  join kept: net +0.557 =  7.5%   plain re-deal: net +2.008 = 26.9%
+                             commonest: au+tem 69  su+per 58  eo+rum 38  qo+niam 36  si+cut 31  ter+ra 31  ter+ram 30  om+nes 28  ec+ce 27  mi+hi 24
+
+Voynich word types                   1527    376 first /   354 second halves  MI 3.555  H(second) 6.94  join kept: net -0.235 = -3.4%   plain re-deal: net -0.281 = -4.0%
+                             commonest: dy+tcheey 1  tchol+chy 1  chety+dar 1  tchal+ody 1  pchor+dy 1  tar+cheeg 1  keedar+am 1  tedy+kaiin 1  dl+y 1  tchy+ky 1
+Latin word types                     1527    520 first /   534 second halves  MI 6.330  H(second) 8.40  join kept: net -0.057 = -0.7%   plain re-deal: net -0.018 = -0.2%
+                             commonest: lu+xit 1  lu+pus 1  mil+le 1  le+vant 1  ma+num 1  col+lum 1  stel+lam 1  ho+rum 1  li+bet 1  plu+viæ 1

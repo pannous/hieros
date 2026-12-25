@@ -3,7 +3,9 @@ domi- takes few endings); in a list code or a number notation the halves are ind
 pieces (cut after l, r, y inside the word) against two-syllable words of the Latin Bible, equally many, same measure:
 mutual information between first and second half, minus the same after dealing the second halves out again among
 words with the same join (last sign of half 1 + first sign of half 2). Reported also as a share of the second half's
-entropy, so inventories of different size compare."""
+entropy, so inventories of different size compare. First halves of one sign are left out (partner): when half 1 is only
+l, r or y the join keeps all of it and the net link is zero by construction. Also given: net of a plain re-deal (the join
+itself may carry the rule) and the same on word types, since a few words rule the tokens."""
 import math
 import random
 import re
@@ -18,6 +20,7 @@ LATIN = Path(__file__).resolve().parent / "data" / "latin"
 VOWEL_GROUP = re.compile(r"[aeiouyæœ]+")
 ROUNDS = 50
 SEED = 17
+MIN_FIRST = 2  # signs (Voynich units) or letters (Latin) in the first half
 
 
 def voynich_halves():
@@ -29,7 +32,8 @@ def voynich_halves():
         cuts = [i for i, u in enumerate(units[:-1]) if u in CUTS]
         if len(cuts) == 1:
             i = cuts[0] + 1
-            out.append(("".join(units[:i]), "".join(units[i:])))
+            if i >= MIN_FIRST:
+                out.append(("".join(units[:i]), "".join(units[i:])))
     return out
 
 
@@ -51,7 +55,7 @@ def syllables_of_two(word):
 
 
 def latin_halves():
-    return [h for w in latin_words() if (h := syllables_of_two(w))]
+    return [h for w in latin_words() if (h := syllables_of_two(w)) and len(h[0]) >= MIN_FIRST]
 
 
 def mutual_information(pairs):
@@ -66,10 +70,10 @@ def entropy(values):
     return -sum(c / n * math.log2(c / n) for c in counts.values())
 
 
-def dealt(pairs, rng):
+def dealt(pairs, rng, keep_join=True):
     groups = defaultdict(list)
     for i, (a, b) in enumerate(pairs):
-        groups[(a[-1], b[0])].append(i)
+        groups[(a[-1], b[0]) if keep_join else None].append(i)
     seconds = [b for _, b in pairs]
     for members in groups.values():
         values = [seconds[i] for i in members]
@@ -81,11 +85,14 @@ def dealt(pairs, rng):
 
 def report(name, pairs, rng):
     real = mutual_information(pairs)
-    chance = sum(mutual_information(dealt(pairs, rng)) for _ in range(ROUNDS)) / ROUNDS
     h2 = entropy([b for _, b in pairs])
     firsts, seconds = Counter(a for a, _ in pairs), Counter(b for _, b in pairs)
-    print(f"{name:28} {len(pairs):6} words  {len(firsts):5} first / {len(seconds):5} second halves  "
-          f"MI {real:.3f} chance {chance:.3f} net {real - chance:+.3f} bits = {(real - chance) / h2:.1%} of H(second) {h2:.2f}")
+    cells = []
+    for label, keep in (("join kept", True), ("plain re-deal", False)):
+        chance = sum(mutual_information(dealt(pairs, rng, keep)) for _ in range(ROUNDS)) / ROUNDS
+        cells.append(f"{label}: net {real - chance:+.3f} = {(real - chance) / h2:5.1%}")
+    print(f"{name:34} {len(pairs):6}  {len(firsts):5} first / {len(seconds):5} second halves  MI {real:.3f}  H(second) {h2:.2f}  "
+          + "   ".join(cells))
     print(f"{'':28} commonest: " + "  ".join(f"{a}+{b} {c}" for (a, b), c in Counter(pairs).most_common(10)))
 
 
@@ -93,8 +100,13 @@ def main():
     rng = random.Random(SEED)
     voynich, latin = voynich_halves(), latin_halves()
     n = min(len(voynich), len(latin))
-    report("Voynich (cut after l r y)", rng.sample(voynich, n), rng)
-    report("Latin Bible, two syllables", rng.sample(latin, n), rng)
+    report("Voynich tokens (cut after l r y)", rng.sample(voynich, n), rng)
+    report("Latin Bible tokens, two syllables", rng.sample(latin, n), rng)
+    voynich_types, latin_types = sorted(set(voynich)), sorted(set(latin))
+    n = min(len(voynich_types), len(latin_types))
+    print()
+    report("Voynich word types", rng.sample(voynich_types, n), rng)
+    report("Latin word types", rng.sample(latin_types, n), rng)
 
 
 if __name__ == "__main__":
