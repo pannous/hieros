@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""One Voynich word = one (or two) Latin syllables: front + opening + strokes + ending, each piece learned by heart.
+Reads the text with keys made by hand (ring table, dot vowels, abbreviations), then searches the key that looks most Latin.
+Checks of the search: Latin written in the same system with a random key (must be found again) and the text with stirred word order."""
+import html
+import math
+import random
+import re
+import sys
+from collections import Counter
+from multiprocessing import Pool
+
+from ring_mapping import LATIN_TEXTS
+from voynich_corpus import tokens
+
+SYLLABLE = re.compile(r"(qo|o|y)?(c[ktpf]h|[ktpf][cs]h|[cs]h|[ktpfdslr])?(e{0,3}[ao]?)(dy|y|i*n|i*r|l|r|m|s|d)?")
+MERGE = {"ksh": "kch", "tsh": "tch", "psh": "pch", "fch": "pch", "fsh": "pch", "cfh": "cph", "iiin": "iin", "iir": "ir", "iiir": "ir"}
+FRONTS = ["qo", "o", "y"]
+OPENINGS = ["", "k", "t", "p", "f", "ch", "sh", "cth", "ckh", "cph", "kch", "tch", "pch", "d", "s", "l", "r"]
+STROKES = ["", "e", "ee", "eee", "a", "o", "ea", "eo", "eea", "eeo", "eeea", "eeeo"]
+ENDINGS = ["", "y", "dy", "n", "in", "iin", "r", "ir", "l", "m", "s", "d"]
+POOLS = [["", "ET", "IN", "CON", "NE", "A", "E", "I", "O"],
+         ["", "B", "C", "D", "F", "G", "L", "M", "N", "P", "QU", "R", "S", "T", "U", "PR", "TR", "ST", "GR", "CR", "SP", "H"],
+         ["A", "E", "I", "O", "U", "AE", "IA", "IO", "IU", "AU", "UI", "EU", ""],
+         ["", "S", "M", "T", "R", "N", "NT", "L", "C", "X", "UM", "US", "UR", "BUS", "TUR", "B", "D"]]
+PIECES = [FRONTS, OPENINGS, STROKES, ENDINGS]
+FIT, HELD, STEPS, STARTS, SEED, SHOWN = 2500, 2500, 5000, 4, 1, 28
+SAMPLES = [("f1r", 1), ("f3r", 1), ("f78r", 1), ("f103r", 1)]
+
+RING_OPEN = {"": "", "k": "F", "t": "M", "p": "I", "f": "I", "ch": "S", "sh": "SC", "cth": "SM", "ckh": "SF", "cph": "SI",
+             "kch": "FS", "tch": "MS", "pch": "IS", "d": "B", "s": "N", "l": "A", "r": "C"}
+VOWEL_SHIFT = RING_OPEN | {"k": "E", "t": "T", "p": "P", "f": "PR", "cth": "ST", "ckh": "SE", "cph": "SP", "kch": "ES", "tch": "TS", "pch": "PS"}
+DOTS = {"": "", "e": "I", "ee": "A", "eee": "E", "o": "O", "a": "U", "ea": "IU", "eo": "IO", "eea": "AU", "eeo": "AO", "eeea": "EU", "eeeo": "EO"}
+SOUND = {"": "", "e": "E", "ee": "I", "eee": "IE", "o": "O", "a": "A", "ea": "EA", "eo": "EO", "eea": "IA", "eeo": "IO", "eeea": "IEA", "eeeo": "IEO"}
+RING_END = {"": "", "y": "R", "dy": "BR", "n": "N", "in": "N", "iin": "M", "r": "C", "ir": "C", "l": "A", "m": "G", "s": "N", "d": "B"}
+SCRIBE_END = {"": "", "y": "US", "dy": "BUS", "n": "N", "in": "N", "iin": "M", "r": "R", "ir": "R", "l": "L", "m": "M", "s": "S", "d": "D"}
+SILENT, SPOKEN = dict.fromkeys(FRONTS, ""), {"qo": "CON", "o": "", "y": "CON"}
+HAND = {"ring openings, dot vowels, ring endings": [SILENT, RING_OPEN, DOTS, RING_END],
+        "ring openings, dot vowels, y = -us, dy = -bus": [SILENT, RING_OPEN, DOTS, SCRIBE_END],
+        "ring openings, e/i/a/o vowels, y = -us, dy = -bus": [SILENT, RING_OPEN, SOUND, SCRIBE_END],
+        "same, y- and qo- = con-": [SPOKEN, RING_OPEN, SOUND, SCRIBE_END],
+        "only vowels shifted (k = E), t = T, p = P": [SILENT, VOWEL_SHIFT, SOUND, SCRIBE_END]}
+
+
+def cut(word):
+    """word -> [(front, opening, strokes, ending)], None if a sign is left over"""
+    parts, at = [], 0
+    while at < len(word):
+        m = SYLLABLE.match(word, at)
+        if m.end() == at:
+            return None
+        parts.append(tuple(MERGE.get(x or "", x or "") for x in m.groups()))
+        at = m.end()
+    return parts
+
+
+def latin():
+    text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", p.read_text(errors="replace"))) for p in LATIN_TEXTS.glob("*.html")).upper()
+    return re.findall(r"[A-Z]+", text.replace("J", "I").replace("V", "U"))
+
+
+LATIN_WORDS = latin()
+RUN = "".join(LATIN_WORDS)
+TRI, BI = Counter(zip(RUN, RUN[1:], RUN[2:])), Counter(zip(RUN, RUN[1:]))
+CHANCE = {}
+
+
+def chance(a, b, c):
+    key = (a, b, c)
+    if key not in CHANCE:
+        CHANCE[key] = math.log2((TRI[key] + 0.05) / (BI[a, b] + 1.2))
+    return CHANCE[key]
+
+
+def sound(part, key):
+    return "".join([key[0].get(part[0], ""), key[1][part[1]], key[2][part[2]], key[3][part[3]]])
+
+
+def score(parts, key):
+    text = "".join(sound(p, key) for p in parts)
+    return sum(map(chance, text, text[1:], text[2:])) / max(1, len(text) - 2) if len(text) > len(parts) else -99
+
+
+def random_key(rng):
+    return [dict(zip(piece, rng.sample(pool, len(piece)))) for piece, pool in zip(PIECES, POOLS)]
+
+
+def search(job):
+    name, seed, parts = job
+    rng = random.Random(seed)
+    fit, held = parts[:FIT], parts[FIT:FIT + HELD]
+    key, now = random_key(rng), None
+    now, best = score(fit, key), (-99, None)
+    for step in range(STEPS):
+        heat = 0.06 * (1 - step / STEPS) + 1e-4
+        i = rng.choices(range(4), [1, 5, 3, 4])[0]
+        piece, value = rng.choice(PIECES[i]), rng.choice(POOLS[i])
+        table = dict(key[i])
+        other = next((p for p, v in table.items() if v == value), None)
+        if other is not None:
+            table[other] = table[piece]
+        table[piece] = value
+        new = key[:i] + [table] + key[i + 1:]
+        value = score(fit, new)
+        if value > now or rng.random() < math.exp((value - now) / heat):
+            key, now = new, value
+        if now > best[0]:
+            best = (now, key)
+    return name, best[0], score(held, best[1]), best[1]
+
+
+def latin_in_system(rng):
+    """Latin cut into the same kind of syllables, written with a random key"""
+    key = random_key(rng)
+    back = [{v: k for k, v in table.items()} for table in key]
+    opens, vowels, ends = (sorted((v for v in t if v), key=len, reverse=True) for t in back[1:])
+    cutter = re.compile(f"({'|'.join(opens)})?({'|'.join(vowels)})(?:({'|'.join(ends)})(?![AEIOU]))?")
+    return [("", back[1].get(o or "", ""), back[2][v], back[3].get(e or "", "")) for o, v, e in cutter.findall("".join(LATIN_WORDS[20000:32000]))], key
+
+
+def main():
+    rng = random.Random(SEED)
+    lines, words = {}, []
+    for t in tokens():
+        if t.locus == "P" and (parts := cut(t.word)):
+            words.append(parts)
+            lines.setdefault((t.folio, t.line), []).append((t.word, parts))
+    print(f"words cut into 1 / 2 / 3+ syllables: {[sum(len(w) == n for w in words) for n in (1, 2)]} {sum(len(w) > 2 for w in words)}")
+
+    def show(key):
+        for spot in SAMPLES:
+            line = next(v for k, v in lines.items() if k[0] == spot[0])
+            print(f"  {spot[0]:6}" + " ".join("".join(sound(p, key) for p in parts) or "-" for _, parts in line[:SHOWN]))
+
+    print("  EVA:")
+    for spot in SAMPLES:
+        print(f"  {spot[0]:6}" + " ".join(w for w, _ in next(v for k, v in lines.items() if k[0] == spot[0])))
+    text = [p for w in words for p in w]
+    start = len(text) // 2
+    real = latin_in_system(rng)
+    print(f"\nreal Latin scores {score(real[0][:FIT], real[1]):.2f} (0 is best)")
+    for name, key in HAND.items():
+        print(f"\n### by hand: {name}: {score(text[start:start + FIT], key):.2f}")
+        show(key)
+    stirred = words[:]
+    rng.shuffle(stirred)
+    texts = {"Latin in this system": real[0], "Voynich": text[start:start + FIT + HELD],
+             "Voynich backwards": text[start:start + FIT + HELD][::-1],
+             "Voynich, words stirred": [p for w in stirred for p in w][:FIT + HELD],
+             "Voynich, fronts silent": [("", *p[1:]) for p in text[start:start + FIT + HELD]]}
+    with Pool(5) as pool:
+        found = pool.map(search, [(n, SEED + s, t) for n, t in texts.items() for s in range(STARTS)], chunksize=1)
+    for name in texts:
+        tries = sorted((f for f in found if f[0] == name), key=lambda f: -f[1])
+        _, fitted, held, key = tries[0]
+        print(f"\n### searched: {name}: {fitted:.2f}, on unseen words {held:.2f}; all starts {[round(t[1], 2) for t in tries]}")
+        if name.startswith("Latin"):
+            right = [f"{sum(key[i][p] == real[1][i][p] for p in PIECES[i])}/{len(PIECES[i])}" for i in (1, 2, 3)]
+            print("  pieces found again (openings, vowels, endings):", *right)
+            print("  " + "".join(sound(p, key) for p in real[0][:60]))
+        else:
+            print("  " + "  ".join(f"{k or '-'}={v or '-'}" for table in key for k, v in table.items()))
+            show(key)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
