@@ -286,3 +286,22 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 - Caveats:  
   - Shuffling signs breaks the known word-slot grammar, so the control only shows that the slot order matches the numeral order. It does not show that the words are numbers.  
   - o- words (ol 501, or 503) go largest first.  
+
+### Rings 2 and 4: the lone signs come in the same order (C, 2026-12-25)  
+- Lone signs, in reading order:  
+  - ring 2: v y o d l g f o s y a r v r d o l o k s  
+  - ring 4: o d l o s y k x @172 v  
+- Ring 4's lone signs recur in ring 2 in the same order, 8 of 10 with the circle turned:  
+  - o d l o s y k, and the v that ends ring 4 opens ring 2.  
+  - Shuffling ring 2's lone signs reaches 8 in 2 % of 20,000 runs.  
+- The innermost ring (5) shares no more with them than chance (p 0.14–0.89).  
+- The words after the same lone sign look alike:  
+
+  | after | ring 2 | ring 4 |  
+  |---|---|---|  
+  | o d | soefchees (okees just before) | okeeod |  
+  | s y | daiir | chedaiin |  
+  | k | sher | eeety |  
+
+- Possible reading: rings 2 and 4 are one table written twice, a list of entries each made of a lone sign (number or key letter) and words. Ring 4 is the shorter copy.  
+- Open: which ring-3 values the lone signs take, and whether the words between them name weights.  
