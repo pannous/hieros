@@ -1,0 +1,21 @@
+sign   ring   uses  in a fixed group
+e            18165              100%
+n             5830              100%
+i            11106               99%
+c       yes  12353               99%
+h            16719               98%
+a            12935               98%
+q             5359               98%
+m       yes    939               81%
+s             6542               66%
+r       yes   6569               53%
+l       yes   9517               28%
+o       yes  22459               23%
+f       yes    421               16%
+t       yes   6051               15%
+p       yes   1501               13%
+k       yes  10085                9%
+y       yes  16172                0%
+g              122                0%
+d       yes  11911                0%
+best cut at 66%: 16 of 19 signs on the right side; misses: c m g
