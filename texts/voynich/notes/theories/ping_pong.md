@@ -205,6 +205,12 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 - So one 15th-c. monk from St Gallen joined three things: a list of eight ciphers, one of them with regular filler; charms with crosses; medical recipes. **A profile of the kind of person, not evidence for authorship.**  
 - **Zürich C 101** (paper, 178 leaves, St Gallen, 15th c.): from f. 8r calendar reckoning, recipes, chant, verses, exorcisms and "rules of writing". Mohlberg's catalogue names no cipher; the rules of writing may be the eight ciphers (inference). Most pieces stand also in St Gallen 692. Folio of the cipher list: not found; Werner 1905, p. 163 is not online.  
 
+### Is the first word of a paragraph its key?  
+- The main session found that the pool drops at the paragraph break (`probes/first_lines.py`): share of words with a one-sign match in the next line 17–23 % across the break, 27–33 % inside. Something new starts with each paragraph.  
+- **Historical model:** Alberti's disk cipher (1466), where a capital letter in the text announces a new setting. The tall signs EVA p and t at paragraph starts would be such a mark.  
+- **Test** (`probes/paragraph_key.py`): 651 paragraphs, 41,912 pairs on different leaves in the same section, language and hand. Paragraphs that open with the same sign share 1.691 % equal or twin word pairs, 1.660 % if the openings are shuffled (14 of 200 shuffles as high). First two signs, the gallows or the ending of the first word: no clearer.  
+- **So** the opening does not name the pool. Weakened; a key kept elsewhere, or pools that simply arise by copying from the lines just written, stay open.  
+
 ### Lull's table: a pool per column  
 - The full table of the Ars generalis has 84 columns of 20 cells. Each column takes three of nine letters, in two meanings (T marks the change), and writes all 20 triples: bcd, bctb, bctc, bctd, bdtb …  
 - Every column is thus **its own small pool of parts, combined in all ways**. That is the kind of structure the Voynich line shows. The table itself is far too regular (near twins 60 % in order, 15 % stirred in the column) and never repeats a cell inside a column.  
