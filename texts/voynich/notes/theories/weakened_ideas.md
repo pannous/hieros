@@ -80,3 +80,6 @@ Gallows/bench words (G) against d/s/r/l/p/bare words (D) (`probes/two_series.py`
 
 ## Lull-style columns (beginnings x endings combined freely) as against copy-and-alter (2026-12-25)  
 Partner's idea. Squares = two beginnings x two endings with all four words within two neighbouring lines (`probes/squares.py`): Voynich 194, stirred in paragraph 144, in page 116 (1.67 x); Timm's copy-and-alter sample 130 / 112 / 90 (1.45 x), and per word Timm has twice as many squares. Squares come with any local pool; they do not separate the two models.  
+
+## Chant melodies written one letter per pitch as the content (2026-12-25)  
+Partner's find: melodies in letters (GregoBase responsories, word = notes over one Latin word) repeat neighbours like the Voynich (equal neighbours 1.03 % against 0.84 %, pool per line, low h2). But letters are not tied to word places (`probes/positional_ties.py`, words of 3+ letters, information the letter gives about first/middle/last place): Voynich 0.73 bits (󿐝 q 99 % first, 󿐁 n 99 % and 󿐄 m 96 % last), Latin prose 0.18, chant 0.02 (no letter above 24 % at either end), stirred 0.00. Near twins are also ten times too rare. Melody could only be a layer under some fixed word frame, not the text itself.  

@@ -1,0 +1,9 @@
+Voynich: 30973 words, tie 0.727 bits, stirred 0.004
+  most bound to first : q 99% sh 70% ch 54% s 45%
+  most bound to last  : n 99% m 96% y 88% r 76%
+chant, responsories: 11359 words, tie 0.020 bits, stirred 0.001
+  most bound to first : c 20% d 19% f 16% h 14%
+  most bound to last  : c 24% d 23% f 16% e 15%
+Latin prose: 78707 words, tie 0.181 bits, stirred 0.002
+  most bound to first : F 73% Q 60% H 46% D 45%
+  most bound to last  : M 52% S 47% T 29% O 16%
