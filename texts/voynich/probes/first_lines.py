@@ -10,6 +10,7 @@ from seed_words import SIGN, close
 from voynich_corpus import tokens
 
 SEED = 1
+FULL = 6  # usable words that make a comparison line count as full
 
 
 def usable(words):
@@ -38,9 +39,14 @@ def main():
             others = [q for j, q in enumerate(paragraphs) if j != i and len(q) > 1]
             if i == 0 or not others:
                 continue
-            comparisons = {"line 1 vs last line of the paragraph above": (p[0], paragraphs[i - 1][-1]),
+            above = paragraphs[i - 1]
+            comparisons = {"line 1 vs last line of the paragraph above": (p[0], above[-1]),
                            "line 1 vs first line of another paragraph": (p[0], rng.choice(others)[0]),
                            "line 1 vs a middle line of another paragraph": (p[0], rng.choice(rng.choice(others)[1:]))}
+            if len(above[-1]) >= FULL:
+                comparisons["line 1 vs last line above, only full last lines"] = (p[0], above[-1])
+            if len(p) > 1 and len(p[0]) >= FULL:
+                comparisons["line 2 vs line 1 (same paragraph, full line 1)"] = (p[1], p[0])
             if len(p) > 2:
                 comparisons["line 3 vs line 2 (same paragraph)"] = (p[2], p[1])
                 comparisons["line 3 vs first line of another paragraph"] = (p[2], rng.choice(others)[0])
