@@ -294,3 +294,19 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
   - minims: 13.7 %, lift +1.1; read backwards 13.9 %, lift +1.1.  
 - Eyeballed sample lines (f1r, f38v, f75r, f103r): only stray CVM / FVI, nothing readable.  
 - Caveat: the shift used only the key "shifted, e = E". Gallows and e/h stay unshifted.  
+
+## Abjad reading: ring signs write only consonants, vowels left out (night shift, 2026-12-25)  
+- Idea, after the Hebrew letters behind the ring: as in Hebrew, only consonants are written.  
+- Test: `probes/consonant_skeleton.py`. Each line is read through the shifted or unshifted key, every vowel is dropped, and the line is joined, optionally reversed, and cut into the consonant skeletons of Vulgate words (3+ consonants). Control: the same line with its words shuffled.  
+- Results:  
+
+  | key, direction | real | words shuffled |  
+  |---|---|---|  
+  | shifted, forwards | 46.8 % | 47.2–47.6 % |  
+  | shifted, line backwards | 52.6 % | 49.2–49.5 % |  
+  | unshifted, forwards | 43.1 % | 43.6–44.1 % |  
+  | unshifted, line backwards | 51.7 % | 51.7–52.1 % |  
+
+- The only lift (shifted, backwards, +3) most likely comes from the known -y → qo- junction (R·T reversed gives TR), as in the gap_vowels test.  
+- Eyeballed sample lines (f1r, f38v, f75r, f103r): skeletons only (CBS, FTR, BSCM), no Latin sentence.  
+- Caveat: 3-consonant skeletons are so loose that half of any line is covered. A test with a stricter vocabulary may still be worth a try.  

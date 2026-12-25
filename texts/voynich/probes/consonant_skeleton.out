@@ -1,0 +1,49 @@
+2433 Vulgate consonant skeletons of 3-10 consonants
+
+# shifted, forwards: real 46.8 %, words shuffled 47.2-47.6 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            srnr FCM p NNC rsmhcnrfcnbr
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            NCR sfhccr FCS mpn CNSM h CSM hcbp
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            tfrfcbpfrfrbpbcbpn
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            b NCTM csbr NRT f PSS f HRB r MRM BRSB r
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsbrt FBR FBR tfr FRS bc MRS bcr
+
+# shifted, line backwards: real 52.6 %, words shuffled 49.2-49.5 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            RBN cfr NCH msr CNN pmcfr NRS
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            pb CHM SCHM snc NPM scfrcchfsrcn
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            npbcbpbrfrfpbcfrft
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            RBS RBM rm RBR hfssp FTR nr BSCM tcnb
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            r CBS rm CBS rfr FTR bfrb FTR BSR
+
+# unshifted, forwards: real 43.1 %, words shuffled 43.6-44.1 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            LTS sgbdnrb DST nhdsgdbcs
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            DST ghdds GDT nrdtnhdtnh DCR
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            gsg DCR gsg SCR c DCR
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            cd NDT cs SGR ttgh SCS nsnc SBT cs
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            stcsgcsgcsgsgstcdb BNS tc DBS
+
+# unshifted, line backwards: real 51.7 %, words shuffled 51.7-52.1 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            scbdgsdh NTS dbrndbg SST l
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            RCD hntdhnt DRNT dgsddhgtsd
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            RCD CRC sg SGR cdgsg
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            SCT b SCNS NSC shgtt RGS SCT dndc
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            sb DCTS nbb DCTS gsgscgscg SCTS
