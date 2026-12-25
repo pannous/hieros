@@ -253,3 +253,13 @@ Next word's start after each ending, observed / expected (probes/junction_spacin
 - After -o, the next word starts with r 6.4×, l 4.1×, k 3.0×. After -r and -s, it starts with a 3.1× and 4.9×. These look like one word cut in two ("o r", "s aiin").  
 - Writing qo- as o- lowers the junction from +0.179 to +0.140: a fifth of the "ending influences the next beginning" effect is this one alternation. sh/ch is not involved (+0.187).  
 - For the night-shift cipher idea: the carry over the space looks like a choice between two word classes (after -y/-dy: qo-/gallows words; after -n/-r/-l: o-/ch-/sh-/y- words), not a numeric shift.  
+
+### What is left after removing cut words and front marks (night, 2026-12-25)  
+
+Partner's request (junction_spacing.py, report_pairs): rejoin the cut pairs (o|k o|l o|r r|a s|a), then take off the front marks (qo o y l d s r, partner's without_front()).  
+- Junction: +0.181 as written → +0.132 with cut words rejoined → **+0.082** with front marks off as well (Latin prose +0.037).  
+- What is left is one rule, "ending chooses the stem's first sign":  
+  - -y → gallows: y|k 1.31× (57 % of what is left), y|t 1.15×, y|q 1.49× (q left where qo was not a prefix);  
+  - -n / -r / -l → bench ch/sh: n|c 1.27×, r|c 1.34×, l|c 1.18×;  
+  - smaller: r|o 1.64×, n|a 2.0×, s|o 2.4×, r|s, l|d, l|s.  
+- So after -y the next stem tends to start with a gallows, after -n/-r/-l with a bench. Either two word classes alternate, or a sign is avoided after a certain ending (partner's next question).  

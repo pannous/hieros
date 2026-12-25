@@ -85,6 +85,15 @@ def report_pairs(rng):
     joined = rejoined(lines, cuts)
     print(f"rejoined pairs above ratio {CUT_RATIO}: {' '.join(a + '|' + b for a, b in sorted(cuts))}; "
           f"words {sum(map(len, lines))} -> {sum(map(len, joined))}, junction {junction(joined, rng):+.3f}")
+    from codebook_numbers import without_front  # imported here: codebook_numbers imports this module
+    bare = [[w for w in words if w] for words in without_front(joined)]
+    bare = [words for words in bare if len(words) > 1]
+    print(f"cut pairs rejoined and front marks off: junction {junction(bare, rng):+.3f}; what is left:")
+    left = junction_pairs(bare, rng)
+    left_total = sum(r[3] for r in left)
+    for (a, b), count, expected, bits in left[:TOP_PAIRS]:
+        print(f"  {a}|{b}  seen {count:5}  stirred {expected:7.1f}  ratio {count / expected:4.2f}  "
+              f"share {bits / left_total:4.0%}")
 
 
 def piece(word, pieces, at_start):
