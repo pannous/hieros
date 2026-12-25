@@ -1,3 +1,2 @@
 - Elamite table vs examples disagree (see ~/dev/bin/elamite): ka=𜏌/ki=𜐩 in examples but table K row has I=𜏌 A=𜐩; nu=𜎜 is table U column (script tries ʷOů first for u); su=𜎒 missing from table; k in hatpak/sušinak₂=𜐵 (3rd of 𜐳𜐲𜐵), n=𜒇 (2nd of 𜒉𜒇)  
 - [ ] cuneiformize: ke4 → 𒁲 (DI), expected 𒆤 (KID); find which table/fallback maps it  
-- [ ] fonts/Demotic/signs.tsv: 4 rows have the note glued into the sign column ("t-2glyph D54.", "d nd", "ṯ ṯꜣj …", "ḏjḏj …"), so build_font.py:91 fails with KeyError and fetch_signs.py would append them again as new signs  
