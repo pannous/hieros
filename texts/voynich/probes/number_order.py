@@ -7,8 +7,10 @@ changes x → y are counted against y → x and compared with the same lines in 
 off. A count moves one way at every distance (21, 22, 23: 21 → 23 too); a grammar habit between two neighbours does not."""
 import random
 from collections import Counter, defaultdict
+from itertools import islice
 
 from homonyms import glyphs as drawn
+from entropy_languages import latin
 from numeral_slots import GRAMMAR, benford_numbers, false_spaces
 from spelled_numbers import spell_big, syllables
 from voynich_corpus import tokens
@@ -41,8 +43,18 @@ def german_lines(lengths, counted, cut, rng):
         numbers = range(first, first + length) if rng.random() < counted else rng.choices(pool, k=length)
         words = [syllables(spell_big("German", n)) for n in numbers]
         words = false_spaces(words, rng)[:length] if cut else words
-        lines.append([(w[0], w[-1] if len(w) > 1 else EMPTY) for w in words])
+        lines.append([outer_syllables(w) for w in words])
     return lines
+
+
+def outer_syllables(word):
+    return word[0], word[-1] if len(word) > 1 else EMPTY
+
+
+def latin_lines(lengths):
+    """Prose control: Caesar cut into lines of the same lengths, words as first and last syllable"""
+    words = iter([outer_syllables(syllables(w)) for w in "".join(latin()).split()])
+    return [list(islice(words, length)) for length in lengths]
 
 
 def changes(lines, kept, distance=1):
@@ -78,6 +90,7 @@ def main():
     lines = voynich_lines()
     report("Voynich, mid-line words", lines, rng, lambda b: "" if b == EMPTY else drawn(b))
     lengths = [len(x) for x in lines]
+    report("Latin prose (Caesar)", latin_lines(lengths), rng, lambda b: "")
     for cut in (False, True):
         for share in COUNTED_SHARES:
             report(f"German, {share:.0%} of lines counted, {'false' if cut else 'no false'} spaces",

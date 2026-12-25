@@ -1087,7 +1087,7 @@ Measure: mid-line words sharing one block; how one-sided the changes x → y are
 | same, 5 % of lines counted | 3.22 | 1.18 | 1.16 |  
 
 - **No sign of counting off.** The Voynich is one-way between neighbours (0 of 200 stirred texts reach it), but at distance 2 and 3 almost nothing is left (reached by 9 to 45 of 200). If it holds numbers, they mostly do not stand in rising order in the lines: values or codes, not a counting table.  
-- The Voynich has the same shape as uncounted numbers with false spaces: a step between neighbours, then nothing. There the step comes from syllables of one number torn apart. But it is much weaker (1.15 against 2.91), and ordinary grammar between neighbours could give the same shape; no prose control was run.  
+- The Voynich has the same shape as uncounted numbers with false spaces: a step between neighbours, then nothing. There the step comes from syllables of one number torn apart. But it is much weaker (1.15 against 2.91), and Latin prose (Caesar) has the same shape too: 1.60, 1.14, 1.05 with the end kept. So the shape does not speak for numbers; it only speaks against counting off.  
 - By eye, the strongest steps (there : back, at distance 1, 2, 3):  
   - sh 󿐊󿐏 → qok 󿐝󿐔󿐢 44:14, 9:12, 9:4;  
   - o 󿐔 → l 󿐚 17:2, 0:0, 1:3;  
@@ -1095,6 +1095,30 @@ Measure: mid-line words sharing one block; how one-sided the changes x → y are
   - aiin 󿐐󿐀󿐀󿐁 → al 󿐐󿐚 20:8, 11:9, 12:7.  
   - sh 󿐊󿐏 → qok 󿐝󿐔󿐢 and o 󿐔 → l 󿐚 are the candidates for one unit cut in two.  
 - Caveats: the Voynich blocks have more kinds than German syllables, so each pair is seen less often and a small counted share could hide. Lists (labels, rings) were not in this test.  
+
+## If the words are numbers, do the digit roots stand in two places?  
+Same assumption (words = spelled-out numbers). Probe: probes/shared_roots.py + .out.  
+Idea: number words use one root twice (vier, vier-zig; drei-und-drei-ßig). So the pieces that open a word should come back inside it, and one word may hold the same root twice. A piece = opening signs + first vowel sign.  
+
+| text | first and later pieces, shared part | same piece twice in a word | chance |  
+|---|---|---|---|  
+| Voynich | 0.14 | 0.6 % | 0.9 % |  
+| German numbers, true / false spaces | 0.30 / 0.51 | 47 / 29 % | 54 / 41 % |  
+| Italian numbers, true / false spaces | 0.44 / 0.60 | 35 / 22 % | 47 / 34 % |  
+| Latin prose | 0.48 | 4.7 % | 6.8 % |  
+
+- **The roots do not come back.** Voynich words open with o 󿐔, qo 󿐝󿐔, che 󿐌󿐏󿐆, y 󿐗 and go on with dy 󿐉󿐗, ke 󿐢󿐆, ka 󿐢󿐐, da 󿐉󿐐, ta 󿐣󿐐: two different sets. "One Voynich word = several digit words from one set" is weakened, also with a third of the spaces false.  
+- **A word holds one gallows at most** (k 󿐢 t 󿐣 p 󿐡 f 󿐠): none in 49.6 % of words, one in 49.3 %, two in 1.1 %. So the gallows cannot be digits that stand in two places of one number.  
+- Is such a class of four signs ("half the words have one, almost none two") possible in numbers? Best four signs found in each text:  
+  - as spelled, German, Italian and Hebrew (no vowel letters): none;  
+  - with ligatures, 5 signs per word: German yes (zig, z, ig, l: 69 %), Italian yes (anta, ent, ci, ant: 67 %), Hebrew none;  
+  - German with one digit word per written word: yes (c, w, v, b: 53 %);  
+  - Latin prose: at most 11 % of the words, with ligatures none.  
+- What is left of the number idea:  
+  1. gallows = the place word (as -zig, -anta), which a number has only once;  
+  2. one Voynich word = ONE digit word with its frame, and a whole number runs over several words.  
+- This speaks against the Hebrew skeleton with ligatures, which otherwise fits well (spelled_numbers.md): it offers no such class.  
+- Caveats: the four signs were searched for, so a text with many signs has more chances to offer a class. The Voynich pieces depend on where we cut the word. Numbers above 9,999 or with other wording were not tried.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
