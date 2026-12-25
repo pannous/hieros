@@ -7,6 +7,7 @@ numbers (Hebrew, Italian) with spaces at number boundaries and at random. Juncti
 of (last sign of a word, first sign of the next) within a line, minus the same with the words shuffled in the line."""
 import math
 import random
+import re
 from collections import Counter, defaultdict
 
 from entropy_languages import latin
@@ -14,6 +15,11 @@ from spelled_numbers import respaced, spell_big, spell_semitic
 from voynich_corpus import glyphs, tokens
 
 SEED, LINE_WORDS, SHUFFLES, NUMBERS, LATIN_CHARS = 11, 9, 5, 20_000, 200_000
+HEBREW_MORPHEME_CUTS = {  # night shift: cut Hebrew number words only at morpheme boundaries, never at random
+    "and as its own word": (re.compile(r"(?<!\S)ו(?=\S)"), "ו "),
+    "and moved to the word before": (re.compile(r" ו(?=\S)"), "ו "),
+    "plural ending moved to the next word": (re.compile(r"(ים|ות) (?=\S)"), r" \1"),
+}
 
 
 def information(pairs):
@@ -56,8 +62,11 @@ def main():
             "Hebrew numbers, own spaces": as_lines(hebrew), "Hebrew numbers, random spaces": as_lines(respaced(hebrew, rng)),
             "Italian numbers, own spaces": as_lines(italian),
             "Italian numbers, random spaces": as_lines(respaced(italian, rng))}
+    hebrew_text = "".join(hebrew)
+    for name, (pattern, replacement) in HEBREW_MORPHEME_CUTS.items():
+        rows[f"Hebrew numbers, {name}"] = as_lines(pattern.sub(replacement, hebrew_text))
     for title, lines in rows.items():
-        print(f"{title:32} junction information above shuffled {junction(lines, rng):+.3f} bits")
+        print(f"{title:52} junction information above shuffled {junction(lines, rng):+.3f} bits")
 
 
 if __name__ == "__main__":

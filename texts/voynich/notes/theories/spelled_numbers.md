@@ -161,3 +161,13 @@ User's idea: one syllable = one digit word ("vier und zwanzig"). Then the leadin
 - Voynich: left to right, leading o 26 %, qo 24 %, y 7 %, che 5 %, ol 4 %, cho 4 %. The top two match German's 26/16, but the drop afterwards is faster.  
   - Right to left, leading -dy 27 %, then a flat tail of 2-3 % syllables (keey, kaiin, ky, kain, daiin, kal, kar). This is like German's "-zig" (51 %), but weaker.  
 - Reading: the Voynich word has a German-number-like frame, with a Benford-ish start (o/qo) and one dominant end syllable (-dy) like a place word. A candidate, not a proof: ordinary words with a common ending would show the same.  
+
+## Hebrew route, cuts at morpheme boundaries only (night, 2026-12-25)  
+
+Idea: fix the Hebrew route by cutting only where Hebrew itself has seams, never at random (probes/junction_spacing.py, HEBREW_MORPHEME_CUTS). Junction above shuffled; the Voynich has +0.18:  
+- own spaces: +0.55;  
+- ו "and" as its own word: +0.58;  
+- ו moved to the end of the word before: **+0.38**, the best so far;  
+- plural -ים/-ות moved to the next word: +1.28.  
+- But every variant keeps the closed number vocabulary: 0.1-0.3 % distinct words against the Voynich's 21 %, and h2 1.8-2.0.  
+- The dilemma remains: variety needs cuts inside units, which raises the junction; a low junction needs true boundaries, which keeps the vocabulary closed. Hebrew numbers would only fit if each word joined several number words into one unit (e.g. a whole date or measure), which the next round should try.  
