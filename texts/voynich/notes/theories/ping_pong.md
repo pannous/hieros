@@ -367,6 +367,24 @@ hand, language and section    pairs      link, bits  qo- after -y  after others
 
 FAKTA has some 30 entries on f57v (`FAKTA` page, search "f57v"), e.g. the 17 signs repeat in 49 of 51 places, and its stock of signs matches the single signs at the margins. Worth reading before any new ring test.  
 
+## Gallows after -y in A, after -l in B: scribe or section?  
+Main session (`probes/link_cells.py`): y.k and y.t are common in A, l.k in B. Test `probes/gallows_swap.py`: how much more often than average a word opens with a gallows (󿐢 k, 󿐣 t, p, f) after -y 󿐗 and after -l 󿐚; 90 % range from pages drawn again. Beside it the share of words with the same signs joined inside:  
+
+| hand, language, section | after -y | after -l | words with yk, yt | words with lk, lt |  
+|---|---|---|---|---|  
+| 1, A, herbal | 2.01 (1.86–2.16) | 0.51 (0.41–0.63) | 4.4 % | 0.2 % |  
+| 1, A, pharma | 1.59 (1.37–1.85) | 0.72 (0.42–0.96) | 3.1 % | 0.6 % |  
+| 3, A, f58 | 1.65 (1.58–1.78) | 1.04 (0.93–1.14) | 5.6 % | 2.4 % |  
+| 2, B, herbal | 1.50 (1.36–1.68) | 1.65 (1.18–2.12) | 5.8 % | 1.7 % |  
+| 3, B, herbal | 1.62 (1.31–1.95) | 1.94 (1.00–3.07) | 4.9 % | 4.1 % |  
+| 5, B, herbal | 1.38 (1.18–1.57) | 1.11 (0.00–2.06) | 7.8 % | 2.4 % |  
+| 2, B, baths | 1.03 (0.93–1.12) | 2.02 (1.76–2.29) | 1.6 % | 4.4 % |  
+| 3, B, stars | 0.98 (0.91–1.06) | 2.70 (2.49–2.92) | 1.8 % | 5.6 % |  
+
+- **It is no swap but two separate habits.** Gallows after -y: in A and on all herbal pages, gone in baths and stars. The same hands 2 and 3 do both, so it is not the scribe. Gallows after -l: rare in A, common in B, in hands 2 and 3 alike; so it goes with the language. Herbal B has both.  
+- **The spaced pair follows the joined one:** where many words contain yk/yt, gallows also follow a word in -y; where many contain lk/lt, they also follow -l. So y+gallows and l+gallows may be one unit that is written now with, now without a space.  
+- Holds without doubtful spaces, without first lines of paragraphs, and after words of 3+ signs only (small groups waver). l + gallows is rare in single groups (herbal B: 21, 8 and 7 cases). Herbal pages and early sheets cannot be told apart here: "section" may also mean time of writing.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
