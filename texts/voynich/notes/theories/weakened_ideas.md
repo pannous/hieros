@@ -328,3 +328,19 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Caveats:  
   - The reference text is modern Hebrew (Wikipedia on astronomy), not biblical or medieval.  
   - The mapping of e/h, o/a and k (vav or zayin) is a guess.  
+
+## Ring autokey: each ring sign is the step from the previous one (night shift, 2026-12-25)  
+- Idea: the scribe steps around the ring from the sign he just wrote, across word boundaries. Each ring sign then encodes its distance from the ring sign before it, so the ending of one word sets the start of the next.  
+- Decoding: Isidore's letter at (place − previous place + offset) mod 17, with offset 0 or ±1 (Isidore's shift). e and i pass through as E and I, h is dropped.  
+- Test: `probes/autokey_ring.py`. Lines are read forwards or backwards, joined, and cut into Vulgate words. Control: the same line with its words shuffled, which breaks the chain.  
+- Result: no lift.  
+
+  | offset, direction | real | words shuffled |  
+  |---|---|---|  
+  | +1, forwards (best) | 11.2 % | 10.9–11.0 % |  
+  | 0, forwards | 6.7 % | 6.8–7.0 % |  
+  | 0, backwards | 9.6 % | 10.3–10.4 % |  
+  | −1, forwards | 7.2 % | 7.9–8.0 % |  
+
+- Eyeballed: only repeats like VIIS and SVI (from daiin), no sentence.  
+- Caveat: this is still letter for letter, which axiom zero (the entropy) already speaks against.  
