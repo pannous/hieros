@@ -374,3 +374,15 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Nothing readable came out. The Latin hits are short chance words: SCIO, VINO, VIDE, AVRA, DOTE.  
 - Structure seen by eye: most long labels are a short core plus a chain of small a-words, not longer content. Examples: otar ar aly, oaiin ar ary, oteos arar, dair ar yteey chdy, ykaraiin airal. Single long words mostly end in -aiin (oeeodaiin, olkalaiin, opaldaiin).  
 - So the length of a label comes from its endings. The core is still o + t/k + a little.  
+
+## Cisiojanus as the model for the low-entropy text or the zodiac labels (C, 2026-12-25, user's choice, probes/cisiojanus.py)  
+- Text: Grotefend's common Latin Cisiojanus, one syllable per day, saints' names cut short (data/cisiojanus/latin_grotefend.txt).  
+- h2 on samples of its own length (1,121 characters):  
+  - Cisiojanus 3.19, as high as Latin prose (3.11);  
+  - Voynich 1.89 and spelled-out Italian numbers 2.03.  
+  - The shortened names are still Latin letter sequences, so the Cisiojanus does not give the Voynich's low entropy.  
+- Zodiac pages: each page's figure labels (in ZL order) were lined up beside the syllables of the month written on the page. My split gives 30-32 syllables per month.  
+  - No match by eye. The Cisiojanus repeats (Aug. "Steph Steph" on days 2-3; Thomas on Dec. 21 and 29) do not show as repeated labels.  
+  - The label repeats there are (ykey on Dec. 26 and 29, otaly twice in Nov.) fall on different syllables.  
+  - Caveat: ZL order need not be day order.  
+- Prior art: Nick Pelling proposed a Cisiojanus crib for the zodiac pages (ciphermysteries.com, 2009-12-17, "Voynich Cisioianus cipher crib…?").  

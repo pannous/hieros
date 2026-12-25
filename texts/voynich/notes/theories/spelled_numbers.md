@@ -47,3 +47,9 @@ Idea (user): "21, 22, 23, 24, spelled out". Number words are built from a few pi
 - **Counted prayers:** the 150 Aves of the Marian psalter and the rosary, the 33×3 tasbih, mantra counts. These count repetitions; the numbers are not spoken.  
 - **Masoretic counts:** notes giving the number of verses, words and letters of each book (the "soferim" as counters).  
 - **Number verses for teaching:** Alexander de Villa Dei's Carmen de algorismo (c. 1240); computus verses for the golden number and the Easter tables.  
+
+## Splitting the number words where numbers are added (user: then word length is no problem)  
+- Cutting each number at its additions gives the right word length, 6-8 letters. Examples: cento | vent | otto, mille | novecento | novanta | nove.  
+- But the vocabulary collapses: only about 50 pieces remain, 0.1-0.2 % distinct words against the Voynich's 21 %. The start-end dependence also rises (0.33-0.57).  
+- Uncut numbers match the vocabulary, cut numbers match the word length; no version matches both. That leaves one sign = one syllable (uncut words, written short) as the version that could fit.  
+- The Cisiojanus does not help: its h2 is Latin-like (3.19), see weakened_ideas.md.  

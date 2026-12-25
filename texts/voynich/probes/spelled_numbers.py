@@ -50,18 +50,30 @@ def spell(language, n):
     return tens + UNITS["English"][unit - 1]
 
 
-def spell_big(language, n):
-    """numbers up to 9,999 written as one word (Italian, German, English run together)"""
+def spell_big(language, n, split=None):
+    """numbers up to 9,999 written as one word (Italian, German, English run together); split="big" puts a space
+    after the thousands and hundreds, split="all" also between tens and units (user: cut where numbers are added)"""
     thousands, rest = divmod(n, 1000)
     hundreds, rest = divmod(rest, 100)
-    word = ""
+    pieces = []
     if thousands:
         one, many = THOUSAND[language]
-        word += one if thousands == 1 and language == "Italian" else \
-            (ONE_PREFIX[language] if thousands == 1 else spell(language, thousands)) + many
+        pieces.append(one if thousands == 1 and language == "Italian" else
+                      (ONE_PREFIX[language] if thousands == 1 else spell(language, thousands)) + many)
     if hundreds:
-        word += (ONE_PREFIX[language] if hundreds == 1 else spell(language, hundreds)) + HUNDRED[language]
-    return word + (spell(language, rest) if rest else "")
+        pieces.append((ONE_PREFIX[language] if hundreds == 1 else spell(language, hundreds)) + HUNDRED[language])
+    if rest:
+        pieces += units_and_tens(language, rest) if split == "all" else [spell(language, rest)]
+    return (" " if split else "").join(pieces)
+
+
+def units_and_tens(language, rest):
+    tens, unit = divmod(rest, 10)
+    if rest < 20 or not unit:
+        return [spell(language, rest)]
+    if language == "German":
+        return ["ein" if unit == 1 else UNITS["German"][unit - 1], "und" + TENS["German"][tens - 2]]
+    return [spell(language, rest)[:-len(UNITS[language][unit - 1])], UNITS[language][unit - 1]]
 
 
 def dependence(words):
@@ -101,6 +113,9 @@ def main():
         uniform = " ".join(spell_big(language, n) for n in rng.choices(big, k=WORDS // 3))
         row(f"{language} 1-9999 as one word, 1/n", list(drawn))
         row(f"{language} 1-9999 as one word, even", list(uniform))
+        for split in ("big", "all"):
+            cut = " ".join(spell_big(language, n, split) for n in rng.choices(big, [1 / n for n in big], k=WORDS))
+            row(f"{language} 1-9999 cut ({split}), 1/n", list(cut))
 
 
 if __name__ == "__main__":

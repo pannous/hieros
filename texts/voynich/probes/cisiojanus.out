@@ -1,0 +1,326 @@
+# 1. h2 on 1121-character samples: Cisiojanus 3.19, Voynich 1.89, Latin prose 3.11, Italian numbers 2.03
+
+# 2. zodiac figure labels beside the month's Cisiojanus syllables (day = label position in ZL order)
+
+## f70v2, month 3 (31 days, 31 syllables split)
+   1 Mar      otalalg            󿐔󿐣󿐐󿐚󿐐󿐚󿐋
+   2 ti       ykary              󿐗󿐢󿐐󿐃󿐗
+   3 us       otar               󿐔󿐣󿐐󿐃
+   4 Ad       oty                󿐔󿐣󿐗
+   5 ri       oky ody            󿐔󿐢󿐗 󿐔󿐉󿐗
+   6 a        oty ar             󿐔󿐣󿐗 󿐐󿐃
+   7 Per      okala              󿐔󿐢󿐐󿐚󿐐
+   8 de       otody              󿐔󿐣󿐔󿐉󿐗
+   9 co       otald              󿐔󿐣󿐐󿐚󿐉
+  10 ra       otaldar            󿐔󿐣󿐐󿐚󿐉󿐐󿐃
+  11 tur      okody              󿐔󿐢󿐔󿐉󿐗
+  12 Gre      opysam             󿐔󿐡󿐗󿐊󿐐󿐄
+  13 go       chckhhy            󿐌󿐏󿐌󿐢󿐏󿐏󿐗
+  14 ri       otaly              󿐔󿐣󿐐󿐚󿐗
+  15 o        otal arar          󿐔󿐣󿐐󿐚 󿐐󿐃󿐐󿐃
+  16 Cyr      otaldy             󿐔󿐣󿐐󿐚󿐉󿐗
+  17 Gert     okeoly             󿐔󿐢󿐆󿐔󿐚󿐗
+  18 rud      okydy              󿐔󿐢󿐗󿐉󿐗
+  19 Al       okees              󿐔󿐢󿐆󿐆󿐊
+  20 ba       otar am            󿐔󿐣󿐐󿐃 󿐐󿐄
+  21 Be       otar al            󿐔󿐣󿐐󿐃 󿐐󿐚
+  22 ne       otalar             󿐔󿐣󿐐󿐚󿐐󿐃
+  23 junc     otalam             󿐔󿐣󿐐󿐚󿐐󿐄
+  24 ta       dolaram            󿐉󿐔󿐚󿐐󿐃󿐐󿐄
+  25 Ma       okaram             󿐔󿐢󿐐󿐃󿐐󿐄
+  26 ri       oteosal            󿐔󿐣󿐆󿐔󿐊󿐐󿐚
+  27 a        salols             󿐊󿐐󿐚󿐔󿐚󿐊
+  28 ge       okaldal            󿐔󿐢󿐐󿐚󿐉󿐐󿐚
+  29 net      ykolaiin           󿐗󿐢󿐔󿐚󿐐󿐀󿐀󿐁
+  30 ri       otolal             󿐔󿐣󿐔󿐚󿐐󿐚
+
+## f70v1, month 4 (30 days, 30 syllables split)
+   1 Ap       otalchy tar am dy  󿐔󿐣󿐐󿐚󿐌󿐏󿐗 󿐣󿐐󿐃 󿐐󿐄 󿐉󿐗
+   2 ril      opchey sal         󿐔󿐡󿐌󿐏󿐆󿐗 󿐊󿐐󿐚
+   3 in       otakaizan          󿐔󿐣󿐐󿐢󿐐󿐀󿐞󿐐󿐁
+   4 Amb      okalal             󿐔󿐢󿐐󿐚󿐐󿐚
+   5 ro       otaly              󿐔󿐣󿐐󿐚󿐗
+   6 si       oalcheg            󿐔󿐐󿐚󿐌󿐏󿐆󿐋
+   7 i        otchodals          󿐔󿐣󿐌󿐏󿐔󿐉󿐐󿐚󿐊
+   8 fes      okolshy            󿐔󿐢󿐔󿐚󿐊󿐏󿐗
+   9 tis      otshshdy           󿐔󿐣󿐊󿐏󿐊󿐏󿐉󿐗
+  10 o        otal ypsharal      󿐔󿐣󿐐󿐚 󿐗󿐡󿐊󿐏󿐐󿐃󿐐󿐚
+  11 vat      okoly              󿐔󿐢󿐔󿐚󿐗
+  12 atq      otalaiin           󿐔󿐣󿐐󿐚󿐐󿐀󿐀󿐁
+  13 ue       oteo alals araly   󿐔󿐣󿐆󿐔 󿐐󿐚󿐐󿐚󿐊 󿐐󿐃󿐐󿐚󿐗
+  14 Ti       oteoeey otal okealar 󿐔󿐣󿐆󿐔󿐆󿐆󿐗 󿐔󿐣󿐐󿐚 󿐔󿐢󿐆󿐐󿐚󿐐󿐃
+  15 bur      otear araydy       󿐔󿐣󿐆󿐐󿐃 󿐐󿐃󿐐󿐗󿐉󿐗
+
+## f71r, month 4 (30 days, 30 syllables split)
+  16 ci       oteos arar         󿐔󿐣󿐆󿐔󿐊 󿐐󿐃󿐐󿐃
+  17 Et       okldam             󿐔󿐢󿐚󿐉󿐐󿐄
+  18 Va       oteoaldy           󿐔󿐣󿐆󿐔󿐐󿐚󿐉󿐗
+  19 ler      oteolar            󿐔󿐣󿐆󿐔󿐚󿐐󿐃
+  20 sanc     okeoaly            󿐔󿐢󿐆󿐔󿐐󿐚󿐗
+  21 tiq      otaleky            󿐔󿐣󿐐󿐚󿐆󿐢󿐗
+  22 ue       otalsar            󿐔󿐣󿐐󿐚󿐊󿐐󿐃
+  23 Ge       cheary             󿐌󿐏󿐆󿐐󿐃󿐗
+  24 or       oteotey rary       󿐔󿐣󿐆󿐔󿐣󿐆󿐗 󿐃󿐐󿐃󿐗
+  25 Mar      otalaly            󿐔󿐣󿐐󿐚󿐐󿐚󿐗
+  26 ciq      otolchdy           󿐔󿐣󿐔󿐚󿐌󿐏󿐉󿐗
+  27 ue       otoloaram          󿐔󿐣󿐔󿐚󿐔󿐐󿐃󿐐󿐄
+  28 Vi       oteeol             󿐔󿐣󿐆󿐆󿐔󿐚
+  29 ta       otolchd            󿐔󿐣󿐔󿐚󿐌󿐏󿐉
+  30 lis      otaldar            󿐔󿐣󿐐󿐚󿐉󿐐󿐃
+
+## f71v, month 5 (31 days, 31 syllables split)
+   1 Phi      char arom          󿐌󿐏󿐐󿐃 󿐐󿐃󿐔󿐄
+   2 lip      chfaly             󿐌󿐏󿐠󿐐󿐚󿐗
+   3 Crux     okolar             󿐔󿐢󿐔󿐚󿐐󿐃
+   4 Flor     otchody            󿐔󿐣󿐌󿐏󿐔󿐉󿐗
+   5 Got      alcphy             󿐐󿐚󿐌󿐡󿐏󿐗
+   6 Jo       otaiin             󿐔󿐣󿐐󿐀󿐀󿐁
+   7 han      okaraiin           󿐔󿐢󿐐󿐃󿐐󿐀󿐀󿐁
+   8 la       otar ar aly        󿐔󿐣󿐐󿐃 󿐐󿐃 󿐐󿐚󿐗
+   9 tin      opalar am dan      󿐔󿐡󿐐󿐚󿐐󿐃 󿐐󿐄 󿐉󿐐󿐁
+  10 E        opalor ar          󿐔󿐡󿐐󿐚󿐔󿐃 󿐐󿐃
+  11 pi       ofaifom            󿐔󿐠󿐐󿐀󿐠󿐔󿐄
+  12 Ne       otalody            󿐔󿐣󿐐󿐚󿐔󿐉󿐗
+  13 Ser      otalaiin           󿐔󿐣󿐐󿐚󿐐󿐀󿐀󿐁
+  14 et       otar shar          󿐔󿐣󿐐󿐃 󿐊󿐏󿐐󿐃
+  15 Soph     sholshdy           󿐊󿐏󿐔󿐚󿐊󿐏󿐉󿐗
+
+## f72r1, month 5 (31 days, 31 syllables split)
+  16 Ma       oshodady           󿐔󿐊󿐏󿐔󿐉󿐐󿐉󿐗
+  17 jus      chdaiirdainy       󿐌󿐏󿐉󿐐󿐀󿐀󿐃󿐉󿐐󿐀󿐁󿐗
+  18 in       oaiin ar ary       󿐔󿐐󿐀󿐀󿐁 󿐐󿐃 󿐐󿐃󿐗
+  19 hac      okalam             󿐔󿐢󿐐󿐚󿐐󿐄
+  20 Se       ytalshdy           󿐗󿐣󿐐󿐚󿐊󿐏󿐉󿐗
+  21 ri       char alif          󿐌󿐏󿐐󿐃 󿐐󿐚󿐀󿐠
+  22 e        otaraldy           󿐔󿐣󿐐󿐃󿐐󿐚󿐉󿐗
+  23 te       otaiin otain       󿐔󿐣󿐐󿐀󿐀󿐁 󿐔󿐣󿐐󿐀󿐁
+  24 net      otalef ys ainam    󿐔󿐣󿐐󿐚󿐆󿐠 󿐗󿐊 󿐐󿐀󿐁󿐐󿐄
+  25 Ur       ochol sharam       󿐔󿐌󿐏󿐔󿐚 󿐊󿐏󿐐󿐃󿐐󿐄
+  26 ban      ofaralar           󿐔󿐠󿐐󿐃󿐐󿐚󿐐󿐃
+  27 in       otchoshy           󿐔󿐣󿐌󿐏󿐔󿐊󿐏󿐗
+  28 pe       otchdal            󿐔󿐣󿐌󿐏󿐉󿐐󿐚
+  29 de       okeey ary          󿐔󿐢󿐆󿐆󿐗 󿐐󿐃󿐗
+  30 Cris     otainy             󿐔󿐣󿐐󿐀󿐁󿐗
+
+## f72r2, month 6 (30 days, 30 syllables split)
+   1 Nic      ofchdamy           󿐔󿐠󿐌󿐏󿐉󿐐󿐄󿐗
+   2 Mar      oklairdy           󿐔󿐢󿐚󿐐󿐀󿐃󿐉󿐗
+   3 cel      okaram             󿐔󿐢󿐐󿐃󿐐󿐄
+   4 le       okairy             󿐔󿐢󿐐󿐀󿐃󿐗
+   5 Bo       okealar            󿐔󿐢󿐆󿐐󿐚󿐐󿐃
+   6 ni       otaraldy           󿐔󿐣󿐐󿐃󿐐󿐚󿐉󿐗
+   7 dat      okalar             󿐔󿐢󿐐󿐚󿐐󿐃
+   8 Jun      okal               󿐔󿐢󿐐󿐚
+   9 Pri      okaly              󿐔󿐢󿐐󿐚󿐗
+  10 mi       okal               󿐔󿐢󿐐󿐚
+  11 Ba       okeey ary          󿐔󿐢󿐆󿐆󿐗 󿐐󿐃󿐗
+  12 Cy       oteeary            󿐔󿐣󿐆󿐆󿐐󿐃󿐗
+  13 ri       otair dy           󿐔󿐣󿐐󿐀󿐃 󿐉󿐗
+  14 ni       okaircham          󿐔󿐢󿐐󿐀󿐃󿐌󿐏󿐐󿐄
+  15 Vi       okeal              󿐔󿐢󿐆󿐐󿐚
+  16 tiq      otarcr             󿐔󿐣󿐐󿐃󿐌󿐃
+  17 ue       okaly              󿐔󿐢󿐐󿐚󿐗
+  18 Mar      orary              󿐔󿐃󿐐󿐃󿐗
+  19 Prot     okyd               󿐔󿐢󿐗󿐉
+  20 has      otolam             󿐔󿐣󿐔󿐚󿐐󿐄
+  21 Al       otal               󿐔󿐣󿐐󿐚
+  22 sanc     ralal              󿐃󿐐󿐚󿐐󿐚
+  23 ti       okam               󿐔󿐢󿐐󿐄
+  24 Jo       otalshy            󿐔󿐣󿐐󿐚󿐊󿐏󿐗
+  25 han      okaldy             󿐔󿐢󿐐󿐚󿐉󿐗
+  26 Jo       chosar             󿐌󿐏󿐔󿐊󿐐󿐃
+  27 Dor      otam               󿐔󿐣󿐐󿐄
+  28 Le       ainaly             󿐐󿐀󿐁󿐐󿐚󿐗
+  29 Pe       okarcham           󿐔󿐢󿐐󿐃󿐌󿐏󿐐󿐄
+
+## f72r3, month 7 (31 days, 31 syllables split)
+   1 Jul      olkalaiin          󿐔󿐚󿐢󿐐󿐚󿐐󿐀󿐀󿐁
+   2 Pro      olalsy             󿐔󿐚󿐐󿐚󿐊󿐗
+   3 ces      oraiinam           󿐔󿐃󿐐󿐀󿐀󿐁󿐐󿐄
+   4 U        osarsheeeo         󿐔󿐊󿐐󿐃󿐊󿐏󿐆󿐆󿐆󿐔
+   5 dal      oto@192;aiin       󿐔󿐣󿐔[@][1][9][2][;]󿐐󿐀󿐀󿐁
+   6 Oc       opoiiinoin al ches 󿐔󿐡󿐔󿐀󿐀󿐀󿐁󿐔󿐀󿐁 󿐐󿐚 󿐌󿐏󿐆󿐊
+   7 Wil      ypaiin alaly       󿐗󿐡󿐐󿐀󿐀󿐁 󿐐󿐚󿐐󿐚󿐗
+   8 Ki       oteey daiin        󿐔󿐣󿐆󿐆󿐗 󿐉󿐐󿐀󿐀󿐁
+   9 li       oeeodaiin          󿐔󿐆󿐆󿐔󿐉󿐐󿐀󿐀󿐁
+  10 Fra      ofsholdy           󿐔󿐠󿐊󿐏󿐔󿐚󿐉󿐗
+  11 Be       opoeey okaiin      󿐔󿐡󿐔󿐆󿐆󿐗 󿐔󿐢󿐐󿐀󿐀󿐁
+  12 ne       ykolairol          󿐗󿐢󿐔󿐚󿐐󿐀󿐃󿐔󿐚
+  13 Mar      oralkam            󿐔󿐃󿐐󿐚󿐢󿐐󿐄
+  14 gar      ytairal            󿐗󿐣󿐐󿐀󿐃󿐐󿐚
+  15 A        oeeesaiin          󿐔󿐆󿐆󿐆󿐊󿐐󿐀󿐀󿐁
+  16 post     ory                󿐔󿐃󿐗
+  17 Al       ochey fydy         󿐔󿐌󿐏󿐆󿐗 󿐠󿐗󿐉󿐗
+  18 Ar       of o eeesaly       󿐔󿐠 󿐔 󿐆󿐆󿐆󿐊󿐐󿐚󿐗
+  19 nol      ykaraiin airal     󿐗󿐢󿐐󿐃󿐐󿐀󿐀󿐁 󿐐󿐀󿐃󿐐󿐚
+  20 fus      okalar             󿐔󿐢󿐐󿐚󿐐󿐃
+  21 Prax     orara              󿐔󿐃󿐐󿐃󿐐
+  22 Mag      olaiin olaikhy     󿐔󿐚󿐐󿐀󿐀󿐁 󿐔󿐚󿐐󿐀󿐢󿐏󿐗
+  23 Ap       olfsheoral         󿐔󿐚󿐠󿐊󿐏󿐆󿐔󿐃󿐐󿐚
+  24 Christ   opalal             󿐔󿐡󿐐󿐚󿐐󿐚
+  25 Ja       yfary              󿐗󿐠󿐐󿐃󿐗
+  26 co       oraiiral           󿐔󿐃󿐐󿐀󿐀󿐃󿐐󿐚
+  27 biq      ytoar shar         󿐗󿐣󿐔󿐐󿐃 󿐊󿐏󿐐󿐃
+  28 ue       octho              󿐔󿐌󿐣󿐏󿐔
+  29 Sim      aral               󿐐󿐃󿐐󿐚
+  30 Ab       oletal             󿐔󿐚󿐆󿐣󿐐󿐚
+
+## f72v3, month 8 (31 days, 32 syllables split)
+   1 Pe       ocham              󿐔󿐌󿐏󿐐󿐄
+   2 Steph    orchey             󿐔󿐃󿐌󿐏󿐆󿐗
+   3 Steph    okam               󿐔󿐢󿐐󿐄
+   4 Prot     okey               󿐔󿐢󿐆󿐗
+   5 ho       otcheody           󿐔󿐣󿐌󿐏󿐆󿐔󿐉󿐗
+   6 Six      okyeeshy           󿐔󿐢󿐗󿐆󿐆󿐊󿐏󿐗
+   7 Don      cyofaiin           󿐌󿐗󿐔󿐠󿐐󿐀󿐀󿐁
+   8 Cyr      okaly              󿐔󿐢󿐐󿐚󿐗
+   9 Ro       otoly              󿐔󿐣󿐔󿐚󿐗
+  10 Lau      ofalals            󿐔󿐠󿐐󿐚󿐐󿐚󿐊
+  11 Ti       sheeos ocfhhy      󿐊󿐏󿐆󿐆󿐔󿐊 󿐔󿐌󿐠󿐏󿐏󿐗
+  12 bur      daiin chepy        󿐉󿐐󿐀󿐀󿐁 󿐌󿐏󿐆󿐡󿐗
+  13 Hip      oteey deeal        󿐔󿐣󿐆󿐆󿐗 󿐉󿐆󿐆󿐐󿐚
+  14 E        chealpy            󿐌󿐏󿐆󿐐󿐚󿐡󿐗
+  15 us       okeeol             󿐔󿐢󿐆󿐆󿐔󿐚
+  16 Sump     okaly              󿐔󿐢󿐐󿐚󿐗
+  17 ti       okaldy             󿐔󿐢󿐐󿐚󿐉󿐗
+  18 o        okeolyd            󿐔󿐢󿐆󿐔󿐚󿐗󿐉
+  19 A        choleey            󿐌󿐏󿐔󿐚󿐆󿐆󿐗
+  20 ga       oky                󿐔󿐢󿐗
+  21 pi       chcthhy            󿐌󿐏󿐌󿐣󿐏󿐏󿐗
+  22 ti       laly               󿐚󿐐󿐚󿐗
+  23 Ti       oeedy              󿐔󿐆󿐆󿐉󿐗
+  24 mo       odairan            󿐔󿐉󿐐󿐀󿐃󿐐󿐁
+  25 Bart     okary              󿐔󿐢󿐐󿐃󿐗
+  26 ho       oeesaiin           󿐔󿐆󿐆󿐊󿐐󿐀󿐀󿐁
+  27 lo       oteesed            󿐔󿐣󿐆󿐆󿐊󿐆󿐉
+  28 Ruf      opal               󿐔󿐡󿐐󿐚
+  29 Aug      otaly              󿐔󿐣󿐐󿐚󿐗
+  30 Coll     otaly yty          󿐔󿐣󿐐󿐚󿐗 󿐗󿐣󿐗
+
+## f72v2, month 9 (30 days, 31 syllables split)
+   1 E        oeedey             󿐔󿐆󿐆󿐉󿐆󿐗
+   2 gi       oeeodaiin          󿐔󿐆󿐆󿐔󿐉󿐐󿐀󿐀󿐁
+   3 di       okeoram            󿐔󿐢󿐆󿐔󿐃󿐐󿐄
+   4 um       air aim            󿐐󿐀󿐃 󿐐󿐀󿐄
+   5 Sep      oshesy             󿐔󿐊󿐏󿐆󿐊󿐗
+   6 ha       okeary             󿐔󿐢󿐆󿐐󿐃󿐗
+   7 bet      cheoetey           󿐌󿐏󿐆󿐔󿐆󿐣󿐆󿐗
+   8 Nat      cheoldy            󿐌󿐏󿐆󿐔󿐚󿐉󿐗
+   9 Gor      sheoeky            󿐊󿐏󿐆󿐔󿐆󿐢󿐗
+  10 gon      oteodar            󿐔󿐣󿐆󿐔󿐉󿐐󿐃
+  11 Pro      ofchdysd           󿐔󿐠󿐌󿐏󿐉󿐗󿐊󿐉
+  12 tiq      oteoyd             󿐔󿐣󿐆󿐔󿐗󿐉
+  13 ue       yteody             󿐗󿐣󿐆󿐔󿐉󿐗
+  14 Crux     okeody             󿐔󿐢󿐆󿐔󿐉󿐗
+  15 Nic      okeoldy            󿐔󿐢󿐆󿐔󿐚󿐉󿐗
+  16 E        ykeeor             󿐗󿐢󿐆󿐆󿐔󿐃
+  17 u        opaiinam           󿐔󿐡󿐐󿐀󿐀󿐁󿐐󿐄
+  18 Lam      cheoldy            󿐌󿐏󿐆󿐔󿐚󿐉󿐗
+  19 per      okaiin             󿐔󿐢󿐐󿐀󿐀󿐁
+  20 tiq      ockhol             󿐔󿐌󿐢󿐏󿐔󿐚
+  21 ue       oeedy              󿐔󿐆󿐆󿐉󿐗
+  22 Mat      opalg              󿐔󿐡󿐐󿐚󿐋
+  23 Mau      okeeom             󿐔󿐢󿐆󿐆󿐔󿐄
+  24 ri       olkar              󿐔󿐚󿐢󿐐󿐃
+  25 ci       oeedaly            󿐔󿐆󿐆󿐉󿐐󿐚󿐗
+  26 us       cheosy             󿐌󿐏󿐆󿐔󿐊󿐗
+  27 et       ofcheay            󿐔󿐠󿐌󿐏󿐆󿐐󿐗
+  28 Da       yteedy             󿐗󿐣󿐆󿐆󿐉󿐗
+  29 Wen      onaiin             󿐔󿐁󿐐󿐀󿐀󿐁
+  30 Mich     okeorar            󿐔󿐢󿐆󿐔󿐃󿐐󿐃
+
+## f72v1, month 10 (31 days, 31 syllables split)
+   1 Re       oeeoty             󿐔󿐆󿐆󿐔󿐣󿐗
+   2 miq      octhy              󿐔󿐌󿐣󿐏󿐗
+   3 ue       oteoly             󿐔󿐣󿐆󿐔󿐚󿐗
+   4 Fran     okeoly             󿐔󿐢󿐆󿐔󿐚󿐗
+   5 cis      oeees              󿐔󿐆󿐆󿐆󿐊
+   6 cus      ocfhhy             󿐔󿐌󿐠󿐏󿐏󿐗
+   7 Mar      oees               󿐔󿐆󿐆󿐊
+   8 cus      okeeoly            󿐔󿐢󿐆󿐆󿐔󿐚󿐗
+   9 Di       odal               󿐔󿐉󿐐󿐚
+  10 Ger      aiinod             󿐐󿐀󿐀󿐁󿐔󿐉
+  11 Ar       oddy               󿐔󿐉󿐉󿐗
+  12 teq      oteod              󿐔󿐣󿐆󿐔󿐉
+  13 ue       yteod              󿐗󿐣󿐆󿐔󿐉
+  14 Ca       okody              󿐔󿐢󿐔󿐉󿐗
+  15 lix      okal               󿐔󿐢󿐐󿐚
+  16 Gal      ytaly              󿐗󿐣󿐐󿐚󿐗
+  17 le       oeeeos             󿐔󿐆󿐆󿐆󿐔󿐊
+  18 Lu       oteofy             󿐔󿐣󿐆󿐔󿐠󿐗
+  19 cas      cheoepy            󿐌󿐏󿐆󿐔󿐆󿐡󿐗
+  20 vel      ykeedy             󿐗󿐢󿐆󿐆󿐉󿐗
+  21 Und      oeeoly             󿐔󿐆󿐆󿐔󿐚󿐗
+  22 Se       okydy              󿐔󿐢󿐗󿐉󿐗
+  23 Se       okeey              󿐔󿐢󿐆󿐆󿐗
+  24 ve       oiiny              󿐔󿐀󿐀󿐁󿐗
+  25 Cris     oeey               󿐔󿐆󿐆󿐗
+  26 pi       okedy              󿐔󿐢󿐆󿐉󿐗
+  27 ne       ypaim              󿐗󿐡󿐐󿐀󿐄
+  28 Si       okalair            󿐔󿐢󿐐󿐚󿐐󿐀󿐃
+  29 mo       oeeody             󿐔󿐆󿐆󿐔󿐉󿐗
+  30 nis      okeol              󿐔󿐢󿐆󿐔󿐚
+
+## f73r, month 11 (30 days, 30 syllables split)
+   1 Om       otaly              󿐔󿐣󿐐󿐚󿐗
+   2 ne       chockhy            󿐌󿐏󿐔󿐌󿐢󿐏󿐗
+   3 No       otedy              󿐔󿐣󿐆󿐉󿐗
+   4 vemb     yteeody            󿐗󿐣󿐆󿐆󿐔󿐉󿐗
+   5 re       otaly              󿐔󿐣󿐐󿐚󿐗
+   6 Le       okeody             󿐔󿐢󿐆󿐔󿐉󿐗
+   7 o        oteedyl            󿐔󿐣󿐆󿐆󿐉󿐗󿐚
+   8 Qua      ykeedy             󿐗󿐢󿐆󿐆󿐉󿐗
+   9 The      okeey              󿐔󿐢󿐆󿐆󿐗
+  10 o        okeedy             󿐔󿐢󿐆󿐆󿐉󿐗
+  11 Mar      ykeeory            󿐗󿐢󿐆󿐆󿐔󿐃󿐗
+  12 tin      oteeosy            󿐔󿐣󿐆󿐆󿐔󿐊󿐗
+  13 Bric     shekal             󿐊󿐏󿐆󿐢󿐐󿐚
+  14 ci       oteedyy            󿐔󿐣󿐆󿐆󿐉󿐗󿐗
+  15 iq       okedal             󿐔󿐢󿐆󿐉󿐐󿐚
+  16 ue       chdy               󿐌󿐏󿐉󿐗
+  17 Post     dalshey            󿐉󿐐󿐚󿐊󿐏󿐆󿐗
+  18 haec     opaiin             󿐔󿐡󿐐󿐀󿐀󿐁
+  19 E        okeos              󿐔󿐢󿐆󿐔󿐊
+  20 li       otey               󿐔󿐣󿐆󿐗
+  21 sa       okary              󿐔󿐢󿐐󿐃󿐗
+  22 Ce       okeeody            󿐔󿐢󿐆󿐆󿐔󿐉󿐗
+  23 Cle      oyteedy            󿐔󿐗󿐣󿐆󿐆󿐉󿐗
+  24 Crys     oky                󿐔󿐢󿐗
+  25 Kat      chefy              󿐌󿐏󿐆󿐠󿐗
+  26 ha       otal               󿐔󿐣󿐐󿐚
+  27 ri       chek               󿐌󿐏󿐆󿐢
+  28 na       ar                 󿐐󿐃
+  29 Sat      kar                󿐢󿐐󿐃
+  30 An       okeeos             󿐔󿐢󿐆󿐆󿐔󿐊
+
+## f73v, month 12 (31 days, 31 syllables split)
+   1 De       okol               󿐔󿐢󿐔󿐚
+   2 cem      oteody             󿐔󿐣󿐆󿐔󿐉󿐗
+   3 ber      oteedy             󿐔󿐣󿐆󿐆󿐉󿐗
+   4 Bar      eeeody             󿐆󿐆󿐆󿐔󿐉󿐗
+   5 ba       okeody             󿐔󿐢󿐆󿐔󿐉󿐗
+   6 Ni       sheol              󿐊󿐏󿐆󿐔󿐚
+   7 co       odees              󿐔󿐉󿐆󿐆󿐊
+   8 Con      eery               󿐆󿐆󿐃󿐗
+   9 cep      okeor              󿐔󿐢󿐆󿐔󿐃
+  10 et       ofals              󿐔󿐠󿐐󿐚󿐊
+  11 al       ykeody             󿐗󿐢󿐆󿐔󿐉󿐗
+  12 ma       oteody             󿐔󿐣󿐆󿐔󿐉󿐗
+  13 Lu       ypaiin             󿐗󿐡󿐐󿐀󿐀󿐁
+  14 ci       yfaiin y           󿐗󿐠󿐐󿐀󿐀󿐁 󿐗
+  15 a        ofcheesy           󿐔󿐠󿐌󿐏󿐆󿐆󿐊󿐗
+  16 Sanc     oraiiny            󿐔󿐃󿐐󿐀󿐀󿐁󿐗
+  17 tus      ykeeody            󿐗󿐢󿐆󿐆󿐔󿐉󿐗
+  18 a        okeos              󿐔󿐢󿐆󿐔󿐊
+  19 bin      ykeear             󿐗󿐢󿐆󿐆󿐐󿐃
+  20 de       qokeoly            󿐝󿐔󿐢󿐆󿐔󿐚󿐗
+  21 Tho      otedy              󿐔󿐣󿐆󿐉󿐗
+  22 mas      eeed               󿐆󿐆󿐆󿐉
+  23 mo       oky                󿐔󿐢󿐗
+  24 do       oia                󿐔󿐀󿐐
+  25 Nat      okal               󿐔󿐢󿐐󿐚
+  26 Steph    ykey               󿐗󿐢󿐆󿐗
+  27 Jo       ykeee              󿐗󿐢󿐆󿐆󿐆
+  28 Pu       okeod              󿐔󿐢󿐆󿐔󿐉
+  29 Tho      ykey               󿐗󿐢󿐆󿐗
+  30 mae      ypal               󿐗󿐡󿐐󿐚

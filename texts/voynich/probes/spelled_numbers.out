@@ -10,7 +10,13 @@ English numbers, counting 1-100    h1 3.70  h2 1.93  word length  8.6  distinct 
 English numbers, random (1/n)      h1 3.63  h2 1.91  word length  5.8  distinct words  0.7%  start-end dependence 0.21
 Italian 1-9999 as one word, 1/n    h1 3.71  h2 2.07  word length 13.3  distinct words 17.8%  start-end dependence 0.08
 Italian 1-9999 as one word, even   h1 3.71  h2 1.96  word length 25.1  distinct words 63.2%  start-end dependence 0.00
-German 1-9999 as one word, 1/n     h1 3.86  h2 2.09  word length 17.1  distinct words 18.1%  start-end dependence 0.28
-German 1-9999 as one word, even    h1 3.82  h2 1.97  word length 32.6  distinct words 63.2%  start-end dependence 0.00
-English 1-9999 as one word, 1/n    h1 3.88  h2 2.06  word length 14.7  distinct words 17.9%  start-end dependence 0.06
-English 1-9999 as one word, even   h1 3.89  h2 1.92  word length 29.3  distinct words 63.4%  start-end dependence 0.00
+Italian 1-9999 cut (big), 1/n      h1 3.69  h2 2.00  word length  8.0  distinct words  0.2%  start-end dependence 0.24
+Italian 1-9999 cut (all), 1/n      h1 3.67  h2 1.97  word length  6.2  distinct words  0.1%  start-end dependence 0.44
+German 1-9999 as one word, 1/n     h1 3.86  h2 2.09  word length 17.2  distinct words 18.2%  start-end dependence 0.28
+German 1-9999 as one word, even    h1 3.82  h2 1.97  word length 32.6  distinct words 63.8%  start-end dependence 0.01
+German 1-9999 cut (big), 1/n       h1 3.86  h2 2.07  word length 10.3  distinct words  0.2%  start-end dependence 0.24
+German 1-9999 cut (all), 1/n       h1 3.84  h2 2.06  word length  8.0  distinct words  0.1%  start-end dependence 0.57
+English 1-9999 as one word, 1/n    h1 3.89  h2 2.06  word length 14.6  distinct words 17.9%  start-end dependence 0.06
+English 1-9999 as one word, even   h1 3.89  h2 1.92  word length 29.1  distinct words 63.0%  start-end dependence 0.00
+English 1-9999 cut (big), 1/n      h1 3.87  h2 1.98  word length  8.7  distinct words  0.2%  start-end dependence 0.10
+English 1-9999 cut (all), 1/n      h1 3.84  h2 1.91  word length  6.8  distinct words  0.1%  start-end dependence 0.33
