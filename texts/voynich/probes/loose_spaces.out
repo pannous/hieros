@@ -1,0 +1,42 @@
+language A: 9257 spaced pairs, 0.184 bits (raw)
+  share of bits: loose space 75%  true edge 21%  rare 2%  between 1%
+  pair    spaced o/e spaced n joined n  joined   bits  class
+  y.q           1.61      446        1      0%    18%  true edge
+  y.k           1.90      241      258     52%    13%  loose space
+  l.d           1.45      393      202     34%    12%  loose space
+  o.r          10.58       58     1324     96%    12%  loose space
+  r.ch          1.27      464       39      8%     9%  between
+  o.l           9.50       46     2100     98%     9%  loose space
+  s.a           5.07       63      144     70%     9%  loose space
+  r.a           2.36      118      102     46%     9%  loose space
+  y.t           2.04      132      216     62%     8%  loose space
+  o.k           2.98       78     1314     94%     7%  loose space
+  r.o           1.24      344       76     18%     6%  between
+  r.sh          1.39      218        8      4%     6%  true edge
+  n.cth         1.88      109        0      0%     6%  true edge
+  l.ch          1.16      464       87     16%     6%  between
+  y.d           1.13      471       98     17%     5%  between
+  s.o           1.48      102      136     57%     3%  loose space
+  r.y           1.35      102       80     44%     3%  loose space
+  o.t           2.48       33      885     96%     3%  loose space
+language B: 20486 spaced pairs, 0.268 bits (raw)
+  share of bits: loose space 61%  true edge 50%  rare 1%  between -12%
+  pair    spaced o/e spaced n joined n  joined   bits  class
+  y.q           1.72     3003       11      0%    43%  true edge
+  r.a           3.44      743      463     38%    24%  loose space
+  n.ch          1.66      971        2      0%    13%  true edge
+  n.o           1.41     1215       14      1%    11%  true edge
+  s.a           6.02      208      354     63%    10%  loose space
+  l.k           2.97      292      983     77%     8%  loose space
+  y.l           1.37      785       19      2%     7%  true edge
+  o.l           5.01      151     2995     95%     6%  loose space
+  n.sh          1.51      509        1      0%     6%  true edge
+  r.o           1.24      892      245     22%     5%  loose space
+  y.d           1.30      669       49      7%     5%  between
+  l.sh          1.47      401      261     39%     4%  loose space
+  l.ch          1.25      596      621     51%     4%  loose space
+  r.sh          1.38      386       38      9%     3%  between
+  y.r           1.41      244       14      5%     2%  between
+  o.r           5.36       49     1127     96%     2%  loose space
+  n.y           1.61      166        9      5%     2%  between
+  y.t           1.37      220      294     57%     2%  loose space
