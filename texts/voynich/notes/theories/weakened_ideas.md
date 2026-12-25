@@ -77,3 +77,6 @@ Partner's idea. Words at places 2-8 of the first line of herbal pages against la
 
 ## The two opening series alternate (name + number, ingredient + quantity) (2026-12-25)  
 Gallows/bench words (G) against d/s/r/l/p/bare words (D) (`probes/two_series.py`): neighbour pairs GG 44.8 % GD 22.0 % DG 20.4 % DD 12.9 %, stirred inside the line 42.1 / 22.5 / 22.3 / 13.1. No alternation; G words cluster slightly. D words gather at line ends (52 % of last words, 32 % in the middle, 40 % first).  
+
+## Lull-style columns (beginnings x endings combined freely) as against copy-and-alter (2026-12-25)  
+Partner's idea. Squares = two beginnings x two endings with all four words within two neighbouring lines (`probes/squares.py`): Voynich 194, stirred in paragraph 144, in page 116 (1.67 x); Timm's copy-and-alter sample 130 / 112 / 90 (1.45 x), and per word Timm has twice as many squares. Squares come with any local pool; they do not separate the two models.  
