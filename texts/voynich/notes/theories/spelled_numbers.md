@@ -32,3 +32,18 @@ Idea (user): "21, 22, 23, 24, spelled out". Number words are built from a few pi
   - number values of names (the onomancy lead);  
   - a code list where each number word stands for a word;  
   - a "wordy cipher" built from word tables. Trithemius' Polygraphia (1508) turns each letter into a whole word taken from tables, so the cipher reads like a prayer. That is a century later, but the same kind of thing.  
+
+## Traditions of reciting numbers (from memory, to be checked against sources)  
+- **Cisiojanus** (Central Europe, 13th–16th c., Latin and German):  
+  - A calendar poem in which each syllable stands for one day of the month. Two hexameters per month have exactly as many syllables as the month has days.  
+  - The words are saints' names cut down to a syllable or two, so the verses look like nonsense: "Cisio Janus Epi sibi vendicat Oc Feli Mar An…".  
+  - It is low-entropy, syllable-counted and tied to the days of the month, like the zodiac pages with their 30 figures. Strongest candidate here.  
+- **Counting of the Omer** (Jewish, every evening for 49 days): "Today is N days, which are W weeks and D days of the Omer". The same spelled-out number formula, recited for seven weeks.  
+- **Vedic number litanies** (Taittiriya Samhita, horse sacrifice): offerings "to one svāhā, to two svāhā … to a hundred svāhā", and powers of ten up to 10^12 recited by name.  
+- **Numbers written as ordinary words** (number tables that read as text):  
+  - Sanskrit bhūtasaṃkhyā: "moon" = 1, "eyes" = 2, "Vedas" = 4.  
+  - Katapayadi: consonants as digits, so astronomical tables read as verses (Kerala).  
+  - Hebrew and Arabic abjad chronograms; Latin chronograms (later).  
+- **Counted prayers:** the 150 Aves of the Marian psalter and the rosary, the 33×3 tasbih, mantra counts. These count repetitions; the numbers are not spoken.  
+- **Masoretic counts:** notes giving the number of verses, words and letters of each book (the "soferim" as counters).  
+- **Number verses for teaching:** Alexander de Villa Dei's Carmen de algorismo (c. 1240); computus verses for the golden number and the Easter tables.  
