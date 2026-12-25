@@ -103,9 +103,33 @@ From Beck 2021; the shelfmarks are his, the manuscripts themselves not seen.
 - **Liber Runarum**, a Hermetic treatise in four late medieval copies (Dresden N 100, London Sloane 3854, Vatican Pal. lat. 1439, Vienna 12834), a fifth version in Bamberg Nat. 7. Names of planetary angels are engraved in runes on metals of the planets.  
 - **Its zodiac carries the alphabet:** two neighbouring signs share a named station with two letters, in alphabetical order: Aries–Taurus a b, Taurus–Gemini c d, and so on. An alphabet of strange signs tied to the sky, as f57v may be.  
 - **Against as a direct source:** it names 23 runes, not 17, and nothing is said of four rounds. Two letters named as "stungen" (dotted) are variants of plain ones.  
-- **Remedies half in a strange script:** a German herbal (Macer) in Prague, XXIII.F.129, mid 15th c., scribe from the Upper German–Alemannic area. Only a few words are in runes, mostly the drugs and the organs; a spell to call the devil has many more.  
+- **Remedies half in a strange script:** a German herbal (Macer) in Prague, XXIII.F.129, mid 15th c. (Beck) or 1470–1500 (Handschriftencensus), scribe from the Alemannic area. Only a few words are in runes, mostly the drugs and the organs; a spell to call the devil has many more.  
 - **So** strange signs for medicine and sky are attested in the right region and time. There they are a simple substitution, unlike the Voynich.  
 - **De inventione litterarum** (Carolingian, once ascribed to Hrabanus): Hebrew, Greek and Latin alphabets with their inventors, in several copies also runes and Boniface's two ciphers, next letter and dots for vowels (Hayden 2016). One text thus holds the material of all our ring ideas. A 15th-c. Bavarian copy: not found yet.  
+
+## ★ Herbals with ciphered plant names  
+- **Penn, LJS 419**, a North Italian herbal, 15th c.: some plant labels are in Isidore's next-letter vowel cipher: lxnbrkb = lunaria, cpstb = costa, Bftpnlchb = Betonicha (here i became l, not k), "herba di Sbtxrnp" = Saturno. Notes in clear Italian, probably from the Veneto.  
+  - Found by the author of the Voynich Portal blog, who thinks the labels are later than the drawings (late 15th or 16th c.). Penn's record does not mention a cipher. We re-decoded the quoted words, not the images.  
+  - The cipher is partial: some vowels stay, some names are in clear, some are overwritten with the plain name.  
+- **London, Sloane 475**, before about 1125: recipes and charms with three tricks at once: next letter for vowels, Greek letters in place of Latin ones, and counted dots for vowels (c::ρNkc = testa cornis, crow's skull). The three tricks of our ring hypotheses together in one medical book.  
+- **Monte Cassino**, 11th–12th c., aloe written "Blpf": only in a Voynich paper without shelfmark; unconfirmed. That is again the vowel cipher.  
+- **Not found:** ciphered names inside meaningless filler. In all these cases the rest is clear text.  
+- Heidelberg: the catalogue of the mostly medical Cpg 182–303 has no hit for "Geheimschrift" or related words, so catalogued cases are rare there.  
+
+## Is a Voynich paragraph one herbal entry?  
+- **Macer Floridus** (Wikisource text, 76 plants measured): median 175 words per plant, from 33 to 442. The plant's name stands within the first six words in 62 of 76, but is word one in only 21. A word for hot, cold, dry or moist is among the first 20 words in 43.  
+- **Circa instans** (prose, from a search summary): name first, then the quality: "costus calidus est et siccus … in tertio gradu"; then kinds, parts, uses. Length not measured.  
+- **Voynich paragraphs:** median 43 words on f1–57, 62 on the bath pages, 32 on f103–116. A herbal paragraph is a quarter of a Macer entry, but the verse is wordy; most herbal pages have more than one paragraph.  
+- **Inference:** a formula "X is hot and dry in the second degree" would give the same few words soon after word one on many pages. That can be tested without reading anything.  
+
+## ★ A rune row with 17 names in Munich: Clm 276 and 641  
+- **Clm 276, f. 96v** (14th c.): Hebrew, Greek and fantasy alphabets; at the top a rune row with letter values above and names below. Twenty signs, but **only the first 17 have names**: the 16 usual runes and "solhengethe".  
+- **Clm 641, f. 38r** (15th c.): four strange alphabets with a related rune row, and a passage on ADAM.  
+- **By position the two rows do not match:** the runes are f u th o r k h n i a s t b m l y c. Ring place 17 󿑀 would be c.  
+- **Y shapes in Clm 276** (seen on the microfilm images): f and m are cup shapes on a stem, y is m turned over. m stands at place 14, y at place 16. If 󿐔 is only a start sign, 󿑀 falls on place 16, y: a fit by position, but the sign is upside down against the Y shape. One fit in 17, so weak.  
+- **Rune calendars** also stretch 16 runes, there to 19 (f57v_dial.md).  
+- **ADAM as four quarters** (Clm 641): the name is made from the Greek names of the four directions, Anatole, Dysis, Arctos, Mesembria; its letters count 1 + 4 + 1 + 40 = 46. So a page of strange alphabets can carry a fourfold division of the world. Possible model for a ring written four times (inference; no ring on that page).  
+- **Prague herbal:** its rune alphabet is not shown in Beck; it needs Beckers 1984, pp. 139–145.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
@@ -142,3 +166,10 @@ From Beck 2021; the shelfmarks are his, the manuscripts themselves not seen.
 - Crupi, Volvelles of knowledge (2019): https://iris.uniroma1.it/retrieve/e3835321-1611-15e8-e053-a505fe0a3de9/Crupi_Volvelles-of-knowledge_2019.pdf  
 - Beck, Reading Runes in Late Medieval Manuscripts (2021, CC BY): https://www.diva-portal.org/smash/get/diva2:1540878/FULLTEXT01.pdf  
 - Hayden, Cryptography and the alphabet in the Book of Ádhamh Ó Cianáin (2016): https://mural.maynoothuniversity.ie/id/eprint/17550/1/02hayden%20Final%20Offprint.pdf  
+- Voynich Portal, An Enciphered Herbal (2020): https://voynichportal.com/tag/schoenberg-ljs-419/ ; Penn's scans, public domain: https://openn.library.upenn.edu/Data/0001/html/ljs419.html  
+- Text over Time: The Written Word in English Charms before 1350 (Sloane 475): https://ojs.folklore.ee/incantatio/article/download/70/110/175  
+- Clm 276 and 641, images and names of the runes: http://old.no/runes/manuscript/munich/ ; date: https://www.runesdb.de/find/9600  
+- Prague XXIII.F.129: https://handschriftencensus.de/21308  
+- Macer Floridus, De viribus herbarum: https://la.wikisource.org/wiki/De_viribus_herbarum  
+- Circa instans, wording of the entries: https://dialnet.unirioja.es/descarga/articulo/2874466.pdf  
+- Heidelberg, Cpg 182–303: http://archiv.ub.uni-heidelberg.de/volltextserver/8469/1/codpalgerm_bd2.pdf  
