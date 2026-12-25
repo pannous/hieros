@@ -64,7 +64,18 @@ Near twin = one letter changed, words of four or more letters.
 - Timm's sample text (10,832 words, default settings) is the only text tested so far that behaves like the Voynich in the table above. Per 3000 words: 902 different words (Voynich 1180), top ten 21 % (17 %), equal neighbours 0.96 % (0.86), near twins 2.62 % (2.24).  
 - **Limits:** one sample, by a program designed to imitate the Voynich, with a rule on how often a word may repeat. It shows that copying is enough for the repeats, not that the text is empty: a scribe could fill the gaps between meaningful words this way.  
 - **Which words are originals?** In the program only one seed line, taken from f103v; the rest is copied and altered, with a nudge when -in, -ol or -dy words get rare. In the 2014 paper the first line of a paragraph starts the process, from a source elsewhere.  
-- **Testable:** if so, new words should crowd in paragraph-first lines and thin out below. A message hidden among filler need not do that.  
+- **New words by line of the paragraph** (`probes/copy_runs.py`; new = no word within one sign of it in the last three lines):  
+
+| text | line 1 | line 2 | line 3 | line 4 | line 5 | line 6 | line 7 | line 8+ |  
+|---|---|---|---|---|---|---|---|---|  
+| Voynich | 57 % | 44 | 43 | 42 | 39 | 39 | 43 | 41 |  
+| Timm's sample | 44 % | 35 | 34 | 29 | 30 | 28 | 30 | 31 |  
+| Voynich words stirred everywhere | 56 % | 54 | 56 | 55 | 54 | 57 | 59 | 56 |  
+| Latin in Voynich lines | 67 % | 67 | 69 | 68 | 65 | 68 | 69 | 67 |  
+
+- **Same shape in both:** a jump in line 1, then nearly flat. A steady share of new words is therefore no sign of a message; copying from the last few lines gives it too. The level differs by about 10 points, but it may depend on the program's settings.  
+- **Line 1 of a Voynich paragraph is at chance level,** as if the lines above did not count. Partly this may be the special words of first lines (p/f gallows, longer words); not separated yet.  
+- "New" mostly means rare or long: stirred words are 55 % new. The new words are not a clean list of originals.  
 - Timm & Schinner 2020 itself was not read, only its repository: the graphs link words that differ by one glyph.  
 
 ## ★ Filler in real Italian keys  
@@ -75,7 +86,7 @@ From Somogyi 2016, who counts the signs of keys printed by Meister 1902:
 - **Whole words as nulls:** a Siena key (Si2, undated) lists ordinary words such as arbor, fons as meaningless.  
 - **Placing:** Petrus de Gratia, archbishop of Naples (late 14th c.), put meaningless signs after each letter, or after every two or three at whim (Medievalia 2025). The same article says nulls often stand at the beginning and end of a text (about 16th-c. ciphers).  
 - **Not found:** filler made by copying nearby words.  
-- **Idea for the Voynich:** look for a pair of signs or words that opens and closes stretches of near-copies.  
+- **Opening and closing words around near-copies in the Voynich** (main session): nothing strong, best oiin 󿐔󿐀󿐀󿐁 6.3 times on 10 cases. Weakened.  
 
 ## Changing the key in mid-text  
 - Alberti, De cifris (1466/67), is the earliest clear European case found: turn the disk after three or four words. Too late for 1404–38; short search only.  
