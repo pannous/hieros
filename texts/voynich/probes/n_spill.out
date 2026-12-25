@@ -1,0 +1,160 @@
+
+# spill n only, shifted (n = P), vowels plain
+  f1r.1     fachys ykal ar ataii nshol shory cthres y kor sholdy
+            iasrn rfaa ac amaii pnoa nocr smcen r foc noabr
+  f1r.2     sory ckhar or y kair chtaii nshar ase cthar cthar dan
+            nocr sfac oc r faic smaii pnac ane smac smac bap
+  f1r.3     syaiir sheky or ykaii nshod cthoary cthes daraii nsy
+            nraiic nefr oc rfaii pnob smoacr smen bacaii pnr
+  f38v.3    qokeey keor daii nokey keey daii ndair daii ns
+            tofeer feoc baii pofer feer baii pbaic baii pn
+  f38v.4    okeey d aii nqokeey chotey tody oky aiii nd
+            ofeer b aii ptofeer somer mobr ofr aiii pb
+  f103r.2   dai nshek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ai nok chedy
+            bai pnef ssibr baaofr oisebr ienoa sei ac omsr naa afeer nac ai pof sebr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsebr tofebr ofebr tofeer ofer sbac oa aomr sebacaar
+  f103r.7   saii nchey shs olshedy qokeey okeeody qoedy ol shedy
+            naii pser nn oanebr tofeer ofeeobr toebr oa nebr
+  words with spill:    144/38860 = 0.4 % of words are Latin; top: fac 60, aser 48, non 14, seir 8, meo 3, moab 2, ris 1, sion 1, sem 1, nec 1, sar 1, ter 1; p-words 0: -
+  words without spill: 148/38860 = 0.4 % of words are Latin; top: fac 61, aser 49, non 15, seir 9, meo 3, moab 2, ris 1, sion 1, sem 1, nec 1, sar 1, ter 1; p-words 0: -
+
+# spill n only, shifted (n = P), vowels from the ring
+  f1r.1     fachys ykal ar ataii nshol shory cthres y kor sholdy
+            ivsrn rfva vc vmvii pnva nvcr smchn r fvc nvabr
+  f1r.2     sory ckhar or y kair chtaii nshar ase cthar cthar dan
+            nvcr sfvc vc r fvic smvii pnvc vnh smvc smvc bvp
+  f1r.3     syaiir sheky or ykaii nshod cthoary cthes daraii nsy
+            nrviic nhfr vc rfvii pnvb smvvcr smhn bvcvii pnr
+  f38v.3    qokeey keor daii nokey keey daii ndair daii ns
+            tvfhhr fhvc bvii pvfhr fhhr bvii pbvic bvii pn
+  f38v.4    okeey d aii nqokeey chotey tody oky aiii nd
+            vfhhr b vii ptvfhhr svmhr mvbr vfr viii pb
+  f103r.2   dai nshek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ai nok chedy
+            bvi pnhf ssibr bvavfr vishbr ihnva shi vc vmsr nva afhhr nvc vi pvf shbr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rshbr tvfhbr vfhbr tvfhhr vfhr sbvc va avmr shbvcvar
+  f103r.7   saii nchey shs olshedy qokeey okeeody qoedy ol shedy
+            nvii pshr nn vanhbr tvfhhr vfhhvbr tvhbr va nhbr
+  words with spill:    650/38860 = 1.7 % of words are Latin; top: sva 377, tva 138, fvi 40, svi 18, cvi 16, svb 14, vir 10, svr 10, tvi 9, via 5, svm 3, nvm 3; p-words 0: -
+  words without spill: 657/38860 = 1.7 % of words are Latin; top: sva 445, tva 142, svb 14, vir 14, svr 10, tvi 7, svi 5, via 5, svm 4, nvm 3, vasa 2, ris 1; p-words 0: -
+
+# spill n only, unshifted (n = R), vowels plain
+  f1r.1     fachys ykal ar ataii nshol shory cthres y kor sholdy
+            latso sgab ad anaii roob oods tndeo s god oobcs
+  f1r.2     sory ckhar or y kair chtaii nshar ase cthar cthar dan
+            oods tgad od s gaid tnaii road aoe tnad tnad car
+  f1r.3     syaiir sheky or ykaii nshod cthoary cthes daraii nsy
+            osaiid oegs od sgaii rooc tnoads tneo cadaii ros
+  f38v.3    qokeey keor daii nokey keey daii ndair daii ns
+            vogees geod caii roges gees caii rcaid caii ro
+  f38v.4    okeey d aii nqokeey chotey tody oky aiii nd
+            ogees c aii rvogees tones nocs ogs aiii rc
+  f103r.2   dai nshek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ai nok chedy
+            cai roeg ttlcs cabogs oltecs leoob tel ad onts oab bgees oad ai rog tecs
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            stecs vogecs ogecs vogees oges tcad ob bons tecadabs
+  f103r.7   saii nchey shs olshedy qokeey okeeody qoedy ol shedy
+            oaii rtes oo oboecs vogees ogeeocs voecs ob oecs
+  words with spill:    141/38860 = 0.4 % of words are Latin; top: gad 60, ros 29, abs 23, vos 7, nos 6, sto 4, bos 3, vel 1, octo 1, volo 1, dabo 1, senes 1; p-words 0: -
+  words without spill: 117/38860 = 0.3 % of words are Latin; top: gad 61, abs 26, vos 8, nos 6, sto 4, bos 4, cain 1, vel 1, octo 1, volo 1, dabo 1, senes 1; p-words 0: -
+
+# spill n only, unshifted (n = R), vowels from the ring
+  f1r.1     fachys ykal ar ataii nshol shory cthres y kor sholdy
+            latso sgab ad anaii roab oads tndho s gad oabcs
+  f1r.2     sory ckhar or y kair chtaii nshar ase cthar cthar dan
+            oads tgad ad s gaid tnaii road aoh tnad tnad car
+  f1r.3     syaiir sheky or ykaii nshod cthoary cthes daraii nsy
+            osaiid ohgs ad sgaii roac tnaads tnho cadaii ros
+  f38v.3    qokeey keor daii nokey keey daii ndair daii ns
+            vaghhs ghad caii raghs ghhs caii rcaid caii ro
+  f38v.4    okeey d aii nqokeey chotey tody oky aiii nd
+            aghhs c aii rvaghhs tanhs nacs ags aiii rc
+  f103r.2   dai nshek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ai nok chedy
+            cai rohg ttlcs cabags althcs lhoab thl ad ants oab bghhs oad ai rag thcs
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            sthcs vaghcs aghcs vaghhs aghs tcad ab bans thcadabs
+  f103r.7   saii nchey shs olshedy qokeey okeeody qoedy ol shedy
+            oaii rths oo abohcs vaghhs aghhacs vahcs ab ohcs
+  words with spill:    227/38860 = 0.6 % of words are Latin; top: gad 86, abs 72, ros 28, ana 12, ada 8, vas 7, vana 6, nos 3, agar 2, bos 2, dabo 1; p-words 0: -
+  words without spill: 223/38860 = 0.6 % of words are Latin; top: gad 87, abs 87, ana 12, vas 8, agar 7, ada 7, vana 7, bos 3, nos 3, cain 1, dabo 1; p-words 0: -
+
+# spill i-run + n, shifted (n = P), vowels plain
+  f1r.1     fachys ykal ar ata iinshol shory cthres y kor sholdy
+            iasrn rfaa ac ama iipnoa nocr smcen r foc noabr
+  f1r.2     sory ckhar or y kair chta iinshar ase cthar cthar dan
+            nocr sfac oc r faic sma iipnac ane smac smac bap
+  f1r.3     syaiir sheky or yka iinshod cthoary cthes dara iinsy
+            nraiic nefr oc rfa iipnob smoacr smen baca iipnr
+  f38v.3    qokeey keor da iinokey keey da iindair da iins
+            tofeer feoc ba iipofer feer ba iipbaic ba iipn
+  f38v.4    okeey d a iinqokeey chotey tody oky a iiind
+            ofeer b a iiptofeer somer mobr ofr a iiipb
+  f103r.2   da inshek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar a inok chedy
+            ba ipnef ssibr baaofr oisebr ienoa sei ac omsr naa afeer nac a ipof sebr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsebr tofebr ofebr tofeer ofer sbac oa aomr sebacaar
+  f103r.7   sa iinchey shs olshedy qokeey okeeody qoedy ol shedy
+            na iipser nn oanebr tofeer ofeeobr toebr oa nebr
+  words with spill:    162/38860 = 0.4 % of words are Latin; top: fac 60, aser 48, non 14, ipsa 12, seir 8, ipso 4, meo 3, moab 2, ris 1, sion 1, mea 1, sem 1; p-words 0: -
+  words without spill: 148/38860 = 0.4 % of words are Latin; top: fac 61, aser 49, non 15, seir 9, meo 3, moab 2, ris 1, sion 1, sem 1, nec 1, sar 1, ter 1; p-words 0: -
+
+# spill i-run + n, shifted (n = P), vowels from the ring
+  f1r.1     fachys ykal ar ata iinshol shory cthres y kor sholdy
+            ivsrn rfva vc vmv iipnva nvcr smchn r fvc nvabr
+  f1r.2     sory ckhar or y kair chta iinshar ase cthar cthar dan
+            nvcr sfvc vc r fvic smv iipnvc vnh smvc smvc bvp
+  f1r.3     syaiir sheky or yka iinshod cthoary cthes dara iinsy
+            nrviic nhfr vc rfv iipnvb smvvcr smhn bvcv iipnr
+  f38v.3    qokeey keor da iinokey keey da iindair da iins
+            tvfhhr fhvc bv iipvfhr fhhr bv iipbvic bv iipn
+  f38v.4    okeey d a iinqokeey chotey tody oky a iiind
+            vfhhr b v iiptvfhhr svmhr mvbr vfr v iiipb
+  f103r.2   da inshek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar a inok chedy
+            bv ipnhf ssibr bvavfr vishbr ihnva shi vc vmsr nva afhhr nvc v ipvf shbr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rshbr tvfhbr vfhbr tvfhhr vfhr sbvc va avmr shbvcvar
+  f103r.7   sa iinchey shs olshedy qokeey okeeody qoedy ol shedy
+            nv iipshr nn vanhbr tvfhhr vfhhvbr tvhbr va nhbr
+  words with spill:    586/38860 = 1.5 % of words are Latin; top: sva 377, tva 138, svb 14, vir 10, svr 10, tvi 7, ipsa 7, svi 5, via 5, svm 3, nvm 3, ris 1; p-words 0: -
+  words without spill: 657/38860 = 1.7 % of words are Latin; top: sva 445, tva 142, svb 14, vir 14, svr 10, tvi 7, svi 5, via 5, svm 4, nvm 3, vasa 2, ris 1; p-words 0: -
+
+# spill i-run + n, unshifted (n = R), vowels plain
+  f1r.1     fachys ykal ar ata iinshol shory cthres y kor sholdy
+            latso sgab ad ana iiroob oods tndeo s god oobcs
+  f1r.2     sory ckhar or y kair chta iinshar ase cthar cthar dan
+            oods tgad od s gaid tna iiroad aoe tnad tnad car
+  f1r.3     syaiir sheky or yka iinshod cthoary cthes dara iinsy
+            osaiid oegs od sga iirooc tnoads tneo cada iiros
+  f38v.3    qokeey keor da iinokey keey da iindair da iins
+            vogees geod ca iiroges gees ca iircaid ca iiro
+  f38v.4    okeey d a iinqokeey chotey tody oky a iiind
+            ogees c a iirvogees tones nocs ogs a iiirc
+  f103r.2   da inshek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar a inok chedy
+            ca iroeg ttlcs cabogs oltecs leoob tel ad onts oab bgees oad a irog tecs
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            stecs vogecs ogecs vogees oges tcad ob bons tecadabs
+  f103r.7   sa iinchey shs olshedy qokeey okeeody qoedy ol shedy
+            oa iirtes oo oboecs vogees ogeeocs voecs ob oecs
+  words with spill:    151/38860 = 0.4 % of words are Latin; top: gad 60, abs 23, ira 21, ada 15, vos 7, nos 6, sto 4, bos 3, volo 2, ana 1, vel 1, ros 1; p-words 0: -
+  words without spill: 117/38860 = 0.3 % of words are Latin; top: gad 61, abs 26, vos 8, nos 6, sto 4, bos 4, cain 1, vel 1, octo 1, volo 1, dabo 1, senes 1; p-words 0: -
+
+# spill i-run + n, unshifted (n = R), vowels from the ring
+  f1r.1     fachys ykal ar ata iinshol shory cthres y kor sholdy
+            latso sgab ad ana iiroab oads tndho s gad oabcs
+  f1r.2     sory ckhar or y kair chta iinshar ase cthar cthar dan
+            oads tgad ad s gaid tna iiroad aoh tnad tnad car
+  f1r.3     syaiir sheky or yka iinshod cthoary cthes dara iinsy
+            osaiid ohgs ad sga iiroac tnaads tnho cada iiros
+  f38v.3    qokeey keor da iinokey keey da iindair da iins
+            vaghhs ghad ca iiraghs ghhs ca iircaid ca iiro
+  f38v.4    okeey d a iinqokeey chotey tody oky a iiind
+            aghhs c a iirvaghhs tanhs nacs ags a iiirc
+  f103r.2   da inshek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar a inok chedy
+            ca irohg ttlcs cabags althcs lhoab thl ad ants oab bghhs oad a irag thcs
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            sthcs vaghcs aghcs vaghhs aghs tcad ab bans thcadabs
+  f103r.7   sa iinchey shs olshedy qokeey okeeody qoedy ol shedy
+            oa iirths oo abohcs vaghhs aghhacs vahcs ab ohcs
+  words with spill:    557/38860 = 1.4 % of words are Latin; top: ana 169, vana 125, gad 86, abs 72, ada 54, ira 34, vas 7, nos 3, agar 2, bos 2, ros 1, dabo 1; p-words 0: -
+  words without spill: 223/38860 = 0.6 % of words are Latin; top: gad 87, abs 87, ana 12, vas 8, agar 7, ada 7, vana 7, bos 3, nos 3, cain 1, dabo 1; p-words 0: -

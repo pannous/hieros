@@ -213,3 +213,11 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - Test (`probes/verbose_letters.py --junction` → `verbose_junction.out`): each word space gives one letter, the ring place of the last sign of a word (before the stop y) combined with the first sign of the next (sum, or either difference); unshifted and shifted; lines both ways. f67v1 rays by eye, then the longest Latin words in all lines beside the same lines with the word order shuffled.  
 - By eye: the rays give 1–4 letters each (er, ra, f, e, uab, re, gel, arp, tcep …), no word. Longest over the corpus: 5–7 letters, once each (puellam f72r3.1, altare, aereas, eritis, cetera, ternum), and the shuffled control gives the same (stipula, uuluam, ibimus, parate, multae). At chance.  
 - Weakens: the junction letter (ending carried into the next opening) as a plain ring sum or difference.  
+
+## Final 󿐁 n spills into the next word (2026-12-25, probes/n_spill.py)  
+Idea (user): n is ring place 14 = P (shifted) but stands almost only at word ends; maybe it belongs to the next word.  
+Test: the final n (or the whole i-run + n) moved before the next word, read with the 17.md table, shifted and unshifted, vowels plain or from the ring; readings counted as whole Latin words (3+ letters).  
+- Not one Latin word starting with p in any variant. The spilled P lands before ch/sh/o/d: pnoa, pnac, pofer, pbaic, pn.  
+- Share of Latin words barely moves (0.4 → 0.4 %, 1.7 → 1.5 %). The only rise (unshifted, ring vowels, -iin spilled: 0.6 → 1.4 %) is ana / vana / ada / ira, the stumps of daiin / aiin once -iin is cut off: an artefact, not text.  
+- A run-together longest-word check cannot see the spill at all, because it only moves a letter across a space.  
+Still open: n as a separate word or sign (P = "per/pro" sigla), or the spill backwards (n to the front of the same word when read right to left = daiin → pob, already seen without Latin).  
