@@ -758,6 +758,19 @@ Image: `probes/data/ring_eye/slot14_all.png`; copies 1, 2 = top row, 3, 4 = bott
 - **The break that does show is elsewhere:** the straight stem is pale in all four copies, and in copy 2 a small gap parts it from the arch. If the sign has two parts, stem | arch + 8 + tail is as good a cut as 8 | tail.  
 - **For the count:** on this ring 󿑫 is one sign, so 17. An 18 needs an earlier model (C).  
 
+## One row written four times round a circle: the degree scale of an astrolabe  
+The first medieval parallel found for the ring's layout.  
+- **Source:** a Spanish astrolabe, perhaps 14th c.: the rim is "numbered four times 0° to 90° starting at the east-west line, numbered by 5°" ([Epact 67529](https://www.mhs.ox.ac.uk/epact/catalogue.php?ENumber=67529&Level=Detail)).  
+- **The count (C, own arithmetic):** steps of 5° give 18 labels in each quarter (5, 10 … 90), and 17 if the 90 on the axis is left out (5 … 85). So one real object gives 18 or 17 per quarter, by one simple choice: is the end mark written or not? It also meets the user's 72 × 5 = 360.  
+- **Letters as numbers on such scales:** an Islamic astrolabe in Verona has letter numerals every 5° in all four quarters ([Nuncius 39/1, 2024](https://brill.com/view/journals/nun/39/1/article-p163_9.xml), search summary).  
+- **Against:**  
+  - most scales mirror from quarter to quarter (0–90–0–90–0), e.g. Blakene 1342 ([Epact 67917](https://www.mhs.ox.ac.uk/epact/catalogue.php?ENumber=67917&Level=Detail), search summary); the ring runs the same way in all four. The record of the Spanish piece does not say which way its four runs go;  
+  - letter numerals for 5, 10, 15, 20 … are mostly pairs, with the sign for 5 in every second place. The ring has 16 different signs in 17 places, no such rhythm. So its signs would be plain labels, not these numbers;  
+  - f57v draws no degree marks that I know of.  
+- **Status:** candidate for the layout (four quarters, 17 or 18 places), not for the values of the signs. Pelling compared the page with astrolabes before, for the layout: [f57v_astrolabe.md](f57v_astrolabe.md).  
+- **Check that would decide more:** on a scale the start of each run lies on an axis. Do the four starts 󿐔 lie at the four axes of the figures?  
+- Innichen's Llull manuscript of 1423: place of writing not found in a search.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
