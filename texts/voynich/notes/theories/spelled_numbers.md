@@ -98,3 +98,17 @@ Written in their own scripts without vowel marks, 1-9,999, small numbers commone
 - The consonant script solves the problem of too many signs. Hebrew numbers with spaces at random match the Voynich on the number of signs, h1, word length and start-end dependence, and come near on distinct words.  
 - Only h2 is too high (2.5-2.6 against 2.19). Random spaces are themselves unpredictable, whereas Voynich spaces follow the signs (after -y, -n, -l, -r …). A spacing rule tied to the letters would lower h2; this is the next thing to try.  
 - Caveat: these are synthetic texts with choices made by us (1/n number weights, the spacing chance). The Latin prose controls with the same treatment stay far off (h2 3.57, 51 % distinct words).  
+
+## Whole-corpus compression (user's question: are the 10 bits per word real?)  
+First 150,000 characters of each text, compressed with xz -9e and bzip2 -9, the better result counted:  
+
+| text | word-frequency entropy | compressed, bits per word | bits per character |  
+|---|---|---|---|  
+| Voynich EVA | 10.2 | 13.6 | 2.31 |  
+| Latin prose (Caesar) | 11.0 | 16.2 | 2.25 |  
+| Italian numbers (one word per number) | 9.0 | 11.9 | 0.83 |  
+| Hebrew numbers (as written) | 5.4 | 4.7 | 0.82 |  
+
+- The "10 bits per word" is only the word-frequency entropy, with every word counted on its own. Real compressors also pay for storing the vocabulary, so on a text this short they give more bits per word than that; they are not a better estimate of the content.  
+- Per character, the Voynich compresses almost exactly like Latin prose (2.31 against 2.25 bits). Our number texts compress almost three times better (0.82-0.83). Over the long range, the Voynich has as much variety as real prose, and much more than numbers drawn at random.  
+- This counts against plain number lists. It says nothing yet about numbers mixed with names or other words. Next: test number text with some content mixed in.  
