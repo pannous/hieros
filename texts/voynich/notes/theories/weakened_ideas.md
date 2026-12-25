@@ -89,3 +89,9 @@ Chinese syllables written in letters show almost no link between the end of one 
 
 ## The line-start marks y/d/s before ch/sh as a key sequence (ring order down the page) (2026-12-25)  
 The marks put before ch/sh words at line start (probes/line_marks.py, 522 lines: y 240, d 236, s 46) do not run in any order down a page: the next mark is equal in 46 % (marks shuffled within the page 44-50 %), steps yy 92, dy 75, dd 67, yd 57. With only three marks there is no sequence in which a ring order could show; d and y stand far apart on the ring (places 2 and 14), s is not on it. The mark leans weakly on the word's ending and the hand.  
+
+## d- as a hiatus breaker before vowel-like bodies (2026-12-25)  
+Before a-/o- bodies d- stands after -y, -l, -o in 25-26 % and after -r, -s, -d in 3-7 % (probes/break_sign.py), which looked like a consonant put between two vowels. But every d- word follows the endings the same way whatever comes after the d (partner's rivals table: after -l da- 1.47, other d- words 1.47; after -r 0.56 / 0.46), and the high bare share after -r/-s is largely the loose space (r aiin = raiin). Italian d eufonica fits poorly: it hangs on small words before the gap, not on the following word.  
+
+## Ring reading of the bare bodies (marks, prefixes and hiatus d- taken off) (2026-12-25)  
+probes/ring_bodies.py: bodies spelled with the ring (line before) give e.g. chedy SSBR, kaiin FUP, shol SUA, keedy FSBR. Forward 21.4 %, backward 21.7 % of 1,070 body kinds within one letter of a common Latin Bible word, while rings with the letters stirred among the signs give 9-29 %. Nothing readable by eye in f1r.1-10 or f75r.1-10.  
