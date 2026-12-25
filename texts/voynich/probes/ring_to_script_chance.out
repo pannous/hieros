@@ -1,0 +1,12 @@
+tokens of the 400 commonest words that can be read loosely (of 24887 / 39018 tokens)
+  shift   11055   shuffled rings: middle 10021, best 15684; 56 of 200 do as well
+  own     12183   shuffled rings: middle 10021, best 15684; 30 of 200 do as well
+the same with y = con-/-us (of 24887 / 39018 tokens)
+  shift   11436   shuffled rings: middle 10032, best 16750; 51 of 200 do as well
+  own     11037   shuffled rings: middle 10032, best 16750; 63 of 200 do as well
+tokens that are a Latin word of 3+ letters as they stand (of 24887 / 39018 tokens)
+  shift     913   shuffled rings: middle 205, best 2758; 28 of 200 do as well
+  own       651   shuffled rings: middle 205, best 2758; 45 of 200 do as well
+letters in Latin words of 4+ letters, spaces ignored, every 8th line (of 24887 / 39018 tokens)
+  shift     855   shuffled rings: middle 359, best 3712; 48 of 200 do as well
+  own      1518   shuffled rings: middle 359, best 3712; 13 of 200 do as well

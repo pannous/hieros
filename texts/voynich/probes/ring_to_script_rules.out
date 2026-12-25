@@ -1,0 +1,18 @@
+== 1. best table by search (higher = more like Latin)
+real Latin in secret signs: -1.96, 17 of 17 letters found
+Voynich, all signs free: -2.58  o=A y=O c=U e=I a=E d=T k=R l=M r=S n=N t=L q=P s=D h=G p=C m=F f=B
+    PA UATEN UALARATO UALAM
+    
+    UAM UABOTO UA UIO RUIO MATO UAMEM
+Voynich, good shapes kept: -2.90  o=I y=O c=S e=U a=E d=B k=C l=A r=T n=N t=M q=F s=D h=R p=P m=L f=G
+    FI SIBEN SIMICIBO SIMIA
+    
+    SIA SIGOBO SI SUO CSUO AIBO SIAEA
+== 2. turning the ring by hand (a per sign, b per word, c per line)
+real Latin turned the same way (882 words): (np.float64(-1.9904124234444103), (1, 3, 5, 1, 2))
+Voynich with the ring order: (np.float64(-4.054946914990306), (1, 0, 0, 0, 7))
+shuffled rings, best rule each: -4.10 -3.95 -3.95 -3.95 -3.91 -3.83 -3.82 -3.76 -3.73 -3.73 -3.71 -3.65 -3.63 -3.63 -3.51 -3.50 -3.50 -3.40 -3.38 -3.30
+== 3. changing between the Latin and the Greek row
+real Latin written so: (np.float64(-2.6095579498721992), 'change every sign, Latin first, start 2')
+Voynich with the ring order: (np.float64(-4.1769021098622074), 'change every sign, Latin first, start 4')
+shuffled rings, best each: -4.32 -4.29 -4.27 -4.26 -4.25 -4.24 -4.20 -4.17 -4.13 -4.12 -4.11 -4.10 -3.97 -3.85 -3.83 -3.79 -3.77 -3.74 -3.68 -3.65
