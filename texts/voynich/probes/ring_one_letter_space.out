@@ -1,0 +1,26 @@
+======== Latin: real text scores -3.12
+
+### across the space: previous ending class + first sign: 78 pieces, -3.73
+  TISUTISSESTSEIUUISITESSUSIUSSETSISSUIISISEIISESUUUMEUSSUUTSTSTTTUSUITUUTUITTUITTIUTTISETISSUIESESUUSISESTIEUTEISESTISTESTIPSESSSSTSESSSSUTSTESISTUISUS
+  y.qo=I y.o=E n.o=S n.ch=S y.l=U n.sh=S y.d=U y.ch=S l.o=U l.ch=S l.sh=S y.sh=T y.s=U n.a=I l.d=U l.qo=E y.r=E y.t=I n.qo=S y.y=S n.d=I y.k=I l.s=E y.p=S l.k=I n.y=S l.l=E n.s=I y.q=I l.y=S
+
+### across the space: previous ending class + first sign, read backwards: 78 pieces, -3.71
+  UUIUSIUIIISSEIIIIUESEUSUSUUIUIIISEEIUEIESSEIISUSSISSIIUSIIISSUUIIUUSEUSSUISSUSUSSUIUSSEUIUUEIISISUIEUUSSSUISSIUISSSISSISUISIISIUSSUISSUSIUUIUSSSUISUIS
+  y.qo=I y.o=S n.o=E n.ch=U y.l=S n.sh=U y.d=S y.ch=E l.o=S l.ch=U l.sh=U y.sh=U y.s=S n.a=I l.d=I l.qo=S y.r=S y.t=I n.qo=S y.y=I n.d=S y.k=I l.s=S y.p=S l.k=U n.y=U l.l=S n.s=S y.q=I l.y=S
+
+### Latin check for: across the space: previous ending class + first sign: 78 pieces, -3.20, letters right 45%
+  SETIESUSESIEESSISESTESTETESTETTITESTTITIETTEEUTSESETUSESSITETSESSESTSISITITISETTETTUSESTETSETTEESTETISTESESSUTESTIETUITESTITITTITEUESTUUSSUTTESTESTESS
+
+======== Bavarian: real text scores -2.91
+
+### across the space: previous ending class + first sign: 78 pieces, -3.95
+  NNENIIEENEIENNNNIERINIENENSEENIESEENANANINNNENANNNANNIENSIAIIIINNENNINNINNIINNEINNEIIININEINSNENENSETENEINNAENAENEINEENIINDENIIAENANEAEEAIIINANEISNENE
+  y.qo=N y.o=N n.o=E n.ch=E y.l=I n.sh=E y.d=N y.ch=E l.o=A l.ch=I l.sh=E y.sh=I y.s=N n.a=N l.d=N l.qo=N y.r=N y.t=N n.qo=S y.y=I n.d=A y.k=I l.s=N y.p=A l.k=I n.y=A l.l=N n.s=S y.q=R l.y=I
+
+### across the space: previous ending class + first sign, read backwards: 78 pieces, -3.99
+  NNINEINAIIEENIIIINNENNINENNINIIANNNINNINSINIINNIEISIIINIIIIINNNTENNINNIINIEENENNINANNSNNINNNIANIENANNNIEENIEEINISNNESIAINREIIENNEENINNNEINNINSENNAETTS
+  y.qo=I y.o=E n.o=N n.ch=N y.l=N n.sh=N y.d=E y.ch=N l.o=E l.ch=N l.sh=N y.sh=N y.s=I n.a=A l.d=T l.qo=E y.r=E y.t=A n.qo=S y.y=A n.d=S y.k=I l.s=E y.p=N l.k=I n.y=R l.l=E n.s=S y.q=E l.y=R
+
+### Bavarian check for: across the space: previous ending class + first sign: 78 pieces, -3.12, letters right 68%
+  NIESENDESINISTDINDENDENSIESDERNUNTDEDTINDENNIRNUNDDIENEEUNTENAUNTREINTENISTAUINEINUNDERSENRETENDEDDESAUNDENDIDENNUNTSNITDENINDENDIDENNEETUERNEIINENNUN
+

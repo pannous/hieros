@@ -4,7 +4,7 @@ Rules pick the carrying piece of each word; a search then finds the letter for e
 Check first: real Latin written one letter per word with the same number of pieces must be found again.
 Carry-over rules: the carrying piece is paired with the class of the previous word's ending, so any shift the ending
 puts on the next word (Isidore's next letter, a ring turn) is inside the free key. Targets: Latin and Bavarian (Megenberg),
-each line read forwards and backwards."""
+each line read forwards and backwards. Optional argument: run only the rules whose name contains it."""
 import math
 import random
 import re
@@ -35,6 +35,8 @@ def ending_class(g):
 CARRY_RULES = {
     "core + previous ending class": lambda g, before: core(g) + "/" + ending_class(before),
     "core + previous ending is -y/-o/-d": lambda g, before: core(g) + "/" + str(ending_class(before) == "y"),
+    "across the space: previous ending class + first sign": lambda g, before: ending_class(before) + "." + g[0],
+    "across the space: previous last sign + first sign": lambda g, before: (before or ["#"])[-1] + "." + g[0],
 }
 RULES = {
     "first sign": lambda g, w: g[0],
@@ -102,6 +104,8 @@ def main():
     texts = {name: [rule(GLYPHS.findall(w), w) for w in words] for name, rule in RULES.items()}
     texts[f"whole word ({TOP_WORDS} commonest, rest dropped)"] = [w for w in words if w in top]
     texts.update(carry_texts(words))
+    if len(sys.argv) > 1:
+        texts = {name: pieces for name, pieces in texts.items() if sys.argv[1] in name}
     texts.update({f"{name}, read backwards": pieces[::-1] for name, pieces in list(texts.items())})
     jobs, truth = [], {}
     for target in TARGETS:
