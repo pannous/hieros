@@ -1,0 +1,20 @@
+context                n     qo      o      y      a     ch     sh bench     k t    p f      d      s      l      r  other
+after other ending  3157     8%    17%     5%    13%    16%     7%     3%     7%     1%     6%     3%     8%     4%     2%
+after -l            4889     8%    19%     2%     3%    22%    12%     2%     9%     1%    12%     3%     4%     1%     1%
+after -r            4789     5%    26%     4%    18%    21%    13%     3%     2%     0%     4%     1%     1%     0%     1%
+after -n            5038     7%    29%     5%     5%    25%    13%     4%     1%     0%     7%     1%     1%     0%     1%
+after -y           12315    28%    18%     2%     1%    13%     6%     2%     7%     1%     9%     3%     6%     2%     1%
+line start          3390    15%    16%    18%     0%     4%     5%     0%     7%     1%    18%    12%     2%     0%     1%
+after a drawing      752     3%    24%    15%     2%    16%     9%     2%     0%     0%    17%     9%     1%     0%     1%
+one-word label       894     1%    59%     7%     2%     5%     1%     0%     2%     1%     9%     5%     1%     1%     3%
+
+distance between contexts (0 same, 1 disjoint):
+                   after oth  after -l  after -r  after -n  after -y line star after a d one-word 
+after other ending      0.00      0.22      0.25      0.29      0.25      0.42      0.36      0.51
+after -l                0.22      0.00      0.26      0.20      0.24      0.38      0.30      0.50
+after -r                0.25      0.26      0.00      0.15      0.43      0.55      0.32      0.50
+after -n                0.29      0.20      0.15      0.00      0.39      0.51      0.28      0.45
+after -y                0.25      0.24      0.43      0.39      0.00      0.34      0.41      0.51
+line start              0.42      0.38      0.55      0.51      0.34      0.00      0.28      0.49
+after a drawing         0.36      0.30      0.32      0.28      0.41      0.28      0.00      0.42
+one-word label          0.51      0.50      0.50      0.45      0.51      0.49      0.42      0.00
