@@ -1,0 +1,255 @@
+137 words in the diagram (lines [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]), ring line 3 left out
+
+######## Isidore Latin: best -4.31, Isidore 'line before' alignment rank 152/272
+
+  start  4 step 13: -4.31   real Latin words: REM SEM
+    ring: 󿐔=E 󿐚=A 󿐉=R 󿐃=M 󿐛=F 󿐜=B 󿐢=S 󿐄=N 󿐠=G @169;=C 󿐣=T 󿐃=O @170;=I @171;=D 󿐗=U 󿐌=P @172;=L
+     1: REDMEA
+     6: ETEREME?
+     7: EGEMEDMRAU
+     8: EASPREA
+     9: ETEMREAU
+    10: EMSEARU
+    11: 
+    12: ESPAU
+    13: EPGPEM ESPEM
+     4: RED ETPU EGPU PPO E R ESPER A E ASPEA RSPREM UG EMEO O U PPRED S PTU
+
+  start  7 step 10: -4.44   real Latin words: NON
+    ring: 󿐔=I 󿐚=A 󿐉=N 󿐃=D 󿐛=R 󿐜=G 󿐢=U 󿐄=M 󿐠=C @169;=P 󿐣=F 󿐃=T @170;=L @171;=B 󿐗=O 󿐌=E @172;=S
+     1: NIBDIA
+     6: IFINIDI?
+     7: ICIDIBDNAO
+     8: IAUENIA
+     9: IFIDNIAO
+    10: IDUIANO
+    11: 
+    12: IUEAO
+    13: IECEID IUEID
+     4: NIB IFEO ICEO EET I N IUEIN A I AUEIA NUENID OC IDIT T O EENIB U EFO
+
+  start  0 step  9: -4.46   real Latin words: DAN ADA
+    ring: 󿐔=A 󿐚=M 󿐉=B 󿐃=N 󿐛=C 󿐜=O 󿐢=D 󿐄=P 󿐠=E @169;=R 󿐣=F 󿐃=S @170;=G @171;=T 󿐗=I 󿐌=U @172;=L
+     1: BATNAM
+     6: AFABANA?
+     7: AEANATNBMI
+     8: AMDUBAM
+     9: AFANBAMI
+    10: ANDAMBI
+    11: 
+    12: ADUMI
+    13: AUEUAN ADUAN
+     4: BAT AFUI AEUI UUS A B ADUAB M A MDUAM BDUBAN IE ANAS S I UUBAT D UFI
+
+  start  4 step  2: -4.59   real Latin words: AIT
+    ring: 󿐔=E 󿐚=G 󿐉=L 󿐃=N 󿐛=P 󿐜=S 󿐢=U 󿐄=B 󿐠=D @169;=F 󿐣=I 󿐃=M @170;=O @171;=R 󿐗=T 󿐌=A @172;=C
+     1: LERNEG
+     6: EIELENE?
+     7: EDENERNLGT
+     8: EGUALEG
+     9: EIENLEGT
+    10: ENUEGLT
+    11: 
+    12: EUAGT
+    13: EADAEN EUAEN
+     4: LER EIAT EDAT AAM E L EUAEL G E GUAEG LUALEN TD ENEM M T AALER U AIT
+
+  start  4 step  9: -4.60   real Latin words: -
+    ring: 󿐔=E 󿐚=R 󿐉=F 󿐃=S 󿐛=G 󿐜=T 󿐢=I 󿐄=U 󿐠=L @169;=A 󿐣=M 󿐃=B @170;=N @171;=C 󿐗=O 󿐌=D @172;=P
+     1: FECSER
+     6: EMEFESE?
+     7: ELESECSFRO
+     8: ERIDFER
+     9: EMESFERO
+    10: ESIERFO
+    11: 
+    12: EIDRO
+    13: EDLDES EIDES
+     4: FEC EMDO ELDO DDB E F EIDEF R E RIDER FIDFES OL ESEB B O DDFEC I DMO
+
+  start  4 step  7: -4.71   real Latin words: -
+    ring: 󿐔=E 󿐚=O 󿐉=B 󿐃=L 󿐛=T 󿐜=F 󿐢=P 󿐄=C 󿐠=M @169;=U 󿐣=G 󿐃=R @170;=D @171;=N 󿐗=A 󿐌=I @172;=S
+     1: BENLEO
+     6: EGEBELE?
+     7: EMELENLBOA
+     8: EOPIBEO
+     9: EGELBEOA
+    10: ELPEOBA
+    11: 
+    12: EPIOA
+    13: EIMIEL EPIEL
+     4: BEN EGIA EMIA IIR E B EPIEB O E OPIEO BPIBEL AM ELER R A IIBEN P IGA
+
+  start 16 step  1: -7.29   real Latin words: SUA
+    ring: 󿐔=U 󿐚=A 󿐉=B 󿐃=C 󿐛=D 󿐜=E 󿐢=F 󿐄=G 󿐠=I @169;=L 󿐣=M 󿐃=N @170;=O @171;=P 󿐗=R 󿐌=S @172;=T
+     1: BUPCUA
+     6: UMUBUCU?
+     7: UIUCUPCBAR
+     8: UAFSBUA
+     9: UMUCBUAR
+    10: UCFUABR
+    11: 
+    12: UFSAR
+    13: USISUC UFSUC
+     4: BUP UMSR UISR SSN U B UFSUB A U AFSUA BFSBUC RI UCUN N R SSBUP F SMR
+
+######## Greek, first 17: best -5.22
+
+  start 14 step  5: -5.22   real Latin words: -
+    ring: 󿐔=O 󿐚=G 󿐉=TH 󿐃=N 󿐛=A 󿐜=Z 󿐢=L 󿐄=P 󿐠=D @169;=I 󿐣=X 󿐃=B @170;=E @171;=M 󿐗=R 󿐌=E @172;=K
+     1: THOMNOG
+     6: OXOTHONO?
+     7: ODONOMNTHGR
+     8: OGLETHOG
+     9: OXONTHOGR
+    10: ONLOGTHR
+    11: 
+    12: OLEGR
+    13: OEDEON OLEON
+     4: THOM OXER ODER EEB O TH OLEOTH G O GLEOG THLETHON RD ONOB B R EETHOM L EXR
+
+  start  4 step  2: -5.26   real Latin words: -
+    ring: 󿐔=E 󿐚=E 󿐉=I 󿐃=L 󿐛=N 󿐜=O 󿐢=R 󿐄=B 󿐠=D @169;=Z 󿐣=TH 󿐃=K @170;=M @171;=X 󿐗=P 󿐌=A @172;=G
+     1: IEXLEE
+     6: ETHEIELE?
+     7: EDELEXLIEP
+     8: EERAIEE
+     9: ETHELIEEP
+    10: ELREEIP
+    11: 
+    12: ERAEP
+    13: EADAEL ERAEL
+     4: IEX ETHAP EDAP AAK E I ERAEI E E ERAEE IRAIEL PD ELEK K P AAIEX R ATHP
+
+  start  8 step  2: -5.31   real Latin words: -
+    ring: 󿐔=I 󿐚=L 󿐉=N 󿐃=O 󿐛=R 󿐜=B 󿐢=D 󿐄=Z 󿐠=TH @169;=K 󿐣=M 󿐃=X @170;=P @171;=A 󿐗=G 󿐌=E @172;=E
+     1: NIAOIL
+     6: IMINIOI?
+     7: ITHIOIAONLG
+     8: ILDENIL
+     9: IMIONILG
+    10: IODILNG
+    11: 
+    12: IDELG
+    13: IETHEIO IDEIO
+     4: NIA IMEG ITHEG EEX I N IDEIN L I LDEIL NDENIO GTH IOIX X G EENIA D EMG
+
+  start  6 step  5: -5.33   real Latin words: REM
+    ring: 󿐔=E 󿐚=M 󿐉=R 󿐃=E 󿐛=K 󿐜=O 󿐢=G 󿐄=TH 󿐠=N @169;=A 󿐣=Z 󿐃=L @170;=P @171;=D 󿐗=I 󿐌=X @172;=B
+     1: REDEEM
+     6: EZEREEE?
+     7: ENEEEDERMI
+     8: EMGXREM
+     9: EZEEREMI
+    10: EEGEMRI
+    11: 
+    12: EGXMI
+    13: EXNXEE EGXEE
+     4: RED EZXI ENXI XXL E R EGXER M E MGXEM RGXREE IN EEEL L I XXRED G XZI
+
+  start  3 step  1: -5.34   real Latin words: THE
+    ring: 󿐔=D 󿐚=E 󿐉=Z 󿐃=E 󿐛=TH 󿐜=I 󿐢=K 󿐄=L 󿐠=M @169;=N 󿐣=X 󿐃=O @170;=P @171;=R 󿐗=A 󿐌=B @172;=G
+     1: ZDREDE
+     6: DXDZDED?
+     7: DMDEDREZEA
+     8: DEKBZDE
+     9: DXDEZDEA
+    10: DEKDEZA
+    11: 
+    12: DKBEA
+    13: DBMBDE DKBDE
+     4: ZDR DXBA DMBA BBO D Z DKBDZ E D EKBDE ZKBZDE AM DEDO O A BBZDR K BXA
+
+  start  8 step  7: -5.39   real Latin words: -
+    ring: 󿐔=I 󿐚=P 󿐉=Z 󿐃=N 󿐛=G 󿐜=K 󿐢=R 󿐄=E 󿐠=X @169;=D 󿐣=L 󿐃=A @170;=TH @171;=O 󿐗=E 󿐌=M @172;=B
+     1: ZIONIP
+     6: ILIZINI?
+     7: IXINIONZPE
+     8: IPRMZIP
+     9: ILINZIPE
+    10: INRIPZE
+    11: 
+    12: IRMPE
+    13: IMXMIN IRMIN
+     4: ZIO ILME IXME MMA I Z IRMIZ P I PRMIP ZRMZIN EX INIA A E MMZIO R MLE
+
+######## Clm 276 runes: best -4.74
+
+  start  9 step  9: -4.74   real Latin words: -
+    ring: 󿐔=A 󿐚=U 󿐉=S 󿐃=TH 󿐛=T 󿐜=O 󿐢=B 󿐄=R 󿐠=M @169;=K 󿐣=L 󿐃=H @170;=Y @171;=N 󿐗=C 󿐌=I @172;=F
+     1: SANTHAU
+     6: ALASATHA?
+     7: AMATHANTHSUC
+     8: AUBISAU
+     9: ALATHSAUC
+    10: ATHBAUSC
+    11: 
+    12: ABIUC
+    13: AIMIATH ABIATH
+     4: SAN ALIC AMIC IIH A S ABIAS U A UBIAU SBISATH CM ATHAH H C IISAN B ILC
+
+  start  8 step 11: -5.08   real Latin words: SIN SIS
+    ring: 󿐔=I 󿐚=TH 󿐉=M 󿐃=N 󿐛=U 󿐜=B 󿐢=H 󿐄=F 󿐠=T @169;=K 󿐣=C 󿐃=S @170;=R @171;=Y 󿐗=A 󿐌=O @172;=L
+     1: MIYNITH
+     6: ICIMINI?
+     7: ITINIYNMTHA
+     8: ITHHOMITH
+     9: ICINMITHA
+    10: INHITHMA
+    11: 
+    12: IHOTHA
+    13: IOTOIN IHOIN
+     4: MIY ICOA ITOA OOS I M IHOIM TH I THHOITH MHOMIN AT INIS S A OOMIY H OCA
+
+  start  8 step  3: -5.21   real Latin words: -
+    ring: 󿐔=I 󿐚=T 󿐉=L 󿐃=F 󿐛=O 󿐜=H 󿐢=A 󿐄=B 󿐠=Y @169;=U 󿐣=R 󿐃=N @170;=S @171;=M 󿐗=C 󿐌=TH @172;=K
+     1: LIMFIT
+     6: IRILIFI?
+     7: IYIFIMFLTC
+     8: ITATHLIT
+     9: IRIFLITC
+    10: IFAITLC
+    11: 
+    12: IATHTC
+    13: ITHYTHIF IATHIF
+     4: LIM IRTHC IYTHC THTHN I L IATHIL T I TATHIT LATHLIF CY IFIN N C THTHLIM A THRC
+
+  start  1 step  9: -5.50   real Latin words: -
+    ring: 󿐔=U 󿐚=S 󿐉=TH 󿐃=T 󿐛=O 󿐜=B 󿐢=R 󿐄=M 󿐠=K @169;=L 󿐣=H 󿐃=Y @170;=N @171;=C 󿐗=I 󿐌=F @172;=A
+     1: THUCTUS
+     6: UHUTHUTU?
+     7: UKUTUCTTHSI
+     8: USRFTHUS
+     9: UHUTTHUSI
+    10: UTRUSTHI
+    11: 
+    12: URFSI
+    13: UFKFUT URFUT
+     4: THUC UHFI UKFI FFY U TH URFUTH S U SRFUS THRFTHUT IK UTUY Y I FFTHUC R FHI
+
+  start 16 step  4: -5.51   real Latin words: -
+    ring: 󿐔=C 󿐚=O 󿐉=N 󿐃=T 󿐛=Y 󿐜=TH 󿐢=H 󿐄=S 󿐠=L @169;=U 󿐣=K 󿐃=A @170;=M @171;=F 󿐗=R 󿐌=I @172;=B
+     1: NCFTCO
+     6: CKCNCTC?
+     7: CLCTCFTNOR
+     8: COHINCO
+     9: CKCTNCOR
+    10: CTHCONR
+    11: 
+    12: CHIOR
+    13: CILICT CHICT
+     4: NCF CKIR CLIR IIA C N CHICN O C OHICO NHINCT RL CTCA A R IINCF H IKR
+
+  start 10 step  9: -5.54   real Latin words: -
+    ring: 󿐔=S 󿐚=TH 󿐉=T 󿐃=O 󿐛=B 󿐜=R 󿐢=M 󿐄=K 󿐠=L @169;=H 󿐣=Y 󿐃=N @170;=C @171;=I 󿐗=F 󿐌=A @172;=U
+     1: TSIOSTH
+     6: SYSTSOS?
+     7: SLSOSIOTTHF
+     8: STHMATSTH
+     9: SYSOTSTHF
+    10: SOMSTHTF
+    11: 
+    12: SMATHF
+    13: SALASO SMASO
+     4: TSI SYAF SLAF AAN S T SMAST TH S THMASTH TMATSO FL SOSN N F AATSI M AYF
+

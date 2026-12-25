@@ -1,0 +1,24 @@
+######## ring line 2: 62 words
+  Greek letter names (alpha..rho): best agreement 1.919, shuffled list as good or better in 57%
+    run from word 32 backwards: r~alpha a~beta pcheey~gamma oty~delta dkalr~epsilon dshdy~zeta daiis~eta y~theta s~iota yty~kappa ddal~lambda sar~mu ofol~nu sh~xi rkedam~omicron o~pi f~rho
+  Latin letter names (Isidore's 17): best agreement 1.853, shuffled list as good or better in 83%
+    run from word 56 forwards: k~a eal~be dyd~ce o~de k~e sher~ef saiin~ge v~i saly~el soeos~em vs~en ar~o okees~pe o~er d~es socfchees~te l~u
+  works of the flesh, Gal 5:19-21 (Clementine Vulgate): best agreement 2.007, shuffled list as good or better in 19%
+    run from word 20 backwards: dar~fornicatio ey~immunditia e~impudicitia k~luxuria o~idolorum vr~veneficia ody~inimicitiae kar~contentiones dal~aemulationes iin~irae a~rixae op~dissensiones r~sectae a~invidiae pcheey~homicidia oty~ebrietates dkalr~comessationes
+
+######## ring line 4: 31 words
+  Greek letter names (alpha..rho): best agreement 1.919, shuffled list as good or better in 51%
+    run from word 29 backwards: ofeeey~alpha otey~beta daiin~gamma v~delta daro~epsilon otal~zeta aiin~eta daiin~theta @172;~iota dal~kappa kedar~lambda ch~mu tchor~nu vo~xi deeodal~omicron x~pi eeety~rho
+  Latin letter names (Isidore's 17): best agreement 1.875, shuffled list as good or better in 66%
+    run from word 2 backwards: daro~a otal~be aiin~ce daiin~de @172;~e dal~ef kedar~ge ch~i tchor~el vo~em deeodal~en x~o eeety~pe k~er chedaiin~es y~te s~u
+  works of the flesh, Gal 5:19-21 (Clementine Vulgate): best agreement 2.118, shuffled list as good or better in 2%
+    run from word 14 backwards: eeety~fornicatio k~immunditia chedaiin~impudicitia y~luxuria s~idolorum aros~veneficia yf~inimicitiae dkedar~contentiones lkeeol~aemulationes o~irae l~rixae okeeod~dissensiones d~sectae o~invidiae shes~homicidia ofeeey~ebrietates otey~comessationes
+
+######## ring line 5: 35 words
+  Greek letter names (alpha..rho): best agreement 1.831, shuffled list as good or better in 60%
+    run from word 27 forwards: y~alpha dar~beta teodar~gamma otodal~delta sheky~epsilon oteeody~zeta x~eta s~theta l~iota o~kappa v~lambda l~mu r~nu m~xi aiin~omicron d~pi @170;~rho
+  Latin letter names (Isidore's 17): best agreement 1.750, shuffled list as good or better in 97%
+    run from word 27 forwards: y~a dar~be teodar~ce otodal~de sheky~e oteeody~ef x~ge s~i l~el o~em v~en l~o r~pe m~er aiin~es d~te @170;~u
+  works of the flesh, Gal 5:19-21 (Clementine Vulgate): best agreement 1.831, shuffled list as good or better in 70%
+    run from word 23 backwards: l~fornicatio y~immunditia s~impudicitia f~luxuria c~idolorum @170;~veneficia d~inimicitiae aiin~contentiones m~aemulationes r~irae l~rixae v~dissensiones o~sectae l~invidiae s~homicidia x~ebrietates oteeody~comessationes
+
