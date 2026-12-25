@@ -1271,7 +1271,7 @@ Probe: probes/zodiac_drift.py + .out. The main session saw the endings change af
 - Both halves of the ring text serve equally well, so the ring text is one stock throughout.  
 - **The early labels are the odd ones.** The late labels look like ordinary ring text (okeey 󿐔󿐢󿐆󿐆󿐗, okeody 󿐔󿐢󿐆󿐔󿐉󿐗, oteody 󿐔󿐣󿐆󿐔󿐉󿐗, otedy 󿐔󿐣󿐆󿐉󿐗); half of the early ones have nothing close to them there (okaram 󿐔󿐢󿐐󿐃󿐐󿐄, otaraldy 󿐔󿐣󿐐󿐃󿐐󿐚󿐉󿐗, okaldal 󿐔󿐢󿐐󿐚󿐉󿐐󿐚). So the question is less "why e from Leo on" than "why a up to Cancer".  
 
-**Are the early labels written like other labels, and the late ones like running text? Only in part.** (label_or_text; near match among 517 words of each kind)  
+**Are the early labels written like other labels, and the late ones like running text? No.** (label_or_text; near match among 517 words of each kind)  
 
 | near match among | early labels | late labels |  
 |---|---|---|  
@@ -1280,7 +1280,7 @@ Probe: probes/zodiac_drift.py + .out. The main session saw the endings change af
 | running text | 40 % | 64 % |  
 
 - The late labels are common word shapes and find a match everywhere, most of all in the ring text.  
-- The early labels are rarer shapes. They stand nearer to other labels than to running text (55 against 40 %), but no nearer than to the ring text. So "names first, text words later" is a candidate, not shown.  
+- The early labels are rarer shapes. They stand nearer to other labels than to running text (55 against 40 %), but no nearer than to the ring text. Even the other labels match the late list better (66 against 55 %), so there is no shared "label language" (main session's objection, accepted). The early list is a stock of its own. Special names are one possible reason; that is not shown.  
 - Shared by both sessions: one stock of words runs through all the ring text; only the label lists pick another part of it after Cancer.  
 
 ## Two consonant series  
