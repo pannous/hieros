@@ -3,7 +3,10 @@ the stop form (-y, -dy, -am after l or r) taken off, which labels standing alone
 rim labels and the 17 text rays, the f57v rings and labels.
 --moving-key: the f67v1 rays and rim labels read with the f57v ring as a 17-letter table that turns by one place per
 ray or label (a key that moves on item by item, Alberti-like), forwards and backwards, from the own-line and the
-line-before start; the fixed table for comparison. Read by eye only."""
+line-before start; the fixed table for comparison. Read by eye only.
+--lists-of-17: each f67v1 ray beside the item of the same place in known lists of 17 (Latin, medieval wording), with
+word counts and the gallows and twin words of the ray, so that shapes (twins, shared words, short items) can be
+compared by eye."""
 import sys
 import re
 
@@ -20,6 +23,15 @@ LISTS = (
 MOVING_KEY_LISTS = (("f67v1 text rays", "f67v1", range(13, 30)), ("f67v1 rim labels", "f67v1", range(1, 13)))
 STARTS = {"own": 0, "line before": 1}
 STEPS = {"fixed": 0, "turns forwards": 1, "turns backwards": -1}
+COMMANDMENTS = ("non habebis deos alienos", "non assumes nomen dei tui in vanum", "memento ut diem sabbati sanctifices",
+                "honora patrem tuum et matrem tuam", "non occides", "non moechaberis", "non furtum facies",
+                "non loqueris contra proximum tuum falsum testimonium", "non concupisces uxorem proximi tui",
+                "non concupisces rem proximi tui")
+SEVENS = {"gifts (Isaiah 11)": "sapientia intellectus consilium fortitudo scientia pietas timor",
+          "deadly sins (SALIGIA)": "superbia avaritia luxuria invidia gula ira acedia",
+          "virtues": "fides spes caritas prudentia iustitia fortitudo temperantia"}
+ISIDORE_NAMES = "a be ce de e ef ge i el em en o pe er es te u".split()
+GALLOWS = re.compile(r"[ktpf]")
 WORD_SPLIT = re.compile(r"[.,\s]+")
 RING_CODES = {"@169;": "\U000ff469", "@170;": "\U000ff46a", "@171;": "\U000ff46b", "@172;": "\U000ff440"}
 TABLE = eva_to_unicode() | RING_CODES
@@ -64,5 +76,24 @@ def moving_key():
                     print(f"{place:3}  {' '.join(spell(w, table) for w in words):40} {' '.join(words)}")
 
 
+def twins(words):
+    """words of the ray that share their first three signs with another word of the same ray"""
+    return [w for w in words if sum(v[:3] == w[:3] for v in words) > 1]
+
+
+def lists_of_17():
+    rays = [words for _, _, words in lines("f67v1", range(13, 30))]
+    columns = {name: list(COMMANDMENTS) + items.split() for name, items in SEVENS.items()}
+    print("ray  words  gallows  twins            ray text                                   Isidore  "
+          + "  |  ".join(f"10 + {name}" for name in columns))
+    for place, words in enumerate(rays, 1):
+        gallows = "".join(GALLOWS.findall("".join(words)))
+        ray = f"{place:3}  {len(words):5}  {gallows:7}  {' '.join(twins(words)):16} {' '.join(words):42} "
+        items = [column[place - 1] for column in columns.values()]
+        shared = items[0] if place <= len(COMMANDMENTS) else "  |  ".join(items)
+        print(f"{ray}{ISIDORE_NAMES[place - 1]:7}  {shared}")
+
+
+MODES = {"--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
-    moving_key() if "--moving-key" in sys.argv else main()
+    MODES.get(sys.argv[-1], main)()
