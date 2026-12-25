@@ -1,0 +1,48 @@
+
+single signs
+sign  ring  uses  before  after  most common neighbour
+q           5359    0.06   0.21  # before 99%
+n           5830    0.16   0.12  # after 99%
+m     yes    939    1.13   0.29  # after 97%
+g            122    3.35   0.42  # after 94%
+y     yes  16172    2.49   0.84  # after 88%
+c     yes  12353    2.59   0.99  h after 82%
+i          11106    1.20   1.52  a before 57%
+r     yes   6569    1.78   1.24  # after 79%
+h          16719    1.60   2.31  c before 61%
+l     yes   9517    1.65   2.29  # after 57%
+s           6542    2.10   1.67  h after 65%
+d     yes  11911    2.18   1.80  y after 54%
+a          12935    2.94   1.94  i after 49%
+t     yes   6051    2.03   2.69  o before 53%
+e          18165    2.06   2.57  h before 43%
+k     yes  10085    2.17   2.44  o before 55%
+p     yes   1501    2.32   2.32  c after 47%
+f     yes    421    2.56   2.44  c after 41%
+o     yes  22459    2.70   3.06  # before 32%
+best cut 13 of 19; as good by chance 35.7%
+
+ch, sh as one sign
+sign  ring  uses  before  after  most common neighbour
+q           5359    0.06   0.22  # before 99%
+n           5830    0.16   0.12  # after 99%
+m     yes    939    1.13   0.29  # after 97%
+g            122    3.35   0.42  # after 94%
+y     yes  16172    2.67   0.85  # after 88%
+i          11106    1.20   1.52  a before 57%
+r     yes   6569    1.78   1.25  # after 79%
+l     yes   9517    1.66   2.34  # after 57%
+S           4265    1.75   1.94  # before 72%
+c     yes   2164    2.35   1.81  t after 43%
+d     yes  11911    2.27   1.82  y after 54%
+a          12935    3.02   1.94  i after 49%
+h           2265    1.99   2.20  y after 43%
+t     yes   6051    2.04   2.70  o before 53%
+s           2277    2.25   2.13  # before 53%
+k     yes  10085    2.18   2.44  o before 55%
+p     yes   1501    2.32   2.33  C after 47%
+C     yes  10189    2.38   2.33  # before 55%
+f     yes    421    2.58   2.45  C after 41%
+e          18165    2.58   2.60  d after 27%
+o     yes  22459    2.91   3.09  # before 32%
+best cut 14 of 21; as good by chance 39.1%

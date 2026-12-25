@@ -568,6 +568,15 @@ Settled with the main session before: the ring is **not** a list of word-edge si
 
 **Result:** the ring's 17 does not come from a calendar cycle I know of. Its best source is still a list of 17 things (Isidore's letters, see seventeen_europe.md); the fourfold repeat needs its own reason (four quarters, four figures in the middle).  
 
+## Does the ring list the free-standing signs? Depends on who picks the groups  
+Main session (`probes/bound_signs.py`): share of a sign's uses inside a fixed group (c?h, qo, e-runs, i-runs, a + r/l/m/n); one cut puts 16 of 19 signs on the right side. Ring membership dealt at random does as well in 1.4 % of deals.  
+But the groups were chosen by hand with the ring in view. Counter-test without any chosen groups (`probes/sign_freedom.py`): how freely does each sign choose its neighbours?  
+- Best cut 13 of 19 signs; chance does as well in 36 %. With ch and sh as single signs: 14 of 21, chance 39 %.  
+- Ring signs that are tied: y 󿐗 (88 % word end), m (97 % word end), r 󿐃 (79 % word end).  
+- Off-ring signs that are free: e 󿐆 and a 󿐐, as free as k 󿐢 and d 󿐉.  
+
+**Result:** the idea is weakened, not dead. What is left: q, n, i, h are tied to one neighbour and absent from the ring; e and a need another reason (both are frequent and choose their neighbours freely).  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
