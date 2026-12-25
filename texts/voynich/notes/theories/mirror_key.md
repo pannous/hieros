@@ -62,6 +62,12 @@ Probe: `probes/mirror_page.py [folio]` → `probes/mirror_page_f44v.out`, `probe
 - The leftovers are the readings of the commonest Voynich words: d 209, a 188, t 152, i 146, r 135, o 131, od 111, ino 95, inod 64 (daiin), inot 45, dem 47, des 19, der 19, duet 26, aur 24, cot 24, aom 23 … So the gap is not between words: the frequent words themselves read as non-Latin.  
 - Sample, f103r.2 cut: "d EST ino CORE taaorsmcoi ESAU reide SIT uaodd ISTE rinod"; f38v.6: "inodinodinodinodemetetur" (no cut possible).  
 
+## Missing letters L, P, B: candidates from the ring (`probes/mirror_missing.py` → `mirror_missing.out`)  
+- Where the surplus comes from: a few frequent words, not single signs. daiin alone gives 849 each of D, O and N; then aiin, ar, al, dar, dal (O), chedy, shedy, qokeedy (D), chol, chor, shol (U).  
+- Candidates, each the sign's own ring letter in the other reading: **B** = 󿐉 d at the word's start (shifted ring d = B); **L** = 󿐠 f / 󿐡 p (unshifted ring f/p = L); **P** = 󿐁 n (shifted ring n = P, instead of IN). G already has 󿐄 m (rare sign, rare letter); F would be part of 󿐢 k; Q the q front mark (qu-); H the silent e/h.  
+- Result (letters covered by Latin words; L / P / B shares, Latin 3.2 / 2.6 / 1.9 %): best key 21.4 % (0 / 0 / 0.1); f/p = L 20.7 % (L 1.5); n = P 18.1 % (P 4.8, too much); start d = B 21.0 % (B 3.0, D falls from 10.3 to 7.5); all three 17.0 %.  
+- Each candidate fills its letter share, none makes more Latin. Start-d = B is the cheapest (shares closer, coverage almost unchanged). The frequent words (daiin, aiin, ar, al, chedy) behave like whole-word signs and are the real gap.  
+
 ## Next  
 - Read a third page, chosen at random, with the best key untouched (no new tuning) and look for et / de- / -um / -us by eye.  
 - Decide the o/a split by place in the word instead of by sign.  
