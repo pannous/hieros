@@ -873,7 +873,10 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
   - An earlier run also took first halves of one sign (l, r, y), where the control must give zero; it is replaced by this one.  
   - Different words counted once: no answer, nearly every pair is then found only once.  
   - The commonest pairs look like stem + ending: kal, dal, tal, ar + y, dy, al.  
-  - **Limit:** Latin syllables are not the right partner for stem + ending. A Latin stem with its case ending is also fairly free. Open until Latin is cut that way; only then "unlike Latin" is fair.  
+  - **Latin cut into stem + ending** stays higher too: the stem fixes 17.5 % of the ending (6.5 % with the join kept), against 3.3 % (0.4 %) in the Voynich.  
+  - **The second half is no small set of endings:** 354 different ones in the Voynich, 22 in Latin (a fixed list). The 15 commonest first halves (al, dal, kal, ar, chol, tal …) take 39 different second halves each on average, Latin stems 6. Many second halves are whole words (chedy, keedy, aiin).  
+  - **Reading (C):** in these words the four "endings" are not case endings. A short piece stands before almost any word: two units written together, or a marker before a word. That fits the doubtful spaces at the same joins and the label chains.  
+  - **Limits:** one Latin text; the automatic cut also makes false stems (tu, qu, me), which are tied to few endings and raise the Latin figure. Compounding languages not yet compared.  
 - **The ending reaches only the start of the next word** (main session, `probes/shift_reach.py`, words without prefix): sign 1 0.16 bits, sign 2 0.10, sign 3 0.06, sign 4 0.04, last sign 0.01. That speaks against a cipher where the word before shifts every letter of the next one, and for a joining rule at the opening.  
 
 ## Two consonant series  
