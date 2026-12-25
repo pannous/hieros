@@ -307,3 +307,17 @@ Partner (probes/zodiac_drift.py): whole zodiac labels move from a 󿐐 to e 󿐆
   - The f68 star labels lean somewhat to e (21-32 % a, 12-44 % e).  
   - Only the late zodiac pages are clear e-lists: f72v1 20/60, f72v2 45/71, f73r 33/67, f73v 26/68 (f72v3 50/44 is in between).  
 - So the e-labels are a property of the autumn zodiac pages (and partly the star labels), not a general second series of lists.  
+
+### Can a running count make the a → e step? (night, 2026-12-25)  
+
+The pages carry about 30 labels, so the count tried is the degrees of the circle: 30 per sign, Aries 1-30 … Pisces 331-360, spelled as number words (probes/degree_pages.py + .out). Control: 30 values from 1-360 drawn at random per page.  
+- A count does make big steps between neighbouring pages, larger than random pages:  
+  - German: 50 % (u, Aries → Taurus, "und" from 21); random pages 95th percentile 27 %.  
+  - Italian: 77 % (a, Capricorn → Aquarius); random 33 %.  
+  - Hebrew skeleton: 63 % (ת, Virgo → Libra, from 200 on); random 40 %.  
+- But the steps are not the Voynich's kind:  
+  - In Italian the tens make a swing back and forth (a 20 93 100 43 67 100 67 43 100 97 20 93 %).  
+  - In Hebrew, crossing a hundred switches a letter on for good: מ (מאה, hundred) 77 % in Cancer (91-120) → 100 % from Leo on; ת from 200 (Libra).  
+  - Spelled numbers only add pieces when crossing a hundred; no letter disappears. The Voynich's a falls from 78 % to 35 % while e rises.  
+- A count of degrees within the sign (1-30 on every page) gives identical pages.  
+- So a running count does not explain the switch. The late pages look like a different word stock (okeody, oteody, ykeedy against otal, okal, otar), as if the labels changed from one noun or series to another between Cancer and Leo.  

@@ -1,0 +1,45 @@
+
+## German: share of the 30 degree words per sign containing e i n u d z
+  Aries        e  90%  i  63%  n  73%  u  43%  d  40%  z  67%
+  Taurus       e 100%  i 100%  n  93%  u  93%  d  90%  z  73%
+  Gemini       e  93%  i 100%  n  93%  u  93%  d  90%  z 100%
+  Cancer       e 100%  i 100%  n 100%  u 100%  d 100%  z  67%
+  Leo          e 100%  i 100%  n 100%  u 100%  d 100%  z  70%
+  Virgo        e 100%  i 100%  n 100%  u 100%  d 100%  z 100%
+  Libra        e 100%  i 100%  n 100%  u 100%  d 100%  z 100%
+  Scorpio      e 100%  i 100%  n 100%  u 100%  d 100%  z 100%
+  Sagittarius  e 100%  i 100%  n 100%  u 100%  d 100%  z 100%
+  Capricorn    e 100%  i 100%  n 100%  u 100%  d 100%  z  97%
+  Aquarius     e 100%  i 100%  n 100%  u 100%  d 100%  z  67%
+  Pisces       e 100%  i 100%  n 100%  u 100%  d 100%  z  73%
+  largest step between neighbours: 50% in u, Aries -> Taurus; random pages: median 17%, 95th percentile 27%
+
+## Italian: share of the 30 degree words per sign containing t n e o c a
+  Aries        t  63%  n  57%  e  73%  o  40%  c  40%  a  20%
+  Taurus       t 100%  n 100%  e  73%  o  40%  c  40%  a  93%
+  Gemini       t 100%  n 100%  e  83%  o  63%  c  10%  a 100%
+  Cancer       t 100%  n 100%  e  90%  o 100%  c  73%  a  43%
+  Leo          t 100%  n 100%  e 100%  o 100%  c 100%  a  67%
+  Virgo        t 100%  n 100%  e 100%  o 100%  c 100%  a 100%
+  Libra        t 100%  n 100%  e 100%  o 100%  c 100%  a  67%
+  Scorpio      t 100%  n 100%  e 100%  o 100%  c 100%  a  43%
+  Sagittarius  t 100%  n 100%  e 100%  o 100%  c 100%  a 100%
+  Capricorn    t 100%  n 100%  e 100%  o 100%  c 100%  a  97%
+  Aquarius     t 100%  n 100%  e 100%  o 100%  c 100%  a  20%
+  Pisces       t 100%  n 100%  e 100%  o 100%  c 100%  a  93%
+  largest step between neighbours: 77% in a, Capricorn -> Aquarius; random pages: median 23%, 95th percentile 33%
+
+## Hebrew skeleton: share of the 30 degree words per sign containing ש ם מ ע ת ר
+  Aries        ש  93%  ם  43%  מ  20%  ע  77%  ת  10%  ר  70%
+  Taurus       ש  90%  ם 100%  מ  47%  ע  53%  ת  10%  ר  40%
+  Gemini       ש 100%  ם 100%  מ  47%  ע  57%  ת  13%  ר  10%
+  Cancer       ש  90%  ם  40%  מ  77%  ע  77%  ת  37%  ר  43%
+  Leo          ש  90%  ם 100%  מ 100%  ע  73%  ת  10%  ר  67%
+  Virgo        ש 100%  ם 100%  מ 100%  ע  53%  ת  10%  ר  10%
+  Libra        ש  90%  ם 100%  מ 100%  ע  57%  ת  73%  ר  13%
+  Scorpio      ש  97%  ם 100%  מ 100%  ע  77%  ת 100%  ר  70%
+  Sagittarius  ש  93%  ם 100%  מ 100%  ע  53%  ת 100%  ר  37%
+  Capricorn    ש 100%  ם  97%  מ 100%  ע  73%  ת 100%  ר  10%
+  Aquarius     ש 100%  ם  43%  מ 100%  ע  77%  ת 100%  ר  70%
+  Pisces       ש 100%  ם 100%  מ 100%  ע  53%  ת 100%  ר  40%
+  largest step between neighbours: 63% in ת, Virgo -> Libra; random pages: median 30%, 95th percentile 40%
