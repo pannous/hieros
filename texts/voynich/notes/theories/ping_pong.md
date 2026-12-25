@@ -832,6 +832,34 @@ Probe `probes/gallows_frames.py` + `.out`, all paragraph text, the pairs chosen 
 - **ch/sh and k/t should stay apart.**  
 - **Limits:** signs ruled by neighbours can still be two letters: in many languages some letters rarely meet. So "neighbours decide" allows joining, it does not prove it. Words with both signs of a pair are left out, and so are frames found fewer than 5 times.  
 
+## ★ The lists of 17 and 18 entries without any key: what they say about the endings  
+Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists: f67v1 17 rays, f100r 17 labels, f101v 18 labels, f103r 18 paragraphs.  
+
+**Endings.** In running text 87 % of words end in y, l, r or n (󿐗 󿐚 󿐃 󿐁); In the Latin Bible the four commonest last letters (s, m, t, e or i) cover only 64–70 %, and it takes eight to reach about 90 %. So the user is right, by about 20 points.  
+- **Labels end differently from text:** -n 󿐁 7 % (one-word labels) against 18 % in the middle of a line; -m 󿐄 6 % against 0.9 %.  
+- **-m goes where nothing follows.** After the last a, by place:  
+
+| place | am | aiin + ain | al | ar |  
+|---|---|---|---|---|  
+| middle of a line | 2 % | 52 % | 17 % | 21 % |  
+| line end | 30 % | 37 % | 14 % | 11 % |  
+| one-word label | 19 % | 21 % | 29 % | 26 % |  
+
+- facts.md reads line-final -am as a shorthand for lack of room. A label has room, and still has -am. So -am looks like **the form at a stop** (C). It takes its share mostly from -aiin/-ain; at the line end al and ar shrink too.  
+- **In labels -am is not just another -al or -ar:** seven times one list has both: 󿐔󿐣󿐐󿐚 otal / 󿐔󿐣󿐐󿐄 otam and 󿐔󿐢󿐐󿐚 okal / 󿐔󿐢󿐐󿐄 okam (f72r2), 󿐔󿐣󿐆󿐉󿐐󿐚 otedal / 󿐔󿐣󿐆󿐉󿐐󿐄 otedam (Rosettes), 󿐉󿐐󿐄 dam / 󿐉󿐐󿐃 dar (f99r), 󿐔󿐣󿐐󿐃󿐐󿐚 otaral / 󿐔󿐣󿐐󿐃󿐐󿐄 otaram and 󿐔󿐣󿐐󿐚󿐐󿐃 otalar / 󿐔󿐣󿐐󿐚󿐐󿐄 otalam (f70v2), 󿐔󿐢󿐆󿐔󿐃󿐐󿐃 okeorar / 󿐔󿐢󿐆󿐔󿐃󿐐󿐄 okeoram (f72v2). -aiin stays possible.  
+
+**Is the ending part of the name?** Mixed.  
+- Without the last sign all 17 labels of f100r and all 18 of f101v still differ. The lists do not need the endings to tell the entries apart.  
+- Over all 40 label lists, 21 pairs in the same list differ only in the last sign; labels dealt out at random give 7.8. Other small changes are raised as well (one more or less e 8 against 2.7), since pages repeat their own words. The last sign gives the most pairs. So one list likes to use **the same body with two endings**, as a language does with cases, or a list with sub-numbers.  
+
+**Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
+
+**f103r closes like a circle (C, seen afterwards, one case):** paragraph 18 opens with the same word as paragraph 1, 󿐡󿐌󿐏󿐆󿐉󿐐󿐚 pchedal, a word found only 5 times in the manuscript. Of 38 pages with five or more paragraphs it is the only one. So 18 = 17 + the first one again, like Isidore's cipher that returns to a after z. Against: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey also opens two of the paragraphs, so only 16 openings differ; with two such pairs, the chance that one is first and last is about 1 in 75.  
+
+**f101v is built from ol, or, al, ar:** 17 of its 18 labels have no c, sh or e at all, the highest share of 37 label lists (running text 37 % of words), and 1.4 such pieces per label against 0.4 per word in text. 󿐔󿐃󿐐󿐃󿐐󿐄 oraram, 󿐔󿐚󿐐󿐃󿐐󿐁 olaran, 󿐔󿐣󿐐󿐃󿐐󿐃 otarar, 󿐉󿐔󿐚󿐐󿐃󿐗 dolary. These cannot be a stem + one of four endings: the same few closing signs also stand inside.  
+
+**Extra rule that follows (C):** the four "endings" are closings of a piece, not of a word. A label like 󿐔󿐣·󿐐󿐃·󿐐󿐃 is a chain of two or three pieces, each closed by l, r, n, m or y. A key that turns each piece into one letter or one syllable would not have the ending problem; a key that turns each sign into a letter always will.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  

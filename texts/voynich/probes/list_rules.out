@@ -1,0 +1,61 @@
+f67v1 rays (17): otorkeolorsheeydary okecheycheodycheky otechodorodcheey chockheychockhy yteeeykeeochydairockey keecheychykoldy pchodaiinotchoekeeydy dcheeosqokeeeodyeeisolcheeg ykeeocheodaiinypchegoty opcheeychsocheeychedaly ykeeeyqokeeyolokeeys osheeykeeodycheedals okarsheyqokcheordaiiin oeeesotechyokeey okeeodaiinsaiidairal oksheeodyoraral olararoky
+f100r labels (17): chosaroshol sochorcfhy otear chofary sarchardaiindy oraro chalsain soity sosam dakocth sofam okeeos shockhey orol olcheom oteol okols
+f101v labels (18): sairaly otaldy otol ytal dokor orar otarar otoly soraly okol arom oraram oraeep dytolg olkor dolary odor olaran
+f103r paragraphs (18): pchedal pocharal daroal podar dshol polchedy pcheam tchoky qokechy pcholkchdy qokeey qokecar pchedy qokeey tar qokeedy polarar pchedal
+
+## Endings: share of y l r n, then the rest
+  running text (35070): y 41%, l 16%, r 15%, n 16%; together 87%; others o 1171, s 1135, m 909, d 578, g 115, e 83, k 80, h 72, a 70,
+  running text, middle of the line (26836): y 42%, l 16%, r 15%, n 16%; together 90%; others o 872, s 842, d 411, m 254, e 68, k 68, h 56, t 54, a 52, p 
+  all labels (954): y 46%, l 14%, r 12%, n 7%; together 78%; others m 63, s 39, d 29, o 20, a 15, g 14, ; 9, h 5, e 3, f 2, k 2,
+  f67v1 rays (17): y 65%, l 12%, r 0%, n 6%; together 82%; others s 2, g 1
+  f100r labels (17): y 29%, l 18%, r 6%, n 6%; together 59%; others m 3, s 2, o 1, h 1
+  f101v labels (18): y 28%, l 17%, r 28%, n 6%; together 78%; others m 2, p 1, g 1
+  f103r paragraphs (18): y 44%, l 28%, r 22%, n 0%; together 94%; others m 1
+
+## What follows the last a of a word, by place
+  text, middle of the line (7592): aiin 36%, ar 21%, al 17%, ain 16%, air 4%, am 2%
+  text, line end (1466): am 30%, aiin 26%, al 14%, ar 11%, ain 11%, an 3%
+  label of one word (225): al 29%, ar 26%, am 19%, aiin 14%, ain 7%, an 3%
+
+## Pieces: a word cut after every l r n m y g
+  running text: 1.12 pieces per entry; commonest y 2352, ol 1761, l 1476, daiin 896, or 771, chedy 745, aiin 743, dy 618, ar 613, al 601, r 531, shedy 526
+  f67v1 rays: 3.65 pieces per entry; commonest y 6, ar 3, or 2, dy 2, ol 2, okeey 2, al 2, otor 1, keol 1, sheey 1, dar 1, okechey 1
+  f100r labels: 1.47 pieces per entry; commonest or 2, ol 2, chosar 1, oshol 1, sochor 1, cfhy 1, otear 1, chofar 1, y 1, sar 1, char 1, daiin 1
+  f101v labels: 2.06 pieces per entry; commonest ar 6, y 5, or 3, al 2, dy 2, otol 2, ol 2, sair 1, otal 1, tal 1, dokor 1, otar 1
+  f103r paragraphs: 1.33 pieces per entry; commonest pchedal 2, pol 2, qokeey 2, ar 2, pochar 1, al 1, dar 1, oal 1, podar 1, dshol 1, chedy 1, pcheam 1
+
+## Order: likeness of entry n with entry n (best shift by 0 or 1), and of neighbours inside a list, against shuffled lists
+  f67v1 rays ~ f100r labels: 0.282, shuffled 0.279, as large 0.396
+  f67v1 rays ~ f101v labels: 0.254, shuffled 0.238, as large 0.147
+  f67v1 rays ~ f103r paragraphs: 0.339, shuffled 0.309, as large 0.055
+  f100r labels ~ f101v labels: 0.395, shuffled 0.358, as large 0.097
+  f100r labels ~ f103r paragraphs: 0.310, shuffled 0.328, as large 0.773
+  f101v labels ~ f103r paragraphs: 0.317, shuffled 0.319, as large 0.509
+  neighbours in f67v1 rays: 0.401, shuffled 0.384, as large 0.216
+  neighbours in f100r labels: 0.325, shuffled 0.328, as large 0.510
+  neighbours in f101v labels: 0.444, shuffled 0.399, as large 0.115
+  neighbours in f103r paragraphs: 0.348, shuffled 0.375, as large 0.699
+
+## Pages with 5 or more paragraphs whose last paragraph opens with the word of the first
+  f103r: 18 paragraphs, pchedal (found 5 times in all)
+  of 38 pages
+
+## Rules: 40 label lists with 903 entries; pairs in one list that become equal, against labels dealt out at random
+  (written twice as it is): 21, random 11.1, as few 0.991, as many 0.019
+  drop the last sign: 21, random 7.8, as few 1.000, as many 0.000; in f100r, f101v: none
+  drop final y: 14, random 4.9, as few 1.000, as many 0.000; in f100r, f101v: otol=otoly
+  drop first o, y, qo: 9, random 4.1, as few 0.994, as many 0.018; in f100r, f101v: none
+  join a and o: 8, random 5.7, as few 0.898, as many 0.185; in f100r, f101v: none
+  join l and r: 6, random 4.2, as few 0.881, as many 0.234; in f100r, f101v: none
+  join r and s: 2, random 0.7, as few 0.974, as many 0.139; in f100r, f101v: none
+  join k and t: 13, random 7.7, as few 0.984, as many 0.038; in f100r, f101v: okol=otol
+  join f and p: 1, random 0.1, as few 0.997, as many 0.117; in f100r, f101v: none
+  join ch and sh: 0, random 0.2, as few 0.785, as many 1.000; in f100r, f101v: none
+  join e-runs: 8, random 2.7, as few 0.999, as many 0.001; in f100r, f101v: none
+  join in and iin: 0, random 0.2, as few 0.807, as many 1.000; in f100r, f101v: none
+
+## Latin for comparison: how much the four commonest last letters cover
+  genesis.html (20842): 65%, s 21%, m 19%, t 14%, e 10%, i 9%, a 6%, o 5%, r 5%
+  isaiah.html (19781): 64%, s 23%, m 18%, t 14%, e 10%, i 9%, a 8%, r 5%, o 5%
+  matthew.html (13620): 70%, s 24%, m 20%, t 17%, e 10%, i 8%, a 6%, o 5%, r 3%
+  psalms.html (24464): 65%, s 22%, m 21%, t 12%, i 10%, e 9%, a 9%, o 6%, r 5%
