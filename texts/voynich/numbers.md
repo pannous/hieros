@@ -1,3 +1,12 @@
+TODO: update from 17.md !!!  
+
+Number ciphers of Italian chanceries (from about 1400). Mantua, Milan and the Papal court used nomenclators: lists in which numbers stood for letters, syllables and whole words. Whole letters were written as strings of numbers.  
+
+Gematria, isopsephy and abjad (Hebrew, Greek, Arabic). Words were valued as numbers, verses were linked by equal sums, and Arabic chronograms hid a date in a sentence. Kabbalistic texts are full of this, the Sefer Yetzirah included.  
+
+Fibonacci-style computing books. Pages of nothing but numbers and tables, like the weight rows we found.  
+
+
 Folio 49b  The Latin numbers  
 1 ≈ 󿐔 EVA 'o' yi  •ain  
 2 ≈ 󿐃 EVA 'R' er  (12 in folio 57 / ⚠️ 4 in folio 57 ) wrong guess by later annotator?  
