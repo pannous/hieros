@@ -724,6 +724,21 @@ Looked at on [Yale's full-size scans](https://collections.library.yale.edu/catal
 
 **Zodiac:** on the Aries page with "abril" (f70v1, 15 figures) all stars have a plain yellow centre, no ring or dot and no green. The other zodiac pages are not checked yet.  
 
+## Do the 10 rays with o 󿐔 and the 7 without look different on f67v1? No  
+Idea of the main session (ten commandments + seven deadly sins, [f67v_17_rays.md](f67v_17_rays.md)). Rays without o at the start: 4, 5, 6, 7, 8, 9, 11.  
+
+**By eye on the scan:** the ink changes in stretches along the wheel and also within single rays (rays 1 and 2 are darker near the sun, paler outside), like a pen running dry and being dipped again. Ray 10 (o) has the ink and size of its neighbours 9 and 11. No line, gap or mark divides the two groups.  
+
+| per ray | 7 without o | 10 with o | chance, any 7 rays |  
+|---|---|---|---|  
+| stars in the gap after | 2.0 | 2.5 | 17 % |  
+| words | 3.7 | 3.1 | 17 % |  
+| signs | 20.4 | 17.8 | 24 % |  
+| words with a 󿐐 | 0.4 | 1.1 | 17 % |  
+
+- All 3 green stars follow rays with o: 18 % by chance.  
+- Nothing on the page supports the split; it rests on the first sign alone. The split itself is not disproved.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
