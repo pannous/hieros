@@ -861,7 +861,9 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 **Extra rule that follows (C), corrected after two tests:** three of the closings, 󿐚 l, 󿐃 r and 󿐗 y, close pieces inside words as well as whole words. 󿐁 n and 󿐄 m are true word ends.  
 - **Main session** (`probes/piece_rules.py`): -m and -n stand inside a word at only 30 and 67 of 7446 piece boundaries. After l, r and y the next piece inside a word is chosen much as the next word is across a space (r = 0.56 over 28 cells): r likes a and avoids d, l likes k, y likes a gallows. But qo- opens words only, never a piece inside a word.  
 - **A piece is not one letter** (`probes/list_rules.py`, own count): even with f = p, e-runs and i-runs as one and the first qo-, o-, y- taken off, 26 different pieces cover half of the text, 151 cover 80 % and 444 cover 90 %. An alphabet has about 20. That size fits syllables or short words.  
-- **So:** the words with n or m at the end are closed units; chains with l, r, y may be several units written together. An ending rule has to treat these two groups apart.  
+- **So:** the words with n or m at the end are closed units; chains with l, r, y may be several units written together. The two groups differ only in **where they can stand**.  
+- **They do not differ in what they pass on** (main session, `probes/piece_rules.py`, last block; prediction failed): how strongly an ending steers the next opening, in bits above shuffled lines: r 0.31, n 0.17, m 0.15, y 0.13, l 0.09. So the link between words needs no two kinds of ending.  
+- **r before a is no single phrase** (own count, inside lines): 18 % of the words after -r open with a, against 6 % after any word (877 cases, 212 different left words). Without the short ar, or, r it is still 14 %; without aiin and ain as the right word 13 % against 4 %. A rule of the sign, not of one expression.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
