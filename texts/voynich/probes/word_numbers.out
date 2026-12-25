@@ -1,0 +1,145 @@
+# 1. fixed word + a-word: base rate 4.6% of words are followed by an a-word
+  best z with words shuffled in their lines: 3.8-6.8; real words above the best control: 10
+  s            z  25.6  109/309 followed by an a-word
+  or           z  22.1  107/373 followed by an a-word
+  r            z  16.9  52/158 followed by an a-word
+  ar           z  16.5  84/371 followed by an a-word
+  sar          z  11.2  22/65 followed by an a-word
+  otar         z   9.5  31/146 followed by an a-word
+  oteos        z   8.4  10/25 followed by an a-word
+  lor          z   7.8  11/33 followed by an a-word
+  ches         z   7.8  12/39 followed by an a-word
+  os           z   7.3  10/31 followed by an a-word
+  lkar         z   6.8  9/29 followed by an a-word
+  air          z   6.0  15/80 followed by an a-word
+  char         z   5.9  15/81 followed by an a-word
+  ols          z   5.8  5/13 followed by an a-word
+  dar          z   5.8  33/276 followed by an a-word
+
+# 2. numbers into a code list (2501 word types seen twice or more)
+  spellings per value: real 5.30, random signs 3.48-3.71 (a numeral code predicts about 1)
+  values below 100 in use (of 99): real 49, random signs 63-73 (a dense code predicts nearly all)
+
+# 3. zodiac label totals mod 30: distinct residues per page (random labels from all 1199)
+  f70v2  35 labels: real 17, random median 18 (range 14-25)  residues [0, 1, 2, 3, 4, 6, 7, 8, 10, 11, 13, 19, 21, 22, 27, 28, 29]
+  f70v1  25 labels: real 15, random median 15 (range 10-20)  residues [0, 1, 2, 3, 4, 10, 11, 12, 13, 14, 17, 20, 25, 28, 29]
+  f71r   17 labels: real 13, random median 12 (range 8-15)  residues [3, 4, 6, 10, 12, 13, 16, 18, 20, 21, 23, 24, 28]
+  f71v   22 labels: real 11, random median 14 (range 9-18)  residues [0, 1, 3, 4, 10, 11, 12, 14, 21, 22, 23]
+  f72r1  23 labels: real 14, random median 15 (range 10-19)  residues [0, 1, 3, 7, 8, 10, 13, 16, 17, 20, 21, 23, 24, 27]
+  f72r2  31 labels: real 16, random median 17 (range 13-22)  residues [0, 1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 22, 26, 28]
+  f72r3  41 labels: real 17, random median 20 (range 16-25)  residues [0, 1, 2, 3, 4, 5, 8, 10, 11, 12, 13, 20, 21, 24, 26, 27, 29]
+  f72v3  34 labels: real 16, random median 18 (range 14-24)  residues [0, 1, 2, 3, 5, 7, 8, 10, 11, 12, 17, 18, 20, 21, 22, 23]
+  f72v2  31 labels: real 16, random median 17 (range 11-22)  residues [0, 1, 2, 3, 7, 8, 10, 11, 12, 14, 20, 22, 23, 25, 27, 29]
+  f72v1  30 labels: real 15, random median 17 (range 12-22)  residues [0, 1, 4, 7, 9, 10, 12, 18, 19, 20, 21, 22, 23, 28, 29]
+  f73r   30 labels: real 16, random median 17 (range 12-21)  residues [0, 1, 2, 3, 7, 8, 9, 10, 11, 12, 13, 17, 20, 22, 27, 29]
+  f73v   31 labels: real 18, random median 17 (range 12-22)  residues [0, 1, 2, 3, 7, 10, 11, 12, 13, 17, 18, 19, 20, 21, 22, 27, 28, 29]
+
+# 4. gallows only, per paragraph (pairs on a 4 x 4 square of Isidore's letters; singles on the ring)
+  f1r    fkttkkktttkkttttttkktpf
+         pairs PFABFAFFFAG
+         ring  IFMMFFFMMMFFMMMMMMFFMII
+  f1r    pfkttkft
+         pairs OBER
+         ring  IIFMMFIM
+  f1r    pptpkkttkkkkpptktkkkkkkkktkptttkpktktttkkt
+         pairs NGAFAANEEAAABCFELEFEB
+         ring  IIMIFFMMFFFFIIMFMFFFFFFFFMFIMMMFIFMFMMMFFM
+  f1r    pktptktkkfttkkkkkkktkkktktt
+         pairs LGEEDFAAABABB
+         ring  IFMIMFMFFIMMFFFFFFFMFFFMFMM
+  f2r    kptpkktttttpkttkttk
+         pairs CGAFFGBEF
+         ring  FIMIFFMMMMMIFMMFMMF
+  f2r    kfkkkkkkktkkkttkktt
+         pairs DAAABABEB
+         ring  FIFFFFFFFMFFFMMFFMM
+  f26r   pkfppfpktttttkktktktkktk
+         pairs LSOLFFEBBBAE
+         ring  IFIIIIIFMMMMMFFMFMFMFFMF
+  f26r   pkppfktktkktkkkkkt
+         pairs LNPEEBAAB
+         ring  IFIIIFMFMFFMFFFFFM
+  f75r   kkkkktkkkkktkkkkkkkkkkkpkkkktkkpktkkkkkkkktkkkktkkttkkkkkkkkkpkkkkkkkkkkktkkkkkkkkppkktkktkkkkkkpkkkkkkktkkk
+         pairs AABAABAAAAACAAECBAAAAEABAFAAAACAAAAABAAAANAEBAAALAAAEA
+         ring  FFFFFMFFFFFMFFFFFFFFFFFIFFFFMFFIFMFFFFFFFFMFFFFMFFMMFFFFFFFFFIFFFFFFFFFFFMFFFFFFFFIIFFMFFMFFFFFFIFFFFFFFMFFF
+  f75r   pttpktttpktkkkkktkkkkkkkkkkkk
+         pairs MGBFLEAAEAAAAA
+         ring  IMMIFMMMIFMFFFFFMFFFFFFFFFFFF
+  f75r   pktkkttkktktktktkkkkkktktkkkkkkkkkkktkkkkktkkkkttkkktkktkttkkkttttkkkkt
+         pairs LEBEBBBBAAAEEAAAAAEAAEABEAEBBEAFFAA
+         ring  IFMFFMMFFMFMFMFMFFFFFFMFMFFFFFFFFFFFMFFFFFMFFFFMMFFFMFFMFMMFFFMMMMFFFFM
+  f75r   kt
+         pairs B
+         ring  FM
+  f103r  ptptttkkpkppptkkktkkktktkkkkt
+         pairs MMFALNMABABBAA
+         ring  IMIMMMFFIFIIIMFFFMFFFMFMFFFFM
+  f103r  pktkkkktktkkkkkttttkk
+         pairs LEABBAABFE
+         ring  IFMFFFFMFMFFFFFMMMMFF
+  f103r  kkktftktkkkttkkkttttttktkkkkktkkt
+         pairs ABRBABEAFFFBAABA
+         ring  FFFMIMFMFFFMMFFFMMMMMMFMFFFFFMFFM
+  f103r  ptkkkkptkkkkkktktktk
+         pairs MAAMAAAEEE
+         ring  IMFFFFIMFFFFFFMFMFMF
+  f103r  kkfpttkkkkkkt
+         pairs ASFAAA
+         ring  FFIIMMFFFFFFM
+  f103r  pkkttkkktkkktkkkkkk
+         pairs LBEAEAEAA
+         ring  IFFMMFFFMFFFMFFFFFF
+  f103r  pkktkpkkpkkkkkttptpkk
+         pairs LBCALAAFML
+         ring  IFFMFIFFIFFFFFMMIMIFF
+  f103r  tkkktpttttkkkkkkttktt
+         pairs EAGFFAAAFB
+         ring  MFFFMIMMMMFFFFFFMMFMM
+  f103r  kkkkkktkkkkkkktkkkk
+         pairs AAAEAAAEA
+         ring  FFFFFFMFFFFFFFMFFFF
+  f103r  pkkkkpptkkkkkktkkkttt
+         pairs LACMAAAEAF
+         ring  IFFFFIIMFFFFFFMFFFMMM
+  f103r  kkkktt
+         pairs AAF
+         ring  FFFFMM
+  f103r  kkkkkkkktk
+         pairs AAAAE
+         ring  FFFFFFFFMF
+  f103r  pkkkkkkktktkkkkkkktt
+         pairs LAAAEEAAAF
+         ring  IFFFFFFFMFMFFFFFFFMM
+  f103r  kkttttttttkkkt
+         pairs AFFFFAB
+         ring  FFMMMMMMMMFFFM
+  f103r  ttkkkkkt
+         pairs FAAB
+         ring  MMFFFFFM
+  f103r  kkttktkkkkkk
+         pairs AFBAAA
+         ring  FFMMFMFFFFFF
+  f103r  ptkkkpkkkkkkkktt
+         pairs MACAAAAF
+         ring  IMFFFIFFFFFFFFMM
+  f103r  ptkktppktkkkkkttkt
+         pairs MAGLEAAFB
+         ring  IMFFMIIFMFFFFFMMFM
+  f111r  kpptkkkkktttkkkkkkktkkktkkkkt
+         pairs CMAABFAAABABAA
+         ring  FIIMFFFFFMMMFFFFFFFMFFFMFFFFM
+  f111r  kkktktkttkttkkktkktkkkktkkkkktkktkkktktktkttktttptttttpkkttttktkttkkktktttktkkkkkkkktttkkttkkkkkttkttktkkkkktkkkkkkkkkkkkkktkktkkktttkktkktkktkkkkkkttkkkkkkktkkttkkktkkkkkkttkktttkkkkkkktkkkkkkkt
+         pairs ABBBEFABAEABAABAEAEEEFBFMFFLBFEEFABBFBAAAAFEBEAAFBEEAAEAAAAAABAEAFEBAEBAAAFAAABAFABAAAFAFEAAAEAAA
+         ring  FFFMFMFMMFMMFFFMFFMFFFFMFFFFFMFFMFFFMFMFMFMMFMMMIMMMMMIFFMMMMFMFMMFFFMFMMMFMFFFFFFFFMMMFFMMFFFFFMMFMMFMFFFFFMFFFFFFFFFFFFFFMFFMFFFMMMFFMFFMFFMFFFFFFMMFFFFFFFMFFMMFFFMFFFFFFMMFFMMMFFFFFFFMFFFFFFFM
+  f111r  ppfpkfppfpkkkkkkkktkkttkktkktkkkkkktkkktkkkkkktkkkktkkkkkk
+         pairs NSDNSAAAAEBEBAEAABABAAAEABAAA
+         ring  IIIIFIIIIIFFFFFFFFMFFMMFFMFFMFFFFFFMFFFMFFFFFFMFFFFMFFFFFF
+  f111r  ptkktkkttktkkkkkkkkktkkkktk
+         pairs MAEBEEAAAAEAB
+         ring  IMFFMFFMMFMFFFFFFFFFMFFFFMF
+  f111r  pkkttkkfpkkkkkkkkkkkkkkkkk
+         pairs LBEDLAAAAAAAA
+         ring  IFFMMFFIIFFFFFFFFFFFFFFFFF
+  f111r  pkkkkkkkkkkkkkkkttkktk
+         pairs LAAAAAAAFAE
+         ring  IFFFFFFFFFFFFFFFMMFFMF

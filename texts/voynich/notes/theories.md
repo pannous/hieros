@@ -49,7 +49,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [mirror key](theories/mirror_key.md): shifted ring read backwards, filled by eye to Latin letter shares; B words read et / der / des / dem; tuned on f44v and f103r, no sentence  
 - [letter mysticism](theories/letter_mysticism.md): Coptic treatise of 1393 on the letter shapes (Υ = descent to the dead and rising), Pachomius, Demotic table, Mandeville's Egyptian ABC, the ornate sign 󿑫  
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
-- [★ Greek letter-numerals on the ring](theories/f57v_dial.md): Cadmus' 17 lacks Η Θ, so the ring jumps 7 → 10; an/ain/aiin = 10/20/30 at Ι Κ Λ, y = Ρ 100; lead: "oteos aiin" = "… 30 (days)" on the zodiac pages, -laiin = 31 (untested)  
+- [★ Greek letter-numerals on the ring](theories/f57v_dial.md): Cadmus' 17 lacks Η Θ, so the ring jumps 7 → 10; an/ain/aiin = 10/20/30 at Ι Κ Λ, y = Ρ 100; "oteos aiin" = "… 30" weakened (a cut oteo saiin), -laiin = 31 untested  
 - [Chinese sets of 18](theories/eighteen_chinese.md): hou of a season, star names, yarrow oracle against the ring  
 - [72 names of God](theories/f57v_72_names.md): 4 × 18 = 72 as on the Sigillum Dei's ring of 72 single letters; but that ring does not repeat in quarters, so f57v could only be an index to 72 names  
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  

@@ -349,3 +349,15 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Idea: each word is a Greek letter-numeral (ring values; an/ain/aiin 10/20/30). Its sum, mod 17, shifts the ring letters of the next word.  
 - probes/carry_joined.py: forwards 7.8 % Latin coverage against 7.9-8.1 % with the words shuffled; backwards 7.5 % against 7.4-7.6 %. No carry at all gives 16.5 %.  
 - The sample lines read as letter salad. A carried word value breaks the text instead of helping it.  
+
+## Words as numbers: code list, name totals mod 30, gallows only, fixed word + numeral (C, 2026-12-25, user's choice, probes/word_numbers.py)  
+- **Code list** (words = numerals pointing into a numbered vocabulary):  
+  - Every value should then have one spelling. Real words have 5.3 spellings per value; the same signs dealt out at random give 3.5–3.7.  
+  - Only 49 of the values 1–99 are in use, against 63–73 at random.  
+  - The user withdrew the idea for the same reason: numbers have a quite different entropy from the Voynich text.  
+- **Name totals mod 30** (onomancy): the zodiac label totals reduced by 30 cover no more residues than random labels do; on 10 of 12 pages they cover fewer.  
+- **Gallows only:** k and t make up nearly all the gallows. Read in pairs or on the ring, they give runs like AAAABAAA and FFFFMFF, with nothing readable.  
+- **Fixed word + numeral:**  
+  - The words most often followed by a small a-word are s (109/309), or (107/373), r, ar, sar, otar, and oteos only in 7th place (10/25).  
+  - These are word ends in -s / -r, where a gap cuts a word: s aiin = saiin, or aiin = oraiin (notes/theories/small_words.md).  
+  - So "oteos aiin" is most likely a cut "oteo saiin", not "… 30". The day-count lead is weakened.  
