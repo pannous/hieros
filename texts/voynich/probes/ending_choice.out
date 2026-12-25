@@ -2,14 +2,16 @@
 
 Net bits the ending shares with each feature
   opening of the next word                2704 words  real 0.0310  chance 0.0230  net +0.0080 bits  shuffles >= real 0.0%
-  place (line start/mid/end, label)       3193 words  real 0.0817  chance 0.0330  net +0.0487 bits  shuffles >= real 0.0%
+  place (line start/mid/end, label)       3193 words  real 0.0892  chance 0.0357  net +0.0534 bits  shuffles >= real 0.0%
   section (shuffled within stem only)     3193 words  real 0.0291  chance 0.0083  net +0.0208 bits  shuffles >= real 0.0%
   next opening, mid-line words only       2524 words  real 0.0308  chance 0.0243  net +0.0065 bits  shuffles >= real 2.0%
 
 Place (share of each ending by place)
   first      180  -  97%  y   2%  dy   0%  am   0%  s   2%
-  mid       2586  -  94%  y   3%  dy   2%  am   0%  s   0%
-  last       328  -  66%  y  17%  dy   9%  am   7%  s   2%
+  mid       2524  -  95%  y   3%  dy   2%  am   0%  s   0%
+  gap         62  -  77%  y  11%  dy   6%  am   0%  s   5%
+  last       297  -  67%  y  16%  dy   8%  am   7%  s   2%
+  para end    31  -  55%  y  26%  dy  16%  am   0%  s   3%
   label       99  -  47%  y  29%  dy  13%  am   9%  s   1%
 
 Opening of the next word (share of each ending by next)
@@ -31,3 +33,164 @@ Section (share of each ending by section)
   S          962  -  90%  y   6%  dy   2%  am   2%  s   1%
   T          266  -  94%  y   4%  dy   2%  am   1%  s   0%
   Z           40  -  45%  y  40%  dy   8%  am   8%  s   0%
+
+Stem kal (share of each ending by place)
+  first       18  -  94%  y   6%  dy   0%  am   0%  s   0%
+  mid        354  -  88%  y   7%  dy   5%  am   0%  s   0%
+  gap         11  -  55%  y  36%  dy   9%  am   0%  s   0%
+  last        34  -  74%  y  18%  dy   6%  am   3%  s   0%
+  para end     5  -  40%  y  60%  dy   0%  am   0%  s   0%
+  label       22  -  50%  y  32%  dy  14%  am   5%  s   0%
+
+Stem dal (share of each ending by place)
+  first       10  -  70%  y  10%  dy   0%  am   0%  s  20%
+  mid        196  -  88%  y   6%  dy   5%  am   1%  s   1%
+  gap         13  -  77%  y   8%  dy   0%  am   0%  s  15%
+  last        71  -  61%  y  18%  dy  11%  am   6%  s   4%
+  para end     7  -  71%  y  14%  dy  14%  am   0%  s   0%
+  label       10  -  60%  y  10%  dy  20%  am  10%  s   0%
+
+Stem al (share of each ending by place)
+  first        1  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        201  -  92%  y   5%  dy   1%  am   0%  s   1%
+  gap          5  -  60%  y   0%  dy  20%  am   0%  s  20%
+  last        53  -  51%  y  17%  dy  11%  am  17%  s   4%
+  para end     1  -   0%  y   0%  dy 100%  am   0%  s   0%
+  label        6  -  50%  y  17%  dy  17%  am  17%  s   0%
+
+Stem chol (share of each ending by place)
+  first       32  -  97%  y   3%  dy   0%  am   0%  s   0%
+  mid        375  -  95%  y   2%  dy   2%  am   0%  s   1%
+  gap          5  -  80%  y  20%  dy   0%  am   0%  s   0%
+  last         6  -  33%  y  50%  dy  17%  am   0%  s   0%
+  para end     5  -  60%  y   0%  dy  20%  am   0%  s  20%
+  label        5  -  60%  y   0%  dy   0%  am  20%  s  20%
+
+Stem tal (share of each ending by place)
+  first        8  -  88%  y   0%  dy   0%  am   0%  s  12%
+  mid        206  -  91%  y   8%  dy   1%  am   0%  s   0%
+  gap          6  - 100%  y   0%  dy   0%  am   0%  s   0%
+  last        27  -  70%  y   7%  dy   7%  am   7%  s   7%
+  para end     3  -  67%  y  33%  dy   0%  am   0%  s   0%
+  label       25  -  36%  y  40%  dy  12%  am  12%  s   0%
+
+Stem tol (share of each ending by place)
+  first       46  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        126  -  92%  y   4%  dy   4%  am   0%  s   0%
+  gap          4  -  50%  y   0%  dy  50%  am   0%  s   0%
+  last         7  -  29%  y  14%  dy  57%  am   0%  s   0%
+  para end     3  -  33%  y   0%  dy  67%  am   0%  s   0%
+  label       15  -  40%  y  27%  dy  27%  am   7%  s   0%
+
+Stem ol (share of each ending by place)
+  first       32  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        450  - 100%  y   0%  dy   0%  am   0%  s   0%
+  gap          8  - 100%  y   0%  dy   0%  am   0%  s   0%
+  last        41  - 100%  y   0%  dy   0%  am   0%  s   0%
+  para end     1  - 100%  y   0%  dy   0%  am   0%  s   0%
+
+Stem ar (share of each ending by place)
+  first        2  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        304  -  99%  y   0%  dy   0%  am   1%  s   0%
+  gap          4  -  75%  y  25%  dy   0%  am   0%  s   0%
+  last        43  -  56%  y  30%  dy   0%  am  14%  s   0%
+  para end     4  -  25%  y  75%  dy   0%  am   0%  s   0%
+  label       15  -  53%  y  40%  dy   0%  am   7%  s   0%
+
+Stem or (share of each ending by place)
+  first       31  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        312  - 100%  y   0%  dy   0%  am   0%  s   0%
+  gap          6  - 100%  y   0%  dy   0%  am   0%  s   0%
+  last        15  - 100%  y   0%  dy   0%  am   0%  s   0%
+  para end     2  - 100%  y   0%  dy   0%  am   0%  s   0%
+  label        1  - 100%  y   0%  dy   0%  am   0%  s   0%
+
+
+Every word whose body ends in l or r (+ ending): 11646 tokens, 1694 stems; endings [('-', 10648), ('y', 583), ('dy', 238), ('am', 96), ('s', 81)]
+  place                                  11646 words  real 0.0772  chance 0.0424  net +0.0348 bits  shuffles >= real 0.0%
+  opening of the next word                9783 words  real 0.0134  chance 0.0090  net +0.0045 bits  shuffles >= real 0.0%
+
+Place, all l/r stems (share of each ending by place)
+  first     1459  -  97%  y   2%  dy   1%  am   0%  s   1%
+  mid       8324  -  96%  y   3%  dy   1%  am   0%  s   0%
+  gap        201  -  75%  y  13%  dy   8%  am   0%  s   4%
+  last       978  -  68%  y  17%  dy   7%  am   6%  s   2%
+  para end   189  -  69%  y  23%  dy   5%  am   1%  s   2%
+  label      495  -  63%  y  24%  dy   7%  am   4%  s   2%
+
+Stem kar (share of each ending by place)
+  first       19  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        342  -  99%  y   1%  dy   0%  am   0%  s   0%
+  gap          3  -  67%  y   0%  dy  33%  am   0%  s   0%
+  last        18  -  50%  y  33%  dy   6%  am  11%  s   0%
+  para end     3  -  67%  y  33%  dy   0%  am   0%  s   0%
+  label       16  -  44%  y  44%  dy   0%  am  12%  s   0%
+
+Stem dar (share of each ending by place)
+  first       45  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        228  -  97%  y   2%  dy   0%  am   1%  s   0%
+  gap         11  -  91%  y   9%  dy   0%  am   0%  s   0%
+  last        61  -  70%  y  20%  dy   2%  am   8%  s   0%
+  para end     5  -  80%  y   0%  dy  20%  am   0%  s   0%
+  label        8  -  62%  y  38%  dy   0%  am   0%  s   0%
+
+Stem tar (share of each ending by place)
+  first       27  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        213  -  99%  y   1%  dy   0%  am   0%  s   0%
+  gap          1  - 100%  y   0%  dy   0%  am   0%  s   0%
+  last        21  -  62%  y  14%  dy   5%  am  19%  s   0%
+  para end     1  - 100%  y   0%  dy   0%  am   0%  s   0%
+  label       10  -  80%  y  10%  dy   0%  am  10%  s   0%
+
+Stem kol (share of each ending by place)
+  first       21  -  95%  y   0%  dy   5%  am   0%  s   0%
+  mid        192  -  94%  y   2%  dy   4%  am   0%  s   1%
+  gap          5  -  40%  y  20%  dy  40%  am   0%  s   0%
+  last        15  -  47%  y  13%  dy  40%  am   0%  s   0%
+  para end     2  -  50%  y   0%  dy  50%  am   0%  s   0%
+  label       11  -  64%  y   9%  dy  18%  am   0%  s   9%
+
+Stem chor (share of each ending by place)
+  first       27  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        196  -  98%  y   1%  dy   1%  am   0%  s   0%
+  gap          4  -  50%  y  50%  dy   0%  am   0%  s   0%
+  last         9  -  33%  y  56%  dy  11%  am   0%  s   0%
+  para end     5  -  60%  y  40%  dy   0%  am   0%  s   0%
+  label        3  -  67%  y  33%  dy   0%  am   0%  s   0%
+
+Stem shol (share of each ending by place)
+  first       19  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        163  -  96%  y   1%  dy   3%  am   0%  s   0%
+  gap          4  -  75%  y   0%  dy   0%  am   0%  s  25%
+  last         3  -   0%  y  33%  dy  67%  am   0%  s   0%
+  para end     5  -  80%  y   0%  dy  20%  am   0%  s   0%
+  label        1  - 100%  y   0%  dy   0%  am   0%  s   0%
+
+Stem cheol (share of each ending by place)
+  first       19  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        162  -  96%  y   2%  dy   1%  am   0%  s   1%
+  last         6  -  50%  y  17%  dy  33%  am   0%  s   0%
+  para end     2  - 100%  y   0%  dy   0%  am   0%  s   0%
+  label        2  -   0%  y   0%  dy 100%  am   0%  s   0%
+
+Stem keol (share of each ending by place)
+  first       11  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        127  -  96%  y   2%  dy   1%  am   0%  s   1%
+  gap          1  - 100%  y   0%  dy   0%  am   0%  s   0%
+  last         8  -  62%  y  25%  dy  12%  am   0%  s   0%
+  para end     2  - 100%  y   0%  dy   0%  am   0%  s   0%
+  label        7  -  29%  y  57%  dy  14%  am   0%  s   0%
+
+Stem qol (share of each ending by place)
+  first       17  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid        112  - 100%  y   0%  dy   0%  am   0%  s   0%
+  gap          4  - 100%  y   0%  dy   0%  am   0%  s   0%
+  last         8  - 100%  y   0%  dy   0%  am   0%  s   0%
+  para end     1  - 100%  y   0%  dy   0%  am   0%  s   0%
+
+Stem dol (share of each ending by place)
+  first       15  - 100%  y   0%  dy   0%  am   0%  s   0%
+  mid         86  -  97%  y   2%  dy   1%  am   0%  s   0%
+  gap          5  -  60%  y   0%  dy  20%  am   0%  s  20%
+  last         9  -  78%  y  22%  dy   0%  am   0%  s   0%
+  label        2  -   0%  y 100%  dy   0%  am   0%  s   0%
