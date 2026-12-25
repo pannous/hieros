@@ -22,7 +22,10 @@ only.
 dropped, vowels kept as vowels, consonants from the ring, shifted and unshifted. Read by eye only.
 --positional: signs read by their place in the word: the front mark (qo, o, y) dropped, o/a inside as O/A, a final r as
 ring place 12 (the second r of the ring, drawn differently), a final y/dy as the Latin ending -us/-bus, the rest from
-the ring, shifted and unshifted. Read by eye only."""
+the ring, shifted and unshifted. Read by eye only.
+--line-carry: the shift crosses the line break: the line above sets the table of the next line, by the ring place of
+the first sign of the word above (the nearest written sign) or of the last sign of the line above; either the first
+word or the whole line is read with it; vowels plain, the rest from the ring. Read by eye only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -234,6 +237,38 @@ def positional():
                     print(f"{number:3} {' '.join(positional_spell(w, name, table) for w in words):45} {' '.join(words)}")
 
 
-MODES = {"--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+def ring_places(word):
+    return [ISIDORE.index(SCHEMA_UNSHIFTED[s]) for s in schema_spell(word, {})
+            if s not in MARKS and len(SCHEMA_UNSHIFTED.get(s, "")) == 1 and SCHEMA_UNSHIFTED[s] in ISIDORE]
+
+
+def shifted_letters(word, shift):
+    return "".join(VOWELS.get(s, ISIDORE[(ISIDORE.index(SCHEMA_UNSHIFTED[s]) - shift) % len(ISIDORE)]
+                   if len(SCHEMA_UNSHIFTED.get(s, "")) == 1 and SCHEMA_UNSHIFTED[s] in ISIDORE else s)
+                   for s in schema_spell(word, {})).lower()
+
+
+LINE_CARRY_SOURCES = {"first sign of the word above": lambda above: ring_places(above[0])[:1],
+                      "last sign of the line above": lambda above: ring_places(above[-1])[-1:]}
+LINE_CARRY_SPANS = {"first word": 1, "whole line": None}
+
+
+def line_carry():
+    for source_name, source in LINE_CARRY_SOURCES.items():
+        for span_name, span in LINE_CARRY_SPANS.items():
+            print(f"\n# shift from the {source_name}, applied to the {span_name}")
+            for title, folio, numbers in SCHEMA_LISTS:
+                print(f"\n## {title}")
+                above = None
+                for number, locus, words in lines(folio, numbers):
+                    shift = (source(above) or [0])[0] if above else 0
+                    count = span or len(words)
+                    read = [shifted_letters(w, shift if i < count else 0) for i, w in enumerate(words)]
+                    if len(words) <= 20:
+                        print(f"{number:3} +{shift:<2} {' '.join(read):45} {' '.join(words)}")
+                    above = words
+
+
+MODES = {"--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
