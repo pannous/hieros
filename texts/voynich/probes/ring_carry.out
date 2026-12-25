@@ -1,0 +1,17 @@
+no carry-over, best plain turn: (-5.843184841379146, 10)
+
+### forwards, in order: -5.779, base turn 10, steps after ending {'y': 0, 'n': 0, 'r': 0, 'l': 5, 'other': 0}
+  f1r   TIFEB ERIL CF IAID FIL ACFU FAFNFB E RIN FILME BINE FRFIN IN E
+  f3r   AFFIB GITIL ACD APACD ECTM EFFIN FIN MIS GIAFIS FIS IFIN GIFFIN FIL ECT
+  f78r  AFFMIN FFME GITFFME GIRFME ME GIRIL CLU GIRFME GIRFME FFME AFFME IAIN ILRFME MIS
+  f103r TFFMIL AEU EAFFETFE IAFE LFFE GIAFE GIAIL AAEU EFMIL ECT IRIL ECDEU MID FFR
+
+### forwards, stirred: -5.856, base turn 2, steps after ending {'y': 0, 'n': 8, 'r': 8, 'l': 8, 'other': 8}
+
+### backwards, in order: -5.799, base turn 10, steps after ending {'y': 0, 'n': 0, 'r': 0, 'l': 0, 'other': 0}
+  f1r   BEFIT LIRE NI DIAI LIF ENIF BFNFAF E NIR EMLIF ENIB NIFRF NI E
+  f3r   BIFFA LITIG LIF LIFAF SDIM NIFFE NIF SIM SIFAIG SIF NIFI NIFFIG LIF DIM
+  f78r  NIMFFA EMFF EMFFTIG EMFRIG EM LIRIG ERI EMFRIG EMFRIG EMFF EMFFA NIAI EMFRLI SIM
+  f103r LIMFFT EMF EFTEFFAE EFAI EFFL EFAIG LIAIG EMFF LIMFE DIM LIRI EMLIM DIM RFF
+
+### backwards, stirred: -5.820, base turn 10, steps after ending {'y': 0, 'n': 0, 'r': 0, 'l': 0, 'other': 0}
