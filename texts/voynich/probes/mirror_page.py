@@ -37,6 +37,11 @@ KEYS = {"ring letters (l = A, r = C, n = P)": SCHEMA_SHIFTED | {"e": "", "h": ""
                               "e-run": True, "d": "D", "T": "T", "K": "T", "P": "I", "F": "I"}}
 
 
+def as_v(text):
+    """readings are shown with v for u (user's convenience); matching still uses the Vulgate's u"""
+    return text.replace("u", "v").replace("U", "V")
+
+
 BENCH_GALLOWS = re.compile(r"c([tkpf])h")
 
 
@@ -78,7 +83,7 @@ def compare_letters(page_text, latin_counts):
     latin = letter_shares("".join(w * min(n, 50) for w, n in latin_counts.items()))
     print("\n    letter  page %  Latin %")
     for c in sorted(set(page) | set(latin), key=lambda c: -latin.get(c, 0)):
-        print(f"    {c:6} {page.get(c, 0):6.1f} {latin.get(c, 0):7.1f}")
+        print(f"    {as_v(c):6} {page.get(c, 0):6.1f} {latin.get(c, 0):7.1f}")
 
 
 def main():
@@ -94,7 +99,7 @@ def main():
             readings = [read(w, table) for w in reversed(words)]
             run = "".join(readings)
             whole += run
-            print(f"\n{number:3} {' '.join(words)}\n    {' '.join(glyphs(w) for w in words)}\n    {' '.join(readings)}\n    {spot(run, latin)}")
+            print(f"\n{number:3} {' '.join(words)}\n    {' '.join(glyphs(w) for w in words)}\n    {as_v(' '.join(readings))}\n    {as_v(spot(run, latin))}")
         compare_letters(whole, latin_counts)
 
 

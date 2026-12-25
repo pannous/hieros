@@ -1,0 +1,43 @@
+# key: filled, s/sh = R, e-run = one E, d = D; sigla chosen one word at a time (fewest letters left outside Latin words)
+
+daiin       737 lines  letter reading inod   leftover 17932  →  qvi 14914, sed 14980, omnes 14993, tibi 15063
+ol          492 lines  letter reading a      leftover 12457  →  omnes 11691, tibi 11837, qvi 11866, sicvt 11873
+chedy       452 lines  letter reading des    leftover 11277  →  omnes 10092, qvi 10104, sicvt 10217, enim 10221
+aiin        449 lines  letter reading ino    leftover 13377  →  tibi 12341, qvae 12373, qvi 12391, sed 12398
+shedy       388 lines  letter reading der    leftover  9773  →  omnes 8301, qvi 8326, tibi 8412, sicvt 8420
+ar          356 lines  letter reading co     leftover 11164  →  omnes 10356, qvi 10451, sicvt 10469, tibi 10473
+chol        341 lines  letter reading avs    leftover  7797  →  qvi 6802, omnes 6806, sed 6835, est 6861
+or          341 lines  letter reading c      leftover  8080  →  omnes 7583, qvi 7660, sed 7664, per 7669
+s           329 lines  letter reading r      leftover  7525  →  qvi 7178, omnes 7199, sed 7207, per 7213
+chey        331 lines  letter reading es     leftover  7369  →  omnes 6922, sicvt 7047, enim 7059, qvi 7061
+dar         297 lines  letter reading cod    leftover  7686  →  qvi 6631, omnes 6696, per 6703, esse 6715
+qokeey      273 lines  letter reading et     leftover  5758  →  sed 5090, qvi 5154, enim 5182, qvod 5185
+
+# sample lines, right to left, cut into Latin words with these sigla
+
+f1r.3     syaiir sheky or ykaiin shod cthoary cthes daraiin sy
+          rinocodretcovtdvrinot OMNES TER ciiorr
+
+f1r.4     soiin oteey oteos roloty cthiar daiin okaiin or okan
+          inot OMNE SIN ot QVI coitmvavcrvememinvr
+
+f38v.1    okchop chol shotol oteol okeea s chor d aiin d
+          d TIBI dcvs QVI oetavemavmvr QVI IVS t
+
+f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+          QVI QVI ciod QVI etet QVI cvet SED
+
+f38v.4    okeey d aiin qokeey chotey tody oky aiiin d
+          dinot DVM emvs SED TIBI DET
+
+f38v.6    sho keeey key tey daiin daiiin dain dain
+          inodinodinod QVI emetetvr
+
+f103r.2   dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+          OMNES tino CORE taaorsm OMNES i ESAV reide SIT vaodd ISTE rinod
+
+f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+          aocodesmva OMNES codset SED DET DET des
+
+f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+          OMNES OMNES dedvet SED derarr OMNE SIN or

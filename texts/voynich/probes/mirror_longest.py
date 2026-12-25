@@ -9,7 +9,7 @@ import sys
 from collections import Counter, defaultdict
 
 from eyeball_lists import WORD_SPLIT
-from mirror_page import KEYS, read
+from mirror_page import KEYS, as_v, read
 from ring_mapping import latin_words
 from voynich_corpus import CORPUS, LINE, clean
 
@@ -49,10 +49,10 @@ def main():
     print(f"# key: {KEY}; Latin words of {MIN_LENGTH}+ letters inside the right-to-left runs\n")
     for word in sorted(hits, key=lambda w: (-len(w), -len(hits[w])))[:SHOWN]:
         locus, crosses, eva, reading = hits[word][0]
-        print(f"{word:14} {len(hits[word]):3}x  {'crosses a space' if crosses else 'inside a word':16} {locus:9} {reading}\n{'':38}{eva}")
+        print(f"{as_v(word):14} {len(hits[word]):3}x  {'crosses a space' if crosses else 'inside a word':16} {locus:9} {as_v(reading)}\n{'':38}{eva}")
     print(f"\n# control: letters shuffled inside each line, longest words found")
     for word in sorted(chance, key=lambda w: (-len(w), -len(chance[w])))[:15]:
-        print(f"{word:14} {len(chance[word]):3}x  {chance[word][0]}")
+        print(f"{as_v(word):14} {len(chance[word]):3}x  {chance[word][0]}")
 
 
 def count_lengths(runs_list, latin):
@@ -98,7 +98,7 @@ def all_long_words():
     print(f"\nall long words: real {sum(real_lengths.values())}, word-order-shuffled runs {sorted(order_totals)}")
     print(f"\nword            real  word-order-shuffled (mean)")
     for word, n in sorted(real_words.items(), key=lambda x: (-len(x[0]), -x[1], x[0])):
-        print(f"{word:14} {n:5} {control_words[word] / CONTROL_RUNS:8.1f}")
+        print(f"{as_v(word):14} {n:5} {control_words[word] / CONTROL_RUNS:8.1f}")
 
 
 if __name__ == "__main__":

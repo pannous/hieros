@@ -9,6 +9,7 @@ import sys
 from collections import Counter
 
 from mirror_longest import KEY, runs
+from mirror_page import as_v
 from ring_mapping import latin_words
 
 MIN_WORD, MIN_COUNT, MAX_WORD, SEED, CONTROL_RUNS, SAMPLE_PAGES = 3, 3, 14, 1, 5, ("f1r", "f38v", "f103r")
@@ -53,10 +54,10 @@ def main():
         left, pieces = cut("".join(readings), latin)
         leftovers.update(p for p in pieces if p.islower())
     print("\n# commonest leftover chunks (where the key gives no Latin)")
-    print(", ".join(f"{p} {n}" for p, n in leftovers.most_common(60)))
+    print(as_v(", ".join(f"{p} {n}" for p, n in leftovers.most_common(60))))
     for locus, eva, readings in all_runs:
         if locus.split(".")[0] in SAMPLE_PAGES:
-            print(f"\n{locus:9} {eva}\n{'':9} {' '.join(cut(''.join(readings), latin)[1])}")
+            print(f"\n{locus:9} {eva}\n{'':9} {as_v(' '.join(cut(''.join(readings), latin)[1]))}")
 
 
 if __name__ == "__main__":

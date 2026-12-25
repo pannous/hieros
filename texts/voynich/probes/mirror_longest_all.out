@@ -8,23 +8,23 @@ length  real  letters-shuffled  word-order-shuffled   (controls: mean of 20)
 all long words: real 38, word-order-shuffled runs [19, 23, 24, 27, 27, 27, 27, 28, 28, 28, 28, 29, 30, 31, 31, 32, 33, 35, 35, 37]
 
 word            real  word-order-shuffled (mean)
-eiusdem            1      0.1
+eivsdem            1      0.1
 minorem            1      0.3
-uester             8      4.8
+vester             8      4.8
 testes             7      5.1
-auerte             4      1.8
+averte             4      1.8
 nostra             2      0.2
-uestri             2      0.6
-aestus             1      0.6
+vestri             2      0.6
+aestvs             1      0.6
 asinos             1      0.6
-austri             1      0.1
+avstri             1      0.1
 cetera             1      0.1
-currus             1      0.4
+cvrrvs             1      0.4
 domino             1      0.5
-iuraui             1      0.0
+ivravi             1      0.0
 nocere             1      0.3
 oderat             1      0.6
 odisti             1      0.1
 reddet             1      0.2
-turrem             1      0.1
-uestem             1      0.3
+tvrrem             1      0.1
+vestem             1      0.3

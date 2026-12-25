@@ -68,6 +68,12 @@ Probe: `probes/mirror_page.py [folio]` → `probes/mirror_page_f44v.out`, `probe
 - Result (letters covered by Latin words; L / P / B shares, Latin 3.2 / 2.6 / 1.9 %): best key 21.4 % (0 / 0 / 0.1); f/p = L 20.7 % (L 1.5); n = P 18.1 % (P 4.8, too much); start d = B 21.0 % (B 3.0, D falls from 10.3 to 7.5); all three 17.0 %.  
 - Each candidate fills its letter share, none makes more Latin. Start-d = B is the cheapest (shares closer, coverage almost unchanged). The frequent words (daiin, aiin, ar, al, chedy) behave like whole-word signs and are the real gap.  
 
+## The commonest words as whole-word signs (sigla) (`probes/mirror_sigla.py` → `mirror_sigla.out`)  
+- The 12 commonest words (daiin, ol, chedy, aiin, shedy, ar, chol, or, s, chey, dar, qokeey) each tried as 33 Latin function words (et, in, est, non, qui, quod, omnes, tibi …), one word at a time, keeping the candidate that leaves the fewest letters outside Latin words.  
+- The choice is not specific: nearly every word picks qui, omnes, sed or tibi, with the runners-up within 1–2 %. These are the candidates that most easily glue onto neighbouring letters (quia, quid, omne + sin), not translations.  
+- Lines with these sigla (readings shown with v for u from now on, user's convenience): f38v.3 "QVI QVI ciod QVI etet QVI cvet SED"; f103r.7 "OMNES OMNES dedvet SED derarr OMNE SIN or"; f103r.4 "aocodesmva OMNES codset SED DET DET des". No sentence.  
+- Weakens: sigla for the frequent words on top of the mirror key, at least with Latin function words chosen this way.  
+
 ## Next  
 - Read a third page, chosen at random, with the best key untouched (no new tuning) and look for et / de- / -um / -us by eye.  
 - Decide the o/a split by place in the word instead of by sign.  
