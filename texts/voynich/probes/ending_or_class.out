@@ -1,0 +1,35 @@
+openings: gallows 13058  bench 11105  other 10881
+distance 1:
+   ending → opening                   +0.0483 bits, as high in 0/100 stirred texts
+   opening → opening                  +0.0086 bits, as high in 0/100 stirred texts
+   ending → opening, same opening     +0.0423 bits, as high in 0/100 stirred texts
+   opening → opening, same ending     +0.0025 bits, as high in 0/100 stirred texts
+   ending → opening, same body        +0.0170 bits, as high in 0/100 stirred texts
+distance 2:
+   ending → opening                   +0.0009 bits, as high in 3/100 stirred texts
+   opening → opening                  +0.0036 bits, as high in 0/100 stirred texts
+   ending → opening, same opening     -0.0000 bits, as high in 48/100 stirred texts
+   opening → opening, same ending     +0.0027 bits, as high in 0/100 stirred texts
+   ending → opening, same body        -0.0070 bits, as high in 100/100 stirred texts
+distance 3:
+   ending → opening                   -0.0012 bits, as high in 98/100 stirred texts
+   opening → opening                  +0.0006 bits, as high in 10/100 stirred texts
+   ending → opening, same opening     -0.0009 bits, as high in 93/100 stirred texts
+   opening → opening, same ending     +0.0009 bits, as high in 5/100 stirred texts
+   ending → opening, same body        -0.0035 bits, as high in 92/100 stirred texts
+
+Same body, other ending (50 bodies): gallows more after y in 47, bench more after n/r/l in 44
+   (ending alone)          next gallows  40% after -y (382),  25% after -n -r -l (1899);  next bench  35% /  34%
+   qok            󿐝󿐔󿐢      next gallows  28% after -y (122),  25% after -n -r -l (983);  next bench  34% /  48%
+   che            󿐌󿐏󿐆      next gallows  55% after -y (779),  27% after -n -r -l (316);  next bench  18% /  40%
+   ch             󿐌󿐏       next gallows  46% after -y (260),  23% after -n -r -l (747);  next bench  30% /  43%
+   she            󿐊󿐏󿐆      next gallows  61% after -y (660),  46% after -n -r -l (193);  next bench  16% /  30%
+   ok             󿐔󿐢       next gallows  34% after -y (70),  29% after -n -r -l (649);  next bench  36% /  40%
+   ot             󿐔󿐣       next gallows  38% after -y (80),  37% after -n -r -l (544);  next bench  29% /  32%
+   qokee          󿐝󿐔󿐢󿐆󿐆    next gallows  53% after -y (595),  14% after -n -r -l (22);  next bench  26% /  50%
+   sh             󿐊󿐏       next gallows  48% after -y (126),  36% after -n -r -l (340);  next bench  23% /  41%
+   qoke           󿐝󿐔󿐢󿐆     next gallows  51% after -y (367),  35% after -n -r -l (82);  next bench  26% /  46%
+   s              󿐊        next gallows   0% after -y (17),  16% after -n -r -l (370);  next bench  47% /  45%
+   qot            󿐝󿐔󿐣      next gallows  43% after -y (70),  31% after -n -r -l (308);  next bench  37% /  44%
+   k              󿐢        next gallows  33% after -y (27),  25% after -n -r -l (255);  next bench  48% /  40%
+   okee           󿐔󿐢󿐆󿐆     next gallows  51% after -y (250),  38% after -n -r -l (24);  next bench  22% /  42%

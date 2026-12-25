@@ -1166,6 +1166,32 @@ Same assumption. Probe: probes/codebook_numbers.py (report_marks) + .out. Questi
 - **Most of the link remains without the marks** (0.13 of 0.18). It sits between the ending and the body of the next word, e.g. r 󿐃 | a 󿐐, n 󿐁 | ch 󿐌󿐏. A code book by itself cannot make this, since the values know nothing of each other's spelling.  
 - Caveats: the number words have no endings like the Voynich's, so each of their last signs was given a Voynich role by frequency. Marks tied to only some of the number words were not tried; that would lower the distinct words, but also the link.  
 
+## ★ The ending itself goes with the next opening, not the kind of word  
+Probe: probes/ending_or_class.py + .out. Front marks taken off. After y 󿐗 the next stem tends to open with a gallows (k 󿐢 t 󿐣 p 󿐡 f 󿐠), after n 󿐁, r 󿐃, l 󿐚 with a bench (ch 󿐌󿐏 sh 󿐊󿐏, benched gallows). Do two kinds of word alternate, or does the ending decide?  
+
+| link, bits above stirred lines | next word | two words on | three |  
+|---|---|---|---|  
+| ending → opening | 0.048 | 0.001 | -0.001 |  
+| ending → opening, opening of the first word held fixed | 0.042 | 0.000 | -0.001 |  
+| opening → opening | 0.009 | 0.004 | 0.001 |  
+| opening → opening, ending held fixed | 0.003 | 0.003 | 0.001 |  
+
+- **It is the ending.** The link is gone two words on, and the kind of word adds almost nothing once the ending is known.  
+- **The same body with another ending changes the next word.** Of 50 bodies seen at least 15 times with each ending, the next word has more gallows after -y in 47, and more benches after -n, -r, -l in 44:  
+
+| body | next opens with a gallows: after -y / after -n -r -l | with a bench |  
+|---|---|---|  
+| che 󿐌󿐏󿐆 | 55 % / 27 % | 18 % / 40 % |  
+| ch 󿐌󿐏 | 46 % / 23 % | 30 % / 43 % |  
+| she 󿐊󿐏󿐆 | 61 % / 46 % | 16 % / 30 % |  
+| qoke 󿐝󿐔󿐢󿐆 | 51 % / 35 % | 26 % / 46 % |  
+| qok 󿐝󿐔󿐢 | 28 % / 25 % | 34 % / 48 % |  
+| ok 󿐔󿐢 | 34 % / 29 % | 36 % / 40 % |  
+
+- It is weak where the body is only a gallows with its mark (qok 󿐝󿐔󿐢, ok 󿐔󿐢, ot 󿐔󿐣 38 / 37 %), and strong after e 󿐆 and ch 󿐌󿐏.  
+- For any reading: the link belongs to the writing or the sound at the join, not to the values or meanings of the words. A number code book, or any word-for-word code, needs a second rule on top. A word stem should be read without the ending as well as without the front mark.  
+- Still open: the direction. The ending may pick the next opening, or the writer may already know the next word and choose the ending to suit it. For the front mark the word before decides (facts.md → "The prefix follows the ending before it"); a stem's first sign is harder to see as a free choice, so there the ending may be the part that gives way.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
