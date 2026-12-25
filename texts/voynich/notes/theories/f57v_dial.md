@@ -188,3 +188,13 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - the 1st "l" (place 3, value 2) is a different sign: a faint cross "+" without a loop, lighter ink than its neighbours; ZL normalizes it to l.  
   - run as seen: o · small curve [v:a] · + · 2 (r) · ʃ (m) · aiin · δ (d) · ıc (@170) · ɛ (c) · ꝑ (f) · 2 ([s:r]) · 9 (y) · ꝭ (l) · gallows (k) · Y (x) · ꝭ (l) · 2 (r) · big gallows (@171); line 5 ends "x [s:r] l" right before the o, so around the joint: … x r l | o v + r m …  
   - the pair l r stands at both ends of the run (+ r at the start, ꝭ r before @171): the end echoes the beginning, like qol at the joint of the outer ring. Then the 2² place is a closing echo, not a value.  
+
+### aiin = 32 = 2 + 30 (user, 2026-12-25)  
+- New inner-ring row: 1 5 2 4 8 32 3 13 16 9 12 15 20 7 6 = 153, with the tail l r @171 dropped as an echo.  
+- It holds the whole doubling chain 1 2 4 8 16 32. This matches Cologne weights in Lot: Lot 1, Unze 2, Vierding 4, half mark 8, Mark 16, Pfund 32.  
+- How the signs could give 32, added up:  
+  - a 󿐐 ≈ l 󿐚 = 2, its ring place;  
+  - n = 10, and each i adds 10, so iin = 30.  
+  - Hence an = 12, ain = 22, aiin = 32, aiiin = 42.  
+- Read backwards (n i i a), the order is tens then units, like XXXII or Hebrew לב (30 + 2 = 32, "heart").  
+- Open: earlier the user read a as 0 (an = 10). Here a = 2. Is 12 / 22 / 42 also plausible where these words occur?  
