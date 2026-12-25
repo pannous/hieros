@@ -1048,6 +1048,26 @@ Words written without a space and made only of these pieces: 75 words, 429 cases
 - **Against plain Latin syllables:** the same piece stands twice in a row in 46 cases (olol, arar, oror, alal), which Latin hardly ever does.  
 - **For the key (C):** read ar, al, or, ol as four units, each with one value, and ain, am as an ending of the whole word. Then try them by eye on f101v: 󿐔󿐃󿐐󿐃 orar, 󿐔󿐃󿐐󿐃󿐐󿐄 or-ar-am, 󿐔󿐚󿐐󿐃󿐐󿐁 ol-ar-an, 󿐐󿐃󿐔󿐄 ar-om.  
 
+## ★ At the line start only the front mark avoids the sign above, not the word behind it (2026-12-25)  
+
+Known before (`notes/grammar.md`, "Lines do not rhyme"): a line seldom opens with the sign that opens the line above (8.5 %, 16.2 % expected; the page's own lines dealt out anew). New here: where in the word this sits (one-off count by me, 2,616 pairs of lines, first lines of paragraphs left out). Front mark = 󿐝󿐔 qo-, 󿐔 o-, 󿐗 y-, 󿐉 d-, 󿐊 s-.  
+
+| the same as in the line above | found | expected | ratio |  
+|---|---|---|---|  
+| front mark (or none) | 15.1 % | 20.9 % | 0.72 |  
+| first sign of the body behind it | 13.0 % | 14.9 % | 0.87 |  
+| first two signs of the body | 8.0 % | 8.7 % | 0.91 |  
+| the whole body | 1.9 % | 1.9 % | 0.97 |  
+| the whole word | 0.6 % | 1.0 % | 0.58 |  
+
+- The body repeats below itself as often as chance; the word with its mark does not. So the same body does come twice, but with another mark: 󿐉󿐐󿐀󿐀󿐁 daiin over 󿐊󿐐󿐀󿐀󿐁 saiin (5 times, either way round), 󿐊󿐐󿐀󿐁 sain and 󿐉󿐐󿐀󿐁 dain (5), 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey and 󿐔󿐢󿐆󿐆󿐗 okeey (3), 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokaiin over 󿐗󿐢󿐐󿐀󿐀󿐁 ykaiin (2), 󿐉󿐊󿐏󿐆󿐉󿐗 dshedy and 󿐗󿐊󿐏󿐆󿐉󿐗 yshedy (2). 34 such pairs in all.  
+- **Reading (C):** at the line start the mark is chosen by looking at the sign above. So it carries little or nothing of its own there. This is the better argument for dropping it, which the page test left open.  
+- **One picture for all the rules of the last days (C):** the writer looks at the nearest sign already written, on the left inside a stretch, above at the start of a line, and lets it choose the opening of the next word.  
+- **For the key (C):** at line starts read only the body, also for qo- and o-: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey = 󿐔󿐢󿐆󿐆󿐗 okeey = keey.  
+- **Open:** s- may stand under s- (61 times, 60 expected), so not every mark follows the rule.  
+
+**a and o in labels** (11 pairs such as 󿐔󿐢󿐐󿐚 okal / 󿐔󿐢󿐔󿐚 okol, list of the main session): joining a and o makes 8 pairs of labels equal in 40 lists, 5.7 expected, no clear excess (`probes/list_rules.py`). Okal and okol name two of the 12 rim fields of f67v1, which speaks for keeping them apart, weakly.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
