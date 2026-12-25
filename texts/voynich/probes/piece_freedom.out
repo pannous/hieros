@@ -2,8 +2,13 @@ Voynich tokens (cut after l r y)     2431    376 first /   354 second halves  MI
                              commonest: kal+y 39  dal+y 28  kal+dy 20  al+y 19  tal+y 19  dal+dy 18  ar+y 18  dar+y 18  kol+dy 17  ar+al 16
 Latin Bible tokens, two syllables    2431    370 first /   385 second halves  MI 5.761  H(second) 7.47  join kept: net +0.557 =  7.5%   plain re-deal: net +2.008 = 26.9%
                              commonest: au+tem 69  su+per 58  eo+rum 38  qo+niam 36  si+cut 31  ter+ra 31  ter+ram 30  om+nes 28  ec+ce 27  mi+hi 24
+Latin Bible tokens, stem + ending    2431   1151 first /    22 second halves  MI 3.098  H(second) 3.99  join kept: net +0.260 =  6.5%   plain re-deal: net +0.697 = 17.5%
+                             commonest: qu+i 40  ei+us 32  aut+em 22  domin+us 22  de+us 21  tu+a 18  omn+es 17  terr+a 15  quoni+am 15  domin+e 14
 
-Voynich word types                   1527    376 first /   354 second halves  MI 3.555  H(second) 6.94  join kept: net -0.235 = -3.4%   plain re-deal: net -0.281 = -4.0%
-                             commonest: dy+tcheey 1  tchol+chy 1  chety+dar 1  tchal+ody 1  pchor+dy 1  tar+cheeg 1  keedar+am 1  tedy+kaiin 1  dl+y 1  tchy+ky 1
-Latin word types                     1527    520 first /   534 second halves  MI 6.330  H(second) 8.40  join kept: net -0.057 = -0.7%   plain re-deal: net -0.018 = -0.2%
-                             commonest: lu+xit 1  lu+pus 1  mil+le 1  le+vant 1  ma+num 1  col+lum 1  stel+lam 1  ho+rum 1  li+bet 1  plu+viæ 1
+  Voynich: different endings per common first half, mean 39.0 of 354: al(186):76  dal(147):45  kal(120):36  ar(110):34  chol(106):51  tal(78):36  tol(74):47  pol(68):43  dar(65):32  kol(62):29  sol(60):36  dy(54):36  tar(47):23  dol(44):35  shol(38):26
+  Latin stem + ending: different endings per common first half, mean 6.3 of 22: tu(77):11  qu(69):10  domin(66):6  me(59):10  su(38):11  de(34):4  ei(32):1  omn(30):5  fili(28):10  terr(25):3  aut(22):1  er(20):6  di(20):3  ill(19):9  man(16):4
+
+Voynich word types                   1527    376 first /   354 second halves  MI 3.555  H(second) 6.94  join kept: net -0.231 = -3.3%   plain re-deal: net -0.279 = -4.0%
+                             commonest: air+y 1  al+fshed 1  shdal+dy 1  pal+am 1  dar+or 1  py+keor 1  tody+dy 1  al+dam 1  tal+chdy 1  chol+shey 1
+Latin word types                     1527    513 first /   539 second halves  MI 6.298  H(second) 8.45  join kept: net -0.055 = -0.6%   plain re-deal: net -0.020 = -0.2%
+                             commonest: fe+rus 1  ur+geat 1  nup+tum 1  va+na 1  ut+rem 1  ob+vium 1  co+lunt 1  ter+tium 1  pa+riat 1  sy+riae 1

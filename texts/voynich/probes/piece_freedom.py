@@ -20,6 +20,8 @@ LATIN = Path(__file__).resolve().parent / "data" / "latin"
 VOWEL_GROUP = re.compile(r"[aeiouyæœ]+")
 ROUNDS = 50
 SEED = 17
+LATIN_ENDINGS = sorted("a ae am arum as is us i o um orum os em e es ibus it at et unt ant ent".split(), key=len, reverse=True)
+COMMON_STEMS = 15
 MIN_FIRST = 2  # signs (Voynich units) or letters (Latin) in the first half
 
 
@@ -56,6 +58,26 @@ def syllables_of_two(word):
 
 def latin_halves():
     return [h for w in latin_words() if (h := syllables_of_two(w)) and len(h[0]) >= MIN_FIRST]
+
+
+def latin_stem_endings():
+    """stem + longest ending from a fixed case/verb list, stems of at least MIN_FIRST letters (partner)"""
+    out = []
+    for w in latin_words():
+        ending = next((e for e in LATIN_ENDINGS if w.endswith(e) and len(w) - len(e) >= MIN_FIRST), None)
+        if ending:
+            out.append((w[:-len(ending)], ending))
+    return out
+
+
+def endings_per_stem(name, pairs):
+    endings = defaultdict(Counter)
+    for a, b in pairs:
+        endings[a][b] += 1
+    common = sorted(endings, key=lambda a: -sum(endings[a].values()))[:COMMON_STEMS]
+    mean = sum(len(endings[a]) for a in common) / len(common)
+    print(f"  {name}: different endings per common first half, mean {mean:.1f} of {len(set(b for _, b in pairs))}: " + "  ".join(
+        f"{a}({sum(endings[a].values())}):{len(endings[a])}" for a in common))
 
 
 def mutual_information(pairs):
@@ -102,6 +124,12 @@ def main():
     n = min(len(voynich), len(latin))
     report("Voynich tokens (cut after l r y)", rng.sample(voynich, n), rng)
     report("Latin Bible tokens, two syllables", rng.sample(latin, n), rng)
+    stems = latin_stem_endings()
+    sample_v, sample_s = rng.sample(voynich, n), rng.sample(stems, n)
+    report("Latin Bible tokens, stem + ending", sample_s, rng)
+    print()
+    endings_per_stem("Voynich", sample_v)
+    endings_per_stem("Latin stem + ending", sample_s)
     voynich_types, latin_types = sorted(set(voynich)), sorted(set(latin))
     n = min(len(voynich_types), len(latin_types))
     print()
