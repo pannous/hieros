@@ -36,7 +36,10 @@ only.
 letter after), forwards and with each word backwards. Read by eye only.
 --skeleton: a scribe dropping vowels (abbreviation): each item read with the ring, shifted and unshifted, all vowel
 letters and marks dropped, and the most common Latin words (Vulgate pages in data/latin) with the same consonant
-skeleton listed beside it, forwards and backwards. Candidates to read by eye, not a score."""
+skeleton listed beside it, forwards and backwards. Candidates to read by eye, not a score.
+--mirror-ring: the lead from --skeleton: the front mark (qo, o, y) dropped, the word reversed, every sign from the
+shifted ring with o/a as U (their ring letter) or as A, e/h silent, i as i; also with the final y dropped as a stop
+mark. Read by eye only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -371,6 +374,25 @@ def skeleton():
                     print(f"{number:3} {' '.join(shown):60} {' '.join(words)}")
 
 
-MODES = {"--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+MIRROR_RING_TABLES = {"o/a = U": SCHEMA_SHIFTED | {"e": "", "h": ""},
+                      "o/a = A": SCHEMA_SHIFTED | {"o": "A", "a": "A", "e": "", "h": ""}}
+
+
+FINAL_Y = re.compile(r"(?<=.)y$")
+
+
+def mirror_ring():
+    for (name, table), drop_y in [(t, d) for d in (False, True) for t in MIRROR_RING_TABLES.items()]:
+        print(f"\n# shifted ring, front mark dropped, reversed, {name}{', final y dropped' if drop_y else ''}")
+        for title, folio, numbers in SCHEMA_LISTS:
+            print(f"\n## {title}")
+            for number, locus, words in lines(folio, numbers):
+                if len(words) <= 20:
+                    read = [schema_spell(FRONT_MARK.sub("", FINAL_Y.sub("", w) if drop_y else w)[::-1], table).lower()
+                            for w in words]
+                    print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
+
+
+MODES = {"--mirror-ring": mirror_ring, "--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
