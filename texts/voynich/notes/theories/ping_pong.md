@@ -494,6 +494,23 @@ Observed / expected among all next words inside lines:
 - The fit is poor: the Italian d belongs to a handful of small words *before* the gap (e, a, o, se, che), the Voynich 󿐉 stands at the head of the *following* word, after any ending, and also after a drawing or at line start, where there is no vowel before it.  
 - German: inside words Old High German fills such gaps with h or w (bluoan, bluohan, bluowen); Alemannic dialects today put a consonant between words, as in "wo ich" ([Freiburg slides, 2010](https://www.frias.uni-freiburg.de/de/das-institut/archiv-frias/school-of-lili/veranstaltungen/Dateien_Veranstaltungen/szcz1)). No medieval written case between words found.  
 
+## After a consonant ending: Latin wants a consonant, not a vowel  
+The main session found (`probes/shunned_openings.py`) that words after 󿐁 -n, 󿐃 -r, 󿐄 -s all shun 󿐝󿐔 qo-, the gallows, 󿐚 l- and 󿐃 r-, and favour 󿐔 o-, 󿐗 y-, 󿐌󿐏 ch-, 󿐊󿐏 sh-; it read this as "consonant endings call vowel-like openings". Do real syllables do that? (`probes/coda_and_onset.py`, observed / expected of the next opening after a syllable in n, r or s)  
+
+| text | vowel | stop (p b t d c g q) | l, r | s | m, n |  
+|---|---|---|---|---|---|  
+| chant Latin (editors' syllables) | 0.90 | 1.29 | 0.37 | 1.22 | 0.71 |  
+| … inside one word | 0.06 | 1.79 | 0.30 | 1.57 | 0.51 |  
+| … across a word edge | 1.01 | 1.01 | 0.90 | 0.98 | 1.03 |  
+| prose Latin | 0.80 | 1.37 | 0.20 | 1.76 | 0.71 |  
+| Bavarian | 0.92 | 1.09 | 0.56 | 1.19 | 0.92 |  
+
+- **The other way round:** inside a word a consonant before a vowel belongs to the next syllable (ho-mi-nis), so a syllable that does end in n, r, s is followed by a consonant. After it stops are *favoured* and vowels are *shunned*.  
+- **One match:** l- and r- are shunned after n, r, s in all three texts (0.20–0.56), as 󿐚 l- (0.18–0.24) and 󿐃 r- (0.10–0.24) are in the Voynich.  
+- Across word edges Latin and Bavarian have almost no preference (0.9–1.1). A strong rule such as the Voynich's looks like the inside of words, or like a rule of writing.  
+- So if words are syllables and -n, -r, -s are consonants, the shunned gallows and qo- should not be stops but **vowel openings** (or l, r), and the favoured ch-, sh-, cth- consonants. If the gallows are stops (F, M, P … as in the ring readings), the syllable reading of this rule is weakened.  
+- Limits: in prose Latin and Bavarian our splitter itself forbids vowels, l, r and h after a closed syllable inside a word (hence exact zeros); the chant texts are split by editors and carry the argument.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
