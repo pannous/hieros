@@ -310,3 +310,21 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - The only lift (shifted, backwards, +3) most likely comes from the known -y → qo- junction (R·T reversed gives TR), as in the gap_vowels test.  
 - Eyeballed sample lines (f1r, f38v, f75r, f103r): skeletons only (CBS, FTR, BSCM), no Latin sentence.  
 - Caveat: 3-consonant skeletons are so loose that half of any line is covered. A test with a stricter vocabulary may still be worth a try.  
+
+## Ring signs as Hebrew letters, lines read backwards (night shift, 2026-12-25)  
+- Idea, after hebrew.md: each ring place takes the Hebrew letter behind Isidore's Greek list, by position or by value.  
+  - o, a are read as the vowel letters ו and א, i as י, n as נ; e/h are dropped as pointing.  
+  - Hebrew runs right to left, so a left-to-right copy would turn each line backwards.  
+- Test: `probes/hebrew_reading.py`. Lines are joined, read both ways, and cut into words of a Hebrew text (probes/data/hebrew.txt, 1,992 words of 3+ letters). Control: the same line with its words shuffled.  
+- Results: no lift for any key in either direction.  
+
+  | key | forwards | words shuffled | backwards | words shuffled |  
+  |---|---|---|---|---|  
+  | by position | 21.2 % | 21.6–21.8 % | 18.0 % | 17.8–17.9 % |  
+  | by value | 20.4 % | 20.6–20.7 % | 13.2 % | 14.3–14.4 % |  
+  | by position, p = kaf | 21.6 % | 22.0 % | 17.9 % | 17.8–18.0 % |  
+
+- Eyeballed: only stray אור, שני, רבו, no sentence.  
+- Caveats:  
+  - The reference text is modern Hebrew (Wikipedia on astronomy), not biblical or medieval.  
+  - The mapping of e/h, o/a and k (vav or zayin) is a guess.  

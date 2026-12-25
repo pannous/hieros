@@ -1,6 +1,5 @@
 The Hebrew has to go through Greek. If you count Hebrew letters straight on from aleph, @169 lands on ט tet, not lamed. So the alignment must skip those letters, as the Greek list does.  
 
-
 place 	sign 	EVA 	Hebrew by position 	Hebrew by value 	Phoenician look-alike / remark  
 0/1 	󿐔 	o 	wrap: ת tav, or א as a silent start 	Φ 500 = ך final kaf 	𐤏 ayin is a plain circle  
 1/2 	󿐚 	l 	א aleph "ox" 	1 	𐤀 ox head, a tilted α  
@@ -15,19 +14,21 @@ place 	sign 	EVA 	Hebrew by position 	Hebrew by value 	Phoenician look-alike / r
 10/11 	󿐣 	t 	מ mem "water" 	40 	𐤌 zigzag M ≈ מ ≈ 󿐣  
 11/12 	󿐃 	r 	נ nun "fish" 	50 	𐤍 snake  
 final 	󿐁 	n 	ן final nun 	50 / 700 	a long i-stroke  
-12/13 	󿑪 	@170 	ע ayin "eye" 	70 	𐤏 circle, 𓁹  
+12/13 	󿑪 	@170 	ע ayin "eye" 	70 	𐤏 𓁹 vs 󿐔  
 13/14 	󿑫 	@171 	פ pe "mouth" 	80 (ף 800 final) 	𐤐  ≈ 󿐡 again! ☑  
 14/15 	󿐗 	y 	ר resh "head" 	ק qof 100 	both 9-like: 𐤓 resh, 𐤒 qof, ϙ  
 15/16 	󿐅/󿐌 	c 	ש shin "tooth" 	ר resh 200 	Greek lunate C; כ kaf is a mirrored C  
-16/17 	󿑀≈󿐝 	@172 	ת tav "mark", the last letter 	ש shin 300 	𐤕 × / +; the Y shape = Υ upsilon, which comes from vav: the U of T/U  
+16/17 	󿑀≈󿐝 	@172 	ת tav "mark", the last letter 	ש shin 300 	𐤕 × / +  
 10× 	󿐀 	i 	י yod 	10 	"jot", the smallest stroke  
+
+󿑀≈󿐝 ; the Y shape = Υ upsilon, which comes from vav: the U of T/U  
 
 ## Second way: Hebrew counted straight on, place number = letter number  
 No skipping: the nth ring place gets the nth Hebrew letter (א1 ב2 ג3 ד4 ה5 ו6 ז7 ח8 ט9 י10 כ11 ל12 מ13 נ14 ס15 ע16 פ17). The place column has two numbers, so there are two variants: o = 0 (l is aleph) and o = 1 (o is aleph).  
 
 | place | sign | EVA | o = 0: Hebrew | value | o = 1: Hebrew | value |  
 |---|---|---|---|---|---|---|  
-| 0/1 | 󿐔 | o | (start, or wrap: פ / ת) | 0 | א aleph | 1 |  
+| 0/1 | 󿐔 | o | start/wrap פ / ת | 0 | א aleph | 1 |  
 | 1/2 | 󿐚 | l | א aleph | 1 | ב bet | 2 |  
 | 2/3 | 󿐉 | d | ב bet | 2 | ג gimel | 3 |  
 | 3/4 | 󿐃 | r | ג gimel | 3 | ד dalet | 4 |  

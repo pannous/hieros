@@ -1,0 +1,73 @@
+1992 Hebrew words of 3-9 letters seen 3+ times
+
+# by position (p = pe), forwards: real 21.2 %, words shuffled 21.6-21.8 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            [כאשר] נ ר ו א א א ג א מ א [יינ] נ ו א נ ו [גרשמ] ג נ ר ו ו ג נ ו א ב ר
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            נ ו ג ר ש ו א ג ו ג ר ו א י ג ש מ א [יינ] נ א ג א נ ש מ א ג ש מ א ג ב א נ
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            ת ו ו ר ו ו ג ב א [יינ] ו ו ר ו ר ב א [יינ] ב א י ג ב א [יינ] נ
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            [בנו] ג ת ו מ א ג ש ב ר נ ר ת ו [ואינ] ש ש ו ר ב [רומ] [רמב] [ראש] ב ר
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            ר ש ב ר ת ו ו ב ר ו ו ב ר ת ו ו ר ו ו ר ש ב א ג ו א א ו מ ר ש ב א ג א א ר
+
+# by position (p = pe), line backwards: real 18.0 %, words shuffled 17.8-17.9 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            ר ב א ו נ ג ו ו ר נ ג מ ש ר ג ו נ א ו נ נ י י א מ א ג א א [אור] נ ר ש א כ
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            נ א ב ג א מ ש ג א מ ש נ א ג א נ נ י י א מ ש ג י [אור] ג ו ג א ו ש ר ג ו נ
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            נ נ י י א ב ג י [אבנ] י י א [ברור] ו ו נ י י א ב ג ו ו ר ו ו ת
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            ר ב [שאר] ב מ ר מ ו ר ב ר ו ש [שני] א ו ו ת ר נ ר ב ש ג א מ ו ת ג ו נ ב
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            ר א א ג א ב ש ר מ ו א א ו ג א ב ש ר ו ו ר ו ו ת [רבו] ו [רבו] ו ת ר ב ש ר
+
+# by value (p = pe), forwards: real 20.4 %, words shuffled 20.6-20.7 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            כ א ר ק נ ק ו א א א ג א מ א [יינ] נ ו א נ ו ג ק ר מ ג נ ק ו ו ג נ ו א ב ק
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            נ ו ג ק ר ו א ג ו ג ק ו א י ג ר מ א [יינ] נ א ג א נ ר מ א ג ר מ א ג ב א נ
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            ש ו ו ק ו ו ג ב א [יינ] ו ו [קוק] ב א [יינ] ב א י ג ב א [יינ] נ
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            [בנו] ג ש ו מ א ג ר ב ק נ ק ש ו [ואינ] ר ר ו ק ב ק ו מ ק מ ב ק א ר ב ק
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            ק ר ב ק ש ו ו ב ק ו ו ב ק ש ו ו ק ו ו ק ר ב א ג ו א א ו מ ק ר ב א ג א א ק
+
+# by value (p = pe), line backwards: real 13.2 %, words shuffled 14.3-14.4 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            ק ב א ו נ ג ו ו ק נ ג מ ר ק ג ו נ א ו נ נ י י א מ א ג א א א ו ק [נקרא] כ
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            נ א ב ג [אמר] ג [אמר] נ א ג א נ נ י י [אמר] ג י א ו ק ג ו ג [אור] ק ג ו נ
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            נ נ י י א ב ג י [אבנ] י י א ב [קוק] ו ו נ י י א ב ג ו ו ק ו ו ש
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            ק ב ר א ק ב מ ק מ ו ק ב [קור] ר נ י א ו ו ש ק נ ק [ברג] א [מושג] ו נ ב
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            ק א א ג א ב ר ק מ ו א א ו ג א ב ר ק ו ו ק ו ו ש ק ב ו ו ק ב ו ו ש ק ב ר ק
+
+# by position (p = kaf), forwards: real 21.6 %, words shuffled 22.0-22.0 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            [כאשר] נ ר ו א א א ג א מ א [יינ] נ ו א נ ו [גרשמ] ג נ ר ו ו ג נ ו א ב ר
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            נ ו ג ר ש ו א ג ו ג ר ו א י ג ש מ א [יינ] נ א ג א נ ש מ א ג ש מ א ג ב א נ
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            ת ו ו ר ו ו ג ב א [יינ] ו ו ר ו ר ב א [יינ] ב א י ג ב א [יינ] נ
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            [בנו] ג ת ו מ א ג ש ב ר נ ר ת ו [ואינ] ש ש ו ר ב [רומ] [רמב] [ראש] ב ר
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            ר ש ב ר ת ו ו ב ר ו ו ב ר ת ו ו ר ו ו ר ש ב א ג ו א א ו מ ר ש ב א ג א א ר
+
+# by position (p = kaf), line backwards: real 17.9 %, words shuffled 17.8-18.0 %
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            ר ב א ו נ ג ו ו ר נ ג מ ש ר ג ו נ א ו נ נ י י א מ א ג א א [אור] נ ר ש א כ
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            נ א ב ג א מ ש ג א מ ש נ א ג א נ נ י י א מ ש ג י [אור] ג ו ג א ו ש ר ג ו נ
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            נ נ י י א ב ג י [אבנ] י י א [ברור] ו ו נ י י א ב ג ו ו ר ו ו ת
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            ר ב [שאר] ב מ ר מ ו ר ב ר ו ש [שני] א ו ו ת ר נ ר ב ש ג א מ ו ת ג ו נ ב
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            ר א א ג א ב ש ר מ ו א א ו ג א ב ש ר ו ו ר ו ו ת [רבו] ו [רבו] ו ת ר ב ש ר
