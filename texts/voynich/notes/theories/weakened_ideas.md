@@ -62,3 +62,6 @@ Latin and Megenberg written with 15 vowel+consonant signs, spaces dropped, cut a
 
 ## Lossy writing (part of each word) as the source of the repeats (2026-12-25)  
 Latin and Megenberg reduced to first letter, first+last, consonant skeleton, vowels only, first or last syllable, length+first letter, syllables, first letter of each syllable (`probes/lossy_repeats.py`): neighbours stay below stirred order (ratio 0.15-0.88). Only the word ending repeats a little above chance (Latin 1.20, Bavarian 1.09: agreement of case endings); the Voynich has 2.4. Weakened; a cipher word that mostly writes the ending, or a slowly changing key state, is the remaining way to get repeats.  
+
+## Words of a line sorted (table or list order) (2026-12-25)  
+Partner's idea. Up/down/equal of neighbouring words inside a line by length, gallows, e-strokes, final y, qo-, alphabet (`probes/line_order.py`): all within 1-3 points of stirred order. Not sorted.  
