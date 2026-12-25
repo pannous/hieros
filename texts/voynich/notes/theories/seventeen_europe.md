@@ -230,8 +230,16 @@ All signs have a home, ch/sh, eee and iin count as one letter. Eight random line
 
 Result: no readable sentence, neither to the user's eye nor to Claude's. Weakened as a plain letter-for-letter cipher; the ring link itself is untouched.  
 
-- Shift alone, forwards and backwards (`probes/ring_isidore_cipher.out`): only short words, e.g. backwards 󿐝󿐚󿐉 qol = AUT. Other turns of the ring give as many or more word hits.  
+- Shift alone, forwards and backwards (`probes/ring_isidore_cipher.out`): only short words, e.g. backwards 󿐝󿐔󿐚 qol = AUT. Other turns of the ring give as many or more word hits.  
 - Shift plus ordinary Latin handwriting, e = E, i strokes = I/N/M, final y = -US (`probes/ring_abbreviations.out`): 31 different Latin words, the most of the 17 turns (next 27), e.g. saiin NUM, raiin CUM, chaiin SUM, choty SUMUS, qoaiin TUUM. By word count other turns do better. The rules put -UM and -US there by themselves.  
 - Keeping only every 2nd or 3rd letter, or fixed letters of each word (`probes/ring_skip.out`): nothing readable. Every 3rd does a little better than every 2nd.  
 - Why it stays gibberish: words end almost only in y, n, r, l, so any one-to-one reading ends nearly every word in the same four letters.  
 - Still open: the ring wavers at places 9 (󿐠/󿐡) and 16 (󿐅/󿐌). With the shift these are I/Κ and S/C, two lines where the Latin and Greek letters differ. Idea: a composite sign = Latin and Greek letter merged. The Latin-Greek difference has not been tried as part of the cipher.  
+
+### What the cipher recipe still lacks (2026-12-25)  
+
+- **SC was not applied.** So far 󿐌, 󿐆, 󿐏 and the pairs ch, sh were all read as one S; the user's S/C ("SC!") for place 16 is still to be used. Gallows were read from the ring (k = F, t = M, f/p = I), so cth became SMS.  
+- **Four letters have no sign in running text** (turn 1): D (󿐛 v), E (󿐜 x), L (@169), O (@170). v and x are nearly absent from the text and the two special signs never occur there. Latin cannot do without E, O and L.  
+- **Two letters are overloaded:** 󿐔 o + 󿐐 a = U make 24 % of the signs, 󿐌 c/ch + 󿐆 e + 󿐏 h = S make 22 %. Splitting them (a apart from o, e apart from c) frees signs for missing letters.  
+- **Which alphabet does the shift run through?** Isidore says "pro z … a a", so his cipher runs A to Z, not through the 17 letters. With 23 letters (17 + H K Q X Y Z) the shift needs signs for H, K, Q, X, Y, Z, which the ring does not have; I would be written with the K sign, U with the X sign. The signs without a ring place (a, e, i, n, s, q, h) are candidates.  
+- **Evidence for the steps:** the shift rests on the ring (sign 10 looks like L + Λ of line 9) and on Isidore. Backward writing rests only on Isidore's "some also write words backwards".  
