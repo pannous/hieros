@@ -1008,6 +1008,18 @@ Share found bare in the middle of lines on the same page, against other pages of
   - **Limits:** one Latin text; the automatic cut also makes false stems (tu, qu, me), which are tied to few endings and raise the Latin figure. Compounding languages not yet compared.  
 - **The ending reaches only the start of the next word** (main session, `probes/shift_reach.py`, words without prefix): sign 1 0.16 bits, sign 2 0.10, sign 3 0.06, sign 4 0.04, last sign 0.01. That speaks against a cipher where the word before shifts every letter of the next one, and for a joining rule at the opening.  
 
+## ★ The 17 rays of f67v1 never repeat a word (2026-12-25)  
+
+A check on the idea "ten commandments + seven" for the rays (main session, `f67v_17_rays.md`; one-off counts by me).  
+
+- **57 words in the 17 rays, all different.** Stretches of 57 words from the running text repeat 8.6 words on average; only 0.6 % repeat none. Other radial texts of like length do repeat: f69r 13 of 66, f69v 4 of 33, f68r3 3 of 42.  
+- **Against the commandments in catechism wording:** "non" stands in 8 of the 10, "tui" in 3, "proximi" and "concupisces" in 2. In rays 1-10 no word comes back and no two rays open with the same word. A key by which one Latin word always gives one Voynich word is then ruled out for this list.  
+- **What stays:** a short verse form avoids "non". A Latin-Italian catechism has "Unum crede (cole) Deum, ne(c) iures vana per ipsum …" ([article](https://revistas.agustinosvalladolid.es/index.php/estudio/article/download/516/498); seen only as a search excerpt, the site refused the download). There "parentes" may stand for father and mother, which would cost ray 4 its twin argument. The full wording is still to be found.  
+- **The number itself is good:** Augustine's 17 = 10 commandments + 7 gifts of the Spirit is well known. But the one diagram collection checked keeps tens and sevens apart: [Beinecke MS 416](https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms416.htm) (Germany, 13th/14th c.) has a wheel of sevens on f. 2v and a table of the commandments on f. 4v.  
+- **The twin ray:** 󿐌󿐏󿐔󿐌󿐢󿐏󿐆󿐗 chockhey 󿐌󿐏󿐔󿐌󿐢󿐏󿐗 chockhy is one of three rays with near-twins (ray 2 󿐌󿐏󿐆󿐔󿐉󿐗 cheody 󿐌󿐏󿐆󿐢󿐗 cheky, ray 11 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey 󿐔󿐚󿐔󿐢󿐆󿐆󿐗 olokeey), though the closest of them.  
+- **p in rays 7, 9, 10:** a real pattern of the page, but seen after the fact; many other groups of three rays would also have found a story.  
+- **Reading (C):** a text without repeats is what a **list of names or of different things** gives, or a writer who varies on purpose. Sentences with small words (non, et, in) do not fit, unless small words are left out or fused into the next word.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
