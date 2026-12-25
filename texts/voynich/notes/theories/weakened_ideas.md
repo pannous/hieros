@@ -65,3 +65,6 @@ Latin and Megenberg reduced to first letter, first+last, consonant skeleton, vow
 
 ## Words of a line sorted (table or list order) (2026-12-25)  
 Partner's idea. Up/down/equal of neighbouring words inside a line by length, gallows, e-strokes, final y, qo-, alphabet (`probes/line_order.py`): all within 1-3 points of stirred order. Not sorted.  
+
+## Open/close markers around filler (Milan 1483 trick) (2026-12-25)  
+Runs of 3+ near-copies (window 3 lines, `probes/copy_runs.py`): no word stands before or after them notably often; the best lifts (oiin 6.3, chedar 3.7) rest on 4-16 cases. Weakened. Same probe: new words are 57 % of the first line of a paragraph, then flat at 39-44 % from line 2 on (a new paragraph brings new words, then the pool stays steady).  
