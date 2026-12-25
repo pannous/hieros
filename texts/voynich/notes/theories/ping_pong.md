@@ -790,6 +790,20 @@ Transcription ZL 3b, line f57v.3; copy A starts at 10:30. Variants found by the 
 - **The upright at about 304°:** very pale and thin, not 󿐀 i (main session). In the enlarged picture I see perhaps two faint parallel lines, less than 1° apart; they may mark the start of the circle, or be ruling or a fold of the skin.  
 - **Consequence:** 󿐠/󿐡 at place 9 can be one letter in two forms. That is one more case for asking whether f and p differ at all.  
 
+## ★ Are 󿐠 f and 󿐡 p one letter in two forms? The word does not choose between them  
+The ring writes 󿐠 and 󿐡 on the same place (9). Test in running text: `probes/gallows_frames.py` + `.out` (paragraph text, 1867 words with one f or p, f 21 %).  
+
+- **Idea:** two letters change the word, so each word would have its own share of f and p. Two forms of one letter do not care about the word.  
+- **Result for f/p:** the share is the same from word to word, as if drawn at random inside each page (as uneven by chance in 37 % of shuffles). Examples: 󿐔󿐡󿐌󿐏󿐆󿐉󿐗 opchedy 11 % f, 󿐡󿐌󿐏󿐆󿐉󿐗 pchedy 20 %, 󿐝󿐔󿐡󿐌󿐏󿐆󿐉󿐗 qopchedy 22 %.  
+- **Control k/t:** here the word matters strongly (none of 2000 shuffles): 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey 88 % k, 󿐔󿐢󿐐󿐚 okal 52 %. Cut down to as few words as f/p has, k/t still shows it in 98 of 100 samples. So the test could have seen it.  
+- **The sign after** does not matter for f/p either (12 %).  
+- **The sign before does** (none of 2000 shuffles): f 47 % after 󿐚 l, 37 % after 󿐆 e, but 19 % after 󿐔 o and 17 % at the word start. With k/t the same two signs raise k: 91 % after 󿐚 l, 70 % after 󿐆 e, against 63 % on average.  
+- **Reading (C):** f and p look like one letter whose form depends on the sign written just before. A letter form that changes with its left neighbour is known from ordinary handwriting (round r after o). Open: after l and e the plain left leg (󿐠, 󿐢) is preferred over the looped one (󿐡, 󿐣), so the loop itself may be the thing that changes, in both pairs.  
+- **Against the swap count as proof** (main session, `probes/gallows_swap.py`): in all text p→f gives 14 % words, t→f 9 %. But f and p stand mostly on paragraph-first lines, and there it is 15 % against 14 %. In the other direction a lead stays: f→p 36 %, t→p 26 %.  
+- **Hands and pages:** all five hands use both forms (f 18–33 %), and so do languages A (25 %) and B (21 %). Pages differ a little more than chance (chi-square 135 at 74 degrees of freedom, 75 pages with 8 or more), but none of these pages uses f only. So it is not a habit of one writer.  
+- **Limits:** the word test sees only word frames that occur 5 times or more; the words with 󿐚 l or 󿐆 e before the gallows are mostly rarer. Two letters with the same job and the same company would look the same.  
+- **Status:** candidate, supported.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  

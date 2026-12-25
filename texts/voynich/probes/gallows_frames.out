@@ -1,0 +1,36 @@
+
+## f or p, paragraph-first lines: 1499 words, f 21%
+  frame: spread 47.6, shuffled mean 51.1, share as large 0.6235
+    o_chedy 5/46 11%, qo_chedy 8/34 24%, o_chey 3/26 12%, _chedy 6/26 23%, o_chdy 3/18 17%, qo_chdy 3/16 19%, _ol 3/15 20%, o_chy 2/13 15%, _chor 1/12 8%, qo_chy 0/10 0%, y_chedy 0/10 0%, _cheol 1/9 11%, c_hol 2/9 22%, o_y 2/9 22%
+  sign before: spread 56.3, shuffled mean 13.8, share as large 0.0000
+    o 96/531 18%, ^ 81/515 16%, c 44/168 26%, y 20/82 24%, e 29/77 38%, l 30/66 45%, h 4/24 17%, i 4/12 33%, d 0/7 0%, a 0/5 0%, r 1/5 20%, s 1/3 33%, q 1/2 50%, ; 0/1 0%
+  sign after: spread 7.9, shuffled mean 8.8, share as large 0.5200
+    c 137/705 19%, o 48/236 20%, h 44/178 25%, a 35/160 22%, s 17/81 21%, y 19/74 26%, $ 8/32 25%, d 2/31 6%, e 1/2 50%
+
+## f or p, all paragraph text: 1867 words, f 21%
+  frame: spread 70.9, shuffled mean 67.9, share as large 0.3725
+    o_chedy 6/55 11%, _chedy 9/45 20%, qo_chedy 9/40 22%, o_chey 3/31 10%, o_chdy 5/23 22%, _ol 3/21 14%, qo_chdy 3/19 16%, c_hy 7/18 39%, c_hol 4/17 24%, o_chy 4/17 24%, _chor 3/15 20%, o_ar 6/14 43%, qo_chy 0/13 0%, y_chedy 1/13 8%
+  sign before: spread 62.8, shuffled mean 12.6, share as large 0.0000
+    o 119/631 19%, ^ 105/624 17%, c 64/261 25%, e 38/102 37%, y 22/95 23%, l 36/76 47%, h 6/33 18%, i 6/18 33%, d 0/7 0%, a 0/6 0%, r 1/5 20%, s 2/4 50%, ; 0/2 0%, q 1/2 50%
+  sign after: spread 15.8, shuffled mean 10.0, share as large 0.1155
+    c 167/852 20%, h 66/275 24%, o 53/271 20%, a 57/216 26%, s 17/89 19%, y 21/83 25%, $ 15/44 34%, d 2/31 6%, e 1/4 25%, i 0/1 0%, m 1/1 100%
+
+## k or t, paragraph-first lines: 2817 words, k 55%
+  frame: spread 196.3, shuffled mean 118.5, share as large 0.0000
+    qo_edy 49/78 63%, qo_eedy 43/59 73%, qo_aiin 33/53 62%, qo_eey 38/49 78%, o_edy 16/46 35%, qo_ar 26/45 58%, qo_ain 31/44 70%, o_eey 23/42 55%, qo_y 18/41 44%, o_aiin 18/39 46%, qo_al 25/37 68%, o_eedy 19/36 53%, o_ar 14/33 42%, o_y 10/31 32%
+  sign before: spread 139.0, shuffled mean 17.0, share as large 0.0000
+    o 783/1504 52%, ^ 275/545 50%, l 208/239 87%, c 98/203 48%, y 59/135 44%, e 57/84 68%, h 30/55 55%, i 9/14 64%, a 9/10 90%, d 9/10 90%, q 7/8 88%, s 3/4 75%, r 3/3 100%, ; 1/2 50%
+  sign after: spread 70.9, shuffled mean 32.4, share as large 0.0005
+    e 553/885 62%, a 372/613 61%, c 192/425 45%, o 131/289 45%, h 100/207 48%, y 107/199 54%, s 71/153 46%, $ 16/24 67%, d 2/10 20%, i 4/6 67%, l 4/6 67%
+
+## k or t, all paragraph text: 15688 words, k 63%
+  frame: spread 1652.0, shuffled mean 553.1, share as large 0.0000
+    qo_eedy 307/383 80%, qo_edy 276/363 76%, o_aiin 204/345 59%, qo_aiin 265/344 77%, qo_eey 303/344 88%, qo_ain 279/339 82%, o_eey 159/267 60%, o_al 134/259 52%, qo_al 191/250 76%, o_ar 123/249 49%, o_edy 109/249 44%, qo_y 146/233 63%, o_ain 136/230 59%, qo_ar 157/220 71%
+  sign before: spread 627.0, shuffled mean 46.1, share as large 0.0000
+    o 5472/8629 63%, ^ 1174/2082 56%, c 881/1794 49%, y 603/1110 54%, l 968/1061 91%, e 392/558 70%, h 192/279 69%, i 34/57 60%, a 26/33 79%, d 24/29 83%, q 20/21 95%, s 16/17 94%, r 8/9 89%, ; 5/8 62%
+  sign after: spread 485.3, shuffled mean 103.5, share as large 0.0000
+    e 3529/4939 71%, a 2829/4248 67%, c 947/1835 52%, h 896/1789 50%, o 630/1205 52%, y 651/1083 60%, s 198/362 55%, $ 79/139 57%, l 30/40 75%, d 11/26 42%, i 11/16 69%, @ 3/3 100%, u 0/1 0%, g 1/1 100%
+
+## Could so few words show it? k/t cut down to f/p, all paragraph text
+  k as the rare sign: word effect found in 98 of 100 samples of 1867
+  t as the rare sign: word effect found in 98 of 100 samples of 1867
