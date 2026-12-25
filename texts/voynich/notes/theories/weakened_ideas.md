@@ -202,3 +202,9 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - Best by eye, sounds with y silent: f70v2 otar → rum, otal / otaly / otol → lum, otaldy / otald → blum, otalar → rulum, otarar → rurum, oteosal → lunum; f67v1 rim ochodare → **rubus**, odor → rub; rays "sf bus fs", "fsus fsus", "lufrum nr rub", daiin → niub. Prefix variant: otar → reum, otaldy → ebadum, otal → adum.  
 - Against: the labels give Latin-shaped endings with no Latin stem (lum, blum, rulum, luf, buf); 󿐢 k = F makes -uf, a form Latin hardly has; the rays read as fragments, never a clause; one label (otal) gets the same non-word in every picture.  
 - Status: weakened in all four variants. The open piece is the k/f/p row: -uf and -if would have to be -us/-um-like for the endings to keep working.  
+
+## Verbose cipher: one Voynich word = one Latin letter (C, 2026-12-25, night shift)  
+- Test (`probes/verbose_letters.py` → `verbose_letters.out`): each word gives one ring letter (user's 17.md table), from its first sign, its last sign before the stop y, or the two added as ring places (the shift carried inside the word); unshifted and shifted; lines left to right and right to left. Lists read by eye, then the longest Latin words in all lines beside the same words shuffled inside each line.  
+- By eye: f67v1 rim (12 labels) → ccgactgacgctgtba / gaaccaabscagbcnp / lcgcetgbulceiaop …; rays → strings like "mcbfssmbssmfbsfsf…", "osfeaeraeedefeerlel…". No word.  
+- Longest Latin words over the whole manuscript: 5–6 letters in every variant (manus, manuum, sumus, eorum, uirgo, dedit), and the shuffled-word control gives the same lengths (causam, currum, sabama). At chance.  
+- Weakens: word-to-letter readings by first, last or summed ring place.  

@@ -1,0 +1,396 @@
+
+# first sign, unshifted, left to right
+  f67v1.1   c                    damamm
+  f67v1.2   c                    dairkal
+  f67v1.3   ga                   okal ary
+  f67v1.4   ct                   dar echkalal
+  f67v1.5   ga                   okol aldy
+  f67v1.6   c                    dchesykchy
+  f67v1.7   g                    ykeodar
+  f67v1.8   c                    deeeoskol
+  f67v1.9   t                    ockhosam
+  f67v1.10  g                    kochardy
+  f67v1.11  t                    ochodare
+  f67v1.12  ba                   ols aiiny
+  f67v1.13  ndc                  otorkeol orsheey dary
+  f67v1.14  gtt                  okechey cheody cheky
+  f67v1.15  nc                   otechodor odcheey
+  f67v1.16  tt                   chockhey chockhy
+  f67v1.17  ngct                 yteeey keeochy dair ockey
+  f67v1.18  gtg                  keechey chy koldy
+  f67v1.19  lngc                 pchodaiin otch oekeey dy
+  f67v1.20  cgob                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  gtcln                ykeeo cheo daiin ypcheg oty
+  f67v1.22  lttt                 opcheey chso cheey chedaly
+  f67v1.23  ggbo                 ykeeey qokeey olokeey s
+  f67v1.24  ogt                  osheey keeody cheedals
+  f67v1.25  gogc                 okar shey qokcheor daiiin
+  f67v1.26  onag                 oeees otechy o keey
+  f67v1.27  goc                  okeeodaiin saii dairal
+  f67v1.28  gda                  oksheeody or aral
+  f67v1.29  ba                   olar aroky
+  longest: dolor 1x f101v.19
+  control: bonos 1x
+
+# first sign, unshifted, right to left
+  f67v1.1   c                    damamm
+  f67v1.2   c                    dairkal
+  f67v1.3   ag                   okal ary
+  f67v1.4   tc                   dar echkalal
+  f67v1.5   ag                   okol aldy
+  f67v1.6   c                    dchesykchy
+  f67v1.7   g                    ykeodar
+  f67v1.8   c                    deeeoskol
+  f67v1.9   t                    ockhosam
+  f67v1.10  g                    kochardy
+  f67v1.11  t                    ochodare
+  f67v1.12  ab                   ols aiiny
+  f67v1.13  cdn                  otorkeol orsheey dary
+  f67v1.14  ttg                  okechey cheody cheky
+  f67v1.15  cn                   otechodor odcheey
+  f67v1.16  tt                   chockhey chockhy
+  f67v1.17  tcgn                 yteeey keeochy dair ockey
+  f67v1.18  gtg                  keechey chy koldy
+  f67v1.19  cgnl                 pchodaiin otch oekeey dy
+  f67v1.20  bogc                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  nlctg                ykeeo cheo daiin ypcheg oty
+  f67v1.22  tttl                 opcheey chso cheey chedaly
+  f67v1.23  obgg                 ykeeey qokeey olokeey s
+  f67v1.24  tgo                  osheey keeody cheedals
+  f67v1.25  cgog                 okar shey qokcheor daiiin
+  f67v1.26  gano                 oeees otechy o keey
+  f67v1.27  cog                  okeeodaiin saii dairal
+  f67v1.28  adg                  oksheeody or aral
+  f67v1.29  ab                   olar aroky
+  longest: sanat 1x f70r1.13, bonos 1x f79r.30
+  control: notos 1x, iacta 1x, cadat 1x
+
+# first sign, shifted, left to right
+  f67v1.1   b                    damamm
+  f67v1.2   b                    dairkal
+  f67v1.3   fu                   okal ary
+  f67v1.4   bs                   dar echkalal
+  f67v1.5   fu                   okol aldy
+  f67v1.6   b                    dchesykchy
+  f67v1.7   f                    ykeodar
+  f67v1.8   b                    deeeoskol
+  f67v1.9   s                    ockhosam
+  f67v1.10  f                    kochardy
+  f67v1.11  s                    ochodare
+  f67v1.12  au                   ols aiiny
+  f67v1.13  mcb                  otorkeol orsheey dary
+  f67v1.14  fss                  okechey cheody cheky
+  f67v1.15  mb                   otechodor odcheey
+  f67v1.16  ss                   chockhey chockhy
+  f67v1.17  mfbs                 yteeey keeochy dair ockey
+  f67v1.18  fsf                  keechey chy koldy
+  f67v1.19  imfb                 pchodaiin otch oekeey dy
+  f67v1.20  bfna                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  fsbim                ykeeo cheo daiin ypcheg oty
+  f67v1.22  isss                 opcheey chso cheey chedaly
+  f67v1.23  ffan                 ykeeey qokeey olokeey s
+  f67v1.24  nfs                  osheey keeody cheedals
+  f67v1.25  fnfb                 okar shey qokcheor daiiin
+  f67v1.26  nmuf                 oeees otechy o keey
+  f67v1.27  fnb                  okeeodaiin saii dairal
+  f67v1.28  fcu                  oksheeody or aral
+  f67v1.29  au                   olar aroky
+  longest: manus 2x f80r.51, fumum 1x f58v.8, munus 1x f70v2.1, sumus 1x f72r1.18, annum 1x f72v3.33, basan 1x f75v.7, annus 1x f76v.29, iauan 1x f80v.42
+  control: suauis 1x, samma 1x, sumus 1x, manus 1x, uiuum 1x, finis 1x, usura 1x, ficus 1x
+
+# first sign, shifted, right to left
+  f67v1.1   b                    damamm
+  f67v1.2   b                    dairkal
+  f67v1.3   uf                   okal ary
+  f67v1.4   sb                   dar echkalal
+  f67v1.5   uf                   okol aldy
+  f67v1.6   b                    dchesykchy
+  f67v1.7   f                    ykeodar
+  f67v1.8   b                    deeeoskol
+  f67v1.9   s                    ockhosam
+  f67v1.10  f                    kochardy
+  f67v1.11  s                    ochodare
+  f67v1.12  ua                   ols aiiny
+  f67v1.13  bcm                  otorkeol orsheey dary
+  f67v1.14  ssf                  okechey cheody cheky
+  f67v1.15  bm                   otechodor odcheey
+  f67v1.16  ss                   chockhey chockhy
+  f67v1.17  sbfm                 yteeey keeochy dair ockey
+  f67v1.18  fsf                  keechey chy koldy
+  f67v1.19  bfmi                 pchodaiin otch oekeey dy
+  f67v1.20  anfb                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  mibsf                ykeeo cheo daiin ypcheg oty
+  f67v1.22  sssi                 opcheey chso cheey chedaly
+  f67v1.23  naff                 ykeeey qokeey olokeey s
+  f67v1.24  sfn                  osheey keeody cheedals
+  f67v1.25  bfnf                 okar shey qokcheor daiiin
+  f67v1.26  fumn                 oeees otechy o keey
+  f67v1.27  bnf                  okeeodaiin saii dairal
+  f67v1.28  ucf                  oksheeody or aral
+  f67v1.29  ua                   olar aroky
+  longest: manuum 1x f80v.41, uasis 1x f34v.6, manum 1x f46v.6, sumus 1x f72r1.18, fumus 1x f114r.36
+  control: sabama 1x, causam 1x, manum 2x, usura 1x, assur 1x, murum 1x, annum 1x, missi 1x
+
+# last sign, unshifted, left to right
+  f67v1.1   i                    damamm
+  f67v1.2   b                    dairkal
+  f67v1.3   bd                   okal ary
+  f67v1.4   db                   dar echkalal
+  f67v1.5   bc                   okol aldy
+  f67v1.6   t                    dchesykchy
+  f67v1.7   d                    ykeodar
+  f67v1.8   b                    deeeoskol
+  f67v1.9   i                    ockhosam
+  f67v1.10  c                    kochardy
+  f67v1.11  d                    ochodare
+  f67v1.12  or                   ols aiiny
+  f67v1.13  bod                  otorkeol orsheey dary
+  f67v1.14  tcg                  okechey cheody cheky
+  f67v1.15  dt                   otechodor odcheey
+  f67v1.16  gg                   chockhey chockhy
+  f67v1.17  ntdg                 yteeey keeochy dair ockey
+  f67v1.18  ttc                  keechey chy koldy
+  f67v1.19  rtgc                 pchodaiin otch oekeey dy
+  f67v1.20  ococ                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  aarcn                ykeeo cheo daiin ypcheg oty
+  f67v1.22  tatb                 opcheey chso cheey chedaly
+  f67v1.23  gggo                 ykeeey qokeey olokeey s
+  f67v1.24  oco                  osheey keeody cheedals
+  f67v1.25  dodr                 okar shey qokcheor daiiin
+  f67v1.26  otag                 oeees otechy o keey
+  f67v1.27  rab                  okeeodaiin saii dairal
+  f67v1.28  cdb                  oksheeody or aral
+  f67v1.29  dg                   olar aroky
+  longest: dadan 1x f57v.5
+  control: corda 2x, notos 1x
+
+# last sign, unshifted, right to left
+  f67v1.1   i                    damamm
+  f67v1.2   b                    dairkal
+  f67v1.3   db                   okal ary
+  f67v1.4   bd                   dar echkalal
+  f67v1.5   cb                   okol aldy
+  f67v1.6   t                    dchesykchy
+  f67v1.7   d                    ykeodar
+  f67v1.8   b                    deeeoskol
+  f67v1.9   i                    ockhosam
+  f67v1.10  c                    kochardy
+  f67v1.11  d                    ochodare
+  f67v1.12  ro                   ols aiiny
+  f67v1.13  dob                  otorkeol orsheey dary
+  f67v1.14  gct                  okechey cheody cheky
+  f67v1.15  td                   otechodor odcheey
+  f67v1.16  gg                   chockhey chockhy
+  f67v1.17  gdtn                 yteeey keeochy dair ockey
+  f67v1.18  ctt                  keechey chy koldy
+  f67v1.19  cgtr                 pchodaiin otch oekeey dy
+  f67v1.20  coco                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  ncraa                ykeeo cheo daiin ypcheg oty
+  f67v1.22  btat                 opcheey chso cheey chedaly
+  f67v1.23  oggg                 ykeeey qokeey olokeey s
+  f67v1.24  oco                  osheey keeody cheedals
+  f67v1.25  rdod                 okar shey qokcheor daiiin
+  f67v1.26  gato                 oeees otechy o keey
+  f67v1.27  bar                  okeeodaiin saii dairal
+  f67v1.28  bdc                  oksheeody or aral
+  f67v1.29  gd                   olar aroky
+  longest: cibos 1x f6v.17, atrio 1x f36v.1, intro 1x f82r.16
+  control: corda 1x, arbor 1x
+
+# last sign, shifted, left to right
+  f67v1.1   g                    damamm
+  f67v1.2   a                    dairkal
+  f67v1.3   ac                   okal ary
+  f67v1.4   ca                   dar echkalal
+  f67v1.5   ab                   okol aldy
+  f67v1.6   s                    dchesykchy
+  f67v1.7   c                    ykeodar
+  f67v1.8   a                    deeeoskol
+  f67v1.9   g                    ockhosam
+  f67v1.10  b                    kochardy
+  f67v1.11  c                    ochodare
+  f67v1.12  np                   ols aiiny
+  f67v1.13  anc                  otorkeol orsheey dary
+  f67v1.14  sbf                  okechey cheody cheky
+  f67v1.15  cs                   otechodor odcheey
+  f67v1.16  ff                   chockhey chockhy
+  f67v1.17  mscf                 yteeey keeochy dair ockey
+  f67v1.18  ssb                  keechey chy koldy
+  f67v1.19  psfb                 pchodaiin otch oekeey dy
+  f67v1.20  nbnb                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  uupbm                ykeeo cheo daiin ypcheg oty
+  f67v1.22  susa                 opcheey chso cheey chedaly
+  f67v1.23  fffn                 ykeeey qokeey olokeey s
+  f67v1.24  nbn                  osheey keeody cheedals
+  f67v1.25  cncp                 okar shey qokcheor daiiin
+  f67v1.26  nsuf                 oeees otechy o keey
+  f67v1.27  pua                  okeeodaiin saii dairal
+  f67v1.28  bca                  oksheeody or aral
+  f67v1.29  cf                   olar aroky
+  longest: pauca 2x f22r.2, causa 1x f71v.12, iauan 1x f90v1.1, annus 1x f101r.3
+  control: suaue 1x, saram 1x, pauca 1x
+
+# last sign, shifted, right to left
+  f67v1.1   g                    damamm
+  f67v1.2   a                    dairkal
+  f67v1.3   ca                   okal ary
+  f67v1.4   ac                   dar echkalal
+  f67v1.5   ba                   okol aldy
+  f67v1.6   s                    dchesykchy
+  f67v1.7   c                    ykeodar
+  f67v1.8   a                    deeeoskol
+  f67v1.9   g                    ockhosam
+  f67v1.10  b                    kochardy
+  f67v1.11  c                    ochodare
+  f67v1.12  pn                   ols aiiny
+  f67v1.13  cna                  otorkeol orsheey dary
+  f67v1.14  fbs                  okechey cheody cheky
+  f67v1.15  sc                   otechodor odcheey
+  f67v1.16  ff                   chockhey chockhy
+  f67v1.17  fcsm                 yteeey keeochy dair ockey
+  f67v1.18  bss                  keechey chy koldy
+  f67v1.19  bfsp                 pchodaiin otch oekeey dy
+  f67v1.20  bnbn                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  mbpuu                ykeeo cheo daiin ypcheg oty
+  f67v1.22  asus                 opcheey chso cheey chedaly
+  f67v1.23  nfff                 ykeeey qokeey olokeey s
+  f67v1.24  nbn                  osheey keeody cheedals
+  f67v1.25  pcnc                 okar shey qokcheor daiiin
+  f67v1.26  fusn                 oeees otechy o keey
+  f67v1.27  aup                  okeeodaiin saii dairal
+  f67v1.28  acb                  oksheeody or aral
+  f67v1.29  fc                   olar aroky
+  longest: pauca 1x f68r3.22, munus 1x f104v.12
+  control: pacis 2x
+
+# first + last, unshifted, left to right
+  f67v1.1   m                    damamm
+  f67v1.2   d                    dairkal
+  f67v1.3   id                   okal ary
+  f67v1.4   fu                   dar echkalal
+  f67v1.5   ic                   okol aldy
+  f67v1.6   a                    dchesykchy
+  f67v1.7   m                    ykeodar
+  f67v1.8   d                    deeeoskol
+  f67v1.9   f                    ockhosam
+  f67v1.10  l                    kochardy
+  f67v1.11  b                    ochodare
+  f67v1.12  pr                   ols aiiny
+  f67v1.13  osf                  otorkeol orsheey dary
+  f67v1.14  eae                  okechey cheody cheky
+  f67v1.15  ra                   otechodor odcheey
+  f67v1.16  ee                   chockhey chockhy
+  f67v1.17  defe                 yteeey keeochy dair ockey
+  f67v1.18  erl                  keechey chy koldy
+  f67v1.19  elpe                 pchodaiin otch oekeey dy
+  f67v1.20  rlfd                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  gttnd                ykeeo cheo daiin ypcheg oty
+  f67v1.22  gtru                 opcheey chso cheey chedaly
+  f67v1.23  ppif                 ykeeey qokeey olokeey s
+  f67v1.24  flm                  osheey keeody cheedals
+  f67v1.25  mfmt                 okar shey qokcheor daiiin
+  f67v1.26  flap                 oeees otechy o keey
+  f67v1.27  cod                  okeeodaiin saii dairal
+  f67v1.28  lgb                  oksheeody or aral
+  f67v1.29  eg                   olar aroky
+  longest: monti 1x f5r.5, recti 1x f50v.5, ouium 1x f58v.17, porro 1x f71v.1, eripe 1x f72r3.26, saepe 1x f76r.24, turba 1x f89v1.10, libri 1x f94v.5
+  control: currum 1x, abram 1x, plaga 1x, mater 1x, orate 1x, surdi 1x, escam 1x, panem 1x
+
+# first + last, unshifted, right to left
+  f67v1.1   m                    damamm
+  f67v1.2   d                    dairkal
+  f67v1.3   di                   okal ary
+  f67v1.4   uf                   dar echkalal
+  f67v1.5   ci                   okol aldy
+  f67v1.6   a                    dchesykchy
+  f67v1.7   m                    ykeodar
+  f67v1.8   d                    deeeoskol
+  f67v1.9   f                    ockhosam
+  f67v1.10  l                    kochardy
+  f67v1.11  b                    ochodare
+  f67v1.12  rp                   ols aiiny
+  f67v1.13  fso                  otorkeol orsheey dary
+  f67v1.14  eae                  okechey cheody cheky
+  f67v1.15  ar                   otechodor odcheey
+  f67v1.16  ee                   chockhey chockhy
+  f67v1.17  efed                 yteeey keeochy dair ockey
+  f67v1.18  lre                  keechey chy koldy
+  f67v1.19  eple                 pchodaiin otch oekeey dy
+  f67v1.20  dflr                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  dnttg                ykeeo cheo daiin ypcheg oty
+  f67v1.22  urtg                 opcheey chso cheey chedaly
+  f67v1.23  fipp                 ykeeey qokeey olokeey s
+  f67v1.24  mlf                  osheey keeody cheedals
+  f67v1.25  tmfm                 okar shey qokcheor daiiin
+  f67v1.26  palf                 oeees otechy o keey
+  f67v1.27  doc                  okeeodaiin saii dairal
+  f67v1.28  bgl                  oksheeody or aral
+  f67v1.29  ge                   olar aroky
+  longest: eorum 1x f8r.17, ipsis 1x f8v.14, pauca 1x f26r.2, seruo 1x f26r.7, saram 1x f39r.10, corde 1x f39r.11, uirgo 1x f55r.5, caede 1x f68v3.5
+  control: illae 1x, dicet 1x, uolui 1x, dolus 1x, earum 1x, dulce 1x, prope 1x, clama 1x
+
+# first + last, shifted, left to right
+  f67v1.1   l                    damamm
+  f67v1.2   c                    dairkal
+  f67v1.3   gc                   okal ary
+  f67v1.4   et                   dar echkalal
+  f67v1.5   gb                   okol aldy
+  f67v1.6   u                    dchesykchy
+  f67v1.7   l                    ykeodar
+  f67v1.8   c                    deeeoskol
+  f67v1.9   e                    ockhosam
+  f67v1.10  i                    kochardy
+  f67v1.11  a                    ochodare
+  f67v1.12  op                   ols aiiny
+  f67v1.13  nre                  otorkeol orsheey dary
+  f67v1.14  dud                  okechey cheody cheky
+  f67v1.15  pu                   otechodor odcheey
+  f67v1.16  dd                   chockhey chockhy
+  f67v1.17  cded                 yteeey keeochy dair ockey
+  f67v1.18  dpi                  keechey chy koldy
+  f67v1.19  diod                 pchodaiin otch oekeey dy
+  f67v1.20  piec                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  fssmc                ykeeo cheo daiin ypcheg oty
+  f67v1.22  fspt                 opcheey chso cheey chedaly
+  f67v1.23  ooge                 ykeeey qokeey olokeey s
+  f67v1.24  eil                  osheey keeody cheedals
+  f67v1.25  lels                 okar shey qokcheor daiiin
+  f67v1.26  eiuo                 oeees otechy o keey
+  f67v1.27  bnc                  okeeodaiin saii dairal
+  f67v1.28  ifa                  oksheeody or aral
+  f67v1.29  df                   olar aroky
+  longest: pleni 1x f18r.6, domum 1x f43r.10, odiui 1x f48v.8, odium 1x f70v2.1, nouit 1x f72r3.14, inuio 1x f76v.12, ultio 1x f82v.12, potum 1x f108r.25
+  control: lunae 1x, impio 1x, inuio 1x
+
+# first + last, shifted, right to left
+  f67v1.1   l                    damamm
+  f67v1.2   c                    dairkal
+  f67v1.3   cg                   okal ary
+  f67v1.4   te                   dar echkalal
+  f67v1.5   bg                   okol aldy
+  f67v1.6   u                    dchesykchy
+  f67v1.7   l                    ykeodar
+  f67v1.8   c                    deeeoskol
+  f67v1.9   e                    ockhosam
+  f67v1.10  i                    kochardy
+  f67v1.11  a                    ochodare
+  f67v1.12  po                   ols aiiny
+  f67v1.13  ern                  otorkeol orsheey dary
+  f67v1.14  dud                  okechey cheody cheky
+  f67v1.15  up                   otechodor odcheey
+  f67v1.16  dd                   chockhey chockhy
+  f67v1.17  dedc                 yteeey keeochy dair ockey
+  f67v1.18  ipd                  keechey chy koldy
+  f67v1.19  doid                 pchodaiin otch oekeey dy
+  f67v1.20  ceip                 dcheeos qokeeeody eeis olcheeg
+  f67v1.21  cmssf                ykeeo cheo daiin ypcheg oty
+  f67v1.22  tpsf                 opcheey chso cheey chedaly
+  f67v1.23  egoo                 ykeeey qokeey olokeey s
+  f67v1.24  lie                  osheey keeody cheedals
+  f67v1.25  slel                 okar shey qokcheor daiiin
+  f67v1.26  ouie                 oeees otechy o keey
+  f67v1.27  cnb                  okeeodaiin saii dairal
+  f67v1.28  afi                  oksheeody or aral
+  f67v1.29  fd                   olar aroky
+  longest: uultu 1x f39r.7, dedit 1x f39v.11, legis 1x f45v.2, isaac 1x f53r.8, esset 1x f67r1.6, audis 1x f87r.5, eicio 1x f90v1.5, pacis 1x f115r.4
+  control: lapsu 1x, nocti 1x
