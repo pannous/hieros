@@ -1,0 +1,151 @@
+26 label runs, 289 labels
+  f70v2 Pisces           19 otalalg ykary otar oty oky oty okala otody otald otaldar okody opysam chckhhy otaly otal otaldy okeoly okydy okees
+  f70v2 Pisces           10 otar otar otalar otalam dolaram okaram oteosal salols okaldal ykolaiin
+  f70v1 Aries dark       10 otalchy opchey otakaizan okalal otaly oalcheg otchodals okolshy otshshdy otal
+  f70v1 Aries dark        5 okoly otalaiin oteo oteoeey otear
+  f71r Aries light       10 oteos okldam oteoaldy oteolar okeoaly otaleky otalsar cheary oteotey otalaly
+  f71r Aries light        5 otolchdy otoloaram oteeol otolchd otaldar
+  f71v Taurus light      10 char chfaly okolar otchody alcphy otaiin okaraiin otar opalar opalor
+  f71v Taurus light       5 ofaifom otalody otalaiin otar sholshdy
+  f72r1 Taurus dark      10 oshodady chdaiirdainy oaiin okalam ytalshdy char otaraldy otaiin otalef ochol
+  f72r1 Taurus dark       5 ofaralar otchoshy otchdal okeey otainy
+  f72r2 Gemini            5 ofchdamy oklairdy okaram okairy okealar
+  f72r2 Gemini           15 otaraldy okalar okal okaly okal okeey oteeary otair okaircham okeal otarcr okaly orary okyd otolam
+  f72r2 Gemini            9 otal ralal okam otalshy okaldy chosar otam ainaly okarcham
+  f72r3 Cancer           11 olkalaiin olalsy oraiinam osarsheeeo opoiiinoin ypaiin oteey oeeodaiin ofsholdy opoeey ykolairol
+  f72r3 Cancer           11 oralkam ytairal oeeesaiin ory ochey of ykaraiin okalar orara olaiin olfsheoral
+  f72r3 Cancer            7 opalal yfary oraiiral ytoar octho aral oletal
+  f72v3 Leo              18 ocham orchey okam okey otcheody okyeeshy cyofaiin okaly otoly ofalals sheeos daiin oteey chealpy okeeol okaly okaldy okeolyd
+  f72v3 Leo              12 choleey oky chcthhy laly oeedy odairan okary oeesaiin oteesed opal otaly otaly
+  f72v2 Virgo            18 oeedey oeeodaiin okeoram air oshesy okeary cheoetey cheoldy sheoeky oteodar ofchdysd oteoyd yteody okeody okeoldy ykeeor opaiinam cheoldy
+  f72v2 Virgo            12 okaiin ockhol oeedy opalg okeeom olkar oeedaly cheosy ofcheay yteedy onaiin okeorar
+  f72v1 Libra            20 oeeoty octhy oteoly okeoly oeees ocfhhy oees okeeoly odal aiinod oddy oteod yteod okody okal ytaly oeeeos oteofy cheoepy ykeedy
+  f72v1 Libra            10 oeeoly okydy okeey oiiny oeey okedy ypaim okalair oeeody okeol
+  f73r Scorpio           16 otaly okeody oteedyl ykeedy okeey okeedy ykeeory oteeosy shekal oteedyy okedal chdy dalshey opaiin okeos otey
+  f73r Scorpio           10 okary okeeody oyteedy oky chefy otal chek ar kar okeeos
+  f73v Sagittarius       16 okeody sheol odees eery okeor ofals ykeody oteody ypaiin yfaiin ofcheesy oraiiny ykeeody okeos ykeear qokeoly
+  f73v Sagittarius       10 otedy eeed oky oia okal ykey ykeee okeod ykey ypal
+
+# first sign after prefix: units place per label, step to the next label (mod 9)
+  f70v2 Pisces           2 7 4 - 7 - 7 1 2 2 7 9 7 2 2 2 7 7 7
+  f70v2 Pisces           4 4 2 2 3 7 1 2 7 7
+  f70v1 Aries dark       2 9 7 7 2 2 1 7 3 2
+  f70v1 Aries dark       7 2 1 1 4
+  f71r Aries light       1 7 1 1 7 2 2 4 1 2
+  f71r Aries light       1 1 1 1 2
+  f71v Taurus light      4 9 7 1 2 - 7 4 9 9
+  f71v Taurus light      9 2 2 4 1
+  f72r1 Taurus dark      1 3 - 7 2 4 4 - 2 1
+  f72r1 Taurus dark      9 1 3 7 -
+  f72r2 Gemini           9 7 7 7 7
+  f72r2 Gemini           4 7 7 7 7 7 4 4 7 7 4 7 4 7 1
+  f72r2 Gemini           2 4 7 2 7 1 8 2 7
+  f72r3 Cancer           2 2 4 4 9 9 - 1 9 9 7
+  f72r3 Cancer           4 4 - 4 - 9 7 7 4 2 2
+  f72r3 Cancer           9 9 4 1 1 4 2
+  f72v3 Leo              8 4 7 7 1 7 1 7 1 9 1 3 - 2 7 7 7 7
+  f72v3 Leo              1 7 - 2 3 3 7 - 3 9 2 2
+  f72v2 Virgo            3 1 7 4 - 7 1 1 1 1 9 1 1 7 7 7 9 1
+  f72v2 Virgo            7 7 3 9 7 2 3 1 9 3 - 7
+  f72v1 Libra            1 - 1 7 - 9 - 7 3 1 3 1 1 7 7 2 1 1 1 7
+  f72v1 Libra            1 7 7 - - 7 9 7 1 7
+  f73r Scorpio           2 7 3 7 7 7 7 1 7 3 7 3 3 9 7 -
+  f73r Scorpio           7 7 3 7 9 2 7 4 7 7
+  f73v Sagittarius       7 1 3 4 7 9 7 1 9 9 9 4 7 7 7 7
+  f73v Sagittarius       3 3 7 - 7 7 7 7 7 9
+  step +1: 13 of 224 pairs, shuffled order as many or more: 0.734
+  step -1: 10 of 224 pairs, shuffled order as many or more: 0.946
+  step +0: 71 of 224 pairs, shuffled order as many or more: 0.018
+
+# second sign: units place per label, step to the next label (mod 9)
+  f70v2 Pisces           2 4 - - - - 2 3 3 3 1 8 - - - 3 1 3 -
+  f70v2 Pisces           - - 4 8 1 4 2 1 2 1
+  f70v1 Aries dark       - - - 2 - - 3 1 - -
+  f70v1 Aries dark       1 - - - -
+  f71r Aries light       - 2 2 2 1 7 4 - - 2
+  f71r Aries light       2 2 2 2 3
+  f71v Taurus light      - 2 1 3 9 - 4 - 2 2
+  f71v Taurus light      9 1 - - 2
+  f72r1 Taurus dark      3 4 - 2 3 - 2 - 9 2
+  f72r1 Taurus dark      4 - 2 - -
+  f72r2 Gemini           3 2 4 4 2
+  f72r2 Gemini           2 2 2 2 2 - - - 4 2 4 2 4 3 2
+  f72r2 Gemini           - 2 8 - 2 4 - - 4
+  f72r3 Cancer           7 2 8 1 1 - - 3 1 1 1
+  f72r3 Cancer           2 2 - - - - 4 2 4 - 9
+  f72r3 Cancer           2 4 4 4 - 2 2
+  f72v3 Leo              - - 8 - 3 - 9 2 2 2 - - - 9 1 2 2 1
+  f72v3 Leo              2 - - 2 - 4 4 - - 2 - -
+  f72v2 Virgo            - 3 1 - - 4 - 2 7 3 3 3 3 1 1 1 8 2
+  f72v2 Virgo            - 1 - 2 1 7 2 - - - - 1
+  f72v1 Libra            - - 2 1 - - - 1 2 3 3 3 3 1 2 - - 9 9 3
+  f72v1 Libra            2 3 - - - 3 8 2 3 1
+  f73r Scorpio           - 1 2 3 - 3 1 - 2 - 3 - 2 - 1 -
+  f73r Scorpio           4 1 - - - - - - 4 1
+  f73v Sagittarius       1 2 - - 1 2 1 3 - - - - 1 1 4 1
+  f73v Sagittarius       - - - - 2 - - 1 - 2
+  step +1: 17 of 112 pairs, shuffled order as many or more: 0.291
+  step -1: 11 of 112 pairs, shuffled order as many or more: 0.913
+  step +0: 34 of 112 pairs, shuffled order as many or more: 0.065
+
+# last sign: units place per label, step to the next label (mod 9)
+  f70v2 Pisces           2 4 4 - 7 - 2 3 3 4 3 8 7 2 2 3 2 3 7
+  f70v2 Pisces           4 4 4 8 8 8 2 2 2 2
+  f70v1 Aries dark       2 9 7 2 2 2 2 2 3 2
+  f70v1 Aries dark       2 2 1 1 4
+  f71r Aries light       1 8 3 4 2 7 4 4 1 2
+  f71r Aries light       3 8 2 3 4
+  f71v Taurus light      4 2 4 3 9 - 4 4 4 4
+  f71v Taurus light      8 3 2 4 3
+  f72r1 Taurus dark      3 3 - 8 3 4 3 - 9 2
+  f72r1 Taurus dark      4 1 2 7 -
+  f72r2 Gemini           8 3 8 4 4
+  f72r2 Gemini           3 4 2 2 2 7 4 4 8 2 4 2 4 3 8
+  f72r2 Gemini           2 2 8 2 3 4 8 2 8
+  f72r3 Cancer           2 2 8 1 1 9 - 3 3 1 2
+  f72r3 Cancer           8 2 - 4 - 9 4 4 4 2 2
+  f72r3 Cancer           2 4 2 4 1 2 2
+  f72v3 Leo              8 4 8 7 3 7 9 2 2 2 1 3 - 9 2 2 3 3
+  f72v3 Leo              2 7 - 2 3 4 4 - 3 2 2 2
+  f72v2 Virgo            3 3 8 4 - 4 1 3 7 4 3 3 3 3 3 4 8 3
+  f72v2 Virgo            7 2 3 2 8 4 2 1 9 3 - 4
+  f72v1 Libra            1 - 2 2 - 9 - 2 2 3 3 3 3 3 2 2 1 9 9 3
+  f72v1 Libra            2 3 7 - - 3 8 4 3 2
+  f73r Scorpio           2 3 2 3 7 3 4 1 2 3 2 3 2 9 1 -
+  f73r Scorpio           4 3 3 7 9 2 7 4 4 1
+  f73v Sagittarius       3 2 3 4 4 2 3 3 9 9 9 4 3 1 4 2
+  f73v Sagittarius       3 3 7 - 2 7 7 3 7 2
+  step +1: 33 of 224 pairs, shuffled order as many or more: 0.286
+  step -1: 29 of 224 pairs, shuffled order as many or more: 0.660
+  step +0: 61 of 224 pairs, shuffled order as many or more: 0.018
+
+# first sign, prefix kept: units place per label, step to the next label (mod 9)
+  f70v2 Pisces           1 7 1 1 1 1 1 1 1 1 1 1 7 1 1 1 1 1 1
+  f70v2 Pisces           1 1 1 1 3 1 1 2 1 7
+  f70v1 Aries dark       1 1 1 1 1 1 1 1 1 1
+  f70v1 Aries dark       1 1 1 1 1
+  f71r Aries light       1 1 1 1 1 1 1 4 1 1
+  f71r Aries light       1 1 1 1 1
+  f71v Taurus light      4 9 1 1 2 1 1 1 1 1
+  f71v Taurus light      1 1 1 1 1
+  f72r1 Taurus dark      1 3 1 1 2 4 1 1 1 1
+  f72r1 Taurus dark      1 1 1 1 1
+  f72r2 Gemini           1 1 1 1 1
+  f72r2 Gemini           1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+  f72r2 Gemini           1 4 1 1 1 1 1 2 1
+  f72r3 Cancer           1 1 1 1 1 9 1 1 1 1 7
+  f72r3 Cancer           1 4 1 1 1 1 7 1 1 1 1
+  f72r3 Cancer           1 9 1 1 1 4 1
+  f72v3 Leo              1 1 1 1 1 1 1 1 1 1 1 3 1 2 1 1 1 1
+  f72v3 Leo              1 1 - 2 1 1 1 1 1 1 1 1
+  f72v2 Virgo            1 1 1 4 1 1 1 1 1 1 1 1 1 1 1 7 1 1
+  f72v2 Virgo            1 1 1 1 1 1 1 1 1 3 1 1
+  f72v1 Libra            1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 7
+  f72v1 Libra            1 1 1 1 1 1 9 1 1 1
+  f73r Scorpio           1 1 1 7 1 1 7 1 7 1 1 3 3 1 1 1
+  f73r Scorpio           1 1 1 1 9 1 7 4 7 1
+  f73v Sagittarius       1 1 1 4 1 1 7 1 9 9 1 1 7 1 7 1
+  f73v Sagittarius       1 3 1 1 1 7 7 1 7 9
+  step +1: 12 of 261 pairs, shuffled order as many or more: 0.462
+  step -1: 11 of 261 pairs, shuffled order as many or more: 0.677
+  step +0: 180 of 261 pairs, shuffled order as many or more: 0.862

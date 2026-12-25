@@ -233,3 +233,9 @@ Alberti (1467) turns the disk every few words and signals the new setting with a
 The marker is dropped and moves the next sign one place (or run length) up or down the ring. Compared only as letter shares, against Vulgate, Hildegard's Physica, Megenberg, Hebrew, Arabic.  
 - No rule brings the shares closer: distance to the Vulgate 0.457 without markers, 0.453–0.485 with. The key's gaps stay (E, D, L, O at 0, U 24 %, h 13 %), the markers only move P (from -in) to R/O.  
 - Side find: without E the keyed text sits closest to the consonant scripts (Hebrew 0.30 shifted, Arabic 0.30 unshifted, Latin and German 0.44–0.47). That is the missing E, not a language signal.  
+
+## First 9 ring signs as units 1-9, zodiac labels numbered around the circle (C, 2026-12-25, user's idea, probes/zodiac_numerals.py)  
+Idea: ring places 1-9 (o l d r v x k m f/p) are ordinary signs = units, from place 10 the ring turns to ligatures = tens (Greek/Hebrew letter numerals); the 15/30 zodiac labels per sign = days, so the units sign should step +1 from label to label.  
+- 26 label runs, 289 labels: step +1 between neighbours 13/224 (first sign after the prefix), 17/112 (second), 33/224 (last); shuffled order gives as many in 29-73 % of runs. No count around the circle.  
+- Only neighbours repeating the same sign stand out (step 0, p = 0.02): copy-and-alter.  
+- The labels hardly vary their units sign (ok-/ot- + al/ar), so a day count would have to sit elsewhere (tens signs, e-count, endings).  
