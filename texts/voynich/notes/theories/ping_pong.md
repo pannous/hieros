@@ -1066,6 +1066,8 @@ Known before (`notes/grammar.md`, "Lines do not rhyme"): a line seldom opens wit
 - **For the key (C):** at line starts read only the body, also for qo- and o-: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey = 󿐔󿐢󿐆󿐆󿐗 okeey = keey.  
 - **Open:** s- may stand under s- (61 times, 60 expected), so not every mark follows the rule.  
 
+**Marked word first, bare copy after it?** (󿐗󿐌󿐏󿐔󿐃 ychor 󿐌󿐏󿐔󿐃 chor, 󿐗󿐣󿐐󿐚 ytal 󿐣󿐐󿐚 tal; main session, `probes/fused_negation.py`) Mostly the start of the stretch again. Within three words, mark first / bare first: y 18 / 8, o 34 / 27, d 54 / 32, s 15 / 6. Without the first word of each stretch: y 7 / 4, o 26 / 24, d 36 / 28, s 3 / 6 (my count, one-off). qo- leans the other way, 17 / 28. So inside a stretch no clear order is left. Words with one body and different marks do stand close together (1.30 × chance), but identical words do so even more (1.48 ×).  
+
 **a and o in labels** (11 pairs such as 󿐔󿐢󿐐󿐚 okal / 󿐔󿐢󿐔󿐚 okol, list of the main session): joining a and o makes 8 pairs of labels equal in 40 lists, 5.7 expected, no clear excess (`probes/list_rules.py`). Okal and okol name two of the 12 rim fields of f67v1, which speaks for keeping them apart, weakly.  
 
 ## Two consonant series  
