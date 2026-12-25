@@ -61,7 +61,7 @@ Near twin = one letter changed, words of four or more letters.
 - **Inference:** the words of a line are unordered (list, table, sorted) or made by varying each other.  
 
 ## Copy and alter: Timm's generator, measured  
-- Timm's sample text (10,834 words, default settings) is the only text tested so far that behaves like the Voynich in the table above. Per 3000 words: 902 different words (Voynich 1180), top ten 21 % (17 %), equal neighbours 0.96 % (0.86), near twins 2.62 % (2.24).  
+- Timm's sample text (10,832 words, default settings) is the only text tested so far that behaves like the Voynich in the table above. Per 3000 words: 902 different words (Voynich 1180), top ten 21 % (17 %), equal neighbours 0.96 % (0.86), near twins 2.62 % (2.24).  
 - **Limits:** one sample, by a program designed to imitate the Voynich, with a rule on how often a word may repeat. It shows that copying is enough for the repeats, not that the text is empty: a scribe could fill the gaps between meaningful words this way.  
 - **Which words are originals?** In the program only one seed line, taken from f103v; the rest is copied and altered, with a nudge when -in, -ol or -dy words get rare. In the 2014 paper the first line of a paragraph starts the process, from a source elsewhere.  
 - **Testable:** if so, new words should crowd in paragraph-first lines and thin out below. A message hidden among filler need not do that.  
