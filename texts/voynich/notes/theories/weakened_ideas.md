@@ -74,3 +74,6 @@ Partner's idea. First sign after the prefix in labels and circle text of the 12 
 
 ## Herbal formula (name + "calidus et siccus in gradu") at the start of herbal pages (2026-12-25)  
 Partner's idea. Words at places 2-8 of the first line of herbal pages against later lines (`probes/herbal_formula.py`, prefix forms merged): only p-words stand out (A: pchy 9×, pchor, pchol, pchey, py; B: pchedy 6×), which is the known first-line habit of p, plus sh- words in A (shey 11× lift 4.9, shor 11× 2.8, shy 10× 2.2). No fixed set of words repeated page after page. Weakened as a fixed word formula; the sh- words stay candidates.  
+
+## The two opening series alternate (name + number, ingredient + quantity) (2026-12-25)  
+Gallows/bench words (G) against d/s/r/l/p/bare words (D) (`probes/two_series.py`): neighbour pairs GG 44.8 % GD 22.0 % DG 20.4 % DD 12.9 %, stirred inside the line 42.1 / 22.5 / 22.3 / 13.1. No alternation; G words cluster slightly. D words gather at line ends (52 % of last words, 32 % in the middle, 40 % first).  
