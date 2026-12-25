@@ -226,3 +226,21 @@ Partner's test (probes/shared_roots.py, best_class): the Voynich has four signs,
   - Long ligatures like רבעתלפם "four thousand" appear.  
   - German with the bound order: class eins vi fue eintause (36 %), but 121 signs, h2 2.67. Italian: uno ro a acinque (39 %), 80 signs, h2 2.59.  
 - No version fits everything yet: the count order gives the right entropy without the class (Hebrew), or the class with too many signs (German, Italian); the bound order gives Hebrew the class at the cost of h2.  
+
+## Codebook: Latin words replaced by number words (night, 2026-12-25)  
+
+Partner's suggestion: one word = one whole value. Every distinct Latin word (Caesar, 30,880 words, 8,373 distinct) gets a number, either by frequency rank (commonest = 1) or at random from 1-9,999. The text is then written as spelled numbers and compacted with ligatures to 5 signs per word (probes/codebook_numbers.py + .out). Voynich: 2.19 h2, 5.0 length, 21 % distinct, start-end 0.11, gallows class 49 % / 1.1 % double, junction +0.13-0.18.  
+
+| codebook, language, merge order | signs | h2 | distinct | start-end | one-per-word class | junction |  
+|---|---|---|---|---|---|---|  
+| **rank, German, count** | 31 | **2.22** | 27 % | 0.06 | zig zwanzig zeh ig, 79 % / 0.0 % | +0.01 |  
+| rank, Italian, count | 41 | 2.24 | 27 % | 0.13 | anta ent dici ant, 78 % / 0.0 % | +0.01 |  
+| rank, Hebrew skeleton, count | 24 | 2.44 | 27 % | 0.07 | מת מתש מש מ (hundreds), 64 % / 0.0 % | +0.00 |  
+| rank, any language, bound | 64-130 | 2.73-2.80 | 27 % | 0.09-0.12 | 31-37 % | +0.01-0.03 |  
+| random 1-9999, count | 35-58 | 2.33-2.57 | 27 % | 0.24-0.25 | 63-74 % | +0.00-0.01 |  
+| random 1-9999, bound | 101-184 | 2.79-3.08 | 27 % | 0.27-0.30 | 28-34 % | +0.02-0.03 |  
+
+- A codebook by frequency rank, written in German or Italian number words with ligatures, holds h2, length and the one-per-word class at the same time. The class is the place word (-zig, -anta, hundreds) and covers more words than the gallows (64-79 % against 49 %).  
+- Hebrew by rank comes close with the fewest signs (24) but a higher h2 (2.44).  
+- Random code numbers are worse everywhere: start-end too strong (0.25), h2 higher.  
+- Still wrong everywhere: the junction stays near 0 against the Voynich's 0.13-0.18. A codebook does not explain why one word's ending predicts the next word's start. Distinct is 27 % here because Caesar has more types than the Voynich text.  

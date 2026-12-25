@@ -1,0 +1,37 @@
+Latin running text: 30880 words, 8373 distinct
+by rank, Hebrew skeleton, count        signs   24  h1 4.15  h2 2.44  word length  5.0  distinct words 27.1%  start-end dependence 0.07
+   by rank, Hebrew skeleton, count    מת מתש מש מ: in 64% of the words, two in 0.0%
+   junction +0.003
+by rank, Hebrew skeleton, bound        signs   64  h1 4.07  h2 2.80  word length  5.0  distinct words 27.1%  start-end dependence 0.09
+   by rank, Hebrew skeleton, bound    ר ם םת רם: in 37% of the words, two in 0.4%
+   junction +0.010
+by rank, German, count                 signs   31  h1 4.37  h2 2.22  word length  5.0  distinct words 27.1%  start-end dependence 0.06
+   by rank, German, count             zig zwanzig zeh ig: in 79% of the words, two in 0.0%
+   junction +0.010
+by rank, German, bound                 signs  130  h1 5.24  h2 2.73  word length  5.0  distinct words 27.1%  start-end dependence 0.12
+   by rank, German, bound             fu s einhunde zweitause: in 31% of the words, two in 0.0%
+   junction +0.034
+by rank, Italian, count                signs   41  h1 4.76  h2 2.24  word length  4.9  distinct words 27.1%  start-end dependence 0.13
+   by rank, Italian, count            anta ent dici ant: in 78% of the words, two in 0.0%
+   junction +0.005
+by rank, Italian, bound                signs  105  h1 4.65  h2 2.74  word length  5.0  distinct words 27.1%  start-end dependence 0.10
+   by rank, Italian, bound            set due cent duecen: in 27% of the words, two in 0.2%
+   junction +0.028
+random 1-9999, Hebrew skeleton, count  signs   35  h1 4.70  h2 2.57  word length  5.0  distinct words 27.1%  start-end dependence 0.25
+   random 1-9999, Hebrew skeleton, count תלפם תלפםש לפם תלפםשבע: in 74% of the words, two in 0.0%
+   junction +0.003
+random 1-9999, Hebrew skeleton, bound  signs  101  h1 4.80  h2 3.08  word length  4.8  distinct words 27.1%  start-end dependence 0.27
+   random 1-9999, Hebrew skeleton, bound ר רם םרבע עם: in 28% of the words, two in 0.0%
+   junction +0.017
+random 1-9999, German, count           signs   45  h1 4.81  h2 2.40  word length  5.0  distinct words 27.1%  start-end dependence 0.24
+   random 1-9999, German, count       und undvierzig undsechzig unddreissig: in 64% of the words, two in 0.0%
+   junction +0.003
+random 1-9999, German, bound           signs  184  h1 5.65  h2 2.79  word length  5.0  distinct words 27.1%  start-end dependence 0.30
+   random 1-9999, German, bound       unzig nfzig issig chzig: in 34% of the words, two in 0.0%
+   junction +0.031
+random 1-9999, Italian, count          signs   58  h1 5.25  h2 2.33  word length  4.9  distinct words 27.1%  start-end dependence 0.25
+   random 1-9999, Italian, count      anta ant quaranta v: in 63% of the words, two in 0.0%
+   junction +0.006
+random 1-9999, Italian, bound          signs  161  h1 5.15  h2 2.91  word length  5.0  distinct words 27.1%  start-end dependence 0.29
+   random 1-9999, Italian, bound      ocinquan onovant ose oquarant: in 26% of the words, two in 0.0%
+   junction +0.035
