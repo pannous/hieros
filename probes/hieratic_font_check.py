@@ -11,7 +11,8 @@ FONT = Path(__file__).parent.parent / "fonts/EgyptianHieratic33000.ttf"
 NUMERAL_BASE = 0x34E31  # + 0x10 per power of ten + digit
 TWIN_OFFSET = 0x20000
 HIEROGLYPHIC_UNITS = [0x133FA, 0x13386, 0x13362, 0x131BC]  # 1, 10, 100, 1000
-SIGNS_AT_UNIT_TWINS = {0x33386, 0x33362, 0x331BC}  # hobble, rope and lotus drawings, already used in docs/hieratic.md
+SIGNS_AT_UNIT_TWINS = {0x331BC}  # the lotus drawing, used in docs/hieratic.md
+MOVED_DRAWINGS = {"𳇳": "𴡇", "𳎅": "𴯻", "𳋥": "𴩪"}  # sun, hobble with bar, necklace: same as EZGlyph's original slot
 FORMERLY_BLANK = "𳀀𳁶𳁷𳁹𳈒𳈓𳏛𳏤𳏥𳏪"
 TWINS = range(0x33000, 0x34000)
 SIGNS = range(0x33000, 0x35000)
@@ -50,6 +51,8 @@ def main() -> None:
     assert len({missing, blank, *numerals.values()}) == len(numerals) + 2, "numerals missing, blank or not distinct"
     for character in FORMERLY_BLANK:
         assert drawing(font, ord(character)) not in (missing, blank), f"U+{ord(character):X} is not drawn"
+    for twin, original in MOVED_DRAWINGS.items():
+        assert drawing(font, ord(twin)) == drawing(font, ord(original)), f"U+{ord(twin):X} is not {original}"
     invisible = [f"U+{code:X}" for code in TWINS if drawing(font, code) == blank]
     assert not invisible, f"invisible signs: {invisible}"
     collapsed = zero_width_signs(font, blank)

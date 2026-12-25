@@ -63,6 +63,22 @@ DRAWN_ELSEWHERE = {
     0x133E5: "D40",  # Z2
     0x133EA: "uniF763",  # Z3
 }
+# EZGlyph numbers some signs differently from Gardiner: the drawing of the first hieroglyph is filed under the second.
+# Paired by eye in docs/hieratic.md.
+MISFILED_DRAWINGS = {
+    0x13116: 0x13117, 0x13119: 0x1311A, 0x1311B: 0x1311C, 0x13124: 0x13125, 0x13125: 0x13126, 0x13126: 0x13128,
+    0x13130: 0x13132, 0x13131: 0x13134, 0x1313D: 0x1313E, 0x13186: 0x13187, 0x131A7: 0x131A8, 0x131A8: 0x131A9,
+    0x131AB: 0x131AC, 0x131E4: 0x131E6, 0x131E6: 0x131E9, 0x131F3: 0x131F4, 0x131F4: 0x131F5, 0x131F5: 0x131F7,
+    0x131F6: 0x131F8, 0x131FB: 0x131FE, 0x131FC: 0x131FF, 0x131FE: 0x13203, 0x131FF: 0x13204, 0x13204: 0x13206,
+    0x13205: 0x13206, 0x1320C: 0x1320D, 0x13257: 0x13358, 0x13285: 0x1328A, 0x1328A: 0x1328B, 0x132E2: 0x132E3,
+    0x132E3: 0x132E4, 0x132E4: 0x132E5, 0x132E5: 0x132E7, 0x132E7: 0x132E8, 0x1331D: 0x1331F, 0x1331E: 0x13320,
+    0x1333C: 0x1333D, 0x13343: 0x13344, 0x13344: 0x13345, 0x13345: 0x13347, 0x1334C: 0x1334D, 0x1334D: 0x1334E,
+    0x1334E: 0x1334F, 0x1334F: 0x13350, 0x13355: 0x13356, 0x1335B: 0x1335C, 0x1335C: 0x1335D, 0x1335D: 0x1335E,
+    0x1335E: 0x1335F, 0x13361: 0x13362, 0x13372: 0x13375, 0x13373: 0x13376, 0x13374: 0x13377, 0x13375: 0x13378,
+    0x13383: 0x13384, 0x13384: 0x13385, 0x13385: 0x13386, 0x133AF: 0x133B1, 0x133B5: 0x133B6, 0x133B7: 0x133B8,
+    0x133D4: 0x133D5,
+}  # fmt: skip
+KEPT_WHERE_FILED = {0x1311C, 0x13128, 0x132E8, 0x1335F}  # paired with both hieroglyphs
 # EZGlyph classes 140 signs as combining marks, which text engines draw with zero width.
 MARK_TABLES = ("GDEF", "GPOS", "GSUB")
 NUMERAL_GLYPHS_START = 0xF8B1  # EZGlyph's 1; + 0x10 per power of ten
@@ -75,6 +91,15 @@ def numeral_mappings() -> dict[int, str]:
         for power, unit in enumerate(HIEROGLYPHIC_UNITS)
         for index in range(9)
     }
+
+
+def move_misfiled_drawings(cmap: dict[int, str], matched: dict[int, tuple[str, str]]) -> None:
+    drawings = {hieroglyph: matched[filed][1] for hieroglyph, filed in MISFILED_DRAWINGS.items()}
+    for filed in set(MISFILED_DRAWINGS.values()) - KEPT_WHERE_FILED:
+        del matched[filed], cmap[filed + TARGET_OFFSET]
+    for hieroglyph, glyph_name in drawings.items():
+        cmap[hieroglyph + TARGET_OFFSET] = glyph_name
+        matched[hieroglyph] = (hieroglyph + TARGET_OFFSET, glyph_name)
 
 
 def normalized_sign_code(value: str) -> str:
@@ -435,7 +460,8 @@ def map_font(
             matched[codepoint] = (target, tray_glyph)
             continue
 
-    # The signs EZGlyph names V20, V1 and M12 keep the places of 10, 100 and 1000.
+    move_misfiled_drawings(cmap, matched)
+    # The lotus drawing (M12) keeps the place of 1000.
     for codepoint, glyph_name in {**numeral_mappings(), **DRAWN_ELSEWHERE}.items():
         if codepoint in matched:
             continue
