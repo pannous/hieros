@@ -19,7 +19,10 @@ the line start unshifted or one back. Read by eye only.
 is read with the shifted table (Isidore's line before), every other word unshifted, or the other way round. Read by eye
 only.
 --mirror: each word written backwards (the stop ending becomes the front), the front marks q/o/y of the written word
-dropped, vowels kept as vowels, consonants from the ring, shifted and unshifted. Read by eye only."""
+dropped, vowels kept as vowels, consonants from the ring, shifted and unshifted. Read by eye only.
+--positional: signs read by their place in the word: the front mark (qo, o, y) dropped, o/a inside as O/A, a final r as
+ring place 12 (the second r of the ring, drawn differently), a final y/dy as the Latin ending -us/-bus, the rest from
+the ring, shifted and unshifted. Read by eye only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -208,6 +211,29 @@ def mirror():
                     print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
 
 
-MODES = {"--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+PLACE_12 = {"shifted": "n", "unshifted": "o"}
+FINAL = {"dy": "bus", "y": "us"}
+
+
+def positional_spell(word, name, table):
+    body = FRONT_MARK.sub("", word)
+    tail = next((FINAL[e] for e in FINAL if body.endswith(e) and len(body) > len(e)), "")
+    body = body[: len(body) - len(next(e for e in FINAL if FINAL[e] == tail))] if tail else body
+    last_r = body.endswith("r")
+    letters = schema_spell(body[:-1] if last_r else body, table | VOWELS).lower()
+    return letters + (PLACE_12[name] if last_r else "") + tail
+
+
+def positional():
+    for name, table in (("shifted", SCHEMA_SHIFTED), ("unshifted", SCHEMA_UNSHIFTED)):
+        print(f"\n# by place in the word, {name}")
+        for title, folio, numbers in SCHEMA_LISTS:
+            print(f"\n## {title}")
+            for number, locus, words in lines(folio, numbers):
+                if len(words) <= 20:
+                    print(f"{number:3} {' '.join(positional_spell(w, name, table) for w in words):45} {' '.join(words)}")
+
+
+MODES = {"--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()

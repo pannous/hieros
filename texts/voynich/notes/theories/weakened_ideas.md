@@ -156,3 +156,9 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - Test (`probes/sphere_ring.py` → `sphere_ring.out`; rows collected by the 16 session in `probes/sixteen_spheres.py`): 16 sphere rows (England 10th–11th c. to Fludd 1624, Vienna Cod. 2352 maius/minus), each cut to Isidore's 17 letters (v as u) and laid on the outer ring unshifted and shifted. The inner ring, with aiin left out, shares a sign at places 3 12 15 (󿐚 l) and 4 16 (󿐃 r).  
 - Result: no row and no shift keeps either group. Every small-number row puts a = b = f on 3, so its neighbours are equal where the inner ring never repeats a neighbour. The large-number row shares only pairs (6 12, 7 13, 8 10).  
 - Weakens: the inner ring as a copy of a known sphere. Open: a private table of the same kind (any 17-number row fits that by choice).  
+
+## Signs read by their place in the word: final r = ring place 12, final y = -us (C, 2026-12-25, night shift)  
+- Test (`probes/eyeball_lists.py --positional` → `eyeball_positional.out`): the front mark (qo, o, y) dropped; 󿐔 o and 󿐐 a inside the word as O and A; a final 󿐃 r read as ring place 12, the second r of the ring, drawn differently (shifted N, unshifted O); final 󿐗 y / 󿐉󿐗 dy as the Latin endings -us / -bus; the rest from the ring (user's 17.md table), shifted and unshifted.  
+- Result by eye: Latin-shaped endings by construction, but no Latin stems. Shifted, the f70v2 zodiac labels give otar → man, oty → mus, oky ody → fus bus, otaldy → maabus, otalar → maaan; f101v odor → bon, orar → can; f67v1 rays "feseus seobus sefus", "sosfeus sosfus". Unshifted: gob, tus, teobus, totgeus.  
+- The short words (man, mus, bon, can) come only from the shortest labels, where any table gives a real-looking syllable. The a-runs (maaab, maaan) stay unreadable: the doubled 󿐐󿐚 al gives "aa" or "ab" in every reading.  
+- Weakens: position-dependent values for o/a, r and y with the plain ring table.  
