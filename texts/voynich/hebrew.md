@@ -212,3 +212,23 @@ s y 󿐊󿐗 is the one pair that stands in all three text rings of f57v: Ν Ρ 
   - The Marian psalter of 150 Ave Marias grew into the rosary: 15 decades of 10, finished in the 15th century (Dominic of Prussia c. 1409, Alanus de Rupe 1460s).  
   - 150 = 15 × 10. In our ring, y sits at place 15 and m / an stand for 10.  
 - **Psalm magic:** the Hebrew שימוש תהלים *Shimmush Tehillim*, "the use of the Psalms", gives each Psalm a magical purpose: healing, travel, childbirth, enemies. Often a holy name made from the Psalm's letters goes with it. Latin *virtutes psalmorum* lists did the same. A book of herbs, stars and charms could cite Psalms by number.  
+
+One coincidence to note: 32 + 30 = 62, which is בני "sons". 62 is the first half of 153 = בני האלהים "sons of God", and 153 is the sum of the innermost ring. This is a cute candidate, but a stretch.  
+## 22 = 17 + 5: room for the Hebrew letters beyond the ring (C, 2026-12-25, candidates)  
+Hebrew numbers: א1 ב2 ג3 ד4 ה5 ו6 ז7 ח8 ט9 י10 כ20 ל30 מ40 נ50 ס60 ע70 פ80 צ90 ק100 ר200 ש300 ת400.  
+- 16 of the ring's places carry a Hebrew value: l 1, d 2, r 3, v 4, x 5, k 7, m 10, f/p 20, @169 30, t 40, 󿑏 50, @170 70, @171 80, y 100, c 200, @172 300.  
+- The 17th place, o 󿐔 = 500, has no letter among the 22. It does have one among the five final forms: final kaf ך = 500 in the long count.  
+- The values with no place on the ring are 6 8 9 60 90 400: ו ח ט ס צ ת.  
+- These are exactly the values Cadmus' Greek lacks (ϛ Η Θ Ξ ϙ Υ). Greek and Hebrew lose the same six numbers, so there is a single gap, not two.  
+- So there is room for 5 or 6 off-ring signs. Shape and sound candidates, untested:  
+
+| value | Hebrew | sound | candidate Voynich sign | why |  
+|---|---|---|---|---|  
+| 6 | ו vav | v / o / u | o 󿐔 (or e 󿐆) | vav writes the vowel o/u; o then counts 6, not 500 |  
+| 8 | ח het | ch | h 󿐏 in ch 󿐌󿐏 | the ch sound |  
+| 9 | ט tet | t | ? (e 󿐆, the bench) | open |  
+| 60 | ס samekh | s | s 󿐊 (plain, off the ring) | the s sound; 󿑏 at place 11/12 stays nun 50 |  
+| 90 | צ tsadi | ts | ? (q 󿐝 or i 󿐀) | open |  
+| 400 | ת tav | t | q 󿐝 ≈ @172 | the last letter; @172 sits at the end of the ring |  
+
+- The five final forms ך ם ן ף ץ give a second "five extra" (500–900). Final n 󿐁 = ן is one of them.  
