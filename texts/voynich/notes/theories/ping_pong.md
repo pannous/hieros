@@ -1147,6 +1147,25 @@ Numbers over several words (one Voynich word = one digit word): what a word tell
 - The gallows alone cannot be the digit: k 󿐢 t 󿐣 p 󿐡 f 󿐠 are four values (six with ckh 󿐌󿐢󿐏, cth 󿐌󿐣󿐏), and a digit needs nine. A key with holes must not be tested against digit shares.  
 - What stays open: one word = one whole value, written with one place sign (the gallows), from a flat range rather than small numbers first.  
 
+## A code book of number words, with a front mark chosen by the word before  
+Same assumption. Probe: probes/codebook_numbers.py (report_marks) + .out. Question of the main session: which writing habit makes one word depend on the ending before it, and can a number code book take it on?  
+- The habit is in our notes already (facts.md → "The prefix follows the ending before it"): qo 󿐝󿐔, o 󿐔, y 󿐗 or nothing stands before the same stem, chosen by the ending of the word before (strength 119 for qo-/o-) and hardly by the word after (2.5). It starts afresh at each line.  
+- Test: Latin words → numbers by frequency rank → compact number words of about 4 signs, plus a front mark drawn with the Voynich's own shares after each ending. Control: the same marks without looking back.  
+
+| text | h2 | length | distinct words | start-end | link across the space |  
+|---|---|---|---|---|---|  
+| Voynich | 2.14 | 5.0 | 20 % | 0.11 | 0.18 |  
+| Voynich, front marks taken off | 2.05 | 4.5 | 16 % | 0.16 | 0.13 |  
+| German code book, no mark (main session) | 2.22 | 5.0 | 27 % | 0.06 | 0.01 |  
+| same, mark without looking back | 2.49 | 4.6 | 41 % | 0.08 | 0.01 |  
+| same, mark by the ending before | 2.49 | 4.7 | 41 % | 0.08 | 0.08 |  
+
+- Italian and Hebrew give the same picture: link 0.09, distinct words 40 %, h2 2.51 and 2.78.  
+- **The rule brings about half of the link, and breaks the rest of the fit**: twice too many different words, and h2 too high.  
+- In the Voynich the marks add only 4 points of distinct words (16 → 20 %). So they do not go freely before every word; they keep to certain stems, above all those with a gallows.  
+- **Most of the link remains without the marks** (0.13 of 0.18). It sits between the ending and the body of the next word, e.g. r 󿐃 | a 󿐐, n 󿐁 | ch 󿐌󿐏. A code book by itself cannot make this, since the values know nothing of each other's spelling.  
+- Caveats: the number words have no endings like the Voynich's, so each of their last signs was given a Voynich role by frequency. Marks tied to only some of the number words were not tried; that would lower the distinct words, but also the link.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  

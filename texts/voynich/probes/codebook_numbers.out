@@ -35,3 +35,27 @@ random 1-9999, Italian, count          signs   58  h1 5.25  h2 2.33  word length
 random 1-9999, Italian, bound          signs  161  h1 5.15  h2 2.91  word length  5.0  distinct words 27.1%  start-end dependence 0.29
    random 1-9999, Italian, bound      ocinquan onovant ose oquarant: in 26% of the words, two in 0.0%
    junction +0.035
+
+A front mark chosen by the last sign of the word before:
+Voynich                                signs   94  h1 3.87  h2 2.14  word length  5.0  distinct words 20.4%  start-end dependence 0.11
+   junction +0.181
+Voynich, front marks off               signs   94  h1 3.84  h2 2.05  word length  4.5  distinct words 16.2%  start-end dependence 0.16
+   junction +0.129
+by rank, Hebrew skeleton, mark at random signs   34  h1 4.49  h2 2.78  word length  4.6  distinct words 40.3%  start-end dependence 0.08
+   by rank, Hebrew skeleton, mark at random none: in 0% of the words, two in 0.0%
+   junction +0.004
+by rank, Hebrew skeleton, mark by last sign signs   34  h1 4.50  h2 2.78  word length  4.6  distinct words 40.5%  start-end dependence 0.08
+   by rank, Hebrew skeleton, mark by last sign none: in 0% of the words, two in 0.0%
+   junction +0.087
+by rank, German, mark at random        signs   39  h1 4.60  h2 2.49  word length  4.6  distinct words 40.5%  start-end dependence 0.08
+   by rank, German, mark at random    und zehn undzwanzig unddreissig: in 71% of the words, two in 0.0%
+   junction +0.009
+by rank, German, mark by last sign     signs   39  h1 4.60  h2 2.49  word length  4.7  distinct words 40.5%  start-end dependence 0.08
+   by rank, German, mark by last sign und zehn undzwanzig unddreissig: in 71% of the words, two in 0.0%
+   junction +0.083
+by rank, Italian, mark at random       signs   50  h1 4.87  h2 2.51  word length  4.6  distinct words 40.4%  start-end dependence 0.11
+   by rank, Italian, mark at random   tre uno sette nove: in 39% of the words, two in 0.0%
+   junction +0.005
+by rank, Italian, mark by last sign    signs   50  h1 4.86  h2 2.51  word length  4.6  distinct words 40.1%  start-end dependence 0.11
+   by rank, Italian, mark by last sign tre uno sette nove: in 39% of the words, two in 0.0%
+   junction +0.087
