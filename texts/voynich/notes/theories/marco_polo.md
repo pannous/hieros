@@ -29,7 +29,7 @@ Theory: an East Asian language or calendar reached Europe through the Polo circl
 - Timing (U): about 100–140 years from the Polos' return (1295) to the vellum (1404–1438), enough copying generations to corrupt the material  
 
 ## Southern reading and the Polo route (2026-12-22)  
-- (C) The key fit on medical classics (facts.md → Southern readings and Old Mandarin) fits the conservative southern readings best among the Chinese (Sino-Vietnamese, then Cantonese, Sino-Korean: -p -t -k -m kept) and the northern ones worst (Mandarin, the Old Mandarin of the Yuan court). Margins 0.03–0.1 bit: read as "southern, coda-keeping", not as "Vietnamese".  
+- (C) The key fit on medical classics (chinese_facts.md → Southern readings and Old Mandarin) fits the conservative southern readings best among the Chinese (Sino-Vietnamese, then Cantonese, Sino-Korean: -p -t -k -m kept) and the northern ones worst (Mandarin, the Old Mandarin of the Yuan court). Margins 0.03–0.1 bit: read as "southern, coda-keeping", not as "Vietnamese".  
 - (C) That fits the Polos' south (from memory, to verify): they sailed from Quanzhou/Zaiton (Southern Min, whose literary readings keep -p -t -k -m like Sino-Vietnamese; Unihan has no Min) in 1291; Marco claims stays in Hangzhou, Yangzhou, Fujian; Franciscans sat in Zaiton (Andrew of Perugia, 1320s) and Genoese lived in Yangzhou (Katerina Vilioni tombstone, 1342). Polo's Champa (Ciamba, visited c. 1285, passed 1291) spoke Cham, not Sino-Vietnamese, so a southern Chinese informant is likelier than a Vietnamese one; a Khanbaliq court source would speak northern Old Mandarin, which fits worse.  
 
 ## Names from the Polo story in the text (2026-12-22)  

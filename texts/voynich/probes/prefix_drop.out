@@ -1,0 +1,34 @@
+25607 words that could carry a prefix; prefixes [('-', 15327), ('o', 5227), ('qo', 4246), ('y', 807)]
+
+Does the previous ending pick the prefix? (shuffled inside pages)
+  previous ending                    real 0.0703  chance 0.0050  excess +0.0654 bits  shuffles >= real 0.0%
+
+Does the prefix know its own word? (shuffled inside pages only)
+  body (top words)                   real 0.3282  chance 0.0125  excess +0.3156 bits  shuffles >= real 0.0%
+  body first sign                    real 0.5225  chance 0.0068  excess +0.5156 bits  shuffles >= real 0.0%
+  body last sign                     real 0.0171  chance 0.0042  excess +0.0128 bits  shuffles >= real 0.0%
+  body length in signs               real 0.0276  chance 0.0011  excess +0.0265 bits  shuffles >= real 0.0%
+
+Does the prefix know its own word? (shuffled previous ending and page fixed)
+  body (top words)                   real 0.3282  chance 0.0205  excess +0.3076 bits  shuffles >= real 0.0%
+  body first sign                    real 0.5225  chance 0.0187  excess +0.5038 bits  shuffles >= real 0.0%
+  body last sign                     real 0.0171  chance 0.0047  excess +0.0124 bits  shuffles >= real 0.0%
+  body length in signs               real 0.0276  chance 0.0012  excess +0.0264 bits  shuffles >= real 0.0%
+
+Only bodies starting with k or t, where qo-/o-/y-/none all occur (9566 words); shuffled with previous ending and page fixed
+  body (top words)                   real 0.0893  chance 0.0347  excess +0.0546 bits  shuffles >= real 0.0%
+  body first sign                    real 0.0299  chance 0.0026  excess +0.0273 bits  shuffles >= real 0.0%
+  body last sign                     real 0.0199  chance 0.0116  excess +0.0083 bits  shuffles >= real 0.0%
+  body length in signs               real 0.0219  chance 0.0025  excess +0.0193 bits  shuffles >= real 0.0%
+  body after the gallows (top)       real 0.0699  chance 0.0340  excess +0.0359 bits  shuffles >= real 0.0%
+
+qo-/o-/y-/none against the run at the end (in / iin / iiin), only words ending in a run, by previous ending
+  after -y     qo: in  49% of  555     o: in  37% of  317     y: in  24% of   33     -: in  25% of  881
+  after -l     qo: in  35% of   65     o: in  28% of  132     y: in  14% of   14     -: in  22% of  456
+  after -iin   qo: in  21% of   38     o: in  35% of  179     y: in  26% of   34     -: in  31% of  207
+  after -r     qo: in  37% of   38     o: in  28% of  151     y: in  19% of   21     -: in  21% of  231
+  after -in    qo: in  70% of   30     o: in  56% of   81     y: in  43% of    7     -: in  42% of   69
+  after -o     qo: in  83% of    6     o: in  21% of   14     y: in   0% of    1     -: in  29% of  121
+
+in vs iin, previous ending and page fixed:
+  run length in/iin                  real 0.0241  chance 0.0142  excess +0.0099 bits  shuffles >= real 0.0%
