@@ -171,3 +171,8 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - 153: the outer places sum to 1+…+17 = 153 (Augustine, In Ioannem 122: the 153 fish of John 21:11 = 1+…+17, 17 = 10 commandments + 7 gifts). The inner numbers sum to 123; the gap 30 = (10+11+17) − (2+2+4). If aiin = 30, both rings sum to 153. Post hoc (aiin's value chosen to fit, s = 12 assumed).  
   - physical weight sets repeat their small weights (cf. 1-2-2-5): 2 three times and 4 twice fit a set 1 2 2 2 4 4 8 16; single pieces of 10, 11, 17 are not needed.  
   - not lack of room: the ring keeps the tall gallows k and f.  
+- Why aiin could be 30 (C, 2026-12-25, user's question):  
+  - stroke count: aiin 󿐐󿐀󿐀󿐁 = a + three joined minims; Chinese writes 20 / 30 / 40 as joined strokes 廿 卅 卌, and the merchant (Suzhou/Hangzhou) numerals for prices and weights as 〹 20, 〺 30. Then ain 󿐐󿐀󿐁 = 20, aiin = 30, aiiin 󿐐󿐀󿐀󿐀󿐁 = 40; aiin the commonest (recipes: ain 40 %, aiin 58 %, aiiin 2 %); 30 = days of a month, labels of a full zodiac page; the i-runs never behave like Roman counts (iii almost absent, recipe_weights.py).  
+  - balancing: a rearranged copy keeps the total 153; the inner ring lacks exactly 30, and aiin is its only non-ring unit (circular alone).  
+  - against: aiin ~ ayin ע ع by sound, but ayin = 70.  
+  - test to run: do ain / aiin / aiiin sit where 20 / 30 / 40 would (e.g. day counts on the zodiac and month pages)?  
