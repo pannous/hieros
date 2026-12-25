@@ -767,6 +767,7 @@ The first medieval parallel found for the ring's layout.
   - most scales mirror from quarter to quarter (0–90–0–90–0), e.g. Blakene 1342 ([Epact 67917](https://www.mhs.ox.ac.uk/epact/catalogue.php?ENumber=67917&Level=Detail), search summary); the ring runs the same way in all four. The record of the Spanish piece does not say which way its four runs go;  
   - letter numerals for 5, 10, 15, 20 … are mostly pairs, with the sign for 5 in every second place. The ring has 16 different signs in 17 places, no such rhythm. So its signs would be plain labels, not these numbers;  
   - f57v draws no degree marks that I know of.  
+  - first angles from the main session (rough, full measurement still running): the four 󿐔 stand at about 47°, 134°, 219° and 309°, so the runs span about 87°, 85°, 90° and 98°. A laid-out scale would give 90° each; this looks written round by hand. A scribe copying a scale without instruments could do the same, so weakened, not excluded.  
 - **Status:** candidate for the layout (four quarters, 17 or 18 places), not for the values of the signs. Pelling compared the page with astrolabes before, for the layout: [f57v_astrolabe.md](f57v_astrolabe.md).  
 - **Where the axes fall** (from [f57v_dial.md](f57v_dial.md)): the four starts 󿐔 lie on the diagonals, near 10:30. On the axes (12, 3, 6, 9 o'clock) stands 󿑩, place 10.  
   - Against: a degree scale starts its run on an axis, not on a diagonal.  
