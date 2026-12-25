@@ -272,25 +272,29 @@ Trithemius reports it himself: in 1496 he saved a lexicon of the notes from monk
 **Ciphers:** one search for signs that mark the start and end of every word: none found. Empty signs cluster at the start and end of whole letters, not of words (Benavent, search summary).  
 
 **Ordinary Latin handwriting has such marks:** ꝯ con- only at the start, ꝰ -us only at the end, v first and u inside, long ſ inside and round s last. Test `probes/scribal_ties.py`: bits a letter gives about its place (first/middle/last), units of 3+ letters. The abbreviation rules are my simplified set, applied always.  
-Latin words 0.18, with v/u and ſ/s 0.31, with abbreviations 0.41; Voynich 0.73. Scribal habits go half the way. Latin cut into syllables: 0.70, without any scribal signs.  
+Latin words 0.18, with v/u and ſ/s 0.31, with abbreviations 0.41; Voynich 0.73. Scribal habits go half the way. Latin cut into syllables 0.58, with scribal signs 0.68. (Corrected: a first run gave 0.70 for plain syllables because the splitter lost the last letter of endings like -nt, -st.)  
 
-Short units tie letters to places by themselves, so the same at equal length:  
+Short units tie letters to places by themselves, so the same at equal length. "Kinds" = different units among the first 30,000:  
 
-| signs in the unit | 3 | 4 | 5 | 6 | 7 |  
-|---|---|---|---|---|---|  
-| Voynich | 0.88 | 0.78 | 0.74 | 0.74 | 0.76 |  
-| Tang Chinese in letters (Unihan kTang) | 0.91 | 0.69 | 0.71 | 0.71 | 0.84 |  
-| Mandarin, pinyin | 1.02 | 1.04 | 1.22 | – | – |  
-| Cantonese, jyutping | 1.03 | 0.98 | 1.11 | – | – |  
-| Tibetan, Wylie | 0.70 | 0.48 | 0.48 | 0.39 | – |  
-| Latin syllables | 0.73 | 0.79 | – | – | – |  
-| Latin words, abbreviated | 0.78 | 0.54 | 0.47 | 0.52 | 0.41 |  
-| Latin words | 0.56 | 0.37 | 0.21 | 0.28 | 0.24 |  
-| Timm's generated text | 0.85 | 0.66 | 0.66 | 0.52 | – |  
+| signs in the unit | average | kinds | 3 | 4 | 5 | 6 | 7 |  
+|---|---|---|---|---|---|---|---|  
+| Voynich | 4.5 | 6397 | 0.88 | 0.78 | 0.74 | 0.74 | 0.76 |  
+| Tang Chinese in letters (Unihan kTang) | 4.2 | 1449 | 0.91 | 0.69 | 0.71 | 0.71 | 0.84 |  
+| Mandarin, pinyin | 3.1 | 385 | 1.02 | 1.04 | 1.22 | – | – |  
+| Cantonese, jyutping | 3.2 | 524 | 1.03 | 0.98 | 1.11 | – | – |  
+| Tibetan, Wylie | 4.0 | 3678 | 0.70 | 0.48 | 0.48 | 0.39 | – |  
+| Latin syllables | 2.2 | 831 | 0.64 | 0.69 | – | – | – |  
+| Latin syllables, scribal signs | 2.1 | 825 | 0.75 | 0.74 | – | – | – |  
+| Bavarian syllables (Megenberg) | 3.0 | 2681 | 0.57 | 0.48 | 0.44 | 0.41 | 0.63 |  
+| Bavarian syllables, scribal signs | 2.8 | 2653 | 0.61 | 0.54 | 0.50 | 0.45 | 0.67 |  
+| Latin words, scribal signs | 4.9 | 7249 | 0.78 | 0.54 | 0.47 | 0.52 | 0.41 |  
+| Latin words | 5.3 | 7249 | 0.56 | 0.37 | 0.21 | 0.28 | 0.24 |  
+| Timm's generated text | 4.2 | – | 0.85 | 0.66 | 0.66 | 0.52 | – |  
 
-- The frame needs no special notation: opening consonant, vowel, closing consonant is what a syllable is.  
-- Whole Latin words are far below at every length. The Voynich stays high up to 7 signs, longer than Latin syllables get.  
-- Tang Chinese is the nearest row. Caution: the value depends on the spelling (pinyin far above, Tibetan far below), on how signs are counted (󿐀󿐀󿐁 iin as three), and Timm's meaningless text is near for short units. A lead for syllables, no proof of Chinese.  
+- The main session tried coarser sign counts (`probes/sign_divisions.py`): the Voynich tie stays 0.71–0.79, words shrink to 2.9 signs, at 3/4 signs 0.82–1.02 / 0.72–0.87.  
+- Latin syllables with scribal signs come near (0.75 / 0.74) but do not reach 0.8; Bavarian ones stay well below (0.61 / 0.54). My syllable cutting is by simple rules and the scribal signs are applied to every syllable, so the Latin row is generous.  
+- **Count of kinds speaks against "one word = one syllable" in any of these languages:** 6397 different Voynich words against 385–3678 different syllables. Such a reading must explain the surplus: free spelling, tones or empty signs written out, attached particles. The count is as high as that of whole Latin words.  
+- Tang Chinese is still the nearest row for the tie. Caution: it depends on the spelling (pinyin far above, Tibetan far below), and Timm's meaningless text is near for short units. A lead, no proof of Chinese.  
 - Weakens melodies in letters further: chant has 0.02 (main session, `probes/positional_ties.py`).  
 
 ## Two consonant series  
