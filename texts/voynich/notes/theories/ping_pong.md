@@ -621,6 +621,11 @@ Measured (`probes/filler_choice.py`): how much of the choice disappears once the
 
 **Real attached vowels in Europe:** the syllable signs of north Italian notaries (Genoa, Pavia, Asti, Piacenza, Tortona, Novara) are the nearest, but the latest dated notes there are of the 11th century (Pavia 1040, Asti 1048, Genoa 1075; [Costamagna](https://storiapatriagenova.eu/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/5da3379585688127e8fad00a1e85eb29.pdf), notes on p. 18). No 15th-century use found.  
 
+**Do the ending families follow the page?** (main session, `probes/ending_family.py`, 8,647 words with k 󿐢 or t 󿐣; e 47 %, a 40 %, o 13 %; 1.41 bits)  
+- Explained by section 8 %, hand 6 %, page 20 % (12 % of that is chance), the previous k/t word in the line 7 %. Most of the choice changes from word to word.  
+- The o family (kol, tor, kor) is mainly a habit of herbal A: 44 % there, 5–10 % in stars, baths, herbal B and text-only B.  
+- What this means: the **choice of ending** varies freely, so it can carry message. It does not speak against "e and a are two shapes of one sign": the ending varies, and e or a follows from it (95 %, table above). The 1.4 bits belong to filler and ending together and must not be counted twice.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
