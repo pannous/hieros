@@ -39,7 +39,10 @@ letters and marks dropped, and the most common Latin words (Vulgate pages in dat
 skeleton listed beside it, forwards and backwards. Candidates to read by eye, not a score.
 --mirror-ring: the lead from --skeleton: the front mark (qo, o, y) dropped, the word reversed, every sign from the
 shifted ring with o/a as U (their ring letter) or as A, e/h silent, i as i; also with the final y dropped as a stop
-mark. Read by eye only."""
+mark. Read by eye only.
+--mirror-starts: the --mirror-ring reading (c = S, o/a = U, t = M, d = B from the shifted ring, front mark dropped,
+word reversed) with other values for the Voynich endings, which become the Latin word starts: l, r, n/in/iin, final y,
+m and s tried as their sound (l, r, in), as their ring letter, or as Latin prefixes. Read by eye only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -393,6 +396,32 @@ def mirror_ring():
                     print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
 
 
-MODES = {"--mirror-ring": mirror_ring, "--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+IN_RUN = re.compile(r"i*n")
+MIRROR_STARTS = {
+    "sounds: l r, iin = in, final y silent": {"l": "L", "r": "R", "N": "IN", "Y": ""},
+    "sounds, final y = e": {"l": "L", "r": "R", "N": "IN", "Y": "E"},
+    "ring letters: l = A, r = C, iin = P, final y silent": {"l": "A", "r": "C", "N": "P", "Y": ""},
+    "prefixes: l = AD, r = RE, iin = IN, final y = E": {"l": "AD", "r": "RE", "N": "IN", "Y": "E"},
+}
+
+
+def mirror_starts_spell(word, values):
+    body = IN_RUN.sub("N", FRONT_MARK.sub("", word))
+    body = body[:-1] + "Y" if body.endswith("y") and len(body) > 1 else body
+    table = SCHEMA_SHIFTED | {"e": "", "h": ""} | values
+    return schema_spell(body[::-1], table).lower()
+
+
+def mirror_starts():
+    for name, values in MIRROR_STARTS.items():
+        print(f"\n# reversed shifted ring, {name}")
+        for title, folio, numbers in SCHEMA_LISTS:
+            print(f"\n## {title}")
+            for number, locus, words in lines(folio, numbers):
+                if len(words) <= 20:
+                    print(f"{number:3} {' '.join(mirror_starts_spell(w, values) for w in words):45} {' '.join(words)}")
+
+
+MODES = {"--mirror-starts": mirror_starts, "--mirror-ring": mirror_ring, "--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
