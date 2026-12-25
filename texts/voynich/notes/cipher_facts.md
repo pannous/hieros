@@ -1,7 +1,11 @@
 # Facts for the cipher hunt: what any reading must explain (brief for Claude and the next agent, 2026-12-25)  
 Hard facts only. Sources and numbers: [facts.md](facts.md); the ring alphabet: [theories/seventeen_europe.md](theories/seventeen_europe.md) and the user's table in ../17.md; what failed: [theories/weakened_ideas.md](theories/weakened_ideas.md).  
 
+**⛔ No direct substitution (user, 2026-12-25).** One sign = one letter (or one fixed syllable) of Latin or any other language has been tried countless times, on the internet and here, and never gave a text. The structure of the text rules it out: fixed places of the signs in the word, four signs closing 87 % of the words, too little variety from sign to sign. Do not run such a table again.  
+This says nothing against the f57v ring as a key. The open question is **how it is applied**: which signs to drop, which to join, which to read as a syllable, where a word really ends.  
+
 ## Working rules (user)  
+- No sign → letter tables, see the box above.  
 - Automatic tests use fuzzy phonetic matching (edit distance, sound classes), not exact spelling, unless the corpus is big.  
 - Read a few paragraphs by eye after every test; the eye may see what the score misses.  
 - List candidates first; chance only as a side note. One failed test = weakened, never rejected.  

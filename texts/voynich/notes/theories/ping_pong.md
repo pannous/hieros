@@ -1,6 +1,9 @@
 # Ping-pong: historical finds for the f57v ring (C, started 2026-12-25)  
 Web finds for the cipher hunt, exchanged with the main session. "Source" = stated there; "inference" = ours.  
 
+**⛔ No direct substitution (user, 2026-12-25).** One sign = one letter (or one fixed syllable) of Latin or any other language has been tried countless times, on the internet and here, and never gave a text. The structure of the text rules it out: fixed places of the signs in the word, four signs closing 87 % of the words, too little variety from sign to sign. Do not run such a table again.  
+This says nothing against the f57v ring as a key. The open question is **how it is applied**: which signs to drop, which to join, which to read as a syllable, where a word really ends.  
+
 ## Vowels as counted dots  
 - **Source:** in the dot cipher only the vowels are replaced, by 1–5 dots. Boniface's order is I 1, A 2, E 3, O 4, U 5. The rearranged order **A 1, E 2, I 3, O 4, U 5** was used far more often. (Nievergelt, introduction, pp. 12–14)  
 - **Inference:** 󿐆 e / 󿐆󿐆 ee / 󿐆󿐆󿐆 eee could be A / E / I. 󿐆 is not in the ring, and the ring's sign for E (󿐛 v or 󿐜 x) is nearly absent from the text. f49v numbers five signs 1–5.  
