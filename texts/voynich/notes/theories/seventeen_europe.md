@@ -201,6 +201,13 @@ Against: why four copies is unexplained, the commandments are usually split 3 + 
 - **Nearest in time:** the pack devised by Marziano da Tortona for Filippo Maria Visconti, Milan, about 1418–25: **16 gods in 4 groups of 4**: Virtues (eagle) Jupiter Apollo Mercury Hercules; Riches (phoenix) Juno Neptune Mars Aeolus; Virginities (turtledove) Pallas Diana Vesta Daphne; Pleasures (dove) Venus Bacchus Ceres Cupid. One short of 17.  
 - Trumps are first recorded about 1440 (from memory), after the parchment date 1404–38.  
 
+## 4. Llull's alphabet: A in the centre + 16 letters B–R (from the user's voynich.md, 2026-12-25; letter list from there, Llull's count from memory)  
+- Ramon Llull's Ars demonstrativa (c. 1283–89) has figure A (God) in the centre and 16 letters B C D E F G H I K L M N O P Q R round it, the divine dignities (bonitas, magnitudo, durans, potens, sapiens, volens, virtus, verum, gloria, perfectio, iustitia, largitas, misericordia, humilitas, dominium, patientia). Together that is 17 letters, A–R without J, a different 17 from Isidore's (which has S T U but no H K Q).  
+- (C) The f57v ring has a sun in the centre too. Without 󿐔 (as a start cross, see 5.) the ring has exactly 16 signs: 󿐚=B 󿐉=C 󿐃=D 󿐛=E 󿐜=F 󿐢=G 󿐄=H 󿐠/󿐡=I 󿑩=K 󿐣=L 󿐃=M 󿑪=N 󿑫=O 󿐗=P 󿐌=Q 󿑀=R. Against: this loses the look matches 󿐚≈α (A) and 󿐉≈8 (B) of 17.md, and Llull's wheels are combinatorial, not a cipher key. The beliefs.md note "f57v has the look of a Llullian wheel" (U) gets a count to go with it.  
+
+## 5. A cross before the alphabet (from the user's voynich.md)  
+- The Princeton alphabet of about 1490 (specialcollections.princeton.edu, 2023-06, "A 15th-century alphabet") starts with a cross, then a b c d e f g h; the user also notes seven stars in a circle there. School primers (the "Christ-cross row") put the cross first as a rule. That makes 󿐔 at place 0 a start cross (17.md: "0/1 󿐔 ✝"), and the ring = cross + 16 letters, or cross + 17 with 󿑫 split (18.md).  
+
 ## Dropped (only a number, no list)  
 Flood on the 17th, death of Osiris, XVII = VIXI, Jabir's balance, the 17 raised men of al-Mughira.  
 
