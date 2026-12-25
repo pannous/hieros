@@ -626,6 +626,35 @@ Measured (`probes/filler_choice.py`): how much of the choice disappears once the
 - The o family (kol, tor, kor) is mainly a habit of herbal A: 44 % there, 5–10 % in stars, baths, herbal B and text-only B.  
 - What this means: the **choice of ending** varies freely, so it can carry message. It does not speak against "e and a are two shapes of one sign": the ending varies, and e or a follows from it (95 %, table above). The 1.4 bits belong to filler and ending together and must not be counted twice.  
 
+## ★ f67v1, the sun wheel: 18 flames, but 17 texts  
+Looked at on the scan (`probes/data/f67v_full.jpg`, enlarged; the note of the main session: [f67v_17_rays.md](f67v_17_rays.md)).  
+
+**The sun has 18 flames.** Sixteen texts stand at the tip of one flame each. Ray 7 (pchodaiin 󿐡󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁) has two: one long flame drawn out to the foot of its 󿐡, and the next flame, of ordinary length, from whose end a **single thin line** runs to the same foot.  
+- Simplest reading: the painter drew 18 flames, the writer had 17 texts, and the spare flame was tied to ray 7. Then **17 is the number of the texts**, not an accident of the drawing. That is good for the user's 17.  
+- It weakens "ray 7 is the start": its special link is a repair. The 󿐡 could still mark a beginning.  
+- Other way round: 18 was meant and two flames belong to one text on purpose. The f57v ring also has 17 or 18 signs, depending on whether 󿑫 is one or two. A curiosity until something else supports it.  
+
+**Stars, counted again:** 3 3 2 2 2 2 3 2 1 2 2 2 2 3 4 2 2 after ray 1…17, 39 in all: the same as the main session in every gap (I had read its numbers before, so this is a check, not a blind count). The crowded lower left is clear when enlarged. voynich.nu says 1 to 3 stars per segment; the gap after ray 15 has 4.  
+- **Green stars: three, in the gaps after rays 13, 15 and 17**, every second gap. So between 13|14, 15|16 and 17|1, all in the part where the rays turn to a-words.  
+- The only gap with 4 stars, one of them green, follows ray 15, the ray that ends in dairal 󿐉󿐐󿐀󿐃󿐐󿐚. The only gap with 1 star follows ray 9.  
+
+**Stars as syllables of letter names** (`probes/star_syllables.py`; all turns, both directions):  
+
+| names | best | by chance |  
+|---|---|---|  
+| classical alpha to rho | 11 of 17 | 35 % |  
+| Isidore's own 17 (A B Γ Δ E Z I K Λ M N O Π P Σ T Φ) | 10 of 17 | 54 % |  
+| the same with plain "e", "o" and two-syllable jota | 9 of 17 | 65 % |  
+
+- alpha to rho is not Isidore's list: it has eta, theta and xi, and lacks sigma, tau, phi. With the right 17 the match gets worse, not better. Weakened.  
+
+**Is there a medieval wheel with a sun and 17 rays?** Not found. Near: Byrhtferth's wheel of the solar concurrents with the sun as a person in the middle ([article](https://www.cambridge.org/core/journals/early-medieval-england-and-its-n/article/tabernacle-and-theophany-in-byrhtferth-of-ramseys-enchiridion-and-computus/894312CB6D57A5F3DFFAE4DCDD4AAB4E), search summary; no rays mentioned).  
+- **12 + 17 = 29**, the days of a short lunar month (my arithmetic; nothing on the page shows the moon).  
+- **17 degrees "under the sunbeams"** and an orb of 17 for the sun, 12 for the moon: tempting, but I found it only in Lilly (17th century) and modern books. A Latin text edited in 2020 has 15 degrees ("sub radiis Solis ad 15 gradus", [Mediterranea 5](https://lirias.kuleuven.be/retrieve/7f3cac1a-1ffe-42aa-97bb-b3aa13a07db2), search summary). Not usable before 1600 so far.  
+
+**Greek names in the user's list (17.md):** "Epilmon" and "Coph" look like **episimon** (the sign for 6) and **cophe** (the sign for 90), number signs that are no longer letters. Bede's table of Greek numerals has them; copies write epifimon, episinon, cophe, cosse, copin ([Hawk 2012](https://brandonwhawk.net/wp-content/uploads/2013/09/hawk-a-greco-latin-numerical-list-in-a-st-gall-fragment.pdf), pp. 39–42, read). So that list comes from a **table of Greek numbers**, not a plain alphabet. Episimon is Ϝ in place 6, the place where the ring has 󿐜 and seventeen_europe.md already suspects Ϝ.  
+- Bavarian copy to look at: Vienna, ÖNB 795, f. 19r, about 800, Greek alphabet with the number signs "correctly integrated" (Berschin, quoted by Hawk).  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
