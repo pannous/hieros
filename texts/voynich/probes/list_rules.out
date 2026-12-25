@@ -47,6 +47,7 @@ f103r paragraphs (18): pchedal pocharal daroal podar dshol polchedy pcheam tchok
 
 ## Rules: 40 label lists with 903 entries; pairs in one list that become equal, against labels dealt out at random
   (written twice as it is): 21, random 11.1, as few 0.991, as many 0.019
+  stop form off (y, dy, am after l, r): 22, random 11.0, as few 1.000, as many 0.002; in f100r, f101v: otol=otoly, orar=oraram
   drop the last sign: 21, random 7.8, as few 1.000, as many 0.000; in f100r, f101v: none
   drop final y: 14, random 4.9, as few 1.000, as many 0.000; in f100r, f101v: otol=otoly
   drop first o, y, qo: 9, random 4.1, as few 0.994, as many 0.018; in f100r, f101v: none

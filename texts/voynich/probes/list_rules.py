@@ -34,6 +34,7 @@ MIN_BODY = 3
 L_R_STEM = re.compile(r".*[lr](y|dy|am|s)?")
 SEED = 17
 RULES = {
+    "stop form off (y, dy, am after l, r)": lambda w: re.sub(r"(?<=[lr])(dy|y|am)$", "", w),
     "drop the last sign": lambda w: w[:-1],
     "drop final y": lambda w: re.sub("y$", "", w),
     "drop first o, y, qo": lambda w: re.sub("^(qo|o|y)", "", w),

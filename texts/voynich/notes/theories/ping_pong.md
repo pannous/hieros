@@ -939,6 +939,18 @@ Share found bare in the middle of lines on the same page, against other pages of
 - **Start of a stretch:** the tie is weaker, and no clearer than for 󿐉󿐐󿐀󿐀󿐁 daiin in the middle, which is an ordinary word there. This test does not show that the mark can be dropped. The better argument is the balance of the line-start rule: about 1,010 bare words are missing at line starts and about 1,150 marked ones are too many.  
 - **For the key (C):** drop y, dy, am after l or r at the end of a stretch first; y-, d-, s- at the start second; inside the line keep both as written until something else speaks for dropping them.  
 
+**★ The labels are the hard case for the stop form** (lists read by eye; counts in `probes/list_rules.py`, "Rules")  
+
+- A label stands alone, so every label should carry the stop form or none. Instead both stand side by side in one list:  
+  - f70v2 (Pisces): 󿐔󿐣󿐐󿐚 otal · 󿐔󿐣󿐐󿐚󿐗 otaly · 󿐔󿐣󿐐󿐚󿐉󿐗 otaldy · 󿐔󿐣󿐐󿐚󿐐󿐄 otalam  
+  - f72r2: 󿐔󿐢󿐐󿐚 okal · 󿐔󿐢󿐐󿐚󿐗 okaly · 󿐔󿐢󿐐󿐚󿐉󿐗 okaldy  
+  - f101v (the page with 18 labels): 󿐔󿐣󿐔󿐚 otol · 󿐔󿐣󿐔󿐚󿐗 otoly and 󿐔󿐃󿐐󿐃 orar · 󿐔󿐃󿐐󿐃󿐐󿐄 oraram  
+- 16 pages have such pairs, 22 pairs in all; labels dealt out at random give 11.  
+- **For two different entries:** on f101v each label should name another plant or part, and without the ending two pairs could not be told apart.  
+- **For one word in two forms:** labels written twice exactly alike are also about twice as many as by chance (21 against 11). The pairs with and without the ending behave just like these repeats.  
+- **Reading (C):** place alone does not explain the ending. In labels it is a free choice of the writer, or it says something (number, case, part of a plant).  
+- **For the key (C):** in labels read both, the word with and without the ending, and look at what the two pictures share. f101v and f70v2 are the places to look first.  
+
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
 **f103r closes like a circle (C, seen afterwards, one case):** paragraph 18 opens with the same word as paragraph 1, 󿐡󿐌󿐏󿐆󿐉󿐐󿐚 pchedal, a word found only 5 times in the manuscript. Of 38 pages with five or more paragraphs it is the only one. So 18 = 17 + the first one again, like Isidore's cipher that returns to a after z. Against: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey also opens two of the paragraphs, so only 16 openings differ; with two such pairs, the chance that one is first and last is about 1 in 75.  
