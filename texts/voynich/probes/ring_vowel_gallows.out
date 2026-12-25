@@ -1,0 +1,35 @@
+turn dir      o     l     d     r     k     t     y     c    fp   k,t vowels  r,c consonants
+   0   1      A     B     C   D/O     G     N     S     T     L   False       False
+   1   1      U     A     B   C/N     F     M     R     S     I   False       True 
+   2   1      T     U     A   B/M     E     L     P     R     G   False       True 
+   3   1      S     T     U   A/L     D     I     O     P     F   False       False
+   4   1      R     S     T   U/I     C     G     N     O     E   False       False
+   5   1      P     R     S   T/G     B     F     M     N     D   False       True 
+   6   1      O     P     R   S/F     A     E     L     M     C   True        True   <== fits
+   7   1      N     O     P   R/E     U     D     I     L     B   False       False
+   8   1      M     N     O   P/D     T     C     G     I     A   False       False
+   9   1      L     M     N   O/C     S     B     F     G     U   False       False
+  10   1      I     L     M   N/B     R     A     E     F     T   False       True 
+  11   1      G     I     L   M/A     P     U     D     E     S   False       False
+  12   1      F     G     I   L/U     O     T     C     D     R   False       False
+  13   1      E     F     G   I/T     N     S     B     C     P   False       False
+  14   1      D     E     F   G/S     M     R     A     B     O   False       True 
+  15   1      C     D     E   F/R     L     P     U     A     N   False       False
+  16   1      B     C     D   E/P     I     O     T     U     M   True        False
+   0  -1      A     U     T   S/G     O     I     D     C     M   True        True   <== fits
+   1  -1      U     T     S   R/F     N     G     C     B     L   False       True 
+   2  -1      T     S     R   P/E     M     F     B     A     I   False       False
+   3  -1      S     R     P   O/D     L     E     A     U     G   False       False
+   4  -1      R     P     O   N/C     I     D     U     T     F   False       True 
+   5  -1      P     O     N   M/B     G     C     T     S     E   False       True 
+   6  -1      O     N     M   L/A     F     B     S     R     D   False       False
+   7  -1      N     M     L   I/U     E     A     R     P     C   True        False
+   8  -1      M     L     I   G/T     D     U     P     O     B   False       False
+   9  -1      L     I     G   F/S     C     T     O     N     A   False       True 
+  10  -1      I     G     F   E/R     B     S     N     M     U   False       False
+  11  -1      G     F     E   D/P     A     R     M     L     T   False       True 
+  12  -1      F     E     D   C/O     U     P     L     I     S   False       False
+  13  -1      E     D     C   B/N     T     O     I     G     R   False       True 
+  14  -1      D     C     B   A/M     S     N     G     F     P   False       False
+  15  -1      C     B     A   U/L     R     M     F     E     O   False       False
+  16  -1      B     A     U   T/I     P     L     E     D     N   False       False
