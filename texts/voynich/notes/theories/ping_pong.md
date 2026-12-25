@@ -385,6 +385,26 @@ Main session (`probes/link_cells.py`): y.k and y.t are common in A, l.k in B. Te
 - **The spaced pair follows the joined one:** where many words contain yk/yt, gallows also follow a word in -y; where many contain lk/lt, they also follow -l. So y+gallows and l+gallows may be one unit that is written now with, now without a space.  
 - Holds without doubtful spaces, without first lines of paragraphs, and after words of 3+ signs only (small groups waver). l + gallows is rare in single groups (herbal B: 21, 8 and 7 cases). Herbal pages and early sheets cannot be told apart here: "section" may also mean time of writing.  
 
+## ★ A scribe who wrote such a rule: Notker of St Gallen  
+Question of the main session: does any script, cipher or shorthand change the start of a word after the ending of the one before? (Its `probes/loose_spaces.py`: after -y 󿐗 comes qo- 󿐝󿐔 or l- 󿐚; after -n 󿐁 comes ch- 󿐌󿐏, sh- 󿐊󿐏, o- 󿐔; these pairs are almost never written joined, so they are true rules between words.)  
+
+**Notker's initial-sound law (German, St Gallen, c. 1000).** A word opens with p, t, k at the start of a sentence or clause and after a voiceless sound, with b, d, g after a vowel or l, r, m, n: *ter brûoder* but *unde des prûoder*; *tes koldes* but *unde demo golde*. In a St Gallen manuscript (Cod. 872) he breaks it in only 2–5 % of the words it covers (Lahiri & Kraehenmann, table 6).  
+What fits the Voynich: the last sound of any word decides, not grammar; the rule stops at a pause, where a basic form returns (as at line ends and drawings); it is written out by a trained scribe in the Alpine German area. What does not: he swaps one letter for its partner, the Voynich adds or drops qo-/o-; and he is 400 years too early. No 15th-c. text with his rule found; not searched in depth.  
+
+Test `probes/notker_rule.py` on 1,326 words of his Boethius, pairs across punctuation left out, link in bits as above:  
+
+| text | link |  
+|---|---|  
+| Notker | 0.10 ± 0.05 |  
+| same text, rule undone (p t k → b d g) | 0.04 ± 0.05 |  
+| Voynich, Currier A | 0.12 ± 0.05 |  
+| Voynich, Currier B | 0.24 ± 0.05 |  
+
+So a real sound rule, written out, brings German up to the level of Currier A. B lies well above it, and its true-edge part alone (0.13) is about twice what Notker's rule adds (0.06). Small text, wide spread: an order of size, not a proof. The Voynich rule is also looser than his: after -y only a third of the words in B open with qo-.  
+
+**Celtic mutation:** Irish nasal mutation is set off by certain small grammar words (possessives, numbers, "in"), not by every word with a nasal ending (from general knowledge, no source read). The Voynich rule follows the ending of any word, so this fits less well. Irish monks were there: the Vienna Schottenstift was Irish until 1418, Regensburg longer (search summaries). No Irish-language manuscript written on the continent in the 15th c. found.  
+**Ciphers:** none found in which the end of a word decides the start of the next (one search, summaries only).  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -447,3 +467,5 @@ Main session (`probes/link_cells.py`): y.k and y.t are common in A, l.k in B. Te
 - Currier 1976: https://voynich.nu/extra/img/curr_main.pdf  
 - Smith & Ponzi, Glyph combinations across word breaks: https://agnosticvoynich.wordpress.com/wp-content/uploads/2019/06/glyph-combinations-across-word-breaks-in-the-voynich-manuscript-preprint.pdf  
 - A Glyph Is Not a Letter…: https://arxiv.org/pdf/2608.17096 ; FAKTA: https://voynich.rfox.eu/site/d/docs/FAKTA.html  
+- Notker's law: Lahiri & Kraehenmann: https://www.ling-phil.ox.ac.uk/files/notkers_anlautgesetz1.pdf (read in part); examples: https://www.bubenhofer.com/rechtschreibung/strang101000.html (search summary); text: https://www.tha.de/~harsch/germanica/Chronologie/10Jh/Notker/not_boet.html  
+- Irish in Vienna: https://elim.univie.ac.at/en/schedule/vienna/schottenstift/index.htm ; https://en.wikipedia.org/wiki/Scots_Monastery,_Regensburg (search summaries)  
