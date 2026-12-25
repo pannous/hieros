@@ -35,11 +35,15 @@ SOUND = {"": "", "e": "E", "ee": "I", "eee": "IE", "o": "O", "a": "A", "ea": "EA
 RING_END = {"": "", "y": "R", "dy": "BR", "n": "N", "in": "N", "iin": "M", "r": "C", "ir": "C", "l": "A", "m": "G", "s": "N", "d": "B"}
 SCRIBE_END = {"": "", "y": "US", "dy": "BUS", "n": "N", "in": "N", "iin": "M", "r": "R", "ir": "R", "l": "L", "m": "M", "s": "S", "d": "D"}
 SILENT, SPOKEN = dict.fromkeys(FRONTS, ""), {"qo": "CON", "o": "", "y": "CON"}
+# h is Latin's 18th letter, a breathing mark written only joined: the bench adds H to what it holds (ch = H, cth = TH, ckh = CH, cph = PH)
+ASPIRATE_OPEN = RING_OPEN | {"ch": "H", "sh": "SH", "cth": "TH", "ckh": "CH", "cph": "PH", "kch": "FH", "tch": "MH", "pch": "PH"}
 HAND = {"ring openings, dot vowels, ring endings": [SILENT, RING_OPEN, DOTS, RING_END],
         "ring openings, dot vowels, y = -us, dy = -bus": [SILENT, RING_OPEN, DOTS, SCRIBE_END],
         "ring openings, e/i/a/o vowels, y = -us, dy = -bus": [SILENT, RING_OPEN, SOUND, SCRIBE_END],
         "same, y- and qo- = con-": [SPOKEN, RING_OPEN, SOUND, SCRIBE_END],
-        "only vowels shifted (k = E), t = T, p = P": [SILENT, VOWEL_SHIFT, SOUND, SCRIBE_END]}
+        "only vowels shifted (k = E), t = T, p = P": [SILENT, VOWEL_SHIFT, SOUND, SCRIBE_END],
+        "benches = aspirates (ch = H, cth = TH, ckh = CH, cph = PH), y = -us": [SILENT, ASPIRATE_OPEN, SOUND, SCRIBE_END],
+        "benches = aspirates, ring endings": [SILENT, ASPIRATE_OPEN, DOTS, RING_END]}
 
 
 def cut(word):
