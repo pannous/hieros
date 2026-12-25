@@ -151,3 +151,8 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - Result by eye: no Latin. Unshifted, the zodiac labels fall into a small "ban" family: otal 󿐔󿐣󿐐󿐚 → ban, otar → dan, otalar → daban, otalam → iaban, otaldy → scban, otal arar → ban dada. Shifted, they give cam / aam / rm. f67v1 rays unshifted: "seteg scoet sget", "riiacoeeg iiao badiac".  
 - The reversed stop endings make the readings start with s/r (y → S or R), a front no Latin word list would show this often.  
 - Weakens: plain mirror writing of the word with the ring table.  
+
+## Inner f57v ring as a known onomancy sphere (C, 2026-12-25)  
+- Test (`probes/sphere_ring.py` → `sphere_ring.out`; rows collected by the 16 session in `probes/sixteen_spheres.py`): 16 sphere rows (England 10th–11th c. to Fludd 1624, Vienna Cod. 2352 maius/minus), each cut to Isidore's 17 letters (v as u) and laid on the outer ring unshifted and shifted. The inner ring, with aiin left out, shares a sign at places 3 12 15 (󿐚 l) and 4 16 (󿐃 r).  
+- Result: no row and no shift keeps either group. Every small-number row puts a = b = f on 3, so its neighbours are equal where the inner ring never repeats a neighbour. The large-number row shares only pairs (6 12, 7 13, 8 10).  
+- Weakens: the inner ring as a copy of a known sphere. Open: a private table of the same kind (any 17-number row fits that by choice).  
