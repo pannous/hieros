@@ -262,7 +262,7 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 - The user lines up shapes that all look alike: 𓅱 G43 ≈ 𓍢 V1 ≈ 𓏲 Z7 ≈ 𐢯 ≈ ρ, and they look like 󿐗.  
   - 𓍢 V1, the coil of rope, is the Egyptian hieroglyph for 100.  
   - 𐢯 is Unicode NABATAEAN NUMBER ONE HUNDRED.  
-  - 𓏲 Z7 is the cursive coil that stands for the quail chick 𓅱 (w).  
+  - 𓏲 Z7, the hieratic quail-chick coil, also means 100 (user's sign list), so all of them mean 100.  
 - History: ρ gets its value 100 from its place in the alphabet. Its shape comes from Phoenician resh (a head), not from the Egyptian coil, so the likeness to ρ is probably convergent.  
 - Coptic Egypt wrote 100 as ρ, so an Egyptian reader saw the same curl for 100 across the scripts.  
 - The Voynich scribe needed only the shape. A 9-like curl at the 100 place fits either way.  
