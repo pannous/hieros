@@ -964,6 +964,13 @@ Share found bare in the middle of lines on the same page, against other pages of
 - **Figures on f70v2** ([Yale scan](https://collections.library.yale.edu/iiif/2/1006200/full/1900,/0/default.jpg)): the barrels at otaly, otal.arar and otaldy have different patterns (stripes, small rings, dashes), and I see no feature that sets the otal figures apart. The blue caps run along the right side past labels of every kind.  
 - **Reading (C):** a common stem with a changing end for neighbours would suit a **count or a series** (number words, degrees) better than names of single stars or people. Equally possible: the writer varied the label just written.  
 
+**Do the endings of neighbouring labels come in a fixed order?** (list of the main session, 8 pairs; all pairs checked by me)  
+
+- The first list had bare → y → dy in 7 of 8 pairs. It left out pairs the other way round: f75v 󿐉󿐐󿐚󿐉󿐗 daldy directly before 󿐉󿐐󿐚 dal, f70v2 󿐔󿐣󿐐󿐚󿐗 otaly before 󿐔󿐣󿐐󿐚 otal (in otal.arar).  
+- All label pairs with one stem on one page: at most two places apart 8 of 11 in that order, further apart 16 of 29. On the large fold-out (fRos) all five go the other way, though the order of its labels is the transcriber's.  
+- Running text shows bare before ending in 32 of 40 pairs up to three words apart. That is mostly the line-end rule: without the first and last words of each stretch it is 12 of 17 (up to six words apart: 15 of 23).  
+- **So no counting series is shown.** The order bare → y → dy stays a weak lead (C); f72r2 󿐔󿐢󿐐󿐚 okal, 󿐔󿐢󿐐󿐚󿐗 okaly, okal speaks against it.  
+
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
 **f103r closes like a circle (C, seen afterwards, one case):** paragraph 18 opens with the same word as paragraph 1, 󿐡󿐌󿐏󿐆󿐉󿐐󿐚 pchedal, a word found only 5 times in the manuscript. Of 38 pages with five or more paragraphs it is the only one. So 18 = 17 + the first one again, like Isidore's cipher that returns to a after z. Against: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey also opens two of the paragraphs, so only 16 openings differ; with two such pairs, the chance that one is first and last is about 1 in 75.  
