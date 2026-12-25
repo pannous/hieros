@@ -1255,6 +1255,11 @@ Probe: probes/zodiac_drift.py + .out. The main session saw the endings change af
 - Of their 22 longer labels with e, 6.0 have a near match (one sign off) among the late zodiac labels, 3.4 among as many early ones. By eye these are otcheody 󿐔󿐣󿐌󿐏󿐆󿐔󿐉󿐗 (the same on both), okeeeody 󿐔󿐢󿐆󿐆󿐆󿐔󿐉󿐗 ~ okeeody 󿐔󿐢󿐆󿐆󿐔󿐉󿐗, dcheoldy 󿐉󿐌󿐏󿐆󿐔󿐚󿐉󿐗 ~ cheoldy 󿐌󿐏󿐆󿐔󿐚󿐉󿐗, ofcheody 󿐔󿐠󿐌󿐏󿐆󿐔󿐉󿐗 ~ otcheody 󿐔󿐣󿐌󿐏󿐆󿐔󿐉󿐗. A small lean, too few to build on.  
 - So the solar/lunar idea gets no support from the stars. It stays a candidate resting on the one border.  
 
+**The mixed page, Leo f72v3, read in ring order by eye** (transcription order, clock positions from ZL): does a run of a-labels hand over to a run of e-labels?  
+- Outer circle from 10:00: ocham 󿐔󿐌󿐏󿐐󿐄, orchey, okam 󿐔󿐢󿐐󿐄, okey, otcheody, okyeeshy, …ofaiin, okaly 󿐔󿐢󿐐󿐚󿐗, otoly, ofalals 󿐔󿐠󿐐󿐚󿐐󿐚󿐊, sheeos, daiin chepy, oteey deeal, chealpy, okeeol, okaly 󿐔󿐢󿐐󿐚󿐗, okaldy 󿐔󿐢󿐐󿐚󿐉󿐗, okeolyd.  
+- Inner circle from 10:30: choleey, oky, chcthhy, laly 󿐚󿐐󿐚󿐗, oeedy, odairan 󿐔󿐉󿐐󿐀󿐃󿐐󿐁, okary 󿐔󿐢󿐐󿐃󿐗, oeesaiin, oteesed, opal 󿐔󿐡󿐐󿐚, otaly 󿐔󿐣󿐐󿐚󿐗, otaly 󿐔󿐣󿐐󿐚󿐗 yty.  
+- **No hand-over point: a and e take turns** in the outer circle; the inner one leans to a towards its end. So nothing here looks like a count that crosses a border at one figure. It looks more like two word stocks mixed on this page.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
