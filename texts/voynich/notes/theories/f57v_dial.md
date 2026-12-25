@@ -198,3 +198,15 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - Hence an = 12, ain = 22, aiin = 32, aiiin = 42.  
 - Read backwards (n i i a), the order is tens then units, like XXXII or Hebrew לב (30 + 2 = 32, "heart").  
 - Open: earlier the user read a as 0 (an = 10). Here a = 2. Is 12 / 22 / 42 also plausible where these words occur?  
+
+### Values for the non-ring signs a, i, n (user, 2026-12-25)  
+- a 󿐐 ≈ l 󿐚 = 2. The unshifted key already reads l as B, the same as Hebrew bet = 2 and Greek beta = 2.  
+- i 󿐀 = 10, the same as yod י = 10 and iota ι = 10. The smallest stroke is 10 in both systems.  
+- n 󿐁 is read here as a final i, also 10. So iin = 30 = lamed ל, and aiin backwards = n i i a = ל ב = lev "heart" (30 + 2).  
+- The whole -a(i)n family then gives numbers from the Sefer Yetzirah:  
+  - an = 12, the simple letters;  
+  - ain = 22, the letters of the alphabet;  
+  - aiin = 32, the paths of wisdom (10 + 22);  
+  - aiiin = 42, the 42-letter name.  
+- Post hoc numerology. It is not yet a test.  
+- Counts as words ending -an / -ain / -aiin / -aiiin: 103 / 1,623 / 3,643 / 113.  
