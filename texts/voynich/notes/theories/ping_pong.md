@@ -1259,6 +1259,17 @@ Probe: probes/zodiac_drift.py + .out. The main session saw the endings change af
 - Outer circle from 10:00: ocham 󿐔󿐌󿐏󿐐󿐄, orchey, okam 󿐔󿐢󿐐󿐄, okey, otcheody, okyeeshy, …ofaiin, okaly 󿐔󿐢󿐐󿐚󿐗, otoly, ofalals 󿐔󿐠󿐐󿐚󿐐󿐚󿐊, sheeos, daiin chepy, oteey deeal, chealpy, okeeol, okaly 󿐔󿐢󿐐󿐚󿐗, okaldy 󿐔󿐢󿐐󿐚󿐉󿐗, okeolyd.  
 - Inner circle from 10:30: choleey, oky, chcthhy, laly 󿐚󿐐󿐚󿐗, oeedy, odairan 󿐔󿐉󿐐󿐀󿐃󿐐󿐁, okary 󿐔󿐢󿐐󿐃󿐗, oeesaiin, oteesed, opal 󿐔󿐡󿐐󿐚, otaly 󿐔󿐣󿐐󿐚󿐗, otaly 󿐔󿐣󿐐󿐚󿐗 yty.  
 - **No hand-over point: a and e take turns** in the outer circle; the inner one leans to a towards its end. So nothing here looks like a count that crosses a border at one figure. It looks more like two word stocks mixed on this page.  
+- The main session's count test agrees (probes/degree_pages.py): spelled-out degrees 1-360 add pieces when they cross a hundred, but do not make one letter give way to another.  
+
+**Do the labels take their words from the ring text of their own half? No.** (probes/zodiac_drift.py, labels_in_ring_text; labels of 4+ signs, equal amounts of ring text)  
+
+| labels | same word in early / late ring text | at most one sign off, early / late |  
+|---|---|---|  
+| early (Pisces to Cancer) | 21 / 18 % | 48 / 52 % |  
+| late (Leo to Sagittarius) | 22 / 18 % | 71 / 69 % |  
+
+- Both halves of the ring text serve equally well, so the ring text is one stock throughout.  
+- **The early labels are the odd ones.** The late labels look like ordinary ring text (okeey 󿐔󿐢󿐆󿐆󿐗, okeody 󿐔󿐢󿐆󿐔󿐉󿐗, oteody 󿐔󿐣󿐆󿐔󿐉󿐗, otedy 󿐔󿐣󿐆󿐉󿐗); half of the early ones have nothing close to them there (okaram 󿐔󿐢󿐐󿐃󿐐󿐄, otaraldy 󿐔󿐣󿐐󿐃󿐐󿐚󿐉󿐗, okaldal 󿐔󿐢󿐐󿐚󿐉󿐐󿐚). So the question is less "why e from Leo on" than "why a up to Cancer".  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  

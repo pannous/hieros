@@ -3,7 +3,8 @@
 Is it only the ending, or the vowel strokes of the whole word (a against e)? Is it a step or a drift? Does the running
 text in the rings of the same pages change along? One hand (4) wrote all twelve pages.
 Then the star labels of f68, partly with e: do they look like the late zodiac labels (main session's question)? Words are
-matched with one sign of difference, against equally many labels from each group."""
+matched with one sign of difference, against equally many labels from each group.
+Last, whether the labels take their words from the ring text of their own half of the zodiac."""
 import random
 from collections import defaultdict
 
@@ -13,6 +14,7 @@ PAGES = "f70v2 f70v1 f71r f71v f72r1 f72r2 f72r3 f72v3 f72v2 f72v1 f73r f73v".sp
 SIGNS = "Pisces Aries Aries Taurus Taurus Gemini Cancer Leo Virgo Libra Scorpio Sagittarius".split()
 LAST_EARLY = "f72r3"
 STAR_PAGES, SEED, ROUNDS, SHORTEST = ("f68r1", "f68r2", "f68r3"), 11, 500, 4
+RING_ROUNDS = 40
 KINDS = {"L": "labels", "C": "ring text"}
 MEASURES = {"a": lambda w: "a" in w, "e": lambda w: "e" in w, "eo": lambda w: "eo" in w,
             "a-ending": lambda w: w.endswith(("ar", "al", "am", "aiin", "ain")), "-y": lambda w: w.endswith("y"),
@@ -56,6 +58,28 @@ def star_labels():
             print(f"   {w:14}", " | ".join(" ".join(sorted({v for v in groups[g] if near(w, v)})) or "-" for g in list(groups)[:2]))
 
 
+def labels_in_ring_text():
+    border = PAGES.index(LAST_EARLY) + 1
+    halves = {"early": PAGES[:border], "late": PAGES[border:]}
+    words = {(kind, half): [t.word for t in tokens() if t.locus == kind and t.folio in pages and len(t.word) >= SHORTEST]
+             for half, pages in halves.items() for kind in KINDS}
+    rng, size = random.Random(SEED), min(len(words["C", half]) for half in halves)
+    print(f"\nlabels of {SHORTEST}+ signs found among {size} ring-text words of each half (the same word | one sign off or less):")
+    for half in halves:
+        for other in halves:
+            seen = words["L", half]
+            same = close = 0
+            for _ in range(RING_ROUNDS):
+                ring = set(rng.sample(words["C", other], size))
+                same += sum(w in ring for w in seen)
+                close += sum(any(near(w, v) for v in ring) for w in seen)
+            print(f"   {half:5} labels ({len(seen)}) in {other:5} ring text: {same / RING_ROUNDS / len(seen):4.0%} | "
+                  f"{close / RING_ROUNDS / len(seen):4.0%}")
+    for half in halves:
+        ring = set(words["C", "early"] + words["C", "late"])
+        print(f"   {half} labels that also stand in ring text: " + " ".join(sorted({w for w in words["L", half] if w in ring})))
+
+
 def main():
     words = defaultdict(list)
     for t in tokens():
@@ -69,6 +93,7 @@ def main():
                 f"{sum(map(test, seen)) / max(len(seen), 1):9.0%}" for test in MEASURES.values()))
         print()
     star_labels()
+    labels_in_ring_text()
 
 
 if __name__ == "__main__":
