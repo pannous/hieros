@@ -65,3 +65,5 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [unverified observations](theories/unverified_observations.md): single-source codicology and archive details  
 - [space-sensitive gallows](theories/space_sensitive_gallows.md): gallows shape and crossbar follow the room above  
 - [original order](theories/original_order.md): known / plausible / unknown; Q13 and Q20 reconstructions, herbal quires keep content but not leaf order  
+
+- [Facts for the cipher hunt](cipher_facts.md): hard facts any reading must explain, ring alphabet, weakened attempts, untried ideas  

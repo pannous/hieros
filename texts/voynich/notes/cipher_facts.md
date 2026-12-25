@@ -1,0 +1,45 @@
+# Facts for the cipher hunt: what any reading must explain (brief for Claude and the next agent, 2026-12-25)  
+Hard facts only. Sources and numbers: [facts.md](facts.md); the ring alphabet: [theories/seventeen_europe.md](theories/seventeen_europe.md) and the user's table in ../17.md; what failed: [theories/weakened_ideas.md](theories/weakened_ideas.md).  
+
+## Working rules (user)  
+- Automatic tests use fuzzy phonetic matching (edit distance, sound classes), not exact spelling, unless the corpus is big.  
+- Read a few paragraphs by eye after every test; the eye may see what the score misses.  
+- List candidates first; chance only as a side note. One failed test = weakened, never rejected.  
+- Every reading must be something a scribe could write fluently over 200 pages: a small key learned by heart, no counting or tables per letter.  
+- Target languages: Latin (good or bad), Bavarian / Middle High German; Hebrew unlikely.  
+
+## The hard lead: the f57v ring = Isidore's 17 letters  
+- One ring: 17 single signs, written 4 times: 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠/󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅/󿐌 󿑀 (EVA o l d r v x k m f/p @169v t r @170 @171 y c @172).  
+- Isidore, Etymologiae I: Latin and Greek each have 17 letters: A B C D E F G I L M N O P R S T U / Α Β Γ Δ Ε Ζ Ι Κ Λ Μ Ν Ο Π Ρ C Τ Φ.  
+- Sign 10 (󿑩) is L + 9 + Λ, the letters of line 9: the strongest single argument for a **shift by one** (sign n carries letter n−1), i.e. Isidore's own secret writing "for each letter write the next" (Etym. I.xxv.2, "pro z … duplex a a"). He adds: "some also write words backwards".  
+- Shifted, with the user's look-alikes: 󿐔/󿐐 U/Φ/T · 󿐚 A · 󿐉 B · 󿐃 C/Γ (and N) · 󿐛 D/Δ · 󿐜 E (✝) · 󿐢 F/Ζ · 󿐄 G/Ι · 󿐠/󿐡 I/Κ · 󿑩 L/Λ · 󿐣 M · 󿐃 N · 󿑪 O · 󿑫 P/Π · 󿐗 R/Ρ · 󿐅/󿐌 S/C · 󿑀 T/Θ/Υ.  
+- The ring wavers only at places 9 (󿐠/󿐡) and 16 (󿐅/󿐌) = the letter pairs I/Κ and S/C, where Latin and Greek differ. The composite signs 󿐢 󿐄 󿐠 sit at F/Ζ G/Ι I/Κ, also differing pairs: perhaps Latin + Greek merged.  
+- Signs not in the ring, with the user's equations: 󿐊 s ≈ second 󿐃; 󿑫 = 󿐀 + ? + 󿐁 (i…n ligature); 󿐌󿐏 ch is one unit; 󿐝 q ≈ 󿑀 and an "end" marker; 󿐈 b = 󿐗 after 󿐆󿐆(󿐆); 󿐐 a ≈ 󿐔 o.  
+- Problem for any letter reading: D E L O have signs (󿐛 󿐜 󿑩 󿑪) that are nearly absent from running text, and U (󿐔+󿐐) and S (󿐌+󿐆+󿐏) would be 24 % and 22 % of all signs.  
+- The innermost f57v ring (line 5) opens with 18 single signs, a reordered alphabet: 󿐔 󿐛 󿐚 󿐃 󿐄 󿐐󿐀󿐀󿐁 󿐉 @170 󿐌 󿐠 󿐊 󿐗 󿐚 󿐢 󿐜 󿐚 󿐃 @171; it has 󿐐󿐀󿐀󿐁 and 󿐊 (not in the outer ring) and lacks 󿐣, 󿑩, 󿑀. 󿐢 󿐜 k x is the outer order x k reversed.  
+
+## Structure the cipher must produce  
+- Words are rigid slots: front (󿐝󿐔 qo- 15 %, 󿐔 o- 21 %, 󿐗 y- 5 %) + opening (gallows 󿐢 󿐣 󿐡 󿐠, bench 󿐌󿐏 󿐊󿐏, benched 󿐌󿐣󿐏 …, or 󿐉 󿐊 󿐚 󿐃) + strokes (󿐆, 󿐆󿐆, 󿐆󿐆󿐆, 󿐐, 󿐔) + ending. 12 endings cover 95 % of words: 󿐗 y, 󿐚 l, 󿐃 r, 󿐐󿐀󿐀󿐁 aiin, 󿐆󿐗 ey, 󿐆󿐆󿐗 eey, 󿐐󿐀󿐁 ain, 󿐊 s, 󿐔 o, 󿐄 m, 󿐉 d, 󿐐󿐀󿐃 air.  
+- Two series: 󿐉 󿐊 󿐃 openings prefer -aiin/-air/-m; the bench family prefers -y/-ey/-o.  
+- Positions: q 99 % word-initial, y 87 % final, m 95 % final (mostly line-final), k t 84–88 % medial, c never final.  
+- The prefix depends on the ending of the word before (after -y → qo-, after -n/-r → o-, after -l → none), inside the line only, a strong preference (45–60 %). The word boundary carries more information than in any natural control (Voynich +0.178 bits, Latin +0.037).  
+- With the prefix forms merged, half the running text is 77 words.  
+- Very low second-order entropy (h2 ≈ 2); words repeat up to 5 times in a row (daiin daiin, qokeedy qokeedy), so any running shift can only be small or fixed.  
+- Lines are units: the first word is longer, 󿐄 m and 󿐉 d gather at line ends, the prefix rule stops at the line break.  
+- Paragraphs: 83 % open with a gallows, half of those opening words are unique (decoration or names).  
+- Currier A and B: two spelling systems, same vocabulary (74 % of B tokens occur in A); B has the -edy family (󿐌󿐏󿐆󿐉󿐗 chedy, 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy).  
+- Origin: Alpine band, northern Italy / southern Germany, vellum 1404–1438; German marginalia; Latin charm on f116v.  
+
+## Weakened so far (details in theories/weakened_ideas.md)  
+- Ring letters one-for-one, shifted or not, forwards or backwards, with or without Latin handwriting rules (󿐆 = E, strokes = I/N/M, final 󿐗 = -us): small Latin words (NUM, CUM, SUM, SUMUS, MEUS, TUUM, AUT), no sentences.  
+- Dropping every 2nd or 3rd letter, or fixed letters per word: nothing readable.  
+- One word = one Latin syllable (opening + vowel strokes + ending), keys by hand and searched: Latin-sounding fragments only; the search did not recover a known key in its own check.  
+- Carry-over: ring turned by the previous word's ending, letter by letter: no gain over stirred order.  
+- One word = one Latin letter (7 rules for the carrying piece, free key): far below Latin, while the same search cracks Latin written that way.  
+
+## Not yet tried  
+- Bavarian / Middle High German as target; fuzzy phonetic scoring instead of exact Latin letter statistics.  
+- The Latin/Greek row switch as part of the key (one sign = two letters, chosen by position or by the prefix).  
+- 23-letter alphabet: the signs outside the ring (󿐐 󿐆 󿐀 󿐁 󿐊 󿐝) as the later letters H K Q X Y Z.  
+- Words worth two letters (opening + ending); endings as fixed Latin endings combined with a searched opening.  
+- Pachomius' secret alphabet; the f49v column and f66r column against the ring.  
