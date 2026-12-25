@@ -188,7 +188,7 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 - "Helysemath hazaram hemel saduch theon", "semoth gehel helymoht hemeb sabahel zerothay".  
 - Pairs of words, equal % / near twins %:  
 
-| text | neighbours | 10 or more apart, same paragraph | different paragraphs |  
+| text | neighbours | 10 or more apart, same paragraph | different paragraphs, anywhere in the book |  
 |---|---|---|---|  
 | Voynich | 0.85 / 2.25 | 0.83 / 2.05 | 0.41 / 1.17 |  
 | Timm's generator (pages) | 0.95 / 2.82 | 1.23 / 2.39 | 0.60 / 1.16 |  
@@ -197,7 +197,7 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 | Macer, Latin herbal | 0.01 / 0.01 | 0.33 / 0.06 | 0.31 / 0.02 |  
 
 - **The prayers do not behave like Voynich paragraphs.** The 1,252 words have 1,193 different forms; a word hardly ever returns. Likeness exists only between close neighbours. As a genre lead for the word patterns: weakened.  
-- **The Voynich paragraph holds twice as many equal words and twin words as pairs from different paragraphs, at any distance.** A Latin herbal, one plant per entry, shows almost none of this: the topic of an entry alone does not make such a pool.  
+- **Voynich words of one paragraph are equal or twins twice as often as words from different places in the book.** Most of that is the page and section, not the paragraph (see "The likeness fades down the page"). A Latin herbal, one plant per entry, shows almost none of it.  
 
 ### Kemly again: ciphers and charms in one hand  
 - A charm against pestilence by the same Gallus Kemly mixes languages, sets words of power between crosses, and hides its purpose in the vowel cipher (Voynich Portal blog, no shelfmark given).  
@@ -206,10 +206,26 @@ Measured with `probes/litany_twins.py`; near twins = one letter changed, added o
 - **Zürich C 101** (paper, 178 leaves, St Gallen, 15th c.): from f. 8r calendar reckoning, recipes, chant, verses, exorcisms and "rules of writing". Mohlberg's catalogue names no cipher; the rules of writing may be the eight ciphers (inference). Most pieces stand also in St Gallen 692. Folio of the cipher list: not found; Werner 1905, p. 163 is not online.  
 
 ### Is the first word of a paragraph its key?  
-- The main session found that the pool drops at the paragraph break (`probes/first_lines.py`): share of words with a one-sign match in the next line 17–23 % across the break, 27–33 % inside. Something new starts with each paragraph.  
+- The main session found that the pool drops at the paragraph break (`probes/first_lines.py`): share of words with a one-sign match in the next line 17–23 % across the break, 27–33 % inside. The drop is smaller when lines at equal distance are compared (next section).  
 - **Historical model:** Alberti's disk cipher (1466), where a capital letter in the text announces a new setting. The tall signs EVA p and t at paragraph starts would be such a mark.  
 - **Test** (`probes/paragraph_key.py`): 651 paragraphs, 41,912 pairs on different leaves in the same section, language and hand. Paragraphs that open with the same sign share 1.691 % equal or twin word pairs, 1.660 % if the openings are shuffled (14 of 200 shuffles as high). First two signs, the gallows or the ending of the first word: no clearer.  
 - **So** the opening does not name the pool. Weakened; a key kept elsewhere, or pools that simply arise by copying from the lines just written, stay open.  
+
+### ★★ The likeness fades down the page, slowly, as in copying  
+All pairs of lines of a page, first lines of paragraphs left out (`probes/line_distance.py`). Equal or near-twin word pairs, divided by the page's own average = 1:  
+
+| | next line | 2 on | 3–4 | 5–7 | 8–12 | 13–20 | 21–40 |  
+|---|---|---|---|---|---|---|---|  
+| Voynich, same paragraph | 1.17 | 1.12 | 1.07 | 1.06 | 1.01 | 0.93 | 0.79 |  
+| Voynich, different paragraphs | – | 1.05 | 1.04 | 1.00 | 0.99 | 0.96 | 0.94 |  
+| Baths, same paragraph | 1.23 | 1.17 | 1.09 | 1.05 | 0.97 | 0.86 | 0.62 |  
+| Timm's generator, same page | 1.14 | 1.04 | 1.03 | 1.02 | 0.98 | 0.97 | 0.90 |  
+
+- Errors are about ±0.02 to 0.05 in the first five columns, larger at the end (all in the .out file).  
+- **The Voynich fades with distance much as Timm's copy-and-alter text does.** A key, topic or table held fixed for a whole paragraph would stay level.  
+- **The paragraph itself adds little** once the distance is equal: 1.12 against 1.05 two lines on, 1.07 against 1.04 at three to four. Most of the pool belongs to the page and its section.  
+- The main session's drift probe found the Voynich level (`probes/pool_drift.py`); it compares with one line per paragraph, 444 words. In plain rates the mix of page types also hides the fade: the long paragraphs stand on the bath pages, which have more alike words.  
+- **Limit:** a slow fade does not prove copying. A topic that drifts would do it too; not measured on a real text by lines.  
 
 ### Lull's table: a pool per column  
 - The full table of the Ars generalis has 84 columns of 20 cells. Each column takes three of nine letters, in two meanings (T marks the change), and writes all 20 triples: bcd, bctb, bctc, bctd, bdtb …  
