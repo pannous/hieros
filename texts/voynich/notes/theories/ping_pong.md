@@ -470,6 +470,30 @@ Does it hold after a drawing in the middle of a line? The same 104 pages compare
 - Hebrew: *vavei ha-amudim*, every column of a Torah scroll opens with the letter vav; known in 13th-century Germany, where Meir of Rothenburg (about 1215–1293) blamed it on the scribe Leontin of Mühlhausen; an eastern scroll of about 1000 already has it (search summaries: [TheTorah.com](https://www.thetorah.com/article/scribing-the-tabernacle-a-visual-midrash-embedded-in-the-torah-scroll), [Erfurt 7 scroll](https://www.researchgate.net/publication/352781953_Inks_Used_to_Write_the_Divine_Name_in_a_Thirteenth-Century_Ashkenazic_Torah_Scroll_Erfurt_7_Staatsbibliothek_zu_Berlin_Ms_or_fol_1216)). A real case of a favoured opening letter, but for columns, and done by spacing the text, not by adding a letter.  
 - A rule that forbids opening a line with certain letters, or adds a sign there: not found.  
 
+## Is d- a sound put between two vowels?  
+The main session found d- before a-/o- bodies more often after -y, -l, -o than after -r, -s, -d (`probes/break_sign.py`) and thought of a consonant that separates vowels. A rival cause: the ending calls or shuns *any* word in d-, whatever follows the d.  
+Observed / expected among all next words inside lines:  
+
+| ending before | 󿐉󿐐 da- | other 󿐉 d- words | bare 󿐐 a- | ending + a written joined |  
+|---|---|---|---|---|  
+| 󿐗 -y | 1.13 | 1.12 | 0.15 | 13 % |  
+| 󿐁 -n | 0.85 | 0.87 | 0.82 | 5 % |  
+| 󿐚 -l | 1.47 | 1.47 | 0.49 | 70 % |  
+| 󿐃 -r | 0.56 | 0.46 | 2.95 | 39 % |  
+| 󿐄 -s | 0.22 | 0.32 | 5.06 | 65 % |  
+| 󿐔 -o | 1.24 | 1.42 | 0.72 | 83 % |  
+
+- da- and all other d- words follow the endings in the same way. The word after the d does not matter, so d- is **not** a sound added before vowels: weakened.  
+- Before ch-/sh- the main session's own figures show the same order at a lower level (d- 2.7 % after -y, 2.6 % after -o, 0.5 % after -r, 0 % after -s).  
+- Bare a- after -r and -s is mostly the loose space: r+a and s+a are often written joined, so "r aiin" may simply be "raiin".  
+- What stays: 󿐗 -y shuns a bare a- strongly (0.15), and that pair is seldom joined (13 %); this is a real rule between words.  
+
+**Consonants between vowels in the languages of the region**  
+- Italian: ed, ad, od, and older ned, sed, ched before a vowel; *ned* already in Giacomo da Lentini (13th century). For ed, ad, od the d may simply be the old Latin ending (et, ad, aut). [Treccani](https://www.treccani.it/enciclopedia/d-eufonica_(La-grammatica-italiana)/)  
+- Venice, late 14th century: "sed el ve plaxe" in a text that seems to be the *Tristano Corsiniano* (search summary only; the [study](https://air.unimi.it/retrieve/dfa8b99a-d341-748b-e053-3a05fe0a3a96/2008_Corsiniano_RIL.pdf) refused access). So the habit existed in North Italy close to the parchment's date.  
+- The fit is poor: the Italian d belongs to a handful of small words *before* the gap (e, a, o, se, che), the Voynich 󿐉 stands at the head of the *following* word, after any ending, and also after a drawing or at line start, where there is no vowel before it.  
+- German: inside words Old High German fills such gaps with h or w (bluoan, bluohan, bluowen); Alemannic dialects today put a consonant between words, as in "wo ich" ([Freiburg slides, 2010](https://www.frias.uni-freiburg.de/de/das-institut/archiv-frias/school-of-lili/veranstaltungen/Dateien_Veranstaltungen/szcz1)). No medieval written case between words found.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
