@@ -950,6 +950,11 @@ Share found bare in the middle of lines on the same page, against other pages of
 - **For one word in two forms:** labels written twice exactly alike are also about twice as many as by chance (21 against 11). The pairs with and without the ending behave just like these repeats.  
 - **Reading (C):** place alone does not explain the ending. In labels it is a free choice of the writer, or it says something (number, case, part of a plant).  
 - **For the key (C):** in labels read both, the word with and without the ending, and look at what the two pictures share. f101v and f70v2 are the places to look first.  
+- **The f101v plants, looked at** (Yale scans [part a](https://collections.library.yale.edu/iiif/2/1006250/full/1300,/0/default.jpg), [part b](https://collections.library.yale.edu/iiif/2/1006251/full/2000,/0/default.jpg)):  
+  - 󿐔󿐃󿐐󿐃 orar stands by a plant with rows of red heart-shaped leaves; 󿐔󿐃󿐐󿐃󿐐󿐄 oraram by a large round toothed leaf on a creeping root. The label is written or ar am, with a gap before am. The plants have nothing in common.  
+  - Label 3 (ZL: otol) looks like 󿐔󿐣󿐐󿐚 otal to me. Then its partner is its neighbour, label 2 󿐔󿐣󿐐󿐚󿐉󿐗 otaldy, not 󿐔󿐣󿐔󿐚󿐗 otoly, whose third sign ZL itself doubts (o or a). The number of pairs on the page stays two.  
+  - otal stands between a plant with curled leaves and one with lobed leaves, otaldy at the plant before. No shared feature seen.  
+  - So on this page the ending seems to separate **different plants**, if the labels name plants at all. One page, and which label belongs to which plant is not always certain.  
 
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
