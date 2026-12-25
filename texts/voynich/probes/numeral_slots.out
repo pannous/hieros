@@ -28,3 +28,32 @@ mutual information between slots (bits; independent digits give about 0):
   o/a      - final    0.68
   o/a      - y        0.39
   final    - y        0.56
+
+Benford on the leading place (top 9 ranked shares; Benford 30% 18% 12% 10%  8%  7%  6%  5%  5%):
+  leading slot, left to right          26 kinds  22% 19% 16% 12% 10%  6%  6%  5%  4%  off Benford 0.19, off flat 0.50 -> nearer Benford
+  second slot, left to right           27 kinds  26% 15% 14% 14% 11%  6%  5%  5%  4%  off Benford 0.18, off flat 0.50 -> nearer Benford
+  leading glyph, left to right         55 kinds  22% 20% 16% 13% 10%  6%  5%  4%  4%  off Benford 0.23, off flat 0.53 -> nearer Benford
+  second glyph, left to right          45 kinds  28% 22% 11% 11%  9%  6%  6%  3%  3%  off Benford 0.14, off flat 0.56 -> nearer Benford
+  leading slot, right to left          26 kinds  42% 18% 14% 11%  5%  4%  3%  2%  2%  off Benford 0.30, off flat 0.81 -> nearer Benford
+  second slot, right to left           27 kinds  33% 22% 22%  8%  7%  3%  2%  2%  1%  off Benford 0.34, off flat 0.88 -> nearer Benford
+  leading glyph, right to left         41 kinds  41% 17% 16% 15%  3%  3%  3%  2%  0%  off Benford 0.39, off flat 0.89 -> nearer Benford
+  second glyph, right to left          30 kinds  19% 19% 19% 15% 14%  8%  2%  2%  1%  off Benford 0.42, off flat 0.62 -> nearer Benford
+  control: Latin letter 1, left to right   22 kinds  17% 15% 13% 13% 12% 10%  7%  7%  6%  off Benford 0.31, off flat 0.30 -> nearer flat
+  control: Latin letter 2, left to right   21 kinds  18% 17% 16% 13% 11%  7%  7%  6%  3%  off Benford 0.27, off flat 0.41 -> nearer Benford
+  control: Latin letter 1, right to left   19 kinds  22% 17% 17% 15%  8%  7%  6%  4%  4%  off Benford 0.21, off flat 0.53 -> nearer Benford
+  control: Latin letter 2, right to left   19 kinds  28% 17% 15% 12%  8%  6%  5%  4%  4%  off Benford 0.10, off flat 0.54 -> nearer Benford
+  every slot on its own:
+  prefix                                7 kinds  31% 28% 17%  9%  7%  6%  2%  0%  0%  off Benford 0.31, off flat 0.85 -> nearer Benford
+  bench 1                               2 kinds  64% 36%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.05, off flat 1.56 -> nearer Benford
+  gallows                               8 kinds  52% 30%  5%  5%  5%  1%  1%  0%  0%  off Benford 0.69, off flat 1.20 -> nearer Benford
+  bench 2                               2 kinds  86% 14%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.11, off flat 1.56 -> nearer Benford
+  e-run                                 3 kinds  65% 32%  3%  0%  0%  0%  0%  0%  0%  off Benford 0.99, off flat 1.50 -> nearer Benford
+  o/a                                   2 kinds  58% 42%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.05, off flat 1.56 -> nearer Benford
+  final                                11 kinds  28% 24% 19% 15%  6%  3%  3%  2%  1%  off Benford 0.36, off flat 0.82 -> nearer Benford
+  y                                     1 kinds  100%  0%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.40, off flat 1.78 -> nearer Benford
+
+Benford with the ring's Greek values (leading digit of each sign's value):
+  Benford                        1: 30% 2: 18% 3: 12% 4: 10% 5:  8% 6:  7% 7:  6% 8:  5% 9:  5%
+  first valued sign, left to right 1: 13% 2: 34% 3: 21% 4:  3% 5: 25% 6:  0% 7:  4% 8:  0% 9:  0%  n=34598
+  first valued sign, right to left 1: 60% 2:  7% 3: 26% 4:  1% 5:  5% 6:  0% 7:  1% 8:  0% 9:  0%  n=34598
+  every sign                     1: 24% 2: 26% 3: 14% 4:  6% 5: 21% 6:  0% 7:  9% 8:  0% 9:  0%  n=109190
