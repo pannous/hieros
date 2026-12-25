@@ -44,6 +44,29 @@ Near twin = one letter changed, words of four or more letters.
 - Commonest recipe words: vnd (often 9–12 %), ein, in, das, es, die, mit, so, von, nym. No Voynich word gets above 2.3 % overall (󿐉󿐐󿐀󿐀󿐁 daiin).  
 - Limits: cookery, not medicine; no downloadable 15th-c. German Arzneibuch or full Latin Antidotarium found.  
 
+## ★ The repeats come from the line, not from the neighbour  
+`probes/repeat_pool.py`; each cell: same word twice running % / near twin next %. Prose is cut into lines and pages of Voynich length.  
+
+| text | real order | stirred inside the line | inside the page | everywhere |  
+|---|---|---|---|---|  
+| Voynich | 0.84 / 2.22 | 0.91 / 2.07 | 0.73 / 1.75 | 0.35 / 1.10 |  
+| Latin | 0.19 / 0.05 | 1.46 / 0.11 | 1.52 / 0.08 | 1.26 / 0.05 |  
+| Bavarian (Megenberg) | 0.16 / 0.02 | 1.86 / 0.07 | 2.25 / 0.08 | 1.08 / 0.04 |  
+
+- In real language grammar keeps equal words apart; stirring a line raises repeats 8–12 times. In the Voynich it changes almost nothing: for repeats, the word order inside a line looks free.  
+- "Twice chance" is a difference between lines and pages: each draws on its own small pool of similar words.  
+- **A slowly changing key does not explain it:** Latin shifted with 17 keys, changed every 4, 8 or 200 words, keeps 0.14–0.19 % repeats. Only the chance level falls. Compare absolute rates, not ratios alone.  
+- **Shortened words do not either** (main session, `probes/lossy_repeats.py`): only writing the last two letters goes above chance (Latin 1.20, Bavarian 1.09 times), with a few hundred forms at most.  
+- **Inference:** the words of a line are unordered (list, table, sorted) or made by varying each other.  
+
+## Changing the key in mid-text  
+- Alberti, De cifris (1466/67), is the earliest European case found: turn the disk after three or four words. Too late for 1404–38; short search only.  
+
+## Giovanni Fontana, Venice and Padua, about 1420–30  
+- **Source** (Neal): his two books are the only known manuscripts of the period written mainly in cipher; illustrated, invented signs, chapter headings in clear. Munich Cod. icon. 242 (machines) and Paris NAL 635 (memory machines).  
+- Alphabet wheels among the memory machines: from a search summary, not checked.  
+- **Against:** the cipher is a simple substitution, which the Voynich is not.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -54,7 +77,8 @@ Near twin = one letter changed, words of four or more letters.
 - Reference Corpus of Middle High German, cleaner but older, contents not checked: Bartholomäus, Munich Cgm 92, soon after 1250 https://www.deutschestextarchiv.de/rem/?d=M302-G1.xml ; Innsbruck Arzneibuch, 12th c. https://www.deutschestextarchiv.de/rem/?d=M016-N1.xml  
 
 ## Open  
-- A 13th–15th-c. Alpine, Bavarian or North Italian manuscript using either cipher: not found in the first searches.  
+- The vowel ciphers in 15th-c. South German use: **found**. Munich Cgm 811, Jakob Kebicz of Wemding (secondary sources: second quarter of the century, or before 1450): each vowel is a p with one to five cross-strokes, in an invisibility charm. Munich Cgm 734 (late 15th c.): gunner's recipes in bfk. The readings are by an AI and unreviewed by people; the Cgm 811 key was explained by Keinz in 1891.  
+- Fontana's letter wheels: how many letters, in which order?  
 - Isidore's 17 Latin and 17 Greek letters side by side or in a circle: not found in the first searches.  
 - Nulls that depend on the letter before: no medieval example in a first search. Joining groups across the space: yes, Milan 1466 (above).  
 - Mark Knowles, "Before the Battle of Aquila", on the 1424 Milanese cipher: not read yet.  
@@ -68,3 +92,6 @@ Near twin = one letter changed, words of four or more letters.
 - Bianco key, sign count: https://fofr.ai/bianco-1466-cipher (from a search summary)  
 - Cham, Curve-Line System (2014): https://briancham1994.com/2014/12/17/curve-line-system/  
 - CoReMA, Cooking Recipes of the Middle Ages (CC BY 4.0): https://gams.uni-graz.at/context:corema  
+- Six coded passages, Cgm 734 and 811: https://github.com/dbourdeau/cyphersolver/issues/3457  
+- Neal on Fontana: http://philipneal.net/voynichsources/fontana_cipher_manuscripts/  
+- Alberti cipher: https://en.wikipedia.org/wiki/Alberti_cipher  

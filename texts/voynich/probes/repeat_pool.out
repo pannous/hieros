@@ -1,0 +1,11 @@
+average line 8 words, page 169 words; each cell: equal neighbours % / near twins %
+text                  real order   stirred in line           in page        everywhere
+Voynich              0.84 / 2.22       0.91 / 2.07       0.73 / 1.75       0.35 / 1.10
+Latin                0.19 / 0.05       1.46 / 0.11       1.52 / 0.08       1.26 / 0.05
+Bavarian             0.16 / 0.02       1.86 / 0.07       2.25 / 0.08       1.08 / 0.04
+recipes gr1          0.11 / 0.06       1.39 / 0.08       1.67 / 0.08       1.39 / 0.06
+
+Latin, alphabet shifted by one of 17 keys
+key changes every 4 words     0.14 / 0.04   stirred  0.07 / 0.00
+key changes every 8 words     0.17 / 0.05   stirred  0.08 / 0.00
+key changes every 200 words   0.19 / 0.05   stirred  0.08 / 0.00
