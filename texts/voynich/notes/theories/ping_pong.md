@@ -1,7 +1,7 @@
 # Ping-pong: historical finds for the f57v ring (C, started 2026-12-25)  
 Web finds for the cipher hunt, exchanged with the main session. "Source" = stated there; "inference" = ours.  
 
-**⚠️ Direct substitution: allowed again, but always read by eye (user, 2026-12-25).** One sign = one letter (or one fixed syllable) of Latin or any other language has been tried countless times, on the internet and here, and never gave a text; the structure speaks against it: fixed places of the signs in the word, four signs closing 87 % of the words, too little variety from sign to sign. If a table is tried, an agent reads the output by eye; never judge it by a score alone.  
+**⚠️ Direct substitution: allowed again, but always read by eye (user, 2026-12-25).** One sign = one letter (or one fixed syllable) of Latin or any other language has been tried countless times, on the internet and here, and never gave a text; the structure speaks against it: fixed places of the signs in the word, four signs closing 87 % of the words, too little variety from sign to sign. If a table is tried, an agent checks the output for patterns by eye only, never by statistics or scores, and only on the well-defined lists (f67v1 rim labels and rays, f57v rings, zodiac labels with their month names, the groups of 16, 17 and 18, other label sets), not on the free text.  
 This says nothing against the f57v ring as a key. The open question is **how it is applied**: which signs to drop, which to join, which to read as a syllable, where a word really ends.  
 
 ## Vowels as counted dots  
