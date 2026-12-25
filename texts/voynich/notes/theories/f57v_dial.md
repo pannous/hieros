@@ -346,3 +346,38 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - Lev לב = lamed + bet = 32 = "heart". The Torah starts with ב (Bereshit) and ends with ל (Yisrael), and the tradition reads the two as לב, the 32 paths. Paragraph-opening p ("Bereshit sign") sits on the same theme.  
   - Aleph is spelled A·L·P, and the ring holds all three: l (A), @169 (L), f/p or @171 (P).  
 - None of these links is a test. Several come from the shared history of the alphabets: any list derived from Greek inherits them.  
+
+### Hebrew column for the ring table (user's request, C from general knowledge, 2026-12-25)  
+- Hebrew numbers:  
+  - units: א1 ב2 ג3 ד4 ה5 ו6 ז7 ח8 ט9;  
+  - tens: י10 כ20 ל30 מ40 נ50 ס60 ע70 פ80 צ90;  
+  - hundreds: ק100 ר200 ש300 ת400.  
+  - Final forms (mispar gadol): ך500 ם600 ן700 ף800 ץ900.  
+- Two ways to align the ring with Hebrew:  
+  - by position: the Phoenician letter that each Greek letter comes from;  
+  - by value: the Hebrew letter with the same number.  
+- The two agree up to Π = 80 and split from Ρ on.  
+- Cadmus' 17 = the Phoenician 22 minus ו vav, ח het, ט tet, ס samekh, צ tsadi, ק qof, plus Φ. Those six are exactly the letters Greek kept only as numbers (ϛ 6, Η 8, Θ 9, Ξ 60, ϙ 90, ϡ 900). This explains the missing values on the ring.  
+- Counting Hebrew positions straight on (aleph, bet … without skipping) breaks at @169: it would be ט tet, not L. So the alignment has to go through Greek.  
+
+| place | sign | EVA | Hebrew by position | Hebrew by value | Phoenician / Hebrew look-alike |  
+|---|---|---|---|---|---|  
+| 0/1 | 󿐔 | o | (wrap: ת tav, or א as silent start) | Φ 500 = ך final kaf | 𐤏 ayin is a plain circle; ס samekh is round |  
+| 1/2 | 󿐚 | l | א aleph "ox" | א 1 | 𐤀 ox head, tilted α |  
+| 2/3 | 󿐉 | d | ב bet "house" | ב 2 | 𐤁 |  
+| 3/4 | 󿐃 | r | ג gimel "camel" | ג 3 | 𐤂 hook, Γ-like |  
+| 4/5 | 󿐛 | v | ד dalet "door" | ד 4 | 𐤃 triangle, Λ / Δ |  
+| 5/6 | 󿐜 | x | ה he "window" | ה 5 | 𐤄 comb (E); 𐤕 tav is × |  
+| 6/7 | 󿐢 | k | ו vav (Latin F) / ז zayin (Greek Ζ) | ו 6 / ז 7 | 𐤅 Y-hook, 𐤆 I with bars |  
+| 7/8 | 󿐄 | m | י yod "hand" | י 10 | 𐤉 zigzag hand |  
+| 8/9 | 󿐠/󿐡 | f/p | כ kaf "palm" | כ 20 (פ 80 by sound) | 𐤊 Ψ-like; Hebrew פ is p and f in one letter |  
+| 9/10 | 󿑩 | @169 | ל lamed "goad" | ל 30 | 𐤋 crook, L / Λ |  
+| 10/11 | 󿐣 | t | מ mem "water" | מ 40 | 𐤌 zigzag, M |  
+| 11/12 | 󿐃 | r | נ nun "fish" | נ 50 | 𐤍 snake, N / ϩ-like |  
+| 12/13 | 󿑪 | @170 | ע ayin "eye" | ע 70 | 𐤏 circle, eye 𓁹 |  
+| 13/14 | 󿑫 | @171 | פ pe "mouth" | פ 80 (ף 800 final) | 𐤐 hook |  
+| 14/15 | 󿐗 | y | ר resh "head" | ק qof 100 | both 9-like: 𐤓 resh (flag), 𐤒 qof (circle on stem), ϙ |  
+| 15/16 | 󿐅/󿐌 | c | ש shin "tooth" | ר resh 200 | Greek lunate C; כ kaf is a mirrored C |  
+| 16/17 | 󿑀≈󿐝 | @172 | ת tav "mark", the last letter | ש shin 300 | 𐤕 × / +; the Y shape = Υ upsilon from ו vav (the U of T/U) |  
+| 10× | 󿐀 | i | י yod | 10 | the smallest stroke, "jot" |  
+| final | 󿐁 | n | ן final nun | 50 (700 final) | long i-stroke |  
