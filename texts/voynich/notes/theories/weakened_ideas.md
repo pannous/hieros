@@ -409,10 +409,8 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 
 ## Benford's law on the word edges, both directions (2026-12-25)  
 
-- Test (user's idea): if words are numbers, the leading digit at the word start (or at the word end when read right to left) should follow Benford (1 30 %, 2 18 %, 3 12 % … 9 5 %). probes/numeral_slots.py, benford_both_ways and benford_ring_values.  
+- Test (user's idea): if words are numbers, the leading digit at the word start (or at the word end when read right to left) should follow Benford (1 30 %, 2 18 %, 3 12 % … 9 5 %). probes/numeral_slots.py, benford_both_ways.  
 - Without a sign-to-digit map, the frequency-ranked shares at both edges look Benford-like (0.14-0.42 off). But the first and last letters of Latin prose look just as Benford-like (0.10-0.31 off). The ranked test cannot tell numbers from words.  
-- With the ring's Greek values as the map (l 1, d 2, r 3, v 4, x 5, k 7, m/an 10, ain/f/p 20, aiin 30, t 40, y 100, c 200, q 300, o 500), counting the leading digit of the first valued sign:  
-  - left to right: 1 13 %, 2 34 %, 3 21 %, 4 3 %, 5 25 %, 7 4 %; not Benford;  
-  - right to left: 1 60 % (mostly final y = 100), 2 7 %, 3 26 %, 5 5 %; 1 dominates as Benford wants, but 2 falls below 3;  
-  - 6, 8 and 9 have no common sign, but Benford needs them in 17 % of numbers.  
+- A test with the ring's Greek values as the digit map was invalid and has been removed. The key has no sign for 6, 8 and 9, so their 0 % came from the key, not from the text.  
+- So Benford can only be tested once a sign-to-digit map covers all nine digits. The edge test above cannot reject or support numbers.  
 - Caveat (user): false word breaks ("vier undzwanzig") move the leading digit away from the word edge.  

@@ -11,7 +11,6 @@ from collections import Counter
 from itertools import combinations
 
 from entropy_languages import latin
-from greek_numerals import TOKEN, value
 from voynich_corpus import glyphs, tokens
 
 SLOTS = ("prefix", "bench 1", "gallows", "bench 2", "e-run", "o/a", "final", "y")
@@ -67,28 +66,6 @@ def benford_both_ways(words, parsed):
         benford_row(slot, [p[i] for p in parsed if p[i]])
 
 
-def leading_digit(token):
-    number = value(token)
-    return int(str(number)[0]) if number else None
-
-
-def digit_row(title, tokens_):
-    counts = Counter(d for t in tokens_ if (d := leading_digit(t)))
-    total = sum(counts.values())
-    print(f"  {title:30} " + " ".join(f"{d}:{counts[d] / total:4.0%}" for d in range(1, DIGITS + 1)) + f"  n={total}")
-
-
-def benford_ring_values(words):
-    """Benford with the sign-to-digit map given by the ring's Greek values (an/ain/aiin = 10/20/30)."""
-    split = [TOKEN.findall(w) for w in words]
-    valued = [w for w in split if any(value(t) for t in w)]
-    print("\nBenford with the ring's Greek values (leading digit of each sign's value):")
-    print(f"  {'Benford':30} " + " ".join(f"{d}:{b:4.0%}" for d, b in enumerate(BENFORD, 1)))
-    for name, order in (("left to right", 1), ("right to left", -1)):
-        digit_row(f"first valued sign, {name}", [next(t for t in w[::order] if value(t)) for w in valued])
-    digit_row("every sign", [t for w in split for t in w])
-
-
 def main():
     words = [t.word for t in tokens() if t.locus == "P"]
     parsed = [m.groups() for w in words if (m := GRAMMAR.match(w))]
@@ -107,7 +84,6 @@ def main():
         if mi >= 0.05:
             print(f"  {a:8} - {b:8} {mi:.2f}")
     benford_both_ways(words, parsed)
-    benford_ring_values(words)
 
 
 if __name__ == "__main__":

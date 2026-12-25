@@ -51,9 +51,3 @@ Benford on the leading place (top 9 ranked shares; Benford 30% 18% 12% 10%  8%  
   o/a                                   2 kinds  58% 42%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.05, off flat 1.56 -> nearer Benford
   final                                11 kinds  28% 24% 19% 15%  6%  3%  3%  2%  1%  off Benford 0.36, off flat 0.82 -> nearer Benford
   y                                     1 kinds  100%  0%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.40, off flat 1.78 -> nearer Benford
-
-Benford with the ring's Greek values (leading digit of each sign's value):
-  Benford                        1: 30% 2: 18% 3: 12% 4: 10% 5:  8% 6:  7% 7:  6% 8:  5% 9:  5%
-  first valued sign, left to right 1: 13% 2: 34% 3: 21% 4:  3% 5: 25% 6:  0% 7:  4% 8:  0% 9:  0%  n=34598
-  first valued sign, right to left 1: 60% 2:  7% 3: 26% 4:  1% 5:  5% 6:  0% 7:  1% 8:  0% 9:  0%  n=34598
-  every sign                     1: 24% 2: 26% 3: 14% 4:  6% 5: 21% 6:  0% 7:  9% 8:  0% 9:  0%  n=109190
