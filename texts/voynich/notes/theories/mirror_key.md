@@ -40,6 +40,11 @@ Probe: `probes/mirror_page.py [folio]` → `probes/mirror_page_f44v.out`, `probe
 - **et** comes from qokey/okey = T E reversed; it rests on k = T alone.  
 - The A and B pages pull e in opposite directions (E too low on f44v, too high on f103r).  
 
+## Blind check: f38v, picked at random, key untouched  
+- Letter shares close to Latin for I E T S (11.7 / 9.0 / 8.0 / 6.9 against 11.7 / 10.9 / 8.3 / 7.5); D 13.3 % (Latin 3.2) and O 11.7 % (5.3) far too high, L P B still missing.  
+- et again from qokeey / okey / keey: line 3 "inod et et inod cuet et", line 4 "dum emus et ino d et", line 6 "inod inod | inod inod em et et ur". Also dus, dues, iust, aus, notus (line 8 in the run).  
+- daiin → **inod** fills the page (daiin daiin → inod inod) and makes most of the D surplus: a non-word as frequent as et. daiin needs another value before any sentence can come out.  
+
 ## Next  
 - Read a third page, chosen at random, with the best key untouched (no new tuning) and look for et / de- / -um / -us by eye.  
 - Decide the o/a split by place in the word instead of by sign.  
