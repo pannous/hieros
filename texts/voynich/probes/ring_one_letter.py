@@ -13,11 +13,13 @@ from collections import Counter
 from multiprocessing import Pool
 
 from ring_dot_vowels import german_words
-from ring_syllables import LATIN_WORDS, trigram_chance
+from ring_syllables import LATIN_WORDS, interpolated_chance, trigram_chance
+from scribal_ties import GERMAN_SYLLABLE, SYLLABLE, syllabified
+from word_kinds import STEPS as KIND_STEPS
 from voynich_corpus import tokens
 
 LENGTH, STEPS, STARTS, SEED, SHOWN, TOP_WORDS = 6000, 60000, 3, 1, 150, 60
-MAX_PIECES, WORKERS = 200, 8
+MAX_PIECES, WORKERS, TOP_KINDS, TOP_SYLLABLES, REAL_OFFSET = 200, 8, 150, 150, 30000
 LETTERS = "ABCDEFGHIKLMNOPQRSTUWXZ"
 GLYPHS = re.compile(r"c[ktpf]h|[cs]h|[ktpf]|e+|i*n|i*r|qo|@\d+;|.")
 GALLOWS = re.compile(r"c[ktpf]h|[ktpf]")
@@ -49,26 +51,34 @@ RULES = {
 
 
 TARGETS = {"Latin": [w.upper() for w in LATIN_WORDS], "Bavarian": german_words()}
-CHANCES = {name: trigram_chance("".join(words)) for name, words in TARGETS.items()}
+SYLLABLES = {"Latin": syllabified([w.lower() for w in TARGETS["Latin"]], SYLLABLE),
+             "Bavarian": syllabified([w.lower() for w in TARGETS["Bavarian"]], GERMAN_SYLLABLE)}
+CHOICES = {"letters": list(LETTERS)} | {
+    f"{t} syllables": [x.upper() for x, _ in Counter(units).most_common(TOP_SYLLABLES)] for t, units in SYLLABLES.items()}
+REAL = {(t, "letters"): list("".join(words)) for t, words in TARGETS.items()} | {
+    (t, f"{t} syllables"): [x.upper() for x in units] for t, units in SYLLABLES.items()}
+CHANCES = {scale: (trigram_chance if scale[1] == "letters" else interpolated_chance)(units) for scale, units in REAL.items()}
 
 
-def score(text, target):
-    chance = CHANCES[target]
-    return sum(map(chance, text, text[1:], text[2:])) / (len(text) - 2)
+def score(units, scale):
+    """mean log2 chance of each unit after the two before, letters or syllables (scale = (target, choices))"""
+    chance = CHANCES[scale]
+    return sum(map(chance, units, units[1:], units[2:])) / (len(units) - 2)
 
 
 def solve(job):
-    name, target, seed, pieces = job
-    rng = random.Random(seed)
+    name, target, seed, pieces, choice_name = job
+    rng, choices = random.Random(seed), CHOICES[choice_name]
     kinds = sorted(set(pieces))
-    key = {k: rng.choice(LETTERS) for k in kinds}
-    read = lambda: "".join(key[p] for p in pieces)
-    now = best = score(read(), target)
+    key = {k: rng.choice(choices) for k in kinds}
+    scale = (target, choice_name)
+    read = lambda: [key[p] for p in pieces]
+    now = best = score(read(), scale)
     best_key = dict(key)
     for step in range(STEPS):
         kind = rng.choice(kinds)
-        old, key[kind] = key[kind], rng.choice(LETTERS)
-        new = score(read(), target)
+        old, key[kind] = key[kind], rng.choice(choices)
+        new = score(read(), scale)
         heat = 0.05 * (1 - step / STEPS) + 1e-4
         if new >= now or rng.random() < math.exp((new - now) / heat):
             now = new
@@ -79,20 +89,36 @@ def solve(job):
     return name, target, best, best_key
 
 
-def plain_check(kinds, target, rng):
-    """target letters, each written by one of several pieces, as many pieces as the Voynich rule has"""
-    text = "".join(TARGETS[target][5000:])[:LENGTH]
-    letters = sorted(set(text))
-    homophones = {c: [c] for c in letters}
-    spare = [f"{c}{i}" for i, c in enumerate(rng.choices(text, k=max(0, kinds - len(letters))))]
-    for s in spare:
-        homophones[s[0]].append(s)
-    return [rng.choice(homophones[c]) for c in text], text
+def plain_check(kinds, target, choices, rng):
+    """target letters or syllables, each written by one of several pieces, as many pieces as the Voynich rule has"""
+    units = list("".join(TARGETS[target][5000:])) if choices == "letters" else [x.upper() for x in SYLLABLES[target][3000:]]
+    allowed = set(CHOICES[choices])
+    units = [u for u in units if u in allowed][:LENGTH]
+    homophones = {u: [u] for u in set(units)}
+    for i, u in enumerate(rng.choices(units, k=max(0, kinds - len(homophones)))):
+        homophones[u].append(f"{u}|{i}")
+    return [rng.choice(homophones[u]) for u in units], units
+
+
+def word_kind(word):
+    for _, rules in KIND_STEPS:
+        for pattern, value in rules:
+            word = re.sub(pattern, value, word)
+    return word
+
+
+def kind_text(words):
+    top = {k for k, _ in Counter(map(word_kind, words)).most_common(TOP_KINDS)}
+    return [k for k in map(word_kind, words) if k in top]
 
 
 def carry_texts(words):
     glyphs = [GLYPHS.findall(w) for w in words]
     return {name: [rule(g, before) for g, before in zip(glyphs, [[]] + glyphs)] for name, rule in CARRY_RULES.items()}
+
+
+def choices_for(name, target):
+    return f"{target} syllables" if "syllable" in name else "letters"
 
 
 def main():
@@ -104,6 +130,7 @@ def main():
     texts = {name: [rule(GLYPHS.findall(w), w) for w in words] for name, rule in RULES.items()}
     texts[f"whole word ({TOP_WORDS} commonest, rest dropped)"] = [w for w in words if w in top]
     texts.update(carry_texts(words))
+    texts[f"word kind = syllable ({TOP_KINDS} commonest kinds, rest dropped)"] = kind_text(words)
     if len(sys.argv) > 1:
         texts = {name: pieces for name, pieces in texts.items() if sys.argv[1] in name}
     texts.update({f"{name}, read backwards": pieces[::-1] for name, pieces in list(texts.items())})
@@ -112,28 +139,29 @@ def main():
         runs = {name: pieces for name, pieces in texts.items() if len(set(pieces)) <= MAX_PIECES}
         for name, pieces in list(runs.items()):
             if "backwards" not in name:
-                check, plain = plain_check(len(set(pieces)), target, rng)
+                check, plain = plain_check(len(set(pieces)), target, choices_for(name, target), rng)
                 truth[f"{target} check for: {name}"], runs[f"{target} check for: {name}"] = plain, check
-        jobs += [(name, target, SEED + s, pieces) for name, pieces in runs.items() for s in range(STARTS)]
+        jobs += [(name, target, SEED + s, pieces, choices_for(name, target)) for name, pieces in runs.items() for s in range(STARTS)]
     with Pool(WORKERS) as pool:
         found = pool.map(solve, jobs, chunksize=1)
     best = {}
     for name, target, value, key in found:
         if (name, target) not in best or value > best[name, target][0]:
             best[name, target] = value, key
-    pieces_of = dict(texts) | {name: pieces for name, _, _, pieces in jobs}
+    pieces_of = dict(texts) | {job[0]: job[3] for job in jobs}
     for target in TARGETS:
-        print(f"======== {target}: real text scores {score(''.join(TARGETS[target][5000:])[:LENGTH], target):.2f}\n")
+        real = ", ".join(f"{c} {score(u[REAL_OFFSET:REAL_OFFSET + LENGTH], (t, c)):.2f}" for (t, c), u in REAL.items() if t == target)
+        print(f"======== {target}: real text scores {real}\n")
         for (name, t), (value, key) in best.items():
             if t != target:
                 continue
             pieces = pieces_of[name]
-            reading = "".join(key[p] for p in pieces)
+            reading = [key[p] for p in pieces]
             extra = ""
             if name in truth:
-                plain = truth[name]
-                extra = f", letters right {sum(a == b for a, b in zip(reading, plain)) / len(reading):.0%}"
-            print(f"### {name}: {len(set(pieces))} pieces, {value:.2f}{extra}\n  {reading[:SHOWN]}")
+                extra = f", units right {sum(a == b for a, b in zip(reading, truth[name])) / len(reading):.0%}"
+            shown = ("·" if "syllable" in name else "").join(reading)
+            print(f"### {name}: {len(set(pieces))} pieces, {value:.2f}{extra}\n  {shown[:SHOWN]}")
             if "check" not in name:
                 print("  " + " ".join(f"{k}={v}" for k, v in sorted(key.items(), key=lambda kv: -pieces.count(kv[0]))[:30]))
             print()

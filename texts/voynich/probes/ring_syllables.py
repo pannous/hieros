@@ -61,6 +61,7 @@ def latin():
 
 LATIN_WORDS = latin()
 RUN = "".join(LATIN_WORDS)
+INTERPOLATION_WEIGHT = 50  # pseudo-counts given to the shorter context
 
 
 def trigram_chance(run):
@@ -71,6 +72,22 @@ def trigram_chance(run):
         key = (a, b, c)
         if key not in memo:
             memo[key] = math.log2((tri[key] + 0.05) / (bi[a, b] + 1.2))
+        return memo[key]
+    return chance
+
+
+def interpolated_chance(run, weight=INTERPOLATION_WEIGHT):
+    """log2 chance of a unit after two others, falling back to the pair and the single unit when contexts are rare;
+    unlike trigram_chance it never favours rare units, so it suits large unit sets such as syllables"""
+    tri, bi, uni = Counter(zip(run, run[1:], run[2:])), Counter(zip(run, run[1:])), Counter(run)
+    total, kinds, memo = len(run), len(uni), {}
+
+    def chance(a, b, c):
+        key = (a, b, c)
+        if key not in memo:
+            single = (uni[c] + 0.5) / (total + 0.5 * kinds)
+            pair = (bi[b, c] + weight * single) / (uni[b] + weight)
+            memo[key] = math.log2((tri[key] + weight * pair) / (bi[a, b] + weight))
         return memo[key]
     return chance
 

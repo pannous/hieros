@@ -1,0 +1,44 @@
+  99.7% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+  99.7% of the words split without loss, the rest left out
+  99.7% of the words split without loss, the rest left out
+  99.7% of the words split without loss, the rest left out
+  99.7% of the words split without loss, the rest left out
+  99.7% of the words split without loss, the rest left out
+  99.7% of the words split without loss, the rest left out
+  99.7% of the words split without loss, the rest left out
+  99.7% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+  94.5% of the words split without loss, the rest left out
+======== Latin: real text scores letters -3.05, Latin syllables -3.99
+
+### word kind = syllable (150 commonest kinds, rest dropped): 150 pieces, -5.89
+  I·TU·A·A·TU·I·LI·TE·I·I·NE·A·I·I·ET·A·E·NI·I·A·E·I·I·U·I·A·ET·US·SI·E·LI·SI·U·IN·U·IN·A·I·I·QUI·A·I·LI·TU·LI·TU·TU·ME·IN·NI·A·SI·I·IN·I·A·A·A·E·U·I·I·
+  tedy=A chedy=I toin=A l=A chey=I tol=ET tey=A lchedy=I tor=A ty=I doin=I r=A chcthy=ME dol=I checthy=I lchey=I oin=I soin=U dor=U dy=LI cheol=ME chety=I ltedy=A fchedy=DE ltoin=I chol=A sol=E tchedy=I ly=I y=I
+
+### word kind = syllable (150 commonest kinds, rest dropped), read backwards: 150 pieces, -5.52
+  IN·IN·I·U·A·U·I·U·I·A·I·U·I·I·U·I·U·I·E·U·I·U·DI·U·AM·I·U·I·I·IN·AM·I·I·U·I·I·IN·NI·AM·I·IN·DE·U·AM·I·I·U·I·U·I·E·AM·I·I·I·U·A·U·U·I·U·US·I·A·I·NI·U·I
+  tedy=I chedy=U toin=I l=I chey=U tol=I tey=I lchedy=A tor=DI ty=U doin=A r=U chcthy=U dol=I checthy=U lchey=U oin=U soin=I dor=U dy=U cheol=A chety=E ltedy=DE fchedy=I ltoin=I chol=U sol=AM tchedy=IN ly=U y=E
+
+### Latin check for: word kind = syllable (150 commonest kinds, rest dropped): 150 pieces, -5.83, units right 5%
+  RE·E·U·O·LI·E·I·E·NI·TE·I·E·DE·I·E·O·E·I·E·A·A·E·RE·A·E·U·A·I·E·E·I·E·I·US·AM·I·U·U·A·RE·I·LI·E·AM·O·E·O·A·E·AM·I·I·A·QUI·U·I·A·E·AM·I·I·LI·U·ET·I·ET·
+
+======== Bavarian: real text scores letters -2.87, Bavarian syllables -4.37
+
+### word kind = syllable (150 commonest kinds, rest dropped): 150 pieces, -4.35
+  E·E·A·A·I·I·SEL·A·I·I·E·A·I·I·I·U·I·A·A·I·I·I·I·I·E·I·I·O·A·A·A·A·I·O·U·O·A·I·I·I·I·I·A·A·HAIZT·A·I·I·O·BER·I·A·I·O·I·I·A·I·A·U·I·I·I·A·O·I·I·I·I·A·I·
+  tedy=I chedy=I toin=A l=A chey=I tol=I tey=I lchedy=I tor=I ty=A doin=I r=A chcthy=A dol=I checthy=I lchey=A oin=E soin=I dor=I dy=A cheol=I chety=I ltedy=I fchedy=A ltoin=LI chol=A sol=A tchedy=E ly=I y=A
+
+### word kind = syllable (150 commonest kinds, rest dropped), read backwards: 150 pieces, -4.44
+  I·I·A·A·I·A·I·I·I·I·I·A·A·I·U·A·A·A·E·I·U·A·I·I·EN·A·A·I·A·U·E·A·A·A·I·A·U·I·U·A·U·I·A·A·A·A·ME·U·I·A·E·A·A·I·A·ME·I·A·A·I·A·E·U·DER·I·I·I·U·A·I·A·I·A
+  tedy=A chedy=A toin=A l=A chey=A tol=I tey=I lchedy=I tor=I ty=I doin=I r=I chcthy=I dol=I checthy=I lchey=U oin=I soin=U dor=E dy=I cheol=A chety=E ltedy=I fchedy=I ltoin=I chol=I sol=A tchedy=U ly=A y=A
+
+### Bavarian check for: word kind = syllable (150 commonest kinds, rest dropped): 150 pieces, -4.64, units right 0%
+  A·I·A·LI·A·I·I·A·O·A·E·A·I·I·I·A·I·A·HAIZT·E·E·A·A·A·I·A·I·A·RI·I·A·A·I·A·I·A·A·I·I·I·A·I·A·I·A·A·E·E·A·I·I·A·E·A·I·E·I·A·E·A·A·A·I·I·A·E·A·E·I·U·I·I·
+
