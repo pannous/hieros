@@ -1020,6 +1020,34 @@ A check on the idea "ten commandments + seven" for the rays (main session, `f67v
 - **p in rays 7, 9, 10:** a real pattern of the page, but seen after the fact; many other groups of three rays would also have found a story.  
 - **Reading (C):** a text without repeats is what a **list of names or of different things** gives, or a writer who varies on purpose. Sentences with small words (non, et, in) do not fit, unless small words are left out or fused into the next word.  
 
+## ★ Four free pieces and a few closers: ar al or ol / ain am om (2026-12-25)  
+
+Words written without a space and made only of these pieces: 75 words, 429 cases (one-off count by me; the 16 labels with spaces come from the main session, `probes/eyeball_lists.py --label-pieces`).  
+
+| piece | first | middle | last |  
+|---|---|---|---|  
+| 󿐐󿐃 ar | 80 | 6 | 41 |  
+| 󿐐󿐚 al | 62 | 7 | 52 |  
+| 󿐔󿐃 or | 114 | 2 | 59 |  
+| 󿐔󿐚 ol | 156 | 3 | 57 |  
+| 󿐐󿐀󿐀󿐁 aiin / ain | 4 | 3 | 146 |  
+| 󿐐󿐄 am | 3 | 0 | 45 |  
+| 󿐔󿐄 om | 0 | 0 | 15 |  
+
+- **ar, al, or, ol stand anywhere and in every order.** All 16 pairs occur:  
+
+| first \ second | al | ol | ar | or |  
+|---|---|---|---|---|  
+| 󿐐󿐃 ar- | 23 | 12 | 11 | 6 |  
+| 󿐐󿐚 al- | 8 | 9 | 7 | 13 |  
+| 󿐔󿐃 or- | 12 | 13 | 11 | 8 |  
+| 󿐔󿐚 ol- | 9 | 19 | 18 | 34 |  
+
+- **ain, am, om close the word.** The labels say the same: am never comes first (otar am, okain am), ar stands anywhere.  
+- **Reading (C):** the four behave like free **syllables** (or like signs of a count), the closers like an ending. The same split was seen inside longer words: l and r close a piece, n and m only a word.  
+- **Against plain Latin syllables:** the same piece stands twice in a row in 46 cases (olol, arar, oror, alal), which Latin hardly ever does.  
+- **For the key (C):** read ar, al, or, ol as four units, each with one value, and ain, am as an ending of the whole word. Then try them by eye on f101v: 󿐔󿐃󿐐󿐃 orar, 󿐔󿐃󿐐󿐃󿐐󿐄 or-ar-am, 󿐔󿐚󿐐󿐃󿐐󿐁 ol-ar-an, 󿐐󿐃󿐔󿐄 ar-om.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
