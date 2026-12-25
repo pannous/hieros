@@ -87,6 +87,15 @@ From Somogyi 2016, who counts the signs of keys printed by Meister 1902:
 - A wheel with 30 cells of Latin, Greek and Hebrew letters is reported by Crupi 2019 (search summary; the PDF could not be opened).  
 - **Against:** the cipher is a simple substitution, which the Voynich is not.  
 
+## ★ Strange alphabets in use near 1450: sky circles and remedies  
+From Beck 2021; the shelfmarks are his, the manuscripts themselves not seen.  
+- **Liber Runarum**, a Hermetic treatise in four late medieval copies (Dresden N 100, London Sloane 3854, Vatican Pal. lat. 1439, Vienna 12834), a fifth version in Bamberg Nat. 7. Names of planetary angels are engraved in runes on metals of the planets.  
+- **Its zodiac carries the alphabet:** two neighbouring signs share a named station with two letters, in alphabetical order: Aries–Taurus a b, Taurus–Gemini c d, and so on. An alphabet of strange signs tied to the sky, as f57v may be.  
+- **Against as a direct source:** it names 23 runes, not 17, and nothing is said of four rounds. Two letters named as "stungen" (dotted) are variants of plain ones.  
+- **Remedies half in a strange script:** a German herbal (Macer) in Prague, XXIII.F.129, mid 15th c., scribe from the Upper German–Alemannic area. Only a few words are in runes, mostly the drugs and the organs; a spell to call the devil has many more.  
+- **So** strange signs for medicine and sky are attested in the right region and time. There they are a simple substitution, unlike the Voynich.  
+- **De inventione litterarum** (Carolingian, once ascribed to Hrabanus): Hebrew, Greek and Latin alphabets with their inventors, in several copies also runes and Boniface's two ciphers, next letter and dots for vowels (Hayden 2016). One text thus holds the material of all our ring ideas. A 15th-c. Bavarian copy: not found yet.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -120,3 +129,5 @@ From Somogyi 2016, who counts the signs of keys printed by Meister 1902:
 - Medievalia 28.1 (2025) on secret writing in the 16th century: https://ddd.uab.cat/pub/medievalia/medievalia_a2025v28n1/medievalia_a2025v28n1p47.pdf  
 - Hogendijk's review of Kranz & Oberschelp: https://research-portal.uu.nl/en/publications/book-review-h-kranz-w-oberschelp-mechanisches-memorieren-und-chif/  
 - Crupi, Volvelles of knowledge (2019): https://iris.uniroma1.it/retrieve/e3835321-1611-15e8-e053-a505fe0a3de9/Crupi_Volvelles-of-knowledge_2019.pdf  
+- Beck, Reading Runes in Late Medieval Manuscripts (2021, CC BY): https://www.diva-portal.org/smash/get/diva2:1540878/FULLTEXT01.pdf  
+- Hayden, Cryptography and the alphabet in the Book of Ádhamh Ó Cianáin (2016): https://mural.maynoothuniversity.ie/id/eprint/17550/1/02hayden%20Final%20Offprint.pdf  
