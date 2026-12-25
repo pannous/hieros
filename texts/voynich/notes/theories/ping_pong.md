@@ -768,7 +768,9 @@ The first medieval parallel found for the ring's layout.
   - letter numerals for 5, 10, 15, 20 … are mostly pairs, with the sign for 5 in every second place. The ring has 16 different signs in 17 places, no such rhythm. So its signs would be plain labels, not these numbers;  
   - f57v draws no degree marks that I know of.  
 - **Status:** candidate for the layout (four quarters, 17 or 18 places), not for the values of the signs. Pelling compared the page with astrolabes before, for the layout: [f57v_astrolabe.md](f57v_astrolabe.md).  
-- **Check that would decide more:** on a scale the start of each run lies on an axis. Do the four starts 󿐔 lie at the four axes of the figures?  
+- **Where the axes fall** (from [f57v_dial.md](f57v_dial.md)): the four starts 󿐔 lie on the diagonals, near 10:30. On the axes (12, 3, 6, 9 o'clock) stands 󿑩, place 10.  
+  - Against: a degree scale starts its run on an axis, not on a diagonal.  
+  - For: a scale has a special mark on the axis, and 󿑩 is a sign found only in the ring. With 18 steps the 10th falls exactly on the axis; then 17 other places lie between one 󿑩 and the next. With 17 steps the middle is place 9, 󿐠/󿐡.  
 - Innichen's Llull manuscript of 1423: place of writing not found in a search.  
 
 ## Two consonant series  
