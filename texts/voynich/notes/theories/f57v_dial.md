@@ -146,3 +146,8 @@ If ∟ is a borrowed L, the text should still spell 兩 "two" (also the weight �
 - **Place 4:** a closed "2" in one stroke in all four copies. The head curls round into the stem and the foot runs on without a lift: the plain 󿐃 r of the text.  
 - **Place 12:** in all four copies, a separate head, a small hook or curl, sits above a "<"-shaped foot. Where the two meet there is only a thin hairline, or a gap (copies 1 and 4). That is two pen movements, as in 󿐊 s, which is r with an extra lead-in stroke on top.  
 - So the ring itself backs the r/s split of the key (r = place 4, s = place 12): the transcription's two r's are not the same sign. Still to check: whether the head of place 12 has the same form as the head of s in running text on the same page.  
+
+## Inner ring as a number column beside the outer letters (U idea from the 16 session, 2026-12-25, untested)  
+- Onomancy spheres (Vienna Cod. 2352 f. 95r, Prague 1392/93; notes/theories/sixteen.md §3) write the letters in order and give each a number, out of order and with repeats.  
+- With 󿐐󿐀󿐀󿐁 aiin left out, the inner ring has exactly 17 signs, so it could be one number per outer place. Unshifted letters: A1 B5 C2 D4 E8 F3 G13 I16 L9 M12 N15 O2 P7 R6 S2 T4 U14.  
+- Against: a ring of words lies between the two rings; the outer row is written four times and the inner once; aiin has to be dropped by hand. Next: compare with the number rows of the known spheres (Apuleius, Pythagoras, Petosiris).  
