@@ -1,0 +1,24 @@
+letter        A     B     C     D     E     F     G     I     L     M     N     O     P     R     S     T     U     H
+Vulgate     8.0   1.7   3.6   3.4  12.6   1.0   1.0  12.0   2.7   6.0   6.7   5.4   2.2   5.7   8.0   9.3  10.0   0.8
+Hildegard   8.7   1.5   4.7   3.9  11.6   1.0   1.0  13.3   4.4   5.0   5.3   4.9   2.4   5.4   7.5   8.5   9.6   1.2
+Megenberg   8.0   1.5   3.7   6.0  13.7   1.5   2.5   8.6   3.8   2.9  10.1   2.6   1.4   6.8   8.7   6.6   7.7   3.7
+Hebrew      4.8   5.3   5.1   2.5   0.0   0.0   1.4  11.5   6.1   8.5   4.0   2.6   2.8   6.3   8.1   7.6  12.0  11.4
+Arabic     19.7   3.6   4.9   4.2   0.0   2.7   2.0   8.3  12.3   6.4   4.9   3.4   0.0   4.2   4.8   6.2   5.7   6.6
+
+# key shifted: distance to each text (0 = same, 1 = nothing shared)
+  no markers (i = I)   Vulgate 0.457  Hildegard 0.454  Megenberg 0.455  Hebrew 0.302  Arabic 0.465  A6 B8 C4 D0 E0 F7 G1 I3 L0 M4 N4 O0 P4 R11 S8 T3 U24 H13
+  i up, ii down        Vulgate 0.460  Hildegard 0.464  Megenberg 0.450  Hebrew 0.315  Arabic 0.452  A6 B8 C4 D0 E0 F7 G1 I1 L0 M4 N4 O3 P0 R12 S8 T3 U24 H14
+  i down, ii up        Vulgate 0.477  Hildegard 0.481  Megenberg 0.468  Hebrew 0.333  Arabic 0.470  A6 B8 C4 D0 E0 F7 G1 I1 L0 M4 N4 O1 P0 R13 S8 T3 U24 H14
+  any i-run up         Vulgate 0.485  Hildegard 0.489  Megenberg 0.475  Hebrew 0.340  Arabic 0.476  A6 B8 C4 D0 E0 F7 G1 I1 L0 M4 N4 O0 P0 R14 S8 T3 U24 H14
+  any i-run down       Vulgate 0.453  Hildegard 0.457  Megenberg 0.454  Hebrew 0.320  Arabic 0.447  A6 B8 C4 D0 E0 F7 G1 I1 L0 M4 N4 O4 P0 R11 S8 T3 U24 H14
+  run length up        Vulgate 0.484  Hildegard 0.487  Megenberg 0.466  Hebrew 0.339  Arabic 0.476  A6 B8 C4 D0 E0 F7 G1 I1 L0 M4 N4 O0 P0 R12 S10 T3 U24 H14
+  run length down      Vulgate 0.454  Hildegard 0.472  Megenberg 0.444  Hebrew 0.334  Arabic 0.464  A6 B8 C4 D0 E0 F7 G1 I1 L0 M4 N7 O1 P0 R11 S8 T3 U24 H14
+
+# key unshifted: distance to each text (0 = same, 1 = nothing shared)
+  no markers (i = I)   Vulgate 0.469  Hildegard 0.447  Megenberg 0.436  Hebrew 0.369  Arabic 0.300  A24 B6 C8 D4 E0 F0 G7 I2 L1 M0 N4 O4 P0 R4 S11 T8 U3 H13
+  i up, ii down        Vulgate 0.489  Hildegard 0.466  Megenberg 0.471  Hebrew 0.393  Arabic 0.350  A24 B6 C8 D4 E0 F0 G7 I1 L1 M0 N4 O4 P3 R0 S12 T8 U3 H14
+  i down, ii up        Vulgate 0.504  Hildegard 0.483  Megenberg 0.477  Hebrew 0.408  Arabic 0.350  A24 B6 C8 D4 E0 F0 G7 I1 L1 M0 N4 O4 P1 R0 S13 T8 U3 H14
+  any i-run up         Vulgate 0.511  Hildegard 0.490  Megenberg 0.484  Hebrew 0.418  Arabic 0.351  A24 B6 C8 D4 E0 F0 G7 I1 L1 M0 N4 O4 P0 R0 S14 T8 U3 H14
+  any i-run down       Vulgate 0.494  Hildegard 0.471  Megenberg 0.475  Hebrew 0.391  Arabic 0.351  A24 B6 C8 D4 E0 F0 G7 I1 L1 M0 N4 O4 P4 R0 S11 T8 U3 H14
+  run length up        Vulgate 0.498  Hildegard 0.484  Megenberg 0.483  Hebrew 0.417  Arabic 0.349  A24 B6 C8 D4 E0 F0 G7 I1 L1 M0 N4 O4 P0 R0 S12 T10 U3 H14
+  run length down      Vulgate 0.495  Hildegard 0.478  Megenberg 0.478  Hebrew 0.409  Arabic 0.350  A24 B6 C8 D4 E0 F0 G7 I1 L1 M0 N4 O7 P1 R0 S11 T8 U3 H14

@@ -1,0 +1,89 @@
+real: 13976/146292 letters in Latin words = 9.6 %
+control 1: signs shuffled within the line 7.5 %, words shuffled across lines 9.2 %
+control 2: signs shuffled within the line 7.5 %, words shuffled across lines 9.2 %
+control 3: signs shuffled within the line 7.7 %, words shuffled across lines 9.1 %
+control 4: signs shuffled within the line 7.5 %, words shuffled across lines 9.2 %
+control 5: signs shuffled within the line 7.4 %, words shuffled across lines 9.2 %
+shifts chosen: [((0, 'forwards'), 966), ((1, 'forwards'), 470), ((6, 'forwards'), 280), ((12, 'forwards'), 273), ((10, 'forwards'), 253), ((16, 'forwards'), 211), ((3, 'forwards'), 206), ((3, 'backwards'), 177)]
+
+# the 40 best-scoring lines (score / letters, shift, direction)
+f6v.16     11/14  +6  forwards  oml MEOS MEOS MEL
+           ocy cthar cthar cthy
+f102v2.23  11/17  +10 forwards  IRE IRE be IRE iib IN e
+           okey okey sey okey oiees or eey
+f35v.13     6/12  +0  backwards ba DAT ca da DAT
+           ol car od ar cear
+f86v4.9     5/10  +0  forwards  cad ABS AB ss
+           dar oleey ol yy
+f113v.46    8/17  +14 backwards d viidme AB VIDE ed AB
+           o lkaiin ceey lain al ceey
+f51r.2     10/22  +2  backwards oiitatra PATER PATER patr
+           dceodaiin ckheody ckhody cody
+f102v2.36  12/27  +10 forwards  irin fe IRE bin e IRE IRE IRE girin
+           okeeor ceey okeey sor eeey okey okey okeey qokeor
+f115v.28    9/21  +12 forwards  c dc gdf gfl DIC dfg DIC DIC
+           y cey lco lor cedy col cedy cdy
+f93r.22     7/17  +6  forwards  AMOS MEL moaop roiii
+           kcor cthy cakal daiin
+f67v2.3     8/20  +10 backwards LIA ni DII SI eliai niib m
+           tol or ain am otoly sair g
+f47v.12     9/23  +16 forwards  VT vb ipt VT VT VIT vbvt dbiis
+           cy co keesy cy cy ceky cocy daiin
+f104v.44    9/23  +10 forwards  miiid e fi fe IRE gire IRE IRE
+           daiin y ceeo cey okeeey qokeeey okeey okeey
+f9v.10      6/16  +14 backwards ard edbm edb AB ARAM
+           oty kcol col cy kyty
+f24r.18     6/16  +1  forwards  rsva SVA bviip SVA n
+           yceol col daiin col s
+f115r.41    8/22  +7  forwards  pnr NOLI NOLI mnolnr nvlnr
+           dar olcy olcey qolceor okcor
+f42r.20     9/25  +1  forwards  nva SVA nvfr vfva nv SVA nva SVA
+           sol col soky okol so col sol cal
+f83r.52     5/14  +2  backwards pevtm PES pvtb VT
+           solkeey qekey raly ol
+f3r.4       6/17  +1  forwards  nsr svc SVA SVB svg sv
+           scey cor cal cag cam co
+f18v.10     6/17  +10 backwards IRE ebm niim lire SIM
+           yko dsy dair ykol dom
+f20r.13     6/17  +0  backwards riiata DAT DAT st stn
+           ocaiin cor cor ceey tcey
+f56v.16     6/17  +1  forwards  n v fsva SVA SVA bviip
+           s o kcol col col daiin
+f8v.8       9/26  +1  forwards  vfsvafn SVA SVA SVA smviip bvip
+           okcolks col col col cthaiin dain
+f47r.7      9/26  +1  forwards  nsnr fsvc smviip SVA SVA SVA svc
+           scesy kcor cthaiin col col col cor
+f112v.19   11/32  +0  forwards  o adair air AB VAS VANA AD aiiirab tabad
+           s arain ain al qoeeey qoteo ar aiiinol calor
+f1r.20      5/15  +16 forwards  pbi vbe VT dbis VIT
+           sok cor cey dain ckhey
+f8v.16      9/27  +0  backwards DAT DAT DAT sna datc scat at riiad
+           cor ceor cear oteey dcor codey co raiin
+f15v.7      7/21  +14 backwards adb viidb ds AB s AB gdr SED
+           coy coiin so cy s cy tor ols
+f23v.12     5/15  +0  forwards  AB aiiao abada ABS
+           ol aiios oloro eeeoly
+f31r.8      9/27  +1  forwards  nbr tvfbr SVA SVB tvfvbr SVA ssmr
+           sedy qokedy ceol ceod qokeody ceol cecthy
+f42v.7      5/15  +13 backwards NEC ET bn gbn bttnc
+           cok seo key keeeyd cekeessy
+f47v.9      6/18  +1  forwards  tvmsr smr SVA SVA bvip
+           qotceey cety col col dain
+f53r.3      4/12  +13 forwards  TE ET cenea egb
+           so as cokan ody
+f56v.12     6/18  +6  forwards  noaml MEL PAL amleoii
+           qokcey ctheey lkeey kceeytain
+f69r.38     4/12  +7  forwards  lnr no NOLI rno
+           cor al alcy ral
+f81r.23     7/21  +11 backwards DE cigpg dpea ciiga DE DEI
+           cey okain seckhy soiin cey lcey
+f93r.19     4/12  +3  forwards  IPSA lst a lsdo
+           tcor sol r seoky
+f93r.27     5/15  +2  backwards btets tr mtv PATER
+           qokor ceo los ckheody
+f99r.44    11/33  +16 forwards  abit VIT VT VIT VIT tit biis bie vbdt bipb
+           qokey ckeey cey ckhey ckhey ykeey oiin air cody oeksa
+f102v1.14   6/18  +0  backwards DAT DAT sgt bana sggia
+           cor ceor ckhey oteol aikheky
+f67v1.19    5/16  +10 forwards  tfimiiid iaf IRE ME
+           pcodaiin otc oekeey dy
