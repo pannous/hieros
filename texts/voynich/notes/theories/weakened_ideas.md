@@ -357,6 +357,7 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
   - The user withdrew the idea for the same reason: numbers have a quite different entropy from the Voynich text.  
 - **Name totals mod 30** (onomancy): the zodiac label totals reduced by 30 cover no more residues than random labels do; on 10 of 12 pages they cover fewer.  
 - **Gallows only:** k and t make up nearly all the gallows. Read in pairs or on the ring, they give runs like AAAABAAA and FFFFMFF, with nothing readable.  
+  - User's objection (the deeper reason): no position in the word holds the whole alphabet. q stands only at the start, gallows in the middle, and n m y at the end, so any one position only samples a part of the alphabet. A carrier with all the letters would have to combine positions, and that is the weakened one-word-one-letter idea again.  
 - **Fixed word + numeral:**  
   - The words most often followed by a small a-word are s (109/309), or (107/373), r, ar, sar, otar, and oteos only in 7th place (10/25).  
   - These are word ends in -s / -r, where a gap cuts a word: s aiin = saiin, or aiin = oraiin (notes/theories/small_words.md).  
