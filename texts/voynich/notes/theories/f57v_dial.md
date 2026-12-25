@@ -176,3 +176,6 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - balancing: a rearranged copy keeps the total 153; the inner ring lacks exactly 30, and aiin is its only non-ring unit (circular alone).  
   - against: aiin ~ ayin ע ع by sound, but ayin = 70.  
   - test to run: do ain / aiin / aiiin sit where 20 / 30 / 40 would (e.g. day counts on the zodiac and month pages)?  
+- (U, 2026-12-25) aiin = 30 was a wild guess; instead ain = 10 via place 0/1 󿐔 o ≈ 󿐐 a ≈ Φ: the medieval zero (cifra) was drawn as a barred circle ∅ / θ / Φ. a = 0, minim i = 1, n = closing stroke (like final j in iij); read backwards like Arabic numerals: ain = i a = 10, aiin = 20, aiiin = 30 (i-count = tens digit).  
+  - (C) conflicts with the 153 idea (aiin = 20 gives an inner-ring sum of 143); the zero reading has the ring itself behind it (o at place 0/1).  
+  - test to run: d-/k-/s-/t- + aiin as numbers (d = 3 …) where numbers are expected: f49v column with numerals 1-5, zodiac day labels.  
