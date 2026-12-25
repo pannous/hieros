@@ -23,7 +23,7 @@ SIGN_LIST = HERE / "signs.tsv"
 FONT_FILE = HERE / "Demotic.ttf"
 CHART_FILE = HERE / "index.html"
 FAMILY = "Demotic"
-VERSION = "1.100"
+VERSION = "1.200"
 UNITS_PER_EM = 1000
 ASCENT, DESCENT = 1050, -490  # taller than the em: a typical sign then matches a Latin capital
 IMAGE_HEIGHT = 400  # every drawing shares this line box, so relative size and position are meaningful
@@ -33,7 +33,7 @@ INK_THRESHOLD = 128
 POTRACE_UNITS_PER_PIXEL = 10  # raw path coordinates, y pointing up from the bottom edge
 MAX_CURVE_ERROR = 0.7
 SPACE_WIDTH = 300
-CREDITS = "Sign drawings by Vorziblix and RAPTOR7762, Wikimedia Commons, CC0"
+CREDITS = "Sign drawings by Vorziblix and RAPTOR7762, Wikimedia Commons, CC0; numerals after Kurt Sethe in Cajori 1928, public domain"
 LICENSE_URL = "https://creativecommons.org/publicdomain/zero/1.0/"
 
 

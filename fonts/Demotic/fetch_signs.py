@@ -19,7 +19,7 @@ SIGNS = Path(__file__).parent / "signs"
 SIGN_LIST = Path(__file__).parent / "signs.tsv"
 FIELDS = ["codepoint", "character", "sign", "hieroglyph", "note"]
 # U+102500..102AFF is the only private-use gap left free by all fonts of this project
-BLOCKS = {"uniliteral": 0x102600, "group": 0x102680, "gardiner": 0x102700}
+BLOCKS = {"uniliteral": 0x102600, "group": 0x102680, "gardiner": 0x102700}  # 0x102780: extract_numerals.py
 BLOCK_SIZE = 0x80
 ALPHABET = "ꜣ j e ꜥ y w b p f m n r l h ḥ ḫ h̭ ẖ s š q k g t d ṱ ṯ ḏ".split()
 GARDINER = re.compile(r"([A-Z][a-z]?)(\d+)([A-Z]?)")
@@ -89,8 +89,23 @@ def note(image: dict) -> str:
     return BOILERPLATE.sub("", " ".join(description.split()))
 
 
+def read_sign_list() -> list[dict]:
+    return list(csv.DictReader(SIGN_LIST.open(), delimiter="\t")) if SIGN_LIST.exists() else []
+
+
+def write_sign_list(rows: list[dict]) -> None:
+    with SIGN_LIST.open("w", newline="") as file:
+        writer = csv.DictWriter(file, FIELDS, delimiter="\t", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(sorted(rows, key=lambda row: int(row["codepoint"][2:], 16)))
+
+
+def sign_row(code: int, sign: str, hieroglyph: str, note: str) -> dict:
+    return dict(zip(FIELDS, [f"U+{code:X}", chr(code), sign, hieroglyph, note]))
+
+
 def update_sign_list(images: dict[str, dict]) -> None:
-    rows = list(csv.DictReader(SIGN_LIST.open(), delimiter="\t")) if SIGN_LIST.exists() else []
+    rows = read_sign_list()
     listed = {row["sign"] for row in rows}
     taken = {int(row["codepoint"][2:], 16) for row in rows}
     new = {unicodedata.normalize("NFC", Path(name).stem): image for name, image in images.items()}
@@ -99,11 +114,8 @@ def update_sign_list(images: dict[str, dict]) -> None:
         code = max((c + 1 for c in taken if start <= c < start + BLOCK_SIZE), default=start)
         assert code < start + BLOCK_SIZE, f"block of {sign} is full"
         taken.add(code)
-        rows.append(dict(zip(FIELDS, [f"U+{code:X}", chr(code), sign, hieroglyphs(sign), note(new[sign])])))
-    with SIGN_LIST.open("w", newline="") as file:
-        writer = csv.DictWriter(file, FIELDS, delimiter="\t", lineterminator="\n")
-        writer.writeheader()
-        writer.writerows(sorted(rows, key=lambda row: int(row["codepoint"][2:], 16)))
+        rows.append(sign_row(code, sign, hieroglyphs(sign), note(new[sign])))
+    write_sign_list(rows)
 
 
 def main() -> None:
