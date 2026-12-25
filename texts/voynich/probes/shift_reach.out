@@ -1,0 +1,15 @@
+30188 words. Net bits shared with the previous word's ending (real minus page-shuffled):
+
+  prefix (qo/o/y/none): +0.0643
+
+  all words (14463 with >= 4 signs)
+    from the start, place 1..4:  +0.0915  +0.0486  +0.0298  +0.0259
+    from the end,   place 1..4:  +0.0105  +0.0241  +0.0200  +0.0347
+
+  words with no prefix (9719 with >= 4 signs)
+    from the start, place 1..4:  +0.1593  +0.0997  +0.0640  +0.0397
+    from the end,   place 1..4:  +0.0097  +0.0283  +0.0364  +0.0438
+
+  words with a prefix (4744 with >= 4 signs)
+    from the start, place 1..4:  +0.0322  +0.0331  +0.0257  +0.0200
+    from the end,   place 1..4:  +0.0150  +0.0259  +0.0151  +0.0228
