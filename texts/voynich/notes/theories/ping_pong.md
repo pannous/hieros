@@ -864,6 +864,9 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 - **So:** the words with n or m at the end are closed units; chains with l, r, y may be several units written together. The two groups differ only in **where they can stand**.  
 - **They do not differ in what they pass on** (main session, `probes/piece_rules.py`, last block; prediction failed): how strongly an ending steers the next opening, in bits above shuffled lines: r 0.31, n 0.17, m 0.15, y 0.13, l 0.09. So the link between words needs no two kinds of ending.  
 - **r before a is no single phrase** (own count, inside lines): 18 % of the words after -r open with a, against 6 % after any word (877 cases, 212 different left words). Without the short ar, or, r it is still 14 %; without aiin and ain as the right word 13 % against 4 %. A rule of the sign, not of one expression.  
+- **Doubtful spaces gather at these joins** (main session, `probes/piece_rules.py`; share of commas among the spaces in ZL): l|k 43 %, l|a 33 %, r|a 28 %, y|t 19 %, y|k 18 %; all spaces after r 10 %, after y 4 %, after n 2 %. These are the same pairs that also stand inside words.  
+- **But the link is not only word division:** with the certain spaces alone, r still steers the next opening by 0.29 bits (about 0.32 with all spaces; both raw, not net of shuffled lines).  
+- **For the key (C):** at l|k, l|a, r|a and y|k/t a space in the transcription is no safe word border; try both, joined and apart.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
