@@ -61,15 +61,21 @@ def latin():
 
 LATIN_WORDS = latin()
 RUN = "".join(LATIN_WORDS)
-TRI, BI = Counter(zip(RUN, RUN[1:], RUN[2:])), Counter(zip(RUN, RUN[1:]))
-CHANCE = {}
 
 
-def chance(a, b, c):
-    key = (a, b, c)
-    if key not in CHANCE:
-        CHANCE[key] = math.log2((TRI[key] + 0.05) / (BI[a, b] + 1.2))
-    return CHANCE[key]
+def trigram_chance(run):
+    """log2 chance of the third letter after the first two, learnt from one running text"""
+    tri, bi, memo = Counter(zip(run, run[1:], run[2:])), Counter(zip(run, run[1:])), {}
+
+    def chance(a, b, c):
+        key = (a, b, c)
+        if key not in memo:
+            memo[key] = math.log2((tri[key] + 0.05) / (bi[a, b] + 1.2))
+        return memo[key]
+    return chance
+
+
+chance = trigram_chance(RUN)
 
 
 def sound(part, key):
