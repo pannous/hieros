@@ -232,7 +232,7 @@ All pairs of lines of a page, first lines of paragraphs left out (`probes/line_d
 ### Lull's table: a pool per column  
 - The full table of the Ars generalis has 84 columns of 20 cells. Each column takes three of nine letters, in two meanings (T marks the change), and writes all 20 triples: bcd, bctb, bctc, bctd, bdtb …  
 - Every column is thus **its own small pool of parts, combined in all ways**. That is the kind of structure the Voynich line shows. The table itself is far too regular (near twins 60 % in order, 15 % stirred in the column) and never repeats a cell inside a column.  
-- **15th c.:** Nicholas of Cusa owned at least 68 texts by Lull (a count by Stork, from a search summary) and copied some in Paris in 1428. He was bishop of Brixen from 1450. No Lull manuscript from the Alps or Bavaria found yet.  
+- **15th c.:** Nicholas of Cusa owned at least 68 texts by Lull (a count by Stork, from a search summary) and copied some in Paris in 1428. He was bishop of Brixen from 1450. Lull manuscripts in the Alps: see "Llull's wheel of 16 letters round an A".  
 - **Tested by the main session** (`probes/squares.py`), weakened as a way to tell the two models apart: the Voynich has 1.67 times as many squares as lines stirred in the page, Timm's sample 1.45 times. The idea was: if a line is a column, its words come from a few beginnings × a few endings, freely combined. Then one line should hold "squares" (beginning 1 and 2, each with ending 1 and 2) more often than lines stirred inside the page.  
 
 ### The 72 three-letter names in Latin before 1450  
@@ -738,6 +738,17 @@ Idea of the main session (ten commandments + seven deadly sins, [f67v_17_rays.md
 
 - All 3 green stars follow rays with o: 18 % by chance.  
 - Nothing on the page supports the split; it rests on the first sign alone. The split itself is not disproved.  
+
+## Llull's wheel of 16 letters round an A: the count holds, the use does not  
+Source for all of Llull's figures here: Bonner, The Art and Logic of Ramon Llull, pp. 31–34, 46, 60–65 (link below).  
+- **Confirmed:** in the Ars demonstrativa (c. 1283) Figure A is a circle "with A in the center" and sixteen compartments round it. The letters B–R (B C D E F G H I K L M N O P Q R) stand just inside the rim. A + 16 = 17 signs, as the ring has 󿐔 + 16.  
+- **Against an easy match:** in Figure A the letters are only handles for the turning wheel; Llull never uses them there in his text. In his own alphabet B–R are the 16 parts of Figure S, the soul (B memory remembering, C intellect understanding, D will loving, E the three together …), and A S T V X Y Z are whole figures. So the full set is 23 letters, not 17. "B = goodness" belongs to the later Art with nine letters.  
+- **The 16 fall into 4 × 4** (B–E, F–I, K–N, O–R: four squares). The f57v ring is 4 × 17, one row written four times. Llull writes the row once per circle; his turning wheel has six circles, two of them with the 16 letters. No figure with the row four times on one circle seen.  
+- **The A stands in the middle, not in the row.** On f57v the 󿐔 stands in the row, four times. (C) It could be a centre sign repeated at each quarter, but no Llull figure seen so far does that.  
+- **Llull in the Alps:** manuscripta.at lists 14 manuscripts with Llull texts at Innichen (one dated 1423, most only "15th c.") and 4 at Fiecht-St. Georgenberg in Tyrol (Italy or southern Germany, 15th c.). One Innichen copy, VIII c 8, has the Ars demonstrativa with a memory hand for the letters of Figure S.  
+- **But late there:** the Innichen books came from Nikolaus Pol, physician in Innsbruck, who died in 1532; one of them carried his note "1494". That one was made in northern Italy. So they show Llull in northern Italy in the 15th c., not yet in Tyrol about 1430. Where the 1423 book was written is not checked.  
+- **Status:** candidate for the number 17 only; as a key to the signs weakened.  
+- Links: https://uberty.org/wp-content/uploads/2015/12/Anthony_Bonner_The_art_and_logic_of_Ramon_Llull.pdf ; https://manuscripta.at/lib.php?libcode=IT4000 ; https://manuscripta.at/lib.php?libcode=AT1700 ; memory hands: https://ojs.uv.es/index.php/scripta/article/view/4494 (abstract) ; Pol's book: https://www.textmanuscripts.com/medieval/raimundus-lullus-illuminated-61008 (search summary)  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
