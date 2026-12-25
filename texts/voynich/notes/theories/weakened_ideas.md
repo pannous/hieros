@@ -361,3 +361,9 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
   - The words most often followed by a small a-word are s (109/309), or (107/373), r, ar, sar, otar, and oteos only in 7th place (10/25).  
   - These are word ends in -s / -r, where a gap cuts a word: s aiin = saiin, or aiin = oraiin (notes/theories/small_words.md).  
   - So "oteos aiin" is most likely a cut "oteo saiin", not "… 30". The day-count lead is weakened.  
+
+## Progressive key inside each word, restarting with every word (night shift, 2026-12-25, probes/progressive_word.py)  
+- Idea: the n-th ring letter of a word moves n (or 2n) places on Isidore's ring, forwards or back, with the word read forwards or written backwards. A key that restarts with every word would be easy to write fluently. It would also explain the fixed endings, since the last letters always get the largest shift.  
+- Seven of the eight variants fall below their control (the letters of each word shuffled before decoding).  
+- The one lift is -2n read forwards: 10.4 % against 7.6-7.7 %. Even that stays far below the plain key without any shift (16.5 %).  
+- The samples are letter salad. The only words are short chance hits: SIT, NOS, IBO, VIA.  
