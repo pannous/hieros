@@ -22,6 +22,8 @@ ROUNDS = 50
 SEED = 17
 LATIN_ENDINGS = sorted("a ae am arum as is us i o um orum os em e es ibus it at et unt ant ent".split(), key=len, reverse=True)
 COMMON_STEMS = 15
+FREE_PIECES = ("al", "dal", "kal", "ar", "chol", "tal", "tol", "pol")
+SHOWN_FOLLOWERS = 8
 MIN_FIRST = 2  # signs (Voynich units) or letters (Latin) in the first half
 
 
@@ -80,6 +82,37 @@ def endings_per_stem(name, pairs):
         f"{a}({sum(endings[a].values())}):{len(endings[a])}" for a in common))
 
 
+def free_piece_pairs():
+    """(piece, next word without its prefix) where the piece stands as a word of its own, same line"""
+    out, previous = [], None
+    for t in tokens():
+        if t.locus == "P" and previous is not None and previous.word in FREE_PIECES and t.line_pos not in ("first", "only"):
+            if body := split_prefix(t.word)[1]:
+                out.append((previous.word, body))
+        previous = t if t.locus == "P" else None
+    return out
+
+
+def cosine(a, b):
+    return sum(a[k] * b[k] for k in a) / math.sqrt(sum(v * v for v in a.values()) * sum(v * v for v in b.values()))
+
+
+def inside_against_free(voynich, rng):
+    inside = [pair for pair in voynich if pair[0] in FREE_PIECES]
+    free = free_piece_pairs()
+    n = min(len(inside), len(free))
+    print(f"\nThe same first pieces inside a word and standing free before the next word ({n} each)")
+    report("inside a word", rng.sample(inside, n), rng)
+    report("free, next word in the line", rng.sample(free, n), rng)
+    for piece in FREE_PIECES:
+        a, b = Counter(x for p, x in inside if p == piece), Counter(x for p, x in free if p == piece)
+        if not a or not b:
+            continue
+        print(f"  {piece:5} inside {sum(a.values()):4} free {sum(b.values()):4}  cosine {cosine(a, b):.2f}")
+        print("        inside: " + "  ".join(f"{x} {c}" for x, c in a.most_common(SHOWN_FOLLOWERS)))
+        print("        free:   " + "  ".join(f"{x} {c}" for x, c in b.most_common(SHOWN_FOLLOWERS)))
+
+
 def mutual_information(pairs):
     joint = Counter(pairs)
     left, right = Counter(a for a, _ in pairs), Counter(b for _, b in pairs)
@@ -130,6 +163,7 @@ def main():
     print()
     endings_per_stem("Voynich", sample_v)
     endings_per_stem("Latin stem + ending", sample_s)
+    inside_against_free(voynich, rng)
     voynich_types, latin_types = sorted(set(voynich)), sorted(set(latin))
     n = min(len(voynich_types), len(latin_types))
     print()

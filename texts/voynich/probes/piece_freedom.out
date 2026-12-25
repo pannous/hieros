@@ -8,7 +8,37 @@ Latin Bible tokens, stem + ending    2431   1151 first /    22 second halves  MI
   Voynich: different endings per common first half, mean 39.0 of 354: al(186):76  dal(147):45  kal(120):36  ar(110):34  chol(106):51  tal(78):36  tol(74):47  pol(68):43  dar(65):32  kol(62):29  sol(60):36  dy(54):36  tar(47):23  dol(44):35  shol(38):26
   Latin stem + ending: different endings per common first half, mean 6.3 of 22: tu(77):11  qu(69):10  domin(66):6  me(59):10  su(38):11  de(34):4  ei(32):1  omn(30):5  fili(28):10  terr(25):3  aut(22):1  er(20):6  di(20):3  ill(19):9  man(16):4
 
-Voynich word types                   1527    376 first /   354 second halves  MI 3.555  H(second) 6.94  join kept: net -0.231 = -3.3%   plain re-deal: net -0.279 = -4.0%
-                             commonest: air+y 1  al+fshed 1  shdal+dy 1  pal+am 1  dar+or 1  py+keor 1  tody+dy 1  al+dam 1  tal+chdy 1  chol+shey 1
-Latin word types                     1527    513 first /   539 second halves  MI 6.298  H(second) 8.45  join kept: net -0.055 = -0.6%   plain re-deal: net -0.020 = -0.2%
-                             commonest: fe+rus 1  ur+geat 1  nup+tum 1  va+na 1  ut+rem 1  ob+vium 1  co+lunt 1  ter+tium 1  pa+riat 1  sy+riae 1
+The same first pieces inside a word and standing free before the next word (889 each)
+inside a word                         889      8 first /   178 second halves  MI 0.939  H(second) 5.73  join kept: net +0.047 =  0.8%   plain re-deal: net +0.193 =  3.4%
+                             commonest: kal+y 39  dal+y 28  kal+dy 20  tal+y 19  al+y 19  ar+y 18  dal+dy 18  ar+al 16  chol+y 14  tol+dy 13
+free, next word in the line           889      8 first /   398 second halves  MI 1.386  H(second) 7.76  join kept: net +0.032 =  0.4%   plain re-deal: net +0.170 =  2.2%
+                             commonest: chol+daiin 32  ar+aiin 19  chol+chol 18  ar+al 15  chol+ol 8  dal+shedy 7  al+ar 7  ar+ol 7  al+chedy 6  ar+ar 6
+  al    inside  186 free  189  cosine 0.40
+        inside: y 19  dy 11  am 10  or 9  ol 8  chey 6  kain 6  s 5
+        free:   ar 8  chedy 8  dar 6  dy 4  keey 4  s 4  keedy 4  daiin 3
+  dal   inside  147 free  167  cosine 0.48
+        inside: y 28  dy 18  s 9  or 7  ol 6  ar 6  chedy 5  am 5
+        free:   shedy 8  dy 5  lchedy 5  dar 4  daiin 4  or 4  chedy 4  chor 3
+  kal   inside  120 free   24  cosine 0.24
+        inside: y 39  dy 20  chdy 5  or 5  al 4  chedy 4  ol 4  kal 3
+        free:   chedy 3  kar 2  dy 2  chal 1  shs 1  alkeody 1  sheody 1  kal 1
+  ar    inside  110 free  306  cosine 0.63
+        inside: y 18  al 16  ody 11  aiin 9  am 8  ol 7  or 6  ar 4
+        free:   aiin 25  al 16  or 8  ol 7  ar 7  ain 7  aiiin 6  air 6
+  chol  inside  106 free  374  cosine 0.31
+        inside: y 14  dy 11  or 5  kaiin 5  ody 4  ky 4  keedy 4  aiin 3
+        free:   daiin 37  chol 24  ol 9  chy 8  chor 7  shol 7  dy 7  cthol 6
+  tal   inside   78 free   22  cosine 0.21
+        inside: y 19  or 5  dy 5  ody 3  ar 3  al 3  s 3  shdy 3
+        free:   ar 2  sho 1  tal 1  al 1  ckhhy 1  dam 1  cheeog 1  kal 1
+  tol   inside   74 free   43  cosine 0.22
+        inside: dy 13  y 6  ol 3  chedy 3  chey 2  shy 2  shey 2  kain 2
+        free:   kaiin 2  daiin 2  or 2  chey 2  tod 1  shso 1  kar 1  kchy 1
+  pol   inside   68 free   18  cosine 0.08
+        inside: aiin 9  chedy 7  y 4  shy 3  al 2  keey 2  chdy 2  ched 2
+        free:   ol 2  chodar 1  lshy 1  shedy 1  shar 1  lkeeey 1  or 1  lor 1
+
+Voynich word types                   1527    376 first /   354 second halves  MI 3.555  H(second) 6.94  join kept: net -0.231 = -3.3%   plain re-deal: net -0.280 = -4.0%
+                             commonest: dal+d 1  tal+chedy 1  fchedy+r 1  chy+pcham 1  cheeor+for 1  kal+ain 1  kal+d 1  poar+al 1  tcheal+kar 1  tainal+y 1
+Latin word types                     1527    540 first /   566 second halves  MI 6.404  H(second) 8.46  join kept: net -0.049 = -0.6%   plain re-deal: net -0.020 = -0.2%
+                             commonest: fron+te 1  mo+lem 1  spe+ciei 1  leo+nem 1  de+tis 1  tur+bas 1  lig+ni 1  je+ser 1  cœ+pi 1  fa+tue 1
