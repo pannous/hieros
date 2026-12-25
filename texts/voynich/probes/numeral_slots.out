@@ -1,0 +1,30 @@
+parsed 26777 of 35070 running-text words (76%)
+
+Benford shares for digits 1-9: 30% 18% 12% 10% 8% 7% 6% 5% 5%
+
+prefix   empty  38%  fillers  7 (≥1 %:  7)  o 31% qo 28% d 17% y 9% l 7% s 6% r 2%
+bench 1  empty  73%  fillers  2 (≥1 %:  2)  ch 64% sh 36%
+gallows  empty  53%  fillers  8 (≥1 %:  6)  k 52% t 30% p 5% cth 5% ckh 5% f 1% cph 1% cfh 0%
+bench 2  empty  91%  fillers  2 (≥1 %:  2)  ch 86% sh 14%
+e-run    empty  65%  fillers  3 (≥1 %:  3)  e 65% ee 32% eee 3%
+o/a      empty  47%  fillers  2 (≥1 %:  2)  a 58% o 42%
+final    empty  28%  fillers 11 (≥1 %:  8)  d 27% l 24% r 19% iin 15% in 6% s 3% m 3% ir 2% iiin 1% iir 1% n 0%
+y        empty  60%  fillers  1 (≥1 %:  1)  y 100%
+
+mutual information between slots (bits; independent digits give about 0):
+  prefix   - bench 1  0.30
+  prefix   - gallows  0.39
+  prefix   - e-run    0.08
+  prefix   - o/a      0.08
+  prefix   - final    0.09
+  bench 1  - gallows  0.21
+  bench 1  - e-run    0.07
+  bench 1  - o/a      0.08
+  bench 1  - final    0.07
+  gallows  - bench 2  0.15
+  e-run    - o/a      0.19
+  e-run    - final    0.29
+  e-run    - y        0.21
+  o/a      - final    0.68
+  o/a      - y        0.39
+  final    - y        0.56

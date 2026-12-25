@@ -400,3 +400,9 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - The 400 commonest words were read through the ring keys (shifted, unshifted) and three filled mirror keys, and matched against number words (Latin, Italian, German, English up to 100; Hebrew romanized) by edit distance ≤ 1 or by consonant skeleton.  
 - 93 words get a hit, but only from short chance matches across five languages and five keys at once. Examples: -aiin → "ino" ~ uno; okar/qokar → "cot", skeleton ct = acht; sheky → "ten"; dar → "cad", skeleton cd = echad.  
 - No single key and language gives a run of numbers, and the commonest words (daiin, ol, chedy) give nothing. Nothing reads as spelled-out numbers by eye.  
+
+## One decimal digit per word slot (2026-12-25)  
+
+- Test: if every slot of the word grammar were a decimal place, each slot would have about 9 fillers, a Benford-like curve and no dependence on its neighbours (probes/numeral_slots.py).  
+- Result: only the prefix (7 fillers) and the final (8) are digit-sized. Five slots have only 1-3 fillers. There is no Benford curve, and strong dependence inside the start block and inside the end block (up to 0.68 bits).  
+- What survives: two nearly independent blocks (MI 0.07-0.09), i.e. a two-coordinate word. Details in spelled_numbers.md.  

@@ -129,3 +129,23 @@ First 150,000 characters of each text, compressed with xz -9e and bzip2 -9, the 
 - Hebrew numbers with their own breaks: junction already +0.55 (pieces like "שלוש מאות", the joined ו), with 0.1 % distinct words.  
 - Hebrew letter numerals (תשצט = 799, טו/טז for 15/16), 1-9,999: h2 2.5-2.7, start-end 0.01-0.03, words of 2.7-5.1 letters. Too random inside the word, too independent, no match.  
 - What would fit: each Voynich word = one whole number (or other unit) written compactly in about 5 signs. Hebrew spelled out is 12 letters per number, and Italian in syllable signs gets to 5.6 but needs 60 signs.  
+
+## The numerals derived from the word structure (2026-12-25)  
+
+Question: if each Voynich word is one number and each slot of the word grammar one decimal place, what do the slots look like? (probes/numeral_slots.py, .out)  
+
+- 76 % of the running-text words fit an 8-slot grammar: prefix, bench, gallows, bench, e-run, o/a, final, y.  
+- A decimal place needs about 9 fillers plus "empty" for zero. Only two slots come close:  
+  - prefix: 7 fillers (o 31 %, qo 28 %, d 17 %, y 9 %, l 7 %, s 6 %, r 2 %), empty in 38 % of words;  
+  - final: 8 fillers above 1 % (d 27, l 24, r 19, iin 15, in 6, s, m, ir), empty in 28 %.  
+  - Gallows 6 (k 52 %, t 30 %, then p, cth, ckh, f).  
+  - Benches, e-run, o/a and y have only 1-3 fillers each, so they are not digits. They could be binary flags or markers.  
+- No Benford curve: the prefix is fairly flat, and the gallows are dominated by k and t.  
+- Digits should be independent. The slots are not:  
+  - start block (prefix, bench, gallows): MI 0.21-0.39 bits;  
+  - end block (e-run, o/a, final, y): o/a-final 0.68, final-y 0.56;  
+  - between the blocks only 0.07-0.09.  
+- Reading: a word = two nearly independent "digits", a start block and an end block, each with internal spelling rules.  
+  - That is a grid of about 7-8 × 8-10 common values, plus variety in the middle.  
+  - It fits the older "table coordinates" fact better than a place-value number.  
+- Spelled-out numbers would show their dependence inside each number word as well, so this does not rule them out. A plain digit-per-slot numeral system is weakened.  
