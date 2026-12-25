@@ -68,3 +68,6 @@ Partner's idea. Up/down/equal of neighbouring words inside a line by length, gal
 
 ## Open/close markers around filler (Milan 1483 trick) (2026-12-25)  
 Runs of 3+ near-copies (window 3 lines, `probes/copy_runs.py`): no word stands before or after them notably often; the best lifts (oiin 6.3, chedar 3.7) rest on 4-16 cases. Weakened. Same probe: new words are 57 % of the first line of a paragraph, then flat at 39-44 % from line 2 on (a new paragraph brings new words, then the pool stays steady).  
+
+## Ring alphabet laid along the zodiac (Liber Runarum model) (2026-12-25)  
+Partner's idea. First sign after the prefix in labels and circle text of the 12 zodiac pages (`probes/zodiac_first_signs.py`): every page is dominated by t, k, ch, a; the over-represented signs (Pisces d, Aries d/s, Taurus sh/a, Gemini r, Cancer o/r/l, Leo y, Virgo e, Libra e, Scorpio s, Sagittarius y/f) do not run along the ring order o l d r v x k m f … y c. Weakened on small counts (3-10 per sign).  
