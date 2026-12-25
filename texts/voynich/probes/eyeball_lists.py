@@ -28,7 +28,10 @@ the first sign of the word above (the nearest written sign) or of the last sign 
 word or the whole line is read with it; vowels plain, the rest from the ring. Read by eye only.
 --ring-step: inside a word each sign is read by its ring distance from the sign before it (Alberti's disk turned by
 the last sign), the first sign by its own place; e, h, i as marks; forwards and backwards distance, plain and one
-letter back (Isidore's line before). Read by eye only."""
+letter back (Isidore's line before). Read by eye only.
+--dividers: 󿐔 o and 󿐐 a as syllable dividers (written ·), q dropped, the pieces between them from the ring with e, i
+as vowels, shifted and unshifted; and the same pieces spelt with Isidore's letter names (l = el, m = em …). Read by eye
+only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -295,6 +298,28 @@ def ring_step():
                         print(f"{number:3} {' '.join(ring_step_spell(w, direction, back) for w in words):45} {' '.join(words)}")
 
 
-MODES = {"--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+LETTER_NAMES = dict(zip(ISIDORE.lower(), ISIDORE_NAMES))
+DIVIDER = re.compile(r"[oa]+")
+
+
+def divided(word, table, names):
+    pieces = [schema_spell(piece, table | {"e": "e", "i": "i", "h": ""}).lower() for piece in DIVIDER.split(word.lstrip("q"))]
+    if names:
+        pieces = ["".join(LETTER_NAMES.get(c, c) for c in piece) for piece in pieces]
+    return "·".join(pieces)
+
+
+def dividers():
+    for names in (False, True):
+        for name, table in (("shifted", SCHEMA_SHIFTED), ("unshifted", SCHEMA_UNSHIFTED)):
+            print(f"\n# o/a as dividers, {name}{', letter names' if names else ''}")
+            for title, folio, numbers in SCHEMA_LISTS:
+                print(f"\n## {title}")
+                for number, locus, words in lines(folio, numbers):
+                    if len(words) <= 20:
+                        print(f"{number:3} {' '.join(divided(w, table, names) for w in words):50} {' '.join(words)}")
+
+
+MODES = {"--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
