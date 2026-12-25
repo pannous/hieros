@@ -54,3 +54,88 @@ No skipping: the nth ring place gets the nth Hebrew letter (א1 ב2 ג3 ד4 ה5 
   - The Greek tens fall on other signs: m is no longer 10.  
   - Only 17 of the 22 letters are used, and the ring stops at pe (o = 1) or ayin (o = 0), not at tav.  
 - Possible look-alikes in this count: 󿑪 = מ mem (o = 1)? 󿐗 y = נ nun with a curl (o = 0)? Not judged on the scan.  
+
+
+## Hebrew numbers and their stories (C from general knowledge, 2026-12-25; ★ = touches our ring or numbers)  
+
+### Ways of counting (gematria methods)  
+- **Mispar hechrechi**, the normal values: א1 … ט9, י10 … צ90, ק100 ר200 ש300 ת400.  
+- **Mispar gadol**: the five final forms count on, ך500 ם600 ן700 ף800 ץ900. ★ Our final n 󿐁 = ן 700.  
+- **Mispar siduri**, ordinal: א1 … ת22. ★ This is the "second way" above. Your weight rows on the innermost ring use these place numbers.  
+- **Mispar katan**, reduced: zeros dropped, so י10 → 1, ק100 → 1.  
+- **Milui**, spelled out: each letter counted as its full name, א = אלף = 111.  
+
+### Letter ciphers in the Bible and in the Kabbalah (temurah) ★  
+- **Atbash** (א↔ת, ב↔ש …), the alphabet folded back on itself.  
+  - Jeremiah uses it himself: Sheshach ששך = Babel בבל (Jer 25:26, 51:41).  
+  - Leb-kamai לב קמי = Kasdim כשדים, "Chaldeans" (Jer 51:1). ★ It opens with לב "heart" = 32.  
+- **Albam** (א↔ל, ב↔מ …), a shift by 11, half the alphabet. ★ A shift cipher of the same kind as Isidore's next-letter writing.  
+- **Atbach**: pairs that add up to 10, 100 or 1000.  
+- **Sefer Yetzirah 2:4–5**: the 22 letters stand on a wheel in 231 gates (22 × 21 / 2 letter pairs), and "the wheel turns forwards and backwards". ★ A turning letter wheel, read both ways.  
+
+### Numbers  
+| number | Hebrew / story |  
+|---|---|  
+| 1 | Echad אחד, "one", God's unity (the Shema). |  
+| 2 | ב bet opens the Torah (Bereshit). Two tablets. |  
+| 3 | The patriarchs. The 3 mother letters א מ ש = air, water, fire (Sefer Yetzirah). |  
+| 4 | The 4 letters of the Name יהוה. Matriarchs, rivers of Eden, the 4 cups and 4 sons of Passover. |  
+| 5 | The books of Moses. ה he: one he is added to Abram → Abraham, and Sarai's yod (10) becomes ה + ה in Sarah. |  
+| 6 | Days of work. Orders of the Mishnah. ו vav = "and". |  
+| 7 | Shabbat, the menorah, the 7 double letters בגדכפרת = 7 planets and 7 days (Sefer Yetzirah), the shmita year. |  
+| 8 | Circumcision on day 8, Hanukkah: one beyond nature. |  
+| 10 ★ | The 10 sefirot, commandments, plagues, the minyan. The 10 "and God said" of Gen 1 (Avot 5:1). י yod, the smallest letter. |  
+| 12 ★ | Tribes, months. The 12 simple letters = 12 zodiac signs, 12 months, 12 organs (Sefer Yetzirah). Your an = 12. |  
+| 13 | Echad אחד = 13, and ahavah אהבה "love" = 13: love + one = 26 = יהוה. The 13 attributes of mercy (Ex 34:6–7). Bar mitzvah. Maimonides' 13 principles. |  
+| 15 | יה Yah. The 15 Songs of Ascents (Ps 120–134) and 15 temple steps. 15 is written ט״ו (9 + 6) so as not to write the Name; 16 likewise ט״ז. |  
+| 17 ★ | **Tov טוב "good" = 17.** Joseph is 17 when the story starts (Gen 37:2). Jacob lives 17 years in Egypt (Gen 47:28). The flood begins on the 17th of the 2nd month, and the ark rests on the 17th of the 7th. |  
+| 18 ★ | **Chai חי "life" = 18.** Gifts in multiples of 18. The Amidah prayer is the "Eighteen" (Shemoneh Esrei). For our 17-or-18: good = 17, life = 18. |  
+| 22 ★ | The letters. Psalm 119 has 22 × 8 = 176 verses as an acrostic, and Lamentations is acrostic too. Your ain = 22. |  
+| 24 | Books of the Tanakh. Priestly courses. |  
+| 26 | The Name יהוה = 10 + 5 + 6 + 5. 26 generations from Adam to Moses. |  
+| 27 | 22 letters + 5 final forms. |  
+| 28 | Koach כח "strength". Ecclesiastes 3 has 28 times (14 pairs). |  
+| 30 ★ | ל lamed, the tallest letter, in the middle of the alphabet. |  
+| 32 ★ | **Lev לב "heart".** The 32 paths of wisdom (10 + 22, Sefer Yetzirah 1:1). Their classic source: Elohim appears 32 times in the creation story (Gen 1:1–2:3). The Torah starts with ב and ends with ל: לב. Your aiin = 32 = ל + ב. |  
+| 36 ★ | **Lamed-vav ל״ו**, the 36 hidden righteous on whom the world stands. Double chai. 36 Hanukkah lights. |  
+| 39 | Kinds of work forbidden on Shabbat (40 − 1). Lashes. |  
+| 40 | Days of the flood, Moses on Sinai, years in the desert. מ mem = water. |  
+| 42 ★ | The 42-letter Name (the Ana Bekoach prayer, 7 lines × 6 letters, said to follow the first 42 letters of Genesis). The 42 stations of the Exodus (Num 33). Your aiiin = 42. |  
+| 45 | Adam אדם = 45, and mah מה = 45 (the Name spelled out with alephs). |  
+| 49 / 50 | Counting the Omer 7 × 7, then Shavuot on day 50. Jubilee. The 50 gates of understanding (the 50th is out of reach). נ nun. |  
+| 52 | Ben בן "son" = 52 (the Name spelled out with he's). |  
+| 54 | Weekly Torah portions. |  
+| 58 | Noah נח = chen חן "grace" = 58. |  
+| 60 | ס samekh. Nullified in sixty (batel be-shishim). Sleep is 1/60 of death, a dream 1/60 of prophecy, Shabbat 1/60 of the world to come (Berakhot 57b). |  
+| 63 | The Name spelled out with yods (ס״ג). |  
+| 65 | Adonai אדני = 65 = heikhal היכל, "temple". |  
+| 70 | The 70 nations (Gen 10), the 70 elders, the "70 faces" of the Torah. Yayin יין "wine" = sod סוד "secret" = 70: "wine goes in, the secret comes out" (Eruvin 65a). |  
+| 72 | The 72-fold Name: three verses of 72 letters each, Ex 14:19–21. Chesed חסד "kindness" = 72. |  
+| 86 | Elohim אלהים = 86 = ha-teva הטבע "nature". |  
+| 91 | יהוה + אדני = 26 + 65 = 91 = amen אמן. |  
+| 100 ★ | The 100 blessings a day. ק qof (y 󿐗 in the by-value column). |  
+| 111 | Aleph spelled out, אלף. |  
+| 120 | Moses' years. |  
+| 130 | Sulam סלם, "ladder" = Sinai סיני = 130. Jacob's ladder = Sinai. |  
+| 137 | Kabbalah קבלה = 137. The years of Ishmael, Levi and Amram. |  
+| 153 ★ | **Bnei ha-Elohim בני האלהים, "sons of God" = 62 + 91 = 153.** The same number as the 153 fish (John 21:11, Augustine's 1 + … + 17) and the sum of your innermost-ring row. |  
+| 176 | The verses of Psalm 119. |  
+| 186 | Makom מקום, "the Place", a name of God = the squares of the Name's letters, 10² + 5² + 6² + 5². |  
+| 248 / 365 / 613 | 248 commands = Abraham אברהם = the limbs of the body. 365 prohibitions = the days of the year. 613 commandments in all. Tzitzit ציצית = 600, + 8 threads + 5 knots = 613. |  
+| 300 ★ | ש shin, fire and spirit. Ruach Elohim רוח אלהים = 300. Christian Kabbalah (Pico, Reuchlin's *De verbo mirifico* 1494) puts ש into the Name: יהשוה "Yehoshua" = Jesus. ★ Compare the ✝ / T on the ring. |  
+| 314 | Shaddai שדי = Metatron מטטרון = 314. |  
+| 358 | Mashiach משיח = nachash נחש "serpent" = 358. |  
+| 376 | Shalom שלום = Esau עשו = 376. |  
+| 400 ★ | ת tav, the last letter and the mark. 400 years of exile in Egypt (Gen 15:13). |  
+| 430 | Years in Egypt (Ex 12:40). Nefesh נפש "soul" = 430. |  
+| 541 | Yisrael ישראל = 541. |  
+| 611 / 613 | Torah תורה = 611, plus the 2 commandments heard straight from God = 613. |  
+| 620 | Keter כתר "crown" = 620 = 613 + 7 rabbinic commandments. The Ten Commandments have 620 letters. |  
+| 913 | Bereshit בראשית = 913. |  
+
+### For our ring  
+- 17 = tov "good" and 18 = chai "life". The 17-or-18 question has a ready Hebrew pair.  
+- 153 = "sons of God" in Hebrew as well as Augustine's 1 + … + 17.  
+- 36 = lamed-vav, with lamed (30) again.  
+- Albam and atbash are shift and mirror ciphers inside the Hebrew tradition. Jeremiah's leb-kamai even starts with לב = 32.  
+- Ordinal gematria (mispar siduri) is the place-number count your weight rows already use.  
