@@ -45,6 +45,12 @@ Probe: `probes/mirror_page.py [folio]` → `probes/mirror_page_f44v.out`, `probe
 - et again from qokeey / okey / keey: line 3 "inod et et inod cuet et", line 4 "dum emus et ino d et", line 6 "inod inod | inod inod em et et ur". Also dus, dues, iust, aus, notus (line 8 in the run).  
 - daiin → **inod** fills the page (daiin daiin → inod inod) and makes most of the D surplus: a non-word as frequent as et. daiin needs another value before any sentence can come out.  
 
+## Longest words, whole manuscript, words contracted (user's request; `probes/mirror_longest.py` → `mirror_longest.out`)  
+- Every line read right to left with the best key and run together, so Latin words may cross the word spaces.  
+- Longest: **eiusdem** (f46v.11) and **minorem** (f72v1.33), 7 letters, once each, both across spaces; then 6 letters: uester 8×, testes 7×, auerte 4×, nostra 2×, uestri, odisti, asinos, reddet, domino, turrem, cetera, currus, aestus …  
+- Control, the same runs with their letters shuffled inside each line: 6-letter words as well (saccos, rectos, durius, rursum, domina, centum …).  
+- So the key's runs give Latin words about one letter longer than shuffled letters, and only once each. User's verdict: garbage. Weakened as a reading.  
+
 ## Next  
 - Read a third page, chosen at random, with the best key untouched (no new tuning) and look for et / de- / -um / -us by eye.  
 - Decide the o/a split by place in the word instead of by sign.  
