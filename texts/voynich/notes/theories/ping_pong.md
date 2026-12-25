@@ -1048,7 +1048,7 @@ Words written without a space and made only of these pieces: 75 words, 429 cases
 - **Against plain Latin syllables:** the same piece stands twice in a row in 46 cases (olol, arar, oror, alal), which Latin hardly ever does.  
 - **For the key (C):** read ar, al, or, ol as four units, each with one value, and ain, am as an ending of the whole word. Then try them by eye on f101v: 󿐔󿐃󿐐󿐃 orar, 󿐔󿐃󿐐󿐃󿐐󿐄 or-ar-am, 󿐔󿐚󿐐󿐃󿐐󿐁 ol-ar-an, 󿐐󿐃󿐔󿐄 ar-om.  
 
-## ★ At the line start only the front mark avoids the sign above, not the word behind it (2026-12-25)  
+## ★ At the line start the front mark avoids the sign above, the word behind it less (2026-12-25)  
 
 Known before (`notes/grammar.md`, "Lines do not rhyme"): a line seldom opens with the sign that opens the line above (8.5 %, 16.2 % expected; the page's own lines dealt out anew). New here: where in the word this sits (one-off count by me, 2,616 pairs of lines, first lines of paragraphs left out). Front mark = 󿐝󿐔 qo-, 󿐔 o-, 󿐗 y-, 󿐉 d-, 󿐊 s-.  
 
@@ -1061,7 +1061,9 @@ Known before (`notes/grammar.md`, "Lines do not rhyme"): a line seldom opens wit
 | the whole word | 0.6 % | 1.0 % | 0.58 |  
 
 - The body repeats below itself as often as chance; the word with its mark does not. So the same body does come twice, but with another mark: 󿐉󿐐󿐀󿐀󿐁 daiin over 󿐊󿐐󿐀󿐀󿐁 saiin (5 times, either way round), 󿐊󿐐󿐀󿐁 sain and 󿐉󿐐󿐀󿐁 dain (5), 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey and 󿐔󿐢󿐆󿐆󿐗 okeey (3), 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokaiin over 󿐗󿐢󿐐󿐀󿐀󿐁 ykaiin (2), 󿐉󿐊󿐏󿐆󿐉󿐗 dshedy and 󿐗󿐊󿐏󿐆󿐉󿐗 yshedy (2). 34 such pairs in all.  
-- **Reading (C):** at the line start the mark is chosen by looking at the sign above. So it carries little or nothing of its own there. This is the better argument for dropping it, which the page test left open.  
+- **Correction:** the body is not free of the line above. Its first sign shares 0.03 bits with the opening sign above when the mark is held fixed (1,826 words with a mark), the mark 0.05-0.07 (one-off counts by me; the main session's `probes/mark_above.py` found 0.039 and 0.051). Only the **whole** body repeats as chance has it.  
+- Inside the line nothing looks up: 0.002 bits for mark and body, once the word on the left is known (main session, same probe).  
+- **Reading (C):** at the line start the mark is chosen partly by the sign above. So it carries less of its own there, which speaks for dropping it, but does not prove it: the choice of the word itself also leans on the line above.  
 - **One picture for all the rules of the last days (C):** the writer looks at the nearest sign already written, on the left inside a stretch, above at the start of a line, and lets it choose the opening of the next word.  
 - **For the key (C):** at line starts read only the body, also for qo- and o-: 󿐝󿐔󿐢󿐆󿐆󿐗 qokeey = 󿐔󿐢󿐆󿐆󿐗 okeey = keey.  
 - **Open:** s- may stand under s- (61 times, 60 expected), so not every mark follows the rule.  
