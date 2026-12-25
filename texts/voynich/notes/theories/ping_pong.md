@@ -875,7 +875,17 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
   - The commonest pairs look like stem + ending: kal, dal, tal, ar + y, dy, al.  
   - **Latin cut into stem + ending** stays higher too: the stem fixes 17.5 % of the ending (6.5 % with the join kept), against 3.3 % (0.4 %) in the Voynich.  
   - **The second half is no small set of endings:** 354 different ones in the Voynich, 22 in Latin (a fixed list). The 15 commonest first halves (al, dal, kal, ar, chol, tal …) take 39 different second halves each on average, Latin stems 6. Many second halves are whole words (chedy, keedy, aiin).  
-  - **Reading (C):** in these words the four "endings" are not case endings. A short piece stands before almost any word: two units written together, or a marker before a word. That fits the doubtful spaces at the same joins and the label chains.  
+  - **Inside a word and standing free, the same first piece is followed by different things** (main session, same probe, 889 cases each; the link is weak in both places, 3.4 and 2.2 %):  
+
+    | first piece | next inside the word | next word after the free piece |  
+    |---|---|---|  
+    | kal | y 39, dy 20 | chedy 3, kar 2, dy 2 (only 24 free) |  
+    | dal | y 28, dy 18, s 9 | shedy 8, dy 5, lchedy 5, dar 4, daiin 4 |  
+    | al | y 19, dy 11, am 10 | ar 8, chedy 8, dar 6 |  
+    | chol | y 14, dy 11 | daiin 37, chol 24, ol 9 |  
+    | ar | y 18, al 16, ody 11, aiin 9 | aiin 25, al 16, or 8 |  
+
+  - **Reading (C), two kinds of joining:** (1) piece + ending: y, dy, and less often am and s, as in kaly, daldy; these are endings, not a next word written on. (2) piece + short word: chains with ar, al, or, aiin, where the space is optional (araiin / ar aiin). The earlier idea that all these words are two units written together holds only for the second kind.  
   - **Limits:** one Latin text; the automatic cut also makes false stems (tu, qu, me), which are tied to few endings and raise the Latin figure. Compounding languages not yet compared.  
 - **The ending reaches only the start of the next word** (main session, `probes/shift_reach.py`, words without prefix): sign 1 0.16 bits, sign 2 0.10, sign 3 0.06, sign 4 0.04, last sign 0.01. That speaks against a cipher where the word before shifts every letter of the next one, and for a joining rule at the opening.  
 
