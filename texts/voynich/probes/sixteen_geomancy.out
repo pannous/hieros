@@ -1,0 +1,104 @@
+## Circle order on the 1241 device, numbered by the letter weights 2 7 4 8 (bazdah), modulo 16
+  1 2 3 4 14 13 7 8 9 10 11 12 5 6 16 15
+  in its own place: 10 of 16
+
+## Ring as figures, abdah 1 2 4 8
+          1    5    2    4    8 aiin    3   13   16    9   12   15    2    7    6    2    4   14
+fire     •    •   • •  • •  • •        •    •   • •   •   • •   •   • •   •   • •  • •  • •  • •
+air     • •  • •   •   • •  • •        •   • •  • •  • •  • •   •    •    •    •    •   • •   • 
+water   • •   •   • •   •   • •       • •   •   • •  • •   •    •   • •   •    •   • •   •    • 
+earth   • •  • •  • •  • •   •        • •   •   • •   •    •    •   • •  • •  • •  • •  • •   • 
+  Laetitia, Amissio, Rubeus, Albus, Tristitia, | aiin |, Fortuna minor, Puella, Populus, Carcer, Fortuna major, Via, Rubeus, Cauda, Conjunctio, Rubeus, Albus, Caput
+  missing: 10 Acquisitio, 11 Puer
+
+## Ring as figures, reversed 8 4 2 1
+          1    5    2    4    8 aiin    3   13   16    9   12   15    2    7    6    2    4   14
+fire    • •  • •  • •  • •   •        • •   •   • •   •    •    •   • •  • •  • •  • •  • •   • 
+air     • •   •   • •   •   • •       • •   •   • •  • •   •    •   • •   •    •   • •   •    • 
+water   • •  • •   •   • •  • •        •   • •  • •  • •  • •   •    •    •    •    •   • •   • 
+earth    •    •   • •  • •  • •        •    •   • •   •   • •   •   • •   •   • •  • •  • •  • •
+  Tristitia, Acquisitio, Albus, Rubeus, Laetitia, | aiin |, Fortuna major, Puer, Populus, Carcer, Fortuna minor, Via, Albus, Caput, Conjunctio, Albus, Rubeus, Cauda
+  missing: 10 Amissio, 11 Puella
+
+## Geomantic patterns, l = 2 three times
+  1  daughters right after 4 mothers (of 4)               shuffles as good:  99.2 %
+  1  shield chart places 5-15 (of 11)                     shuffles as good:  96.9 %
+  1  third figure = sum of the two before                 shuffles as good:  64.0 %
+  0  neighbours that are inverses                         shuffles as good: 100.0 %
+  2  neighbours turned upside down                        shuffles as good:  28.4 %
+  1  neighbours of one planet                             shuffles as good:  84.2 %
+  5  neighbours in order: Estimaverunt Indi               shuffles as good:   8.5 %
+  4  neighbours in order: circle of 1241                  shuffles as good:  23.2 %
+  3  neighbours in order: Skinner                         shuffles as good:  47.9 %
+  3  doubling steps x -> 2x                               shuffles as good:   4.0 %
+
+## The same counted from zero (1 = no single dot), l = 2 three times
+  1  daughters right after 4 mothers (of 4)               shuffles as good:  99.1 %
+  1  shield chart places 5-15 (of 11)                     shuffles as good:  96.5 %
+  0  third figure = sum of the two before                 shuffles as good: 100.0 %
+  1  neighbours that are inverses                         shuffles as good:  69.0 %
+  0  neighbours turned upside down                        shuffles as good: 100.0 %
+  0  neighbours of one planet                             shuffles as good: 100.0 %
+  2  neighbours in order: Estimaverunt Indi               shuffles as good:  77.8 %
+  3  neighbours in order: circle of 1241                  shuffles as good:  52.1 %
+  1  neighbours in order: Skinner                         shuffles as good:  93.4 %
+  0  doubling steps x -> 2x                               shuffles as good: 100.0 %
+
+## Geomantic patterns, l = 2, 10, 11
+  1  daughters right after 4 mothers (of 4)               shuffles as good:  99.2 %
+  2  shield chart places 5-15 (of 11)                     shuffles as good:  55.3 %
+  0  third figure = sum of the two before                 shuffles as good: 100.0 %
+  1  neighbours that are inverses                         shuffles as good:  66.9 %
+  1  neighbours turned upside down                        shuffles as good:  57.0 %
+  0  neighbours of one planet                             shuffles as good: 100.0 %
+  3  neighbours in order: Estimaverunt Indi               shuffles as good:  46.0 %
+  3  neighbours in order: circle of 1241                  shuffles as good:  51.4 %
+  2  neighbours in order: Skinner                         shuffles as good:  75.5 %
+  2  doubling steps x -> 2x                               shuffles as good:   9.8 %
+
+## The same counted from zero (1 = no single dot), l = 2, 10, 11
+  2  daughters right after 4 mothers (of 4)               shuffles as good:  32.9 %
+  1  shield chart places 5-15 (of 11)                     shuffles as good:  97.1 %
+  0  third figure = sum of the two before                 shuffles as good: 100.0 %
+  2  neighbours that are inverses                         shuffles as good:  29.0 %
+  1  neighbours turned upside down                        shuffles as good:  58.7 %
+  0  neighbours of one planet                             shuffles as good: 100.0 %
+  3  neighbours in order: Estimaverunt Indi               shuffles as good:  45.5 %
+  4  neighbours in order: circle of 1241                  shuffles as good:  22.4 %
+  4  neighbours in order: Skinner                         shuffles as good:  20.6 %
+  1  doubling steps x -> 2x                               shuffles as good:  38.8 %
+
+## Geomantic patterns, l = 2, 11, 10
+  1  daughters right after 4 mothers (of 4)               shuffles as good:  99.0 %
+  2  shield chart places 5-15 (of 11)                     shuffles as good:  54.9 %
+  1  third figure = sum of the two before                 shuffles as good:  64.8 %
+  0  neighbours that are inverses                         shuffles as good: 100.0 %
+  1  neighbours turned upside down                        shuffles as good:  57.2 %
+  0  neighbours of one planet                             shuffles as good: 100.0 %
+  4  neighbours in order: Estimaverunt Indi               shuffles as good:  20.1 %
+  3  neighbours in order: circle of 1241                  shuffles as good:  51.0 %
+  2  neighbours in order: Skinner                         shuffles as good:  75.8 %
+  2  doubling steps x -> 2x                               shuffles as good:   9.8 %
+
+## The same counted from zero (1 = no single dot), l = 2, 11, 10
+  1  daughters right after 4 mothers (of 4)               shuffles as good:  99.4 %
+  1  shield chart places 5-15 (of 11)                     shuffles as good:  97.3 %
+  0  third figure = sum of the two before                 shuffles as good: 100.0 %
+  0  neighbours that are inverses                         shuffles as good: 100.0 %
+  0  neighbours turned upside down                        shuffles as good: 100.0 %
+  0  neighbours of one planet                             shuffles as good: 100.0 %
+  3  neighbours in order: Estimaverunt Indi               shuffles as good:  46.9 %
+  3  neighbours in order: circle of 1241                  shuffles as good:  50.3 %
+  1  neighbours in order: Skinner                         shuffles as good:  95.7 %
+  0  doubling steps x -> 2x                               shuffles as good: 100.0 %
+
+## Magic squares
+  3  side by side in Agrippa = Moschopoulos I             shuffles as good:  48.2 %
+  1  side by side in Dürer = Latin planet book            shuffles as good:  94.0 %
+  3  side by side in Moschopoulos II                      shuffles as good:  64.0 %
+
+## Lists of 16 read in the order of the inner ring (by eye)
+Cadmus (16)    Α Ε Β Δ Λ |aiin| Γ Ρ Υ Μ Π Τ Β Κ Ι Β Δ Σ
+Llull B-R      B F C E I |aiin| D O R K N Q C H G C E P
+runes          f r u ą n |aiin| þ b R i t l u h k u ą m
+Visconti gods  Jupiter Apollo Juno Venus Bacchus |aiin| Pallas Hercules Cupid Mercury Ceres Daphne Juno Diana Neptune Juno Venus Aeolus
