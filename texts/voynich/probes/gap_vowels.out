@@ -1,0 +1,202 @@
+
+# shifted, as is (e silent), forwards: covered 16.4 % (shuffled word order 15.4-15.5 %), letter distance to the Vulgate 0.382
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            IVS rnrfvav CVM viipnvanvcrsmcnrfvcnvabr
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            nvcrsfvcvcr FVI csmviipnvcvnsmvcsmvcbvp
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            tvfrfvcbviipvfrfrbviipbvicbviipn
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            bnvctvmvcsbrnrtv FVI pssfrbrvmrmbrasbr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsbrtvfbrvfbrtvfrvfrsbvcvaavmrsbvcvar
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            nviipsrnnvanbrtvfrvfvbrtvbrvanbr
+
+# shifted, as is (e silent), line backwards: covered 7.4 % (shuffled word order 8.0-8.0 %), letter distance to the Vulgate 0.382
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            rbavncvfrncmsrc VNA vnpiivmvcvavfrnr SVI
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            pvb CVM s CVM snvcvnpiivmscivfrcvcvfsrcvn
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            npiivbcivbpiivbrfrfvpiivbcvfrfvt
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            rb SAR bmrmvrbrfsspivfvtrnrbs CVM vtcvnb
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            ravcvbsrmvaavcvbsrfvrfvtrbfvrbfvtrbsr
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            rbnavrbvtrbvfvrfvtrbnavnnrspiivn
+
+# shifted, e = E, forwards: covered 16.5 % (shuffled word order 14.8-15.0 %), letter distance to the Vulgate 0.303
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            IVS rnrfvav CVM viipnvanvcrsmcenrfvcnvabr
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            nvcrsfvcvcr FVI csmviipnvcvnesmvcsmvcbvp
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            tvfeerfevcbviipvferfeerbviipbvicbviipn
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            bnvctvmvcsbrnertv FVI pssfrbrvmermebrasebr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsebrtvfebrvfebrtvfeervfersbvcvaavmrsebvcvar
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            nvi IPSE rnn VANE brtvfeervfeevbrtvebr VANE br
+
+# shifted, e = E, line backwards: covered 10.4 % (shuffled word order 10.3-10.5 %), letter distance to the Vulgate 0.303
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            rbavncvfr NEC msrc VNA vnpiivmvcvavfrnr SVI
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            pvb CVM s CVM senvcvnpiivmscivfrcvcvfsrcvn
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            npiivbcivbpiivbreefrefvpiivbcvefreefvt
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            rbe SAR bem REM vrbrfsspivfvtrenrbs CVM vtcvnb
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            ravcvbesrmvaavcvbsrefvreefvtrbefvrbefvtrbesr
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            rbenavrbevtrbveefvreefvtrbenavnn RES piivn
+
+# shifted, e = E, a = O, forwards: covered 11.7 % (shuffled word order 10.7-10.8 %), letter distance to the Vulgate 0.250
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            iosrnrfoaocomoiipnvanvcrsmcenrfvcnvabr
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            nvcrsfocvcrfoicsmoiipnoconesmocsmocbop
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            tvfeerfevcboiipvferfeerboiipboicboiipn
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            bnvctvmocsbrnertvfoipssfrbrvmermebrasebr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsebrtvfebrvfebrtvfeervfersbocvaavmrsebocoar
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            noi IPSE rnn VANE brtvfeervfeevbrtvebr VANE br
+
+# shifted, e = E, a = O, line backwards: covered 8.7 % (shuffled word order 9.1-9.4 %), letter distance to the Vulgate 0.250
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            rbavncvfr NEC msrc VNA vnpiiomocoaofrnrsoi
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            pobcomscomsenoconpiiom SCIO frcvcofsrcvn
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            npiiobciobpiiobreefrefvpiiobcvefreefvt
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            rbe SAR bem REM vrbrfsspiofvtrenrbscomvtcvnb
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            raocobesrmvaavcobsrefvreefvtrbefvrbefvtrbesr
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            rbenavrbevtrbveefvreefvtrbenavnn RES piion
+
+# shifted, e = E, o = O, a = A, forwards: covered 8.1 % (shuffled word order 7.9-8.0 %), letter distance to the Vulgate 0.330
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            iasrnrfaaacamaiipnoanocrsmcenrfocnoabr
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            nocrs FAC ocrfaicsmaiipna CANES macsmacbap
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            tofeerfeocbaiipoferfeerbaiipbaicbaiipn
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            bn OCTO macsbrnertofaipssfrbromermebrasebr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsebrtofebrofebrtofe ERO fersbacoaaomrsebacaar
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            nai IPSE rnnoanebrtofe ERO feeobrtoebroanebr
+
+# shifted, e = E, o = O, a = A, line backwards: covered 10.5 % (shuffled word order 10.7-10.8 %), letter distance to the Vulgate 0.330
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            rbaoncofr NEC msrconaonpi IAM acaaafrnrsai
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            pabcamscamsenacanpi IAM sciafrcocafsrcon
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            npiiabciabpiiabreefrefopiiabcoefreefot
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            rbe SAR bem REM orbrfsspiafotrenrbscamotconb
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            raacabesrmoaaoc ABS ref ORE efotrbef ORBE fotrbesr
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            rbena ORBE otrboeef ORE efotrbenaonn RES piian
+
+# shifted, e-run = E, o = O, a = A, forwards: covered 8.8 % (shuffled word order 8.7-8.9 %), letter distance to the Vulgate 0.349
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            iasrnrfaaacamaiipnoanocrsmcenrfocnoabr
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            nocrs FAC ocrfaicsmaiipna CANES macsmacbap
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            toferfeocbaiipoferferbaiipbaicbaiipn
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            bn OCTO macsbrnertofaipssfrbromermebrasebr
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            rsebrtofebrofebrtof ERO fersbacoaaomrsebacaar
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            nai IPSE rnnoanebrtof ERO feobrtoebroanebr
+
+# shifted, e-run = E, o = O, a = A, line backwards: covered 11.9 % (shuffled word order 12.0-12.1 %), letter distance to the Vulgate 0.349
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            rbaoncofr NEC msrconaonpi IAM acaaafrnrsai
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            pabcamscamsenacanpi IAM sciafrcocafsrcon
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            npiiabciabpiiabrefrefopiiabcoefrefot
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            rbe SAR bem REM orbrfsspiafotrenrbscamotconb
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            raacabesrmoaaoc ABS ref ORE fotrbef ORBE fotrbesr
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            rbena ORBE otrboef ORE fotrbenaonn RES piian
+
+# unshifted, e = E, o = O, forwards: covered 15.0 % (shuffled word order 13.1-13.3 %), letter distance to the Vulgate 0.300
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            latsosgab ADA naiirooboodstn DEOS godoobcs
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            oodst GAD odsgaidtnaiiro ADA oetnadtnadcar
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            vogeesgeodcaiirogesge ESCA iircaidcaiiro
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            coo DVO nadtcsoe SVO gairttgscsones NEC sbtecs
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            stec SVO gecsogec SVO geesog EST cadobbonstec ADA bs
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            oaiirtesoooboec SVO geesogeeoc SVO ecsoboecs
+
+# unshifted, e = E, o = O, line backwards: covered 16.5 % (shuffled word order 15.8-15.8 %), letter distance to the Vulgate 0.300
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            scboodogsoedntsdoobo ORI i ANA dabagsostal
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            rac DAN td ANTE o ADA ORI iantdiagsdodagtsdoo
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            ORI iacdiacriiacseeg SEGOR iiacdoegse EGO v
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            scetbscens ENOS csgt TRIA govs EOS ct DAN ovdooc
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            sb ADA cetsnobbodacts EGO se EGO vsc EGO sc EGO vscets
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            sceo BOS ceovscoe EGO se EGO vsceobooosetriiao
+
+# unshifted, e-run = E, o = O, a = A, forwards: covered 16.1 % (shuffled word order 14.0-14.2 %), letter distance to the Vulgate 0.318
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            latsosgab ADA naiirooboodstn DEOS godoobcs
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            oodst GAD odsgaidtnaiiro ADA oetnadtnadcar
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            vogesgeodcaiirogesg ESCA iircaidcaiiro
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            coo DVO nadtcsoe SVO gairttgscsones NEC sbtecs
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            stec SVO gecsogec SVO gesog EST cadobbonstec ADA bs
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            oaiirtesoooboec SVO gesogeoc SVO ecsoboecs
+
+# unshifted, e-run = E, o = O, a = A, line backwards: covered 17.1 % (shuffled word order 16.3-16.4 %), letter distance to the Vulgate 0.318
+  f1r.1     fachys ykal ar ataiin shol shory cthres y kor sholdy
+            scboodogsoedntsdoobo ORI i ANA dabagsostal
+  f1r.2     sory ckhar or y kair chtaiin shar ase cthar cthar dan
+            rac DAN td ANTE o ADA ORI iantdiagsdodagtsdoo
+  f38v.3    qokeey keor daiin okey keey daiin dair daiin s
+            ORI iacdiacriiacseg SEGOR iiacdoegs EGO v
+  f75r.10   dshor qotar chdy shey qokain chckhy dy otey tedy lchedy
+            scetbscens ENOS csgt TRIA govs EOS ct DAN ovdooc
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+            sb ADA cetsnobbodacts EGO s EGO vsc EGO sc EGO vscets
+  f103r.7   saiin chey shs olshedy qokeey okeeody qoedy ol shedy
+            sceo BOS ceovsco EGO s EGO vsceobooosetriiao
+
+# words across a space, unshifted, e-run = E, o = O, a = A, forwards: real 5948, shuffled 4983
+  most over-represented in real order: SVO 3330/2110, ADA 302/127, ESCA 223/168, DABO 80/53, SOL 162/138, SVE 41/17, DONA 115/102, ESTO 113/101, ROS 31/23, DEO 10/5, SVOS 9/4, OCTO 21/16, IDOLA 7/2, BOS 26/24, NOE 5/3, DET 3/1, SELA 3/1, SVA 5/3, DEOS 1/0, ARCA 6/5, NON 5/4, SIT 1/0, LOT 1/0, ELON 1/0, ORTA 1/0
+
+# words across a space, shifted, e = E, forwards: real 3445, shuffled 2593
+  most over-represented in real order: CVI 499/209, IPSE 635/407, VAS 895/671, VANE 368/245, SVAS 120/77, TVAS 41/25, IPSI 37/23, SVA 22/8, VAE 21/10, VIS 17/8, IPSVM 26/17, CVM 276/269, IPSA 17/10, ASER 51/46, SVIS 5/0, SVB 22/18, TVIS 5/1, VASA 8/4, TVA 5/1, SVAM 19/16, ERAM 8/5, VIAS 3/0, TVAE 3/0, SVAVE 4/2, ERVE 6/4

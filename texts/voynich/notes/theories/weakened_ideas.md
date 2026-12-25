@@ -239,3 +239,15 @@ Idea: ring places 1-9 (o l d r v x k m f/p) are ordinary signs = units, from pla
 - 26 label runs, 289 labels: step +1 between neighbours 13/224 (first sign after the prefix), 17/112 (second), 33/224 (last); shuffled order gives as many in 29-73 % of runs. No count around the circle.  
 - Only neighbours repeating the same sign stand out (step 0, p = 0.02): copy-and-alter.  
 - The labels hardly vary their units sign (ok-/ot- + al/ar), so a day count would have to sit elsewhere (tens signs, e-count, endings).  
+
+## The gaps of the key carry the vowels: e = E, o/a split into O/A or U/O, rest on the ring (C, 2026-12-25, user's choice, probes/gap_vowels.py)  
+Whole words, marks kept, lines joined and cut into Vulgate words, forwards and backwards, against shuffled word order.  
+- Filling the gaps brings the letter shares near Latin (distance 0.38 → 0.25 for shifted, e = E, a = O), but the coverage falls with it (16.4 → 11.7 %).  
+- Forwards the real order always beats shuffled by 1-2 points (16.1 against 14.0-14.2 %), backwards never. The gain is the -y → qo- coupling across the space: SVO (y + qo-) 3330 against 2110 shuffled, CVI (-r + ai-) under the shifted key: a known junction habit of the script, not Latin.  
+- Still worth one look: every forward key gains in real order, so the junction letters are where the key meets the script's grammar.  
+
+## i-run words as apothecary weights in the recipes (C, 2026-12-25, user's choice, probes/recipe_weights.py)  
+292 recipe paragraphs (f58, f103-f116) against 247 herbal ones, word order shuffled inside the paragraph as control.  
+- Weights would close the items; in the recipes the i-run words avoid line ends (7.7 % against 20.9 % shuffled) and favour line starts (29.2 % against 21.0 %). Paragraph ends are at chance (22.6 / 21.5 %); the paragraph-end pile-up is in the herbal (25.9 / 16.9 %).  
+- Run lengths i 40 %, ii 58 %, iii 2 %: Roman weights would use iii and iiij often; this is a fixed spelling unit, not a count. ss-like words are rare (44 in 11,626).  
+- Candidate only (no control yet): the lone signs s 󿐊 and r 󿐃 stand before an i-run word about half the time, unit + number in form (like ʒ + numeral).  
