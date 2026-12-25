@@ -1215,6 +1215,31 @@ Probe: probes/body_stock.py + .out. If front mark and ending were only spelling,
 - For the user's question about the few endings: a small set of endings that carries almost 2 bits per word looks like a **second small sign choice in every word** (a second digit, vowel, case …), not like decoration.  
 - Caveat: the list of endings is ours (-aiin, -ain, -al, -ar, -am, -ol, -or, -dy, -y); another cut moves the numbers.  
 
+## ★ The zodiac labels change between Cancer and Leo, the ring text beside them does not  
+Probe: probes/zodiac_drift.py + .out. The main session saw the endings change after f72r3 (spelled_numbers.md → "Endings along the lists, by eye"). It is more than the ending: the whole label moves from a 󿐐 to e 󿐆.  
+
+| page | labels with a | labels with e | labels in -ar -al -am -aiin -ain | ring text with a / with e |  
+|---|---|---|---|---|  
+| f70v2 Pisces | 71 % | 9 % | 51 % | 53 / 48 % |  
+| f70v1 Aries | 72 % | 24 % | 40 % | 39 / 56 % |  
+| f71r Aries | 71 % | 47 % | 35 % | 32 / 53 % |  
+| f71v Taurus | 91 % | 0 % | 55 % | 49 / 47 % |  
+| f72r1 Taurus | 83 % | 9 % | 43 % | 52 / 43 % |  
+| f72r2 Gemini | 90 % | 13 % | 45 % | 52 / 37 % |  
+| f72r3 Cancer | 73 % | 24 % | 54 % | 30 / 62 % |  
+| **f72v3 Leo** | 50 % | 44 % | 21 % | 25 / 71 % |  
+| f72v2 Virgo | 45 % | 71 % | 26 % | 40 / 56 % |  
+| f72v1 Libra | 20 % | 60 % | 7 % | 61 / 38 % |  
+| f73r Scorpio | 33 % | 67 % | 20 % | 52 / 64 % |  
+| f73v Sagittarius | 26 % | 68 % | 16 % | 37 / 47 % |  
+
+- By eye, before: otal 󿐔󿐣󿐐󿐚, otar 󿐔󿐣󿐐󿐃, okalar 󿐔󿐢󿐐󿐚󿐐󿐃, okaram 󿐔󿐢󿐐󿐃󿐐󿐄, otalaiin 󿐔󿐣󿐐󿐚󿐐󿐀󿐀󿐁. After: okeody 󿐔󿐢󿐆󿐔󿐉󿐗, oteody 󿐔󿐣󿐆󿐔󿐉󿐗, ykeedy 󿐗󿐢󿐆󿐆󿐉󿐗, okeey 󿐔󿐢󿐆󿐆󿐗, oeeoly 󿐔󿐆󿐆󿐔󿐚󿐗. So the bodies are not alike on both sides.  
+- **Only the labels change.** The ring text on the same pages goes up and down without a step. So it is not simply the hand, the ink or the "language" of the page. The transcription gives hand 4 for all twelve pages; Davis's own folio table was not found on the web.  
+- The first group is not quite even: f71r (17 labels) already has e in 47 %.  
+- **Candidate for the meaning: the two halves of the zodiac.** Ptolemy, Tetrabiblos I 17: "the semicircle from Leo to Capricorn to be solar and that from Aquarius to Cancer to be lunar" ([Robbins' translation](https://astrolibrary.org/library/tetrabiblos/tetrabiblos-19/), read as a search excerpt). The change falls exactly on that border. If so, the a-labels would be lunar and the e-labels solar.  
+- Other explanations: summer turns there (Cancer/Leo, the solstice months); the scribe turned the big fold-out over at that very point (f72r3 → f72v3) and may have worked from another source or on another day; or the labels simply drift.  
+- Caveats: one border on twelve pages can fall on a known one by luck, about 1 in 11. Capricorn and Aquarius, which would test the other border, are on the lost leaf.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
