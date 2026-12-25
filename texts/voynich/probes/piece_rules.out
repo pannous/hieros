@@ -45,3 +45,13 @@ Doubtful spaces (ZL comma) by ending and next opening: share of commas among the
   -n: all 1.9% of 5029; o 1.5% of 1469  ch 0.5% of 1271  sh 0.9% of 649  qo 0.0% of 377  d 5.5% of 362  a 9.4% of 244  y 5.8% of 242  c 0.0% of 206
   steering with only '.' spaces: -l 0.076  -r 0.286  -m 0.172  -y 0.124  -n 0.171  (25538 spaces)
   steering with only ',' spaces: -l 0.165  -r 0.657  -m 1.170  -y 0.566  -n 0.747  (1725 spaces)
+
+Closing the space: share of joined forms that exist as a word elsewhere (real / halves dealt at random)
+  l|k: ',' 55.8% / 57.6% of  147   '.' 30.9% / 28.1% of  194
+  l|a: ',' 57.4% / 56.9% of   47   '.' 40.6% / 37.5% of   96
+  r|a: ',' 55.5% / 53.3% of  247   '.' 39.7% / 38.1% of  630
+  y|k: ',' 31.2% / 30.9% of   96   '.'  8.4% /  6.6% of  430
+  y|t: ',' 34.3% / 34.3% of   67   '.'  2.8% /  3.0% of  289
+  n|o  (control): ','  4.5% /  7.5% of   22   '.'  1.2% /  1.8% of 1447
+  y|o  (control): ',' 15.4% /  9.2% of   13   '.'  0.6% /  0.5% of 2260
+  r|o  (control): ',' 26.0% / 22.8% of   73   '.'  9.3% /  6.5% of 1178

@@ -17,6 +17,8 @@ MIN_CELL = 20
 SEED = 17
 SHOWN = 8
 CONTROL_ROUNDS = 20
+JOINS = ("lk", "la", "ra", "yk", "yt")
+CONTROL_JOINS = ("no", "yo", "ro")
 DOUBTFUL_SPACE = re.compile(r"([a-z]+)([.,])(?=([a-z]+))")
 
 
@@ -108,6 +110,35 @@ def doubtful_spaces():
             f"-{c} {v:.3f}" for c, v in divergence_by_ending(pairs).items()) + f"  ({len(pairs)} spaces)")
 
 
+def raw_spaces():
+    """(left word, separator, right word) for neighbouring paragraph words in the raw ZL lines"""
+    for raw in CORPUS.read_text().splitlines():
+        if (m := LINE.match(raw)) and m.group(4) == "P":
+            yield from DOUBTFUL_SPACE.findall(clean(m.group(6)))
+
+
+def joined_words(rng):
+    """Does closing the space give a word that exists elsewhere? Real neighbours against halves dealt out at random
+    with the same end sign, opening sign and kind of space"""
+    words = {t.word for t in tokens()}
+    groups = {}
+    for left, sep, right in raw_spaces():
+        groups.setdefault((left[-1] + right[0], sep), []).append((left, right))
+    print("\nClosing the space: share of joined forms that exist as a word elsewhere (real / halves dealt at random)")
+    for join in JOINS + CONTROL_JOINS:
+        cells = []
+        for sep in (",", "."):
+            pairs = groups.get((join, sep), [])
+            if not pairs:
+                continue
+            real = sum(left + right in words for left, right in pairs) / len(pairs)
+            rights = [r for _, r in pairs]
+            dealt = sum(sum(left + r in words for (left, _), r in zip(pairs, rng.sample(rights, len(rights))))
+                        for _ in range(CONTROL_ROUNDS)) / (CONTROL_ROUNDS * len(pairs))
+            cells.append(f"'{sep}' {real:5.1%} / {dealt:5.1%} of {len(pairs):4}")
+        print(f"  {join[0]}|{join[1]}{'  (control)' if join in CONTROL_JOINS else ''}: " + "   ".join(cells))
+
+
 def show(name, pairs, lift):
     print(f"\n{name}: {len(pairs)} boundaries; strongest preferences (log2 lift, count)")
     joint = Counter(pairs)
@@ -152,3 +183,4 @@ def main():
 if __name__ == "__main__":
     main()
     doubtful_spaces()
+    joined_words(random.Random(SEED))
