@@ -56,3 +56,6 @@ Partner session's idea (Nievergelt's dot cipher; North Italian syllabic shorthan
 
 ## Joint (ending + next prefix) or body as one Latin letter (2026-12-25)  
 `probes/ring_joint_letters.py`, free key, Latin checks recovered (57 %, 67 % letters right, real-Latin score -3.15/-3.12). Joint stream -3.73, body stream (40 commonest) -3.81, both reading as runs of S I U. Weakened for Latin letters.  
+
+## Milanese vowel+consonant signs across word spaces as the source of the repeats (2026-12-25)  
+Latin and Megenberg written with 15 vowel+consonant signs, spaces dropped, cut after each such sign (`probes/vc_units.py --follow-ups`): neighbouring pieces repeat 0.05-0.08 % (stirred 0.40 %), far below the Voynich's 0.90 % (stirred 0.38 %). The model explains the word-boundary link but not the repeats.  
