@@ -305,3 +305,44 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 
 - Possible reading: rings 2 and 4 are one table written twice, a list of entries each made of a lone sign (number or key letter) and words. Ring 4 is the shorter copy.  
 - Open: which ring-3 values the lone signs take, and whether the words between them name weights.  
+
+### Hebrew behind the ring (user's question, C from general knowledge, 2026-12-25)  
+- The Greek letters came from Phoenician. Isidore credits Cadmus "from Phoenicia".  
+- The Greek names mean nothing in Greek, but each is a Semitic word: alpha = aleph "ox", beta = bet "house", gamma = gimel "camel", delta = dalet "door".  
+  - Their -a ending is probably the Aramaic article form: alpa, betha.  
+  - This is the "two cultures joined in one name" the user suspected.  
+- Ring places with the Hebrew letter in the same position:  
+
+  | ring | Greek / value | Hebrew | name meaning |  
+  |---|---|---|---|  
+  | o 󿐔 | start / zero | א aleph (silent) | ox |  
+  | l 󿐚 | Α 1 | א aleph | ox |  
+  | d 󿐉 | Β 2 | ב bet | house |  
+  | r 󿐃 | Γ 3 | ג gimel | camel |  
+  | v 󿐛 | Δ 4 | ד dalet, a triangle in Phoenician | door |  
+  | x 󿐜 | Ε 5 | ה he | window |  
+  | k 󿐢 | F/Ζ 6/7 | ו vav / ז zayin | hook / weapon |  
+  | m 󿐄 | Ι 10 | י yod | hand |  
+  | f/p 󿐠󿐡 | Κ 20 | כ kaf | palm |  
+  | @169 󿑩 | Λ 30 | ל lamed | ox-goad |  
+  | t 󿐣 | Μ 40 | מ mem | water |  
+  | r 󿐃 | Ν 50 | נ nun | fish |  
+  | @170 󿑪 | Ο 70 | ע ayin | eye |  
+  | @171 󿑫 | Π 80 | פ pe | mouth |  
+  | y 󿐗 | Ρ 100 | ק qof is the Hebrew 100 | back of the head |  
+  | c 󿐅 | Σ 200 | ש shin (S), ר resh = 200 | tooth / head |  
+  | @172 󿑀 | Τ 300 | ת tav, the last letter | mark, cross |  
+
+  - Latin F comes from vav (digamma). This is the "6/7" slot.  
+  - y 󿐗 has the shape of koppa ϙ / qof (the user's "qaf ق").  
+  - Phoenician tav is drawn × / +.  
+- Links:  
+  - The tav at the end of the ring is a cross mark (Ez 9:4), the user's ✝ / T figura crucis.  
+  - The ring's joint qol = T · Φ · A is tav to aleph. Hebrew את "et" (aleph + tav, first and last letter) is the untranslatable little word of Gen 1:1. The user's ⁊ "et" is the same word in Latin.  
+  - L (@169) sits at the centre of the 17 (place 9, eight on either side). In Hebrew, lamed is the tallest letter and stands in the middle of the alphabet.  
+  - i = yod / iota, "one jot" (Matt 5:18), the smallest stroke, value 10.  
+  - n as a final i: Hebrew final nun ן is a long straight stroke, a lengthened yod.  
+  - f and p share one ring place. Hebrew פ is one letter for both p and f (pe/fe).  
+  - Lev לב = lamed + bet = 32 = "heart". The Torah starts with ב (Bereshit) and ends with ל (Yisrael), and the tradition reads the two as לב, the 32 paths. Paragraph-opening p ("Bereshit sign") sits on the same theme.  
+  - Aleph is spelled A·L·P, and the ring holds all three: l (A), @169 (L), f/p or @171 (P).  
+- None of these links is a test. Several come from the shared history of the alphabets: any list derived from Greek inherits them.  
