@@ -1,0 +1,288 @@
+## Near words (≤3 apart, same line) with one body and different front marks; words shuffled within the page as yardstick
+first → second   found  shuffled  ratio
+  qo  → o        92      49.4   1.86
+  o   → qo       82      51.5   1.59
+  d   → -        62      53.4   1.16
+  -   → d        46      54.4   0.85
+  o   → -        40      21.5   1.86
+  -   → qo       31      20.7   1.50
+  -   → o        28      23.4   1.20
+  qo  → -        23      20.6   1.11
+  y   → -        20       8.5   2.35
+  o   → y        17       9.1   1.86
+  qo  → y        16       9.7   1.64
+  s   → -        16      14.3   1.12
+  y   → o        15       9.1   1.64
+  y   → qo       13       9.3   1.39
+  -   → s        10      14.8   0.68
+  s   → d        10      11.6   0.86
+  -   → y         8       8.4   0.95
+  d   → s         5      12.6   0.40
+  d   → qo        3       2.0   1.50
+  o   → d         3       2.1   1.42
+  qo  → d         2       2.6   0.76
+  y   → d         1       0.6   1.61
+  d   → o         1       2.1   0.48
+  s   → o         1       0.3   3.12
+
+## Examples for reading by eye
+
+# qo → o
+  f33r.2    qotar 󿐝󿐔󿐣󿐐󿐃  ·  otar 󿐔󿐣󿐐󿐃
+  f34v.2    qokchy 󿐝󿐔󿐢󿐌󿐏󿐗  …  okchy 󿐔󿐢󿐌󿐏󿐗
+  f40r.2    qokar 󿐝󿐔󿐢󿐐󿐃  ·  okar 󿐔󿐢󿐐󿐃
+  f40r.5    qokar 󿐝󿐔󿐢󿐐󿐃  ·  okar 󿐔󿐢󿐐󿐃
+  f43r.12   qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗  …  okeedy 󿐔󿐢󿐆󿐆󿐉󿐗
+  f43v.6    qokedal 󿐝󿐔󿐢󿐆󿐉󿐐󿐚  …  okedal 󿐔󿐢󿐆󿐉󿐐󿐚
+  f44r.6    qotchy 󿐝󿐔󿐣󿐌󿐏󿐗  ·  otchy 󿐔󿐣󿐌󿐏󿐗
+  f46v.5    qokedy 󿐝󿐔󿐢󿐆󿐉󿐗  …  okedy 󿐔󿐢󿐆󿐉󿐗
+  f50r.7    qotal 󿐝󿐔󿐣󿐐󿐚  ……  otal 󿐔󿐣󿐐󿐚
+  f50v.6    qokedy 󿐝󿐔󿐢󿐆󿐉󿐗  ……  okedy 󿐔󿐢󿐆󿐉󿐗
+  f55r.2    qokar 󿐝󿐔󿐢󿐐󿐃  ·  okar 󿐔󿐢󿐐󿐃
+  f57r.3    qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗  …  okeody 󿐔󿐢󿐆󿐔󿐉󿐗
+
+# o → qo
+  f3r.14   okeey 󿐔󿐢󿐆󿐆󿐗  ·  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗
+  f13r.1    opchy 󿐔󿐡󿐌󿐏󿐗  ……  qopchy 󿐝󿐔󿐡󿐌󿐏󿐗
+  f23r.9    okol 󿐔󿐢󿐔󿐚  ……  qokol 󿐝󿐔󿐢󿐔󿐚
+  f29r.1    oty 󿐔󿐣󿐗  ……  qoty 󿐝󿐔󿐣󿐗
+  f31r.10   okedy 󿐔󿐢󿐆󿐉󿐗  …  qokedy 󿐝󿐔󿐢󿐆󿐉󿐗
+  f31r.10   okedy 󿐔󿐢󿐆󿐉󿐗  ·  qokedy 󿐝󿐔󿐢󿐆󿐉󿐗
+  f33r.2    okaldy 󿐔󿐢󿐐󿐚󿐉󿐗  ·  qokaldy 󿐝󿐔󿐢󿐐󿐚󿐉󿐗
+  f34v.4    oldar 󿐔󿐚󿐉󿐐󿐃  ·  qoldar 󿐝󿐔󿐚󿐉󿐐󿐃
+  f38v.4    okeey 󿐔󿐢󿐆󿐆󿐗  ……  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗
+  f41r.7    okedy 󿐔󿐢󿐆󿐉󿐗  …  qokedy 󿐝󿐔󿐢󿐆󿐉󿐗
+  f41v.6    okal 󿐔󿐢󿐐󿐚  ……  qokal 󿐝󿐔󿐢󿐐󿐚
+  f46v.3    oty 󿐔󿐣󿐗  ·  qoty 󿐝󿐔󿐣󿐗
+
+# d → -
+  f5v.2    dchol 󿐉󿐌󿐏󿐔󿐚  …  chol 󿐌󿐏󿐔󿐚
+  f8r.15   dchey 󿐉󿐌󿐏󿐆󿐗  ……  chey 󿐌󿐏󿐆󿐗
+  f8v.4    dshol 󿐉󿐊󿐏󿐔󿐚  ·  shol 󿐊󿐏󿐔󿐚
+  f13r.2    dchol 󿐉󿐌󿐏󿐔󿐚  ·  chol 󿐌󿐏󿐔󿐚
+  f17v.18   dor 󿐉󿐔󿐃  …  or 󿐔󿐃
+  f23v.9    dar 󿐉󿐐󿐃  …  ar 󿐐󿐃
+  f25v.2    dchor 󿐉󿐌󿐏󿐔󿐃  …  chor 󿐌󿐏󿐔󿐃
+  f31r.4    dar 󿐉󿐐󿐃  ……  ar 󿐐󿐃
+  f32r.7    dol 󿐉󿐔󿐚  ·  ol 󿐔󿐚
+  f33v.8    dar 󿐉󿐐󿐃  ·  ar 󿐐󿐃
+  f34r.4    daiin 󿐉󿐐󿐀󿐀󿐁  …  aiin 󿐐󿐀󿐀󿐁
+  f39r.3    dar 󿐉󿐐󿐃  ·  ar 󿐐󿐃
+
+# - → d
+  f1r.18   ain 󿐐󿐀󿐁  ·  dain 󿐉󿐐󿐀󿐁
+  f1v.7    ol 󿐔󿐚  ……  dol 󿐉󿐔󿐚
+  f11v.6    dy 󿐉󿐗  ·  ddy 󿐉󿐉󿐗
+  f13v.7    chy 󿐌󿐏󿐗  …  dchy 󿐉󿐌󿐏󿐗
+  f20v.4    aiin 󿐐󿐀󿐀󿐁  …  daiin 󿐉󿐐󿐀󿐀󿐁
+  f22r.10   chor 󿐌󿐏󿐔󿐃  ……  dchor 󿐉󿐌󿐏󿐔󿐃
+  f23r.5    ol 󿐔󿐚  …  dol 󿐉󿐔󿐚
+  f23r.5    ol 󿐔󿐚  ·  dol 󿐉󿐔󿐚
+  f27r.4    chy 󿐌󿐏󿐗  ·  dchy 󿐉󿐌󿐏󿐗
+  f27v.2    shy 󿐊󿐏󿐗  ……  dshy 󿐉󿐊󿐏󿐗
+  f27v.2    shy 󿐊󿐏󿐗  …  dshy 󿐉󿐊󿐏󿐗
+  f32v.4    or 󿐔󿐃  ……  dor 󿐉󿐔󿐃
+
+# o → -
+  f8v.14   okol 󿐔󿐢󿐔󿐚  ……  kol 󿐢󿐔󿐚
+  f16r.11   okchy 󿐔󿐢󿐌󿐏󿐗  ……  kchy 󿐢󿐌󿐏󿐗
+  f19r.5    otchy 󿐔󿐣󿐌󿐏󿐗  ·  tchy 󿐣󿐌󿐏󿐗
+  f20r.12   otchy 󿐔󿐣󿐌󿐏󿐗  ·  tchy 󿐣󿐌󿐏󿐗
+  f22r.12   okchy 󿐔󿐢󿐌󿐏󿐗  ·  kchy 󿐢󿐌󿐏󿐗
+  f39r.13   otedy 󿐔󿐣󿐆󿐉󿐗  ·  tedy 󿐣󿐆󿐉󿐗
+  f39v.2    ody 󿐔󿐉󿐗  ·  dy 󿐉󿐗
+  f43v.8    ochedy 󿐔󿐌󿐏󿐆󿐉󿐗  …  chedy 󿐌󿐏󿐆󿐉󿐗
+  f44v.1    otol 󿐔󿐣󿐔󿐚  …  tol 󿐣󿐔󿐚
+  f49r.15   ochol 󿐔󿐌󿐏󿐔󿐚  ·  chol 󿐌󿐏󿐔󿐚
+  f55v.10   oaiin 󿐔󿐐󿐀󿐀󿐁  ……  aiin 󿐐󿐀󿐀󿐁
+  f57r.8    ochedy 󿐔󿐌󿐏󿐆󿐉󿐗  ……  chedy 󿐌󿐏󿐆󿐉󿐗
+
+# - → qo
+  f10r.3    tchy 󿐣󿐌󿐏󿐗  ……  qotchy 󿐝󿐔󿐣󿐌󿐏󿐗
+  f19r.1    tchy 󿐣󿐌󿐏󿐗  ·  qotchy 󿐝󿐔󿐣󿐌󿐏󿐗
+  f34v.7    kedy 󿐢󿐆󿐉󿐗  …  qokedy 󿐝󿐔󿐢󿐆󿐉󿐗
+  f37r.7    kor 󿐢󿐔󿐃  ·  qokor 󿐝󿐔󿐢󿐔󿐃
+  f40v.13   kedy 󿐢󿐆󿐉󿐗  …  qokedy 󿐝󿐔󿐢󿐆󿐉󿐗
+  f46r.4    kaldy 󿐢󿐐󿐚󿐉󿐗  …  qokaldy 󿐝󿐔󿐢󿐐󿐚󿐉󿐗
+  f56r.3    keey 󿐢󿐆󿐆󿐗  ·  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗
+  f58v.18   aiin 󿐐󿐀󿐀󿐁  ……  qoaiin 󿐝󿐔󿐐󿐀󿐀󿐁
+  f75r.36   keedy 󿐢󿐆󿐆󿐉󿐗  ·  qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗
+  f75v.5    kain 󿐢󿐐󿐀󿐁  …  qokain 󿐝󿐔󿐢󿐐󿐀󿐁
+  f76v.32   tain 󿐣󿐐󿐀󿐁  …  qotain 󿐝󿐔󿐣󿐐󿐀󿐁
+  f78r.24   kedy 󿐢󿐆󿐉󿐗  …  qokedy 󿐝󿐔󿐢󿐆󿐉󿐗
+
+# - → o
+  f44v.3    tol 󿐣󿐔󿐚  ……  otol 󿐔󿐣󿐔󿐚
+  f50r.2    kar 󿐢󿐐󿐃  ……  okar 󿐔󿐢󿐐󿐃
+  f68r3.22   keol 󿐢󿐆󿐔󿐚  …  okeol 󿐔󿐢󿐆󿐔󿐚
+  f75v.13   tedy 󿐣󿐆󿐉󿐗  ·  otedy 󿐔󿐣󿐆󿐉󿐗
+  f76v.5    kedy 󿐢󿐆󿐉󿐗  ·  okedy 󿐔󿐢󿐆󿐉󿐗
+  f78r.13   kedy 󿐢󿐆󿐉󿐗  …  okedy 󿐔󿐢󿐆󿐉󿐗
+  f78v.10   pchedy 󿐡󿐌󿐏󿐆󿐉󿐗  ……  opchedy 󿐔󿐡󿐌󿐏󿐆󿐉󿐗
+  f78v.21   lshedy 󿐚󿐊󿐏󿐆󿐉󿐗  ·  olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗
+  f79v.18   teey 󿐣󿐆󿐆󿐗  ·  oteey 󿐔󿐣󿐆󿐆󿐗
+  f80v.13   lor 󿐚󿐔󿐃  ……  olor 󿐔󿐚󿐔󿐃
+  f81v.5    kar 󿐢󿐐󿐃  …  okar 󿐔󿐢󿐐󿐃
+  f84v.7    kedy 󿐢󿐆󿐉󿐗  ·  okedy 󿐔󿐢󿐆󿐉󿐗
+
+# qo → -
+  f29r.7    qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁  ……  kaiin 󿐢󿐐󿐀󿐀󿐁
+  f36r.3    qotchy 󿐝󿐔󿐣󿐌󿐏󿐗  ·  tchy 󿐣󿐌󿐏󿐗
+  f51r.11   qokol 󿐝󿐔󿐢󿐔󿐚  …  kol 󿐢󿐔󿐚
+  f58v.14   qotal 󿐝󿐔󿐣󿐐󿐚  …  tal 󿐣󿐐󿐚
+  f73r.22   qocheey 󿐝󿐔󿐌󿐏󿐆󿐆󿐗  …  cheey 󿐌󿐏󿐆󿐆󿐗
+  f78r.13   qokedy 󿐝󿐔󿐢󿐆󿐉󿐗  …  kedy 󿐢󿐆󿐉󿐗
+  f79v.41   qokeey 󿐝󿐔󿐢󿐆󿐆󿐗  ……  keey 󿐢󿐆󿐆󿐗
+  f80r.38   qoty 󿐝󿐔󿐣󿐗  ·  ty 󿐣󿐗
+  f82v.33   qokchey 󿐝󿐔󿐢󿐌󿐏󿐆󿐗  ·  kchey 󿐢󿐌󿐏󿐆󿐗
+  f83r.39   qokain 󿐝󿐔󿐢󿐐󿐀󿐁  …  kain 󿐢󿐐󿐀󿐁
+  f84r.17   qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗  ……  keedy 󿐢󿐆󿐆󿐉󿐗
+  f84r.32   qotedy 󿐝󿐔󿐣󿐆󿐉󿐗  ……  tedy 󿐣󿐆󿐉󿐗
+
+# y → -
+  f6v.8    ychor 󿐗󿐌󿐏󿐔󿐃  ·  chor 󿐌󿐏󿐔󿐃
+  f13r.3    ykchy 󿐗󿐢󿐌󿐏󿐗  ·  kchy 󿐢󿐌󿐏󿐗
+  f13v.9    ytal 󿐗󿐣󿐐󿐚  ……  tal 󿐣󿐐󿐚
+  f17v.5    ychol 󿐗󿐌󿐏󿐔󿐚  ·  chol 󿐌󿐏󿐔󿐚
+  f18v.5    ykchy 󿐗󿐢󿐌󿐏󿐗  …  kchy 󿐢󿐌󿐏󿐗
+  f19v.9    ychor 󿐗󿐌󿐏󿐔󿐃  …  chor 󿐌󿐏󿐔󿐃
+  f22v.7    ychor 󿐗󿐌󿐏󿐔󿐃  ·  chor 󿐌󿐏󿐔󿐃
+  f24v.9    ychol 󿐗󿐌󿐏󿐔󿐚  ·  chol 󿐌󿐏󿐔󿐚
+  f38r.6    ysho 󿐗󿐊󿐏󿐔  ·  sho 󿐊󿐏󿐔
+  f48r.4    ytedy 󿐗󿐣󿐆󿐉󿐗  ·  tedy 󿐣󿐆󿐉󿐗
+  f69v.2    ychey 󿐗󿐌󿐏󿐆󿐗  ·  chey 󿐌󿐏󿐆󿐗
+  f75v.48   ycheedy 󿐗󿐌󿐏󿐆󿐆󿐉󿐗  ……  cheedy 󿐌󿐏󿐆󿐆󿐉󿐗
+
+# o → y
+  f13v.9    otal 󿐔󿐣󿐐󿐚  …  ytal 󿐗󿐣󿐐󿐚
+  f15v.5    otchor 󿐔󿐣󿐌󿐏󿐔󿐃  ……  ytchor 󿐗󿐣󿐌󿐏󿐔󿐃
+  f43r.12   oty 󿐔󿐣󿐗  ·  yty 󿐗󿐣󿐗
+  f48v.8    okedy 󿐔󿐢󿐆󿐉󿐗  …  ykedy 󿐗󿐢󿐆󿐉󿐗
+  f55r.2    okar 󿐔󿐢󿐐󿐃  …  ykar 󿐗󿐢󿐐󿐃
+  f72r3.1    okeey 󿐔󿐢󿐆󿐆󿐗  ……  ykeey 󿐗󿐢󿐆󿐆󿐗
+  f78v.6    okeey 󿐔󿐢󿐆󿐆󿐗  ……  ykeey 󿐗󿐢󿐆󿐆󿐗
+  f81v.11   okeey 󿐔󿐢󿐆󿐆󿐗  …  ykeey 󿐗󿐢󿐆󿐆󿐗
+  f85r1.33   otar 󿐔󿐣󿐐󿐃  ·  ytar 󿐗󿐣󿐐󿐃
+  fRos.20   okal 󿐔󿐢󿐐󿐚  ……  ykal 󿐗󿐢󿐐󿐚
+  f86v5.10   otam 󿐔󿐣󿐐󿐄  ·  ytam 󿐗󿐣󿐐󿐄
+  f86v5.15   okar 󿐔󿐢󿐐󿐃  …  ykar 󿐗󿐢󿐐󿐃
+
+# qo → y
+  f16v.10   qokchy 󿐝󿐔󿐢󿐌󿐏󿐗  ……  ykchy 󿐗󿐢󿐌󿐏󿐗
+  f19v.3    qotol 󿐝󿐔󿐣󿐔󿐚  ·  ytol 󿐗󿐣󿐔󿐚
+  f34v.1    qopchdy 󿐝󿐔󿐡󿐌󿐏󿐉󿐗  ……  ypchdy 󿐗󿐡󿐌󿐏󿐉󿐗
+  f45r.2    qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁  ……  ykaiin 󿐗󿐢󿐐󿐀󿐀󿐁
+  f51v.5    qokol 󿐝󿐔󿐢󿐔󿐚  ……  ykol 󿐗󿐢󿐔󿐚
+  f55r.2    qokar 󿐝󿐔󿐢󿐐󿐃  ……  ykar 󿐗󿐢󿐐󿐃
+  f58v.32   qokar 󿐝󿐔󿐢󿐐󿐃  ……  ykar 󿐗󿐢󿐐󿐃
+  f66v.7    qotchdy 󿐝󿐔󿐣󿐌󿐏󿐉󿐗  …  ytchdy 󿐗󿐣󿐌󿐏󿐉󿐗
+  f78r.8    qokedy 󿐝󿐔󿐢󿐆󿐉󿐗  …  ykedy 󿐗󿐢󿐆󿐉󿐗
+  f81v.11   qokeey 󿐝󿐔󿐢󿐆󿐆󿐗  ……  ykeey 󿐗󿐢󿐆󿐆󿐗
+  f82r.18   qokeey 󿐝󿐔󿐢󿐆󿐆󿐗  ·  ykeey 󿐗󿐢󿐆󿐆󿐗
+  f86v6.23   qokar 󿐝󿐔󿐢󿐐󿐃  ……  ykar 󿐗󿐢󿐐󿐃
+
+# s → -
+  f39v.3    saiin 󿐊󿐐󿐀󿐀󿐁  …  aiin 󿐐󿐀󿐀󿐁
+  f40v.11   schedy 󿐊󿐌󿐏󿐆󿐉󿐗  …  chedy 󿐌󿐏󿐆󿐉󿐗
+  f69v.1    sar 󿐊󿐐󿐃  ·  ar 󿐐󿐃
+  f78r.14   sor 󿐊󿐔󿐃  …  or 󿐔󿐃
+  f78v.31   sor 󿐊󿐔󿐃  …  or 󿐔󿐃
+  f79r.36   sol 󿐊󿐔󿐚  …  ol 󿐔󿐚
+  f80r.19   schcthy 󿐊󿐌󿐏󿐌󿐣󿐏󿐗  …  chcthy 󿐌󿐏󿐌󿐣󿐏󿐗
+  f81r.31   sol 󿐊󿐔󿐚  …  ol 󿐔󿐚
+  f83r.42   sol 󿐊󿐔󿐚  ·  ol 󿐔󿐚
+  f107v.3    sain 󿐊󿐐󿐀󿐁  ·  ain 󿐐󿐀󿐁
+  f108v.11   sain 󿐊󿐐󿐀󿐁  ……  ain 󿐐󿐀󿐁
+  f108v.33   sain 󿐊󿐐󿐀󿐁  ·  ain 󿐐󿐀󿐁
+
+# y → o
+  f17v.20   ykeey 󿐗󿐢󿐆󿐆󿐗  ·  okeey 󿐔󿐢󿐆󿐆󿐗
+  f23r.8    ykchy 󿐗󿐢󿐌󿐏󿐗  ……  okchy 󿐔󿐢󿐌󿐏󿐗
+  f33v.2    ytam 󿐗󿐣󿐐󿐄  ·  otam 󿐔󿐣󿐐󿐄
+  f43r.3    yty 󿐗󿐣󿐗  …  oty 󿐔󿐣󿐗
+  f43r.3    yty 󿐗󿐣󿐗  ·  oty 󿐔󿐣󿐗
+  f45r.10   yky 󿐗󿐢󿐗  ·  oky 󿐔󿐢󿐗
+  f58v.1    ypal 󿐗󿐡󿐐󿐚  ·  opal 󿐔󿐡󿐐󿐚
+  f72r1.12   ytey 󿐗󿐣󿐆󿐗  ·  otey 󿐔󿐣󿐆󿐗
+  f79r.31   ykeey 󿐗󿐢󿐆󿐆󿐗  ·  okeey 󿐔󿐢󿐆󿐆󿐗
+  f86v5.11   ytal 󿐗󿐣󿐐󿐚  …  otal 󿐔󿐣󿐐󿐚
+  f86v3.5    ytain 󿐗󿐣󿐐󿐀󿐁  ·  otain 󿐔󿐣󿐐󿐀󿐁
+  f99r.48   ykeol 󿐗󿐢󿐆󿐔󿐚  ·  okeol 󿐔󿐢󿐆󿐔󿐚
+
+# y → qo
+  f35v.4    ytchy 󿐗󿐣󿐌󿐏󿐗  ·  qotchy 󿐝󿐔󿐣󿐌󿐏󿐗
+  f36r.2    ytaiin 󿐗󿐣󿐐󿐀󿐀󿐁  ·  qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁
+  f39v.4    ykedy 󿐗󿐢󿐆󿐉󿐗  ·  qokedy 󿐝󿐔󿐢󿐆󿐉󿐗
+  f41r.10   ykedy 󿐗󿐢󿐆󿐉󿐗  …  qokedy 󿐝󿐔󿐢󿐆󿐉󿐗
+  f75v.17   ykain 󿐗󿐢󿐐󿐀󿐁  ·  qokain 󿐝󿐔󿐢󿐐󿐀󿐁
+  f78r.41   ykain 󿐗󿐢󿐐󿐀󿐁  ……  qokain 󿐝󿐔󿐢󿐐󿐀󿐁
+  f79v.31   ykeedy 󿐗󿐢󿐆󿐆󿐉󿐗  ·  qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗
+  f82v.18   ykeedy 󿐗󿐢󿐆󿐆󿐉󿐗  ·  qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗
+  f86v3.27   yteey 󿐗󿐣󿐆󿐆󿐗  ·  qoteey 󿐝󿐔󿐣󿐆󿐆󿐗
+  f90r1.8    ykeey 󿐗󿐢󿐆󿐆󿐗  ·  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗
+  f102r2.11   ykeey 󿐗󿐢󿐆󿐆󿐗  …  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗
+  f103v.24   ykeey 󿐗󿐢󿐆󿐆󿐗  …  qokeey 󿐝󿐔󿐢󿐆󿐆󿐗
+
+# - → s
+  f1v.10   chody 󿐌󿐏󿐔󿐉󿐗  ·  schody 󿐊󿐌󿐏󿐔󿐉󿐗
+  f27r.7    chey 󿐌󿐏󿐆󿐗  ……  schey 󿐊󿐌󿐏󿐆󿐗
+  f66v.11   aiin 󿐐󿐀󿐀󿐁  …  saiin 󿐊󿐐󿐀󿐀󿐁
+  f72v1.33   aiin 󿐐󿐀󿐀󿐁  ……  saiin 󿐊󿐐󿐀󿐀󿐁
+  f75v.12   ol 󿐔󿐚  ……  sol 󿐊󿐔󿐚
+  f78v.26   ol 󿐔󿐚  …  sol 󿐊󿐔󿐚
+  f90v1.3    ol 󿐔󿐚  …  sol 󿐊󿐔󿐚
+  f93r.11   al 󿐐󿐚  ·  sal 󿐊󿐐󿐚
+  f106v.19   ain 󿐐󿐀󿐁  ……  sain 󿐊󿐐󿐀󿐁
+  f114r.33   aiin 󿐐󿐀󿐀󿐁  ·  saiin 󿐊󿐐󿐀󿐀󿐁
+
+# s → d
+  f9r.9    saiin 󿐊󿐐󿐀󿐀󿐁  …  daiin 󿐉󿐐󿐀󿐀󿐁
+  f73v.22   saly 󿐊󿐐󿐚󿐗  …  daly 󿐉󿐐󿐚󿐗
+  f80r.25   sol 󿐊󿐔󿐚  …  dol 󿐉󿐔󿐚
+  f81v.3    saiin 󿐊󿐐󿐀󿐀󿐁  ·  daiin 󿐉󿐐󿐀󿐀󿐁
+  f82v.9    solshedy 󿐊󿐔󿐚󿐊󿐏󿐆󿐉󿐗  …  dolshedy 󿐉󿐔󿐚󿐊󿐏󿐆󿐉󿐗
+  f89r2.15   saiin 󿐊󿐐󿐀󿐀󿐁  …  daiin 󿐉󿐐󿐀󿐀󿐁
+  f93v.9    sar 󿐊󿐐󿐃  ·  dar 󿐉󿐐󿐃
+  f102r2.10   sol 󿐊󿐔󿐚  …  dol 󿐉󿐔󿐚
+  f111r.4    saiin 󿐊󿐐󿐀󿐀󿐁  ……  daiin 󿐉󿐐󿐀󿐀󿐁
+  f114r.24   sair 󿐊󿐐󿐀󿐃  …  dair 󿐉󿐐󿐀󿐃
+
+# - → y
+  f31r.11   keey 󿐢󿐆󿐆󿐗  …  ykeey 󿐗󿐢󿐆󿐆󿐗
+  f58r.2    tal 󿐣󿐐󿐚  ·  ytal 󿐗󿐣󿐐󿐚
+  f85r1.22   chedy 󿐌󿐏󿐆󿐉󿐗  …  ychedy 󿐗󿐌󿐏󿐆󿐉󿐗
+  f86v5.27   pchor 󿐡󿐌󿐏󿐔󿐃  ·  ypchor 󿐗󿐡󿐌󿐏󿐔󿐃
+  f86v3.3    taiin 󿐣󿐐󿐀󿐀󿐁  ·  ytaiin 󿐗󿐣󿐐󿐀󿐀󿐁
+  f86v3.3    taiin 󿐣󿐐󿐀󿐀󿐁  …  ytaiin 󿐗󿐣󿐐󿐀󿐀󿐁
+  f86v3.3    taiin 󿐣󿐐󿐀󿐀󿐁  ……  ytaiin 󿐗󿐣󿐐󿐀󿐀󿐁
+  f99r.41   pchol 󿐡󿐌󿐏󿐔󿐚  …  ypchol 󿐗󿐡󿐌󿐏󿐔󿐚
+
+# d → s
+  f2r.10   daiin 󿐉󿐐󿐀󿐀󿐁  ……  saiin 󿐊󿐐󿐀󿐀󿐁
+  f67r1.6    daiin 󿐉󿐐󿐀󿐀󿐁  …  saiin 󿐊󿐐󿐀󿐀󿐁
+  f76v.27   daiin 󿐉󿐐󿐀󿐀󿐁  ……  saiin 󿐊󿐐󿐀󿐀󿐁
+  f77r.47   dal 󿐉󿐐󿐚  …  sal 󿐊󿐐󿐚
+  f114r.33   daiin 󿐉󿐐󿐀󿐀󿐁  ……  saiin 󿐊󿐐󿐀󿐀󿐁
+
+# d → qo
+  f13r.5    dpchy 󿐉󿐡󿐌󿐏󿐗  ·  qopchy 󿐝󿐔󿐡󿐌󿐏󿐗
+  f45r.3    daiin 󿐉󿐐󿐀󿐀󿐁  ·  qoaiin 󿐝󿐔󿐐󿐀󿐀󿐁
+  f89r2.28   daiin 󿐉󿐐󿐀󿐀󿐁  ·  qoaiin 󿐝󿐔󿐐󿐀󿐀󿐁
+
+# o → d
+  f49v.40   oaiin 󿐔󿐐󿐀󿐀󿐁  …  daiin 󿐉󿐐󿐀󿐀󿐁
+  f78v.8    okedy 󿐔󿐢󿐆󿐉󿐗  ·  dkedy 󿐉󿐢󿐆󿐉󿐗
+  f101r.7    oaiin 󿐔󿐐󿐀󿐀󿐁  …  daiin 󿐉󿐐󿐀󿐀󿐁
+
+# qo → d
+  f5r.3    qoaiin 󿐝󿐔󿐐󿐀󿐀󿐁  ……  daiin 󿐉󿐐󿐀󿐀󿐁
+  f89r2.28   qoaiin 󿐝󿐔󿐐󿐀󿐀󿐁  ……  daiin 󿐉󿐐󿐀󿐀󿐁
+
+# y → d
+  f101v.23   yaiin 󿐗󿐐󿐀󿐀󿐁  ……  daiin 󿐉󿐐󿐀󿐀󿐁
+
+# d → o
+  f102v1.13   daiin 󿐉󿐐󿐀󿐀󿐁  …  oaiin 󿐔󿐐󿐀󿐀󿐁
+
+# s → o
+  f112v.6    saiin 󿐊󿐐󿐀󿐀󿐁  …  oaiin 󿐔󿐐󿐀󿐀󿐁
