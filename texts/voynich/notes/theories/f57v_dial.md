@@ -420,5 +420,8 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - -ai*n endings are rarer in the labels (7.4 %) than in the circle texts (11.0 %) and the whole MS (14.7 %).  
 - Small candidates:  
   - Label 29 is an -aiin word on two pages: f70v2 ykolaiin, f72v2 onaiin.  
-  - In the circle texts, aiin follows oteos 󿐔󿐣󿐆󿐔󿐊 4 times (plus oteeos aiin once). Elsewhere in the MS, oteos never stands before aiin. oteos itself is a zodiac word (17× there, 8× elsewhere).  
+  - oteos/oteeos 󿐔󿐣󿐆󿐔󿐊 is followed by aiin 8 times in the whole MS: 5 on the zodiac pages (f70r2.17, f70v2.32, f72r1.18, f72r2.6, f72r3.34), 3 elsewhere (f105r.16, f107v.2, f113r.6).  
+    (Corrected: an earlier line here said oteos never stands before aiin outside the zodiac; it does, 3 times.)  
+  - The other words after oteos are mostly a-words too: ar 2, al 2, alar 2, air, am, alal, arar, aly. So the slot after oteos looks like noun + a number-like ending.  
   - If aiin = 30, "oteos aiin" could be "… 30", a day count. Untested.  
+  - Further candidate: written smallest-first, 31 = Α + Λ = l + aiin = -laiin. The -laiin ending is 4.8× as common on the zodiac pages as elsewhere (1.43 % against 0.30 % of words). By contrast, -daiin (32) is half as common there (1.79 % against 3.71 %). Caveat: the zodiac labels are full of l stems (otal-, okal-), so this may be the stems, not 31.  
