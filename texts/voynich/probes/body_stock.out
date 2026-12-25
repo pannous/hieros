@@ -1,0 +1,21 @@
+Voynich, whole words                 35044 words,  7157 different ( 20%), once only 69% of them,  140 make half the text, top 10 13%, 10.24 bits per word
+without the front mark               35044 words,  5693 different ( 16%), once only 69% of them,   69 make half the text, top 10 16%, 9.43 bits per word
+without the ending                   35044 words,  4632 different ( 13%), once only 68% of them,   31 make half the text, top 10 34%, 8.39 bits per word
+body only                            35044 words,  3727 different ( 11%), once only 69% of them,   15 make half the text, top 10 45%, 7.51 bits per word
+Latin prose (Caesar)                 30880 words,  8373 different ( 27%), once only 61% of them,  399 make half the text, top 10 12%, 11.17 bits per word
+numbers 1-9,999, small ones commoner 30880 words,  5612 different ( 18%), once only 50% of them,   93 make half the text, top 10 26%, 9.57 bits per word
+numbers 1-9,999, evenly drawn        30880 words,  9548 different ( 31%), once only 15% of them, 2985 make half the text, top 10 0%, 13.03 bits per word
+
+Voynich, whole words                   signs   94  h1 3.87  h2 2.14  word length  5.0  distinct words 20.4%  start-end dependence 0.11
+   link across the space +0.179
+without the front mark                 signs   94  h1 3.84  h2 2.05  word length  4.5  distinct words 16.2%  start-end dependence 0.16
+   link across the space +0.130
+without the ending                     signs   38  h1 3.62  h2 2.29  word length  3.3  distinct words 13.2%  start-end dependence 0.17
+   link across the space +0.118
+body only                              signs   38  h1 3.51  h2 2.26  word length  2.9  distinct words 10.6%  start-end dependence 0.18
+   link across the space +0.083
+
+Choice of ending once the body is known: 1.81 bits; the next opening explains 0.025 of them (1.4%)
+   only -y against -n/-r/-l: 0.50 bits
+
+commonest bodies: k 󿐢 2660  -  2638  d 󿐉 1851  t 󿐣 1570  che 󿐌󿐏󿐆 1516  ch 󿐌󿐏 1299  kee 󿐢󿐆󿐆 1244  she 󿐊󿐏󿐆 1093  ke 󿐢󿐆 910  s 󿐊 832  sh 󿐊󿐏 567  te 󿐣󿐆 485  tee 󿐣󿐆󿐆 436  kch 󿐢󿐌󿐏 382  tch 󿐣󿐌󿐏 372  chee 󿐌󿐏󿐆󿐆 346  r 󿐃 316  l 󿐚 315  shee 󿐊󿐏󿐆󿐆 311  cth 󿐌󿐣󿐏 289  o 󿐔 244  kche 󿐢󿐌󿐏󿐆 219  pche 󿐡󿐌󿐏󿐆 219  cho 󿐌󿐏󿐔 218  tche 󿐣󿐌󿐏󿐆 205  ol 󿐔󿐚 205  sho 󿐊󿐏󿐔 200  cheo 󿐌󿐏󿐆󿐔 198  chckh 󿐌󿐏󿐌󿐢󿐏 170  q 󿐝 169

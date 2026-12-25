@@ -1191,6 +1191,29 @@ Probe: probes/ending_or_class.py + .out. Front marks taken off. After y 󿐗 the
 - It is weak where the body is only a gallows with its mark (qok 󿐝󿐔󿐢, ok 󿐔󿐢, ot 󿐔󿐣 38 / 37 %), and strong after e 󿐆 and ch 󿐌󿐏.  
 - For any reading: the link belongs to the writing or the sound at the join, not to the values or meanings of the words. A number code book, or any word-for-word code, needs a second rule on top. A word stem should be read without the ending as well as without the front mark.  
 - Still open: the direction. The ending may pick the next opening, or the writer may already know the next word and choose the ending to suit it. For the front mark the word before decides (facts.md → "The prefix follows the ending before it"); a stem's first sign is harder to see as a free choice, so there the ending may be the part that gives way.  
+- The main session tested it (probes/ending_choice.py, joining_form; spelled_numbers.md → "The ending looks ahead"): the choice of -y against -n/-r/-l goes with the next opening (+0.012 bits), hardly with the word before or the place in the line. **But the effect is small:** see the next section.  
+
+## ★ The ending is not just a joining form: the next word explains 1-3 % of it  
+Probe: probes/body_stock.py + .out. If front mark and ending were only spelling, the value of a word would sit in its body. What is left then?  
+
+| text | different words | words that make half the text | top 10 | bits per word |  
+|---|---|---|---|---|  
+| Voynich, whole words | 20 % | 140 | 13 % | 10.2 |  
+| without the front mark | 16 % | 69 | 16 % | 9.4 |  
+| without the ending | 13 % | 31 | 34 % | 8.4 |  
+| body only | 11 % | 15 | 45 % | 7.5 |  
+| Latin prose | 27 % | 399 | 12 % | 11.2 |  
+| numbers 1-9,999, small ones commoner | 18 % | 93 | 26 % | 9.6 |  
+| numbers 1-9,999, evenly drawn | 31 % | 2,985 | 0 % | 13.0 |  
+
+(35,044 Voynich words, 30,880 of the other texts.)  
+
+- **The choice of ending, once the body is known, holds 1.81 bits; the next opening explains 0.025 of them (1.4 %).** For -y against -n/-r/-l alone it is 0.012 of 0.50 bits, about 2.5 %. The link is real, but nearly all of the choice has another reason. So the ending most likely carries content (or grammar), and dropping it everywhere is wrong.  
+- By eye: the commonest bodies are k 󿐢, nothing at all, d 󿐉, t 󿐣, che 󿐌󿐏󿐆, ch 󿐌󿐏, kee 󿐢󿐆󿐆, she 󿐊󿐏󿐆. Fifteen of them make half the text. That is too poor for the words of a prose text, and poorer than small numbers.  
+- Taking front mark and ending off does not remove the link across the space: 0.18 → 0.08 bits (Latin 0.04). So it is not only in the endings.  
+- For the number idea: whole words, or words without the front mark, come nearest to a stock of numbers (69-140 words for half the text against 93); the body alone does not. But the Voynich lacks the steep top (13-16 % against 26 %).  
+- For the user's question about the few endings: a small set of endings that carries almost 2 bits per word looks like a **second small sign choice in every word** (a second digit, vowel, case …), not like decoration.  
+- Caveat: the list of endings is ours (-aiin, -ain, -al, -ar, -am, -ol, -or, -dy, -y); another cut moves the numbers.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
