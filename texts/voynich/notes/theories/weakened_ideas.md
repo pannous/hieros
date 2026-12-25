@@ -208,3 +208,8 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - By eye: f67v1 rim (12 labels) → ccgactgacgctgtba / gaaccaabscagbcnp / lcgcetgbulceiaop …; rays → strings like "mcbfssmbssmfbsfsf…", "osfeaeraeedefeerlel…". No word.  
 - Longest Latin words over the whole manuscript: 5–6 letters in every variant (manus, manuum, sumus, eorum, uirgo, dedit), and the shuffled-word control gives the same lengths (causam, currum, sabama). At chance.  
 - Weakens: word-to-letter readings by first, last or summed ring place.  
+
+## One letter per word space: ending + next opening on the ring (C, 2026-12-25, night shift)  
+- Test (`probes/verbose_letters.py --junction` → `verbose_junction.out`): each word space gives one letter, the ring place of the last sign of a word (before the stop y) combined with the first sign of the next (sum, or either difference); unshifted and shifted; lines both ways. f67v1 rays by eye, then the longest Latin words in all lines beside the same lines with the word order shuffled.  
+- By eye: the rays give 1–4 letters each (er, ra, f, e, uab, re, gel, arp, tcep …), no word. Longest over the corpus: 5–7 letters, once each (puellam f72r3.1, altare, aereas, eritis, cetera, ternum), and the shuffled control gives the same (stipula, uuluam, ibimus, parate, multae). At chance.  
+- Weakens: the junction letter (ending carried into the next opening) as a plain ring sum or difference.  
