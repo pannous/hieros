@@ -629,10 +629,9 @@ Measured (`probes/filler_choice.py`): how much of the choice disappears once the
 ## ★ f67v1, the sun wheel: 18 flames, but 17 texts  
 Looked at on the scan (`probes/data/f67v_full.jpg`, enlarged; the note of the main session: [f67v_17_rays.md](f67v_17_rays.md)).  
 
-**The sun has 18 flames.** Sixteen texts stand at the tip of one flame each. Ray 7 (pchodaiin 󿐡󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁) has two: one long flame drawn out to the foot of its 󿐡, and the next flame, of ordinary length, from whose end a **single thin line** runs to the same foot.  
-- Simplest reading: the painter drew 18 flames, the writer had 17 texts, and the spare flame was tied to ray 7. Then **17 is the number of the texts**, not an accident of the drawing. That is good for the user's 17.  
-- It weakens "ray 7 is the start": its special link is a repair. The 󿐡 could still mark a beginning.  
-- Other way round: 18 was meant and two flames belong to one text on purpose. The f57v ring also has 17 or 18 signs, depending on whether 󿑫 is one or two. A curiosity until something else supports it.  
+**The sun has 18 flames.** Sixteen texts stand at the tip of one flame each. Ray 7 (pchodaiin 󿐡󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁) has two: each has its own base and two edges, and each runs out in a single line to the foot of the 󿐡.  
+- Main session, looking at the same spot: one stretched flame with two edges. Enlarged again: between the two long lines there are two more edges, one belonging to each, so I keep two flames. Drawn so on purpose or to use up a spare flame: cannot be told.  
+- Main session: spare rays are common; f67r1 has about 16 spikes for 12 texts. So the number of flames means little. Texts set as rays: 12 on f67r1 and f68v2, 8 on f68r3, f68v1, f68v3; **17 only on f67v1**.  
 
 **Stars, counted again:** 3 3 2 2 2 2 3 2 1 2 2 2 2 3 4 2 2 after ray 1…17, 39 in all: the same as the main session in every gap (I had read its numbers before, so this is a check, not a blind count). The crowded lower left is clear when enlarged. voynich.nu says 1 to 3 stars per segment; the gap after ray 15 has 4.  
 - **Green stars: three, in the gaps after rays 13, 15 and 17**, every second gap. So between 13|14, 15|16 and 17|1, all in the part where the rays turn to a-words.  
@@ -654,6 +653,31 @@ Looked at on the scan (`probes/data/f67v_full.jpg`, enlarged; the note of the ma
 
 **Greek names in the user's list (17.md):** "Epilmon" and "Coph" look like **episimon** (the sign for 6) and **cophe** (the sign for 90), number signs that are no longer letters. Bede's table of Greek numerals has them; copies write epifimon, episinon, cophe, cosse, copin ([Hawk 2012](https://brandonwhawk.net/wp-content/uploads/2013/09/hawk-a-greco-latin-numerical-list-in-a-st-gall-fragment.pdf), pp. 39–42, read). So that list comes from a **table of Greek numbers**, not a plain alphabet. Episimon is Ϝ in place 6, the place where the ring has 󿐜 and seventeen_europe.md already suspects Ϝ.  
 - Bavarian copy to look at: Vienna, ÖNB 795, f. 19r, about 800, Greek alphabet with the number signs "correctly integrated" (Berschin, quoted by Hawk).  
+
+## Is the f57v ring a row of Greek numbers? 17 is no natural cut, 18 is  
+Order of Bede's table, read on the plate of St Gall 1395, p. 454a (9th c., [Hawk 2012](https://brandonwhawk.net/wp-content/uploads/2013/09/hawk-a-greco-latin-numerical-list-in-a-st-gall-fragment.pdf)):  
+
+| place | 1–5 | **6** | 7–9 | 10–17 | **18** | 19–27 |  
+|---|---|---|---|---|---|---|  
+| sign | Α Β Γ Δ Ε | **episimon** | Ζ Η Θ | Ι Κ Λ Μ Ν Ξ Ο Π | **cophe** | Ρ C Τ … 900 |  
+| value | 1–5 | 6 | 7–9 | 10–80 | 90 | 100–900 |  
+
+- **17 places reach Π = 80**, as the main session worked out. But the table has no cut there: it goes in nines, 9 ones, 9 tens, 9 hundreds. The natural ends are 9, 18 and 27.  
+- **18 would be a real end** (all ones and tens), and its last sign is cophe. The ring has 18 signs only if 󿑫 is split in two (17.md, the user).  
+
+**Shapes on the plate:** episimon (6) is a tall S; cophe (90) is a c joined to a long straight stem, like an open q; 900 is an arrow pointing up (other copies, search summary).  
+
+| our sign | place | like a number sign? |  
+|---|---|---|  
+| 󿐜 x | 6 | no: Λ with a bar, not an S |  
+| 󿑩 | 10 | no; Λ belongs to 12 in this table |  
+| 󿑪, 󿑫 | 13, 14 | no |  
+| 󿑀 | 17 or 18 | hardly: a Y with a short left arm. Cophe is closed to the left and has a long stem |  
+
+- **One thing worth keeping:** 󿐝 (q) does look like cophe (already in [ring_letters.md](ring_letters.md)), and the user's equation is 󿑀 = 󿐝 at the end of the ring. In an 18-place number row the last sign **is** cophe, the ancestor of Q. Two separate ideas meet there. It needs the split of 󿑫, and the shape of 󿑀 itself does not help.  
+- Against numbers as a whole: Isidore's list puts Λ at 9 (󿑩 = L 9 Λ) and C at 15 (line before 󿐅); the number table puts them at 12 and 20. The two best late hits of the ring get lost.  
+
+**Result:** as a row of Greek numbers the ring fits worse than as Isidore's 17 letters. Weakened; only the end sign stays interesting.  
 
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
