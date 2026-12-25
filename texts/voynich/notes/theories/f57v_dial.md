@@ -160,3 +160,9 @@ If ∟ is a borrowed L, the text should still spell 兩 "two" (also the weight �
 - Phonetics (C, numbers from the corpus and the Vulgate): Latin q is always followed by u, Voynich q by o (97.8 % of q-words are qo-), and o = U in the 17.md key → qo- = QU-. Isidore counts Q among the superfluous letters (with K), so it is missing from his 17, yet the ring closes with the q shape.  
 - q-words follow a -y word 73 % (all words 41 %), like the enclitic -que tied to the word before (arma virumque); the coupling vanishes across line breaks (facts.md).  
 - Size check, not yet a fit: q-words 15.2 % of words (24 % of hard-ended units); Vulgate et + -que 9.2 %, any qu-word 6.5 %. qo- would have to cover qui/quod/quam/quia or a syllable, not only "and".  
+
+## Innermost ring as weight rows: shuffle check (C, 2026-12-25, user's weight reading, probes/weight_ring.py)  
+Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13 16 9 12 15 2 7 6 2 4 14. 200,000 shuffles of the same 17 numbers:  
+- doubling row 1 2 4 8 16 in order: 1 in 34; tripling 1 3 9 in order: 1 in 6; both: 1 in 97; both + 2 4 8 side by side: 1 in 913 (chosen after seeing it, so optimistic).  
+- partial sums of the doubling row 1 3 7 15 are all present but not in order (7 after 15); tripling partial sums 4 (1+3), 12 (3+9), 13 (1+3+9) are present.  
+- Caveat: every number 1-15 is a sum of 1 2 4 8, so "fits a weight" is no evidence; only the order counts. s = 12 is an assumption (s is not on the outer ring).  

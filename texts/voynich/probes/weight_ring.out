@@ -1,0 +1,6 @@
+doubling 1 2 4 8 16 in order       ring: yes  shuffles:   2.91 %  (1 in 34)
+tripling 1 3 9 in order            ring: yes  shuffles:  16.71 %  (1 in 6)
+both rows in order                 ring: yes  shuffles:   1.03 %  (1 in 97)
+both, and 2 4 8 side by side       ring: yes  shuffles:   0.11 %  (1 in 913)
+partial sums 1 3 7 15 in order     ring: no   shuffles:   4.11 %  (1 in 24)
+1 first                            ring: yes  shuffles:   5.86 %  (1 in 17)
