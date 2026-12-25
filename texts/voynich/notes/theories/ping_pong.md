@@ -630,7 +630,7 @@ Measured (`probes/filler_choice.py`): how much of the choice disappears once the
 Looked at on the scan (`probes/data/f67v_full.jpg`, enlarged; the note of the main session: [f67v_17_rays.md](f67v_17_rays.md)).  
 
 **The sun has 18 flames.** Sixteen texts stand at the tip of one flame each. Ray 7 (pchodaiin 󿐡󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁) has two: each has its own base and two edges, and each runs out in a single line to the foot of the 󿐡.  
-- Main session, looking at the same spot: one stretched flame with two edges. Enlarged again: between the two long lines there are two more edges, one belonging to each, so I keep two flames. Drawn so on purpose or to use up a spare flame: cannot be told.  
+- Main session, looking at the same spot: one stretched flame with two edges. Enlarged again: between the two long lines there are two more edges, one belonging to each, so I keep two flames. **The user confirms two flames joined at the tip (2026-12-25).** Drawn so on purpose or to use up a spare flame: cannot be told.  
 - Main session: spare rays are common; f67r1 has about 16 spikes for 12 texts. So the number of flames means little. Texts set as rays: 12 on f67r1 and f68v2, 8 on f68r3, f68v1, f68v3; **17 only on f67v1**.  
 
 **Stars, counted again:** 3 3 2 2 2 2 3 2 1 2 2 2 2 3 4 2 2 after ray 1…17, 39 in all: the same as the main session in every gap (I had read its numbers before, so this is a check, not a blind count). The crowded lower left is clear when enlarged. voynich.nu says 1 to 3 stars per segment; the gap after ray 15 has 4.  
