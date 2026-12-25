@@ -61,6 +61,7 @@ SEMITIC = {  # written forms, masculine; Hebrew without niqqud, Arabic without v
                "thousands": ["ألف", "ألفان"] + [f"{u} آلاف" for u in "ثلاثة أربعة خمسة ستة سبعة ثمانية تسعة".split()],
                "unit first": True},
 }
+VOWEL_LETTERS = str.maketrans("", "", "יוהא")  # matres lectionis: Hebrew spelled as its consonant skeleton
 AND = "ו"
 AND_ARABIC = "و"
 
@@ -208,7 +209,10 @@ def main():
         spelled = [spell_semitic(language, n) for n in rng.choices(big, [1 / n for n in big], k=WORDS // 2)]
         drawn = " ".join(spelled)
         row(f"{language} 1-9999 in its script, 1/n", list(drawn))
-        row(f"{language} 1-9999, one word per number", list(" ".join(w.replace(" ", "") for w in spelled)))
+        whole = [w.replace(" ", "") for w in spelled]
+        row(f"{language} 1-9999, one word per number", list(" ".join(whole)))
+        if language == "Hebrew":
+            row("Hebrew 1-9999, one word, no vowel letters", list(" ".join(w.translate(VOWEL_LETTERS) for w in whole)))
         row(f"{language} 1-9999, random spaces", respaced(list(drawn), rng))
     row("Latin prose, one sign per syllable", syllable_signs("".join(latin())))
     row("Latin prose, onset + rest signs", syllable_signs("".join(latin()), halves=True))

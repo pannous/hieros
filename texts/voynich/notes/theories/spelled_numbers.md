@@ -185,7 +185,7 @@ Are the false-looking spaces spread over all word pairs or concentrated? (probes
 
 ## ★ Hebrew number words without vowel letters (night, 2026-12-25)  
 
-One Hebrew number (1-9,999, drawn log-uniformly) per word, the pieces run together. True spaces only, no false cuts. (Run inline; to be moved into spelled_numbers.py.)  
+One Hebrew number (1-9,999, drawn log-uniformly) per word, the pieces run together. True spaces only, no false cuts. (probes/spelled_numbers.py, "no vowel letters" row; junction measured separately.)  
 
 | text | signs | h2 | length | distinct | start-end | junction |  
 |---|---|---|---|---|---|---|  
