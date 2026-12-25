@@ -86,3 +86,6 @@ Partner's find: melodies in letters (GregoBase responsories, word = notes over o
 
 ## One Voynich word = one Chinese syllable (2026-12-25)  
 Chinese syllables written in letters show almost no link between the end of one syllable and the start of the next (`probes/syllable_contact.py`, share of the possible: pinyin 0.4 %, jyutping 0.3 %, kTang 0.7 %), while Voynich words show 5.8-7.0 %, like syllables inside Latin (8.6 %) and Bavarian (5.3 %) words, Tibetan 4.0 %. The Voynich link could still come from a cipher rule (ending carries into the next opening) laid over Chinese, or from tone sandhi written out; untested.  
+
+## The line-start marks y/d/s before ch/sh as a key sequence (ring order down the page) (2026-12-25)  
+The marks put before ch/sh words at line start (probes/line_marks.py, 522 lines: y 240, d 236, s 46) do not run in any order down a page: the next mark is equal in 46 % (marks shuffled within the page 44-50 %), steps yy 92, dy 75, dd 67, yd 57. With only three marks there is no sequence in which a ring order could show; d and y stand far apart on the ring (places 2 and 14), s is not on it. The mark leans weakly on the word's ending and the hand.  
