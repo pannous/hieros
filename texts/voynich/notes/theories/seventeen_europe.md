@@ -225,3 +225,13 @@ All signs have a home, ch/sh, eee and iin count as one letter. Eight random line
 - **Line before (shift):** chol/shol = SUA 582×, qol = TUA 142×, qo = TU 52×. About 1,200 words, seventh of 17.  
 - Both: hardly any E or I, clusters such as TTCS (chedy), no sentence.  
 - The shapes speak for the shift, the words slightly against it.  
+
+## Isidore's "next letter" cipher applied to the text (2026-12-25)  
+
+Result: no readable sentence, neither to the user's eye nor to Claude's. Weakened as a plain letter-for-letter cipher; the ring link itself is untouched.  
+
+- Shift alone, forwards and backwards (`probes/ring_isidore_cipher.out`): only short words, e.g. backwards 󿐝󿐚󿐉 qol = AUT. Other turns of the ring give as many or more word hits.  
+- Shift plus ordinary Latin handwriting, e = E, i strokes = I/N/M, final y = -US (`probes/ring_abbreviations.out`): 31 different Latin words, the most of the 17 turns (next 27), e.g. saiin NUM, raiin CUM, chaiin SUM, choty SUMUS, qoaiin TUUM. By word count other turns do better. The rules put -UM and -US there by themselves.  
+- Keeping only every 2nd or 3rd letter, or fixed letters of each word (`probes/ring_skip.out`): nothing readable. Every 3rd does a little better than every 2nd.  
+- Why it stays gibberish: words end almost only in y, n, r, l, so any one-to-one reading ends nearly every word in the same four letters.  
+- Still open: the ring wavers at places 9 (󿐠/󿐡) and 16 (󿐅/󿐌). With the shift these are I/Κ and S/C, two lines where the Latin and Greek letters differ. Idea: a composite sign = Latin and Greek letter merged. The Latin-Greek difference has not been tried as part of the cipher.  

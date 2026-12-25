@@ -1,0 +1,23 @@
+Latin: 59157 words of 3+ letters; Voynich 39018 words
+
+== e = S, forwards: 847 words read as Latin
+  SUA 650x TUA 142x SUB 22x UIR 11x SUM 7x TUI 7x SUI 5x UASA 2x UIS 1x
+  endings: -BR 17% -SR 16% -UP 16% -UA 14% -UC 13% -UG 2% -SU 2% -FR 2% -PC 2% -AR 1% -UN 1% -MR 1%
+  side note, by turn: 0:502 1:847 2:21 3:133 4:50 5:0 6:204 7:204 8:1 9:176 10:138 11:13 12:203 13:33 14:8 15:6 16:63
+
+== e = S, backwards: 235 words read as Latin
+  AUT 142x CUM 64x CUI 18x CUR 4x NUM 4x SUM 1x CUIUS 1x SUB 1x
+  endings: -SS 14% -UT 14% -US 7% -UB 7% -FU 7% -MU 6% -AU 5% -CU 3% -PU 3% -UN 2% -SF 2% -FR 2%
+  side note, by turn: 0:508 1:235 2:101 3:30 4:27 5:0 6:137 7:173 8:112 9:10 10:263 11:15 12:2 13:28 14:35 15:78 16:256
+
+== e = E, forwards: 876 words read as Latin
+  SUA 648x TUA 142x SUB 22x SEIR 13x UIR 11x SEM 10x SUM 7x TUI 7x TER 7x SUI 5x UASA 2x BENE 1x UIS 1x
+  endings: -BR 17% -UP 16% -UA 14% -UC 13% -ER 10% -SR 6% -UG 2% -FR 2% -PC 2% -AR 1% -UN 1% -EU 1%
+  side note, by turn: 0:512 1:876 2:123 3:381 4:29 5:11 6:1586 7:329 8:4 9:180 10:148 11:13 12:266 13:33 14:88 15:9 16:103
+
+== e = E, backwards: 282 words read as Latin
+  AUT 142x CUM 64x REM 36x CUI 18x NAUES 6x CUR 4x NUM 4x NUBES 2x REUS 2x SUM 1x RENES 1x ESAU 1x CUIUS 1x
+  endings: -UT 14% -ES 12% -US 7% -UB 7% -FU 7% -MU 6% -AU 5% -CU 3% -PU 3% -UN 2% -FR 2% -MS 2%
+  side note, by turn: 0:512 1:282 2:1367 3:62 4:111 5:14 6:198 7:33 8:277 9:10 10:273 11:15 12:6 13:326 14:60 15:151 16:95
+
+real Latin endings: -ET 9% -UM 8% -US 7% -IS 5% -IT 4% -IN 4% -AM 4% -EM 3% -NT 3% -ES 3% -UI 2% -OS 2% -TE 2% -ER 2% -ST 2% -ON 1% -IA 1% -UR 1% -AE 1% -UE 1%
