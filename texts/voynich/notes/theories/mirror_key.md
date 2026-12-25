@@ -1,0 +1,46 @@
+# The mirror key: shifted ring read backwards, filled by eye to the Latin letter shares (C, 2026-12-25)  
+
+**Short:** reading each word backwards with the shifted ring gives Latin-looking endings (cum, bus, cubus). Filling the missing Latin letters by eye on two whole pages (f44v, Currier A; f103r, Currier B) gives a key whose letter shares come close to Latin and whose commonest B words read **et**, **der**, **des**, **dem**. No sentence yet; the key was tuned on these two pages, so the hits may be made by the tuning.  
+
+Probe: `probes/mirror_page.py [folio]` → `probes/mirror_page_f44v.out`, `probes/mirror_page_f103r.out`. Each line is read right to left (backwards writing reverses the word order too), word by word and run together; Latin words of 4+ letters in the run are put in capitals to help the eye; a letter table (page % beside Vulgate %) closes each key.  
+
+## The steps (any word)  
+1. Drop a final 󿐗 y (stop mark), then the front mark (qo, q, o, y).  
+2. Read the rest backwards, the line from right to left.  
+3. Letters from the shifted ring (Isidore's line before), changed where the letter table showed a gap.  
+
+## The keys tried, in order (each step fills what the table showed missing)  
+
+| sign | ring (shifted) | filled 1 | filled 2 | filled 3 (best so far) |  
+|---|---|---|---|---|  
+| 󿐔 o | U | U | U | U |  
+| 󿐐 a | U | O | O | O |  
+| 󿐆 e | silent | E | E | an e-run = one E |  
+| 󿐏 h | silent | silent | silent | silent |  
+| 󿐢 k | F | T (F was overfull by what T lacked) | T | T |  
+| 󿐣 t | M | M | M | M |  
+| cth / ckh | S M / S F | – | T (bench gallows as one sign) | T |  
+| cph / cfh | S I | – | I | I |  
+| 󿐉 d | B | B | B | D (B overfull, D missing) |  
+| 󿐊 s, sh | N | N | R (the second r of the ring, place 12) | R |  
+| 󿐅 c, ch | S | S | S | S |  
+| 󿐚 l | A | A | A | A |  
+| 󿐃 r | C | C | C | C |  
+| 󿐀 i-run + 󿐁 n | P | P | IN | IN |  
+| 󿐄 m | G | G | G | G |  
+
+## What the best key gives  
+- f103r (B): qokey / okey / qokeey → **et**; shedy → **der**; chedy → **des**; qotedy → **dem**; qokedy / okedy → det. Line 4 read right to left: "aocodes mua a cods et et det det des"; line 7: "der a de duet et dera rr es inor".  
+- f44v (A): otar → cum, otody → dum, ytchear … → TAURI in the run, "inost r a" → NOSTRA across a word space (line 6), AURI, AUES (aves), cust, aut.  
+- Letter shares, f103r: E 17.6 % (Latin 10.9), O 10.8 (5.3), D 9.4 (3.2), T 12.3 (8.3) too high; U 5.0 (9.7), I 6.4 (11.7) too low; L, P, B, F missing. f44v: U and A too high, E too low.  
+
+## Against (keep in view)  
+- **Tuned on the test pages.** k = T, s = R and d = D were chosen to fill the table, not from the ring. Any key tuned this way will make some Latin-shaped strings.  
+- **der, des, dem, det come from one family.** The -edy words (shedy, chedy, qotedy, qokedy) reversed are always D-E + their opening, so whatever the openings map to gives a row of de- words. That is a single fact about Voynich B, not four hits. German articles beside Latin et would also be an odd mix.  
+- **et** comes from qokey/okey = T E reversed; it rests on k = T alone.  
+- The A and B pages pull e in opposite directions (E too low on f44v, too high on f103r).  
+
+## Next  
+- Read a third page, chosen at random, with the best key untouched (no new tuning) and look for et / de- / -um / -us by eye.  
+- Decide the o/a split by place in the word instead of by sign.  
+- Find L, P and B in the key: three Latin letters (8 % together) are still missing.  

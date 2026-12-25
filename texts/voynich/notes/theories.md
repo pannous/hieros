@@ -46,6 +46,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 ## f57v ring  
 - [lists of 17 in Europe](theories/seventeen_europe.md): Isidore's 17 Latin and 17 Greek letters; ten commandments + seven gifts or deadly sins (seam after 󿑩); tarot has no list of 17  
 - [sixteen](theories/sixteen.md): no list of 16 explains the inner f57v ring; geomancy and magic square weakened; lead: Vienna Cod. 2352 (Prague 1392/93) f. 95r, alphabet rings beside a fortune book with 16 kings  
+- [mirror key](theories/mirror_key.md): shifted ring read backwards, filled by eye to Latin letter shares; B words read et / der / des / dem; tuned on f44v and f103r, no sentence  
 - [letter mysticism](theories/letter_mysticism.md): Coptic treatise of 1393 on the letter shapes (Υ = descent to the dead and rising), Pachomius, Demotic table, Mandeville's Egyptian ABC, the ornate sign 󿑫  
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
 - [Chinese sets of 18](theories/eighteen_chinese.md): hou of a season, star names, yarrow oracle against the ring  
