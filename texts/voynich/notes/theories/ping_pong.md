@@ -869,8 +869,11 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 - **For the key (C):** at l|k, l|a, r|a and y|k/t a space in the transcription is no safe word border; try both, joined and apart.  
 - **No rule to close them** (main session, `probes/piece_rules.py`, last block): closing a doubtful space gives a word known elsewhere in 31–57 % of cases at these joins, but halves dealt at random, with the same end, opening and kind of space, do it just as often (r|a 56 against 53 %, l|k 56 against 58 %, y|t 34 against 34 %). A known joined word is therefore no proof that the space is false.  
 - **What this shows:** at these joins short pieces combine freely; many words exist simply because both pieces exist.  
-- **How free, against Latin? Provisional** (main session, `probes/piece_freedom.py`): in words of two pieces the first half fixes 0.5 % of the second, in two-syllable words of the Latin Bible 10 % (5163 words each).  
-  - Flaw: the control keeps the last sign of the first half. Where that half is just l, r or y, this fixes the whole half, so the link must be near zero. The commonest pairs are of this kind (l + chedy, r + aiin). A run with first halves of two or more signs, the same cut for Latin, has to decide; until then no verdict on "a piece is no Latin syllable".  
+- **How free, against Latin?** (main session, `probes/piece_freedom.py`): words of two pieces with a first half of two or more signs, against two-syllable words of the Latin Bible, 2431 running words each. The first half fixes 3.3 % of the second in the Voynich, 27 % in Latin; with the signs at the join kept, 0.4 % against 7.5 %. So on running text the halves hang together about 8 times less than Latin syllables.  
+  - An earlier run also took first halves of one sign (l, r, y), where the control must give zero; it is replaced by this one.  
+  - Different words counted once: no answer, nearly every pair is then found only once.  
+  - The commonest pairs look like stem + ending: kal, dal, tal, ar + y, dy, al.  
+  - **Limit:** Latin syllables are not the right partner for stem + ending. A Latin stem with its case ending is also fairly free. Open until Latin is cut that way; only then "unlike Latin" is fair.  
 - **The ending reaches only the start of the next word** (main session, `probes/shift_reach.py`, words without prefix): sign 1 0.16 bits, sign 2 0.10, sign 3 0.06, sign 4 0.04, last sign 0.01. That speaks against a cipher where the word before shifts every letter of the next one, and for a joining rule at the opening.  
 
 ## Two consonant series  
