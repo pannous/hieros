@@ -25,7 +25,10 @@ ring place 12 (the second r of the ring, drawn differently), a final y/dy as the
 the ring, shifted and unshifted. Read by eye only.
 --line-carry: the shift crosses the line break: the line above sets the table of the next line, by the ring place of
 the first sign of the word above (the nearest written sign) or of the last sign of the line above; either the first
-word or the whole line is read with it; vowels plain, the rest from the ring. Read by eye only."""
+word or the whole line is read with it; vowels plain, the rest from the ring. Read by eye only.
+--ring-step: inside a word each sign is read by its ring distance from the sign before it (Alberti's disk turned by
+the last sign), the first sign by its own place; e, h, i as marks; forwards and backwards distance, plain and one
+letter back (Isidore's line before). Read by eye only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -269,6 +272,29 @@ def line_carry():
                     above = words
 
 
-MODES = {"--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+def all_ring_places(word):
+    """ring places of every sign that has one, o/a included (place 0)"""
+    return [ISIDORE.index(SCHEMA_UNSHIFTED[s]) for s in schema_spell(word, {})
+            if s not in "ehi" and len(SCHEMA_UNSHIFTED.get(s, "")) == 1 and SCHEMA_UNSHIFTED[s] in ISIDORE]
+
+
+def ring_step_spell(word, direction, back):
+    places = all_ring_places(word)
+    steps = places[:1] + [direction * (b - a) for a, b in zip(places, places[1:])]
+    return "".join(ISIDORE[(step - back) % len(ISIDORE)] for step in steps).lower() or "·"
+
+
+def ring_step():
+    for direction_name, direction in (("forwards", 1), ("backwards", -1)):
+        for back_name, back in STARTS.items():
+            print(f"\n# ring distance {direction_name}, letters {back_name}")
+            for title, folio, numbers in SCHEMA_LISTS:
+                print(f"\n## {title}")
+                for number, locus, words in lines(folio, numbers):
+                    if len(words) <= 20:
+                        print(f"{number:3} {' '.join(ring_step_spell(w, direction, back) for w in words):45} {' '.join(words)}")
+
+
+MODES = {"--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
