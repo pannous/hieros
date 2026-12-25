@@ -44,6 +44,7 @@ def main():
             if len(p) > 2:
                 comparisons["line 3 vs line 2 (same paragraph)"] = (p[2], p[1])
                 comparisons["line 3 vs first line of another paragraph"] = (p[2], rng.choice(others)[0])
+                comparisons["line 3 vs a middle line of another paragraph"] = (p[2], rng.choice(rng.choice(others)[1:]))
             for name, (words, other) in comparisons.items():
                 hit, n = rate(words, other)
                 totals[name][0] += hit
