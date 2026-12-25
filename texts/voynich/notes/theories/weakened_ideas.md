@@ -386,3 +386,12 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
   - The label repeats there are (ykey on Dec. 26 and 29, otaly twice in Nov.) fall on different syllables.  
   - Caveat: ZL order need not be day order.  
 - Prior art: Nick Pelling proposed a Cisiojanus crib for the zodiac pages (ciphermysteries.com, 2009-12-17, "Voynich Cisioianus cipher crib…?").  
+
+## Spaces at random positions (night shift, 2026-12-25, probes/junction_spacing.py)  
+- Measure: junction information, the mutual information of the last sign of a word and the first sign of the next, within a line, above shuffled word order.  
+  - Voynich +0.180 bits (reproduces the +0.178 in facts.md); Latin with its own spaces +0.037.  
+  - With spaces at random: Latin +0.52, Hebrew numbers +1.70, Italian numbers +1.52.  
+- So Voynich spaces are not random. The "random spaces" versions of the spelled-number model (spelled_numbers.md) put far too much information across the spaces; their good fit on the other measures does not carry over to this one.  
+- Calibration: Latin prose with extra false spaces reaches the Voynich value when about a third of all spaces are false cuts (11 % → +0.067, 20 % → +0.099, 27 % → +0.127, 34 % → +0.166).  
+  - The carry-over between words is about as strong as if roughly one Voynich space in three fell inside a word.  
+  - This fits the known unreliable spaces (lone s / r detached from the next word).  

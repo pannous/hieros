@@ -112,3 +112,8 @@ First 150,000 characters of each text, compressed with xz -9e and bzip2 -9, the 
 - The "10 bits per word" is only the word-frequency entropy, with every word counted on its own. Real compressors also pay for storing the vocabulary, so on a text this short they give more bits per word than that; they are not a better estimate of the content.  
 - Per character, the Voynich compresses almost exactly like Latin prose (2.31 against 2.25 bits). Our number texts compress almost three times better (0.82-0.83). Over the long range, the Voynich has as much variety as real prose, and much more than numbers drawn at random.  
 - This counts against plain number lists. It says nothing yet about numbers mixed with names or other words. Next: test number text with some content mixed in.  
+
+## Random spaces fail the junction test (probes/junction_spacing.py)  
+- With spaces at random, the last sign before a space tells far too much about the first sign after it: 1.5-1.7 bits for the number texts, against 0.18 for the Voynich.  
+- Voynich spaces are mostly real word boundaries; roughly one in three false would explain the 0.18 (calibrated on Latin).  
+- So the random-spaces rows above are too generous. The number model needs spaces at its own boundaries, plus about a third false cuts.  
