@@ -693,7 +693,7 @@ Order of Bede's table, read on the plate of St Gall 1395, p. 454a (9th c., [Hawk
 
 The main session found the same for the whole text of a ray (8 of 17, usual 6). Weakened: the two pages share the number 17 and the word dairal 󿐉󿐐󿐀󿐃󿐐󿐚, but the ring does not label the rays by their first or last sign.  
 
-**Misreading in voynich.eva.txt:** ray 9 begins with ykeeo 󿐗󿐢󿐆󿐆󿐔, not ykeey; the scan shows a closed circle at the end, and voynich.zl3b.txt and the v101 file agree. So "rays 5, 9 and 11 have the same shape" holds only for 5 and 11.  
+**Misreading in the 2017 transcription (backup/voynich.eva.2017.txt):** ray 9 begins with ykeeo 󿐗󿐢󿐆󿐆󿐔, not ykeey; the scan shows a closed circle at the end, and voynich.zl3b.txt and the v101 file agree. So "rays 5, 9 and 11 have the same shape" holds only for 5 and 11.  
 
 ## Coloured stars mark no words; but 17 labelled stars have a drawn centre  
 Looked at on [Yale's full-size scans](https://collections.library.yale.edu/catalog/2002046) of f67r to f69r, by eye, with a search for green and blue paint.  
