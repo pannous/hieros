@@ -131,6 +131,42 @@ From Beck 2021; the shelfmarks are his, the manuscripts themselves not seen.
 - **ADAM as four quarters** (Clm 641): the name is made from the Greek names of the four directions, Anatole, Dysis, Arctos, Mesembria; its letters count 1 + 4 + 1 + 40 = 46. So a page of strange alphabets can carry a fourfold division of the world. Possible model for a ring written four times (inference; no ring on that page).  
 - **Prague herbal:** its rune alphabet is not shown in Beck; it needs Beckers 1984, pp. 139–145.  
 
+## ★★ Several ciphers mixed inside one word  
+- **Sloane 475, ff. 111–112** (as printed by Hindley, notes 36–38):  
+  - "kn kllb dif" = in illa die: next letter only.  
+  - "Adkxρω te pxxm per deuµ xkxxm" = Adiuro te ouum per deum uiuum: next letter for vowels, Greek ρ = r, µ = m, and ω for o.  
+  - "c::ρNkc" = testa cornis (the c- word is cornis), "⋮n⋮µ⋮c::c" = inimicos: three dots = i, four dots = o, µ = m, c = s (Greek round sigma).  
+  - So yes, **the systems are mixed inside one word**. Certain Greek letters: ρ, µ, ω, c = s. ω is outside Isidore's 17. The article gives no key and no full list, so all 17 cannot be claimed.  
+- **Paris, BnF lat. 2772, f. 62v** (10th c.): one poem mixes four systems: next letter, Greek capitals, Greek small letters, dots for vowels (Bischoff 1954, p. 22).  
+- **Berlin, Phill. 1664, f. 2r** (11th c.): Greek letters with dots for the vowels (same page).  
+- **Limit:** Bischoff calls Greek letters as a cipher common in Carolingian times and "relatively rare" in the later Middle Ages. He says the frequent school use of ciphers ends in the 12th c. No 15th-c. case of Greek + dots found.  
+- **Single systems in later recipes:** dots for vowels in Berlin, Lat. fol. 88, f. 59v (14th/15th c.); next letter in BnF NAL 693, f. 191r (14th c., cbsfxm = caseum), in Augsburg III.2.8° 34 (before 1511, mfchhn = machen) and in the Tegernsee Liber illuministarum, Cgm 821 (about 1500, ckeipog; the last three from Ivanov 2018).  
+
+## ★ A filler cipher taught in St Gallen, 15th c.  
+- **Gallus Kemly**, monk of St Gallen (died 1481), lists eight ways of secret writing in Zürich C 101 (shelfmark is our inference). The first is "vocalizatio": after every vowel put b and the same vowel again. **Ave Maria = "Abavebe mabaribiaba"**, "also in German" (Bischoff no. 6b).  
+- **In use:** Wolfenbüttel 727 Helmst., f. 153 (14th/15th c.): "Apassit ipin pripincipiopo" = Assit in principio, with p.  
+- His others: b, f, k … for vowels; 1–5 for vowels; dots; p with one to five strokes; alphabet reversed; syllables shuffled.  
+- **Why it matters:** filler with a rule, near in place and time. It makes long, repetitive words out of ordinary text.  
+- **Test** (`probes/filler_syllable.py`): the trace is one sign standing between two equal signs. In Latin so treated, b has equal neighbours in 97 % of cases (chance 21 %). In the Voynich no sign does: 3.7 % over all signs against 5.7 % by chance; fuzzy 13.3 against 15.7. The commonest case, EVA r in ara and oro, is at chance: 27.1 against 27.4.  
+- **So** this exact form is weakened. Filler that does not copy the vowel, or that sits at the start or end of a word, is not touched by the test.  
+
+## ★ An invented alphabet built from five vowel shapes (Clm 644)  
+- **Heinrich Zolner, Munich Clm 644, ff. 51v–52r** (15th c.): trials of his own cipher. The vowels are point, line, angle up, circle, angle down. Each consonant is **the shape of the vowel before it in the alphabet, with something attached** (Bischoff no. 73). Images not seen.  
+- That gives five families (our inference): a b c d / e f g h / i k l m n / o p q r s t / u x y z.  
+- **Parallel:** Cham's Curve-Line System finds Voynich signs built as a base stroke plus an attachment. Zolner shows a 15th-c. inventor doing just that, with the alphabet as the order of the families.  
+- **Prediction to test:** each base shape has one plain sign that is a vowel, and the signs with attachments on it are the consonants following it. The plain curve 󿐆 (EVA e) would be a vowel, and so would the plain line 󿐀 (EVA i).  
+
+## ★ Cpg 597: three invented alphabets in one Bavarian notebook, 1426  
+- **Heidelberg, Cpg 597, "Alchymey teuczsch"**, dated 1426, East Bavarian, Passau area. Several invented alphabets with keys in the book itself, used for substances and quantities inside plain German recipes; a few whole passages.  
+- Only the alchemy is in cipher; medicine and astrology are in clear.  
+- Simple substitution: own signs for ch and sch, two forms of s (inside and at the end). Broken by Wattenbach in 1869. The recent reading of about 1,010 words is by an AI and unreviewed.  
+- Shapes seen by eye in key B: an 8 for b, a 2 for c, a 9 for o, two loops on a stem for t. Such signs were at hand in Bavaria within the Voynich's vellum dates. Shape alone says nothing about sound.  
+- Bischoff (nos. 70–71) says two alphabets, also mixed with each other.  
+
+## Whole books in cipher (Bischoff)  
+- Vienna 1134 (12th c.): 89 leaves, a lectionary, capital and small cipher alphabets. Paris NAL 635 (Italian, 15th c.): the whole book except contents list, title and end, in lines and circles (Fontana's Secretum).  
+- So a whole book in invented signs has little known company. Bischoff left the Voynich out as probably post-medieval, before the vellum was dated.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
@@ -173,3 +209,7 @@ From Beck 2021; the shelfmarks are his, the manuscripts themselves not seen.
 - Macer Floridus, De viribus herbarum: https://la.wikisource.org/wiki/De_viribus_herbarum  
 - Circa instans, wording of the entries: https://dialnet.unirioja.es/descarga/articulo/2874466.pdf  
 - Heidelberg, Cpg 182–303: http://archiv.ub.uni-heidelberg.de/volltextserver/8469/1/codpalgerm_bd2.pdf  
+- Bischoff, Übersicht über die nichtdiplomatischen Geheimschriften des Mittelalters (MIÖG 62, 1954): http://www.mgh-bibliothek.de/dokumente/b/b023446.pdf (read by OCR, key passages checked on the page images)  
+- Ivanov 2018, vowel ciphers in recipes: https://tronsky.iling.spb.ru/static/tronsky2018_01.pdf  
+- Cpg 597: https://handschriftencensus.de/10300 ; images https://digi.ub.uni-heidelberg.de/diglit/cpg597 ; Lang 2024 https://sarahalang.com/assets/pdf/publ/slang2024-histocrypt.pdf ; AI reading https://cyphersolver.com/heidelberg597.html  
+- Kemly's Zürich C 101 on e-codices (from a search summary): https://www.e-codices.ch/en/search/?iCurrentPage=1&sQueryString=&sSearchField=fullText&sSortField=score&aSelectedFacets%5Bdecoration_facet%5D%5B%5D=schematic  

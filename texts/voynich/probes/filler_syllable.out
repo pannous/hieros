@@ -1,0 +1,51 @@
+one letter per sign: {'iin': 'N', 'in': 'M', 'ch': 'C', 'sh': 'S', 'cth': 'T', 'ckh': 'K', 'cph': 'P', 'cfh': 'F'}
+
+Voynich: all middles, equal neighbours 3.7 %, by chance 5.7 %
+  T     412    9.0 %  chance   6.6 %   oTo 24, eTe 11, yTy 2
+  K     679    8.1 %  chance   7.7 %   eKe 31, oKo 22, yKy 2
+  s     259   11.2 %  chance  10.1 %   ese 17, asa 5, oso 5
+  h     245    1.6 %  chance   1.4 %   oho 2, yhy 1, tht 1
+  r    1028   27.1 %  chance  27.4 %   ara 188, oro 85, yry 3
+  f     230    7.8 %  chance   9.4 %   ofo 17, CfC 1
+  p     746    7.2 %  chance   8.0 %   opo 40, CpC 14
+  y     416    7.0 %  chance  11.0 %   dyd 18, tyt 5, SyS 2
+
+Voynich, fuzzy: all middles, equal neighbours 13.3 %, by chance 15.7 %
+  s     259   34.4 %  chance  27.4 %   osa 38, ese 17, ysa 9
+  h     245    4.5 %  chance   4.7 %   ohy 3, oho 2, ahy 2
+  r    1028   70.5 %  chance  71.0 %   ara 188, ora 177, aro 98
+  f     230   27.0 %  chance  29.3 %   ofa 27, ofo 17, ofy 8
+  p     746   25.3 %  chance  26.3 %   opa 88, opo 40, opy 28
+  T     412   26.9 %  chance  28.8 %   oTy 66, oTo 24, eTe 11
+  l    2827   32.9 %  chance  33.4 %   aly 192, ola 167, oly 164
+  y     416    7.0 %  chance  12.0 %   dyd 18, tyt 5, SyS 2
+
+Latin: all middles, equal neighbours 6.4 %, by chance 8.8 %
+  O    6423   12.2 %  chance   8.0 %   NON 529, POP 145, ROR 62
+  L    3621   16.4 %  chance  13.3 %   ILI 305, ULU 162, ELE 76
+  X     538   30.9 %  chance  19.0 %   IXI 83, EXE 78, UXU 4
+  H     532   19.4 %  chance   9.3 %   IHI 63, EHE 22, AHA 18
+  F     434   20.3 %  chance  13.1 %   IFI 78, EFE 9, AFA 1
+  Q     620    0.0 %  chance   0.0 %   
+  M    2710   11.5 %  chance  12.7 %   IMI 108, OMO 69, AMA 65
+  G    1347    9.1 %  chance  15.0 %   EGE 71, IGI 31, UGU 13
+
+Bavarian: all middles, equal neighbours 3.1 %, by chance 5.8 %
+  S    2984    4.0 %  chance   3.9 %   ESE 111, TST 5, ISI 2
+  P     747    4.1 %  chance   4.8 %   RPR 26, EPE 4, OPO 1
+  H    2319    6.9 %  chance   7.3 %   EHE 149, CHC 7, SHS 3
+  B     887   20.2 %  chance  21.4 %   EBE 170, IBI 5, ABA 2
+  F     669    2.5 %  chance   4.2 %   EFE 12, LFL 3, RFR 2
+  O    2689    2.0 %  chance   2.5 %   TOT 44, MOM 3, ROR 2
+  W     504    9.3 %  chance  12.5 %   EWE 43, SWS 4
+  K     466    3.2 %  chance   6.9 %   EKE 12, RKR 2, UKU 1
+
+Latin with filler: all middles, equal neighbours 33.5 %, by chance 23.2 %
+  B   77952   97.3 %  chance  21.4 %   EBE 20306, IBI 18715, UBU 15851
+  L    3621   16.4 %  chance  13.3 %   ILI 305, ULU 162, ELE 76
+  X     538   30.9 %  chance  19.0 %   IXI 83, EXE 78, UXU 4
+  H     532   19.4 %  chance   9.3 %   IHI 63, EHE 22, AHA 18
+  F     434   20.3 %  chance  13.1 %   IFI 78, EFE 9, AFA 1
+  Q     620    0.0 %  chance   0.0 %   
+  M    2710   11.5 %  chance  12.7 %   IMI 108, OMO 69, AMA 65
+  G    1347    9.1 %  chance  15.0 %   EGE 71, IGI 31, UGU 13
