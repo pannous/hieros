@@ -1,12 +1,13 @@
 # Sixteen: background for the f57v rings  
 
 **No list of 16 that I found explains the order of the inner f57v ring: it is not a magic square, and it gives no  
-geomantic chart or known figure order. The two leads worth keeping are the start 1 2 4 8 (the four one-dot figures of  
-geomancy, or the four weights that weigh up to a pound) and a fortune book with 16 kings, lettered wheels and rings of  
-alphabets, copied in Prague in 1392/93.**  
+geomantic chart or known figure order. The best parallel is now a letter circle in Vienna Cod. 2352 (Prague, 1392/93),  
+seen on the scan: a ring of letters in order next to a ring of numbers out of order and with repeats, so the inner f57v  
+ring could be a table of values for the 17 outer signs.**  
 
 Marks: **[C]** checked in the source named, **[S]** seen only as a search excerpt or quoted by someone else,  
-**[M]** from memory, **[I]** my own inference or arithmetic. Probe: `probes/sixteen_geomancy.py` + `.out`.  
+**[M]** from memory, **[I]** my own inference or arithmetic. Probes: `probes/sixteen_geomancy.py` and  
+`probes/sixteen_cod2352.py`, each with `.out`.  
 
 ## The ring  
 
@@ -135,19 +136,86 @@ Vienna, ÖNB Cod. 2352, made for King Wenceslas IV in Prague, 1392/93 **[C]** ca
 
 - ff. 84r–85v: circles and tables with letters for casting lots.  
 - ff. 86v–92r: twelve spheres of twelve sections; ff. 92v–95r: the 16 kings in medallions.  
-- **f. 95r: a circle of rings, the two outer ones labelled "maius alphabethum", the two inner ones "minus  
-  alphabethum".**  
-- ff. 95v–96r: circles of numbers and letters that tell fate from a person's name.  
+- f. 95r: under the 16th king, the letter circle with a "greater" and a "lesser" alphabet.  
+- ff. 95v–96v: how to tell fate from the letters of a name.  
 
 The catalogue also points to item 20 of Kraków BJ 793 for this text, the same book that is said to hold the planet  
 squares **[I]** from its reference; worth checking.  
 
-**For:** right time and region, 16, wheels, and letters used as pointers instead of as text. A "greater" and a "lesser"  
-alphabet in concentric rings is the closest thing I found to f57v, where a ring of 17 signs stands around another row  
-of nearly the same signs.  
-**Against:** I have read only the catalogue and an article, not seen the page. Nothing there is known to repeat a row  
-of signs four times, and nothing pairs 16 with 17.  
-**Next step:** look at f. 95r and ff. 95v–96r of Cod. 2352 and copy the letters of each ring.  
+### What the scan shows (canvas 193 = f. 95r, looked at in full size) **[C]**  
+
+It is **not** a secret or special alphabet. It is a "sphere of life and death", an ordinary medieval fortune circle: add  
+up the numbers of a name and look up the rest in the middle. Images: `probes/data/cod2352_f95r.jpg`, `…_circle.jpg`,  
+`…_rings.jpg` (unrolled). Transcription: `probes/sixteen_cod2352.py` + `.out`.  
+
+- Four rings, from outside: blue numbers, black letters ("Istud est maius alphabetum"); blue numbers, black letters  
+  ("Istud est minus alphabetum").  
+- Both alphabets have the **same 23 letters in normal order**, once each. They differ only in the numbers.  
+- Start: just right of the top, after the blue title. Direction: clockwise, letter feet to the centre.  
+- Drawn differently: the first letter is touched with yellow, and in the outer alphabet it is a capital A. s is the  
+  long ſ in both. No letter is doubled, missing or strange.  
+
+| | a | b | c | d | e | f | g | h | i | k | l | m | n | o | p | q | r | s | t | v | x | y | z |  
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|  
+| maius | 3 | 3 | 28 | 24 | 25 | 3 | 7 | 6 | 15 | 16 | 21 | 23 | 16 | 9 | 13 | 21 | 12 | 9 | 9 | 15 | 15 | 6 | 3 |  
+| minus | 3 | 3 | 22 | 24 | 15 | 3 | 7 | 6 | 11 | 16 | 22 | 13 | 15 | 8 | 13 | 20 | 13 | 9 | 9 | 5 | 6 | 3 | 4 |  
+
+- The middle holds the numbers 1–30 in six boxes (24 and 25 are missing, 14 and 15 stand twice), from "cito surgit" (gets up soon) to "moritur cito" (dies soon).  
+- Next page (f. 95v): add up the letters of the names of two fighters, divide by nine, compare the rests. F. 96v lists  
+  who wins: "unum et duo, duo vincunt". The catalogue speaks of circles on ff. 95v–96r; there are none, only f. 95r  
+  shining through.  
+
+### Compared with f57v, by eye  
+
+| | Vienna f. 95r | f57v outer ring | f57v inner ring |  
+|---|---|---|---|  
+| signs | 23 letters | 17 | 17 + 󿐐󿐀󿐀󿐁 aiin, then words |  
+| copies of the row | 1 per alphabet | 4 | 1 |  
+| order | a–z | fixed row | mixed |  
+| repeats | letters none; numbers yes (3 four times) | 󿐃 r in slots 4 and 12 | 󿐚 l three times, 󿐃 r twice |  
+
+**New idea [I]: the inner ring is the number ring of the outer one.** Leave out 󿐐󿐀󿐀󿐁 aiin and it has exactly 17 signs,  
+one for each outer sign, as in Vienna: letters in order, their numbers mixed and with repeats.  
+
+| slot | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |  
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|  
+| outer | 󿐔 | 󿐚 | 󿐉 | 󿐃 | 󿐛 | 󿐜 | 󿐢 | 󿐄 | 󿐠 | 󿑩 | 󿐣 | 󿐃 | 󿑪 | 󿑫 | 󿐗 | 󿐌 | 󿑀 |  
+| EVA | o | l | d | r | v | x | k | m | f | @169 | t | r | @170 | @171 | y | c | @172 |  
+| inner | 󿐔 | 󿐛 | 󿐚 | 󿐃 | 󿐄 | 󿐉 | 󿑪 | 󿐌 | 󿐠 | 󿐊 | 󿐗 | 󿐚 | 󿐢 | 󿐜 | 󿐚 | 󿐃 | 󿑫 |  
+| EVA | o | v | l | r | m | d | @170 | c | f | s | y | l | k | x | l | r | @171 |  
+| value | 1 | 5 | 2 | 4 | 8 | 3 | 13 | 16 | 9 | 12 | 15 | 2 | 7 | 6 | 2 | 4 | 14 |  
+
+**For:** it explains why the inner row is out of order and repeats signs, which no list of 16 does. Slots 1, 4 and 9  
+keep their own number (󿐔 o, 󿐃 r, 󿐠 f) (about one would by luck). Such circles are common in medical and star books of the time **[M]**.  
+**Against:** in Vienna each number stands right beside its letter; on f57v a ring of words lies between the two rings,  
+the quarter row is written four times and the inner row once. 󿐐󿐀󿐀󿐁 aiin must be left out by hand. The Vienna numbers go  
+up to 28 and do not match these: no value row in this circle resembles 1 5 2 4 8.  
+**Next step:** compare the row 1 5 2 4 8 3 13 16 9 12 15 2 7 6 2 4 14 with the number rows of other such spheres  
+(Apuleius, Pythagoras, Petosiris); there are many versions with different numbers **[M]**.  
+
+### The 16 questions and the 16 kings **[C]** scan  
+
+- **Questions, ff. 84r–85v.** The 16 questions are found by **two letters out of 8**: A G B D and E Z O and a fourth,  
+  round letter that looks like a T (or U). That is a real 4 × 4 grid. F. 84r sorts the questions by the second letter,  
+  f. 84v by the first, four to a circle:  
+
+  | | E | Z | O | T |  
+  |---|---|---|---|---|  
+  | A | 1 | 5 | 9 | 13 |  
+  | G | 2 | 8 | 10 | 16 |  
+  | B | 3 | 6 | 12 | 14 |  
+  | D | 4 | 7 | 11 | 15 |  
+
+  The red numbers 1–16 are later, probably by the 16th-century hand that wrote the notes on f. 83v **[I]**. In circle  
+  order f. 84v gives 1 5 13 9 | 2 8 16 10 | 3 6 12 14 | 4 7 11 15. It starts 1 5 like the inner ring, then they part.  
+  A B G D E Z looks like the Greek or Arabic number order 1 2 3 4 5 7 **[I]**.  
+- **Kings, ff. 92v–95r.** They have **no numbers and no letters**. They are named only by country, and stand three to a  
+  page from top to bottom: Turks, Spain, India | England, Scotland, Armenia | Nubia, Cyprus, Babylon | France, Tartars,  
+  Sicily | Cappadocia, Germany, Libya | Romans. (The catalogue prints "tutorum"; the page has "turcorum".) The king of  
+  the Romans, last, is Wenceslas himself. Each king has nine answers, one for each number drawn.  
+
+**What this means for 16:** the fortune book has a true 16 = 4 × 4 by letter pairs, but nothing in it orders the inner  
+ring. The useful part is the neighbour on f. 95r, and that has 23 letters, not 16 or 17.  
 
 A German *Sandkunst der 16 Richter* (15th c.) belongs to the same family **[S]**.  
 
@@ -199,7 +267,8 @@ Laid on the ring in number order and read by eye. None gives anything readable.
 
 ## Ranking  
 
-1. Prenostica Socratis and its alphabet rings: best parallel for the *object*. Look at the pages.  
+1. Letter ring + number ring, as in Vienna Cod. 2352 f. 95r: best parallel for the *object*; the inner ring as values of  
+   the 17 outer signs. Compare with other spheres.  
 2. Llull's A + 16: best parallel for *17 = 16 + 1*.  
 3. The weights 1 2 4 8, as figures or as ounces: explains at most the first five signs.  
 4. Geomantic chart or figure order: weakened.  
@@ -232,6 +301,8 @@ Laid on the ring in number order and read by eye. None gives anything readable.
   https://www.scielo.br/j/trans/a/qfzyXpcxsj7bmH4xKLCg4hc/?format=html&lang=en  
 - Prenostica Socratis: https://zfdg.de/2024_005  
 - Vienna Cod. 2352, catalogue: https://austriaca.at/0xc1aa5572%200x00314c04.pdf  
+- Vienna Cod. 2352, scan: https://viewer.onb.ac.at/10001FE5 (f. 95r = image 193; ff. 84r–85v = 171–174; kings = 188–193);  
+  record https://manuscripta.at/?ID=7119  
 - Sandkunst der 16 Richter: https://kdih.badw.de/datenbank/stoffgruppe/80  
 - Pliny 2.143: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/2*.html  
 - Pliny 7.192: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/7*.html  

@@ -1,0 +1,14 @@
+## Alphabetum maius: 23 signs, 13 different values
+  a=3 b=3 c=28 d=24 e=25 f=3 g=7 h=6 i=15 k=16 l=21 m=23 n=16 o=9 p=13 q=21 r=12 s=9 t=9 v=15 x=15 y=6 z=3
+  repeated: 3 x4, 15 x3, 9 x3, 6 x2, 16 x2, 21 x2 
+
+## Alphabetum minus: 23 signs, 14 different values
+  a=3 b=3 c=22 d=24 e=15 f=3 g=7 h=6 i=11 k=16 l=22 m=13 n=15 o=8 p=13 q=20 r=13 s=9 t=9 v=5 x=6 y=3 z=4
+  repeated: 3 x4, 13 x3, 22 x2, 15 x2, 6 x2, 9 x2 
+
+different in the two: c e i l m n o q r v x y z 
+
+## f57v: outer sign = inner number, aiin left out: 17 signs, 14 different values
+  o=1 l=5 d=2 r=4 v=8 x=3 k=13 m=16 f=9 @169=12 t=15 r(12)=2 @170=7 @171=6 y=2 c=4 @172=14
+  repeated: 2 x3, 4 x2 
+
