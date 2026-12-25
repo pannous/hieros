@@ -32,7 +32,13 @@ English 1-9999 one sign per syllable, 1/n signs   52  h1 4.96  h2 1.64  word len
 English 1-9999 onset + rest signs, 1/n signs   43  h1 4.59  h2 1.69  word length 10.2  distinct words 17.8%  start-end dependence 0.06
 English 1-9999 per syllable, random spaces signs   52  h1 4.91  h2 2.71  word length  5.0  distinct words 42.3%  start-end dependence 0.21
 English 1-9999 onset + rest, random spaces signs   43  h1 4.46  h2 2.55  word length  5.0  distinct words 26.8%  start-end dependence 0.14
+Hebrew 1-9999 in its script, 1/n       signs   17  h1 3.76  h2 1.80  word length  4.6  distinct words  0.2%  start-end dependence 0.56
+Hebrew 1-9999, one word per number     signs   17  h1 3.85  h2 1.93  word length 12.4  distinct words 24.4%  start-end dependence 0.12
+Hebrew 1-9999, random spaces           signs   17  h1 3.77  h2 2.58  word length  4.9  distinct words 26.2%  start-end dependence 0.11
+Arabic 1-9999 in its script, 1/n       signs   21  h1 4.00  h2 1.65  word length  5.3  distinct words  0.2%  start-end dependence 0.64
+Arabic 1-9999, one word per number     signs   21  h1 4.09  h2 1.78  word length 12.7  distinct words 24.4%  start-end dependence 0.41
+Arabic 1-9999, random spaces           signs   21  h1 3.98  h2 2.51  word length  5.0  distinct words 26.7%  start-end dependence 0.12
 Latin prose, one sign per syllable     signs 1125  h1 6.60  h2 4.06  word length  2.7  distinct words 27.1%  start-end dependence 0.75
 Latin prose, onset + rest signs        signs  321  h1 5.21  h2 3.46  word length  4.7  distinct words 27.1%  start-end dependence 0.48
-Latin prose, per syllable, random spaces signs 1125  h1 7.24  h2 5.17  word length  4.9  distinct words 77.5%  start-end dependence 0.89
-Latin prose letters, random spaces     signs   23  h1 3.98  h2 3.57  word length  5.0  distinct words 51.2%  start-end dependence 0.21
+Latin prose, per syllable, random spaces signs 1125  h1 7.25  h2 5.17  word length  5.0  distinct words 77.8%  start-end dependence 0.89
+Latin prose letters, random spaces     signs   23  h1 3.98  h2 3.57  word length  5.0  distinct words 51.9%  start-end dependence 0.21

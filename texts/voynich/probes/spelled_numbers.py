@@ -45,6 +45,50 @@ def syllables(line):
     return out
 
 
+SEMITIC = {  # written forms, masculine; Hebrew without niqqud, Arabic without vowel marks
+    "Hebrew": {"units": "אחד שניים שלושה ארבעה חמישה שישה שבעה שמונה תשעה".split(),
+               "teens": ["עשרה"] + [f"{u} עשר" for u in "אחד שנים שלושה ארבעה חמישה שישה שבעה שמונה תשעה".split()],
+               "tens": "עשרים שלושים ארבעים חמישים שישים שבעים שמונים תשעים".split(),
+               "hundreds": ["מאה", "מאתיים"] + [f"{u} מאות" for u in "שלוש ארבע חמש שש שבע שמונה תשע".split()],
+               "thousands": ["אלף", "אלפיים"] + [f"{u} אלפים" for u in
+                                                  "שלושת ארבעת חמשת ששת שבעת שמונת תשעת".split()],
+               "unit first": False},
+    "Arabic": {"units": "واحد اثنان ثلاثة أربعة خمسة ستة سبعة ثمانية تسعة".split(),
+               "teens": ["عشرة", "أحد عشر", "اثنا عشر"] + [f"{u} عشر" for u in
+                                                       "ثلاثة أربعة خمسة ستة سبعة ثمانية تسعة".split()],
+               "tens": "عشرون ثلاثون أربعون خمسون ستون سبعون ثمانون تسعون".split(),
+               "hundreds": "مائة مائتان ثلاثمائة أربعمائة خمسمائة ستمائة سبعمائة ثمانمائة تسعمائة".split(),
+               "thousands": ["ألف", "ألفان"] + [f"{u} آلاف" for u in "ثلاثة أربعة خمسة ستة سبعة ثمانية تسعة".split()],
+               "unit first": True},
+}
+AND = "ו"
+AND_ARABIC = "و"
+
+
+def spell_semitic(language, n):
+    """Hebrew: 21 = עשרים ואחד (tens, and-unit); Arabic: 21 = واحد وعشرون (unit, and-tens, as German); the
+    conjunction is written joined to the next word, before the last element (Hebrew) or every later element (Arabic)"""
+    table = SEMITIC[language]
+    thousands, rest = divmod(n, 1000)
+    hundreds, rest = divmod(rest, 100)
+    pieces = [table["thousands"][thousands - 1]] if thousands else []
+    pieces += [table["hundreds"][hundreds - 1]] if hundreds else []
+    if rest:
+        tens, unit = divmod(rest, 10)
+        if rest < 10:
+            pieces.append(table["units"][unit - 1])
+        elif rest < 20:
+            pieces.append(table["teens"][unit])
+        elif not unit:
+            pieces.append(table["tens"][tens - 2])
+        else:
+            pair = [table["units"][unit - 1], table["tens"][tens - 2]]
+            pieces += pair if table["unit first"] else pair[::-1]
+    if language == "Hebrew":
+        return " ".join(pieces[:-1] + [AND + pieces[-1]] if len(pieces) > 1 else pieces)
+    return " ".join(pieces[:1] + [AND_ARABIC + p for p in pieces[1:]])
+
+
 VOYNICH_WORD_LENGTH = 5.0
 
 
@@ -160,6 +204,12 @@ def main():
         row(f"{language} 1-9999 onset + rest signs, 1/n", syllable_signs(drawn, halves=True))
         row(f"{language} 1-9999 per syllable, random spaces", respaced(syllable_signs(drawn), rng))
         row(f"{language} 1-9999 onset + rest, random spaces", respaced(syllable_signs(drawn, halves=True), rng))
+    for language in SEMITIC:
+        spelled = [spell_semitic(language, n) for n in rng.choices(big, [1 / n for n in big], k=WORDS // 2)]
+        drawn = " ".join(spelled)
+        row(f"{language} 1-9999 in its script, 1/n", list(drawn))
+        row(f"{language} 1-9999, one word per number", list(" ".join(w.replace(" ", "") for w in spelled)))
+        row(f"{language} 1-9999, random spaces", respaced(list(drawn), rng))
     row("Latin prose, one sign per syllable", syllable_signs("".join(latin())))
     row("Latin prose, onset + rest signs", syllable_signs("".join(latin()), halves=True))
     row("Latin prose, per syllable, random spaces", respaced(syllable_signs("".join(latin())), rng))

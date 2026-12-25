@@ -81,3 +81,20 @@ Signs: one per syllable, or one for the onset and one for the rest of the syllab
 - What is still off: about 40 signs against the Voynich's 15-18 common ones, so h1 is too high by about 0.5 bits.  
   - Fewer signs would follow if the scribe wrote sounds rather than syllable halves, or merged similar syllables (as in sloppy dialect spelling).  
   - The rest of the plan: try a number vocabulary with fewer pieces, and other compositional lists as controls.  
+
+## Hebrew and Arabic spelled-out numbers (user, "just for funsies", 2026-12-25)  
+Written in their own scripts without vowel marks, 1-9,999, small numbers commoner. Hebrew 21 = עשרים ואחד (tens and-unit); Arabic 21 = واحد وعشرون (unit and-tens, like German).  
+
+| text | signs | h1 | h2 | word length | distinct | start-end |  
+|---|---|---|---|---|---|---|  
+| Voynich EVA | 15-18 common | 3.88 | 2.19 | 5.0 | 21 % | 0.11 |  
+| Hebrew numbers, random spaces | 17 | 3.77 | 2.58 | 4.9 | 26 % | 0.11 |  
+| Arabic numbers, random spaces | 21 | 3.98 | 2.51 | 5.0 | 27 % | 0.12 |  
+| Hebrew numbers, one word per number | 17 | 3.85 | 1.93 | 12.4 | 24 % | 0.12 |  
+| Arabic numbers, one word per number | 21 | 4.09 | 1.78 | 12.7 | 24 % | 0.41 |  
+| Hebrew numbers, as written | 17 | 3.76 | 1.80 | 4.6 | 0.2 % | 0.56 |  
+| Italian numbers, onset + rest signs, random spaces | 40 | 4.37 | 2.52 | 5.0 | 27 % | 0.12 |  
+
+- The consonant script solves the problem of too many signs. Hebrew numbers with spaces at random match the Voynich on the number of signs, h1, word length and start-end dependence, and come near on distinct words.  
+- Only h2 is too high (2.5-2.6 against 2.19). Random spaces are themselves unpredictable, whereas Voynich spaces follow the signs (after -y, -n, -l, -r …). A spacing rule tied to the letters would lower h2; this is the next thing to try.  
+- Caveat: these are synthetic texts with choices made by us (1/n number weights, the spacing chance). The Latin prose controls with the same treatment stay far off (h2 3.57, 51 % distinct words).  
