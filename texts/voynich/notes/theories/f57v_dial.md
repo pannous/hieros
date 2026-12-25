@@ -326,7 +326,7 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   | f/p 󿐠󿐡 | Κ 20 | כ kaf | palm |  
   | @169 󿑩 | Λ 30 | ל lamed | ox-goad |  
   | t 󿐣 | Μ 40 | מ mem | water |  
-  | r 󿐃 | Ν 50 | נ nun | fish |  
+  | 󿑏 (r/s form, ZL r) | Ν 50 | נ nun | fish |  
   | @170 󿑪 | Ο 70 | ע ayin | eye |  
   | @171 󿑫 | Π 80 | פ pe | mouth |  
   | y 󿐗 | Ρ 100 | ק qof is the Hebrew 100 | back of the head |  
@@ -373,7 +373,7 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 | 8/9 | 󿐠/󿐡 | f/p | כ kaf "palm" | כ 20 (פ 80 by sound) | 𐤊 Ψ-like; Hebrew פ is p and f in one letter |  
 | 9/10 | 󿑩 | @169 | ל lamed "goad" | ל 30 | 𐤋 crook, L / Λ |  
 | 10/11 | 󿐣 | t | מ mem "water" | מ 40 | 𐤌 zigzag, M |  
-| 11/12 | 󿐃 | r | נ nun "fish" | נ 50 | 𐤍 snake, N / ϩ-like |  
+| 11/12 | 󿑏 | •s (ZL r) | נ nun "fish" | נ 50 | 𐤍 snake, N / ϩ-like |  
 | 12/13 | 󿑪 | @170 | ע ayin "eye" | ע 70 | 𐤏 circle, eye 𓁹 |  
 | 13/14 | 󿑫 | @171 | פ pe "mouth" | פ 80 (ף 800 final) | 𐤐 hook |  
 | 14/15 | 󿐗 | y | ר resh "head" | ק qof 100 | both 9-like: 𐤓 resh (flag), 𐤒 qof (circle on stem), ϙ |  
