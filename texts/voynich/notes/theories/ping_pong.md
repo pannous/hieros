@@ -599,6 +599,28 @@ So counting strokes for vowels was in use in the right region and time. It is th
 
 **Result:** the e/i-runs alone are not the five vowels (weakened). They could be a part of the vowels, or lengths/variants of one sound, beside o, a, y.  
 
+## ★ e 󿐆 or a 󿐐? The sign after decides, 95 %: two shapes of one sign?  
+Main session (`probes/slot_rivals.py`): words with both an e-run and an a are four times rarer than expected (0.28); Latin and its vowels never do that. Its question: does the sign **before** choose, so that e and a are only vowel marks on a consonant?  
+
+Measured (`probes/filler_choice.py`): how much of the choice disappears once the neighbour is known (0 % = no help, 100 % = decided). e-runs count as one sign, slots at the word start left out:  
+
+| | sign before | sign after |  
+|---|---|---|  
+| Voynich e or a | 39 % | **95 %** |  
+| Latin, any two vowels | 4–19 % | 4–26 % |  
+| Bavarian, any two vowels | 7–34 % | 8–30 % |  
+
+- **a** stands before r 󿐃, l 󿐚, m, n and the i-runs. **e** stands before d 󿐉, y 󿐗, o 󿐔. Almost no overlap (d: e 81 %, a 0 %; r: e 0 %, a 59 %, rest o).  
+- Before the slot: ch and sh take e rather than a (55 to 5 %, 65 to 4 %); d, l, r, s, p, f take almost no e; but **k 󿐢 and t 󿐣 take both equally** (46/37 %, 36/37 %). So the sign before does not decide.  
+- The number of e's (e, ee, eee) is nearly free: before 13 %, after 5 %. If the e-runs carry information, it is in their number.  
+
+**Not vowel marks on a consonant:** in Ethiopic or Indian scripts any mark can go on any consonant; the mark is free and carries the vowel. Here the choice is nearly fixed from outside.  
+**Better parallel: letter shapes chosen by the neighbour.** Gothic book hands write round r after a round letter such as o ([Vatican Library](https://spotlight.vatlib.it/latin-paleography/feature/16-1-birth-and-characteristics-of-the-gothic-writing), [R rotunda](https://en.wikipedia.org/wiki/R_rotunda)) and round s at the word end, long s inside ([School of Advanced Study](https://port.sas.ac.uk/mod/book/tool/print/index.php?id=1123)); search summaries. Such shapes are one letter.  
+- Second reading: a + ending (aiin, ar, al) and e + ending (edy, ey) are whole units, two families of endings. The figures fit both.  
+- Caution: this is the known word grammar in new words; it says the pair e/a carries little information, not what it sounds like.  
+
+**Real attached vowels in Europe:** the syllable signs of north Italian notaries (Genoa, Pavia, Asti, Piacenza, Tortona, Novara) are the nearest, but the latest dated notes there are of the 11th century (Pavia 1040, Asti 1048, Genoa 1075; [Costamagna](https://storiapatriagenova.eu/Docs/Biblioteca_Digitale/SB/396b22c37e8bbc6c44c30828fc127900/Estratti/5da3379585688127e8fad00a1e85eb29.pdf), notes on p. 18). No 15th-century use found.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  

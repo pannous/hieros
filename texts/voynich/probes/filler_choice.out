@@ -1,0 +1,89 @@
+Voynich e a o y         46302 slots  sign before removes 32.5%  (dealt 0.2%)
+Voynich e a o y         46302 slots  sign after  removes 70.6%  (dealt 0.1%)
+Voynich e a             24080 slots  sign before removes 38.9%  (dealt 0.2%)
+Voynich e a             24080 slots  sign after  removes 94.7%  (dealt 0.1%)
+Voynich e ee eee        13378 slots  sign before removes 12.6%  (dealt 0.1%)
+Voynich e ee eee        13378 slots  sign after  removes  5.3%  (dealt 0.2%)
+Latin                  157490 slots  sign before removes  7.8%  (dealt 0.0%)
+Latin                  157490 slots  sign after  removes 11.6%  (dealt 0.0%)
+  Latin a e             76902 slots  sign before removes  4.5%  (dealt 0.0%)
+  Latin a e             76902 slots  sign after  removes 12.6%  (dealt 0.0%)
+  Latin a i             79700 slots  sign before removes  3.6%  (dealt 0.0%)
+  Latin a i             79700 slots  sign after  removes  8.8%  (dealt 0.0%)
+  Latin a o             57948 slots  sign before removes  6.8%  (dealt 0.0%)
+  Latin a o             57948 slots  sign after  removes 14.0%  (dealt 0.0%)
+  Latin a u             71183 slots  sign before removes 11.6%  (dealt 0.0%)
+  Latin a u             71183 slots  sign after  removes 25.6%  (dealt 0.0%)
+  Latin e i             94381 slots  sign before removes  4.9%  (dealt 0.0%)
+  Latin e i             94381 slots  sign after  removes 14.0%  (dealt 0.0%)
+  Latin e o             71455 slots  sign before removes  7.4%  (dealt 0.0%)
+  Latin e o             71455 slots  sign after  removes  4.0%  (dealt 0.0%)
+  Latin e u             85483 slots  sign before removes 13.8%  (dealt 0.0%)
+  Latin e u             85483 slots  sign after  removes 21.5%  (dealt 0.0%)
+  Latin i o             73617 slots  sign before removes  5.0%  (dealt 0.0%)
+  Latin i o             73617 slots  sign after  removes 19.9%  (dealt 0.0%)
+  Latin i u             84103 slots  sign before removes 16.8%  (dealt 0.0%)
+  Latin i u             84103 slots  sign after  removes 18.1%  (dealt 0.0%)
+  Latin o u             66435 slots  sign before removes 18.6%  (dealt 0.0%)
+  Latin o u             66435 slots  sign after  removes 25.0%  (dealt 0.0%)
+Bavarian               263905 slots  sign before removes  7.6%  (dealt 0.0%)
+Bavarian               263905 slots  sign after  removes 17.4%  (dealt 0.0%)
+  Bavarian a e         197860 slots  sign before removes 10.2%  (dealt 0.0%)
+  Bavarian a e         197860 slots  sign after  removes 17.4%  (dealt 0.0%)
+  Bavarian a i         118919 slots  sign before removes 14.0%  (dealt 0.0%)
+  Bavarian a i         118919 slots  sign after  removes 15.8%  (dealt 0.0%)
+  Bavarian a o          84217 slots  sign before removes 21.6%  (dealt 0.0%)
+  Bavarian a o          84217 slots  sign after  removes 16.8%  (dealt 0.0%)
+  Bavarian a u          88073 slots  sign before removes 20.7%  (dealt 0.0%)
+  Bavarian a u          88073 slots  sign after  removes 23.3%  (dealt 0.0%)
+  Bavarian e i         197370 slots  sign before removes 12.6%  (dealt 0.0%)
+  Bavarian e i         197370 slots  sign after  removes 19.6%  (dealt 0.0%)
+  Bavarian e o         166437 slots  sign before removes 20.8%  (dealt 0.0%)
+  Bavarian e o         166437 slots  sign after  removes 14.6%  (dealt 0.0%)
+  Bavarian e u         170613 slots  sign before removes 11.9%  (dealt 0.0%)
+  Bavarian e u         170613 slots  sign after  removes 29.7%  (dealt 0.0%)
+  Bavarian i o          97077 slots  sign before removes 30.8%  (dealt 0.0%)
+  Bavarian i o          97077 slots  sign after  removes  7.6%  (dealt 0.0%)
+  Bavarian i u         105626 slots  sign before removes  6.9%  (dealt 0.0%)
+  Bavarian i u         105626 slots  sign after  removes 12.0%  (dealt 0.0%)
+  Bavarian o u          55871 slots  sign before removes 33.6%  (dealt 0.0%)
+  Bavarian o u          55871 slots  sign after  removes 13.2%  (dealt 0.0%)
+
+before   uses     e     a     o     y
+d       10678    1%   35%    4%   60%
+ch       8541   55%    5%   29%   11%
+k        7842   46%   37%    8%    9%
+q        5307    1%    0%   99%    0%
+t        3946   36%   37%   16%   11%
+sh       3803   65%    4%   25%    7%
+l        1240    3%   26%   40%   31%
+r        1016    1%   53%   28%   18%
+s         983    5%   52%   34%   10%
+cth       820   22%    8%   27%   43%
+ckh       795   30%    4%   12%   54%
+p         453    1%   36%   49%   15%
+h         212   20%    6%   14%   61%
+cph       181   38%   11%   28%   23%
+f         139    1%   42%   39%   18%
+
+after    uses     e     a     o     y
+#       10981    1%    0%    6%   93%
+d        5878   81%    0%   17%    2%
+l        4839    0%   43%   57%    0%
+k        3867    9%    0%   88%    2%
+y        3779   98%    0%    2%    0%
+r        3721    0%   59%   41%    0%
+iin      3208    0%   96%    4%    0%
+o        2895   98%    0%    2%    0%
+t        1516    9%    0%   87%    4%
+in       1502    0%   99%    1%    0%
+m         713    0%   83%   16%    0%
+a         529   72%    1%   26%    1%
+s         478   52%    9%   36%    3%
+ir        415    0%   99%    1%    0%
+ckh       264   52%    1%   47%    1%
+p         263   21%    2%   74%    3%
+ch        233   61%    2%   30%    7%
+e         207    0%    1%   98%    0%
+cth       161   43%    1%   57%    0%
+n         105    2%   93%    5%    0%
