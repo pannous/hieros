@@ -1,0 +1,54 @@
+Currier A                   pairs      link, bits  qo- after -y  after others
+  all                        9257    0.130 ± 0.046          15%            7%
+  up to 6 words              2226    0.118 ± 0.040          15%            6%
+  7 to 9 words               4033    0.119 ± 0.040          16%            7%
+  10 words and more          2998    0.157 ± 0.043          15%            7%
+  first pair of the line     1422    0.113 ± 0.040          16%            6%
+  pairs between              6292    0.126 ± 0.047          17%            8%
+  last pair of the line      1335    0.153 ± 0.044           8%            4%
+
+Currier B                   pairs      link, bits  qo- after -y  after others
+  all                       20486    0.240 ± 0.051          32%            7%
+  up to 6 words              1523    0.212 ± 0.040          31%            6%
+  7 to 9 words               4956    0.232 ± 0.044          37%            8%
+  10 words and more         14007    0.243 ± 0.044          30%            7%
+  first pair of the line     2411    0.270 ± 0.049          33%            7%
+  pairs between             15580    0.235 ± 0.049          33%            8%
+  last pair of the line      2409    0.251 ± 0.046          20%            3%
+
+herbal A                    pairs      link, bits  qo- after -y  after others
+  all                        6307    0.135 ± 0.045          13%            6%
+  up to 6 words              2102    0.126 ± 0.041          15%            6%
+  7 to 9 words               3077    0.128 ± 0.044          14%            7%
+  10 words and more          1128    0.133 ± 0.037           9%            5%
+  first pair of the line     1099    0.131 ± 0.038          16%            6%
+  pairs between              3992    0.118 ± 0.043          14%            7%
+  last pair of the line      1019    0.173 ± 0.039           9%            4%
+
+herbal B                    pairs      link, bits  qo- after -y  after others
+  all                        2942    0.222 ± 0.044          15%            6%
+  up to 6 words               203  too few
+  7 to 9 words                754    0.145 ± 0.035          19%            6%
+  10 words and more          1985    0.256 ± 0.045          15%            5%
+  first pair of the line      363  too few
+  pairs between              2195    0.234 ± 0.045          16%            6%
+  last pair of the line       361  too few
+
+baths                       pairs      link, bits  qo- after -y  after others
+  all                        5455    0.279 ± 0.044          40%            7%
+  up to 6 words               607    0.269 ± 0.032          42%            7%
+  7 to 9 words               2326    0.294 ± 0.046          43%            7%
+  10 words and more          2522    0.273 ± 0.045          36%            6%
+  first pair of the line      716    0.367 ± 0.038          45%            6%
+  pairs between              3999    0.268 ± 0.039          42%            8%
+  last pair of the line       717    0.287 ± 0.035          25%            3%
+
+stars                       pairs      link, bits  qo- after -y  after others
+  all                        9806    0.249 ± 0.047          32%            8%
+  up to 6 words               525    0.211 ± 0.032          24%            5%
+  7 to 9 words               1413    0.201 ± 0.039          35%            9%
+  10 words and more          7868    0.257 ± 0.051          32%            8%
+  first pair of the line     1070    0.261 ± 0.039          28%            7%
+  pairs between              7643    0.250 ± 0.048          34%            9%
+  last pair of the line      1070    0.261 ± 0.045          23%            3%
+

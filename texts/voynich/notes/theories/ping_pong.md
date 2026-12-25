@@ -353,7 +353,16 @@ hand, language and section    pairs      link, bits  qo- after -y  after others
 
 - Hands 2 and 3 are alike in B, about twice hand 1 in A.  
 - Small groups are all weak (0.11–0.13): hand 3 in A (f58r, f58v), hand 3 in B on herbal pages, hand 5 in B. So neither "the hand decides" (FAKTA) nor "the language decides" fits everything; hand 3 is weak in A and on herbal pages, strong in the stars section.  
-- Not separated yet: drawings that cut the line (the link is said to break there) and short lines, which both weaken the figure on herbal pages.  
+- Neither drawings nor short lines make A look weak. Drawings: the link nearly stops there (0.035 bits against 0.192 across a plain space; qo- after -y 4 % against 28 %), but they are only some 6 % of the herbal A pairs (main session, `probes/gap_link.py`). Line length, `probes/edge_by_length.py`, pairs across drawings left out, in bits:  
+
+| | up to 6 words | 7–9 | 10 and more | first pair | between | last pair |  
+|---|---|---|---|---|---|---|  
+| Currier A | 0.12 | 0.12 | 0.16 | 0.11 | 0.13 | 0.15 |  
+| Currier B | 0.21 | 0.23 | 0.24 | 0.27 | 0.24 | 0.25 |  
+
+  The spread of a draw is about 0.04–0.05, so only the A/B difference counts, not the steps inside a row. It is there at every length and place.  
+- The last word of a line takes qo- less often after -y (A 8 % against 17 %, B 20 % against 33 %), yet the link as a whole stays.  
+- **The link is more than -y → qo-:** herbal B has qo- after -y in only 15 %, like Currier A, and still 0.22 bits, like the rest of B. (The low 0.12 above for hand 3 on herbal pages rests on 474 pairs.)  
 - A writing habit alone would not need to vanish at the line end only; but joined writing within a line, or a sound rule spoken in one breath, both would.  
 
 FAKTA has some 30 entries on f57v (`FAKTA` page, search "f57v"), e.g. the 17 signs repeat in 49 of 51 places, and its stock of signs matches the single signs at the margins. Worth reading before any new ring test.  
