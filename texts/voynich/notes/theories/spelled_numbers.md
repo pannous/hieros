@@ -121,3 +121,11 @@ First 150,000 characters of each text, compressed with xz -9e and bzip2 -9, the 
 - With spaces at random, the last sign before a space tells far too much about the first sign after it: 1.5-1.7 bits for the number texts, against 0.18 for the Voynich.  
 - Voynich spaces are mostly real word boundaries; roughly one in three false would explain the 0.18 (calibrated on Latin).  
 - So the random-spaces rows above are too generous. The number model needs spaces at its own boundaries, plus about a third false cuts.  
+
+## Hebrew route: false cuts and letter numerals (2026-12-25)  
+- One word per Hebrew number (vowelless) plus false cuts at 0.10 per letter: 17 signs, h1 3.79, h2 2.34, word length 5.8, 17 % distinct, start-end 0.12-0.15. That is close on five measures.  
+  - But the junction information is +1.23 bits against the Voynich's 0.18. Even 0.05 cuts per letter give +0.94.  
+  - Hebrew number words are predictable letter by letter, so every cut inside one makes the next word guessable. A Voynich word must be a whole unit, predictable inside and nearly independent of its neighbours.  
+- Hebrew numbers with their own breaks: junction already +0.55 (pieces like "שלוש מאות", the joined ו), with 0.1 % distinct words.  
+- Hebrew letter numerals (תשצט = 799, טו/טז for 15/16), 1-9,999: h2 2.5-2.7, start-end 0.01-0.03, words of 2.7-5.1 letters. Too random inside the word, too independent, no match.  
+- What would fit: each Voynich word = one whole number (or other unit) written compactly in about 5 signs. Hebrew spelled out is 12 letters per number, and Italian in syllable signs gets to 5.6 but needs 60 signs.  
