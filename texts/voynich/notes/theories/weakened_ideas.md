@@ -251,3 +251,12 @@ Whole words, marks kept, lines joined and cut into Vulgate words, forwards and b
 - Weights would close the items; in the recipes the i-run words avoid line ends (7.7 % against 20.9 % shuffled) and favour line starts (29.2 % against 21.0 %). Paragraph ends are at chance (22.6 / 21.5 %); the paragraph-end pile-up is in the herbal (25.9 / 16.9 %).  
 - Run lengths i 40 %, ii 58 %, iii 2 %: Roman weights would use iii and iiij often; this is a fixed spelling unit, not a count. ss-like words are rare (44 in 11,626).  
 - Candidate only (no control yet): the lone signs s 󿐊 and r 󿐃 stand before an i-run word about half the time, unit + number in form (like ʒ + numeral).  
+
+## Zodiac labels as numbers: 9 units + 8 tens, or tens + e/i count (C, 2026-12-25, user's choice, probes/zodiac_numerals.py --tens)  
+289 labels, 26 runs, four readings (sum with r = 4 or r = 30, tens + e-count, tens + i-count), against shuffled order and random label sets.  
+- No ±1 steps (best 9-13 pairs, p 0.06-0.97), values not inside 1-15 / 1-30, not more distinct than random. Values jump 0-200 (Pisces, r = 30: 24 71 24 80 67 80 9 84 …).  
+
+## Labels as names through the key (C, 2026-12-25, user's choice, probes/label_names.py)  
+1,016 labels, six readings (shifted / unshifted / filled mirror key, forwards and mirrored, multi-word labels joined), 159 names (signs, months, planets, weekdays, stars, astrolabe stars, ~60 herbal plants), normalized edit distance.  
+- Mean best distance 0.503 against 0.509-0.512 with signs shuffled; 23 pairs within 0.25 against 20-27; 0 exact.  
+- Closest: opchdain 󿐔󿐡󿐌󿐏󿐉󿐐󿐀󿐁 → altcair ~ altair (fRos), opal 󿐔󿐡󿐐󿐚 → vioa ~ viola (Leo), sachy 󿐊󿐐󿐌󿐏󿐗 → rosr ~ rosa (f102v2). The repeats are made by the key (o…ain → "a…air"); the zodiac labels sit nowhere near their own sign's names or stars.  
