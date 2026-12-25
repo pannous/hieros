@@ -189,3 +189,26 @@ Shamsiel: the signs of the sun
 Sariel: the course of the moon  
 
 That's herbs, stars, sun and moon: much the same subjects as the Voynich sections (plants, astronomy, pharmacy). (blah?)  
+## 150: the Psalms (C, 2026-12-25)  
+s y 󿐊󿐗 is the one pair that stands in all three text rings of f57v: Ν Ρ = 50 100. Written smallest-first, that is 150, the number of the Psalms.  
+- In Hebrew, 150 = קנ (qof 100 + nun 50). Our ring gives y 󿐗 = ק qof (100) and 󿑏/s = נ nun (50). Smallest-first, that is נק. Read with a final nun, קן *qen* means "nest" (just word play).  
+- **Name:** in Hebrew the book is תהלים *Tehillim*, "praises"; in Greek Ψαλμοί, and Psalterium in Latin.  
+- **Five books,** like the five books of Moses: Psalms 1–41, 42–72, 73–89, 90–106, 107–150.  
+- **Two numberings:**  
+  - Hebrew (Masoretic) and Greek/Latin (Septuagint, Vulgate) number the Psalms differently. The Vulgate joins 9+10 and 114+115, and splits 116 and 147.  
+  - So from Psalm 10 to 147 the Latin number is one lower: Miserere is 50 in the Vulgate and 51 in Hebrew.  
+  - A reader around 1400 in Latin Europe used the Vulgate numbers.  
+  - The Greek Bible has a Psalm 151, "outside the number" (David and Goliath).  
+- **Names of single Psalms:**  
+  - In the Middle Ages each Psalm was called by its first words (incipit): Beatus vir (1), Dominus regit me (22 Vulg.), Miserere (50), Qui habitat (90, used on amulets), De profundis (129), Super flumina Babylonis (136).  
+  - In Hebrew, many carry headings: מזמור לדוד *mizmor le-David*; שיר המעלות *shir ha-ma'alot*, the 15 Songs of Ascents (120–134, Vulg. 119–133), one for each of the 15 temple steps.  
+- **Hebrew letters inside the Latin Bible:**  
+  - Psalm 119 (Vulg. 118, the longest, 176 verses) is an acrostic: 22 sections of 8 verses, one for each Hebrew letter.  
+  - The Vulgate keeps the letter names as headings: Aleph, Beth, Gimel … Tau. So every Latin Psalter showed its reader the 22 Hebrew letters in order.  
+  - Other alphabetic Psalms: 9–10, 25, 34, 37, 111, 112, 145.  
+- **Groups with numbers:**  
+  - 7 penitential Psalms (Vulg. 6, 31, 37, 50, 101, 129, 142).  
+  - The Irish split the Psalter into three fifties (*tres quinquagenae*).  
+  - The Marian psalter of 150 Ave Marias grew into the rosary: 15 decades of 10, finished in the 15th century (Dominic of Prussia c. 1409, Alanus de Rupe 1460s).  
+  - 150 = 15 × 10. In our ring, y sits at place 15 and m / an stand for 10.  
+- **Psalm magic:** the Hebrew שימוש תהלים *Shimmush Tehillim*, "the use of the Psalms", gives each Psalm a magical purpose: healing, travel, childbirth, enemies. Often a holy name made from the Psalm's letters goes with it. Latin *virtutes psalmorum* lists did the same. A book of herbs, stars and charms could cite Psalms by number.  

@@ -36,3 +36,7 @@ The alphabet rhyme number “radicals”
 15/16  󿐗  EVA y(151) n in tian g in ng: /ŋ/ /ɲ/ 󿐘 󿐙 󿑭  ≈ 󿐈 󿐕 󿐖  ≈ 󿐔󿐢 ≈ αη  󿐗󿐣 il/el/al/ul/yl ω≈w (shi-wu) ﻭ  
 16/17  󿐅/󿐌 EVA c(7)/h 󿐴 ≈ 󿐆 󿐇 󿐎 󿐏  󿐌󿐏 ch, also c, h, q?   (one unit!) as aspiration for sh,ch,ph,th  
 17/18  󿑬/󿑀 EVA @172 󿑁 󿒃 ⇔ EVA q 󿐝 󿑧    󿒘 󿒙 󿐝  ? 󿒸 󿒺  vs 󿐅 ≠ 󿐃 'r'  
+
+## 150 (C, 2026-12-25)  
+s y 󿐊󿐗 = Ν Ρ = 50 100, written smallest-first = 150, the number of the Psalms. It stands in all three text rings of f57v.  
+Greek ρν' = 150, Hebrew קנ. Rosary: 150 = 15 decades × 10. Details in hebrew.md, under "150: the Psalms".  
