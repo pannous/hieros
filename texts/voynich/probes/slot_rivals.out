@@ -1,0 +1,13 @@
+Voynich, words holding both / expected from their frequencies within each word length
+  e-run  with a       0.28  (1500 words)
+  e-run  with i-run   0.16  (536 words)
+  a      with i-run   2.22  (6332 words)
+  e-run  with o       0.87  (7219 words)
+  a      with o       0.71  (5351 words)
+  e-run  with y       1.50  (9405 words)
+Latin control (letters)
+  E with A  0.85  (16692 words)
+  E with I  0.75  (19817 words)
+  A with I  0.86  (16528 words)
+  E with O  0.80  (11152 words)
+  A with O  0.66  (7111 words)
