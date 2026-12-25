@@ -278,3 +278,8 @@ Redo of the autokey / ending-carry ideas under the joined-words rule: key shifte
 Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit read through four keys, forwards and mirrored, matched as one Vulgate word.  
 - Real units hit Latin no more than units from shuffled order: shifted e = E 101 vs 124 (mirrored 243 vs 293, mostly res 189 from -dy… units), unshifted 46-85 vs 50-94.  
 - Longest hits are single: renvm, noctes, iacet, stent, voces. The units themselves (fact) stand; the key does not read them.  
+
+## Scribe words inside a hard-ended unit as the syllables of one Latin word (C, 2026-12-25, night shift, probes/unit_syllables.py)  
+- Pieces per unit 1 / 2 / 3 / 4: 64.9 / 21.5 / 8.1 / 3.4 %, mean 1.58; Latin syllables per word 38.3 / 31.1 / 20.4 / 7.6 %, mean 2.05.  
+- Random cuts at the same rate give the same shape (64.7 / 22.4 / 8.3 / 2.9 %, mean 1.55): the piece count only mirrors how often a word ends hard. German (1.42) sits near both, so that says nothing.  
+- Commonest two-piece units: or aiin, s aiin, qol chedy, ol shedy, chol daiin, qokal shedy: an -l/-r piece + ch/sh-edy or aiin, more like prefix + body than syllable + syllable.  

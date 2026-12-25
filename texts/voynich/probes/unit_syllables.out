@@ -1,0 +1,32 @@
+                                  1      2      3      4      5      6   mean
+Voynich pieces per unit       64.9%  21.5%   8.1%   3.4%   1.3%   0.5%   1.58
+random cuts (control)         64.7%  22.4%   8.3%   2.9%   1.1%   0.4%   1.55
+Latin syllables per word      38.3%  31.1%  20.4%   7.6%   2.3%   0.2%   2.05
+German syllables per word     69.2%  22.3%   6.4%   1.7%   0.3%   0.0%   1.42
+
+# commonest units of 2+ pieces
+    28 or aiin                  󿐔󿐃 󿐐󿐀󿐀󿐁
+    24 s aiin                   󿐊 󿐐󿐀󿐀󿐁
+    14 qol chedy                󿐝󿐔󿐚 󿐌󿐏󿐆󿐉󿐗
+    14 ol shedy                 󿐔󿐚 󿐊󿐏󿐆󿐉󿐗
+    12 chol daiin               󿐌󿐏󿐔󿐚 󿐉󿐐󿐀󿐀󿐁
+    12 qokal shedy              󿐝󿐔󿐢󿐐󿐚 󿐊󿐏󿐆󿐉󿐗
+    11 ol chedy                 󿐔󿐚 󿐌󿐏󿐆󿐉󿐗
+    10 r aiin                   󿐃 󿐐󿐀󿐀󿐁
+    10 ar aiin                  󿐐󿐃 󿐐󿐀󿐀󿐁
+     9 qokal chedy              󿐝󿐔󿐢󿐐󿐚 󿐌󿐏󿐆󿐉󿐗
+     9 qol shedy                󿐝󿐔󿐚 󿐊󿐏󿐆󿐉󿐗
+     9 qokar shedy              󿐝󿐔󿐢󿐐󿐃 󿐊󿐏󿐆󿐉󿐗
+     8 or ain                   󿐔󿐃 󿐐󿐀󿐁
+     7 dar chedy                󿐉󿐐󿐃 󿐌󿐏󿐆󿐉󿐗
+     7 or aiiin                 󿐔󿐃 󿐐󿐀󿐀󿐀󿐁
+     7 r ain                    󿐃 󿐐󿐀󿐁
+     6 ol chey                  󿐔󿐚 󿐌󿐏󿐆󿐗
+     6 dar aiin                 󿐉󿐐󿐃 󿐐󿐀󿐀󿐁
+     6 d aiin                   󿐉 󿐐󿐀󿐀󿐁
+     6 qokol chedy              󿐝󿐔󿐢󿐔󿐚 󿐌󿐏󿐆󿐉󿐗
+     6 sar aiin                 󿐊󿐐󿐃 󿐐󿐀󿐀󿐁
+     6 qotal chedy              󿐝󿐔󿐣󿐐󿐚 󿐌󿐏󿐆󿐉󿐗
+     6 ol aiin                  󿐔󿐚 󿐐󿐀󿐀󿐁
+     6 ol cheey                 󿐔󿐚 󿐌󿐏󿐆󿐆󿐗
+     5 dar shey                 󿐉󿐐󿐃 󿐊󿐏󿐆󿐗
