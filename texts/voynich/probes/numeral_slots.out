@@ -30,24 +30,46 @@ mutual information between slots (bits; independent digits give about 0):
   final    - y        0.56
 
 Benford on the leading place (top 9 ranked shares; Benford 30% 18% 12% 10%  8%  7%  6%  5%  5%):
-  leading slot, left to right          26 kinds  22% 19% 16% 12% 10%  6%  6%  5%  4%  off Benford 0.19, off flat 0.50 -> nearer Benford
-  second slot, left to right           27 kinds  26% 15% 14% 14% 11%  6%  5%  5%  4%  off Benford 0.18, off flat 0.50 -> nearer Benford
-  leading glyph, left to right         55 kinds  22% 20% 16% 13% 10%  6%  5%  4%  4%  off Benford 0.23, off flat 0.53 -> nearer Benford
-  second glyph, left to right          45 kinds  28% 22% 11% 11%  9%  6%  6%  3%  3%  off Benford 0.14, off flat 0.56 -> nearer Benford
-  leading slot, right to left          26 kinds  42% 18% 14% 11%  5%  4%  3%  2%  2%  off Benford 0.30, off flat 0.81 -> nearer Benford
-  second slot, right to left           27 kinds  33% 22% 22%  8%  7%  3%  2%  2%  1%  off Benford 0.34, off flat 0.88 -> nearer Benford
-  leading glyph, right to left         41 kinds  41% 17% 16% 15%  3%  3%  3%  2%  0%  off Benford 0.39, off flat 0.89 -> nearer Benford
-  second glyph, right to left          30 kinds  19% 19% 19% 15% 14%  8%  2%  2%  1%  off Benford 0.42, off flat 0.62 -> nearer Benford
-  control: Latin letter 1, left to right   22 kinds  17% 15% 13% 13% 12% 10%  7%  7%  6%  off Benford 0.31, off flat 0.30 -> nearer flat
-  control: Latin letter 2, left to right   21 kinds  18% 17% 16% 13% 11%  7%  7%  6%  3%  off Benford 0.27, off flat 0.41 -> nearer Benford
-  control: Latin letter 1, right to left   19 kinds  22% 17% 17% 15%  8%  7%  6%  4%  4%  off Benford 0.21, off flat 0.53 -> nearer Benford
-  control: Latin letter 2, right to left   19 kinds  28% 17% 15% 12%  8%  6%  5%  4%  4%  off Benford 0.10, off flat 0.54 -> nearer Benford
+  leading slot, left to right                            26 kinds  22% 19% 16% 12% 10%  6%  6%  5%  4%  off Benford 0.19, off flat 0.50 -> nearer Benford
+  second slot, left to right                             27 kinds  26% 15% 14% 14% 11%  6%  5%  5%  4%  off Benford 0.18, off flat 0.50 -> nearer Benford
+  leading glyph, left to right                           55 kinds  22% 20% 16% 13% 10%  6%  5%  4%  4%  off Benford 0.23, off flat 0.53 -> nearer Benford
+  second glyph, left to right                            45 kinds  28% 22% 11% 11%  9%  6%  6%  3%  3%  off Benford 0.14, off flat 0.56 -> nearer Benford
+  leading slot, right to left                            26 kinds  42% 18% 14% 11%  5%  4%  3%  2%  2%  off Benford 0.30, off flat 0.81 -> nearer Benford
+  second slot, right to left                             27 kinds  33% 22% 22%  8%  7%  3%  2%  2%  1%  off Benford 0.34, off flat 0.88 -> nearer Benford
+  leading glyph, right to left                           41 kinds  41% 17% 16% 15%  3%  3%  3%  2%  0%  off Benford 0.39, off flat 0.89 -> nearer Benford
+  second glyph, right to left                            30 kinds  19% 19% 19% 15% 14%  8%  2%  2%  1%  off Benford 0.42, off flat 0.62 -> nearer Benford
+  control: Latin letter 1, left to right                 22 kinds  17% 15% 13% 13% 12% 10%  7%  7%  6%  off Benford 0.31, off flat 0.30 -> nearer flat
+  control: Latin letter 2, left to right                 21 kinds  18% 17% 16% 13% 11%  7%  7%  6%  3%  off Benford 0.27, off flat 0.41 -> nearer Benford
+  control: Latin letter 1, right to left                 19 kinds  22% 17% 17% 15%  8%  7%  6%  4%  4%  off Benford 0.21, off flat 0.53 -> nearer Benford
+  control: Latin letter 2, right to left                 19 kinds  28% 17% 15% 12%  8%  6%  5%  4%  4%  off Benford 0.10, off flat 0.54 -> nearer Benford
   every slot on its own:
-  prefix                                7 kinds  31% 28% 17%  9%  7%  6%  2%  0%  0%  off Benford 0.31, off flat 0.85 -> nearer Benford
-  bench 1                               2 kinds  64% 36%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.05, off flat 1.56 -> nearer Benford
-  gallows                               8 kinds  52% 30%  5%  5%  5%  1%  1%  0%  0%  off Benford 0.69, off flat 1.20 -> nearer Benford
-  bench 2                               2 kinds  86% 14%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.11, off flat 1.56 -> nearer Benford
-  e-run                                 3 kinds  65% 32%  3%  0%  0%  0%  0%  0%  0%  off Benford 0.99, off flat 1.50 -> nearer Benford
-  o/a                                   2 kinds  58% 42%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.05, off flat 1.56 -> nearer Benford
-  final                                11 kinds  28% 24% 19% 15%  6%  3%  3%  2%  1%  off Benford 0.36, off flat 0.82 -> nearer Benford
-  y                                     1 kinds  100%  0%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.40, off flat 1.78 -> nearer Benford
+  prefix                                                  7 kinds  31% 28% 17%  9%  7%  6%  2%  0%  0%  off Benford 0.31, off flat 0.85 -> nearer Benford
+  bench 1                                                 2 kinds  64% 36%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.05, off flat 1.56 -> nearer Benford
+  gallows                                                 8 kinds  52% 30%  5%  5%  5%  1%  1%  0%  0%  off Benford 0.69, off flat 1.20 -> nearer Benford
+  bench 2                                                 2 kinds  86% 14%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.11, off flat 1.56 -> nearer Benford
+  e-run                                                   3 kinds  65% 32%  3%  0%  0%  0%  0%  0%  0%  off Benford 0.99, off flat 1.50 -> nearer Benford
+  o/a                                                     2 kinds  58% 42%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.05, off flat 1.56 -> nearer Benford
+  final                                                  11 kinds  28% 24% 19% 15%  6%  3%  3%  2%  1%  off Benford 0.36, off flat 0.82 -> nearer Benford
+  y                                                       1 kinds  100%  0%  0%  0%  0%  0%  0%  0%  0%  off Benford 1.40, off flat 1.78 -> nearer Benford
+
+Benford on syllables (one syllable = one digit word):
+  Voynich, left to right, leading                       651 kinds  34% 32%  9%  7%  5%  5%  5%  2%  2%  off Benford 0.37, off flat 0.88 -> nearer Benford
+  Voynich, left to right, inner                        1072 kinds  54%  7%  6%  6%  6%  6%  6%  5%  4%  off Benford 0.49, off flat 0.87 -> nearer Benford
+  Voynich, right to left, leading                       946 kinds  57%  7%  7%  6%  6%  5%  4%  4%  4%  off Benford 0.54, off flat 0.92 -> nearer Benford
+  Voynich, right to left, inner                         783 kinds  32% 30%  9%  8%  5%  5%  5%  4%  4%  off Benford 0.28, off flat 0.79 -> nearer Benford
+  German numbers, left to right, leading                 12 kinds  27% 17% 14% 11% 10%  8%  6%  4%  4%  off Benford 0.12, off flat 0.48 -> nearer Benford
+  German numbers, left to right, inner                   67 kinds  18% 18% 18% 10%  9%  7%  7%  7%  6%  off Benford 0.24, off flat 0.41 -> nearer Benford
+  German numbers, right to left, leading                 17 kinds  53% 10%  9%  9%  9%  3%  3%  2%  2%  off Benford 0.47, off flat 0.83 -> nearer Benford
+  German numbers, right to left, inner                   65 kinds  18% 16% 15% 10%  9%  9%  8%  8%  7%  off Benford 0.28, off flat 0.30 -> nearer Benford
+  German numbers, false spaces, left to right, leading   65 kinds  27% 15% 13% 12% 10%  8%  7%  4%  4%  off Benford 0.15, off flat 0.44 -> nearer Benford
+  German numbers, false spaces, left to right, inner     67 kinds  18% 18% 18% 10%  9%  7%  7%  7%  6%  off Benford 0.24, off flat 0.40 -> nearer Benford
+  German numbers, false spaces, right to left, leading   67 kinds  47% 12%  9%  8%  8%  4%  4%  4%  3%  off Benford 0.35, off flat 0.74 -> nearer Benford
+  German numbers, false spaces, right to left, inner     65 kinds  18% 16% 15% 10%  9%  9%  8%  8%  7%  off Benford 0.28, off flat 0.30 -> nearer Benford
+  Italian numbers, left to right, leading                20 kinds  19% 11% 11% 11% 11% 10% 10%  8%  8%  off Benford 0.37, off flat 0.17 -> nearer flat
+  Italian numbers, left to right, inner                  53 kinds  21% 17% 12% 12% 10%  8%  7%  6%  6%  off Benford 0.20, off flat 0.36 -> nearer Benford
+  Italian numbers, right to left, leading                14 kinds  17% 13% 12% 10% 10% 10% 10% 10%  9%  off Benford 0.38, off flat 0.16 -> nearer flat
+  Italian numbers, right to left, inner                  60 kinds  21% 17% 11% 10%  9%  9%  8%  8%  6%  off Benford 0.23, off flat 0.32 -> nearer Benford
+  Italian numbers, false spaces, left to right, leading   58 kinds  18% 14% 12% 10%  9%  9%  9%  9%  8%  off Benford 0.31, off flat 0.22 -> nearer flat
+  Italian numbers, false spaces, left to right, inner    53 kinds  21% 17% 12% 12% 10%  8%  7%  6%  6%  off Benford 0.20, off flat 0.36 -> nearer Benford
+  Italian numbers, false spaces, right to left, leading   52 kinds  17% 14% 13% 11% 10% 10%  9%  9%  8%  off Benford 0.35, off flat 0.19 -> nearer flat
+  Italian numbers, false spaces, right to left, inner    60 kinds  21% 17% 11% 10%  9%  9%  8%  8%  6%  off Benford 0.23, off flat 0.32 -> nearer Benford

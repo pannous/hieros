@@ -6,11 +6,13 @@ Benford-like curve (small digits commoner); slots are nearly independent of one 
 more often. Words are parsed by a slot grammar (prefix, bench, gallows, bench, e-run, o/a, final, y); the parse rate,
 filler counts and shares, emptiness and the mutual information between slots are printed."""
 import math
+import random
 import re
 from collections import Counter
 from itertools import combinations
 
 from entropy_languages import latin
+from spelled_numbers import spell_big, syllables
 from voynich_corpus import glyphs, tokens
 
 SLOTS = ("prefix", "bench 1", "gallows", "bench 2", "e-run", "o/a", "final", "y")
@@ -20,6 +22,10 @@ BENFORD = [math.log10(1 + 1 / d) for d in range(1, 10)]
 TOP_SHOWN, MIN_SHARE = 12, 0.01
 DIGITS = 9
 FLAT = [1 / DIGITS] * DIGITS
+VOYNICH_SYLLABLE = re.compile(r"[^aoeiy]*[aoeiy]+(?:[nrlmds](?![aoeiy]))?|[^aoeiy]+$")  # onset, vowels, coda
+NUMBER_LANGUAGES = ("German", "Italian")
+NUMBER_SAMPLE, LARGEST_NUMBER, SEED = 20000, 9999, 5
+FALSE_SPACE_SHARE = 1 / 3  # junction calibration: about one Voynich space in three looks false
 
 
 def information(pairs):
@@ -44,7 +50,7 @@ def distance(shares, law):
 def benford_row(title, values):
     shares = ranked_shares(values)
     verdict = "Benford" if distance(shares, BENFORD) < distance(shares, FLAT) else "flat"
-    print(f"  {title:34} {len(set(values)):4} kinds  {' '.join(f'{x:3.0%}' for x in shares)}  "
+    print(f"  {title:52} {len(set(values)):4} kinds  {' '.join(f'{x:3.0%}' for x in shares)}  "
           f"off Benford {distance(shares, BENFORD):.2f}, off flat {distance(shares, FLAT):.2f} -> nearer {verdict}")
 
 
@@ -66,6 +72,46 @@ def benford_both_ways(words, parsed):
         benford_row(slot, [p[i] for p in parsed if p[i]])
 
 
+def benford_numbers(rng):
+    """Numbers drawn log-uniformly, so that their leading digits follow Benford exactly."""
+    return [int(10 ** rng.uniform(0, math.log10(LARGEST_NUMBER + 1))) for _ in range(NUMBER_SAMPLE)]
+
+
+def false_spaces(words, rng):
+    """Extra spaces at random syllable boundaries, so that about a third of all spaces are false."""
+    boundaries = sum(len(w) - 1 for w in words)
+    chance = FALSE_SPACE_SHARE / (1 - FALSE_SPACE_SHARE) * len(words) / max(boundaries, 1)
+    out = []
+    for word in words:
+        piece = [word[0]]
+        for syllable in word[1:]:
+            if rng.random() < chance:
+                out.append(piece)
+                piece = []
+            piece.append(syllable)
+        out.append(piece)
+    return out
+
+
+def leading_and_inner(title, syllable_words):
+    for name, order in (("left to right", 1), ("right to left", -1)):
+        chains = [w[::order] for w in syllable_words if len(w) > 1]
+        benford_row(f"{title}, {name}, leading", [w[0] for w in chains])
+        benford_row(f"{title}, {name}, inner", [s for w in chains for s in w[1:]])
+
+
+def benford_syllables(words):
+    """User: one syllable = one digit. A number's leading syllable should be Benford-skewed, its later syllables
+    flatter; tested on syllable chains in both reading directions against spelled-out Benford numbers."""
+    rng = random.Random(SEED)
+    print("\nBenford on syllables (one syllable = one digit word):")
+    leading_and_inner("Voynich", [VOYNICH_SYLLABLE.findall(w) for w in words])
+    for language in NUMBER_LANGUAGES:
+        number_words = [syllables(spell_big(language, n)) for n in benford_numbers(rng)]
+        leading_and_inner(f"{language} numbers", number_words)
+        leading_and_inner(f"{language} numbers, false spaces", false_spaces(number_words, rng))
+
+
 def main():
     words = [t.word for t in tokens() if t.locus == "P"]
     parsed = [m.groups() for w in words if (m := GRAMMAR.match(w))]
@@ -84,6 +130,7 @@ def main():
         if mi >= 0.05:
             print(f"  {a:8} - {b:8} {mi:.2f}")
     benford_both_ways(words, parsed)
+    benford_syllables(words)
 
 
 if __name__ == "__main__":

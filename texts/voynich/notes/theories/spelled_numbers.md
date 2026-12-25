@@ -149,3 +149,15 @@ Question: if each Voynich word is one number and each slot of the word grammar o
   - That is a grid of about 7-8 × 8-10 common values, plus variety in the middle.  
   - It fits the older "table coordinates" fact better than a place-value number.  
 - Spelled-out numbers would show their dependence inside each number word as well, so this does not rule them out. A plain digit-per-slot numeral system is weakened.  
+
+## Benford on syllables, both directions (2026-12-25)  
+
+User's idea: one syllable = one digit word ("vier und zwanzig"). Then the leading syllable of a number should follow Benford, and the later syllables should be flatter.  
+- Method (probes/numeral_slots.py, benford_syllables): numbers 1-9,999 are drawn log-uniformly, so their leading digits follow Benford exactly, spelled as one word and cut into syllables. A second set adds false spaces (one space in three). The Voynich is cut into onset+vowel+coda chunks. The sign-to-digit map stays unknown: only the ranked shares are compared.  
+- German numbers, left to right: leading e(in) 26 %, zwei 16 %, drei 13 %, vier 11 %, fünf 9 %. That is Benford, 0.12 off.  
+  - Right to left, the place word leads: -zig 51 %, zehn 10 %, -ßig 9 %.  
+  - False spaces hardly change this.  
+- Italian numbers: the leading syllables are flat (du 14 %, cinq, mil, u, cen 8 % each). Digit 1 has many spellings (uno, dieci, cento, mille), so Benford disappears at the syllable level. So the test only works for a language whose digit words keep one form.  
+- Voynich: left to right, leading o 26 %, qo 24 %, y 7 %, che 5 %, ol 4 %, cho 4 %. The top two match German's 26/16, but the drop afterwards is faster.  
+  - Right to left, leading -dy 27 %, then a flat tail of 2-3 % syllables (keey, kaiin, ky, kain, daiin, kal, kar). This is like German's "-zig" (51 %), but weaker.  
+- Reading: the Voynich word has a German-number-like frame, with a Benford-ish start (o/qo) and one dominant end syllable (-dy) like a place word. A candidate, not a proof: ordinary words with a common ending would show the same.  
