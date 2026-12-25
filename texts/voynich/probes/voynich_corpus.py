@@ -22,6 +22,7 @@ PAGE_HEADER = re.compile(r"^<(f\w+)>\s+<!(.*)>")
 PAGE_VARIABLE = re.compile(r"\$(\w)=(\w+)")
 LINE = re.compile(r"^<(f\w+)\.(\d+),(.)(\w)(\w*)>\s*(.*)$")
 DRAWING_GAP = re.compile(r"<[-~]>")  # a drawing or column gap interrupts the line: the words beside it are separate
+GAP_MARK = "|"  # stands for a drawing gap between the words of a line until tokens() turns it into Token.after_gap
 INLINE_COMMENT = re.compile(r"<[^>]*>")
 ALTERNATIVE = re.compile(r"\[([^:\]]*):[^\]]*\]")  # keep the first reading of [a:b]
 WORD_SPLIT = re.compile(r"[.,\s]+")
@@ -49,6 +50,7 @@ class Token:
     locus_type: str = ""  # ZL locus code after the letter: Lz zodiac nymph, Ls star, Lp plant, Lf plant part, Lc jar,
     # Ln nymph, Lt tube, La astronomical, L0 other label, Lx outside; Cc circular; Ri/Ro radial inner/outer
     prefix: str = ""  # filled by stem_tokens only
+    after_gap: bool = False  # a drawing or column gap stands between this word and the one before it
 
 
 def split_prefix(word):
@@ -62,7 +64,7 @@ def stem(word):
 
 
 def clean(text):
-    text = DRAWING_GAP.sub(".", text)
+    text = DRAWING_GAP.sub(f".{GAP_MARK}.", text)
     text = INLINE_COMMENT.sub("", text)
     text = ALTERNATIVE.sub(lambda m: m.group(1), text)
     return re.sub(r"[{}!*?']", "", text)
@@ -77,13 +79,15 @@ def tokens():
         if not (line := LINE.match(raw)):
             continue
         folio, number, marker, locus, locus_type, text = line.groups()
-        words = [w for w in WORD_SPLIT.split(clean(text)) if w]
+        pieces = [w for w in WORD_SPLIT.split(clean(text)) if w]
+        words = [w for w in pieces if w != GAP_MARK]
+        gaps = [i > 0 and pieces[i - 1] == GAP_MARK for i, w in enumerate(pieces) if w != GAP_MARK]
         for i, word in enumerate(words):
             position = ("only" if len(words) == 1 else "first" if i == 0
                         else "last" if i == len(words) - 1 else "mid")
             yield Token(word, folio, int(number), locus, PARAGRAPH_START in text, PARAGRAPH_END in text, position,
                         page.get("I", "?"), page.get("L", "?"), page.get("H", "?"), page.get("Q", "?"),
-                        page.get("B", "?"), page.get("P", "?"), locus + locus_type)
+                        page.get("B", "?"), page.get("P", "?"), locus + locus_type, after_gap=gaps[i])
 
 
 def stem_tokens():
