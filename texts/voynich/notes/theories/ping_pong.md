@@ -511,6 +511,25 @@ The main session found (`probes/shunned_openings.py`) that words after 󿐁 -n, 
 - So if words are syllables and -n, -r, -s are consonants, the shunned gallows and qo- should not be stops but **vowel openings** (or l, r), and the favoured ch-, sh-, cth- consonants. If the gallows are stops (F, M, P … as in the ring readings), the syllable reading of this rule is weakened.  
 - Limits: in prose Latin and Bavarian our splitter itself forbids vowels, l, r and h after a closed syllable inside a word (hence exact zeros); the chant texts are split by editors and carry the argument.  
 
+## ★ The alphabet written backwards: Mantua 1401, and Jerome  
+Question from the main session: is a reversed alphabet (A with the last letter, B with the last but one) attested for Latin writers of the time? Its "backward turn 0" (󿐔 o = A, 󿐚 l = U, 󿐉 d = T, …) runs Isidore's 17 letters backwards round the ring. **Yes, twice.**  
+
+**Mantua, key "Cum Simeone de Crema", 1401** (seen by me in the picture, [Kambhatla and others 2023, Figure 1](https://aclanthology.org/2023.findings-eacl.160.pdf); also [Pelling 2016](https://ciphermysteries.com/2016/07/06/fifteenth-century-cryptography)):  
+
+    a b c d e f g h i k l m n o p q r s t u x y z  
+    z y x v t s r q p o n l m k i h g f e d c b a  
+
+- The second row is the alphabet backwards (l and m stand in forward order), three years before the earliest date of the parchment (1404–38).  
+- Extra signs stand under **a, e, o, u** only, not under i: a also 2, 3, + ; e also three signs like **4**; o also **8**, **9** and one more; u also ff and one or two more (my reading of the picture).  
+- So one key from North Italy holds the shapes 4, 8, 9, as in 󿐝 q, 󿐉 d, 󿐗 y, all three as *vowels*: 4 = e, 8 = 9 = o. These shapes were common stock (numbers, the -us/con sign), so this is a parallel in shape, not a key.  
+
+**Jerome on Jeremiah 25:26** (Sesach = Babel): "Sicut apud nos Graecum alphabetum usque ad novissimam litteram per ordinem legitur … rursumque propter memoriam parvulorum solemus lectionis ordinem invertere, et primis extrema miscere, ut dicamus Alpha, O, Betha, Psi", and the same for Hebrew: aleph–thau, beth–sin. [Text](https://monumenta.ch/latein/text.php?tabelle=Hieronymus&rumpfid=Hieronymus%2C+Commentarii%2C+in+Ieremiam&links=1&inframe=1)  
+- A medieval Bible gloss repeats it ("alpha – omega, beta – psi") and adds that the prophet hid the name so as not to rouse the Babylonians. [Gloss-e](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=34&chapitre=34_25) So any well-read cleric could know both the method and its purpose, secrecy.  
+
+**What it means for the ring**  
+- Backward turn 0 is *exactly* the mirror (A–U, B–T, C–S …) of the main session's older "line before" reading (forward turn 1: 󿐢 k = F, 󿐣 t = M). Every backward placing mirrors one forward placing, so that these two belong together is a 1 in 17 matter: a hint, not proof.  
+- Not found: a ring or wheel whose letters run backwards, or Isidore's 17 letters listed in reverse. The reversed alphabet is attested as a *row under a row*, not as a ring.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
