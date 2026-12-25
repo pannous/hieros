@@ -1,0 +1,34 @@
+ 1. turn  9 dir -1: -3.134 per letter pair
+ 2. turn 16 dir -1: -3.148 per letter pair
+ 3. turn  7 dir  1: -3.159 per letter pair
+ 4. turn  3 dir -1: -3.243 per letter pair
+ 5. turn  6 dir -1: -3.273 per letter pair
+15. turn  1 dir  1: -3.444 per letter pair
+
+turn 9 dir -1:
+  f1r.1   fachys kal ar ataiin shol shory cthres y kor sholdy          AACANONOTOCONO
+  f1r.2   ry ckhar or y kair chtaiin shar ase cthar cthar dan          FCALOCANNATATAGA
+  f1r.3   syaiir sheky or kaiin shod cthoary cthes daraiin sy          NNELCANOTOTEGAN
+  f1r.4   oiin teey teos roloty cthiar daiin kaiin or kan              LTITOFOTGACALCA
+  f1r.5   air y chear cthaiin cphar cfhaiin                            ONATAAAAA
+  f1r.6   daraishy                                                     GA
+  f1r.7   dar cy shol cphoy oydar sh s cfhoaiin shodary                GANNOAOLNNAONO
+  f1r.8   shey shody kchoy tchol chocthy os chy dain chor kos          NENOCTNOLNGANOCO
+  f1r.9   aiin shos cfhol shody                                        NOAONO
+  f1r.10  ain os teody                                                 LTO
+  f1r.11  dain cphesaiin ls cphey tain shoshy cphodal es               GAAEIAETANOAO
+  f1r.12  ksho kshoy tairin teol kan shodain sckhey daiin              CCTATOCANONGA
+
+turn 1 dir 1:
+  f1r.1   fachys kal ar ataiin shol shory cthres y kor sholdy          IAFASOSOMRFOSO
+  f1r.2   ry ckhar or y kair chtaiin shar ase cthar cthar dan          CFAURFASSAMAMABA
+  f1r.3   syaiir sheky or kaiin shod cthoary cthes daraiin sy          SSEUFASOMOMEBAS
+  f1r.4   oiin teey teos roloty cthiar daiin kaiin or kan              UMIMOCOMBAFAUFA
+  f1r.5   air y chear cthaiin cphar cfhaiin                            RSAMAIAIA
+  f1r.6   daraishy                                                     BA
+  f1r.7   dar cy shol cphoy oydar sh s cfhoaiin shodary                BASSOIOUSSIOSO
+  f1r.8   shey shody kchoy tchol chocthy os chy dain chor kos          SESOFMSOUSBASOFO
+  f1r.9   aiin shos cfhol shody                                        SOIOSO
+  f1r.10  ain os teody                                                 UMO
+  f1r.11  dain cphesaiin ls cphey tain shoshy cphodal es               BAIEAIEMASOIO
+  f1r.12  ksho kshoy tairin teol kan shodain sckhey daiin              FFMAMOFASOSBA

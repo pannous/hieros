@@ -101,3 +101,6 @@ Mantua key of 1401: a reversed Latin alphabet under the plain one, extra signs o
 
 ## The f57v ring lists the free-standing signs, the parts of fixed groups are left out (2026-12-25)  
 Hand-chosen groups (probes/bound_signs.py) split ring from non-ring signs at 16 of 19, but the groups were picked with the ring in view. Scored blind by how freely each sign picks its neighbours (partner, probes/sign_freedom.py): best cut 13 of 19, chance 36 %; with ch/sh as single signs 14 of 21, chance 39 %. q, n, i, h are truly bound, but e and a are as free as k and d, so their absence from the ring needs another reason (e-runs and a/i-runs are rival fillers of one slot, probes/slot_rivals.py).  
+
+## One word = one CV syllable from the free choices (core ring sign + ending family / e-count) (2026-12-25)  
+probes/ring_cv.py: after taking off qo-/o-/y- and the line-start mark, consonant = first ring sign of the body, vowel = a -> A, o -> O, e/ee/eee -> E/I/U; syllables joined per line. Best of 34 placings backward turn 9 (-3.13 per letter pair, Latin itself -2.24); line before ranks 15th (-3.44). Eyeballed f1r.1-12: AACANONOTOCONO, SESOFMSOUSBASOFO; nothing readable.  
