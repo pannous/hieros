@@ -95,3 +95,6 @@ Before a-/o- bodies d- stands after -y, -l, -o in 25-26 % and after -r, -s, -d i
 
 ## Ring reading of the bare bodies (marks, prefixes and hiatus d- taken off) (2026-12-25)  
 probes/ring_bodies.py: bodies spelled with the ring (line before) give e.g. chedy SSBR, kaiin FUP, shol SUA, keedy FSBR. Forward 21.4 %, backward 21.7 % of 1,070 body kinds within one letter of a common Latin Bible word, while rings with the letters stirred among the signs give 9-29 %. Nothing readable by eye in f1r.1-10 or f75r.1-10.  
+
+## Backward ring from o = A with off-ring signs as extra vowel signs (Mantua 1401 style) (2026-12-25)  
+Mantua key of 1401: a reversed Latin alphabet under the plain one, extra signs only for vowels, among them 4 = e, 8 = 9 = o (partner). probes/ring_vowel_homophones.py gives every off-ring sign (a e i n s q ch sh) its best vowel under each of the 34 ring placings, scored by Latin letter-pair likelihood (3,000 commonest words). Backward turn 0 (o A, l U, d T, r S/G, k O, t I, y D, c C) ranks 20th of 34 (-3.31 per pair); the line-before reading 8th (-2.93); best forward turn 10 (-2.60), Latin itself -2.24. The best fit is vowel soup: daiin MIUUI, chedy UUME, ol IL. Every backward placing mirrors a forward one, so the pairing of backward 0 with forward 1 was 1 in 17 anyway (partner).  

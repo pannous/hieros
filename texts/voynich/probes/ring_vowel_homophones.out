@@ -1,0 +1,34 @@
+ 1. turn 10 dir  1: -2.603 per letter pair  a=I e=U i=U n=I s=E q=U ch=U sh=E
+ 2. turn 13 dir -1: -2.722 per letter pair  a=A e=U i=U n=I s=I q=U ch=I sh=I
+ 3. turn  7 dir  1: -2.771 per letter pair  a=E e=U i=U n=I s=I q=I ch=I sh=I
+ 4. turn  3 dir  1: -2.785 per letter pair  a=I e=I i=U n=I s=E q=E ch=U sh=U
+ 5. turn  1 dir -1: -2.868 per letter pair  a=E e=I i=U n=I s=A q=I ch=E sh=E
+ 6. turn 16 dir -1: -2.872 per letter pair  a=I e=U i=U n=I s=E q=A ch=I sh=A
+ 7. turn  6 dir -1: -2.911 per letter pair  a=I e=U i=U n=I s=E q=E ch=I sh=I
+ 8. turn  1 dir  1: -2.931 per letter pair  a=I e=I i=U n=I s=E q=I ch=E sh=E  <== line before (forward 1)
+ 9. turn  0 dir  1: -2.942 per letter pair  a=I e=I i=U n=I s=E q=I ch=U sh=U
+10. turn  3 dir -1: -2.960 per letter pair  a=I e=U i=U n=I s=E q=E ch=I sh=I
+11. turn  4 dir  1: -3.087 per letter pair  a=I e=I i=U n=I s=E q=E ch=E sh=E
+12. turn 14 dir  1: -3.091 per letter pair  a=I e=I i=U n=I s=E q=E ch=U sh=U
+13. turn  7 dir -1: -3.097 per letter pair  a=U e=U i=I n=A s=E q=I ch=I sh=I
+14. turn 16 dir  1: -3.097 per letter pair  a=A e=U i=U n=I s=I q=A ch=A sh=I
+15. turn  9 dir -1: -3.124 per letter pair  a=E e=I i=U n=I s=A q=E ch=U sh=U
+16. turn 11 dir -1: -3.184 per letter pair  a=I e=U i=U n=I s=E q=E ch=I sh=I
+17. turn  4 dir -1: -3.277 per letter pair  a=U e=U i=I n=A s=E q=E ch=E sh=E
+18. turn 10 dir -1: -3.282 per letter pair  a=I e=U i=U n=I s=E q=U ch=E sh=E
+19. turn  5 dir  1: -3.304 per letter pair  a=I e=U i=U n=I s=E q=E ch=I sh=I
+20. turn  0 dir -1: -3.308 per letter pair  a=U e=U i=I n=A s=E q=I ch=I sh=I  <== backward turn 0
+21. turn 11 dir  1: -3.379 per letter pair  a=A e=I i=U n=I s=E q=E ch=E sh=E
+22. turn  5 dir -1: -3.407 per letter pair  a=I e=I i=U n=I s=E q=E ch=U sh=U
+23. turn  6 dir  1: -3.416 per letter pair  a=U e=U i=I n=A s=E q=E ch=I sh=I
+24. turn 13 dir  1: -3.452 per letter pair  a=E e=I i=U n=I s=A q=U ch=U sh=U
+25. turn  9 dir  1: -3.494 per letter pair  a=U e=I i=I n=A s=E q=E ch=U sh=U
+26. turn 12 dir -1: -3.541 per letter pair  a=I e=I i=U n=I s=E q=E ch=U sh=E
+27. turn 15 dir  1: -3.555 per letter pair  a=I e=I i=U n=I s=E q=E ch=U sh=E
+28. turn  2 dir  1: -3.648 per letter pair  a=I e=U i=U n=I s=E q=E ch=I sh=I
+29. turn 12 dir  1: -3.735 per letter pair  a=A e=U i=U n=I s=E q=E ch=I sh=I
+30. turn  8 dir  1: -3.783 per letter pair  a=I e=U i=U n=I s=E q=E ch=E sh=E
+31. turn  8 dir -1: -3.872 per letter pair  a=A e=U i=U n=I s=I q=E ch=E sh=E
+32. turn 15 dir -1: -3.887 per letter pair  a=I e=I i=U n=I s=E q=E ch=E sh=E
+33. turn 14 dir -1: -3.898 per letter pair  a=I e=I i=U n=I s=E q=E ch=E sh=E
+34. turn  2 dir -1: -3.999 per letter pair  a=I e=A i=U n=I s=E q=E ch=E sh=I
