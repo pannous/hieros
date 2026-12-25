@@ -145,3 +145,9 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - Test (`probes/eyeball_lists.py --ending-carry` → `eyeball_ending_carry.out`): 󿐔 o, 󿐐 a, 󿐆 e, 󿐀 i kept as plain vowels, 󿐏 h silent, the other signs from the ring (user's 17.md table). After a word ending in -y or -am the next word is read with the shifted table (Isidore's line before), otherwise unshifted; and the other way round.  
 - Result by eye: nothing Latin. f70v2 otal / otar / otaldy → onab / onad / onabcs (shifted) or omaa / omac / omaabr (unshifted); f67v1 rays like "sgeees tofeer oaofeer". Most labels stand alone, so the carry seldom acts there; in the rays it changes single letters, not words.  
 - Weakens: an ending-class carry with literal vowels. Together with the autokey test above and ring_step_carry: no carried shift found so far gives words.  
+
+## Words written backwards, front mark dropped (C, 2026-12-25, night shift)  
+- Test (`probes/eyeball_lists.py --mirror` → `eyeball_mirror.out`): each word reversed, so the stop ending (-y, -dy, -am) comes first; the written front mark (qo, o, y) dropped; vowels plain; consonants from the ring (user's 17.md table), shifted and unshifted.  
+- Result by eye: no Latin. Unshifted, the zodiac labels fall into a small "ban" family: otal 󿐔󿐣󿐐󿐚 → ban, otar → dan, otalar → daban, otalam → iaban, otaldy → scban, otal arar → ban dada. Shifted, they give cam / aam / rm. f67v1 rays unshifted: "seteg scoet sget", "riiacoeeg iiao badiac".  
+- The reversed stop endings make the readings start with s/r (y → S or R), a front no Latin word list would show this often.  
+- Weakens: plain mirror writing of the word with the ring table.  

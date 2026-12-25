@@ -17,7 +17,9 @@ place of the last letter of the word before it (the shift carries over, autokey)
 the line start unshifted or one back. Read by eye only.
 --ending-carry: vowels kept as vowels (o a e i), consonants from the ring; the word after a stop form (-y, -dy, -am)
 is read with the shifted table (Isidore's line before), every other word unshifted, or the other way round. Read by eye
-only."""
+only.
+--mirror: each word written backwards (the stop ending becomes the front), the front marks q/o/y of the written word
+dropped, vowels kept as vowels, consonants from the ring, shifted and unshifted. Read by eye only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -192,6 +194,20 @@ def ending_carry():
                     print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
 
 
-MODES = {"--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+FRONT_MARK = re.compile(r"^(qo|q|o|y)(?=.)")
+
+
+def mirror():
+    for name, table in (("shifted", SCHEMA_SHIFTED), ("unshifted", SCHEMA_UNSHIFTED)):
+        print(f"\n# mirrored words, {name}")
+        for title, folio, numbers in SCHEMA_LISTS:
+            print(f"\n## {title}")
+            for number, locus, words in lines(folio, numbers):
+                read = [schema_spell(FRONT_MARK.sub("", w)[::-1], table | VOWELS).lower() for w in words]
+                if len(words) <= 20:
+                    print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
+
+
+MODES = {"--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()
