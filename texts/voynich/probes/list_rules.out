@@ -75,6 +75,38 @@ f103r paragraphs (18): pchedal pocharal daroal podar dshol polchedy pcheam tchok
   l/r stems, paragraph end, full line (75): bare 61.3%  y 28.0%  dy 8.0%  am 2.7%
   l/r stems, paragraph end, room left (123): bare 69.1%  y 20.3%  dy 4.9%  am 3.3%  s 2.4%
 
+## Ending and next opening; expected = same page, partners dealt out at random
+  inside the line, -am (172) -> qo: 8.7%, expected 12.1%, as low 0.095
+  inside the line, -am (172) -> o: 28.5%, expected 22.4%, as low 0.979
+  inside the line, -am (172) -> ch: 28.5%, expected 18.4%, as low 1.000
+  inside the line, -y (12315) -> qo: 27.6%, expected 16.5%, as low 1.000
+  inside the line, -y (12315) -> o: 18.5%, expected 21.5%, as low 0.000
+  inside the line, -y (12315) -> ch: 12.6%, expected 17.3%, as low 0.000
+  inside the line, -l (4889) -> qo: 8.2%, expected 15.4%, as low 0.000
+  inside the line, -l (4889) -> o: 18.8%, expected 21.5%, as low 0.000
+  inside the line, -l (4889) -> ch: 22.1%, expected 17.7%, as low 1.000
+  inside the line, -r (4789) -> qo: 5.0%, expected 14.2%, as low 0.000
+  inside the line, -r (4789) -> o: 26.1%, expected 21.9%, as low 1.000
+  inside the line, -r (4789) -> ch: 20.6%, expected 18.1%, as low 1.000
+  inside the line, -n (5038) -> qo: 7.5%, expected 15.7%, as low 0.000
+  inside the line, -n (5038) -> o: 29.2%, expected 21.5%, as low 1.000
+  inside the line, -n (5038) -> ch: 25.2%, expected 17.7%, as low 1.000
+  over the line break, -am (452) -> qo: 7.5%, expected 10.3%, as low 0.009
+  over the line break, -am (452) -> o: 15.5%, expected 14.5%, as low 0.771
+  over the line break, -am (452) -> ch: 3.1%, expected 2.8%, as low 0.736
+  over the line break, -y (1278) -> qo: 15.6%, expected 16.1%, as low 0.264
+  over the line break, -y (1278) -> o: 14.1%, expected 14.6%, as low 0.267
+  over the line break, -y (1278) -> ch: 4.8%, expected 4.2%, as low 0.950
+  over the line break, -l (394) -> qo: 15.7%, expected 16.0%, as low 0.448
+  over the line break, -l (394) -> o: 14.7%, expected 15.2%, as low 0.421
+  over the line break, -l (394) -> ch: 2.5%, expected 4.2%, as low 0.044
+  over the line break, -r (284) -> qo: 14.1%, expected 14.3%, as low 0.515
+  over the line break, -r (284) -> o: 19.4%, expected 16.2%, as low 0.947
+  over the line break, -r (284) -> ch: 4.6%, expected 3.7%, as low 0.829
+  over the line break, -n (476) -> qo: 16.2%, expected 15.3%, as low 0.751
+  over the line break, -n (476) -> o: 16.0%, expected 17.6%, as low 0.156
+  over the line break, -n (476) -> ch: 3.8%, expected 4.9%, as low 0.107
+
 ## Latin for comparison: how much the four commonest last letters cover
   genesis.html (20842): 65%, s 21%, m 19%, t 14%, e 10%, i 9%, a 6%, o 5%, r 5%
   isaiah.html (19781): 64%, s 23%, m 18%, t 14%, e 10%, i 9%, a 8%, r 5%, o 5%

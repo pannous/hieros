@@ -15,7 +15,7 @@ Plain, short sentences. No statistics jargon, no abbreviations of your own. Ever
 - Homes for signs missing from the ring (user): 󿐐 a → 1, 󿐊 s → 12, 󿐀󿐁 i n → 14, 󿐆󿐏 e h → 16, 󿐝 q → 17. With them 99 % of the words can be written  
 - Read letter by letter: shifted gives chol = SUA, qol = TUA; unshifted gives ol = AB, ar/or = AD, oly = ABS, okaiin = AGAR. Neither gives a sentence. Hardly any E or I comes out in either  
 
-**⛔ Done and closed (user, 2026-12-25): no more direct substitution, see the top of [cipher_facts.md](cipher_facts.md).** Earlier task: **Start with simple substitution and see what it produces (user).** It is probably not the whole answer, but the user wants to see the output anyway. Do not argue against it, do not skip it.  
+**⚠️ Allowed again, but the output must be read by eye, never judged by a score alone (user, 2026-12-25), see the top of [cipher_facts.md](cipher_facts.md).** **Start with simple substitution and see what it produces (user).** It is probably not the whole answer, but the user wants to see the output anyway. Do not argue against it, do not skip it.  
 
 ## Questions, in this order  
 0. **Read the text letter by letter with the ring letters**, shifted and unshifted: whole paragraphs from every section (herbal, stars, bath, recipes), the labels and the f57v page itself. Try the user's wiggle room: weak places with their second letter (C/Γ, F/Ζ, G/Ι, I/Κ, S/C, U/Φ/T), Greek as well as Latin, vowels filled in, ch as one letter or two. Show the best passages with glyphs, EVA and reading, and say what they could mean  

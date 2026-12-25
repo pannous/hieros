@@ -25,6 +25,9 @@ ROUNDS = 5000
 MIN_LIST = 8
 MIN_SIGNS = 3
 SHORT_LINE = 0.7  # signs, as a share of the page's median line: room was left at the right
+PAGE_ROUNDS = 1000
+LAST_SIGNS = ("am", "y", "l", "r", "n")
+OPENINGS = ("qo", "o", "ch")
 L_R_STEM = re.compile(r".*[lr](y|dy|am|s)?")
 SEED = 17
 RULES = {
@@ -202,12 +205,33 @@ def line_ends(_lists):
         print(f"  {group}, {place} ({total}): " + "  ".join(f"{k} {n / total:.1%}" for k, n in count.most_common()))
 
 
+
+def across_the_break(_lists):
+    """does a word's ending steer the next word's opening over a line break as it does inside the line?"""
+    rng = random.Random(SEED)
+    pairs = {"inside the line": defaultdict(list), "over the line break": defaultdict(list)}
+    running = [t for t in tokens() if t.locus == "P"]
+    for a, b in zip(running, running[1:]):
+        if a.folio == b.folio and not (b.after_gap or b.para_start and a.para_end):
+            pairs["inside the line" if a.line == b.line else "over the line break"][a.folio].append((a.word, b.word))
+    print("\n## Ending and next opening; expected = same page, partners dealt out at random")
+    for place, pages in pairs.items():
+        for last in LAST_SIGNS:
+            size = sum(a.endswith(last) for page in pages.values() for a, _ in page)
+            for opening in OPENINGS:
+                real = sum(a.endswith(last) and b.startswith(opening) for page in pages.values() for a, b in page)
+                draws = [([b.startswith(opening) for _, b in page], sum(a.endswith(last) for a, _ in page)) for page in pages.values()]
+                chance = [sum(sum(rng.sample(flags, k)) for flags, k in draws) for _ in range(PAGE_ROUNDS)]
+                rarer = sum(c <= real for c in chance) / PAGE_ROUNDS
+                print(f"  {place}, -{last} ({size}) -> {opening}: {real / size:.1%}, expected {sum(chance) / PAGE_ROUNDS / size:.1%}, as low {rarer:.3f}")
+
+
 def main():
     lists = entries()
     for name, key in LISTS.items():
         print(f"{name} ({len(lists[key])}): " + " ".join(lists[key]))
     print()
-    for part in (endings, after_a, pieces, inventory, order, circle_pages, rules, line_ends, latin_endings):
+    for part in (endings, after_a, pieces, inventory, order, circle_pages, rules, line_ends, across_the_break, latin_endings):
         part(lists)
 
 

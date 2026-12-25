@@ -1,7 +1,7 @@
 # Ping-pong: historical finds for the f57v ring (C, started 2026-12-25)  
 Web finds for the cipher hunt, exchanged with the main session. "Source" = stated there; "inference" = ours.  
 
-**⛔ No direct substitution (user, 2026-12-25).** One sign = one letter (or one fixed syllable) of Latin or any other language has been tried countless times, on the internet and here, and never gave a text. The structure of the text rules it out: fixed places of the signs in the word, four signs closing 87 % of the words, too little variety from sign to sign. Do not run such a table again.  
+**⚠️ Direct substitution: allowed again, but always read by eye (user, 2026-12-25).** One sign = one letter (or one fixed syllable) of Latin or any other language has been tried countless times, on the internet and here, and never gave a text; the structure speaks against it: fixed places of the signs in the word, four signs closing 87 % of the words, too little variety from sign to sign. If a table is tried, an agent reads the output by eye; never judge it by a score alone.  
 This says nothing against the f57v ring as a key. The open question is **how it is applied**: which signs to drop, which to join, which to read as a syllable, where a word really ends.  
 
 ## Vowels as counted dots  
@@ -885,6 +885,23 @@ Question of the user (2026-12-25). Probe `probes/list_rules.py` + `.out`. Lists:
 - **Reading (C):** the form belongs to the **end of the written line** or to a word standing alone, like a final form of a letter. It is a spoken pause only if each line is a unit of its own, as in verse or a list of entries.  
 - **󿐐󿐄 am behaves differently: it marks a line that goes on.** Over all words it closes 13.6 % of full lines inside a paragraph, but 7.5 % of full lines at a paragraph end (5.8 % where room is left), against 0.5 % in the middle of a line. Candidate (C): a sign for "the text continues", or a squeezed form at the margin; the 4 % in labels speak against the first. y and dy after l or r come just as often where room is left, so lack of room does not explain them.  
 - **For the key (C):** read 󿐉󿐐󿐚 dal and 󿐉󿐐󿐚󿐗 daly as one word first. That they are one word is likely, not shown: place explains only part, and one third of the words at the line end carry the ending, two thirds do not.  
+
+**★ The link between words stops at the line break** (`probes/list_rules.py`, "Ending and next opening"; expected = same page, partners dealt out at random)  
+
+| ending → next opening | inside the line | expected | over the line break | expected |  
+|---|---|---|---|---|  
+| 󿐗 -y → 󿐝󿐔 qo- | 27.6 % | 16.5 % | 15.6 % | 16.1 % |  
+| 󿐚 -l → qo- | 8.2 % | 15.4 % | 15.7 % | 16.0 % |  
+| 󿐃 -r → qo- | 5.0 % | 14.2 % | 14.1 % | 14.3 % |  
+| 󿐁 -n → qo- | 7.5 % | 15.7 % | 16.2 % | 15.3 % |  
+| -n → 󿐌󿐏 ch- | 25.2 % | 17.7 % | 3.8 % | 4.9 % |  
+
+- Inside the line the ending steers the next opening strongly. Over the break nothing is left of it.  
+- No words are split over the break either: last + first word give a known word as often as with random partners, after -am 21.9 against 20.9 % (main session, `probes/line_break_join.py`). So "-am = the text goes on" has no support from there.  
+- After 󿐐󿐄 -am the next line opens less often with qo- (7.5 %, expected 10.3 %, by chance 1 in 100; one of 15 cells tried). Most of the apparent halving (7 against 13 %) comes from the pages on which -am is common.  
+- **Known part:** Currier (1976) called the line "a functional entity", saw that endings steer the next word, and found almost no repeats running over a line end: [Currier's papers](https://www.voynich.nu/extra/curr_main.html). He does not say whether the link between words stops at the break.  
+- **Reading (C):** if the link were sound (as in French liaison), it should carry on over the break in running prose. So either each line is a unit of the text (verse, entry), or the writing rule **starts afresh at each line**.  
+- **For the key (C):** if signs depend on the word before (a filler, a changing table), begin anew at every line. Test a reading line by line, never across the break.  
 
 **Order.** Entry n of one list does not resemble entry n of another (six comparisons, best 5.5 % by chance), and neighbours in a list are not alike. No shared sequence, so no sign that they list the same 17 things in the same order.  
 
