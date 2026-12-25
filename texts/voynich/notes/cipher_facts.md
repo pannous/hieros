@@ -1,11 +1,11 @@
 # Facts for the cipher hunt: what any reading must explain (brief for Claude and the next agent, 2026-12-25)  
 Hard facts only. Sources and numbers: [facts.md](facts.md); the ring alphabet: [theories/seventeen_europe.md](theories/seventeen_europe.md) and the user's table in ../17.md; what failed: [theories/weakened_ideas.md](theories/weakened_ideas.md).  
 
-**⚠️ Direct substitution: allowed, but always eyeballed (user, 2026-12-25).** One sign = one letter (or one fixed syllable) of Latin or any other language has been tried countless times, on the internet and here, and never gave a text. The structure of the text rules it out: fixed places of the signs in the word, four signs closing 87 % of the words, too little variety from sign to sign. A substitution may still be tried, but never judged by a score alone: an agent must read the output by eye, since a neural network can spot patterns (a word, a rhyme, a formula) that automatic scripts miss. No more blind scoring runs of tables.  
+**⚠️ Direct substitution: allowed, but always eyeballed (user, 2026-12-25).** One sign = one letter (or one fixed syllable) of Latin or any other language has been tried countless times, on the internet and here, and never gave a text. The structure of the text rules it out: fixed places of the signs in the word, four signs closing 87 % of the words, too little variety from sign to sign. A substitution may still be tried, but its output is checked for patterns exclusively by eye, never by statistics or scores: an agent reads it, since a neural network can spot patterns (a word, a rhyme, a formula) that automatic scripts miss. Eyeball the well-defined lists, not the free text: the 12 rim labels and 17 rays of f67v1, the f57v rings, the zodiac labels with their month names, the 16/17/18 groups (17.md, 18.md) and other label sets.  
 This says nothing against the f57v ring as a key. The open question is **how it is applied**: which signs to drop, which to join, which to read as a syllable, where a word really ends.  
 
 ## Working rules (user)  
-- Sign → letter tables only with the output read by eye, see the box above.  
+- Sign → letter tables only with the output read by eye on the lists, no statistics, see the box above.  
 - Automatic tests use fuzzy phonetic matching (edit distance, sound classes), not exact spelling, unless the corpus is big.  
 - Read a few paragraphs by eye after every test; the eye may see what the score misses.  
 - List candidates first; chance only as a side note. One failed test = weakened, never rejected.  
