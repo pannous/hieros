@@ -71,3 +71,6 @@ Runs of 3+ near-copies (window 3 lines, `probes/copy_runs.py`): no word stands b
 
 ## Ring alphabet laid along the zodiac (Liber Runarum model) (2026-12-25)  
 Partner's idea. First sign after the prefix in labels and circle text of the 12 zodiac pages (`probes/zodiac_first_signs.py`): every page is dominated by t, k, ch, a; the over-represented signs (Pisces d, Aries d/s, Taurus sh/a, Gemini r, Cancer o/r/l, Leo y, Virgo e, Libra e, Scorpio s, Sagittarius y/f) do not run along the ring order o l d r v x k m f … y c. Weakened on small counts (3-10 per sign).  
+
+## Herbal formula (name + "calidus et siccus in gradu") at the start of herbal pages (2026-12-25)  
+Partner's idea. Words at places 2-8 of the first line of herbal pages against later lines (`probes/herbal_formula.py`, prefix forms merged): only p-words stand out (A: pchy 9×, pchor, pchol, pchey, py; B: pchedy 6×), which is the known first-line habit of p, plus sh- words in A (shey 11× lift 4.9, shor 11× 2.8, shy 10× 2.2). No fixed set of words repeated page after page. Weakened as a fixed word formula; the sh- words stay candidates.  
