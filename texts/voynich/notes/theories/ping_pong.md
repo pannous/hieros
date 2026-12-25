@@ -449,6 +449,27 @@ Test (`probes/first_word_pool.py`): how often does a word also stand inside anot
 - Empty first words chosen freely: weakened. Not excluded: empty words made up by copying from the page just written; they would belong to the page too.  
 - The last word is the most page-bound of all in exact form (1.17).  
 
+## Two kinds of opening sign: d and s after any break, y and t only at line start  
+The main session's rule (`probes/line_start_rule.py`): a line avoids opening with bare a-, ch-, sh-, o-; missing bare words (30 % of line starts) are balanced by words with a sign in front (33 % too many).  
+Does it hold after a drawing in the middle of a line? The same 104 pages compared, share of words with this sign before an a-/ch-/sh-/o- body:  
+
+| place | bare | 󿐗 y | 󿐉 d | 󿐄 s | 󿐣 t |  
+|---|---|---|---|---|---|  
+| line start | 29.3 % | 5.8 % | 17.8 % | 8.5 % | 7.4 % |  
+| after a drawing | 50.8 % | 0.8 % | 15.6 % | 6.9 % | 0.0 % |  
+| inside a line | 51.9 % | 0.2 % | 8.7 % | 1.2 % | 1.8 % |  
+
+- 󿐉 d and 󿐄 s in front are signs of a **break**: about as common after a drawing as at line start (all sections: d+ch 26 against 2 expected, s+o 17 against 2, daiin 26 against 13). So daiin itself is partly aiin after a break.  
+- 󿐗 y and 󿐣 t in front are signs of the **line start** alone.  
+- Avoiding the bare word is a line-start rule: after a drawing bare a-/ch-/sh-/o- words are as common as inside lines.  
+- Limits: 653 words after a drawing, mostly on herbal pages; y and d before ch/sh are therefore not free variants after all: they differ in where they may stand.  
+
+**Scribal practice** that makes line openings special:  
+- Greek: words are divided so that a consonant opens the new line, and the last consonant of a prefix or even of a separate preposition goes over to the next line before a vowel: κα-τεῖ-δον, κα-τέ-μοῦ. Latin divides by syllable too (dic-tus), some old books in the Greek way (di-ctas). [Thompson's handbook, ch. 5](https://katapi.org.uk/G&LPalaeography/Ch5.html), [Murphy on Greek hyphens](https://grbs.library.duke.edu/index.php/grbs/article/download/3041/5813).  
+  This gives openings of the right kind (consonant before a vowel), but the sign would come from the end of the line above, and the line above does not steer the next opening (`probes/across_lines.py`). It also does not explain signs before 󿐌󿐏 ch / 󿐊󿐏 sh if those are consonants, nor signs after a drawing unless the drawing counts as a line end.  
+- Hebrew: *vavei ha-amudim*, every column of a Torah scroll opens with the letter vav; known in 13th-century Germany, where Meir of Rothenburg (about 1215–1293) blamed it on the scribe Leontin of Mühlhausen; an eastern scroll of about 1000 already has it (search summaries: [TheTorah.com](https://www.thetorah.com/article/scribing-the-tabernacle-a-visual-midrash-embedded-in-the-torah-scroll), [Erfurt 7 scroll](https://www.researchgate.net/publication/352781953_Inks_Used_to_Write_the_Divine_Name_in_a_Thirteenth-Century_Ashkenazic_Torah_Scroll_Erfurt_7_Staatsbibliothek_zu_Berlin_Ms_or_fol_1216)). A real case of a favoured opening letter, but for columns, and done by spacing the text, not by adding a letter.  
+- A rule that forbids opening a line with certain letters, or adds a sign there: not found.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  

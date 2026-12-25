@@ -1,13 +1,35 @@
-3390 line starts, 26836 inside words; counts at line start: observed (expected from inside lines)
+3390 line starts, 26183 inside words; counts there: observed (expected from inside lines)
 body                bare  missing  marked forms, observed (expected)                          excess
-aiin           0 (   53)       53  y+5(0) d+157(67) s+56(7) o+10(2) qo+5(2) l+2(1) r+0(7) k+0(9) t+12(3)    148
-ain            0 (   13)       13  d+47(17) s+34(3) o+7(1) r+1(2) k+0(5)                          62
-air            0 (    8)        8  d+26(8) s+12(2) t+4(1)                                         32
-ar             2 (   38)       36  d+36(26) s+30(3) o+4(0) k+1(7) t+13(3)                         45
-al             1 (   24)       23  d+5(20) s+10(2) k+0(3) t+2(3)                                 -11
+aiin           0 (   54)       54  y+5(0) d+157(65) s+56(6) o+10(2) qo+5(2) l+2(1) r+0(7) k+0(9) t+12(3)    150
+ain            0 (   13)       13  d+47(16) s+34(3) o+7(1) r+1(2) k+0(5)                          63
+air            0 (    8)        8  d+26(7) s+12(2) t+4(1)                                         32
+ar             2 (   39)       37  d+36(25) s+30(3) o+4(0) k+1(7) t+13(3)                         46
+al             1 (   24)       23  d+5(20) s+10(2) k+0(3) t+2(3)                                 -12
 am             0 (    2)        2  d+0(4)                                                         -4
-other a-       8 (   45)       37  d+43(26) s+30(5) k+1(5) t+11(3)                                46
-ch-          135 (  625)      490  y+168(4) d+137(13) s+25(3) o+30(3) qo+2(3) l+22(30) r+1(5) k+10(25) t+64(16)    358
-sh-          186 (  342)      156  y+72(1) d+99(4) s+21(1) o+14(1) l+15(12) k+3(7) t+13(3)       208
-o-           527 (  719)      192  y+15(1) d+49(27) s+172(13) qo+1(4) l+19(13) r+4(7) k+9(13) t+75(8)    259
-e-             3 (   11)        8  d+6(3) o+21(8) qo+12(13) k+2(45) t+22(18)                     -25
+other a-       8 (   46)       38  d+43(27) s+30(4) k+1(5) t+11(3)                                46
+ch-          135 (  627)      492  y+168(3) d+137(10) s+25(3) o+30(3) qo+2(3) l+22(31) r+1(5) k+10(25) t+64(16)    360
+sh-          186 (  342)      156  y+72(1) d+99(4) s+21(0) o+14(1) l+15(13) k+3(7) t+13(3)       209
+o-           527 (  716)      189  y+15(1) d+49(27) s+172(11) qo+1(4) l+19(13) r+4(7) k+9(13) t+75(8)    260
+e-             3 (   12)        9  d+6(3) o+21(8) qo+12(14) k+2(46) t+22(19)                     -27
+together: missing 30.2% of the openings, excess 33.1%
+
+653 words after a drawing, 26183 inside words; counts there: observed (expected from inside lines)
+body                bare  missing  marked forms, observed (expected)                          excess
+aiin           5 (   10)        5  d+26(13) s+8(1)                                                20
+ain            1 (    2)        1  d+12(3)                                                         9
+air            0 (    2)        2  d+5(1)                                                          4
+ar             4 (    7)        3  d+13(5) s+3(1)                                                 11
+al             2 (    5)        3  d+4(4)                                                          0
+am             0 (    0)        0                                                                  0
+other a-       2 (    9)        7  d+0(5) s+7(1)                                                   1
+ch-           98 (  121)       23  y+3(1) d+26(2) s+5(0) l+1(6) k+1(5) t+0(3)                     19
+sh-           60 (   66)        6  d+6(1) s+3(0)                                                   8
+o-           160 (  138)      -22  d+10(5) s+17(2)                                                20
+e-             1 (    2)        1  o+3(2) k+0(9) t+0(4)                                          -11
+together: missing 4.6% of the openings, excess 12.3%
+
+share of words with a mark before a-/ch-/sh-/o- on the same 104 pages
+                     bare      y      d      s      o     qo      l      r      k      t
+line start          29.3%   5.8%  17.8%   8.5%   1.6%   0.0%   0.7%   0.4%   1.6%   7.4%
+after a drawing     50.8%   0.8%  15.6%   6.9%   0.2%   0.2%   0.2%   0.0%   0.2%   0.0%
+inside line         51.9%   0.2%   8.7%   1.2%   0.1%   0.5%   1.0%   0.3%   3.3%   1.8%
