@@ -1,0 +1,5 @@
+position          target              bits (above)  bits (other line)  net
+line start        mark                      0.0625             0.0112  +0.0513
+line start        body's first sign         0.0575             0.0183  +0.0392
+inside the line   mark                      0.0173             0.0150  +0.0023
+inside the line   body's first sign         0.0322             0.0305  +0.0018
