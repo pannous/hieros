@@ -700,20 +700,20 @@ Looked at on [Yale's full-size scans](https://collections.library.yale.edu/catal
 
 **Green stars** stand on two wheels only:  
 - f67v1: three, fully green, in every second gap (after rays 13, 15, 17), with yellow stars between.  
-- f68v2: a run of neighbours. Clockwise: the last star of an eight-star field (strong green), the single star between oteoys ['o', 't', 'e', 'o', 'y', 's'] and orasaly ['o', 'r', 'a', 's', 'a', 'l', 'y'] (strong green), then about four pale green ones in the next field, fading to yellow.  
-- f68r1, f68r2, f68r3: none. On f68v1 one star only has a blue smear over it.  
+- f68v2: a run of neighbours. Clockwise: the last star of an eight-star field (strong green), the single star between oteoys 󿐔󿐣󿐆󿐔󿐗󿐊 and orasaly 󿐔󿐃󿐐󿐊󿐐󿐚󿐗 (strong green), then about four pale green ones in the next field, fading to yellow.  
+- f68r1, f68r2, f68r3: none. On f68v1 and f68v3 one star each only has a blue blot on it; f67r, f67v2 and f69r have no green star.  
 - So no word is shared. On f68v2 it looks like a brush running out of green; on f67v1 the even spacing may still be meant. Green as a word marker: weakened.  
 
 **Centres on f68r1 and f68r2:** some stars have a small ring or a filled dot in the middle. The ring's inside is bare parchment and the yellow goes round it, so it was there before the paint: drawn with the star, not a painter's whim.  
 
 | page | labelled stars | ring or dot | labels |  
 |---|---|---|---|  
-| f68r1 | 29 | 10 | ring: ytchody ['y', 't', 'c', 'h', 'o', 'd', 'y'], otydy ['o', 't', 'y', 'd', 'y'], cphocthy ['c', 'p', 'h', 'o', 'c', 't', 'h', 'y'], otykchs ['o', 't', 'y', 'k', 'c', 'h', 's'], otol ['o', 't', 'o', 'l'], oeeodchy ['o', 'e', 'e', 'o', 'd', 'c', 'h', 'y'], otochedy ['o', 't', 'o', 'c', 'h', 'e', 'd', 'y'], okshor ['o', 'k', 's', 'h', 'o', 'r']; dot: olor ['o', 'l', 'o', 'r'], ocphy ['o', 'c', 'p', 'h', 'y'] |  
-| f68r2 | 24 | 7 | ring: cheorol ['c', 'h', 'e', 'o', 'r', 'o', 'l'], olcheesey ['o', 'l', 'c', 'h', 'e', 'e', 's', 'e', 'y'], okeeeody ['o', 'k', 'e', 'e', 'e', 'o', 'd', 'y'], cholar ['c', 'h', 'o', 'l', 'a', 'r'], odair ['o', 'd', 'a', 'i', 'r'], chol ['c', 'h', 'o', 'l'], sheey ['s', 'h', 'e', 'e', 'y'], otoshol ['o', 't', 'o', 's', 'h', 'o', 'l'] (odair chol is one label) |  
+| f68r1 | 29 | 10 | ring: ytchody 󿐗󿐣󿐌󿐏󿐔󿐉󿐗, otydy 󿐔󿐣󿐗󿐉󿐗, cphocthy 󿐌󿐡󿐏󿐔󿐌󿐣󿐏󿐗, otykchs 󿐔󿐣󿐗󿐢󿐌󿐏󿐊, otol 󿐔󿐣󿐔󿐚, oeeodchy 󿐔󿐆󿐆󿐔󿐉󿐌󿐏󿐗, otochedy 󿐔󿐣󿐔󿐌󿐏󿐆󿐉󿐗, okshor 󿐔󿐢󿐊󿐏󿐔󿐃; dot: olor 󿐔󿐚󿐔󿐃, ocphy 󿐔󿐌󿐡󿐏󿐗 |  
+| f68r2 | 24 | 7 | ring: cheorol 󿐌󿐏󿐆󿐔󿐃󿐔󿐚, olcheesey 󿐔󿐚󿐌󿐏󿐆󿐆󿐊󿐆󿐗, okeeeody 󿐔󿐢󿐆󿐆󿐆󿐔󿐉󿐗, cholar 󿐌󿐏󿐔󿐚󿐐󿐃, odair 󿐔󿐉󿐐󿐀󿐃, chol 󿐌󿐏󿐔󿐚, sheey 󿐊󿐏󿐆󿐆󿐗, otoshol 󿐔󿐣󿐔󿐊󿐏󿐔󿐚 (odair chol is one label) |  
 
 - Together 17 of 53. One star without a label on f68r2 has a dark centre too, so 17 holds only for labelled stars. Probably chance; noted because of the ring of 17.  
 - On f68r1 none of the 10 labels has an a 󿐐, against 6 of the other 19 (chance 6 %, seen after looking). On f68r2 it is 2 of 7 against 5 of 17: nothing. Both pages 12 %. Weak.  
-- shdar ['s', 'h', 'd', 'a', 'r'] on f68r2 has a tiny speck, not counted.  
+- shdar 󿐊󿐏󿐉󿐐󿐃 on f68r2 has a tiny speck, not counted.  
 
 **Open:** do ringed stars also occur among the star-holding figures of the zodiac pages, and with which labels?  
 
