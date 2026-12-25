@@ -194,3 +194,60 @@ Stem dol (share of each ending by place)
   gap          5  -  60%  y   0%  dy  20%  am   0%  s  20%
   last         9  -  78%  y  22%  dy   0%  am   0%  s   0%
   label        2  -   0%  y 100%  dy   0%  am   0%  s   0%
+
+
+Is the ending a joining form? Net bits the ending (y against n/r/l) shares, shuffled within page + body
+ all bodies with 30+ words:
+  next word's opening (mid-line)         18580 words  real 0.0396  chance 0.0271  net +0.0124 bits  shuffles >= real 0.0%
+  ending of the word before (mid-line)   18580 words  real 0.0085  chance 0.0076  net +0.0008 bits  shuffles >= real 3.0%
+  line place                             22679 words  real 0.0051  chance 0.0039  net +0.0012 bits  shuffles >= real 0.0%
+
+ending by next opening (share of each ending by next)
+  gallows   7043  y  57%  n/r/l  43%
+  bench     5901  y  31%  n/r/l  69%
+  other     5636  y  36%  n/r/l  64%
+ body che:
+  next word's opening (mid-line)          1073 words  real 0.0552  chance 0.0145  net +0.0407 bits  shuffles >= real 0.0%
+  ending of the word before (mid-line)    1073 words  real 0.0061  chance 0.0085  net -0.0025 bits  shuffles >= real 76.5%
+  line place                              1160 words  real 0.0033  chance 0.0022  net +0.0011 bits  shuffles >= real 21.5%
+
+ending by next opening (share of each ending by next)
+  gallows    503  y  84%  n/r/l  16%
+  bench      255  y  53%  n/r/l  47%
+  other      315  y  67%  n/r/l  33%
+ body qoke:
+  next word's opening (mid-line)           409 words  real 0.0123  chance 0.0045  net +0.0079 bits  shuffles >= real 3.5%
+  ending of the word before (mid-line)     409 words  real 0.0512  chance 0.0327  net +0.0184 bits  shuffles >= real 2.5%
+  line place                               469 words  real 0.0021  chance 0.0012  net +0.0009 bits  shuffles >= real 22.5%
+
+ending by next opening (share of each ending by next)
+  gallows    205  y  86%  n/r/l  14%
+  bench      113  y  74%  n/r/l  26%
+  other       91  y  84%  n/r/l  16%
+ body okee:
+  next word's opening (mid-line)           255 words  real 0.0079  chance 0.0035  net +0.0044 bits  shuffles >= real 12.0%
+  ending of the word before (mid-line)     255 words  real 0.0017  chance 0.0040  net -0.0023 bits  shuffles >= real 81.0%
+  line place                               288 words  real 0.0089  chance 0.0082  net +0.0007 bits  shuffles >= real 27.0%
+
+ending by next opening (share of each ending by next)
+  gallows    132  y  93%  n/r/l   7%
+  bench       58  y  86%  n/r/l  14%
+  other       65  y  94%  n/r/l   6%
+ body she:
+  next word's opening (mid-line)           831 words  real 0.0155  chance 0.0062  net +0.0094 bits  shuffles >= real 1.5%
+  ending of the word before (mid-line)     831 words  real 0.0046  chance 0.0050  net -0.0003 bits  shuffles >= real 50.0%
+  line place                               893 words  real 0.0042  chance 0.0015  net +0.0026 bits  shuffles >= real 6.0%
+
+ending by next opening (share of each ending by next)
+  gallows    484  y  82%  n/r/l  18%
+  bench      161  y  66%  n/r/l  34%
+  other      186  y  77%  n/r/l  23%
+ body oke:
+  next word's opening (mid-line)           235 words  real 0.0357  chance 0.0146  net +0.0211 bits  shuffles >= real 1.0%
+  ending of the word before (mid-line)     235 words  real 0.0401  chance 0.0327  net +0.0073 bits  shuffles >= real 25.0%
+  line place                               258 words  real 0.0016  chance 0.0034  net -0.0018 bits  shuffles >= real 73.0%
+
+ending by next opening (share of each ending by next)
+  gallows    111  y  75%  n/r/l  25%
+  bench       75  y  51%  n/r/l  49%
+  other       49  y  61%  n/r/l  39%

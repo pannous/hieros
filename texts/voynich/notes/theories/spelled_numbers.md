@@ -263,3 +263,12 @@ Partner's request (junction_spacing.py, report_pairs): rejoin the cut pairs (o|k
   - -n / -r / -l → bench ch/sh: n|c 1.27×, r|c 1.34×, l|c 1.18×;  
   - smaller: r|o 1.64×, n|a 2.0×, s|o 2.4×, r|s, l|d, l|s.  
 - So after -y the next stem tends to start with a gallows, after -n/-r/-l with a bench. Either two word classes alternate, or a sign is avoided after a certain ending (partner's next question).  
+
+### The ending looks ahead: -y before a gallows, -n/-r/-l before a bench (night, 2026-12-25)  
+
+Partner's question: for a fixed body, does the ending (y against n/r/l) follow the next word's opening more than the word before and the line place? (probes/ending_choice.py, joining_form; shuffled within page + body; mid-line words for the neighbours.)  
+- All bodies with 30+ words (18,580): next opening **+0.0124** bits (no shuffle reaches it), ending of the word before +0.0008, line place +0.0012.  
+- Before a gallows, 57 % of these words end in -y; before a bench 31 %, before anything else 36 %.  
+- che 󿐌󿐏󿐆: next opening +0.041, word before -0.003, place +0.001. che-y before a gallows 84 %, before a bench 53 %.  
+- she, oke, okee go the same way. qoke is the exception: the word before counts more (+0.018 against +0.008).  
+- Reading: the writer knew the next word and chose the ending to fit its opening. -y against -n/-r/-l is then partly a joining form (spelling, not grammar), which answers part of the user's "four endings, un-Latin-like" question. Under the number assumption a value would sit in the body alone (che, qoke, okee …).  

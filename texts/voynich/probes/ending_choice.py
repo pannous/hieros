@@ -19,6 +19,8 @@ ROUNDS = 200
 SEED = 17
 PLACES = ("first", "mid", "gap", "last", "para end", "label")
 MIN_STEM_TOKENS = 40
+JOIN_BODIES = ("che", "qoke", "okee", "she", "oke")  # partner: bodies whose ending may be a joining form
+MIN_BODY_TOKENS = 30
 
 
 def named_stem(stem):
@@ -96,7 +98,7 @@ def test(name, data, feature, strata, rng):
     print(f"  {name:38} {len(data):5} words  real {real:.4f}  chance {chance:.4f}  net {real - chance:+.4f} bits  shuffles >= real {above:.1%}")
 
 
-def table(title, data, feature, columns):
+def table(title, data, feature, columns, endings=(BARE,) + ENDINGS):
     print(f"\n{title} (share of each ending by {feature})")
     counts = defaultdict(Counter)
     for row in data:
@@ -104,7 +106,7 @@ def table(title, data, feature, columns):
     for value in columns:
         total = sum(counts[value].values())
         if total:
-            print(f"  {str(value):8} {total:5}  " + "  ".join(f"{e} {counts[value][e] / total:4.0%}" for e in (BARE,) + ENDINGS))
+            print(f"  {str(value):8} {total:5}  " + "  ".join(f"{e} {counts[value][e] / total:4.0%}" for e in endings))
 
 
 def main():
@@ -135,6 +137,50 @@ def main():
     common = [st for st, c in Counter(r["stem"] for r in broad).most_common() if c >= MIN_STEM_TOKENS and st not in STEMS][:10]
     for stem_name in common:
         table(f"Stem {stem_name}", [r for r in broad if r["stem"] == stem_name], "place", PLACES)
+    joining_form(rng)
+
+
+def ending_class(word):
+    return "y" if word.endswith("y") else "n/r/l" if word[-1:] in ("n", "r", "l") else None
+
+
+def join_rows():
+    """per running-text word ending in y or n/r/l: page, body, ending class, previous word's ending class, line
+    place, and the next word's opening (gallows / bench / other, front mark taken off)"""
+    from codebook_numbers import front  # imported here: these modules import much of the probe set
+    from ending_or_class import body, opening
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.locus == "P":
+            lines[(t.folio, t.line)].append(t.word)
+    out = []
+    for (page, _), words in lines.items():
+        for i, word in enumerate(words):
+            if not (ending := ending_class(word)):
+                continue
+            nxt = words[i + 1] if i + 1 < len(words) else None
+            out.append({"page": page, "body": body(word), "ending": ending,
+                        "before": (ending_class(words[i - 1]) or "other") if i else "line start",
+                        "place": "first" if i == 0 else "last" if nxt is None else "mid",
+                        "next": opening(nxt[len(front(nxt)):]) if nxt else None})
+    return out
+
+
+def joining_form(rng):
+    """Partner: does a body's ending follow the next word's opening more than the word before and the line place?
+    If so, -y against -n/-r/-l is partly a joining form (spelling), not grammar."""
+    data = join_rows()
+    common = {b for b, c in Counter(r["body"] for r in data).items() if c >= MIN_BODY_TOKENS}
+    page_body = lambda row: (row["page"], row["body"])
+    print("\n\nIs the ending a joining form? Net bits the ending (y against n/r/l) shares, shuffled within page + body")
+    for title, rows_ in [(f"all bodies with {MIN_BODY_TOKENS}+ words", [r for r in data if r["body"] in common])] + \
+            [(f"body {b}", [r for r in data if r["body"] == b]) for b in dict.fromkeys(JOIN_BODIES)]:
+        mid = [r for r in rows_ if r["place"] == "mid"]
+        print(f" {title}:")
+        test("next word's opening (mid-line)", mid, "next", page_body, rng)
+        test("ending of the word before (mid-line)", mid, "before", page_body, rng)
+        test("line place", rows_, "place", page_body, rng)
+        table("ending by next opening", mid, "next", ("gallows", "bench", "other"), ("y", "n/r/l"))
 
 
 if __name__ == "__main__":
