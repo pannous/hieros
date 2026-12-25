@@ -31,7 +31,9 @@ the last sign), the first sign by its own place; e, h, i as marks; forwards and 
 letter back (Isidore's line before). Read by eye only.
 --dividers: 󿐔 o and 󿐐 a as syllable dividers (written ·), q dropped, the pieces between them from the ring with e, i
 as vowels, shifted and unshifted; and the same pieces spelt with Isidore's letter names (l = el, m = em …). Read by eye
-only."""
+only.
+--shift-sweep: the ring with vowels plain, every sign moved by -2 … +2 places (+1 = Isidore's line before, -1 = the
+letter after), forwards and with each word backwards. Read by eye only."""
 from collections import Counter, defaultdict
 import sys
 import re
@@ -320,6 +322,21 @@ def dividers():
                         print(f"{number:3} {' '.join(divided(w, table, names) for w in words):50} {' '.join(words)}")
 
 
-MODES = {"--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+SWEEP = (-2, -1, 2)
+
+
+def shift_sweep():
+    for backwards in (False, True):
+        for shift in SWEEP:
+            print(f"\n# shift {shift:+}{', words backwards' if backwards else ''}")
+            for title, folio, numbers in SCHEMA_LISTS:
+                print(f"\n## {title}")
+                for number, locus, words in lines(folio, numbers):
+                    read = [shifted_letters(w[::-1] if backwards else w, shift) for w in words]
+                    if len(words) <= 20:
+                        print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
+
+
+MODES = {"--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()

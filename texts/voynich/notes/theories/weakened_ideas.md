@@ -178,3 +178,8 @@ The inner f57v ring as Jupiter's 4×4 magic square (2026-12-25, C, inline check;
 - Result by eye: plain ring gives one or two consonants per piece (otal 󿐔󿐣󿐐󿐚 → ·m·a / ·n·b, otaldy → ·m·abr / ·n·bcs), too short to read. With letter names the unshifted pieces look German by construction (consonant + e): otar → en·de, okal → ge·be, otalar → en·be·de, dolaram → ce·be·de·i; shifted: otar → em·ce, oty → emer.  
 - The German look (ende, gebe) is an artefact: every Isidore name of a stop is consonant + e, so any consonant string reads like German or Dutch syllables. No label gives a word that fits its picture.  
 - Weakens: o/a as plain dividers, and letter-name spelling of the pieces. Open: o/a as dividers with each piece read as one syllable (a lookup, not letter by letter).  
+
+## Other shifts of the ring: -2, -1 (the letter after), +2, forwards and backwards (C, 2026-12-25, night shift)  
+- Test (`probes/eyeball_lists.py --shift-sweep` → `eyeball_shift_sweep.out`): vowels plain, consonants from the ring (user's 17.md table) moved by -2, -1 or +2 places (0 and +1 were read before), each word also reversed.  
+- Result by eye: no Latin. f70v2 otal / otar / otaldy → opad / opaf / opadeu (-2), ooac / ooae / ooacdt (-1), olau / olab / olauap (+2); reversed: dapo / fapo, paualo. The a-heavy labels give vowel runs (ooacae, oeauaau) under every shift.  
+- Weakens: any fixed shift of the ring from -2 to +2 with plain vowels. The shift is not where the fault lies; the o/a problem stays.  
