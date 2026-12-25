@@ -243,3 +243,7 @@ Result: no readable sentence, neither to the user's eye nor to Claude's. Weakene
 - **Two letters are overloaded:** 󿐔 o + 󿐐 a = U make 24 % of the signs, 󿐌 c/ch + 󿐆 e + 󿐏 h = S make 22 %. Splitting them (a apart from o, e apart from c) frees signs for missing letters.  
 - **Which alphabet does the shift run through?** Isidore says "pro z … a a", so his cipher runs A to Z, not through the 17 letters. With 23 letters (17 + H K Q X Y Z) the shift needs signs for H, K, Q, X, Y, Z, which the ring does not have; I would be written with the K sign, U with the X sign. The signs without a ring place (a, e, i, n, s, q, h) are candidates.  
 - **Evidence for the steps:** the shift rests on the ring (sign 10 looks like L + Λ of line 9) and on Isidore. Backward writing rests only on Isidore's "some also write words backwards".  
+
+
+## What FAKTA (voynich.rfox.eu) says about f57v (read 2026-12-25)  
+No reading of the ring as Latin, Greek or Isidore's letters; our reading (commit 4d4242fc, 25 Dec 01:44) is independent. Their finding: the 12 single signs of rings 2 and 4 (o y a d l k r t s p m f) are almost exactly the signs that stand at word and line edges (21 of 23 sign types agree, chance 0.01 %); the row of seventeen is a clean subset of these edge signs (10 of 10), lacking s and n. Whether it lists 'settings' or simply full letters cannot be told apart. Marks before words neither make nor determine the word after them: no 'mark -> value' key or 17 x 17 table follows from the items (pozorovani/kolo_abeceda_nastaveni.html, pozorovani/f57v_polozky_cteni.html).  

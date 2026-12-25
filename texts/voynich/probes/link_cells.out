@@ -1,0 +1,37 @@
+herbal A: 6307 pairs, 0.200 bits (raw, not corrected for chance)
+  most informative cells (ending.opening obs/exp, share of bits): y.k 2.0x 15%  l.d 1.5x 14%  y.qo 1.6x 13%  o.r 10.1x 12%  r.ch 1.3x 11%  y.t 2.1x 10%  n.cth 2.0x 8%  r.o 1.4x 8%  o.l 8.4x 8%  o.k 2.7x 7%  r.sh 1.4x 5%  s.a 5.1x 4%
+herbal B: 2942 pairs, 0.300 bits (raw, not corrected for chance)
+  most informative cells (ending.opening obs/exp, share of bits): r.a 3.0x 24%  y.qo 1.5x 15%  s.a 5.3x 14%  n.o 1.6x 13%  y.d 1.5x 12%  y.k 1.4x 6%  n.sh 1.6x 4%  r.ch 1.2x 4%  l.k 2.1x 4%  y.t 1.6x 3%  r.o 1.1x 3%  y.s 1.4x 2%
+baths: 5455 pairs, 0.322 bits (raw, not corrected for chance)
+  most informative cells (ending.opening obs/exp, share of bits): y.qo 1.6x 48%  n.ch 2.0x 12%  y.l 1.6x 10%  n.o 1.5x 9%  n.sh 1.9x 9%  l.ch 1.6x 8%  r.o 1.6x 8%  r.a 4.6x 8%  l.sh 1.6x 7%  s.a 14.1x 7%  r.sh 1.9x 6%  l.k 2.6x 4%
+stars: 9806 pairs, 0.280 bits (raw, not corrected for chance)
+  most informative cells (ending.opening obs/exp, share of bits): y.qo 1.8x 40%  r.a 3.2x 27%  n.ch 1.7x 16%  l.k 3.5x 11%  n.o 1.3x 10%  o.l 4.2x 9%  s.a 4.9x 8%  y.l 1.3x 6%  n.sh 1.5x 5%  r.o 1.2x 4%  o.r 4.7x 3%  l.ch 1.2x 2%
+
+observed/expected of chosen cells by section:
+  cell      herbal A  herbal B     baths     stars
+  y.qo          1.57      1.53      1.63      1.79
+  y.ch          0.79      0.91      0.50      0.73
+  y.sh          0.74      0.77      0.43      0.64
+  n.ch          0.98      1.09      2.03      1.67
+  n.sh          1.07      1.58      1.86      1.50
+  m.ch          0.95      1.86      0.00      2.05
+  n.o           0.88      1.56      1.51      1.34
+  m.o           1.60      1.17      4.37      1.53
+  r.o           1.37      1.14      1.65      1.18
+  l.o           1.08      0.93      0.93      0.83
+  r.a           1.52      3.02      4.62      3.21
+  l.a           0.43      0.50      0.55      0.53
+  s.a           5.06      5.25     14.15      4.90
+  o.l           8.41     13.60      5.03      4.16
+  y.o           0.76      0.86      0.75      0.88
+  l.ch          1.10      1.14      1.62      1.17
+  r.ch          1.32      1.21      1.19      0.89
+  l.qo          0.62      0.81      0.36      0.52
+  r.qo          0.60      0.34      0.19      0.33
+  n.qo          1.17      0.43      0.15      0.47
+  y.d           1.06      1.48      1.09      1.25
+  n.d           1.07      0.78      0.86      0.74
+  y.k           1.96      1.42      0.79      0.73
+  y.t           2.15      1.62      1.23      1.34
+  n.k           0.24      0.04      0.12      0.11
+  l.k           0.50      2.13      2.58      3.51
