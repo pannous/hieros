@@ -587,6 +587,20 @@ By eye: loose usual words, because only usual words are offered: f1r.1 "regno ex
 Weakened: exactly this rule, for Latin and Bavarian. Not tested: first two letters + last, whole syllables for start and ending, the start read together with the ending before it (the front mark as the carried shift), Currier A.  
 Correction to the two rounds before: the helper that cuts real texts into lines lost one word at every line end. Fixed and run again; the numbers move by 0.02 at most in the link table and no conclusion changes.  
 
+## Shortened words, first letter shifted by the ending before or by the front mark (2026-12-26, night shift)  
+Idea: as in "Shortened words read back", but the first letter moves on in the alphabet by an amount that the ending of the word before sets (the shift carries over), or that the front mark (qo-, o-, y-, none) sets.  
+Test: `probes/read_carried.py` (+ .out), Latin and Bavarian, Currier A and B, middle = last inner vowel or second letter. No table is assumed: letters and shifts are both searched.  
+Check: real text written this way is read back with 71 to 93 % of the words right in seven of eight cases; one case only 42 % (Bavarian, second letter, ending before). A first run found only 17 % and does not count; the search now solves middles and endings before the shift.  
+
+| bits a word that the reading explains | shift by ending before | shift by front mark | no shift |  
+|---|---|---|---|  
+| real text | +0.57 to +1.72 | +0.68 to +1.93 | +1.47 to +1.99 |  
+| Voynich, best case | -0.74 | -0.99 | -0.43 |  
+
+Result: every reading of the Voynich is worse than none, and a shift makes it worse still. In nearly all cases the search gives 95 to 100 % of the words the same shift (real text 19 to 27 %), so it finds no shift at all.  
+By eye only loose usual words: f78r.3 "nullo terram benedictionem animam duodecim audite patris", f1r.1 "via omnesque tuum nobis sum sit iustitia timuerunt cuius si". No sentence.  
+Weakened: the carried shift on the first letter of a shortened Latin or Bavarian word. Not tested: whole syllables for start and ending, a shift on the middle or the ending.  
+
 ## A wheel that always turns the same way (2026-12-26, night shift)  
 Idea: the scribe goes on round the f57v ring from sign to sign, through the word and over the gap into the next one. Then every sign would have its fixed place in the word by itself, and an ending would set the next beginning.  
 Test: `probes/ring_turns.py` (+ .out). How much of a turn does a step cost, compared with the same ring with its places dealt again? Four ways of taking e and -iin, Currier A and B.  

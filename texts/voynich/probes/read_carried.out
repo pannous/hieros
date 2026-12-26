@@ -1,0 +1,141 @@
+## Bits a word the reading saves (more = closer to the language; below 0 = worse than no reading at all)
+  Latin     last inner vowel  shift by: no shift                      A forwards        -0.52   words with the commonest shift 100%
+  Latin     last inner vowel  shift by: no shift                      A dealt again     -0.94   words with the commonest shift 100%
+  Latin     last inner vowel  shift by: no shift                      B forwards        -0.43   words with the commonest shift 100%
+  Latin     last inner vowel  shift by: no shift                      B dealt again     -0.90   words with the commonest shift 100%
+  Latin     last inner vowel  shift by: no shift                      - real text       +1.49   words with the commonest shift 100%   right words 99%, the right key saves +1.52
+  Latin     last inner vowel  shift by: ending before                 A forwards        -0.79   words with the commonest shift 95%
+  Latin     last inner vowel  shift by: ending before                 A dealt again     -1.03   words with the commonest shift 99%
+  Latin     last inner vowel  shift by: ending before                 B forwards        -0.74   words with the commonest shift 99%
+  Latin     last inner vowel  shift by: ending before                 B dealt again     -0.94   words with the commonest shift 99%
+  Latin     last inner vowel  shift by: ending before                 - real text       +1.30   words with the commonest shift 19%   right words 87%, the right key saves +1.47
+  Latin     last inner vowel  shift by: front mark                    A forwards        -1.06   words with the commonest shift 90%
+  Latin     last inner vowel  shift by: front mark                    A dealt again     -1.17   words with the commonest shift 100%
+  Latin     last inner vowel  shift by: front mark                    B forwards        -0.99   words with the commonest shift 100%
+  Latin     last inner vowel  shift by: front mark                    B dealt again     -1.17   words with the commonest shift 100%
+  Latin     last inner vowel  shift by: front mark                    - real text       +0.68   words with the commonest shift 25%   right words 71%, the right key saves +1.52
+  Latin     second letter     shift by: no shift                      A forwards        -0.99   words with the commonest shift 100%
+  Latin     second letter     shift by: no shift                      A dealt again     -1.65   words with the commonest shift 100%
+  Latin     second letter     shift by: no shift                      B forwards        -0.71   words with the commonest shift 100%
+  Latin     second letter     shift by: no shift                      B dealt again     -1.52   words with the commonest shift 100%
+  Latin     second letter     shift by: no shift                      - real text       +1.99   words with the commonest shift 100%   right words 91%, the right key saves +2.15
+  Latin     second letter     shift by: ending before                 A forwards        -1.31   words with the commonest shift 96%
+  Latin     second letter     shift by: ending before                 A dealt again     -1.72   words with the commonest shift 96%
+  Latin     second letter     shift by: ending before                 B forwards        -1.19   words with the commonest shift 98%
+  Latin     second letter     shift by: ending before                 B dealt again     -1.60   words with the commonest shift 99%
+  Latin     second letter     shift by: ending before                 - real text       +1.72   words with the commonest shift 21%   right words 90%, the right key saves +2.10
+  Latin     second letter     shift by: front mark                    A forwards        -1.53   words with the commonest shift 100%
+  Latin     second letter     shift by: front mark                    A dealt again     -1.76   words with the commonest shift 100%
+  Latin     second letter     shift by: front mark                    B forwards        -1.52   words with the commonest shift 100%
+  Latin     second letter     shift by: front mark                    B dealt again     -1.74   words with the commonest shift 100%
+  Latin     second letter     shift by: front mark                    - real text       +1.84   words with the commonest shift 25%   right words 93%, the right key saves +2.15
+  Bavarian  last inner vowel  shift by: no shift                      A forwards        -0.62   words with the commonest shift 100%
+  Bavarian  last inner vowel  shift by: no shift                      A dealt again     -1.06   words with the commonest shift 100%
+  Bavarian  last inner vowel  shift by: no shift                      B forwards        -0.62   words with the commonest shift 100%
+  Bavarian  last inner vowel  shift by: no shift                      B dealt again     -1.09   words with the commonest shift 100%
+  Bavarian  last inner vowel  shift by: no shift                      - real text       +1.47   words with the commonest shift 100%   right words 92%, the right key saves +1.60
+  Bavarian  last inner vowel  shift by: ending before                 A forwards        -0.87   words with the commonest shift 99%
+  Bavarian  last inner vowel  shift by: ending before                 A dealt again     -1.15   words with the commonest shift 98%
+  Bavarian  last inner vowel  shift by: ending before                 B forwards        -0.92   words with the commonest shift 97%
+  Bavarian  last inner vowel  shift by: ending before                 B dealt again     -1.16   words with the commonest shift 97%
+  Bavarian  last inner vowel  shift by: ending before                 - real text       +1.27   words with the commonest shift 24%   right words 90%, the right key saves +1.51
+  Bavarian  last inner vowel  shift by: front mark                    A forwards        -1.07   words with the commonest shift 100%
+  Bavarian  last inner vowel  shift by: front mark                    A dealt again     -1.20   words with the commonest shift 100%
+  Bavarian  last inner vowel  shift by: front mark                    B forwards        -1.20   words with the commonest shift 100%
+  Bavarian  last inner vowel  shift by: front mark                    B dealt again     -1.28   words with the commonest shift 100%
+  Bavarian  last inner vowel  shift by: front mark                    - real text       +1.13   words with the commonest shift 25%   right words 86%, the right key saves +1.60
+  Bavarian  second letter     shift by: no shift                      A forwards        -1.02   words with the commonest shift 100%
+  Bavarian  second letter     shift by: no shift                      A dealt again     -1.49   words with the commonest shift 100%
+  Bavarian  second letter     shift by: no shift                      B forwards        -0.90   words with the commonest shift 100%
+  Bavarian  second letter     shift by: no shift                      B dealt again     -1.45   words with the commonest shift 100%
+  Bavarian  second letter     shift by: no shift                      - real text       +1.94   words with the commonest shift 100%   right words 90%, the right key saves +2.25
+  Bavarian  second letter     shift by: ending before                 A forwards        -1.27   words with the commonest shift 99%
+  Bavarian  second letter     shift by: ending before                 A dealt again     -1.55   words with the commonest shift 100%
+  Bavarian  second letter     shift by: ending before                 B forwards        -1.18   words with the commonest shift 99%
+  Bavarian  second letter     shift by: ending before                 B dealt again     -1.49   words with the commonest shift 99%
+  Bavarian  second letter     shift by: ending before                 - real text       +0.57   words with the commonest shift 27%   right words 42%, the right key saves +2.15
+  Bavarian  second letter     shift by: front mark                    A forwards        -1.43   words with the commonest shift 77%
+  Bavarian  second letter     shift by: front mark                    A dealt again     -1.56   words with the commonest shift 100%
+  Bavarian  second letter     shift by: front mark                    B forwards        -1.50   words with the commonest shift 100%
+  Bavarian  second letter     shift by: front mark                    B dealt again     -1.59   words with the commonest shift 100%
+  Bavarian  second letter     shift by: front mark                    - real text       +1.93   words with the commonest shift 25%   right words 93%, the right key saves +2.24
+
+### -0.74 Latin, last inner vowel, shift by ending before, B, forwards
+  shifts dy=3 y=3 |=3 aiin=3 ar=3 ol=3 ain=3 al=3 or=3 o=3 s=3 l=3 d=3 air=3 ∅=3 r=2 am=3 aiiin=2 aiir=3 iin=3 an=11 iiin=3 in=4 iir=0 m=13 om=22 ir=9 n=0 iiiin=11 …=8
+  start  ch=b qok=x ∅=a sh=q ok=m d=z ot=p l=r ol=f qot=i k=f t=k s=a p=p a=z r=e yk=d yt=l op=l o=h qo=o qop=y or=o q=n …=c
+  middle ∅=i e=a ee=e che=e ch=v k=- ed=- she=e eo=v o=- ckh=o kee=o d=- al=e …=v
+  end    dy=m y=s aiin=t ar=t ol=e ain=a al=i or=o s=e o=e am=t l=o d=r air=e ∅=r r=d aiiin=c iin=- …=n
+  f78r.3   nullo/nouo terram/tuam benedictionem/bethlehem animam/abraham duodecim/dodanim audite/audire patris/panis
+  f78r.4   autem/aurem animam/abraham terram/tuam noctem/nouem sit/surrexit iudicium/illum creauit/comedit
+  f103r.1   sui/saeculi turrim/tredecim omnibus/opus suas/semitas videntes/videns montes/mulieres mihi/multiplicamini terram/tuam (f-i) circa/capita posuisti/pacifici ciuitatem/carnem
+  f103r.2   circa/capita tribularentur/tolletur eum/eorum cuius/corpus omnem/orationem surge/serue exaltabitur/egredietur dixit/dicit spiritus/seruus domini/dixi vos/vestros dixit/dicit daemonia/derelicta (l-r) eam/etiam
+  f116r.1   iesus/illius tuas/tenebras anima/alleluia sum/suum montes/mulieres tribulant/transeat daemonia/derelicta domino/dico unus/vultus (fvn)
+
+### -0.79 Latin, last inner vowel, shift by ending before, A, forwards
+  shifts y=20 |=20 ol=20 or=20 aiin=20 o=20 dy=20 s=20 ar=20 al=20 ain=20 ∅=19 d=20 iin=20 air=19 am=4 r=20 l=19 om=19 an=20 aiir=8 aiiin=19 iiin=11 m=7 iir=16 in=21 n=19 ir=18 …=0
+  start  ch=h d=g ∅=y sh=x ok=i qok=s k=f ot=d cth=m t=m s=p qot=l yk=r yt=v ol=k ckh=f o=t p=q ych=o cph=q od=p a=q op=e l=p …=z
+  middle ∅=v e=a ch=e ee=e o=- che=e eo=- od=o sh=e ol=- al=e ok=- cho=o ot=- …=i
+  end    y=t ol=m aiin=s or=s dy=i o=o s=a ar=m al=e ain=r d=n am=r ∅=a iin=e om=e air=r r=c l=m …=e
+  f1r.1   via/vita omnesque/occulte tuum/tuorum nobis/nimis sum/suum sit/surrexit iustitia/iudicia timuerunt/timebunt cuius/corpus si
+  f1r.2   misit/mandauit cum/canticum tuus/tribus timuerunt/timebunt confundantur/confundentur discipulis/dextris sum/suum nomina/nonaginta hominum/holocaustum iudicium/illum dixitque/deditque
+  f3r.1   iustitia/iudicia usque/virtute eum/eorum iudicium/illum
+
+### -0.87 Bavarian, last inner vowel, shift by ending before, A, forwards
+  shifts y=14 |=14 ol=14 or=14 aiin=14 o=14 dy=14 s=14 ar=14 al=14 ain=14 ∅=14 d=14 iin=14 air=14 am=14 r=14 l=1 om=14 an=14 aiir=1 aiiin=1 iiin=7 m=14 iir=9 in=16 n=7 ir=1 …=3
+  start  ch=d d=n ∅=f sh=k ok=s qok=o k=f ot=r cth=t t=x s=v qot=a yk=y yt=e ol=x ckh=l o=p p=d ych=k cph=i od=n a=v op=c l=m …=q
+  middle ∅=e e=- ch=o ee=- o=a che=a eo=v od=a sh=- ol=v al=v ok=a cho=v ot=- …=i
+  end    y=t ol=n aiin=r or=n dy=h o=l s=e ar=s al=m ain=r d=z am=d ∅=a iin=g om=- air=i r=f l=o …=v
+  f1r.1   grimme/greife nem/naetuerleichem vazzers/ves licr/lericr ainen/andern allermaist/arbait krie/knie verdent/verlt venn/verden auch/aschlouch
+  f1r.2   leiht/liaizt besonders/balsems venn/verden verdent/verlt vei/vehsei seinr/saphir aristotiles/anders lazania/lamia krautes/kindes krautes/kindes deu/dreu
+  f3r.1   mitte/minne groezem/gesalzem sunnen/seinen kelten/klainen
+
+### -0.92 Bavarian, last inner vowel, shift by ending before, B, forwards
+  shifts dy=9 y=9 |=9 aiin=9 ar=9 ol=9 ain=9 al=9 or=9 o=9 s=9 l=9 d=9 air=8 ∅=9 r=9 am=15 aiiin=9 aiir=17 iin=15 an=9 iiin=15 in=2 iir=1 m=7 om=7 ir=6 n=16 iiiin=18 …=6
+  start  ch=p qok=l ∅=s sh=z ok=c d=s ot=t l=i ol=x qot=a k=y t=f s=x p=p a=l r=d yk=v yt=b op=k o=o qo=e qop=q or=k q=b …=i
+  middle ∅=e e=- ee=a che=v ch=o k=e ed=e she=o eo=v o=- ckh=- kee=i d=- al=e …=i
+  end    dy=t y=n aiin=r ar=n ol=m ain=n al=s or=z s=h o=i am=e l=r d=d air=v ∅=g r=- aiiin=f iin=- …=l
+  f78r.3   piz/pizz ist/izt bedaeut/bedaeutt ut/vclt duenst/dunket vem/vuerm menschen/magen
+  f78r.4   vast/vart ut/vclt ist/izt prust/prunst ezzen/ersten gaist/gibt dasselbe/denne
+  f103r.1   ains/ais izzet/iugent latein/lein en/ern schon/schocn kan/kann krautes/kindes ist/izt ss/svss den/denn morgens/mannes duenst/dunket
+  f103r.2   den/denn invendig/irrig allermaist/arbait dein/delphin traeumt/traurt aim/aincm auzvendig/ainvaltig den/denn exameron/epiglostomachon gotes/gaistes sein/stain gegen/gen den/denn zerslueeg/zesliieg art/aht
+  f116r.1   hin/hirn in/irn venn/verden enpfint/erhitzt kan/kann in/irn den/denn dez/dickez sein/stain still/saitenspil
+
+### -0.99 Latin, last inner vowel, shift by front mark, B, forwards
+  shifts ∅=17 o=17 qo=17 y=17 …=20
+  start  k=l ch=l t=c ∅=a l=g sh=l d=k p=i s=x r=p a=m o=s f=v e=p q=b cth=y ckh=t cph=o c=r i=b cfh=h y=k ih=s oh=b …=i
+  middle ∅=v e=- ee=- che=e ch=a k=e ed=o she=a eo=- o=- ckh=- kee=a d=o al=a …=i
+  end    dy=t y=t aiin=m ar=s ol=m ain=s al=s or=i s=o o=o am=e l=a d=i air=e ∅=n r=e aiiin=b iin=n …=r
+  f78r.3   viri/vidi et/est cadent/comedet et/est sunt/sicut eum/eorum erunt/exultabunt
+  f78r.4   et/est et/est et/est veniet/venient unus/vultus ait/abiit dixitque/deditque
+  f103r.1   cunctis/cordis erunt/exultabunt venit/vidit ut audiat/ambulant ut unus/vultus et/est eos/enos dominus/deus eius/egressus dicant/dicat
+  f103r.2   dominus/deus (ein) erit/exaudiuit dixit/dicit cadent/comedet confestim/cetthim (ein) spiritus/seruus veniat/videant populus/psalmus audiat/ambulant populus/psalmus spiritus/seruus manassen/mosen et/est
+  f116r.1   erit/exaudiuit et/est eius/egressus venit/vidit ut es spiritus/seruus sui/saeculi ait/abiit machir
+
+### -1.06 Latin, last inner vowel, shift by front mark, A, forwards
+  shifts ∅=11 o=11 qo=19 y=11 …=7
+  start  ch=r k=i d=q t=n ∅=h sh=g cth=x s=d p=p l=x ckh=s o=e cph=b e=t r=a a=a f=f c=c q=z cfh=z kh=s i=v y=e ph=l …=s
+  middle ∅=v e=a ch=e ee=- o=- che=e eo=- od=o sh=e ol=- al=e ok=- cho=o ot=- …=i
+  end    y=t ol=m aiin=s or=m dy=e o=a s=o ar=s al=s ain=s d=i am=r ∅=i iin=n om=s air=r r=i l=c …=i
+  f1r.1   retributio/relicto unus/vultus tuus/tribus meis/maris sum/suum sit/surrexit iudicio/idcirco timuerunt/timebunt verbum/unum se/spe
+  f1r.2   posuit/peperit filius/factus tuum/tuorum timuerunt/timebunt vocabitur/videtur eis/estis spiritus/seruus mihi/multiplicamini iesus/illius iesus/illius discipuli/domui
+  f3r.1   aegypto/abscondito locutus/locus eum/eorum iudicium/illum
+
+### -1.07 Bavarian, last inner vowel, shift by front mark, A, forwards
+  shifts ∅=0 o=0 qo=0 y=0 …=22
+  start  ch=s k=a d=d t=v ∅=g sh=v cth=m s=k p=i l=s ckh=h o=p cph=f e=l r=b a=c f=t c=n q=e cfh=l kh=l i=z y=z ph=g …=r
+  middle ∅=e e=a ch=- ee=- o=v che=o eo=v od=e sh=- ol=v al=a ok=o cho=v ot=o …=i
+  end    y=t ol=n aiin=r or=n dy=s o=l s=z ar=m al=n ain=m d=h am=e ∅=d iin=g om=- air=i r=k l=v …=e
+  f1r.1   truehtigz/trispitz ainen/andern groezem/gesalzem clainr venn/verden virt/vergift milz/minz get/gent ainen/andern venus/virtus
+  f1r.2   kint/krankhait hertem/haizem gegen/gen get/gent amsei/aggredi seinr/saphir vem/vuerm chind/cid mittem/mangem mittem/mangem dasselbe/denne
+  f3r.1   veiz/vizz iren/iungen sunnen/seinen menschen/magen
+
+### -1.18 Bavarian, second letter, shift by ending before, B, forwards
+  shifts dy=11 y=11 |=11 aiin=11 ar=11 ol=11 ain=11 al=11 or=11 o=11 s=11 l=11 d=11 air=11 ∅=11 r=2 am=11 aiiin=11 aiir=16 iin=11 an=16 iiin=11 in=18 iir=17 m=0 om=22 ir=19 n=16 iiiin=9 …=8
+  start  ch=i qok=q ∅=q sh=a ok=t d=q ot=g l=d ol=x qot=y k=z t=b s=i p=v a=v r=g yk=f yt=r op=h o=m qo=o qop=s or=c q=v …=n
+  middle ∅=e e=i ee=v che=r ch=l k=- ed=- she=s eo=c o=n ckh=o kee=t d=- al=o …=a
+  end    dy=t y=n aiin=r ar=r ol=s ain=m al=n or=h s=z o=e am=i l=g d=l air=- ∅=v r=b aiiin=a iin=k …=d
+  f78r.3   nach/naech mit/mischt fruht/frueht dienst/dienent dent/det des/dentes gegen/gen
+  f78r.4   dunst/duenst dienst/dienent mit/mischt nrit seiner/selber iagt/iagent derlai/dei
+  f103r.1   haben/haizen mert/ment eavigen sin/siechen psillensaemen/pseumeinn kurzen/kueen kelten/kern mit/mischt an dem/deinem gegen/gen dort/dorrent
+  f103r.2   dem/deinem mangeu/mau vast/vaizt dann/dan tregt/trinkt hals/haus vaizteu/vaicheu der/dester slangen/slahen venn/vein pten/ptaeden ver/veber dem/deinem zu/zv virt/vint
+  f116r.1   latein/laeuten milten/mischen dem/deinem sant/sagt kurzen/kueen minner/mir dem/deinem deutsch/derleich pain/paumen aad
