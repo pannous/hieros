@@ -37,16 +37,24 @@ def form(w):
     return w[0], plain([inner[-1]])[0].replace("y", "i") if inner else NONE, w[-1] if len(w) > 1 else NONE
 
 
-def forms_of(language):
-    return [f for w in vowelled(LANGUAGES[language]) if w and (f := form(w))]
+def first_two(w):
+    """dominus → d o s; et → e - t"""
+    spelled = plain([w])
+    if not spelled or not (w := spelled[0]):
+        return None
+    return w[0], w[1] if len(w) > 2 else NONE, w[-1] if len(w) > 1 else NONE
 
 
-def chances(language):
+def forms_of(language, make=form):
+    return [f for w in vowelled(LANGUAGES[language]) if w and (f := make(w))]
+
+
+def chances(language, make=form, middles=VOWELS):
     """log2 chance of every form, and of a first letter after a last letter compared with anywhere"""
-    forms, shape = forms_of(language), (len(LETTERS), len(VOWELS), len(LETTERS))
+    forms, shape = forms_of(language, make), (len(LETTERS), len(middles), len(LETTERS))
     count, link = np.zeros(shape), np.full((len(LETTERS), len(LETTERS)), .5)
     for a, b in zip(forms, forms[1:]):
-        count[LETTERS.index(a[0]), VOWELS.index(a[1]), LETTERS.index(a[2])] += 1
+        count[LETTERS.index(a[0]), middles.index(a[1]), LETTERS.index(a[2])] += 1
         link[LETTERS.index(a[2]), LETTERS.index(b[0])] += 1
     p = count / count.sum()
     first, vowel, last = (p.sum(axis=x) + 1e-4 for x in ((1, 2), (0, 2), (0, 1)))
@@ -115,7 +123,7 @@ def backwards(lines):
     return [[w[::-1] for w in line[::-1]] for line in lines]
 
 
-def written_so(forms, sizes, rng):
+def written_so(forms, sizes, rng, middles=VOWELS):
     """real forms in units: every letter gets one unit or, the commoner it is, more, until as many are used as in the Voynich"""
     tables = []
     for i, size in enumerate(sizes):
@@ -127,7 +135,7 @@ def written_so(forms, sizes, rng):
         tables.append({x: [next(numbers) for _ in range(k)] for x, k in units.items()})
     sizes = [max(sum(map(len, t.values())), size) for t, size in zip(tables, sizes)]
     key = [np.zeros(size, int) for size in sizes]
-    for k, t, alphabet in zip(key, tables, (LETTERS, VOWELS, LETTERS)):
+    for k, t, alphabet in zip(key, tables, (LETTERS, middles, LETTERS)):
         for x, numbers in t.items():
             k[numbers] = alphabet.index(x)
     return sizes, [tuple(rng.choice(t[x]) for t, x in zip(tables, f)) for f in forms], key
