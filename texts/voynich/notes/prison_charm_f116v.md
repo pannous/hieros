@@ -243,3 +243,15 @@ The test was common knowledge: real balsam makes goat's milk curdle.
 - "Burn" is common in Megenberg, but with Bavarian p and double n: verprennet, verprant. So verbren with b and one n is a little less Bavarian. "probieren" is in the cookery books, written out.  
 - Word 3 begins with the same letter, so it is v too, and palsen (balsam) loses its p. Its third sign 8 is the s that ends oladabas and portas, not d. Its last letter has a blotted stroke rising at the upper left, so -ch is possible after all: **valsch** or valsen. This takes back the preference for palsen above.  
 - **Line 4 now:** "[aror] sei valsch, verbren, so nim gaismilch", if [aror] be false, burn it, then take goat's milk. Megenberg also tests balsam by fire just before the milk. The balsam itself is no longer named in the line.  
+
+### Was "nim mich … an" a common phrase? (U asked, 2026-12-26; second, wider search by C)  
+Prayers beginning "nim mich" are old and real; "nim mich an" word for word was not found.  
+| text | wording | source |  
+|---|---|---|  
+| **Bruder Klaus, Switzerland, copy of about 1500** | "O myn got unde min here **nym mich mir** und gyb mich gancz zcu eygen dyr" | https://bruderklaus.com/niklaus-von-fluee-dorothee-wyss/gebete/bruder-klaus-gebet/ |  
+| Rolandslied, 12th c. | "nim mich uon disem arbaite" (a prayer) | http://www.mhdwb-online.de/konkordanz.php?lid=47877000&seite=6 |  
+| Wizlaw, about 1300 | "nim mich zuo dir" (a love song) | https://wizlaw.de/html/mhd__text.html |  
+| Becker psalter, 1602 | "HErr schaff mir Recht, **nim dich mein an**" | https://www.cpdl.org/wiki/index.php/Herr,_schaff_mir_Recht,_nimm_dich_mein_an,_SWV_123_(Heinrich_Sch%C3%BCtz) |  
+
+- With "an" the old prayer wording is mostly "nim **dich mein** an", take care of me (sich eines annemen, many examples in Grimm: https://www.dwds.de/wb/dwb/annehmen). The page has mich, not dich mein.  
+- Not searched: the 551 places for annemen in the Early New High German dictionary (https://fwb-online.de), the prayer-book manuscripts, Wackernagel's hymns. A miss on the web says little: most of these texts are not indexed word for word.  
