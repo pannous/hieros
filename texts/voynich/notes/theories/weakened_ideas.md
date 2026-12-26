@@ -470,3 +470,9 @@ Idea: Augustus' recipe undone the plain way: each ring sign stands for the lette
 Test: `probes/ring_syllables.py --strokes`, last blocks (output `ring_syllables_strokes.out`), shifts −2, −1, +1, +2, forwards and the whole line from the right.  
 Result: nothing. The best-looking line is +1 Latin f1r.1 "LaUTO TGaB aD aNaiin OoB OoDT UNDO T GoD OoBCT" (UNDO, GOD by chance). The -dy ending becomes a consonant pair everywhere (−1: AR, +1: CT, +2: DU), and the qokedy repeats stay repeats (oEAR oEAR).  
 Weakened: a constant shift of the ring letters does not turn the text into Latin or Greek.  
+
+## Ring signs spoken as their letter names (2026-12-26, night shift)  
+Idea: one sign = one syllable keeps the low sign entropy that rules out letters. A scribe could write a rebus with the ring letters spoken by their Latin names (be, ce, de, ef, ge, el, em, en, pe, er, es, te), like "LMNO" for elemeno; vowels, minims and n as they are.  
+Test: `probes/ring_syllables.py --strokes`, letter-name blocks (output `ring_syllables_strokes.out`), names shifted 0, −1, +1, forwards, each word backwards, whole line from the right.  
+Result: vowel-rich pseudo-Romance, but no words: f3r "esteoce teoce beage oemteage teage", f78r "oefbees oefbees enbees emtebees"; −1 backwards "eraeo eraeo eraem eraesel". The only hits are by chance or English (bean, ace, bees).  
+Weakened: plain letter names give the right look (open syllables), not the right words. Still open: Greek letter names (alpha, beta …) or only the first syllable of each name.  

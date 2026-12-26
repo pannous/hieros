@@ -2830,3 +2830,237 @@
   f103r.4   FGaEaDA FOoG Go EaDA FKo FKo FDKo FDKo FDAF
   f103r.5   FDKo aOo EaKE OF FDP EoGaKo FKP EaKG FKo FOo FDP EaDKo GaEaAoM
   f103r.6   La naP aOo oOo FDOo FOAP FDGaKo FDP FKo FDKo KP niaD FAo
+
+### ring signs read as Latin letter names, shifted +0, forwards
+  f1r.1   iateesen esefaa ace aemaiin enoa enocees teemceen es efoce enoabees
+  f1r.2   enocees teeface oce es efaice teemaiin enace aen teemace teemace bean
+  f1r.3   enesaiice enefes oce esefaiin enobe teemoacees teemen beaceaiin enes
+  f1r.4   enoiin oemes oemoen ceoaoemes teemiace beaiin oefaiin oce oefan
+  f1r.5   enaice es teace teemaiin teiace teiaiin
+  f1r.6   esbeaceaienes
+  f3r.1   emenoen oiaa teoa teemoa beaige
+  f3r.2   esteoce teoce beage oemteage teage
+  f3r.3   oteoce oteoce teoa beaiin teemes
+  f3r.4   entees teoce teaa tea teage teo
+  f3r.5   oefoa teoaoaes en teage teemoa
+  f3r.6   esteemaiin teoce teemoge oemaabeage
+  f78r.3   emenbeoce enbees oitebees oefbees bees oefoa oefes
+  f78r.4   oefbees oefbees enbees emtebees oemace oaefbees beage
+  f78r.5   teefbees teefes beoa tebees oefbees oefain oaefbees
+  f78r.6   esembees oemaa beoa enbees oefbeace teteemes oemoce beoce oce
+  f78r.7   oefaa oembees oefbees oefbees beaa oefbees oefbees en age
+  f78r.8   beenbees oefbees oeface oefbees enbees esefbees enbees oefes
+  f103r.1   itebeaa enbees esemteesitees oemes aenes oemes oemaa enbees esenbeaa beain oefaa beaabees
+  f103r.2   beain enef teteibees beaaoefes oitebees ienoa tei ace oemtees enaa aefes enace ain oef tebees
+  f103r.3   esenbeain enef teoemes oefaa tebees teteefes oce oceoa oefaiin aa oem eface oemace teaa
+  f103r.4   estebees oefbees oefbees oefes oefes tebeace oa aoemes tebeaceaaes
+  f103r.5   ioteaceaa oefbeace enbees oemes oefes aeface enefes oefaaoce enbees esem ceeface oema oefbees
+  f103r.6   otees beain enef oefbees oefes enbees oefaabees enteemes oembees oemo oema enan age
+
+### ring signs read as Latin letter names, shifted +0, each word backwards
+  f1r.1   enesteai aaefes cea niiaema aoen esceoen enceemte es ceoef esbeaoen
+  f1r.2   esceoen ceaefte ceo es ceiaef niiaemte ceaen ena ceaemte ceaemte nabe
+  f1r.3   ceiiaesen esefen ceo niiaefes beoen esceaoemte enemte niiaceabe esen
+  f1r.4   niioen esemo enoemo esemoaoce ceaiemte niiabe niiaefo ceo naefo
+  f1r.5   ceiaen es ceate niiaemte ceaite niiaite
+  f1r.6   eseniaceabees
+  f3r.1   enoenem aaio aote aoemte geiabe
+  f3r.2   ceotees ceote geabe geateemo geate
+  f3r.3   ceoteo ceoteo aote niiabe esemte
+  f3r.4   esteen ceote aate ate geate ote
+  f3r.5   aoefo esaoaote en geate aoemte
+  f3r.6   niiaemtees ceote geoemte geabeaaemo
+  f78r.3   ceobeenem esbeen esbeteio esbeefo esbe aoefo esefo
+  f78r.4   esbeefo esbeefo esbeen esbeteem ceaemo esbeefao geabe
+  f78r.5   esbeefte esefte aobe esbete esbeefo niaefo esbeefao
+  f78r.6   esbeemes aaemo aobe esbeen ceabeefo esemtete ceoemo ceobe ceo
+  f78r.7   aaefo esbeemo esbeefo esbeefo aabe esbeefo esbeefo en gea
+  f78r.8   esbeenbe esbeefo ceaefo esbeefo esbeen esbeefes esbeen esefo
+  f103r.1   aabetei esbeen esteiesteemes esemo esena esemo aaemo esbeen aabeenes niabe aaefo esbeaabe
+  f103r.2   niabe efen esbeitete esefoaabe esbeteio aoeni ite cea esteemo aaen esefa ceaen nia efo esbete
+  f103r.3   niabeenes efen esemote aaefo esbete eseftete ceo aoceo niiaefo aa emo ceaef ceaemo aate
+  f103r.4   esbetees esbeefo esbeefo esefo esefo ceabete ao esemoa esaaceabete
+  f103r.5   aaceateoi ceabeefo esbeen esemo esefo ceaefa esefen ceoaaefo esbeen emes ceaefce aemo esbeefo
+  f103r.6   esteo niabe efen esbeefo esefo esbeen esbeaaefo esemteen esbeemo oemo aemo naen gea
+
+### ring signs read as Latin letter names, shifted +0, whole line from the right
+  f1r.1   esbeaoen ceoef es enceemte esceoen aoen niiaema cea aaefes enesteai
+  f1r.2   nabe ceaemte ceaemte ena ceaen niiaemte ceiaef es ceo ceaefte esceoen
+  f1r.3   esen niiaceabe enemte esceaoemte beoen niiaefes ceo esefen ceiiaesen
+  f1r.4   naefo ceo niiaefo niiabe ceaiemte esemoaoce enoemo esemo niioen
+  f1r.5   niiaite ceaite niiaemte ceate es ceiaen
+  f1r.6   eseniaceabees
+  f3r.1   geiabe aoemte aote aaio enoenem
+  f3r.2   geate geateemo geabe ceote ceotees
+  f3r.3   esemte niiabe aote ceoteo ceoteo
+  f3r.4   ote geate ate aate ceote esteen
+  f3r.5   aoemte geate en esaoaote aoefo
+  f3r.6   geabeaaemo geoemte ceote niiaemtees
+  f78r.3   esefo aoefo esbe esbeefo esbeteio esbeen ceobeenem
+  f78r.4   geabe esbeefao ceaemo esbeteem esbeen esbeefo esbeefo
+  f78r.5   esbeefao niaefo esbeefo esbete aobe esefte esbeefte
+  f78r.6   ceo ceobe ceoemo esemtete ceabeefo esbeen aobe aaemo esbeemes
+  f78r.7   gea en esbeefo esbeefo aabe esbeefo esbeefo esbeemo aaefo
+  f78r.8   esefo esbeen esbeefes esbeen esbeefo ceaefo esbeefo esbeenbe
+  f103r.1   esbeaabe aaefo niabe aabeenes esbeen aaemo esemo esena esemo esteiesteemes esbeen aabetei
+  f103r.2   esbete efo nia ceaen esefa aaen esteemo cea ite aoeni esbeteio esefoaabe esbeitete efen niabe
+  f103r.3   aate ceaemo ceaef emo aa niiaefo aoceo ceo eseftete esbete aaefo esemote efen niabeenes
+  f103r.4   esaaceabete esemoa ao ceabete esefo esefo esbeefo esbeefo esbetees
+  f103r.5   esbeefo aemo ceaefce emes esbeen ceoaaefo esefen ceaefa esefo esemo esbeen ceabeefo aaceateoi
+  f103r.6   gea naen aemo oemo esbeemo esemteen esbeaaefo esbeen esefo esbeefo efen niabe esteo
+
+### ring signs read as Latin letter names, shifted -1, forwards
+  f1r.1   geaeserem ereau abe aelaiin emou emobeer eselbeem er eobe emouaer
+  f1r.2   emobeer eseabe obe er eaibe eselaiin emabe aem eselabe eselabe aan
+  f1r.3   emeraiibe emeer obe ereaiin emoa eseloabeer eselem aabeaiin emer
+  f1r.4   emoiin oeler oeloem beouoeler eseliabe aaiin oeaiin obe oean
+  f1r.5   emaibe er esabe eselaiin esgeabe esgeaiin
+  f1r.6   eraabeaiemer
+  f3r.1   elemoem ogeau esou eselou aaief
+  f3r.2   eresobe esobe aaef oelesaef esaef
+  f3r.3   oesobe oesobe esou aaiin eseler
+  f3r.4   emeser esobe esau esa esaef eso
+  f3r.5   oeou esououer em esaef eselou
+  f3r.6   ereselaiin esobe eseloef oelauaaef
+  f78r.3   elemaobe emaer ogeesaer oeaer aer oeou oeer
+  f78r.4   oeaer oeaer emaer elesaer oelabe oueaer aaef
+  f78r.5   eseaer eseer aou esaer oeaer oeain oueaer
+  f78r.6   erelaer oelau aou emaer oeaabe eseseler oelobe aobe obe
+  f78r.7   oeau oelaer oeaer oeaer aau oeaer oeaer em aef
+  f78r.8   aemaer oeaer oeabe oeaer emaer ereaer emaer oeer
+  f103r.1   geesaau emaer erelesergeeser oeler uemer oeler oelau emaer eremaau aain oeau aauaer
+  f103r.2   aain eme esesgeaer aauoeer ogeesaer geemou esge abe oeleser emau ueer emabe ain oe esaer
+  f103r.3   eremaain eme esoeler oeau esaer eseseer obe obeou oeaiin au oel eabe oelabe esau
+  f103r.4   eresaer oeaer oeaer oeer oeer esaabe ou uoeler esaabeauer
+  f103r.5   geoesabeau oeaabe emaer oeler oeer ueabe emeer oeauobe emaer erel beeabe oela oeaer
+  f103r.6   oeser aain eme oeaer oeer emaer oeauaer emeseler oelaer oelo oela eman aef
+
+### ring signs read as Latin letter names, shifted -1, each word backwards
+  f1r.1   emeresage uaeer bea niiaela uoem erbeoem embeeles er beoe erauoem
+  f1r.2   erbeoem beaees beo er beiae niiaeles beaem ema beaeles beaeles naa
+  f1r.3   beiiaerem ereem beo niiaeer aoem erbeaoeles emeles niiabeaa erem
+  f1r.4   niioem erelo emoelo erelouobe beaieles niiaa niiaeo beo naeo
+  f1r.5   beiaem er beaes niiaeles beagees niiagees
+  f1r.6   eremiabeaaer
+  f3r.1   emoemel uageo uoes uoeles efiaa
+  f3r.2   beoeser beoes efaa efaeselo efaes
+  f3r.3   beoeso beoeso uoes niiaa ereles
+  f3r.4   eresem beoes uaes aes efaes oes
+  f3r.5   uoeo eruouoes em efaes uoeles
+  f3r.6   niiaeleser beoes efoeles efaauaelo
+  f78r.3   beoaemel eraem eraesgeo eraeo era uoeo ereo
+  f78r.4   eraeo eraeo eraem eraesel beaelo eraeuo efaa
+  f78r.5   eraees erees uoa eraes eraeo niaeo eraeuo
+  f78r.6   eraeler uaelo uoa eraem beaaeo ereleses beoelo beoa beo
+  f78r.7   uaeo eraelo eraeo eraeo uaa eraeo eraeo em efa
+  f78r.8   eraema eraeo beaeo eraeo eraem eraeer eraem ereo
+  f103r.1   uaaesge eraem eresgeereseler erelo eremu erelo uaelo eraem uaaemer niaa uaeo erauaa
+  f103r.2   niaa eem erageeses ereouaa eraesgeo uoemge gees bea ereselo uaem ereu beaem nia eo eraes
+  f103r.3   niaaemer eem ereloes uaeo eraes ereeses beo uobeo niiaeo ua elo beae beaelo uaes
+  f103r.4   eraeser eraeo eraeo ereo ereo beaaes uo erelou eruabeaaes
+  f103r.5   uabeaesoge beaaeo eraem erelo ereo beaeu ereem beouaeo eraem eler beaebe aelo eraeo
+  f103r.6   ereso niaa eem eraeo ereo eraem erauaeo erelesem eraelo oelo aelo naem efa
+
+### ring signs read as Latin letter names, shifted -1, whole line from the right
+  f1r.1   erauoem beoe er embeeles erbeoem uoem niiaela bea uaeer emeresage
+  f1r.2   naa beaeles beaeles ema beaem niiaeles beiae er beo beaees erbeoem
+  f1r.3   erem niiabeaa emeles erbeaoeles aoem niiaeer beo ereem beiiaerem
+  f1r.4   naeo beo niiaeo niiaa beaieles erelouobe emoelo erelo niioem
+  f1r.5   niiagees beagees niiaeles beaes er beiaem
+  f1r.6   eremiabeaaer
+  f3r.1   efiaa uoeles uoes uageo emoemel
+  f3r.2   efaes efaeselo efaa beoes beoeser
+  f3r.3   ereles niiaa uoes beoeso beoeso
+  f3r.4   oes efaes aes uaes beoes eresem
+  f3r.5   uoeles efaes em eruouoes uoeo
+  f3r.6   efaauaelo efoeles beoes niiaeleser
+  f78r.3   ereo uoeo era eraeo eraesgeo eraem beoaemel
+  f78r.4   efaa eraeuo beaelo eraesel eraem eraeo eraeo
+  f78r.5   eraeuo niaeo eraeo eraes uoa erees eraees
+  f78r.6   beo beoa beoelo ereleses beaaeo eraem uoa uaelo eraeler
+  f78r.7   efa em eraeo eraeo uaa eraeo eraeo eraelo uaeo
+  f78r.8   ereo eraem eraeer eraem eraeo beaeo eraeo eraema
+  f103r.1   erauaa uaeo niaa uaaemer eraem uaelo erelo eremu erelo eresgeereseler eraem uaaesge
+  f103r.2   eraes eo nia beaem ereu uaem ereselo bea gees uoemge eraesgeo ereouaa erageeses eem niaa
+  f103r.3   uaes beaelo beae elo ua niiaeo uobeo beo ereeses eraes uaeo ereloes eem niaaemer
+  f103r.4   eruabeaaes erelou uo beaaes ereo ereo eraeo eraeo eraeser
+  f103r.5   eraeo aelo beaebe eler eraem beouaeo ereem beaeu ereo erelo eraem beaaeo uabeaesoge
+  f103r.6   efa naem aelo oelo eraelo erelesem erauaeo eraem ereo eraeo eem niaa ereso
+
+### ring signs read as Latin letter names, shifted +1, forwards
+  f1r.1   elauteo tegeabe ade aenaiin oobe oodete uendeo te geode oobecete
+  f1r.2   oodete ugeade ode te geaide uenaiin oade ao uenade uenade cean
+  f1r.3   oteaiide ogete ode tegeaiin ooce uenoadete ueno ceadeaiin ote
+  f1r.4   ooiin oente oenoo deobeoente ueniade ceaiin ogeaiin ode ogean
+  f1r.5   oaide te uade uenaiin uelade uelaiin
+  f1r.6   teceadeaiote
+  f3r.1   enooo oelabe uobe uenobe ceaii
+  f3r.2   teuode uode ceai oenuai uai
+  f3r.3   ouode ouode uobe ceaiin uente
+  f3r.4   oute uode uabe ua uai uo
+  f3r.5   ogeobe uobeobete o uai uenobe
+  f3r.6   teuenaiin uode uenoi oenabeceai
+  f78r.3   enoceode ocete oelucete ogecete cete ogeobe ogete
+  f78r.4   ogecete ogecete ocete enucete oenade obegecete ceai
+  f78r.5   ugecete ugete ceobe ucete ogecete ogeain obegecete
+  f78r.6   teencete oenabe ceobe ocete ogeceade uuente oenode ceode ode
+  f78r.7   ogeabe oencete ogecete ogecete ceabe ogecete ogecete o ai
+  f78r.8   ceocete ogecete ogeade ogecete ocete tegecete ocete ogete
+  f103r.1   eluceabe ocete teenuteelute oente beote oente oenabe ocete teoceabe ceain ogeabe ceabecete
+  f103r.2   ceain oge uuelcete ceabeogete oelucete eloobe uel ade oenute oabe begete oade ain oge ucete
+  f103r.3   teoceain oge uoente ogeabe ucete uugete ode odeobe ogeaiin abe oen geade oenade uabe
+  f103r.4   teucete ogecete ogecete ogete ogete uceade obe beoente uceadeabete
+  f103r.5   elouadeabe ogeceade ocete oente ogete begeade ogete ogeabeode ocete teen degeade oena ogecete
+  f103r.6   oute ceain oge ogecete ogete ocete ogeabecete ouente oencete oeno oena oan ai
+
+### ring signs read as Latin letter names, shifted +1, each word backwards
+  f1r.1   oteuael beagete dea niiaena beoo tedeoo odeenu te deoge tecebeoo
+  f1r.2   tedeoo deageu deo te deiage niiaenu deao oa deaenu deaenu nace
+  f1r.3   deiiateo tegeo deo niiagete ceoo tedeaoenu oenu niiadeace teo
+  f1r.4   niioo teeno ooeno teenobeode deaienu niiace niiageo deo nageo
+  f1r.5   deiao te deau niiaenu deaelu niiaelu
+  f1r.6   teoiadeacete
+  f3r.1   oooen beaelo beou beoenu iiace
+  f3r.2   deoute deou iace iaueno iau
+  f3r.3   deouo deouo beou niiace teenu
+  f3r.4   teuo deou beau au iau ou
+  f3r.5   beogeo tebeobeou o iau beoenu
+  f3r.6   niiaenute deou ioenu iacebeaeno
+  f78r.3   deoceoen teceo teceuelo tecegeo tece beogeo tegeo
+  f78r.4   tecegeo tecegeo teceo teceuen deaeno tecegebeo iace
+  f78r.5   tecegeu tegeu beoce teceu tecegeo niageo tecegebeo
+  f78r.6   teceente beaeno beoce teceo deacegeo teenuu deoeno deoce deo
+  f78r.7   beageo teceeno tecegeo tecegeo beace tecegeo tecegeo o ia
+  f78r.8   teceoce tecegeo deageo tecegeo teceo tecegete teceo tegeo
+  f103r.1   beaceuel teceo teuelteuente teeno teobe teeno beaeno teceo beaceote niace beageo tecebeace
+  f103r.2   niace geo teceeluu tegeobeace teceuelo beooel elu dea teueno beao tegebe deao nia geo teceu
+  f103r.3   niaceote geo teenou beageo teceu tegeuu deo beodeo niiageo bea eno deage deaeno beau
+  f103r.4   teceute tecegeo tecegeo tegeo tegeo deaceu beo teenobe tebeadeaceu
+  f103r.5   beadeauoel deacegeo teceo teeno tegeo deagebe tegeo deobeageo teceo ente deagede aeno tecegeo
+  f103r.6   teuo niace geo tecegeo tegeo teceo tecebeageo teenuo teceeno oeno aeno nao ia
+
+### ring signs read as Latin letter names, shifted +1, whole line from the right
+  f1r.1   tecebeoo deoge te odeenu tedeoo beoo niiaena dea beagete oteuael
+  f1r.2   nace deaenu deaenu oa deao niiaenu deiage te deo deageu tedeoo
+  f1r.3   teo niiadeace oenu tedeaoenu ceoo niiagete deo tegeo deiiateo
+  f1r.4   nageo deo niiageo niiace deaienu teenobeode ooeno teeno niioo
+  f1r.5   niiaelu deaelu niiaenu deau te deiao
+  f1r.6   teoiadeacete
+  f3r.1   iiace beoenu beou beaelo oooen
+  f3r.2   iau iaueno iace deou deoute
+  f3r.3   teenu niiace beou deouo deouo
+  f3r.4   ou iau au beau deou teuo
+  f3r.5   beoenu iau o tebeobeou beogeo
+  f3r.6   iacebeaeno ioenu deou niiaenute
+  f78r.3   tegeo beogeo tece tecegeo teceuelo teceo deoceoen
+  f78r.4   iace tecegebeo deaeno teceuen teceo tecegeo tecegeo
+  f78r.5   tecegebeo niageo tecegeo teceu beoce tegeu tecegeu
+  f78r.6   deo deoce deoeno teenuu deacegeo teceo beoce beaeno teceente
+  f78r.7   ia o tecegeo tecegeo beace tecegeo tecegeo teceeno beageo
+  f78r.8   tegeo teceo tecegete teceo tecegeo deageo tecegeo teceoce
+  f103r.1   tecebeace beageo niace beaceote teceo beaeno teeno teobe teeno teuelteuente teceo beaceuel
+  f103r.2   teceu geo nia deao tegebe beao teueno dea elu beooel teceuelo tegeobeace teceeluu geo niace
+  f103r.3   beau deaeno deage eno bea niiageo beodeo deo tegeuu teceu beageo teenou geo niaceote
+  f103r.4   tebeadeaceu teenobe beo deaceu tegeo tegeo tecegeo tecegeo teceute
+  f103r.5   tecegeo aeno deagede ente teceo deobeageo tegeo deagebe tegeo teeno teceo deacegeo beadeauoel
+  f103r.6   ia nao aeno oeno teceeno teenuo tecebeageo teceo tegeo tecegeo geo niace teuo

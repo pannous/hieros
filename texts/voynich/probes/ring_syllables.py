@@ -162,6 +162,24 @@ def constant_shifts(lines):
                             else STROKE_SIGNS.get(x, "").lower() for x in GLYPH.findall(w)) for w in DIRECTIONS[pen](line)))
 
 
+# each ring sign spoken by its Latin letter name, so one sign gives a syllable (a rebus like "LMNO" for elemeno);
+# a syllabic reading keeps the low sign entropy that rules out letters
+LATIN_NAMES = dict(zip(ISIDORE_LATIN, ["a", "be", "ce", "de", "e", "ef", "ge", "i", "el", "em", "en", "o", "pe", "er",
+                                       "es", "te", "u"]))
+
+
+def letter_names(lines):
+    for steps in (0, -1, 1):
+        for pen in ("forwards", "each word backwards", "whole line from the right"):
+            print(f"\n### ring signs read as Latin letter names, shifted {steps:+d}, {pen}")
+            for folio, _ in SAMPLES:
+                for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
+                    print(f"  {page}.{number:<3} " + " ".join("".join(
+                        LATIN_NAMES[ISIDORE_LATIN[(ISIDORE_LATIN.index(RING_LETTERS[x]) + steps) % 17]]
+                        if x in RING_LETTERS else STROKE_SIGNS.get(x, "").lower() for x in GLYPH.findall(w))
+                        for w in DIRECTIONS[pen](line)))
+
+
 def ending_keys(lines):
     for first_only, what in ((False, "this word"), (True, "only this word's first ring letter")):
         for direction, label in ((-1, "back"), (1, "on")):
@@ -188,6 +206,7 @@ def strokes():
                     print(f"  {page}.{number:<3} {' '.join(read)}\n  {'':8}{''.join(read).lower()}")
     ending_keys(lines)
     constant_shifts(lines)
+    letter_names(lines)
 
 
 def cut(word):
