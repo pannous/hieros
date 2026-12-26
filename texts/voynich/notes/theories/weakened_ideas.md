@@ -610,6 +610,13 @@ Small gaps (user: "we would get AAB, AAA"; `gap_letters_sizes.out`): partly so. 
 Why it cannot be this alone: with the words apart the same word always gives the same letters, so it stays as repetitive as the Voynich itself.  
 Weakened: one gap = one letter. Not tested: two small steps for one letter, the distance between two equal signs, o as a signal that sets the ring anew with the next sign (Alberti). Background: `notes/gap_ciphers.md`.  
 
+## Lists that move on steadily, like star tables or moon places (user, 2026-12-26)  
+Idea: Babylonian measurements, moon places (13 to 14 degrees a day) or epacts (+11 a year) give numbers that move on by nearly the same step.  
+Test: `probes/steady_steps.py` (+ .out). Zodiac labels, other sky labels, ring texts, line beginnings, star paragraphs and the words of a line; seven parts of the word, each as a ring place or a count; order as in the transcription.  
+Check: made-up lists with a third of the entries wrong stand out at once (47 to 51 % of the neighbours with the same step, stirred 14 to 16 %).  
+Result: nothing in the labels, the line beginnings or the star paragraphs (13 to 31 %, the same as stirred). In the words of a line and the ring texts the excess is 1 to 3 points, the known influence of neighbouring words.  
+Weakened: one part of the entry as a steadily moving number. Not tested: a number that rises and falls (zigzag), a number spread over the whole word, another order of the labels.  
+
 ## A wheel that always turns the same way (2026-12-26, night shift)  
 Idea: the scribe goes on round the f57v ring from sign to sign, through the word and over the gap into the next one. Then every sign would have its fixed place in the word by itself, and an ending would set the next beginning.  
 Test: `probes/ring_turns.py` (+ .out). How much of a turn does a step cost, compared with the same ring with its places dealt again? Four ways of taking e and -iin, Currier A and B.  
