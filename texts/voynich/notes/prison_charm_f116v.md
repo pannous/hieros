@@ -255,3 +255,14 @@ Prayers beginning "nim mich" are old and real; "nim mich an" word for word was n
 
 - With "an" the old prayer wording is mostly "nim **dich mein** an", take care of me (sich eines annemen, many examples in Grimm: https://www.dwds.de/wb/dwb/annehmen). The page has mich, not dich mein.  
 - Not searched: the 551 places for annemen in the Early New High German dictionary (https://fwb-online.de), the prayer-book manuscripts, Wackernagel's hymns. A miss on the web says little: most of these texts are not indexed word for word.  
+
+### oror sheey 󿐔󿐃󿐔󿐃 󿐊󿐏󿐆󿐆󿐗 as "Herr, schaff" (U, 2026-12-26; checked by C)  
+- (U) HErr schaff ≈ orr sheey ≈ oror sheey, with o 󿐔 ≈ he and y 󿐗 ≈ v/f/b.  
+- **Better still without mending: or or = "her her", Lord, Lord.** or 󿐔󿐃 = her is the old short spelling of Herr, and nothing has to be dropped.  
+- **The line as a prayer:** "her her, schaff valsch verbren, so nim [Gaist?] mich an", Lord, Lord, make the false burn, so take me [Spirit?] on. schaff explains why verbren is an infinitive. It gives the two halves one thought, like Psalm 42/43 (Iudica me Deus … ab homine iniquo et doloso erue me).  
+- schaff as a plea to God is real, but the examples are later: "o herr schaffe, dasz dieser brieff …" (Buch der Liebe, 16th c., in Grimm: https://www.dwds.de/wb/dwb/schaffen), "HErr schaff mir Recht" (Becker 1602).  
+- y as v/f/b: 17.md lists ﻭ (waw), 𐤁 and β among the look-alikes of 󿐗; its sound there is R/Ρ. Second support: okary = ʿaqrab, final -b (beliefs.md). o as he: not in 17.md.  
+- Against: the values do not carry over to the book. o 󿐔 would put "he" into most words, and y 󿐗 ends more words than -f or -b could. So this may hold for this line only.  
+- Against: ee 󿐆󿐆 must be a, but a 󿐐 has its own sign. On the scan the first letter may be a (aror).  
+- The other place, f104r line 28: or aror sheey olkeechy or char … or or aiin. "her" three or more times in one line would suit a prayer, but or is common everywhere (366 times).  
+- Status: the best sentence so far for line 4 as a prayer; not a crib.  
