@@ -66,3 +66,4 @@ Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (
 - 󿑩 and 󿑀, an octave apart, fall on b and bb. These are the only two places of the old scale with two notes each (soft b = fa, hard b = mi). The low B has only one (mi), and its sign 󿐉 is common.  
 - Against: 󿐛 󿐜 󿑪 󿑫 (D, E, e, f) are just as rare and ordinary notes. Seen only after the fact.  
 - daiin 󿐉󿐐󿐀󿐀󿐁 is a clean three-note chord in every seven-note key (n read as 󿑏): B G D here, C A E in the Isidore key.  
+- Gam·ut (user): o 󿐔 is only the gamma ("gam"), l 󿐚 is ut. Then 󿐉 re, 󿐃 mi, (󿐛 fa), (󿐜 sol), 󿐢 la, 󿐄 si, 󿐠 ut, (󿑩 re), 󿐣 mi, 󿑏 fa, (󿑪 sol), (󿑫 la), 󿐗 si, 󿐌 ut, (󿑀 re). The word ol 󿐔󿐚 is then gam-ut. Own key in the player, with gam = low G and ut = C (the assistant's choice of pitch).  

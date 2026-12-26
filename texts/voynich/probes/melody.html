@@ -95,6 +95,8 @@ const placed=()=>{const k={};[...RING].forEach((s,i)=>k[s]=i);return{...k,a:0,p:
 const MODES={
 gamut:{name:"The medieval gamut, o = Γ",base:98,cents:PYTH,names:"Γ ut|A re|B mi|C fa ut|D sol re|E la mi|F fa ut|G sol re ut|a la mi re|b fa, ♮ mi|c sol fa ut|d la sol re|e la mi|f fa ut|g sol re ut|aa la mi re|bb fa, ♮♮ mi".split("|"),key:placed(),
 why:"The scale every singer learned began one step before A, with a separate sign, the Greek Γ. The ring does the same: 󿐔 stands before 󿐚, which looks like an alpha. So 󿐚 is A, 󿐉 is B, 󿐃 is C, up to 󿑀."},
+gam:{name:"Gam·ut, o = gam, l = ut",base:261.6,full:[-498, 0, 204, 408, 498, 702, 906, 1110, 1200, 1404, 1608, 1698, 1902, 2106, 2310, 2400, 2604],names:"Γ gam|ut|re|mi|fa|sol|la|si|ut′|re′|mi′|fa′|sol′|la′|si′|ut″|re″".split("|"),key:placed(),
+why:"Gamut is gamma + ut. Here 󿐔 is the gamma alone, the low G under the scale, and 󿐚 is ut. From there the ring climbs ut re mi fa sol la si. So the word 󿐔󿐚 says gam-ut. Si is not medieval: singers then had six syllables."},
 isidore:{name:"Isidore’s next letter, o = A",base:110,cents:AEOL,names:"A B C D E F G a b c d e f g aa bb cc".split(" "),key:placed(),
 why:"The same ring moved on by one letter. 󿐔 is A, 󿐚 is B. Nearly the same key, and the tune changes its character."},
 greek:{name:"Byzantine note names, l = Πα",base:130.8,cents:SOFT_LOW_ZO,names:rep("Νη Πα Βου Γα Δι Κε Ζω".split(" ")),key:placed(),
