@@ -1,0 +1,196 @@
+
+## Voynich A
+  as written: 3149 different, link 0.042, other pages 0.046
+  e dropped             2492 different, link 0.059, other pages 0.056
+  ch dropped             1965 different, link 0.082, other pages 0.093
+  y dropped             1592 different, link 0.107, other pages 0.092
+  a = o                 1351 different, link 0.127, other pages 0.101
+  i dropped             1188 different, link 0.149, other pages 0.110
+  l = n                 1097 different, link 0.160, other pages 0.113
+  k = t                  981 different, link 0.170, other pages 0.126
+  m = n                  926 different, link 0.177, other pages 0.128
+  ckh = d                  890 different, link 0.181, other pages 0.133
+  cth = d                  840 different, link 0.186, other pages 0.150
+  d = t                  705 different, link 0.189, other pages 0.159
+  t once                 682 different, link 0.195, other pages 0.153
+  last h dropped            665 different, link 0.198, other pages 0.154
+
+## Voynich A, words dealt inside the page
+  as written: 3149 different, link 0.009, other pages -0.003
+  ch = sh                2915 different, link 0.014, other pages -0.005
+  i once                2843 different, link 0.020, other pages -0.012
+
+## Voynich B
+  as written: 4732 different, link 0.120, other pages 0.108
+  e dropped             3565 different, link 0.150, other pages 0.152
+  k = t                 3262 different, link 0.175, other pages 0.184
+  i dropped             2939 different, link 0.200, other pages 0.218
+  ch = sh                2635 different, link 0.213, other pages 0.229
+  a = o                 2249 different, link 0.225, other pages 0.250
+  n = r                 2089 different, link 0.239, other pages 0.257
+  r = s                 1973 different, link 0.250, other pages 0.267
+  o = y                 1753 different, link 0.258, other pages 0.266
+  d = l                 1564 different, link 0.266, other pages 0.270
+  l = m                 1486 different, link 0.273, other pages 0.275
+  p = s                 1400 different, link 0.277, other pages 0.272
+  ckh = t                 1350 different, link 0.281, other pages 0.274
+
+## Voynich B, words dealt inside the page
+  as written: 4732 different, link -0.002, other pages 0.003
+  o dropped             3754 different, link 0.005, other pages 0.002
+  ch = e                 3468 different, link 0.011, other pages 0.002
+  i dropped             3146 different, link 0.017, other pages -0.003
+  r dropped             2813 different, link 0.022, other pages -0.007
+  first k dropped           2685 different, link 0.027, other pages -0.009
+  a = y                 2443 different, link 0.036, other pages -0.014
+  first e dropped           2280 different, link 0.041, other pages -0.013
+
+## Latin whole words
+  as written: 5928 different, link 0.161, other pages 0.160
+  M dropped             5749 different, link 0.168, other pages 0.169
+  last sh dropped          5401 different, link 0.174, other pages 0.177
+  sh = cth               5378 different, link 0.180, other pages 0.182
+  O = U                 5230 different, link 0.185, other pages 0.191
+  A = U                 4971 different, link 0.190, other pages 0.193
+  I = N                 4941 different, link 0.194, other pages 0.194
+
+## Latin syllables, first letter moved by the word before
+  as written: 2435 different, link 0.642, other pages 0.660
+  E = I                 2134 different, link 0.666, other pages 0.676
+  D = X                 2060 different, link 0.687, other pages 0.695
+  M = sh                1874 different, link 0.703, other pages 0.713
+  Q = Y                 1830 different, link 0.717, other pages 0.727
+  ch = U                 1738 different, link 0.728, other pages 0.735
+  U = X                 1617 different, link 0.740, other pages 0.742
+  cfh = sh                1540 different, link 0.748, other pages 0.752
+  cph = X                 1415 different, link 0.756, other pages 0.765
+  I = Z                 1352 different, link 0.761, other pages 0.769
+  H = R                 1289 different, link 0.764, other pages 0.768
+
+## Latin syllables, moved and in free spellings
+  as written: 14369 different, link 0.001, other pages 0.001
+
+## Latin syllables
+  as written: 1264 different, link 1.002, other pages 1.005
+  E = M                 1207 different, link 1.007, other pages 1.012
+
+## Latin syllables, free spellings
+  as written: 10985 different, link 0.003, other pages 0.002
+  2 = 3                 9665 different, link 0.007, other pages 0.006
+  1 = 3                 7949 different, link 0.019, other pages 0.017
+  first 3 dropped           6046 different, link 0.038, other pages 0.041
+  last 6 dropped           5340 different, link 0.070, other pages 0.074
+  last 5 dropped           4469 different, link 0.142, other pages 0.139
+  last 4 dropped           3512 different, link 0.258, other pages 0.258
+  last 7 dropped           2522 different, link 0.439, other pages 0.444
+  I = i                 2222 different, link 0.574, other pages 0.575
+  E = e                 1918 different, link 0.696, other pages 0.707
+  U = u                 1622 different, link 0.828, other pages 0.836
+  A = a                 1382 different, link 0.922, other pages 0.927
+  O = o                 1264 different, link 1.002, other pages 1.005
+  M = e                 1207 different, link 1.007, other pages 1.012
+
+## Bavarian whole words
+  as written: 4386 different, link 0.440, other pages 0.435
+  E dropped             4055 different, link 0.452, other pages 0.444
+  B = H                 4001 different, link 0.456, other pages 0.449
+  ch dropped             3882 different, link 0.460, other pages 0.453
+
+## Bavarian syllables, first letter moved by the word before
+  as written: 4415 different, link 0.551, other pages 0.504
+  N = R                 4103 different, link 0.569, other pages 0.516
+  I = U                 3798 different, link 0.587, other pages 0.538
+  O dropped             3489 different, link 0.603, other pages 0.554
+  R = X                 3401 different, link 0.618, other pages 0.559
+  L = U                 3136 different, link 0.630, other pages 0.571
+  D = U                 2998 different, link 0.645, other pages 0.581
+  H = U                 2801 different, link 0.657, other pages 0.597
+  G = U                 2594 different, link 0.667, other pages 0.609
+  cth = Z                 2438 different, link 0.674, other pages 0.611
+  B = cfh               2364 different, link 0.680, other pages 0.612
+  cfh = U                 2079 different, link 0.687, other pages 0.625
+  sh = Y                 1996 different, link 0.692, other pages 0.627
+  A = Z                 1832 different, link 0.695, other pages 0.627
+
+## Bavarian syllables, moved and in free spellings
+  as written: 16125 different, link 0.001, other pages 0.001
+
+## Bavarian syllables
+  as written: 2552 different, link 0.854, other pages 0.793
+  U = Y                 2546 different, link 0.862, other pages 0.798
+  E dropped             2167 different, link 0.869, other pages 0.801
+
+## Bavarian syllables, free spellings
+  as written: 12046 different, link 0.002, other pages 0.003
+  first 3 dropped          10956 different, link 0.007, other pages 0.006
+  first 1 dropped           9543 different, link 0.017, other pages 0.014
+  first 2 dropped           7843 different, link 0.038, other pages 0.036
+  6 = 7                 7135 different, link 0.068, other pages 0.066
+  5 = 7                 6237 different, link 0.131, other pages 0.123
+  4 = 7                 5222 different, link 0.234, other pages 0.218
+  last 7 dropped           4153 different, link 0.375, other pages 0.352
+  E = e                 3623 different, link 0.532, other pages 0.499
+  A = a                 3285 different, link 0.628, other pages 0.583
+  I = i                 2953 different, link 0.730, other pages 0.668
+  U = u                 2656 different, link 0.820, other pages 0.758
+  O = o                 2552 different, link 0.854, other pages 0.793
+  Y = u                 2546 different, link 0.862, other pages 0.798
+  e dropped             2167 different, link 0.869, other pages 0.801
+
+## Voynich A: rows that come back
+   12 x or on ton
+   10 x · ton t
+   10 x or · t
+   10 x t · ton
+    9 x oton on ton
+    9 x ton or on
+    8 x ot · t
+    8 x t on ton
+    8 x oton t ton
+    8 x s on oton
+    8 x oton ton t
+    8 x ton tor on
+  f1r.1   fachys ykal ar ataiin shol shory cthres y kor sholdy
+         fos ton or oton shon shor trs · tor shont
+  f1r.2   sory ckhar or y kair chtaiin shar ase cthar cthar dan
+         sor tor or · tor ton shor os tor tor ton
+  f3r.1   tsheos qopal chol cthol
+         tshos qopon on ton
+
+## Voynich B: rows that come back
+   12 x s ys shy
+   12 x ym s ys
+   10 x shmy qytys shty
+   10 x s ys ym
+   10 x shy qytys shmy
+    9 x shmy qytys ytys
+    9 x ym shmy qytmy
+    9 x shmy qytmy qytys
+    9 x shmy qyty qytmy
+    8 x qytym shmy qytmy
+    8 x shy qytys shty
+    8 x shmy qytys shcthy
+  f78r.3   tshedor shedy qopchedy qokedy dy qokol oky
+         tshmys shmy qysshmy qytmy my qytym yty
+  f78r.4   qokeedy qokedy shedy tchedy otar olkedy dam
+         qytmy qytmy shmy tshmy ytys ymtmy mym
+  f103r.1   pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+         sshmym shmy ytshysshy yty mshy qyty qytym shmy yshmym mys ytym mymmy
+  f103r.2   dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+         mys sht shcphhmy mymyty ysshmy sshym shs ys ytshy sym mty sys ys yt shmy
+  f116r.1   kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+         tshmsy shy qytys ytymshmy qyty shys ys ys mmysy hysymym
+
+## Latin syllables, free spellings: rows that come back
+   90 x Do ei NuS
+   45 x XeR Ci Tuue
+   41 x e XeR Ci
+   40 x eT e RiT
+   38 x e XeR Ci Tuue
+   36 x Do ei Ni
+   32 x iS Ra HeL
+   30 x iN Die iL
+   30 x Die iL La
+   24 x iN Die iL La
+   22 x e RiT iN
+   20 x Po Pu LuS

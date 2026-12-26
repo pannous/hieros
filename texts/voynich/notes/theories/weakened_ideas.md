@@ -560,6 +560,26 @@ Result: too little link by a factor of 3 to 10 in every single part, in A as in 
 What does fit: openings and endings behave like the first and last letters of whole words in a real text. That speaks for one Voynich word = a whole word or something as independent as a word.  
 Limit: a filler rule that is not regular, a scrambled order, or letters taken now from one part and now from another are not covered. Opening + ending together (0.246, 379 kinds) is too thinly filled to judge.  
 
+## One word = one syllable in many spellings, by free signs (2026-12-26, night shift)  
+Idea, after fact number two: the many different words are a few hundred syllables in many spellings (free signs, filler at the front or end, several signs for one sound).  
+Test: `probes/free_spellings.py` (+ .out), no key needed. Signs are dropped, shortened or put together step by step, always the change after which neighbouring words know most about each other. Found on half of the pages, measured on the others.  
+
+| | different words, before → after | link to the next word in bits, before → after |  
+|---|---|---|  
+| Voynich A | 3149 → 665 | 0.05 → 0.15 |  
+| Voynich B | 4732 → 1350 | 0.11 → 0.27 |  
+| Latin syllables in free spellings | 10985 → 1207 | 0.00 → 1.01 |  
+| Bavarian syllables in free spellings | 12046 → 2167 | 0.00 → 0.80 |  
+| Latin syllables, first letter moved by the word before | 2435 → 1289 | 0.66 → 0.77 |  
+| Bavarian syllables, first letter moved by the word before | 4415 → 1832 | 0.50 → 0.63 |  
+| Latin whole words | 5928 → 4941 | 0.16 → 0.19 |  
+| Bavarian whole words | 4386 → 3882 | 0.44 → 0.45 |  
+
+The search works: it takes the invented fillers off the real syllables one by one until only the syllables are left. In the Voynich it stops at a third to a sixth of what syllables have.  
+What it does find free in both hands: e, the i-strokes, k = t, a = o (in B also ch = sh). After that a row reads like "qytmy qytmy shmy tshmy" (f78r.4, qokeedy qokedy shedy tchedy): the same few forms, no text.  
+Weakened: one word = one syllable with free signs, and one word = one syllable with a shift carried over from the word before.  
+Limit: both together (free signs and carried shift) hide the link so well that the search finds nothing in real syllables either. But that makes 14,000 to 16,000 different words where the Voynich has 4,732. A milder mix is not tested.  
+
 ## One Voynich word = one shortened word, one sign a letter (2026-12-26, night shift)  
 Idea: follow-up of the part-of-the-word test. The scribe shortens every word by a fluent rule (first letters + ending, first + last syllable, consonants + ending, last three or four letters …), with or without a shift or mark carried over from the word before.  
 Test: `probes/shortened_words.py` (+ .out). Latin and Bavarian written by 9 rules x 3 spellings x 3 ways of carrying over, compared with Voynich B in eight measures. Then the best key back for six of them, with the commonest words each short form may stand for.  

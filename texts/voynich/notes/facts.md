@@ -4,6 +4,8 @@
 
 **⚠️ Fact number two: one Voynich word is not simply one syllable or one letter either; there are far too many different words (user, 2026-12-26).** 39,018 words, **8,247 different ones**, 5,746 of them only once (all text, ZL transcription; don't count again). Chinese has about 400 syllables without tones and about 1,300 with them (Mandarin), some 3,800 in the Tang rhyme books. The commonest 400 Voynich words cover only 64 % of the text, 1,300 cover 78 %, 3,800 cover 89 %. So a syllable reading has to say why one syllable is written in many ways (free signs, filler, a shift carried over from the word before), and a reading by joined words has to say which parts are joined.  
 
+How much a word tells about the next one (above chance inside the page, `probes/free_spellings.py`): Voynich A 0.05 bits, B 0.11; after the best merging of signs 0.15 and 0.27. Latin syllables 1.0, Bavarian syllables 0.8, Latin whole words 0.16, Bavarian whole words 0.44.  
+
 Verifiable from the object, the archives or the transcription. Interpretation goes to beliefs.md / theories.md.  
 
 ## Object  
