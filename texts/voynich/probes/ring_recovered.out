@@ -1,0 +1,48 @@
+
+## Currier A
+  steps with o/a: share where the sign comes after it, in ring order: l 84%  d 36%  r 77%  k 52%  m 89%  f 46%  t 48%  s 20%  y 19%  c 15%  q 5%
+  all steps     hidden: -    o l m r k f t d y s q c  like the ring 69%   random orders as like 0.7%
+  all steps     hidden: o    l d s c t k y q f m r    like the ring 42%   random orders as like 86.3%
+  all steps     hidden: q    o l r m k t y f d s c    like the ring 67%   random orders as like 1.6%
+  all steps     hidden: o q  l d s c t y f m k r      like the ring 23%   random orders as like 99.8%
+  all steps     hidden: d    o l r m k f t y s q c    like the ring 84%   random orders as like 0.0%
+  all steps     hidden: l    o m r f t k d y s q c    like the ring 57%   random orders as like 18.1%
+  all steps     hidden: y    o l r m k t f d s c q    like the ring 74%   random orders as like 0.1%
+  inside words  hidden: -    o l r m f t k d s c y q  like the ring 71%   random orders as like 0.3%
+  inside words  hidden: o    l k d c t s y m q f r    like the ring 48%   random orders as like 59.6%
+  inside words  hidden: q    o l r m f t k d s c y    like the ring 67%   random orders as like 1.5%
+  inside words  hidden: o q  l k d c t s y m f r      like the ring 42%   random orders as like 87.4%
+  inside words  hidden: d    o l r k y m f t s q c    like the ring 80%   random orders as like 0.1%
+  inside words  hidden: l    o r m f t k d s c y q    like the ring 67%   random orders as like 1.7%
+  inside words  hidden: y    o l r m t k f d s q c    like the ring 65%   random orders as like 2.5%
+  over the gap  hidden: -    o c d q k t f m r l y s  like the ring 45%   random orders as like 77.7%
+  over the gap  hidden: o    l y s c d q k t f m r    like the ring 46%   random orders as like 73.9%
+  over the gap  hidden: q    o c d k t f m r l y s    like the ring 45%   random orders as like 77.9%
+  over the gap  hidden: o q  l y s c d k t f m r      like the ring 43%   random orders as like 82.6%
+  over the gap  hidden: d    o c q k t f m l r y s    like the ring 45%   random orders as like 75.4%
+  over the gap  hidden: l    o c d q k t f m r y s    like the ring 51%   random orders as like 46.4%
+  over the gap  hidden: y    o c d q k t f m r l s    like the ring 43%   random orders as like 85.6%
+
+## Currier B
+  steps with o/a: share where the sign comes after it, in ring order: l 79%  d 32%  r 62%  k 57%  m 92%  f 56%  t 58%  s 16%  y 4%  c 15%  q 1%
+  all steps     hidden: -    o m l r k t f s c d y q  like the ring 69%   random orders as like 0.3%
+  all steps     hidden: o    l s c t k d y q m f r    like the ring 47%   random orders as like 70.5%
+  all steps     hidden: q    o l m r t f s c k d y    like the ring 59%   random orders as like 10.3%
+  all steps     hidden: o q  l s c t k d y m f r      like the ring 43%   random orders as like 83.2%
+  all steps     hidden: d    o l k m r t f s c y q    like the ring 79%   random orders as like 0.0%
+  all steps     hidden: l    o m r f t s c k d y q    like the ring 65%   random orders as like 2.5%
+  all steps     hidden: y    o m r l k t f s c d q    like the ring 66%   random orders as like 2.6%
+  inside words  hidden: -    o r l m f t k s c d y q  like the ring 69%   random orders as like 0.6%
+  inside words  hidden: o    l t s c k d y m q r f    like the ring 58%   random orders as like 15.0%
+  inside words  hidden: q    o r l m f t k s c d y    like the ring 66%   random orders as like 1.8%
+  inside words  hidden: o q  l t s c k d y m r f      like the ring 57%   random orders as like 22.0%
+  inside words  hidden: d    o r l k t y m f s c q    like the ring 75%   random orders as like 0.1%
+  inside words  hidden: l    o r m f t k s c d y q    like the ring 70%   random orders as like 0.6%
+  inside words  hidden: y    o r l k m t f s c d q    like the ring 78%   random orders as like 0.1%
+  over the gap  hidden: -    o c d k t f m y q l r s  like the ring 56%   random orders as like 17.3%
+  over the gap  hidden: o    l c s d k t f m r y q    like the ring 46%   random orders as like 73.3%
+  over the gap  hidden: q    o c d k t f m r y l s    like the ring 48%   random orders as like 64.0%
+  over the gap  hidden: o q  l s c d k t f m r y      like the ring 48%   random orders as like 63.7%
+  over the gap  hidden: d    o c s k t f m y q l r    like the ring 46%   random orders as like 73.8%
+  over the gap  hidden: l    o q c d s k t f m r y    like the ring 40%   random orders as like 91.8%
+  over the gap  hidden: y    o c d q k t f m l r s    like the ring 47%   random orders as like 67.4%
