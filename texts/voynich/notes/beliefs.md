@@ -148,7 +148,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 
 ## The last page (f116v)  
 - (U) There may be more to the zeros of f116v (2026-12-26): its first line ends with the word for zero, vnt**zifer**, and its last line ends with a 0, "so nim gaf mich **o**". This holds whether the setting is German or not. In our numbers 󿐔 o is also 0/1. Weak belief; details in prison_charm_f116v.md.  
-- (C) The word is Semitic, but Arabic rather than Hebrew: ṣifr "empty, zero" → cifra, zifer. Open: the first word is also read as vermin (untzifer) or putrifer, and the last o may be only a letter.  
+- (C) The Hebrew word fits the time: Ibn Ezra (about 1150) drew zero as a circle o and is said to have called it galgal "wheel" or sifra, from Arabic ṣifr; his other digits were Hebrew letters. Open: the first word is also read as vermin (untzifer) or putrifer, and the last o may be only a letter.  
 
 ### theories.md  
 NOT FULL BELIEVS (yet?)  
