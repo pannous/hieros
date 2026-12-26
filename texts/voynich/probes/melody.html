@@ -32,7 +32,7 @@ input{accent-color:var(--verdigris)}
 .no{width:26px;color:var(--rubric);font:500 18px var(--display);padding-top:28px}
 .w{background:none;border:0;border-radius:0;padding:0;min-height:0;display:block;color:var(--ink)}
 .w svg{display:block}.w:hover{background:var(--glow)}
-.w .ln{stroke:var(--rubric);stroke-width:1}.w .nt{fill:var(--ink)}.w .hold{stroke:var(--ink);stroke-width:2}
+.w .ln{stroke:var(--rubric);stroke-width:1}.w .nt{fill:var(--ink)}.w .tie{stroke:var(--ink)}.w .hold{stroke:var(--ink);stroke-width:2}
 .w text{fill:var(--ink);text-anchor:middle}.w .g{font:23px Voy}.w .ne{font:27px Neume}.w .e{font:12px var(--body);fill:var(--soft)}
 .w .on .nt,.w .on .ne{fill:var(--rubric)}.w .on .g{fill:var(--rubric)}.w .on rect.bg{fill:var(--glow)}.w rect.bg{fill:transparent}
 .key{display:grid;gap:10px}
@@ -62,7 +62,7 @@ input{accent-color:var(--verdigris)}
 <div><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
 <aside class="key">
 <h2>The key</h2>
-<p class="small">Change any sign and listen again. “Hold” makes the note before it longer.</p>
+<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q sounds in two octaves at once.</p>
 <div class="btns"><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
 <div class="meter" id="meter"></div>
 <div class="rows" id="rows"></div>
@@ -74,6 +74,7 @@ const PAGES=%%PAGES%%, GLYPH=%%GLYPHS%%;
 const RING="oldrvxkmf1t234yc5";
 const SIGNS=["o","a","l","d","r","v","x","k","m","f","p","1","t","2","s","n","3","4","y","c","q","5","e","i","h"];
 const LABEL={1:"@169",2:"•s",3:"@170",4:"@171",5:"@172"};
+const BOTH_OCTAVES="q5"; // q and its ring form sound with their octave
 const HOLD="hold",SILENT="silent";
 const PYTH=[0,204,408,498,702,906,996],AEOL=[0,204,294,498,702,792,996],SOFT=[0,200,366.7,500,700,900,1066.7];
 const rep=n=>Array.from({length:17},(_,i)=>n[i%7]+(i>6?"′":"")+(i>13?"′":""));
@@ -107,13 +108,13 @@ function wordNotes(word,k,state){
     if(v===HOLD){const last=out.findLast(n=>!n.mute&&!n.held);if(last)last.beats++;out.push({s,held:!!last,mute:!last});continue}
     let c;
     if(M().step){state.at+=v;while(state.at>8)state.at-=7;while(state.at<-4)state.at+=7;c=centsAt(state.at,false)}else c=centsAt(v,$("fold").checked);
-    out.push({s,cents:c,beats:1,val:v})}
+    out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?c+(c<1200?1200:-1200):undefined,beats:1,val:v})}
   return out}
 const lines=()=>PAGES[$("page").value];
 const COL=17,TOP=20,UNIT=5;
 function draw(){
   const state={at:0},all=lines().map(l=>l.split(" ").map(w=>wordNotes(w,key,state)));
-  const cs=all.flat(2).filter(n=>n.cents!==undefined).map(n=>n.cents),lo=Math.min(0,...cs),hi=Math.max(1035,...cs);
+  const cs=all.flat(2).filter(n=>n.cents!==undefined).flatMap(n=>n.octave===undefined?[n.cents]:[n.cents,n.octave]),lo=Math.min(0,...cs),hi=Math.max(1035,...cs);
   const y=c=>TOP+(hi-c)/1200*7*UNIT,h=y(lo)+10,neu=M().step;
   notes=[];
   $("sung").innerHTML=all.map((l,li)=>`<div class="sys"><span class="no">${li+1}</span>`+l.map((w,wi)=>{
@@ -121,7 +122,7 @@ function draw(){
     for(let c=Math.ceil(lo/343)*343;c<=hi;c+=343)g+=`<line class="ln" x1="0" x2="${W}" y1="${y(c)}" y2="${y(c)}"/>`;
     let lastY=0;
     w.forEach((n,i)=>{const x=6+i*COL+COL/2;let inner="";const id=notes.length;
-      if(n.cents!==undefined){lastY=y(n.cents);inner=`<rect class="nt" x="${x-4}" y="${lastY-4}" width="8" height="8"/>`+(neu?`<text class="ne" x="${x}" y="${h+22}">${NEUME[n.val]}</text>`:"");
+      if(n.cents!==undefined){lastY=y(n.cents);inner=`<rect class="nt" x="${x-4}" y="${lastY-4}" width="8" height="8"/>`+(n.octave===undefined?"":`<rect class="nt" x="${x-4}" y="${y(n.octave)-4}" width="8" height="8"/><line class="ln tie" x1="${x}" x2="${x}" y1="${lastY}" y2="${y(n.octave)}"/>`)+(neu?`<text class="ne" x="${x}" y="${h+22}">${NEUME[n.val]}</text>`:"");
         notes.push({...n,li,wi,id,first:!w.slice(0,i).some(q=>q.cents!==undefined)})}
       else if(n.held)inner=`<line class="hold" x1="${x-COL+4}" x2="${x+3}" y1="${lastY}" y2="${lastY}"/>`;
       g+=`<g ${n.cents!==undefined?`id="n${id}"`:""}>${inner}<text class="g" x="${x}" y="${h+(neu?52:26)}">${GLYPH[n.s]||""}</text></g>`});
@@ -156,7 +157,7 @@ function start(from){
   const next=i=>{if(!playing)return;const n=notes[i];if(!n){stop();return}
     const beat=(510-$("tempo").value)/1000,after=notes[i+1],newLine=!after||after.li!==n.li,wordEnd=newLine||after.wi!==n.wi,
       len=beat*n.beats*(wordEnd?+$("last").value:1),pause=!after?0:newLine?beat*1.5:wordEnd?beat*.25:0;
-    tone(hz(n.cents),ctx.currentTime+.02,len);lit(n.id);playing.timer=setTimeout(()=>next(i+1),(len+pause)*1000)};
+    for(const c of [n.cents,n.octave])if(c!==undefined)tone(hz(c),ctx.currentTime+.02,len);lit(n.id);playing.timer=setTimeout(()=>next(i+1),(len+pause)*1000)};
   next(from)}
 $("play").onclick=()=>playing?stop():start(0);
 $("sung").onclick=e=>{const b=e.target.closest(".w");if(b){const i=notes.findIndex(n=>n.li==b.dataset.l&&n.wi>=b.dataset.w||n.li>b.dataset.l);if(i>=0)start(i)}};
