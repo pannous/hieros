@@ -453,4 +453,6 @@ Strokes on the sign after them, a shift left at a word's end carried into the ne
 
 - Shift in Augustus' full 23-letter alphabet (H, K, Q, X, Y, Z between the ring letters) instead of Isidore's 17: three variants, nearly the same output, f3r "STNC TOC BAG OMTAG TAG", f78r "OFAS NAS MTAS OMAC". The new letters (OHBS, OFZS, NZB) only make it worse.  
 
+- Two more pen directions for every stroke key: every second word mirrored (boustrophedon by word), and the whole line from the right with the shift carried from the line's end. Nothing: f3r "SUOC COT BAG GATMO TAG" / from the right "GAT GATMO GAB COT CPTS", f78r "GAB SAFAO CAMO SATM SAN SAFO". Mirrored -dy words still start SB- or SC-.  
+
 Weakened, not ruled out: only the endings come close, and the one-back shift alone does that. Next near misses: the shift may count along the ring signs instead of the Latin alphabet, or the gallows may need their own shift.  

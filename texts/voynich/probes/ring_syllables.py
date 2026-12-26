@@ -99,6 +99,18 @@ def shifted(letter, steps, alphabet):
     return alphabet[(alphabet.index(letter) + steps) % len(alphabet)]
 
 
+def backwards(word):
+    return "".join(GLYPH.findall(word)[::-1])
+
+
+# how a fluent scribe might run the pen: plain, each word mirrored, every second word mirrored (boustrophedon by word),
+# or the whole line from the right (the carried shift then runs from the line's end)
+DIRECTIONS = {"forwards": lambda line: line,
+              "each word backwards": lambda line: [backwards(w) for w in line],
+              "every second word backwards": lambda line: [backwards(w) if i % 2 else w for i, w in enumerate(line)],
+              "whole line from the right": lambda line: [backwards(w) for w in line[::-1]]}
+
+
 def stroke_line(words, shifters, forward, alphabet):
     """Strokes shift the letter before them, or (forward) the next letter, a shift left at a word's end carrying over
     into the next word, as a scribe would hold it in mind while writing on."""
@@ -126,11 +138,11 @@ def strokes():
             lines.setdefault((t.folio, t.line), []).append(t.word)
     for name, key in STROKE_KEYS.items():
         shifters, forward, silent_front, alphabet = key + ("", ISIDORE_LATIN)[len(key) - 2:]
-        for direction, turn in (("forwards", lambda w: w), ("each word backwards", lambda w: w[::-1])):
+        for direction, turn in DIRECTIONS.items():
             print(f"\n### {name}, {direction}")
             for folio, _ in SAMPLES:
                 for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
-                    read = stroke_line([turn(w).removeprefix(silent_front) for w in line], shifters, forward, alphabet)
+                    read = stroke_line([w.removeprefix(silent_front) for w in turn(line)], shifters, forward, alphabet)
                     print(f"  {page}.{number:<3} {' '.join(read)}\n  {'':8}{''.join(read).lower()}")
 
 
