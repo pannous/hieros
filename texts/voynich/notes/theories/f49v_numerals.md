@@ -64,3 +64,10 @@ Could a sign called "san" stand for -n or -an?
 - Best without Chinese: the Latin marks. ꝫ and ꝯ both stand for a nasal, and scribes mixed abbreviation shapes. Then 3 beside y on f49v would be a reader who saw the 3-shaped mark.  
 - Greek γ is the only one with value 3 and a nasal in one sign, and its lower-case shape is close to 󿐗.  
 - Against all Latin versions: 40 % of our words end in y 󿐗; in Caesar 16 % end in -m, 23 % in -m or -us. Against γ: after a first y comes k 37 %, but t almost as often, 31 %, and γ is no nasal before t.  
+
+## And k 󿐢 = 6 = 六 liuk? (user's question, 2026-12-26; other languages from memory) (U)  
+- **Weaker than y = 3.** y 󿐗 ends a word 15,729 times of 17,919, so an ending sound suits it. k 󿐢 ends a word only 101 times of 11,095: it is not used as a final -k.  
+- **It may not need explaining:** the digits 1-5 beside the f49v column stop before k. "6" is only our counting on. On the ring k is place 7 and x 󿐜 is 6.  
+- **Inside Chinese, a rule could cover 3 and 6:** take the first sound unless it is taken, else the last. 三 s- clashes with 四 and 七 (c, s), so -m = y. 六 l- would clash with l 󿐚 = 兩 "two" on the ring, so -k = k. Against: f49v itself has r for 2, not l; and the rule was made up to fit.  
+- **Outside Chinese:** Latin sex, German sechs (seks) have the k inside x = ks, as weak as liuk. Better is x 󿐜 = 6 on the ring: six, sex, sechs all have the x. k = 7 has no European number word; Chinese 七 qi, Cantonese cat fits loosely.  
+- 3 in -m and 6 in -k together is what Chinese and its neighbours have (Tibetan gsum, drug; Korean sam, yuk). No European language has both.  
