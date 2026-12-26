@@ -501,3 +501,10 @@ Test: `probes/ring_syllables.py --changes` (output `ring_syllables_changes.out`)
 Result by eye: no words. Steps on the ring look most like letters, f1r.1 "GIG E G I B A T I OT", but nothing reads.  
 Count: one change tells hardly more about the next than when the words of the line are stirred (0.585 against 0.537 bits for signs put in, 0.022 against 0.017 for steps from the most similar word). A running text should lose much more by stirring.  
 Weakened: changes read in the order of the words. Not tested: changes against a fixed model word per page or paragraph.  
+
+## The ring counted through the full 23-letter alphabet, o = A (2026-12-26, night shift)  
+Idea: in the spell key S1 the signs o d t s got the letters of their own ring places 1, 3, 11, 12 (prison_charm_f116v.md). So the ring may run a b c d e f g h i k l m n …, with o = A.  
+Test: `probes/ring_full_alphabet.py` (+ .out). First, best keys for texts that had no part in S1. Second, by eye, the ring in that alphabet shifted -2 to +2 and with the shift carried over from the last ring sign of the word before; forwards, each word backwards, whole line from the right.  
+Result: the matches do not come back: Liber Juratus names 0, Ars Notoria names 1 (o = a), Latin 2 at best (m = h, t = l), German 1 (s = m), all within chance.  
+By eye nothing reads: f1r.1 "iohpm pgob od olon sab sadp", backwards "mphoi bogp do nolo bas pdas". Final y = P gives an ending -cp / -dp that no language has.  
+Weakened: the four matches of S1 look like luck, and this ring alphabet with it.  

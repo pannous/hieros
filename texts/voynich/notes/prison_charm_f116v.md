@@ -165,6 +165,8 @@ o = a, e = i, y = e, a = o, ch = h, sh = p, k = r, t = l, l = y, r = x, d = c, s
 - The spells know nothing of the ring, so this is independent of how S1 was made. It asks for another alphabet than 17.md: 23 letters with o = A, not Isidore's 17 with l = A.  
 - The f49v column: only o = a fits. Filling the other signs from their ring places spoils the sound (okedy agicp).  
 
+**Later the same day: weakened.** Keys fitted to other texts (Juratus and Notoria names, Latin, German) give 0-2 matches, as by chance (theories/weakened_ideas.md).  
+
 **Labels: no reading.** S1 on 1,000 labels against months, zodiac signs, planets, stars and plants, small slips allowed, beside dealt keys:  
 - Months: none (dealt keys 1.6). Signs and planets 2 (1.6), stars 2 (2.8).  
 - Plants 23 (4.1), but nearly all are one word: otaly = aloye ~ aloe, on f88r among plant parts and also on several zodiac pages, where aloe makes no sense.  

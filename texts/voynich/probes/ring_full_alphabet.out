@@ -1,0 +1,305 @@
+## 1 Signs that get the letter of their own ring place, keys fitted to other texts (two best starts)
+  Liber Juratus, names  3.59 bits: 0 -                by chance 100% | o=e l=l d=m r=n k=r m=x f=f p=d t=h s=b y=y c=c q=g
+  Liber Juratus, names  3.60 bits: 0 -                by chance 100% | o=e l=l d=m r=n k=r m=x f=f p=p t=c s=b y=y c=i q=g
+  Ars Notoria, names    3.62 bits: 1 o=a              by chance 44% | o=a l=n d=m r=l k=t m=k f=f p=c t=z s=d y=y c=i q=s
+  Ars Notoria, names    3.62 bits: 1 o=a              by chance 44% | o=a l=n d=m r=l k=t m=k f=f p=c t=z s=d y=y c=i q=s
+  Latin                 3.60 bits: 2 m=h t=l          by chance 11% | o=e l=s d=n r=m k=r m=h f=x p=q t=l s=d y=t c=o q=p
+  Latin                 3.62 bits: 0 -                by chance 100% | o=e l=s d=l r=t k=r m=z f=q p=d t=n s=h y=a c=o q=p
+  German recipes        3.63 bits: 1 s=m              by chance 43% | o=e l=r d=s r=n k=l m=f f=k p=p t=h s=m y=t c=c q=d
+  German recipes        3.63 bits: 0 -                by chance 100% | o=e l=r d=l r=n k=m m=f f=k p=p t=s s=h y=t c=y q=d
+
+## 2 Ring in the full alphabet
+
+### every ring sign +0, forwards
+  f1r.1   iohpm pgob od olon sab sadp qlhdim p gad sabcp
+  f1r.2   madp qghod ad p goid hlon sod omi qlhod qlhod con
+  f1r.3   mpoiid sigp ad pgon sac qlhaodp qlhim codon mp
+  f3r.1   lsiam raiob hab qlhab
+  f3r.2   phiad had coh ralhoh hoh
+  f3r.3   ahad rahiad hab con qlhp
+  f78r.3   lsicad sicp raihicp ragicp cp ragab agp
+  f78r.4   ragiicp ragicp sicp lhicp alod abgicp coh
+  f78r.5   rqghicp higp cab hicp ragicp ragon abgicp
+  f103r.1   ihicob scp plihpihp alip bsip raliip ralob sicp pscob con agob cobcp
+  f103r.2   con sig hqihhcp cobagp aihicp iisab hii od alhp mob bgiip mod on ag hicp
+  f103r.3   pscon siig hialp iiagob hicp hqghp ad adab agon iiob al god alod hob
+
+### every ring sign +0, each word backwards
+  f1r.1   mphoi bogp do nolo bas pdas midhlq p dag pcbas
+  f1r.2   pdam dohgq da p diog nolh dos imo dohlq dohlq noc
+  f1r.3   diiopm pgis da nogp cas pdoahlq mihlq nodoc pm
+  f3r.1   maisl boiar bah bahlq
+  f3r.2   daihp dah hoc hohlar hoh
+  f3r.3   daha daihar bah noc phlq
+  f78r.3   dacisl pcis pcihiar pcigar pc bagar pga
+  f78r.4   pciigar pcigar pcis pcihl dola pcigba hoc
+  f78r.5   pcihgqr pgih bac pcih pcigar nogar pcigba
+  f103r.1   bocihi pcs phiphilp pila pisb piilar bolar pcis bocsp noc boga pcboc
+  f103r.2   noc gis pchhiqh pgaboc pcihia basii iih do phla bom piigb dom no ga pcih
+  f103r.3   nocsp giis plaih bogaii pcih phgqh da bada noga boii la dog dola boh
+
+### every ring sign +0, whole line from the right
+  f1r.1   pcbas dag p midhlq pdas bas nolo do bogp mphoi
+  f1r.2   noc dohlq dohlq imo dos nolh diog p da dohgq pdam
+  f1r.3   pm nodoc mihlq pdoahlq cas nogp da pgis diiopm
+  f3r.1   bahlq bah boiar maisl
+  f3r.2   hoh hohlar hoc dah daihp
+  f3r.3   phlq noc bah daihar daha
+  f78r.3   pga bagar pc pcigar pcihiar pcis dacisl
+  f78r.4   hoc pcigba dola pcihl pcis pcigar pciigar
+  f78r.5   pcigba nogar pcigar pcih bac pgih pcihgqr
+  f103r.1   pcboc boga noc bocsp pcis bolar piilar pisb pila phiphilp pcs bocihi
+  f103r.2   pcih ga no dom piigb bom phla do iih basii pcihia pgaboc pchhiqh gis noc
+  f103r.3   boh dola dog la boii noga bada da phgqh pcih bogaii plaih giis nocsp
+
+### every ring sign -1, forwards
+  f1r.1   hohol ofoa oc okon sza szco pkhcil o fzc szabo
+  f1r.2   lzco pfhoc zc o foic hkon soc oli pkhoc pkhoc bon
+  f1r.3   looiic sifo zc ofon szb pkhzoco pkhil bocon lo
+  f3r.1   ksizl qzhoa hza pkhza
+  f3r.2   ohizc hzc bog qzkhog hog
+  f3r.3   zhzc qzhizc hza bon pkho
+  f78r.3   ksibzc sibo qzhhibo qzfibo bo qzfza zfo
+  f78r.4   qzfiibo qzfibo sibo khibo zkoc zafibo bog
+  f78r.5   qpfhibo hifo bza hibo qzfibo qzfon zafibo
+  f103r.1   hhiboa sbo okihohho zkio asio qzkiio qzkoa sibo osboa bon zfoa boabo
+  f103r.2   bon sif hphhhbo boazfo zhhibo hisza hih oc zkho loa afiio loc on zf hibo
+  f103r.3   osbon siif hizko iizfoa hibo hpfho zc zcza zfon iioa zk foc zkoc hoa
+
+### every ring sign -1, each word backwards
+  f1r.1   lohoh aofo co noko azs oczs lichkp o czf obazs
+  f1r.2   oczl cohfp cz o ciof nokh cos ilo cohkp cohkp nob
+  f1r.3   ciiool ofis cz nofo bzs ocozhkp lihkp nocob ol
+  f3r.1   lzisk aohzq azh azhkp
+  f3r.2   cziho czh gob gohkzq goh
+  f3r.3   czhz czihzq azh nob ohkp
+  f78r.3   czbisk obis obihhzq obifzq ob azfzq ofz
+  f78r.4   obiifzq obifzq obis obihk cokz obifaz gob
+  f78r.5   obihfpq ofih azb obih obifzq nofzq obifaz
+  f103r.1   aobihh obs ohhohiko oikz oisa oiikzq aokzq obis aobso nob aofz obaob
+  f103r.2   nob fis obhhhph ofzaob obihhz azsih hih co ohkz aol oiifa col no fz obih
+  f103r.3   nobso fiis okzih aofzii obih ohfph cz azcz nofz aoii kz cof cokz aoh
+
+### every ring sign -1, whole line from the right
+  f1r.1   obazs czf o lichkp oczs azs noko co aofo lohoh
+  f1r.2   nob cohkp cohkp ilo cos nokh ciof o cz cohfp oczl
+  f1r.3   ol nocob lihkp ocozhkp bzs nofo cz ofis ciiool
+  f3r.1   azhkp azh aohzq lzisk
+  f3r.2   goh gohkzq gob czh cziho
+  f3r.3   ohkp nob azh czihzq czhz
+  f78r.3   ofz azfzq ob obifzq obihhzq obis czbisk
+  f78r.4   gob obifaz cokz obihk obis obifzq obiifzq
+  f78r.5   obifaz nofzq obifzq obih azb ofih obihfpq
+  f103r.1   obaob aofz nob aobso obis aokzq oiikzq oisa oikz ohhohiko obs aobihh
+  f103r.2   obih fz no col oiifa aol ohkz co hih azsih obihhz ofzaob obhhhph fis nob
+  f103r.3   aoh cokz cof kz aoii nofz azcz cz ohfph obih aofzii okzih fiis nobso
+
+### every ring sign +1, forwards
+  f1r.1   kohqn qhoc oe omon sbc sbeq rmhein q hbe sbcdq
+  f1r.2   nbeq rhhoe be q hoie hmon soe oni rmhoe rmhoe don
+  f1r.3   nqoiie sihq be qhon sbd rmhboeq rmhin doeon nq
+  f3r.1   msibn sbkoc hbc rmhbc
+  f3r.2   qhibe hbe doi sbmhoi hoi
+  f3r.3   bhbe sbhibe hbc don rmhq
+  f78r.3   msidbe sidq sbkhidq sbhidq dq sbhbc bhq
+  f78r.4   sbhiidq sbhidq sidq mhidq bmoe bchidq doi
+  f78r.5   srhhidq hihq dbc hidq sbhidq sbhon bchidq
+  f103r.1   khidoc sdq qmihqkhq bmiq csiq sbmiiq sbmoc sidq qsdoc don bhoc docdq
+  f103r.2   don sih hrkhhdq docbhq bkhidq kisbc hik oe bmhq noc chiiq noe on bh hidq
+  f103r.3   qsdon siih hibmq iibhoc hidq hrhhq be bebc bhon iioc bm hoe bmoe hoc
+
+### every ring sign +1, each word backwards
+  f1r.1   nqhok cohq eo nomo cbs qebs niehmr q ebh qdcbs
+  f1r.2   qebn eohhr eb q eioh nomh eos ino eohmr eohmr nod
+  f1r.3   eiioqn qhis eb nohq dbs qeobhmr nihmr noeod qn
+  f3r.1   nbism cokbs cbh cbhmr
+  f3r.2   ebihq ebh iod iohmbs ioh
+  f3r.3   ebhb ebihbs cbh nod qhmr
+  f78r.3   ebdism qdis qdihkbs qdihbs qd cbhbs qhb
+  f78r.4   qdiihbs qdihbs qdis qdihm eomb qdihcb iod
+  f78r.5   qdihhrs qhih cbd qdih qdihbs nohbs qdihcb
+  f103r.1   codihk qds qhkqhimq qimb qisc qiimbs combs qdis codsq nod cohb qdcod
+  f103r.2   nod his qdhhkrh qhbcod qdihkb cbsik kih eo qhmb con qiihc eon no hb qdih
+  f103r.3   nodsq hiis qmbih cohbii qdih qhhrh eb cbeb nohb coii mb eoh eomb coh
+
+### every ring sign +1, whole line from the right
+  f1r.1   qdcbs ebh q niehmr qebs cbs nomo eo cohq nqhok
+  f1r.2   nod eohmr eohmr ino eos nomh eioh q eb eohhr qebn
+  f1r.3   qn noeod nihmr qeobhmr dbs nohq eb qhis eiioqn
+  f3r.1   cbhmr cbh cokbs nbism
+  f3r.2   ioh iohmbs iod ebh ebihq
+  f3r.3   qhmr nod cbh ebihbs ebhb
+  f78r.3   qhb cbhbs qd qdihbs qdihkbs qdis ebdism
+  f78r.4   iod qdihcb eomb qdihm qdis qdihbs qdiihbs
+  f78r.5   qdihcb nohbs qdihbs qdih cbd qhih qdihhrs
+  f103r.1   qdcod cohb nod codsq qdis combs qiimbs qisc qimb qhkqhimq qds codihk
+  f103r.2   qdih hb no eon qiihc con qhmb eo kih cbsik qdihkb qhbcod qdhhkrh his nod
+  f103r.3   coh eomb eoh mb coii nohb cbeb eb qhhrh qdih cohbii qmbih hiis nodsq
+
+### every ring sign -2, forwards
+  f1r.1   gohnk neoz ob oion syz sybn oihbik n eyb syzan
+  f1r.2   kybn oehob yb n eoib hion sob oki oihob oihob aon
+  f1r.3   knoiib sien yb neon sya oihyobn oihik aobon kn
+  f3r.1   isiyk pygoz hyz oihyz
+  f3r.2   nhiyb hyb aof pyihof hof
+  f3r.3   yhyb pyhiyb hyz aon oihn
+  f78r.3   isiayb sian pyghian pyeian an pyeyz yen
+  f78r.4   pyeiian pyeian sian ihian yiob yzeian aof
+  f78r.5   poehian hien ayz hian pyeian pyeon yzeian
+  f103r.1   ghiaoz san niihnghn yiin zsin pyiiin pyioz sian nsaoz aon yeoz aozan
+  f103r.2   aon sie hoghhan aozyen yghian gisyz hig ob yihn koz zeiin kob on ye hian
+  f103r.3   nsaon siie hiyin iiyeoz hian hoehn yb ybyz yeon iioz yi eob yiob hoz
+
+### every ring sign -2, each word backwards
+  f1r.1   knhog zoen bo noio zys nbys kibhio n bye nazys
+  f1r.2   nbyk boheo by n bioe noih bos iko bohio bohio noa
+  f1r.3   biionk neis by noen ays nboyhio kihio noboa nk
+  f3r.1   kyisi zogyp zyh zyhio
+  f3r.2   byihn byh foa fohiyp foh
+  f3r.3   byhy byihyp zyh noa nhio
+  f78r.3   byaisi nais naihgyp naieyp na zyeyp ney
+  f78r.4   naiieyp naieyp nais naihi boiy naiezy foa
+  f78r.5   naiheop neih zya naih naieyp noeyp naiezy
+  f103r.1   zoaihg nas nhgnhiin niiy nisz niiiyp zoiyp nais zoasn noa zoey nazoa
+  f103r.2   noa eis nahhgoh neyzoa naihgy zysig gih bo nhiy zok niiez bok no ey naih
+  f103r.3   noasn eiis niyih zoeyii naih nheoh by zyby noey zoii iy boe boiy zoh
+
+### every ring sign -2, whole line from the right
+  f1r.1   nazys bye n kibhio nbys zys noio bo zoen knhog
+  f1r.2   noa bohio bohio iko bos noih bioe n by boheo nbyk
+  f1r.3   nk noboa kihio nboyhio ays noen by neis biionk
+  f3r.1   zyhio zyh zogyp kyisi
+  f3r.2   foh fohiyp foa byh byihn
+  f3r.3   nhio noa zyh byihyp byhy
+  f78r.3   ney zyeyp na naieyp naihgyp nais byaisi
+  f78r.4   foa naiezy boiy naihi nais naieyp naiieyp
+  f78r.5   naiezy noeyp naieyp naih zya neih naiheop
+  f103r.1   nazoa zoey noa zoasn nais zoiyp niiiyp nisz niiy nhgnhiin nas zoaihg
+  f103r.2   naih ey no bok niiez zok nhiy bo gih zysig naihgy neyzoa nahhgoh eis noa
+  f103r.3   zoh boiy boe iy zoii noey zyby by nheoh naih zoeyii niyih eiis noasn
+
+### every ring sign +2, forwards
+  f1r.1   lohro riod of onon scd scfr snhfio r icf scder
+  f1r.2   ocfr sihof cf r ioif hnon sof ooi snhof snhof eon
+  f1r.3   oroiif siir cf rion sce snhcofr snhio eofon or
+  f3r.1   nsico tclod hcd snhcd
+  f3r.2   rhicf hcf eok tcnhok hok
+  f3r.3   chcf tchicf hcd eon snhr
+  f78r.3   nsiecf sier tclhier tciier er tcicd cir
+  f78r.4   tciiier tciier sier nhier cnof cdiier eok
+  f78r.5   tsihier hiir ecd hier tciier tcion cdiier
+  f103r.1   lhieod ser rnihrlhr cnir dsir tcniir tcnod sier rseod eon ciod eoder
+  f103r.2   eon sii hslhher eodcir clhier liscd hil of cnhr ood diiir oof on ci hier
+  f103r.3   rseon siii hicnr iiciod hier hsihr cf cfcd cion iiod cn iof cnof hod
+
+### every ring sign +2, each word backwards
+  f1r.1   orhol doir fo nono dcs rfcs oifhns r fci redcs
+  f1r.2   rfco fohis fc r fioi nonh fos ioo fohns fohns noe
+  f1r.3   fiioro riis fc noir ecs rfochns oihns nofoe ro
+  f3r.1   ocisn dolct dch dchns
+  f3r.2   fcihr fch koe kohnct koh
+  f3r.3   fchc fcihct dch noe rhns
+  f78r.3   fceisn reis reihlct reiict re dcict ric
+  f78r.4   reiiict reiict reis reihn fonc reiidc koe
+  f78r.5   reihist riih dce reih reiict noict reiidc
+  f103r.1   doeihl res rhlrhinr rinc risd riinct donct reis doesr noe doic redoe
+  f103r.2   noe iis rehhlsh ricdoe reihlc dcsil lih fo rhnc doo riiid foo no ic reih
+  f103r.3   noesr iiis rncih doicii reih rhish fc dcfc noic doii nc foi fonc doh
+
+### every ring sign +2, whole line from the right
+  f1r.1   redcs fci r oifhns rfcs dcs nono fo doir orhol
+  f1r.2   noe fohns fohns ioo fos nonh fioi r fc fohis rfco
+  f1r.3   ro nofoe oihns rfochns ecs noir fc riis fiioro
+  f3r.1   dchns dch dolct ocisn
+  f3r.2   koh kohnct koe fch fcihr
+  f3r.3   rhns noe dch fcihct fchc
+  f78r.3   ric dcict re reiict reihlct reis fceisn
+  f78r.4   koe reiidc fonc reihn reis reiict reiiict
+  f78r.5   reiidc noict reiict reih dce riih reihist
+  f103r.1   redoe doic noe doesr reis donct riinct risd rinc rhlrhinr res doeihl
+  f103r.2   reih ic no foo riiid doo rhnc fo lih dcsil reihlc ricdoe rehhlsh iis noe
+  f103r.3   doh fonc foi nc doii noic dcfc fc rhish reih doicii rncih iiis noesr
+
+### shift carried over, back, forwards
+  f1r.1   iohpm cson ob ogon sno sybn athmiv c pim svxyl
+  f1r.2   madp aphom vz l poim hgon soq ohi dyhop mghoz yon
+  f1r.3   mpoiid sicl im lcon srt nhhxoam athiv oopon hl
+  f3r.1   lsiam emvon hyz oihyz
+  f3r.2   phiad hvz yod iqchoz hoz
+  f3r.3   ahad nvhivz hvx aon nhhm
+  f78r.3   lsicad siyl birhilz bipilz lz bipik yen
+  f78r.4   ragiicp bipilz silz thilz itom vxciyl loq
+  f78r.5   rqghicp hipz lik hian bipilz bipon rszith
+  f103r.1   ihicob san ztihzrhz itiz ksiz bitiiz bitok sian zslok aon xdoy aozan
+  f103r.2   con sid hibhhth lokipz irhilz risik hig os vghl vok zeiin vom on vc hith
+  f103r.3   pscon siid hirdh iiipok hian haphz im vzvx yeon iios yi toq vgoz hox
+
+### shift carried over, back, each word backwards
+  f1r.1   mphoi qoxf mo nogo ons oczs lichkp y mip htsrs
+  f1r.2   pdam pohsd lh o miop nodh qos iho pohyd lohsz nok
+  f1r.3   diiopm csis vr nofo lis ocozhkp tihsz nolok mi
+  f3r.1   maisl ooxnf hgh azhkp
+  f3r.2   daihp mih gob eohhxo ooh
+  f3r.3   daha czihzq hgh nob mhhn
+  f78r.3   dacisl dpis mzihfxo xiingz xi yxdxo xng
+  f78r.4   pciigar xiingz xiis mzihh qozn obifaz gob
+  f78r.5   pcihgqr xnih srt mzih mzidxo nongz xiinhg
+  f103r.1   bocihi frs mhfmhihm ziti oisa niiiyp horgz xiis yozsm nol yodx obaob
+  f103r.2   noc dis hthhbih yohiok mzihfx azsih zih so lhgv aol ciisn bok no sm obih
+  f103r.3   nocsp piis hdrih aofzii obih mhdnh lh azcz nofz aoii iy cof vodr aoh
+
+### shift carried over, back, whole line from the right
+  f1r.1   pcbas czf h vimhta ylhs azs noko qo xocl vzhor
+  f1r.2   noc aohhn lohsz ito pos nogh qiot h mi cohfp ylht
+  f1r.3   pm nopoo iihhn ylohhsz khs nofo mi ofis viiohe
+  f3r.1   bahlq ihh aohzq sgisr
+  f3r.2   hoh zohcqi ooi axh cziho
+  f3r.3   phlq nok yxh czihzq kghg
+  f78r.3   pga azfzq xi mzidxo xiihpgz xiis axzish
+  f78r.4   hoc mzidyx cokz obihk dpis mzidxo xiiingz
+  f78r.5   pcigba nofzq xiingz xiih yxz mdih htihzik
+  f103r.1   pcboc yodx nob yozsm zlis yohxo xiirgz xish niiy ohhohiko zls yozihf
+  f103r.2   pcih dx no col ciisn zok chym co eih qpsiz frihzp ofzaob mzhhfnh ois not
+  f103r.3   boh boiy cof dr aoii noey azcz cz ohfph ykih yodxii okzih fiis notsh
+
+### shift carried over, on, forwards
+  f1r.1   iohpm dtoo of opon smn scfr hchtid d yqt sefgt
+  f1r.2   madp hyhot eh t yoit hpon sop oqi ezhoq vphoh gon
+  f1r.3   mpoiid silt qt tlon shk tohdogs hchid poqon qt
+  f3r.1   lsiam fnxoo hcd snhcd
+  f3r.2   phiad heh gom bithoq hoq
+  f3r.3   ahad xehieh hef eon tohs
+  f78r.3   lsicad sigt iqahisg iqyisg sg iqyqr cir
+  f78r.4   ragiicp iqyisg sisg chisg qcot efligt soz
+  f78r.5   rqghicp hiyg sqr hier iqyisg iqyon hioiky
+  f103r.1   ihicob ser gcihgahg qcig rsig iqciig iqcor sier gssor eon dkoe eoder
+  f103r.2   con sik hzqhhky sorqyg qahisg aisqr hil on epht dor diiir dot on el hiky
+  f103r.3   pscon siik hihsy iiqyor hier hhyhg qt ehef cion iioi cn sop epoh hof
+
+### shift carried over, on, each word backwards
+  f1r.1   mphoi loqa to nopo nms qebs niehmr h tqy ykihs
+  f1r.2   pdam qohte vr q tioy nosh pos iqo qohze vohdi not
+  f1r.3   diiopm dtis lh nohq sqs qeobhmr eihdi novot sp
+  f3r.1   maisl novme tsh cbhmr
+  f3r.2   daihp tqh iod lohodv boh
+  f3r.3   daha ebihbs tsh nod shot
+  f78r.3   dacisl cois sfihmdv iviasl iv edkdv ias
+  f78r.4   pciigar iviasl ivis sfiho poym qdihcb iod
+  f78r.5   pcihgqr iaih ihk sfih sfikdv noasl iviats
+  f103r.1   bocihi ams shmshios gicq qisc riinct toesl ivis eofss nos eokd qdcod
+  f103r.2   noc kis ykhhqzh hzrsot sfihmd cbsik sih no thpe con diito foo no tn qdih
+  f103r.3   nocsp yiis yshih cohbii qdih shkth vr cbeb nohb coii nc eoh losh coh
+
+### shift carried over, on, whole line from the right
+  f1r.1   pcbas ebh y dithch hvrs cbs nomo po folt dghoa
+  f1r.2   noc gohot vohdi ieo qos noph pios y tq eohhr hvre
+  f1r.3   pm noqop pihot hvorhdi trs nohq tq qhis liioyt
+  f3r.1   bahlq srh cokbs fsise
+  f3r.2   hoh qohtib bov gdh ebihq
+  f3r.3   phlq not edh ebihbs xshs
+  f78r.3   pga cbhbs iv sfikdv ivihcsl ivis gdfiso
+  f78r.4   hoc sfiked eomb qdihm cois sfikdv iviiasl
+  f78r.5   pcigba nohbs iviasl ivih edf skih ykihoza
+  f103r.1   pcboc eokd nod eofss gsis eoodv iiiesl iist rinc qhkqhimq gss eofihm
+  f103r.2   pcih kd no eon diito doo dhzn eo nih lksis amihsk qhbcod sfhhmth zis nok
+  f103r.3   boh fonc eoh sh coii noic cbeb eb qhhrh htih eokdii qmbih hiis noksy
