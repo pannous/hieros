@@ -82,5 +82,7 @@ Probe: er_er_san.py (+ .out). No key was changed.
 - **or 󿐔󿐃 = 一 "one"**: at Dunhuang 一 is written ʔir, ʔjir in 50 of 116 places in Tibetan letters, also in the multiplication table; the other 66 are ʔi, ʔji, ʔje. So oror could be 一二, "yi er", if 二 was also heard as "ir".  
 - **二 as "ir" in Uyghur letters rests on one place** (二太 irtay, a Manichaean calendar and divination text from Turfan). The Uyghur-letter sutras have šy, sy for 二, Brahmi has śī, Dunhuang ʑi.  
 - **sheey 󿐊󿐏󿐆󿐆󿐗 = 三 is the weak half**: the key says sen, not san. Only 36 of 1446 tables have that vowel, 17 of them with er for 二 (11 by chance): Ningbo in the 19th century (el, sɛŋ), Taixing, Hai'an and Rugao north of the Yangtze, Yan'an. Uyghur and Dunhuang letters have sam. san in our key is saiin 󿐊󿐐󿐀󿐀󿐁.  
+- **By Dunhuang alone** (user: trust Dunhuang): 一 ʔir / ʔi, 二 ʑi (47 places, never with -r), 三 sam (103, ɦsam 5, sag 2). Then or 󿐔󿐃 = 一 and sheey 󿐊󿐏󿐆󿐆󿐗 is nearer to 二 ʑi, Uyghur šy, than to 三: oror sheey = 一一二 "1 1 2", and or sheey on f84r.14 = 一二. Open: ʑi has no nasal, our key gives final y a weak one; šy also writes 是 施 事 聲 in the same sutras.  
+- 三 sam would be sam 󿐊󿐐󿐄 or sham 󿐊󿐏󿐐󿐄: 18 times, 15 of them the last word of the line, so more likely a line-end form than a number.  
 - Elsewhere: f104r.28 has "or aror sheey", f84r.14 "or sheey"; no longer row of numbers was seen around them.  
 - Standing: candidate. It fits without a new rule, but or and sheey are common words (391 and 149 times) and the key is coarse.  
