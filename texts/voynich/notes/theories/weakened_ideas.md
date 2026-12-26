@@ -750,14 +750,16 @@ Test: `probes/odd_lines.py` (+ .out). Every line is guessed from all other pages
 
 ## a 󿐐 = t: aiin = ten, s a = st cut in two (U, 2026-12-26)  
 Idea of the user: aiin 󿐐󿐀󿐀󿐁 = ten, so 󿐊 󿐐 = s-t. With an unwritten e the whole family would read ar al aiin am = -ter -tel -ten -tem.  
-What follows the sign, in per cent (quick count, words of LINES in probes/spell_key_without_x.py; Bavarian = Megenberg):  
+First objection withdrawn (U was right): "a German t often ends a word, a 󿐐 never does" took Voynich spaces for real word ends. If endings belong to the next word, that count says nothing.  
+Counted again with all spaces removed (Bavarian = Megenberg, joined too), what follows the sign in per cent:  
 
-| | r | l | i- or n-group | m | last in the word |  
-|---|---|---|---|---|---|  
-| Voynich B, a 󿐐 | 24 | 21 | 48 | 5 | 0 |  
-| Bavarian t | 4 | 1 | under 1 | under 1 | **58** |  
-| Bavarian e | 24 | 8 | 24 (n) | 5 | 8 |  
+| | r | l | i- or n-group | m | everything else | choice in bits |  
+|---|---|---|---|---|---|---|  
+| Voynich B, a 󿐐 | 24 | 21 | 48 | 5 | about 2 | 1.9 |  
+| Bavarian t | 4 | under 3 | under 3 (n), 8 (i) | 3 | about 80 | 3.9 |  
+| Bavarian e | 25 | 6 | 24 (n), 8 (i) | 5 | about 30 | 3.5 |  
 
-- **Weakened: a = plain t.** A German t ends every second word it stands in, a 󿐐 never does. As "te" it could still pass.  
-- **Better: a = e.** ar al aiin am = -er -el -en -em, the four commonest endings of this kind. Not special to German: any vowel before r l n m does this. As a whole-text reading it falls with fact one.  
+- Weakened, for this reason only: after a t nearly anything may follow, also over the word end. After a 󿐐 only four things follow.  
+- a = e shares the commonest followers (-er -el -en -em), but e too is far freer than a. So e is nearer than t, not right. No single letter is so narrow: the entropy problem again.  
+- Still open: a = t only in the group s a = st, or a as part of a group (aiin, ar, al, am as whole units), joined to the word before.  
 - **The cut is real:** s and a stand apart 208 times and joined 302 times in Currier B (A: 66 and 111), often as a lone s: s aiin 35, saiin 85. So the scribe does part this pair, whatever it sounds like (see statistics.md, unreliable space before a-).  
