@@ -47,3 +47,15 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
 - (C) It joins the ʿain reading: some Jewish traditions speak ʿain as ng (Italy, Amsterdam), and Yiddish Yankev has its n from the ʿain of Yaʿaqov. From memory, no source checked.  
 - For (probes/nasal_o.py, paragraph text): n, m, in, iin follow a in 39-50 % of cases, but o in only 1-3 %, as if o had its n already. At word start 70 % of o stand before a gallows sign, where an n is easiest to hear (nk, nt, mp) if the gallows are stops.  
 - Against: e and y never take n or m either, so a is the special one rather than o; y- also goes mostly before gallows (61 %).  
+
+## Is "six marix morix vix" in the text with its letters swapped? (U, 2026-12-26; probes/spell_pattern.py + .out)  
+- (U) The spell words have the low entropy of the Voynich text: one ending, one letter changed at a time.  
+- Pattern: four words in a row with one ending; the middle two differ in one place, the outer two in the first place.  
+- One sign per letter: not there, forwards or backwards. So no plain letter swap of this phrase.  
+- 1-3 signs per letter: 14 places, against 9.2 when the words of each page are stirred, so mostly chance. By eye the best:  
+  - f111r shey oteody oteedy chey (sh/ch outside, o/e inside; only -y in common)  
+  - f76r okedy otedy okedy lchedy (-dy)  
+  - f82r rshedy qoteedy qokeedy lochedy (-edy)  
+- None of them is a crib: they are what the text does everywhere.  
+- What stays is the way of making words: spell words by changing one letter would give fixed endings and near-repeats. Open: it does not explain why the end of a word fits the start of the next, nor 35,000 words of it.  
+- Reading of line 4: ZL 3b has "oror sheey valsch vbren so nim gaf mich o", not "aror … palsen pbren". The idea 藥油水 beside "balsam" needs the second reading.  
