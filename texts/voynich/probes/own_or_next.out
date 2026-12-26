@@ -1,0 +1,113 @@
+## Bits a letter (lower = more Latin); Latin itself 3.09
+  forwards, Isidore's 17, own or the letter before                       ring 3.85   dealt 3.65, best 3.31, as good or better 85%   | Latin written so 2.86, 76% of letters come back, no sign for P
+  forwards, Isidore's 17, own or the letter after                        ring 3.60   dealt 3.59, best 3.36, as good or better 54%   | Latin written so 2.94, 75% of letters come back, no sign for FR
+  forwards, full 22, own or the letter before                            ring 4.19   dealt 4.32, best 3.90, as good or better 31%   | Latin written so 3.17, 77% of letters come back, no sign for STXYZ
+  forwards, full 22, own or the letter after                             ring 4.32   dealt 3.98, best 3.59, as good or better 92%   | Latin written so 3.02, 78% of letters come back, no sign for FTXYZ
+  each word backwards, Isidore's 17, own or the letter before            ring 3.86   dealt 3.73, best 3.41, as good or better 78%   | Latin written so 2.86, 76% of letters come back, no sign for P
+  each word backwards, Isidore's 17, own or the letter after             ring 3.57   dealt 3.66, best 3.42, as good or better 22%   | Latin written so 2.94, 75% of letters come back, no sign for FR
+  each word backwards, full 22, own or the letter before                 ring 4.46   dealt 4.39, best 4.00, as good or better 58%   | Latin written so 3.17, 77% of letters come back, no sign for STXYZ
+  each word backwards, full 22, own or the letter after                  ring 4.65   dealt 4.04, best 3.70, as good or better 100%   | Latin written so 3.02, 78% of letters come back, no sign for FTXYZ
+  whole line from the right, Isidore's 17, own or the letter before      ring 3.84   dealt 3.72, best 3.39, as good or better 74%   | Latin written so 2.86, 76% of letters come back, no sign for P
+  whole line from the right, Isidore's 17, own or the letter after       ring 3.61   dealt 3.65, best 3.41, as good or better 38%   | Latin written so 2.94, 75% of letters come back, no sign for FR
+  whole line from the right, full 22, own or the letter before           ring 4.50   dealt 4.39, best 3.95, as good or better 66%   | Latin written so 3.17, 77% of letters come back, no sign for STXYZ
+  whole line from the right, full 22, own or the letter after            ring 4.65   dealt 4.03, best 3.65, as good or better 100%   | Latin written so 3.02, 78% of letters come back, no sign for FTXYZ
+
+### each word backwards, Isidore's 17, own or the letter after: a=AU e=EI i=I n=NM o=OA l=BC d=CD r=DE k=GI m=IL f=LM p=LM t=NO s=OP y=ST c=TU q=UA
+  f1r.1   OTUUM CUIT EA NIIANA BOP TEAP PIENT T EAI TCCAP
+  f1r.2   TDOP EUIT EO S EIUI NIIUNT EAP IOA DUNT EUNT MAD
+  f3r.1   OAION CULOA BAT CONT
+  f78r.3   EADION SDEO SDEUMAU TDIGAU TC COGAU TIO
+  f78r.4   SDIEGAU TDIGAU TDEO SDEUN DANO SDEICA LUC
+  f103r.1   CADEUM SCO SUMSUENT SINA TIOC TIINAA BANAU TDEO CADOS NIAC CUIA SCCAD
+  f103r.2   NIUD IEO SCLUU SIOCAD SCETLO CAPIL LIT EU STNO CAP SEIIC EUO NIU IA SCIT
+  f116r.1   TMCUI TIO NIUIAU TCOBANO SEINAU EAIO NIA EO SDOCC IAIUDAEI
+  most Latin lines of the book:
+  2.87 f108v.29  DUC TIT A BOET SEIDEU SDIEGOA UIT   <  dar chey o cheol chedeey qokeedy chea
+  2.90 f85r2.8   SDETNO SINAU TENTAU TEINA CO NIUDAUOCA   <  otchedy chotey qocthey oteey ol oloqorain
+  2.95 f78v.15  SEIU SDETCAU TEGOA DO MEIU SEIUU SCEN TDEGOU OC   <  cheey qolchedy qokey or cheef chckhey tedy qokedy ls
+  2.98 f81r.8   SDEUM TEEGAU TNO SINAU TEINA SCO   <  pchedy qokeey oty qotey oteey oly
+  2.99 f114v.29  DIACUL AP SETLAU DIETNO SCIT AETLAU E SCAELUA SCUMA LUDIAMAU   <  pchdair sho qopchey otcheed chedy qopcheo r ocpheody opchdy qopairam
+  3.03 f76v.15  SDEUN TDIEOC CADEU SDEU SENTET   <  tchedy lsheedy chedal chedy checthey
+  3.03 f87v.2   SETO SEINU SPOTAU P TIOETC O NT   <  schey ctheey qocthsy s dcheoky s cth
+  3.03 f49r.19  OETD E SEIU SETCAEI CATIAT MAGAT   <  dcheo r cheey keolchey chokchol chokan
+  3.04 f26v.3   DUCUM EAMA DUC CAEIU SCULO SDEOA DUCA TDEU SCENT SCUIA   <  pchdar opar dar cheeol ofchdy otedy odar chedy ytedy okchdy
+  3.04 f96v.5   SITAN TINU SCAEEIU DA TEISEIE   <  tockhy cthey ckheeody ar eeeykey
+  3.05 f77r.37  NIABOEIN TIU SDEINAA NIUIAU TDEIU SEIU SDETC   <  teeolain chey qoteedy qokain cheedy cheey lchedy
+  3.06 f80v.26  TNOA NIIUNTUSET SIU SDEUB SCIP SETCO   <  qoty cheyqytaiin chey lchedy shedy olchey
+  3.07 f79v.42  SCITIO NIUIAU TIEO SDET CO NIU S CAEAD   <  okchedy qokain sheky chedy ol ain y daral
+  3.08 f80r.32  SETCOP TIAU E NIUISET SITIO NIUIAA NIUIA CO   <  solchey qoky r cheykain sheckhy qokain okain ol
+
+### forwards, full 22, own or the letter before: a=AU e=EI i=I n=NM o=OA l=BA d=CB r=DC k=GF m=HG f=IH p=IH t=LK s=ML y=PO c=QP q=RQ
+  f1r.1   IAPPL OGAB AC ULUIIN MOB LACO PLDEL O FAC LAACO
+  f1r.2   MODO PFAC OC O GUID PLUIIN MAD UMI PLAD PLAC CUM
+  f3r.1   LLIAM RAHAB POB PLAB
+  f78r.3   LLICAD LICO RAIPECP ROFECO BP ROGAB OFO
+  f78r.4   ROGIECP ROFECO MICO LPECP OLAC OBFICO BAG
+  f103r.1   HPECUA MBO OLIPPHPP ALIO AMEO RALIIP ROLUA MECP OLCAB BAIN AGAB BAACO
+  f103r.2   CAIN LEG PPICO BABAGO AIPECP HELOA PEI UD ALPO LAB AGIIP LAC UIM AG PECO
+  f116r.1   FQCHO MIP ROFUIM ALUAMCO RALIIP LIUD AIN OC ABODP IEADAGOG
+  most Latin lines of the book:
+  3.25 f105r.6   IAD UCABO MICIEIP ROIPECO RABO RALIACO UIIN OLIACO RAFAC OBILICO   <  par arody shedeeey qopchedy qody qoteody aiin yteody qokor olpshedy
+  3.27 f75r.13  HPECO GIECP ROFECP ROFECP ROFECP ROFECP ROFUIN OBLICO   <  pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy
+  3.32 f78r.7   ROGAB OLICO ROFECP ROFECO BAB ROFECP ROFECO M   <  qokal otedy qokedy qokedy dal qokedy qokedy s
+  3.38 f85r2.21  ROFIACO RAEFECO BABO MICO RABUIIN   <  qokeody qoekedy dody shedy qodaiin
+  3.39 f77v.19  QOCUIIN MEP ROFUIIN QUA UIIIN PECO RAB   <  qoraiin shey qokaiin chal aiiin chedy qol
+  3.39 f31r.6   LMAGIOBP ROFECO RALICO PIIAM PECU L UIIN CAB   <  tshokeody qokedy qotedy chepos cheda s aiin dal
+  3.40 f17v.17  QAUIN MAD LI CAB RAHQUIIN PLAC   <  qoain sar she dol qopchaiin cthor
+  3.40 f87r.6   KOL LI GIOCUIIN IPIAM MEA MA MFIACO LOCUIIN   <  tos she keodaiin pcheos sheo so shkeody soraiin
+  3.45 f32r.4   MPAC CLAC OLLO CAIN CUIIN PACCAB   <  schor dshor ytsho dain daiin choddal
+  3.46 f86v3.1   KPECO RAGIEBO RAECO RAIPO CUIIN ABIPEP ROFUIIN   <  tchedy qokeedy qoedy qopchy raiin olpchey qokaiin
+  3.47 f79v.19  OFUIA MP ROAUD MEP ROFECP ROFECP ROFECO BAC OBFUIN PUG   <  ykail shy qolar shey qokedy qokedy qokedy dar olkain cham
+  3.47 f78r.3   LLICAD LICO RAIPECP ROFECO BP ROGAB OFO   <  tshedor shedy qopchedy qokedy dy qokol oky
+  3.47 f67r1.1   LIIACUIIN MEO EIUIDABO OMUIIN OLIIAEP LIO EIUIIN A UIIN   <  teeodaiin shey epairody osaiin yteeoey shey epaiin o aiin
+  3.48 f80v.14  LLECP ROFUIN MECP ROGAM ALAB RAILICO RALO APECO RAHABOC   <  tshedy qokain shedy qokas otal qopshedy qoty lchedy qopalor
+
+### whole line from the right, Isidore's 17, own or the letter after: a=AU e=EI i=I n=NM o=OA l=BC d=CD r=DE k=GI m=IL f=LM p=LM t=NO s=OP y=ST c=TU q=UA
+  f1r.1   TCCAP EOI S PIENU SDOO CAO NIIANA DU CUIT OTUUM
+  f1r.2   MAD EUNT EUNT IOA DUO NIIUNT EIUI T EA DUIU SEOP
+  f3r.1   BANT CAT CULAU OAION
+  f78r.3   TIA COGAU TC TDIGAU TDEUMAU TDEO EODION
+  f78r.4   IAD TDEICA EANO SDEUN TDEO SDIGAU TDIEGOA
+  f103r.1   TCCAC CAIO NIAC CADOS TDEO CANAU TEINAU TIOC TINA TUMSUENT SCO BADEUM
+  f103r.2   SCIT IO NIA DUO SEIIC CAP TUOA DU MET CAPEL SDEUMA TIOCAD SCLUT IIO NIAC
+  f116r.1   IAIUDAEI SDOCC EA MIU DAEO SEINAU TCOBANO NIUIAU TEO SMCUI
+  most Latin lines of the book:
+  2.95 f79v.29  TNO SEINO NIAC CAN TINA SCENAU TDEUMA TIB SCIENTIO NIAC   <  dain sheyteedy lky opchedy qotedy otey tal dain oteey oty
+  2.95 f87v.2   OU O SIOETC O SPOTAU TEINU SETP   <  schey ctheey qocthsy s dcheoky s cth
+  2.96 f87v.10  BOETMET D OET SITEMU SNU SEIUMA   <  opcheey cthhy cpheckhy cheo r chepcheol
+  2.97 f77r.28  LOC EUO SDIETCO NIUIAU TINAU TETCO   <  olchey qotey qokain olcheedy sar lom
+  2.97 f84v.24  TCO NIIAP SETCO NIUICA SCIEGO SEIU S   <  y cheey okeedy olkain olchey saiin oly
+  2.99 f80r.32  CO NIAIO NIUIAU TITIO NIUISET E TIAU TETCAP   <  solchey qoky r cheykain sheckhy qokain okain ol
+  3.01 f6v.3   OAUTE COGA TIU SAUIET SITATIO CAU TIU DIAAU   <  qoair ckhy chol oechockhy chekchoy ckhy okol rychos
+  3.02 f78v.15  OB SCEGOA SCEN TEIUU MEIU DA TIGAU TDETCAU TEIU   <  cheey qolchedy qokey or cheef chckhey tedy qokedy ls
+  3.02 f56r.3   SPIAU TEEGAU TEEGAU TEEI SET CATIAU TETCO   <  olchey chokchol chey keey qokeey chokeey choksy
+  3.03 f81r.8   SBA TEINA TINAU TNO SEIGAU TDEUM   <  pchedy qokeey oty qotey oteey oly
+  3.03 f46v.9   LIAD SCENU SDEIUIU SDEO SDIENT   <  yteedy shedy checkedy chtedy daim
+  3.03 f26v.3   TCUIA SCENT SCIT EADA SCENO SCULO CAEIU EAD EUMA DUCUM   <  pchdar opar dar cheeol ofchdy otedy odar chedy ytedy okchdy
+  3.05 f43v.4   IUIA TIUIT EUIAU TEU SCENTAU TO MIA PIET SCIEIS SETD   <  dchhey ykeedy chees ain shy qocthedy chey qokar checkhy okam
+  3.06 f99r.44  APIEO SCAU DIA NIIA TIEIS SEIU SEIU SET TEEIU SEGOA   <  qokey chkeey chey ckhey ckhey ykeey oiin air chody oeksa
+
+### forwards, Isidore's 17, own or the letter after: a=AU e=EI i=I n=NM o=OA l=BC d=CD r=DE k=GI m=IL f=LM p=LM t=NO s=OP y=ST c=TU q=UA
+  f1r.1   LAUTO TIAC AE ANUIIN PAC OADS UNDEP T IAD PACCT
+  f1r.2   OAES TIUD AE T IUIE TNUIIN OUE API TNAE TNAE CUM
+  f3r.1   OPIAP UOLUC TAB UNAC
+  f78r.3   OPECAE PECT UAMTECT UAGIDS CT UAGAB OIS
+  f78r.4   AAGIECT UAGIDS PECT OTECT ANUD ABIECT CUL
+  f103r.1   MUIDAB ODS TOIUSMUS ANIS COET UONEET UONAB OECS TODUC CAIN AIAC CABCT
+  f103r.2   CAIN OEI UUMCT CABOIS ALUIDS MEPAC TIM AD ANUS PAC CIEET PUE AIN AI TECT
+  f116r.1   IUDMS PIT UAIAIN ONABOCT UONIES PIAE AIN AE CCAET IEADUIAI
+  most Latin lines of the book:
+  2.83 f87v.10  ALTIES UNT UMETIS TIO E TEMUIAC   <  opcheey cthhy cpheckhy cheo r chepcheol
+  2.99 f116r.50  OADUC T AC TUOS TUIT UOC AIN AET   <  sodal ch al chcthy chckhy qol ain ary
+  2.99 f8v.15  OE TAC TUM TUIT UAE TIAIN TAD TEEIS UAE ET   <  or chol chan chcky chor cheain char cheeky chor ry
+  3.01 f6r.1   LAUE S PAC TABOE TLAC TAE TUI TALTAB ANTUI   <  foar y shol cholor cphol chor chck chopchol otcham
+  3.01 f81r.13  DUOB PECT UONECT UOC UICT UENTES   <  dchol shedy qotedy qol chedy chetyry
+  3.04 f88v.8   AAUIIN TIOS ACTIACT UAEGIAC TA TUIT UAEET IES TIAIUI   <  qoaiin cheoy olcheody qoekeol cho chckhy qoeey key cheokam
+  3.04 f88r.30  TGEIES TIOE TIONES TIOC UAGIOE TINUS ALUC   <  ykeeey cheor cheotey cheol qokeor chetchy ofal
+  3.05 f49v.48  AANTIAC TIS UAE TAIACT UAE DUC TUIIN C   <  qotcheol chey chor chokaly chor dal chaiin d
+  3.05 f6v.3   AAUIE TIS TAB OETATIS TIITAT UIT AIAC ESTOP   <  qoair ckhy chol oechockhy chekchoy ckhy okol rychos
+  3.06 f30r.11  AANTAE TIOE TES TIOE TES TDET PAE CUIIN   <  qotchor cheor chey cheor chey ydey sor daiin
+  3.06 f54r.2   TNOCUIIN ONUIT ANTET UAUIADAB OAUIACT OUE   <  ytodaiin otchey otchey qockhodal sockhody sar
+  3.06 f95r1.4   TTEET IT ABIAIN UIT IAIN TABIT TECT UAIUIIN US IUIIN CT   <  ycheey ky olkain chey kain cholky chedy qokaiin chy kaiin ly
+  3.06 f82v.37  PAC TIS D UCTIS UOC ABIAC TUIT DUCTUIT ABIAIN ACIEISE   <  sol chey r alchey chol olkol chckhy dalchckhy olkain olkeeyr
+  3.06 f114v.34  ACIEIUS AB OUIIN UIIN TATOET UONEDUC ATOS PONES TIOP UID   <  olkeechy ol oaiin aiin chocthey qotedal octhy sotey cheos air
