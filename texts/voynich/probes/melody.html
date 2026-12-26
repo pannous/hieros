@@ -1,0 +1,169 @@
+<title>Voynich songbook</title>
+<meta name="claude:search" content="Plays the Voynich manuscript as music. Pick a page, pick one of six keys that turn signs into notes, or change the key sign by sign and listen again. Shows square notes on a red four-line staff above the Voynich words, or Byzantine neumes. A toy music player and cipher sandbox.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@500;600&display=swap">
+<style>
+/* layout: a choirbook. Controls in one bar that stays in view, the sung page left, the key as a list at its right */
+@font-face{font-family:Voy;src:url(data:font/woff2;base64,%%VOY%%) format("woff2")}
+@font-face{font-family:Neume;src:url(data:font/woff2;base64,%%NEUME%%) format("woff2")}
+:root{--ground:#e6ece6;--leaf:#f3f6f1;--ink:#22302b;--soft:#586860;--line:#c3cfc5;--rubric:#b3303a;--verdigris:#17705f;--on-verdigris:#f3f6f1;--glow:#cfe3d6;
+--display:"Grenze Gotisch","Luminari",serif;--body:"Alegreya Sans","Gill Sans",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ground:#131b18;--leaf:#1b2521;--ink:#e2eae3;--soft:#9cafa4;--line:#34443c;--rubric:#e8707a;--verdigris:#6cc5ae;--on-verdigris:#10211b;--glow:#2b453b}}
+:root[data-theme="dark"]{color-scheme:dark;--ground:#131b18;--leaf:#1b2521;--ink:#e2eae3;--soft:#9cafa4;--line:#34443c;--rubric:#e8707a;--verdigris:#6cc5ae;--on-verdigris:#10211b;--glow:#2b453b}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font:17px/1.5 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ground)}
+.wrap{max-width:1180px;margin:auto;padding-block:28px 60px}
+h1{font:600 46px/1 var(--display);margin:0 0 8px;text-wrap:balance}
+h2{font:600 26px/1.1 var(--display);margin:0}
+p{margin:0;max-width:65ch}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ground);display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;padding-block:14px;margin-top:14px;border-bottom:1px solid var(--line)}
+label{display:grid;gap:2px;font-size:14px;color:var(--soft)}
+label.tick{display:flex;gap:6px;align-items:center;font-size:16px;color:var(--ink);min-height:38px}
+select,button{font:500 16px var(--body);color:var(--ink);background:var(--leaf);border:1px solid var(--line);border-radius:4px;min-height:38px;padding:4px 10px;max-width:100%}
+button{cursor:pointer}button:hover{border-color:var(--verdigris)}
+#play{background:var(--verdigris);color:var(--on-verdigris);border-color:var(--verdigris);min-width:92px;font-weight:700}
+:focus-visible{outline:3px solid var(--verdigris);outline-offset:2px}
+input{accent-color:var(--verdigris)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;margin-top:20px;align-items:start}
+.about{display:grid;gap:6px;margin-bottom:16px}
+.sung{background:var(--leaf);padding:14px 12px 20px;display:grid;gap:14px}
+.sys{display:flex;flex-wrap:wrap;row-gap:8px;align-items:stretch}
+.no{width:26px;color:var(--rubric);font:500 18px var(--display);padding-top:28px}
+.w{background:none;border:0;border-radius:0;padding:0;min-height:0;display:block;color:var(--ink)}
+.w svg{display:block}.w:hover{background:var(--glow)}
+.w .ln{stroke:var(--rubric);stroke-width:1}.w .nt{fill:var(--ink)}.w .hold{stroke:var(--ink);stroke-width:2}
+.w text{fill:var(--ink);text-anchor:middle}.w .g{font:23px Voy}.w .ne{font:27px Neume}.w .e{font:12px var(--body);fill:var(--soft)}
+.w .on .nt,.w .on .ne{fill:var(--rubric)}.w .on .g{fill:var(--rubric)}.w .on rect.bg{fill:var(--glow)}.w rect.bg{fill:transparent}
+.key{display:grid;gap:10px}
+.rows{display:grid;gap:4px}
+.row{display:grid;grid-template-columns:34px 44px 1fr;gap:8px;align-items:center}
+.row b{font:24px/1 Voy;text-align:center}.row i{font-style:normal;color:var(--soft)}
+.row select{min-height:32px;padding:1px 6px;width:100%}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.meter{display:grid;gap:4px;font-size:15px;color:var(--soft);font-variant-numeric:tabular-nums}.meter strong{color:var(--ink)}
+.small{font-size:15px;color:var(--soft)}
+@media (max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}.rows{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px 14px}h1{font-size:38px}.bar{gap:8px 10px}}
+</style>
+<div class="wrap">
+<h1>Voynich songbook</h1>
+<p>What the manuscript would sound like if its signs were notes. Every key here is a guess. Nobody has shown that the text is music.</p>
+<div class="bar">
+<button id="play">Play</button>
+<label>Page<select id="page"></select></label>
+<label>Key<select id="mode"></select></label>
+<label>Sound<select id="voice"><option value="pluck">Psaltery</option><option value="organ">Small organ</option><option value="sung">Voice</option></select></label>
+<label>Tempo<input id="tempo" type="range" min="90" max="420" value="230"></label>
+<label class="tick"><input type="checkbox" id="fold" checked>Keep in one octave</label>
+<label class="tick"><input type="checkbox" id="drone">Drone</label>
+</div>
+<div class="cols">
+<div><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
+<aside class="key">
+<h2>The key</h2>
+<p class="small">Change any sign and listen again. “Hold” makes the note before it longer.</p>
+<div class="btns"><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
+<div class="meter" id="meter"></div>
+<div class="rows" id="rows"></div>
+</aside>
+</div>
+</div>
+<script>
+const PAGES=%%PAGES%%, GLYPH=%%GLYPHS%%;
+const RING="oldrvxkmf1t234yc5";
+const SIGNS=["o","a","l","d","r","v","x","k","m","f","p","1","t","2","s","n","3","4","y","c","q","5","e","i","h"];
+const LABEL={1:"@169",2:"•s",3:"@170",4:"@171",5:"@172"};
+const HOLD="hold",SILENT="silent";
+const PYTH=[0,204,408,498,702,906,996],AEOL=[0,204,294,498,702,792,996],SOFT=[0,200,366.7,500,700,900,1066.7];
+const rep=n=>Array.from({length:17},(_,i)=>n[i%7]+(i>6?"′":"")+(i>13?"′":""));
+// places in the ring; a = o and p = f share a place, n looks like •s, s is •s, q is the last sign
+const placed=()=>{const k={};[...RING].forEach((s,i)=>k[s]=i);return{...k,a:0,p:8,s:11,n:11,q:16,e:HOLD,i:HOLD,h:SILENT}};
+const MODES={
+gamut:{name:"The medieval gamut, o = Γ",base:98,cents:PYTH,names:"Γ A B C D E F G a b c d e f g aa bb".split(" "),key:placed(),
+why:"The scale every singer learned began one step before A, with a separate sign, the Greek Γ. The ring does the same: 󿐔 stands before 󿐚, which looks like an alpha. So 󿐚 is A, 󿐉 is B, 󿐃 is C, up to 󿑀."},
+isidore:{name:"Isidore’s next letter, o = A",base:110,cents:AEOL,names:"A B C D E F G a b c d e f g aa bb cc".split(" "),key:placed(),
+why:"The same ring moved on by one letter. 󿐔 is A, 󿐚 is B. Nearly the same key, and the tune changes its character."},
+greek:{name:"Byzantine note names, l = Πα",base:130.8,cents:SOFT,names:rep("Νη Πα Βου Γα Δι Κε Ζω".split(" ")),key:placed(),
+why:"Πα, Βου, Γα, Δι, Κε, Ζω, Νη hide the letters Α Β Γ Δ Ε Ζ Η. 󿐛 looks like Δ and stands fourth, where Δι is. These names date from about 1814, so they are far too young for the manuscript. Tuned to the soft church scale, not to piano keys."},
+neumes:{name:"Byzantine neumes, signs are steps",base:130.8,cents:SOFT,step:true,key:{o:0,a:0,l:1,d:-1,r:1,v:4,x:2,k:2,m:-4,f:4,p:4,1:-2,t:2,2:-1,s:-1,n:-2,3:0,4:1,y:-2,c:1,q:0,5:0,e:HOLD,i:HOLD,h:SILENT},
+why:"In medieval Byzantine books a sign gives no pitch. It says how far to move from the note before: stay, one up, two down. Which Voynich sign means which step is pure guesswork here. The tune is brought back an octave when it wanders off."},
+urmawi:{name:"Al-Urmawi’s 17 notes, 13th century",base:130.8,full:[0,90,180,204,294,384,408,498,588,678,702,792,882,906,996,1086,1176],names:"ا ب ج د ه و ز ح ط ي يا يب يج يد يه يو يز".split(" "),key:placed(),
+why:"Seventeen notes in one octave, named with the letters of the Arabic alphabet in order. One ring sign for each note. Neighbouring notes lie very close together."},
+padua:{name:"Padua 1413, 17 notes",base:130.8,full:[0,90,114,204,294,318,408,498,588,612,702,792,816,906,996,1020,1110],names:"C D♭ C♯ D E♭ D♯ E F G♭ F♯ G A♭ G♯ A B♭ A♯ B".split(" "),key:placed(),
+why:"Prosdocimus de Beldemandis divided the string into seven plain notes, five flats and five sharps. Again one ring sign for each note."}};
+const NEUME={0:"𝁆",1:"𝁇",2:"𝁏","-1":"𝁑","-2":"𝁕",4:"𝁐","-4":"𝁖"},STEPS={0:"stay (ison)",1:"1 up (oligon)",2:"2 up (kentima)",4:"4 up (ypsili)","-1":"1 down (apostrofos)","-2":"2 down (elafron)","-4":"4 down (chamili)"};
+const $=id=>document.getElementById(id);
+let mode="gamut",key={},notes=[],playing=null,ctx,droneNode;
+const load=m=>{try{return JSON.parse(localStorage.getItem("songbook-"+m))}catch{return null}};
+const save=()=>{try{localStorage.setItem("songbook-"+mode,JSON.stringify(key))}catch{}};
+const M=()=>MODES[mode];
+function centsAt(p,fold){const m=M();if(m.full)return m.full[p];if(fold)p=p%7;return m.cents[((p%7)+7)%7]+1200*Math.floor(p/7)}
+// signs of a word → notes {signs, cents, beats, val}
+function wordNotes(word,k,state){
+  const out=[];
+  for(const s of word){const v=k[s];
+    if(v===undefined||v===SILENT){out.push({s,mute:true});continue}
+    if(v===HOLD){const last=out.findLast(n=>!n.mute&&!n.held);if(last)last.beats++;out.push({s,held:!!last,mute:!last});continue}
+    let c;
+    if(M().step){state.at+=v;while(state.at>8)state.at-=7;while(state.at<-4)state.at+=7;c=centsAt(state.at,false)}else c=centsAt(v,$("fold").checked);
+    out.push({s,cents:c,beats:1,val:v})}
+  return out}
+const lines=()=>PAGES[$("page").value];
+const COL=17,TOP=20,UNIT=5;
+function draw(){
+  const state={at:0},all=lines().map(l=>l.split(" ").map(w=>wordNotes(w,key,state)));
+  const cs=all.flat(2).filter(n=>n.cents!==undefined).map(n=>n.cents),lo=Math.min(0,...cs),hi=Math.max(1035,...cs);
+  const y=c=>TOP+(hi-c)/1200*7*UNIT,h=y(lo)+10,neu=M().step;
+  notes=[];
+  $("sung").innerHTML=all.map((l,li)=>`<div class="sys"><span class="no">${li+1}</span>`+l.map((w,wi)=>{
+    const W=w.length*COL+12;let g="";
+    for(let c=Math.ceil(lo/343)*343;c<=hi;c+=343)g+=`<line class="ln" x1="0" x2="${W}" y1="${y(c)}" y2="${y(c)}"/>`;
+    let lastY=0;
+    w.forEach((n,i)=>{const x=6+i*COL+COL/2;let inner="";const id=notes.length;
+      if(n.cents!==undefined){lastY=y(n.cents);inner=`<rect class="nt" x="${x-4}" y="${lastY-4}" width="8" height="8"/>`+(neu?`<text class="ne" x="${x}" y="${h+22}">${NEUME[n.val]}</text>`:"");
+        notes.push({...n,li,wi,id,first:!w.slice(0,i).some(q=>q.cents!==undefined)})}
+      else if(n.held)inner=`<line class="hold" x1="${x-COL+4}" x2="${x+3}" y1="${lastY}" y2="${lastY}"/>`;
+      g+=`<g ${n.cents!==undefined?`id="n${id}"`:""}>${inner}<text class="g" x="${x}" y="${h+(neu?52:26)}">${GLYPH[n.s]||""}</text></g>`});
+    const H=h+(neu?74:48);
+    return `<button class="w" data-l="${li}" data-w="${wi}" aria-label="Play from ${lines()[li].split(" ")[wi]}"><svg width="${W}" height="${H}">${g}<text class="e" x="${W/2}" y="${H-5}">${lines()[li].split(" ")[wi].replace(/[1-5]/g,"·")}</text></svg></button>`}).join("")+"</div>").join("");
+  meter()}
+// share of moves of at most a third: what makes a line singable
+function smooth(k){const state={at:0};let n=0,s=0;for(const l of lines()){let p=null;for(const w of l.split(" "))for(const x of wordNotes(w,k,state))if(x.cents!==undefined){if(p!==null){n++;if(Math.abs(x.cents-p)<=410)s++}p=x.cents}}return n?s/n:0}
+function shuffled(k){const vs=SIGNS.filter(s=>typeof k[s]==="number"),v=vs.map(s=>k[s]);for(let i=v.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[v[i],v[j]]=[v[j],v[i]]}const o={...k};vs.forEach((s,i)=>o[s]=v[i]);return o}
+function meter(){const own=smooth(key),r=Array.from({length:40},()=>smooth(shuffled(key))).sort((a,b)=>a-b),p=x=>Math.round(x*100)+" %";
+  $("meter").innerHTML=`<span>Small, singable moves on this page: <strong>${p(own)}</strong></span><span>40 shuffled keys: ${p(r[0])} to ${p(r[39])}</span>`}
+function rows(){const m=M(),opts=m.step?[0,1,2,4,-1,-2,-4].map(v=>[v,STEPS[v]]):m.names.map((n,i)=>[i,n]);
+  $("rows").innerHTML=SIGNS.map(s=>`<div class="row"><b>${GLYPH[s]}</b><i>${LABEL[s]||s}</i><select id="k-${s}" data-s="${s}" aria-label="Note for ${LABEL[s]||s}">${[...opts,[HOLD,"hold"],[SILENT,"silent"]].map(([v,t])=>`<option value="${v}" ${String(key[s])===String(v)?"selected":""}>${t}</option>`).join("")}</select></div>`).join("")}
+function setMode(m){mode=m;key={...M().key,...(load(m)||{})};$("name").textContent=M().name;$("why").innerHTML=M().why.replace(/[\u{F0000}-\u{FFFFF}]/gu,c=>`<span style="font-family:Voy">${c}</span>`);$("fold").disabled=!!(M().step||M().full);rows();stop();draw();droneSet()}
+function tone(hz,t,len){
+  const g=ctx.createGain(),v=$("voice").value,osc=(type,f,a)=>{const o=ctx.createOscillator(),q=ctx.createGain();o.type=type;o.frequency.value=f;q.gain.value=a;o.connect(q);o.start(t);o.stop(t+len+1.2);return[o,q]};
+  g.connect(ctx.destination);
+  if(v==="pluck"){const f=ctx.createBiquadFilter();f.type="lowpass";f.frequency.setValueAtTime(hz*9,t);f.frequency.exponentialRampToValueAtTime(hz*1.5,t+.5);f.connect(g);osc("triangle",hz,.8)[1].connect(f);osc("sawtooth",hz,.18)[1].connect(f);osc("sine",hz*2,.15)[1].connect(f);
+    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.32,t+.006);g.gain.exponentialRampToValueAtTime(.0004,t+len+.9)}
+  else if(v==="organ"){[[1,.5],[2,.3],[3,.12],[4,.1]].forEach(([k,a])=>osc("sine",hz*k,a)[1].connect(g));g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.2,t+.03);g.gain.setValueAtTime(.2,t+len*.92);g.gain.linearRampToValueAtTime(0,t+len+.06)}
+  else{const[o,q]=osc("sawtooth",hz,.5),l=ctx.createOscillator(),d=ctx.createGain();l.frequency.value=5;d.gain.value=hz*.007;l.connect(d);d.connect(o.frequency);l.start(t+.15);l.stop(t+len+1);
+    [[650,7,1],[1080,9,.5],[2650,11,.2]].forEach(([f,Q,a])=>{const b=ctx.createBiquadFilter(),c=ctx.createGain();b.type="bandpass";b.frequency.value=f;b.Q.value=Q;c.gain.value=a*2.2;q.connect(b);b.connect(c);c.connect(g)});
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.32,t+.06);g.gain.setValueAtTime(.32,t+len*.85);g.gain.linearRampToValueAtTime(0,t+len+.1)}}
+const hz=c=>M().base*(M().base<120?2:1)*2**(c/1200);
+function droneSet(){if(droneNode){droneNode.forEach(o=>o.stop());droneNode=null}
+  if(!playing||!$("drone").checked)return;const g=ctx.createGain();g.gain.value=.05;g.connect(ctx.destination);
+  droneNode=[1,.5].map(k=>{const o=ctx.createOscillator();o.type="triangle";o.frequency.value=hz(0)*k;o.connect(g);o.start();return o})}
+function lit(id){document.querySelectorAll(".sung .on").forEach(e=>e.classList.remove("on"));const e=id===null?null:$("n"+id);if(!e)return;e.classList.add("on");const b=e.getBoundingClientRect();if(b.bottom>innerHeight-20||b.top<120)e.closest(".sys").scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+function stop(){if(playing){clearTimeout(playing.timer);playing=null}lit(null);$("play").textContent="Play";if(droneNode){droneNode.forEach(o=>o.stop());droneNode=null}}
+function start(from){
+  stop();ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();playing={};$("play").textContent="Stop";droneSet();
+  const next=i=>{if(!playing)return;const n=notes[i];if(!n){stop();return}
+    const beat=(510-$("tempo").value)/1000,len=beat*n.beats,after=notes[i+1],pause=!after?0:after.li!==n.li?beat*2:after.wi!==n.wi?beat*.6:0;
+    tone(hz(n.cents),ctx.currentTime+.02,len);lit(n.id);playing.timer=setTimeout(()=>next(i+1),(len+pause)*1000)};
+  next(from)}
+$("play").onclick=()=>playing?stop():start(0);
+$("sung").onclick=e=>{const b=e.target.closest(".w");if(b){const i=notes.findIndex(n=>n.li==b.dataset.l&&n.wi>=b.dataset.w||n.li>b.dataset.l);if(i>=0)start(i)}};
+$("page").innerHTML=Object.keys(PAGES).map(p=>`<option value="${p}">${p}</option>`).join("");
+$("mode").innerHTML=Object.entries(MODES).map(([k,m])=>`<option value="${k}">${m.name}</option>`).join("");
+$("page").value="f78r";
+$("page").onchange=()=>{stop();draw()};$("mode").onchange=e=>setMode(e.target.value);$("fold").onchange=()=>{stop();draw()};$("drone").onchange=droneSet;
+$("rows").onchange=e=>{const v=e.target.value;key[e.target.dataset.s]=isNaN(v)?v:+v;save();stop();draw()};
+$("shuffle").onclick=()=>{key=shuffled(key);save();rows();stop();draw()};
+$("restore").onclick=()=>{key={...M().key};save();rows();stop();draw()};
+setMode("gamut");
+</script>
