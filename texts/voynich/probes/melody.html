@@ -65,7 +65,7 @@ input{accent-color:var(--verdigris)}
 <div><p id="linkproblem" role="alert" hidden></p><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
 <aside class="key">
 <h2>The key</h2>
-<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q sounds in two octaves at once.</p>
+<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q sounds in two octaves at once. With “Words as chords”, a word that ends on its first note closes an octave higher.</p>
 <div class="btns"><button id="link">Copy link</button><button id="copy">Copy page</button><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
 <div class="meter" id="meter"></div>
 <div class="rows" id="rows"></div>
@@ -123,7 +123,11 @@ function wordNotes(word,k,state){
     let c;
     if(M().step){state.at+=v;while(state.at>8)state.at-=7;while(state.at<-4)state.at+=7;c=centsAt(state.at,false)}else c=centsAt(shifted(v),$("fold").checked);
     out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?c+(c<1200?1200:-1200):undefined,beats:1,val:v})}
+  if($("chords").checked)closeAnOctaveUp(out);
   return out}
+// in a chord the same note twice is heard once, so a word that comes back to its first note closes an octave higher
+function closeAnOctaveUp(word){const sung=word.filter(n=>n.cents!==undefined),first=sung[0],last=sung.at(-1);
+  if(sung.length>1&&first.cents===last.cents)last.cents+=1200}
 const lines=()=>PAGES[$("page").value];
 const COL=17,TOP=20,UNIT=5;
 function draw(){
@@ -223,7 +227,7 @@ $("page").innerHTML=Object.keys(PAGES).map(p=>`<option value="${p}">${p}</option
 $("mode").innerHTML=Object.entries(MODES).map(([k,m])=>`<option value="${k}">${m.name}</option>`).join("");
 $("shift").innerHTML=Array.from({length:17},(_,i)=>`<option value="${i}">${i?"+"+i:"none"}</option>`).join("");
 $("page").value="f78r";
-$("page").onchange=()=>{cue=startedAt=null;stop();draw()};$("mode").onchange=e=>setMode(e.target.value);$("fold").onchange=()=>{stop();draw()};$("drone").onchange=droneSet;$("shift").onchange=$("bench").onchange=()=>{rows();stop();draw()};
+$("page").onchange=()=>{cue=startedAt=null;stop();draw()};$("mode").onchange=e=>setMode(e.target.value);$("fold").onchange=$("chords").onchange=()=>{stop();draw()};$("drone").onchange=droneSet;$("shift").onchange=$("bench").onchange=()=>{rows();stop();draw()};
 $("rows").onchange=e=>{const v=e.target.value;key[e.target.dataset.s]=isNaN(v)?v:+v;save();stop();draw()};
 $("shuffle").onclick=()=>{key=shuffled(key);save();rows();stop();draw()};
 $("restore").onclick=()=>{key={...M().key};save();rows();stop();draw()};
