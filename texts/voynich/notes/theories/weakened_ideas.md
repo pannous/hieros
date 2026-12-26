@@ -733,3 +733,17 @@ Test: `probes/alphabet_orders.py` (+ .out). The ring signs get their letters (17
 - Random orders have such a slope in 0.3 % (A) and 0.5 % (B) of cases; without q 󿐝 1.2 and 1.9 %; without q and s 󿐊, whose places we chose ourselves, 4 and 7 %.  
 - **Abjad** (user: "A B G D I C L N O S T V, abjad!"): with C as kaf (behind I) and S as samekh (before O = ayin), q left out as an extra sign, 0.2 % and 0.6 %, better than the Latin ring (1.2, 1.9 %). The gain comes from C as kaf alone; G as gimel in third place and S as samekh add nothing here. q as V = waw in sixth place spoils it (3 and 5 %).  
 - Standing: open. A slope in both halves of the book, better in abjad or Greek order than in Latin order, resting on one moved letter, found after many tries.  
+
+## Whole lines of real speech between filler, letter for letter (U, 2026-12-26)  
+Idea of the user: nothing solves the entropy problem, but the text may contain some fragments of real speech.  
+Test: `probes/odd_lines.py` (+ .out). Every line is guessed from all other pages of its hand; real speech should be much harder to guess.  
+
+| bits a sign | usual line | hardest line | planted Bavarian / Latin, mean | planted, easiest line |  
+|---|---|---|---|---|  
+| Currier A | 2.2 | 4.7 | 7.7 / 8.2 | 6.5 |  
+| Currier B | 1.9 | 4.3 | 8.6 / 9.0 | 7.1 |  
+
+- No line of 3,929 comes near the planted ones. Weakened: whole lines written letter for letter in Voynich signs.  
+- Still possible: single words or names inside a line, speech in the usual Voynich word forms, and text in Latin letters as on f116v.  
+- Hardest lines, to look at by eye: f24v.3 octhyl odchees oesearies okam chcth; f27v.6 dsho kchrrr okeedy dchschy sotchdy; f116r.31 pchallarar al ckhal rain alolfchy rpchey shfy ches ar opchekan dlr.  
+- f116r.31 is the hardest line of all B and stands on the last page of text, in front of f116v. But it opens a paragraph, and such lines are often odd (more p, f and rare forms). The lines after it are ordinary.  
