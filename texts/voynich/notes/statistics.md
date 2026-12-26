@@ -75,6 +75,21 @@ The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two sign
 
 Labels take o- more than running text does, and almost never take qo-.  
 
+## The link over the word space: which side gives way? (2026-12-26, probes/link_direction.py + .out)  
+Word = front mark (qo, o, y, none) + body + ending. Bits beyond chance (words dealt inside their page):  
+| | ending – next front mark | ending – next body | ending – first sign of the next body | front mark – body before |  
+|---|---|---|---|---|  
+| Currier A | 0.019 | 0.079 | 0.089 | 0.014 |  
+| Currier B | 0.086 | 0.134 | 0.147 | 0.062 |  
+| B, words two apart | 0.003 | 0.003 | 0.006 | 0.003 |  
+| B dealt, front marks chosen by the ending before | 0.074 | 0.002 | 0.000 | 0.018 |  
+| B dealt, endings chosen by the front mark after | 0.036 | 0.008 | 0.008 | 0.000 |  
+
+- The link is only between direct neighbours. It is not likeness inside a line.  
+- It hangs on the first sign of the next body as well as on qo-/o-. That sign alone holds as much as the whole body.  
+- Neither planted rule gives this: not "front mark chosen after the ending" (written forwards), not "ending chosen after the front mark" (written backwards).  
+- Sought in B: -r [a] 546 for 167 expected, -s [a] 182 for 27, -l [sh] 273 for 144. Avoided: -y [a] 82 for 521, -y [ch] 386 for 634. r and s before a are also the usual pairs inside words, so some of these spaces may cut one word in two.  
+
 ## The prefix follows the ending before it (2026-12-24, probes/minimal_pairs.py, minimal_pairs_slots.out)  
 qo- 󿐝󿐔, o- 󿐔, y- 󿐗 and no prefix, before one and the same stem, on the same pages. Strength of the link in standard deviations above chance:  
 

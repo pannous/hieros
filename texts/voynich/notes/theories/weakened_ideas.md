@@ -609,6 +609,12 @@ Not tested: a shift combined with several signs for one letter.
 
 Weakened: also a shift that carries over by adding up signs along the ring.  
 
+## Only qo-/o-/y- or only the ending is the joint between two words (2026-12-26, night shift)  
+Idea: the scribe fits the front mark to the ending just written, or, writing backwards, the ending to the front mark at its right. Everything else is free text.  
+Test: `probes/link_direction.py` (+ .out), no key needed; numbers in statistics.md → The link over the word space.  
+Weakened: the ending knows more about the first sign of the next body (ch, sh, d, a, k …) than about its front mark, and both planted rules leave that at about zero. So the joint is wider than the front mark.  
+Open lead: the first sign of a word, whatever it is, may belong to the joint and not to the message. Or whole words are picked to fit, or some spaces are cut inside words.  
+
 ## Currier B is Currier A with its signs moved (2026-12-26, night shift)  
 Idea: a shift that never changes inside one hand would leave no trace in turn_back.py. Then B would be A after a turn of the ring.  
 Test: `probes/a_to_b.py` (+ .out). A words are rewritten to make as many as possible B words; rules found on half of the pages, measured on the others.  

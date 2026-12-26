@@ -1,0 +1,15 @@
+                                      ending–front    A ending–next body        its first sign   B front–body before     body–body     bits beyond chance (z)
+Currier A, as it stands             0.0187 ( 20.2)        0.0792 ( 33.8)        0.0888 ( 51.0)        0.0144 (  8.8)   0.0598 ( 14.1)
+Currier A, as it stands, two apart  0.0007 (  0.7)        0.0038 (  1.5)        0.0049 (  2.2)        0.0039 (  2.2)   0.0078 (  1.7)
+Currier A, dealt, no rule          -0.0002 ( -0.2)        0.0008 (  0.3)       -0.0006 ( -0.4)        0.0011 (  0.7)  -0.0061 ( -1.5)
+Currier A, dealt, rule forwards     0.0312 ( 39.1)       -0.0036 ( -1.5)       -0.0020 ( -1.0)        0.0020 (  1.6)  -0.0010 ( -0.2)
+Currier A, dealt, rule backwards    0.0163 ( 20.0)        0.0027 (  1.3)        0.0052 (  2.9)        0.0032 (  2.2)  -0.0025 ( -0.6)
+   next body sought by an ending:  -s [a] 61 for 11, -o [r] 56 for 11, -r [a] 86 for 42, -l [d] 341 for 240, -n [cth] 88 for 46, -r [ch] 231 for 160, -y [k] 280 for 204, -o [l] 27 for 11
+   next body avoided by an ending: -y [a] 16 for 74, -y [ch] 181 for 281, -y [l] 22 for 56, -r [d] 151 for 217, -y [r] 23 for 57, -s [d] 25 for 59, -y [she] 12 for 36, -y [sh] 98 for 141
+Currier B, as it stands             0.0860 (193.4)        0.1343 (116.7)        0.1470 (158.5)        0.0616 ( 96.6)   0.0905 ( 49.3)
+Currier B, as it stands, two apart  0.0031 (  6.3)        0.0033 (  2.3)        0.0060 (  5.9)        0.0033 (  4.4)   0.0196 (  9.1)
+Currier B, dealt, no rule          -0.0004 ( -0.9)       -0.0013 ( -1.0)       -0.0007 ( -0.8)        0.0006 (  0.8)   0.0045 (  2.0)
+Currier B, dealt, rule forwards     0.0740 (199.4)        0.0015 (  1.2)        0.0004 (  0.4)        0.0181 ( 31.3)  -0.0032 ( -1.6)
+Currier B, dealt, rule backwards    0.0356 ( 84.2)        0.0084 (  7.3)        0.0081 (  9.8)       -0.0003 ( -0.4)  -0.0037 ( -1.9)
+   next body sought by an ending:  -s [a] 182 for 27, -r [a] 546 for 167, -y [k] 2152 for 1549, -l [sh] 273 for 144, -o [l] 75 for 25, -l [ch] 334 for 201, -n [ch] 388 for 245, -n [chckh] 79 for 32
+   next body avoided by an ending: -y [a] 82 for 521, -r [k] 258 for 498, -y [ch] 386 for 634, -y [sh] 246 for 455, -n [k] 414 for 599, -r [d] 60 for 151, -s [k] 23 for 80, -y [y] 10 for 55
