@@ -1,6 +1,7 @@
 # Voynich manuscript — established facts  
 
-put secondary inferences and plausible theories into beliefs.md  
+Keep the facts.md file slim!  
+put secondary inferences and plausible theories into beliefs.md and theories.md  
 
 ⚠️ one Voynich word carries too little for one whole word of a European language. About 10 bits a word, h2 about 2.2 (Latin 3.3), two or three real choices per word and the same few endings over and over. No key, shift, ring or gap count changes that. An idea that reads one word as one Latin, German or Hebrew word is not worth a run.  
 
@@ -36,16 +37,15 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - Comparisons with German start with old Bavarian.  
 
 ## The last page (f116v)  
-Four short lines, mostly in Latin letters, in a Latin and German mix. Many letters are disputed. Details: notes/prison_charm_f116v.md  
+Four short lines, mostly in Latin letters, in a Latin and German mix. Some letters are disputed. Details: notes/prison_charm_f116v.md  
 | line | common reading | what it is |  
 |---|---|---|  
-| 1 | poxleber umen putrifer | German "goat's liver", then disputed words |  
+| 1 | poxleber umen putrifer  | German "goat's liver", then disputed words |  
 | 2 | + anchiton oladabas + multas + te + … cere + portas + | a distorted Latin charm that opens prison doors; close parallels in German charm collections |  
-| 3 | six + marix + morix + vix + ahia + maria | rhyming spell words between crosses, like the healing charms around "pax nax vax"; closes with holy names |  
+| 3 | six + marix + morix + vix + ahia + maria | rhyming spell words between crosses, like healing charms around "pax nax vax"; closes with holy names |  
 | 4 | oror sheey valsch vbren so nim gaf mich o | two Voynich words (󿐔󿐃󿐔󿐃 󿐊󿐏󿐆󿐆󿐗), then German |  
 
-- **The last word of line 1 is probably putrifer, not vntzifer** (by eye on the Yale scan): the second letter is a u, the fourth an r. It belongs to Latin putris, "rotten", as in putrefy: "bringing rot". So it is probably no "decipher". Not settled: the first letter is smeared, the fourth stands on a stain, and ultraviolet images were not looked at.  
-- The page explains no Voynich word. Whether the hand that wrote the book also wrote this page is open.  
+- **The last word of line 1 is probably putrifer, not vntzifer** : the second letter is a u, the fourth an r. It belongs to Latin putris, "rotten", as in putrefy: "bringing rot". So it is probably no "decipher".  
 
 ## The text  
 - Written left to right, fluently, without clear punctuation. About 20 to 25 common signs and some rare ones.  
@@ -62,10 +62,23 @@ Four short lines, mostly in Latin letters, in a Latin and German mix. Many lette
 - Labels are rarely found again in the text beside them.  
 
 ## The f57v ring  
-- 17 single signs, written four times around, the only alphabet-like row in the book. Two places differ or are doubtful: f or p, and place 11, which looks like r but is an s-like form of its own.  
-- Ten of the signs are common in the text, the others rare. a, e, i, n, s, q, h stand outside the ring.  
+- see 17.md (and 18.md in chinese theories)  
+- 17 single signs, written four times around, the only alphabet-like row in the book. Two places differ or are doubtful:  
+- in place 9 f or p  
+- in place 12 which looks like repeat r but likely s-like form of its own  
+- Ten of the signs are common in the text, the others rare. a, e, i, n, stand outside the ring but can be explained  
+- s, q, h likely 12, 17, 16 󿐆󿐏 gallow  󿐅/󿐌	󿑀≈󿐝  󿑏≈󿐊  
+- 󿐔≈󿐐 or 󿐚≈󿐐  
+- 󿐀 i as 10  
+- 17 signs like Isidore's 17 letters, five or six lookalikes when shifted by one,  
+- 󿑩 as "L 9 Λ" right after the ninth letter,  
+- permuted weight row 1 2 4 8 16 maybe 32 still summing up to 153, 50 + 100 = 150 psalms  
+- 󿑩 as 2 times 5 in position 10  
+- much other (potential) structure and connections  
 
 ## Languages and keys, in short  
 - Replacing sign by letter gives no known language, certainly not European  
 - Cut by our Chinese split, the number of different syllables comes near Tang Chinese. The order of the syllables fits none of the dialect tables we have.  
 - No list of moon stations or star names fits the star and zodiac labels better than chance, by structure, regardless of phonetic key  
+
+DON'T jump to conclusions when baking in assumptions  

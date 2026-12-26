@@ -152,8 +152,8 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 
 ### theories.md  
 NOT FULL BELIEVS (yet?)  
-- (U) ch marks aspiration (pʰ tʰ kʰ): it ligates with p, t, k, f and is mostly word-initial.  
-- (U) chedy and shedy (and similar pairs) are variants of one word.  
+- (U) in chinese theory ch marks aspiration (pʰ tʰ kʰ): it ligates with p, t, k, f and is mostly word-initial.  
+- (U) in european chedy and shedy (and similar pairs) are variants of one word. (same distribution!)  
 - (U) Topic 2 (aiin ar al or okar …) and topics 3–5 (gok- prefix) are different dialects or keys from topics 0–1.  
 - (U) 󿐔 (EVA o) word-initially could be article or prefix, "a/ain" (󿐔󿐣 ≈ al-) or π≈β≈φ  
 - (U) The second Aries is a Capricorn drawn like a goat; the second Taurus stands for Aquarius (牛 niú mismatch); the Scorpio lizard may be the Azure Dragon 青龍 (retracted: Scorpio as lizard common in Europe)  

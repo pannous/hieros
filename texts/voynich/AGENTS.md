@@ -12,6 +12,7 @@ voynich.unicode.txt all folios in the unicode encoding (PUA)
 voynich.v101.pure.txt all folios in the v101 encoding (Not used here)  
 
 read full @facts.md when starting up and occasionally to remind yourself  
+Keep the facts.md file slim!  
 
 FACTS:  
 Whatever this document is, it is not directly a European language.  
