@@ -890,3 +890,22 @@ Test: `probes/near_phrases.py` (+ .out). Every stretch of 4 and of 6 words besid
 Weakened: a word = a letter, a letter pair or a syllable with these free forms, for a text with phrases like the Bible.  
 Not covered: words left out or put in (the stretches are laid word on word), units that do not follow the word spaces, a body that is itself chosen freely, a text without phrases (numbers, lists).  
 
+## A message in the first signs of the lines, read down the page (2026-12-26, night shift)  
+Idea: the running text is a carrier; one letter a line stands at a fixed place. It would get round the low entropy and the missing phrases. In favour: neighbouring lines avoid the same first sign, as letters in a text do.  
+Test: `probes/down_the_page.py` (+ .out, and `avoid` → `down_the_page_avoid.out`). How much does a sign tell about the one in the next line? Seven places in the line. Then the first sign again with a fairer chance level: equal signs dealt so that they meet as rarely as in the original, first lines of paragraphs left out.  
+
+| different signs only, bits above dealt | next line | two lines on |  
+|---|---|---|  
+| Voynich A | 0.081 | -0.001 |  
+| Voynich B | 0.093 | 0.007 |  
+| Latin, a letter a line, 13 signs | 0.216 | 0.084 |  
+| German recipes, the same | 0.405 | 0.121 |  
+| Bavarian, the same | 0.686 | 0.572 |  
+
+- Only the first sign of the line does it; the other six places are at or near chance.  
+- **A rule beyond "not the same sign twice" is left** (A and B alike): qo 󿐝󿐔 stands over ch 56 times (24 by chance) and over sh 50 (25), o 󿐔 over qo 126 (73), d 󿐉 over qo 122 (81). Avoided: qo over t 7 (24), y over qo 35 (62), s over ch 1 (12), s over o 20 (40).  
+- It is less than half as strong as in Latin and gone after one line, where Latin still has some.  
+- Read through the ring (own line, Isidore's next letter, letter before; down and up): 0 to 3 Latin words of 5 letters a reading, dealt pages 0.3 to 3.1. Longest: AUDITA (f88v), one among six readings. Nothing readable by eye.  
+
+Weakened: one ring letter a line, running on down the page. Open: what the rule is. It may be no more than a wish for a different look at the margin.  
+

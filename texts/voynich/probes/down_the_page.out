@@ -1,0 +1,31 @@
+bits a sign tells about the sign 1, 2, 3 lines on, above dealt (standard deviations): all pairs, different signs only; equal pairs / dealt
+4103 lines
+first sign of the line             13 signs   0.110 (26.8)   0.092 (22.1)  0.50   0.013 ( 3.2)   0.005 ( 1.1)  1.12   0.007 ( 1.6)  -0.001 (-0.2)  1.10
+    liked:   q over C 64 (22)   o over q 138 (71)   q over S 56 (25)   d over q 131 (78)   p over o 79 (45)   p over d 85 (57)   k over d 32 (17)   y over d 120 (90)   t over o 69 (47)   t over y 86 (63)
+    avoided: q over q 20 (89)   o over o 29 (83)   p over p 9 (37)   d over d 52 (93)   y over y 62 (97)   s over C 1 (13)   q over t 19 (37)   t over t 23 (42)   y over q 37 (60)   C over C 0 (9)
+second sign of the line            12 signs   0.004 ( 1.0)   0.013 ( 2.7)  0.97   0.013 ( 3.9)   0.010 ( 2.3)  1.09   0.009 ( 2.4)  -0.002 (-0.5)  1.11
+last sign of the line               9 signs   0.002 ( 0.7)   0.003 ( 0.6)  1.01  -0.002 (-0.5)  -0.005 (-0.9)  0.99   0.002 ( 0.6)  -0.000 (-0.1)  1.02
+sign before the last               17 signs  -0.005 (-1.3)  -0.002 (-0.4)  0.98   0.007 ( 1.6)   0.009 ( 1.6)  1.04   0.005 ( 1.1)  -0.000 (-0.1)  1.05
+first sign, second word            15 signs   0.012 ( 2.4)   0.001 ( 0.3)  1.08   0.012 ( 2.3)   0.010 ( 1.8)  1.02   0.009 ( 1.6)   0.006 ( 1.0)  1.04
+first sign, third word             18 signs   0.009 ( 1.7)   0.008 ( 1.5)  1.04  -0.002 (-0.3)  -0.009 (-1.6)  1.06   0.002 ( 0.4)  -0.000 (-0.0)  1.02
+last sign, first word               9 signs   0.009 ( 2.8)  -0.005 (-1.4)  1.11   0.003 ( 0.9)  -0.003 (-0.7)  1.04  -0.002 (-0.7)  -0.002 (-0.5)  1.02
+Bavarian, a letter a line          21 signs   1.127 (199.3)   1.057 (185.7)  0.25   0.829 (157.8)   0.798 (147.7)  0.37   0.663 (109.9)   0.695 (111.5)  1.33
+Bavarian, letters put together     17 signs   0.765 (169.5)   0.681 (143.5)  0.27   0.534 (108.9)   0.488 (91.4)  1.10   0.410 (85.7)   0.403 (73.5)  1.07
+German recipes, a letter a line    21 signs   0.780 (139.5)   0.741 (129.4)  0.44   0.341 (53.7)   0.332 (52.3)  0.60   0.183 (30.4)   0.189 (29.2)  1.30
+German recipes, letters put together 16 signs   0.634 (141.0)   0.589 (126.8)  0.38   0.250 (53.1)   0.241 (49.7)  0.73   0.130 (26.8)   0.131 (25.7)  1.28
+Latin, a letter a line             20 signs   0.433 (91.3)   0.393 (80.3)  0.35   0.148 (27.0)   0.142 (24.6)  0.92   0.048 ( 8.9)   0.044 ( 7.7)  0.91
+Latin, letters put together        17 signs   0.299 (75.1)   0.273 (65.9)  0.49   0.100 (22.5)   0.095 (19.6)  0.88   0.033 ( 7.4)   0.031 ( 6.3)  0.93
+
+longest Latin words in the first signs, read through the ring (page); number of words found, in brackets in dealt pages
+own line, down the page: 2 (0.3)  AUDITA f88v, AUDIT f88v
+    f1r MPPPPBTDDTBPDDPTTDPBTUTD  f1v ITDDMUABPO  f2r IDAUBPPIDATBP  f2v IIBPIDDU  f3r OTBPATBTPTMBAUOBPMBT  f3v IDBATBOTTBPBPD
+own line, up the page: 3 (0.3)  UADAM f82r, UACUA f78v, UACUA f78v
+    f1r DTUTBPDTTPDDPBTDDTBPPPPM  f1v OPBAUMDDTI  f2r PBTADIPPBUADI  f2v UDDIPBII  f3r TBMPBOUABMTPTBTAPBTO  f3v DPBPBTTOBTABDI
+Isidore's next letter, down the page: 2 (0.9)  UERBA f84v, NECUE f101r
+    f1r NRRRRCUEEUCREERUUERCUAUE  f1v LUEENABCRP  f2r LEBACRRLEBUCR  f2v LLCRLEEA  f3r PUCRBUCURUNCBAPCRNCU  f3v LECBUCPUUCRCRE
+Isidore's next letter, up the page: 0 (0.7)  
+    f1r EUAUCREUUREERCUEEUCRRRRN  f1v PRCBANEEUL  f2r RCUBELRRCABEL  f2v AEELRCLL  f3r UCNRCPABCNURUCUBRCUP  f3v ERCRCUUPCUBCEL
+the letter before, down the page: 2 (3.1)  COLLO f75r, CAUSA f3v
+    f1r LOOOOASCCSAOCCOSSCOASTSC  f1v GSCCLTUAON  f2r GCUTAOOGCUSAO  f2v GGAOGCCT  f3r NSAOUSASOSLAUTNAOLAS  f3v GCAUSANSSAOAOC
+the letter before, up the page: 3 (2.6)  UACUA f49v, SALUA f22r, CANAN f104r
+    f1r CSTSAOCSSOCCOASCCSAOOOOL  f1v NOAUTLCCSG  f2r OASUCGOOATUCG  f2v TCCGOAGG  f3r SALOANTUALSOSASUOASN  f3v COAOASSNASUACG
