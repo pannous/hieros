@@ -813,4 +813,12 @@ Test: `probes/hidden_key.py` (+ .out). Each line is turned back word by word; st
 | Voynich B, best of all | 4627 | 6133 | 0.71 more |  
 
 In all 64 Latin and Bavarian texts the true factor and extra come out exactly. In all 128 Voynich combinations every shift makes the words more varied, and in the best ones our ring does worse than the best of 12 dealt rings.  
-Weakened: a carried-over shift along the ring, also with a hidden key letter. Not covered: a key running on over the line end, a free (not regular) table from letter to step, several signs for one letter, words cut or joined at will.  
+This first round takes for granted that every line starts without a shift. If the start is unknown and the key letter itself moves, it is blind.  
+
+**The shift runs on through the page, start unknown** (same night, `hidden_key.py pages` and `starts`, + .out). Every test text starts each page with another step.  
+- Key letter stands still while others move: found in all Latin and Bavarian texts with Isidore's step.  
+- Key letter moves too: "pages" misses it; "starts" searches the first step of every page as well and finds Isidore's step in all 16 test texts (Latin, all letters: 3484 to 4163 different words → 1984).  
+- Voynich A and B: no gain anywhere. Best of "pages" 0.78 bits a word more, best of "starts" 1.31 more.  
+- Still blind: steps of 3 x the letter with an unknown start are found in only 2 of 16 test texts, because a wrong start then runs away. So this round speaks for steps like Isidore's (letter + a fixed number), not for multiples.  
+
+Weakened: Isidore's step carried from word to word along the ring, with a hidden key letter, within the line or through the page. Not covered: multiples with an unknown start, a free (not regular) table from letter to step, several signs for one letter, words cut or joined at will.  
