@@ -130,24 +130,28 @@ def stroke_line(words, shifters, forward, alphabet):
     return read
 
 
-def ending_key_line(words, direction):
+def ending_key_line(words, direction, first_only=False):
     """Tabula along the ring: the last ring letter of the word before is the key; every ring letter of this word moves
     back (or on) by that key's place, like Augustus' shift but with the step set by the previous ending."""
     read, key = [], 0
     for word in words:
         letters = [RING_LETTERS.get(sign, STROKE_SIGNS.get(sign, "")) for sign in GLYPH.findall(word)]
-        read.append("".join(shifted(x, direction * key, ISIDORE_LATIN) for x in letters if x))
+        letters = [x for x in letters if x]
+        moved = next((i for i, x in enumerate(letters) if x in ISIDORE_LATIN), len(letters)) if first_only else None
+        read.append("".join(shifted(x, direction * key, ISIDORE_LATIN) if moved in (None, i) else x
+                            for i, x in enumerate(letters)))
         key = next((ISIDORE_LATIN.index(x) + 1 for x in reversed(letters) if x in ISIDORE_LATIN), key)
     return read
 
 
 def ending_keys(lines):
-    for direction, label in ((-1, "back"), (1, "on")):
-        for pen, turn in DIRECTIONS.items():
-            print(f"\n### previous word's last ring letter shifts this word {label} by its place, {pen}")
-            for folio, _ in SAMPLES:
-                for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
-                    print(f"  {page}.{number:<3} {' '.join(ending_key_line(turn(line), direction))}")
+    for first_only, what in ((False, "this word"), (True, "only this word's first ring letter")):
+        for direction, label in ((-1, "back"), (1, "on")):
+            for pen, turn in DIRECTIONS.items():
+                print(f"\n### previous word's last ring letter shifts {what} {label} by its place, {pen}")
+                for folio, _ in SAMPLES:
+                    for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
+                        print(f"  {page}.{number:<3} {' '.join(ending_key_line(turn(line), direction, first_only))}")
 
 
 def strokes():
