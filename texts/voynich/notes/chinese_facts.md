@@ -1,21 +1,21 @@
-# Chinese facts
+# Chinese facts  
 
-# Theories
-./notes/theories/eighteen_chinese.md strong resonance with 4 * 18 * 5 ring 
-./notes/theories/chinese_sino_tibetan.md
+# Theories  
+./notes/theories/eighteen_chinese.md strong resonance with 4 * 18 * 5 ring  
+./notes/theories/chinese_sino_tibetan.md  
 
 - Cut by our Chinese split, the number of different syllables comes near Tang Chinese. The order of the syllables fits none of the dialect tables we have.  
 
-# DON'T jump to conclusions when baking in assumptions
+# DON'T jump to conclusions when baking in assumptions  
 
-## Word length in syllables (read_aloud.py reading, 2026-12-21)
+## Word length in syllables (read_aloud.py reading, 2026-12-21)  
 - Average 1.54 syllables per word: 60 % one, 30 % two, 8 % three, 2 % four or more. Longer on paragraph-first lines (1.74, 24 % hapax), first words of a line (1.78) and labels (1.93, 37 % hapax)  
-## Voynich words against Chinese units (probes/syllable_ideas.py, 2026-12-21)
+## Voynich words against Chinese units (probes/syllable_ideas.py, 2026-12-21)  
 - Immediate repetition of a word within a line 0.87 %; 西遊記: same character twice 0.92 %, same toneless Mandarin syllable 1.18 %. Voynich repetition is ordinary for Chinese  
 - Token coverage of the top 10 / 50 / 100 types: Voynich words 12 / 32 / 42 %, Chinese characters 11 / 30 / 42 %, toned syllables 12 / 35 / 51 %, toneless syllables 16 / 49 / 70 %. Voynich words follow characters, not toneless syllables: the spelling keeps as many units apart as the characters do  
 - One-syllable words (60 % of tokens, read_aloud.py): 1,532 spellings, 1,291 readings; top 50 / 100 readings cover 60 / 77 % (toneless Mandarin 49 / 70 %): a few very frequent syllables (oir = ol 󿐔󿐚 / or 󿐔󿐃, nian = daiin 󿐉󿐐󿐀󿐀󿐁, tɕəŋ = chedy 󿐌󿐏󿐆󿐉󿐗) carry more of the text than any Chinese syllable does  
 
-# ENTROPY
+# ENTROPY  
 The H1 and H2 entropy rule out all non-tonal languages for good. (Stop trying them!)  
 
 H1 and H2 entropy fit known Chinese dialects well, but other structure does NOT:  
@@ -30,7 +30,7 @@ Chinese read in Hakka	+0.011
 
 
 
-## Where m- could be (2026-12-21)
+## Where m- could be (2026-12-21)  
 - No separate sign. The unread syllable-opening signs x 23, g 19, v 11, n 5, j 2, z 2 and b 0, plus m 󿐄 at the start (35) or before a vowel inside a word (58), make about 0.4 % of syllables. Chinese m- needs 3–4 %.  
 - Against the Chinese average, d 󿐉 is 6 points too frequent as a syllable start and l 󿐚 3.5 points; p, t, f and the vowel start are too rare.  
 - Endings of one-syllable words decide between them. m- syllables never end in -m, and they often end in -n:  
@@ -46,7 +46,7 @@ Chinese read in Hakka	+0.011
   Chinese figures: Mandarin, Cantonese, Late Middle Chinese.  
 - d's endings look like a mixture of n- and m-; l looks like plain l-. daiin alone (798 tokens) carries much of d's -n.  
 
-## Benched gallows against Chinese aspirates (from "Benched gallows against plain gallows" in facts.md)
+## Benched gallows against Chinese aspirates (from "Benched gallows against plain gallows" in facts.md)  
 - How common each benched form is beside its plain gallows, against the share of aspirated stops in Chinese (西遊記, 200 000 characters):  
 
   | place | Voynich | Mandarin | Cantonese |  
@@ -58,7 +58,7 @@ Chinese read in Hakka	+0.011
 
   The Voynich order t > p > k is the Cantonese order. Mandarin has k ≈ t > p. The Voynich rates are about half the Cantonese ones.  
 
-## ch 󿐌󿐏 as aspiration: onset fit (the p/f + ch counts stay in facts.md)
+## ch 󿐌󿐏 as aspiration: onset fit (the p/f + ch counts stay in facts.md)  
 - Onset fit, half-L1 against five varieties (Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese, Tang):  
 
   | reading of ch at a word start | mean | Cantonese |  
@@ -69,7 +69,7 @@ Chinese read in Hakka	+0.011
 
   Read as pure aspiration, the Chinese affricates ts/tɕ/tʂ (17–25 % of syllables) are left without a sign.  
 
-## Where the plain affricates could be (probes/affricate_slots.py, 2026-12-21)
+## Where the plain affricates could be (probes/affricate_slots.py, 2026-12-21)  
 Syllable onsets (every syllable, not only word starts) against 西遊記 initials, plain and aspirated apart:  
 
 | sign | Voynich | Mandarin | Cantonese |  
@@ -97,7 +97,7 @@ Syllable onsets (every syllable, not only word starts) against 西遊記 initial
   The breathy map halves the Mandarin distance and wins in all three. It was chosen after seeing the shares, so it has one fitted degree of freedom. What remains off: d 11.7 % against n + m 5.9 %, l 8.9 against 5.7 %, p + f 4.1 against 7–9 %.  
 - The clusters tsh 󿐣󿐍󿐏 (151 words at the start), dsh 󿐉󿐍󿐏 (138) and ksh 󿐢󿐍󿐏 (164) could spell ts/dz/tɕ. Together they are 1.2 % of words, too few to carry the plain affricates.  
 
-## Coda variants from the zodiac loans (probes/coda_variants.py, 2026-12-21)
+## Coda variants from the zodiac loans (probes/coda_variants.py, 2026-12-21)  
 Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265.  
 
 | variant | mean | note |  
@@ -122,13 +122,13 @@ Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265
 
   With -l and -r read as open endings, the EVA codas match Mandarin almost exactly: open 64.2 % against 63.7, N 15.4 against 18.5, NG 17.8 against 17.1. With one of them read as the entering stop, they match the southern varieties and Tang at about 0.10.  
 
-## Final y 󿐗 as -i (2026-12-21)
+## Final y 󿐗 as -i (2026-12-21)  
 - EVA words ending in y but not dy: 22.8 % of all words. Before the y: ey 5.5 %, eey 4.5 %, ch/sh/benched + y 5.7 %, ky 1.9 %, ly 1.3 %, ty 1.1 %; ay and oy are almost absent.  
 - Syllables of 西遊記 that end in -i/-y (vowel i and glide together): Mandarin 22.2 %, Cantonese 21.1 %, Sino-Korean 18.4 %, Sino-Vietnamese 15.7 %.  
 - Glides alone (ai, ei, ui, oi …): Mandarin 7.7 %, Cantonese 14.4 %.  
 - So final y as -i matches the Mandarin and Cantonese share to within 1–2 points. The ᵑ reading had no such match (-dy already takes the whole -ng share, 17.8 % against 17.1–17.7 %).  
 
-## Cardinal directions (2026-12-21)
+## Cardinal directions (2026-12-21)  
 Candidate spellings under the current key; sky = zodiac, cosmological and astronomical pages (11.6 % of all tokens).  
 
 | Chinese | spelling | tokens | on sky pages |  
@@ -148,7 +148,7 @@ Candidate spellings under the current key; sky = zodiac, cosmological and astron
 - Direction words next to each other (probes/directions.py; each page's words shuffled among its lines, 1,000 times): Chinese pairs directions constantly (東南, 西北, 東西, 南北), so direction syllables should neighbour each other. They do not. 東南 11 vs 9.5, 西北 19 vs 19.0, 南北 8 vs 6.4, 東西 12 vs 18.3 (below chance); all pairs 137 vs 141. Lines with ≥ 3 different directions: 107 vs 122. The one surplus, 東中 33 vs 21.8 (p 0.014), is the k/t twin habit (okedy next to otedy), not directions.  
 - Syllable spellings used: 東 t + əŋ/oŋ/uaŋ (otedy, oteedy, tedy …), 南 nᵈ + an/am/uan (dain, dam, dan), 西 s/ʂ + (ə/e)iᵝ (shey, sheey, shy), 北 p(ʰ) + (ə)iᵝ (opchey, cphy, opy), 中 k + əŋ/oŋ/uaŋ (okedy, okeedy, keedy).  
 
-## Swapping the onset signs (2026-12-22, probes/onset_permutations.py)
+## Swapping the onset signs (2026-12-22, probes/onset_permutations.py)  
 All 10! = 3.6 million one-to-one maps of the onset sign groups (k t p f ch sh/s d l r y) to consonant classes, each word read as one syllable (onset × coda), against 200k characters of 西遊記 in five varieties.  
 
 | variety | current map: joint distance (rank of 3.6 M) | best map | pairing gain current / best / codas shuffled |  
@@ -161,13 +161,13 @@ All 10! = 3.6 million one-to-one maps of the onset sign groups (k t p f ch sh/s 
 
 - Our map is in the best 0.01–0.6 % of all maps, but the winners differ by variety and scramble classes (Mandarin best: k = TS, t = S, ch = T, sh/s = K). Dozens of maps tie within 0.002: frequencies alone cannot tell k, t, p apart.  
 - Which onset goes with which ending carries no Chinese signal under any map (pairing gain ≈ 0, same as with endings shuffled among words).  
-## Swapping the gallows by meaning (2026-12-22, probes/stop_permutations.py)
+## Swapping the gallows by meaning (2026-12-22, probes/stop_permutations.py)  
 Frequencies cannot tell k 󿐢 t 󿐣 p 󿐡 f 󿐠 apart, so each of the 24 assignments to the classes K T P F was scored by whether 28 expected words, fixed before looking (sky 天斗東宮光北度極道, herbal 根莖皮苦甘毒治主枝節子, bio 腹胎體骨肚頭膽胞), land in their section (one-syllable words; onset + coda class).  
 - No assignment works: best mean log2 enrichment −0.03 (k = F, f = K: driven by the rare, herbal-heavy f), current map 15th of 24 (−0.28). Chance is 0.  
 - The 天 test per gallows (same frame, sky share; base 11.6 %): oteey 30 % vs okeey 15 %; otody 61 % vs okody 71 %; oteody 51 % vs okeody 33 %. The sky lean belongs to the o-…(e)ody frame with either k or t; p and f hardly occur in these frames.  
 - (C) Lead, found after looking: oteody/oteeody 󿐔󿐣󿐆󿐔󿐉󿐗 stand in the circle text of 7 of the 12 zodiac pages (f70v1, f70v2, f71r, f72r3, f72v1, f72v3, f73v): 18 of 53 tokens = 34 % on zodiac pages, base 3.4 % (10×). okeody/okeeody: 16 %. With k and t swapped, oteody = koŋ = 宮 gōng "house, palace", the word every Chinese zodiac sign name ends in (白羊宮, 金牛宮 …). With the current map it is toŋ (東 / 同 / 通).  
 
-## Two-consonant words and compounds (2026-12-22, probes/expected_words.py)
+## Two-consonant words and compounds (2026-12-22, probes/expected_words.py)  
 32 items fixed before looking (-m words in two spellings, herbal formulas, recipe weights and forms, sky compounds, bath words), each under the current map and with k ↔ t swapped; share in the expected section, one-sided binomial.  
 - p < 0.05: 4 of 32 under either map (chance 1.6). Hits: 煎 jiān "decoct" = kaiin 󿐢󿐐󿐀󿐀󿐁 in recipes 48 % (base 37 %, p < 0.001; with k↔t, taiin 54 %); 湯 tāng = tedy in bio 39 % (base 16.5 %; with k↔t, kedy 49 %) but not in recipes (32 % vs 37 %); 宮 = (o)ke(e)ody on sky pages (the earlier lead, not independent); 寒 hán = chain in herbal 58 % (11/19, p 0.037).  
 - kaiin and -edy are Currier-B words, and B fills the bio and recipe pages: these hits are likely the language split, not meaning.  
@@ -175,7 +175,7 @@ Frequencies cannot tell k 󿐢 t 󿐣 p 󿐡 f 󿐠 apart, so each of the 24 ass
 - -m words: kam 42 % herbal (n.s.), dam 9 % sky, -m as -n fails; ɣɛm, sim, dem do not occur.  
 - Rerun under all 24 gallows maps (user: the spellings were written for the current map), open syllables allowed the -l/-r mark (道 = to/tol/tor …): every gallows map gives 2–4 hits of 32; the current map is among the best (4). The compounds stay absent under every map: 性寒 0, 太陽 0, 太陰 0, 溫泉 0, 冬至 ≤ 1, 子宮 ≤ 1, 主治 ≤ 3, 北斗 ≤ 3, 月經 ≤ 3, 味苦 ≤ 5, 黃道 ≤ 5 tokens in 37k words. In a Chinese herbal 主治 would stand in nearly every entry.  
 
-## Key fitted by sequence, judged on held-out pages (2026-12-22, probes/key_fit.py)
+## Key fitted by sequence, judged on held-out pages (2026-12-22, probes/key_fit.py)  
 A many-to-one key (Voynich unit → one sound letter of the language, word break allowed) fitted on the odd pages by a letter-trigram model of each language, scored on the even pages as the likelihood of the Voynich units themselves (trigram bits of the mapped text + bits to recover each unit from its letter). Models: 西遊記 read in five Chinese varieties (Unihan), Caesar (Latin), Arabic and Hebrew Wikipedia articles on astronomy, medicine, alchemy and Kabbalah. Calibration: 紅樓夢 and the second halves of the alphabetic texts, disguised by random substitution, solved the same way.  
 
 | text solved | Mandarin | Cantonese | Sino-Korean | Sino-Viet | Tang | Latin | Arabic | Hebrew |  
@@ -197,7 +197,7 @@ A many-to-one key (Voynich unit → one sound letter of the language, word break
 - Assumption: one Voynich unit = one sound letter (EVA units with ch, sh, qo, iin, dy, ee, eo as units). A verbose or otherwise re-segmented spelling could hide any language from this test alike.  
 - Rerun with a faster exact fitter (each unit takes its best letter, all letters weighed at once; 47 s): the table repeats within 0.05 bits on the calibration rows, but the Voynich row wanders by ±0.1 between runs (Latin 3.71 → 3.86, then Hebrew best at 3.78). Voynich differences below ~0.15 bits are noise.  
 
-### Same test with our reading built in (2026-12-22, `key_fit.py --segment syllables`; user: use the o- article, the combining vowels and ng)
+### Same test with our reading built in (2026-12-22, `key_fit.py --segment syllables`; user: use the o- article, the combining vowels and ng)  
 Every language cut into syllables of onset + rime with a break after each. Voynich by read_aloud: o-/qo-/q- before an onset is the article and stands as its own word (󿐔󿐣󿐐󿐀󿐀󿐁 otaiin → `o- · t =ian`); edy/eedy/ody/aiin/ain/g and dy after a consonant are one rhyme (󿐢󿐆󿐆󿐉󿐗 qokeedy → `qo- · k =uaŋ`); ch after a consonant aspirates it; final y/l/r/m/iin/d are codas. Chinese as initial + final (莊 zhuang → `zh =uang`), with the function characters 之 其 而 以 於 也 者 的 了 是 as one unit each, a slot for the article; Latin, Arabic, Hebrew as consonants + vowel-with-following-consonants. Every model and solved text cut to the same 66 most frequent units (the smallest inventory), the rest pooled. A first run that split Arabic ال al- off as an article twin and let Arabic/Hebrew/Latin keep 200 units against Mandarin's 56 favoured Arabic by 0.09–0.13 bits in three seeds; equalizing (user) halves that lead.  
 
 | text solved | Mandarin | Cantonese | Sino-Korean | Sino-Viet | Tang | Latin | Arabic | Hebrew | profile r with Voynich |  
@@ -219,14 +219,14 @@ Every language cut into syllables of onset + rime with a break after each. Voyni
 - Under the Mandarin key o- = 是- (the copula/demonstrative slot) and qo- = the rime -er (兒/二/耳 in 西遊記); curious, not evidence.  
 - Letter mode with the same equal-inventory rule (23 units each): Voynich 3.72–3.94, Hebrew/Arabic/Korean/Tang tied at the top (3.72–3.74), Mandarin and Cantonese worst; profile r Arabic +0.56, Hebrew +0.58, Mandarin −0.64, Cantonese −0.74.  
 
-## Key fit on medical classics, whole syllables, hidden characters (2026-12-22)
+## Key fit on medical classics, whole syllables, hidden characters (2026-12-22)  
 - **Chinese trained on 黃帝內經**, calibrated on 傷寒論 + 神農本草經 (zh.wikisource; `key_fit.py --chinese technical`; user: a herbal may not score well against novels). Syllable mode: every disguised text, all five Chinese varieties included, picks its own language. Voynich: Arabic 3.224, Sino-Vietnamese 3.259, Latin 3.271, Cantonese and Sino-Korean 3.305, Mandarin 3.361, Hebrew 3.287, Tang 3.391. Against the novel-trained models the Chinese columns gained 0.08–0.12 bits (Mandarin −0.11, Sino-Vietnamese −0.12; Tang +0.05) while Latin, Arabic, Hebrew moved ≤ 0.02 and disguised Latin got worse under the medical Chinese models (Mandarin 3.37 → 3.47). The gap to the best language shrank from 0.12 to 0.035 bits, inside the seed noise: a tie, not a win. Profile r with Mandarin −0.90 → −0.50, with Arabic +0.90 → +0.54. Letter mode: Tang 3.705, Arabic 3.707, Latin 3.750, the rest 3.80–3.91; changes against the novels within the ±0.1 noise.  
 - **Southern readings and Old Mandarin, three seeds** (user: which variety; `key_fit_varieties_seed{1,2,3}.out`; Old Mandarin approximated as Mandarin with -n back to -m where Tang has -m: 三 sam, 心 xim, 南 nam, 本 ben). Voynich, seeds 1/2/3: Arabic 3.215/3.218/3.211 (best every time), Latin 3.278/3.272/3.277, Sino-Vietnamese 3.264/3.298/3.301, Hebrew 3.28–3.30, Cantonese 3.31–3.35, Sino-Korean 3.32–3.35, Old Mandarin 3.37–3.39, Mandarin 3.38–3.39, Tang 3.39–3.40. No Chinese variety pulls ahead: the southern readings with -p/-t/-k/-m (Sino-Vietnamese first) are the best Chinese, 0.05–0.09 bits behind Arabic; restoring -m to Mandarin does not help. (U) The Arabic lead is not pursued: Arabic is ruled out by its h2 (3.60 against Voynich 2.21) and by the Voynich word structure; a small key-fit lead does not outweigh that. Calibration: every text picks its own language except that Mandarin and Old Mandarin take each other (they differ only in -m).  
 - **Whole syllables** (each Voynich syllable one unit onto whole syllables of the language; `--segment whole`): fails its calibration, also after leaving out the abjads (300 types cover only 52–64 % of them) and adding a frequency-rank start: every disguised Chinese text picks Tang. The key search cannot handle 300 units; no reading of the Voynich row.  
 - **Hidden characters, phonetics learnt** (probes/hidden_characters.py; user: we don't know the phonetics of the time): an HMM over the 1,000 most frequent characters of 黃帝內經 (bigram transitions), each character's Voynich syllable learnt by EM on the odd pages, scored on the even pages. Fails its calibration: Chinese spelled through Mandarin readings loses 0.38 bits against plain syllable frequencies (overfitting: 300,000 spelling probabilities from 23,000 syllables), while Latin gains 0.54. The reason it cannot work: whole Chinese syllables carry almost no order information at this size; the Mandarin-spelled text's own bigram model is worse than its unigram (7.57 vs 7.47 bits), Latin's is 1.37 bits better, Voynich's 0.48 better. What tells Chinese apart in the working tests is inside the syllable (which rime goes with which initial), and that needs the phonetics; take the phonetics away and the order of whole syllables is too weak a signal for 38,000 words.  
 - Voynich syllables (as we cut them) are more predictable from their neighbour than Chinese syllables are (0.48 bits vs none), though the article o-/qo- before an onset is part of that.  
 
-## Numbers, planets, body and plant words by section (2026-12-21)
+## Numbers, planets, body and plant words by section (2026-12-21)  
 - **Numbers** under the current key: 一 y (295), 二 ar/or (397/378; also "and", 而 ér is its homophone), 三 sain/saiin (62/119), 四 sy/shy, 五 o (193), 六 ol (552), 七 chy (145, ch = q), 八 pa (none), 九 ko/keo (13), 十 shy/shey. Pairs of these words come at most 2.3× their expected rate (or+ar 9 against 3.9). Short words in general cluster with short words, so this is no number signal.  
 - **Section words** (herbal = H+P 35.3 %, bio 16.5 %):  
   - cho 󿐌󿐏󿐔 (草 cǎo "herb") 68 % herbal; chain 󿐌󿐏󿐐󿐀󿐁 (花 huā) 58 % herbal (19 tokens). But every ch-o word leans the same way (chol 67 %, chor 84 %, chody 63 %): this is the Currier A spelling of the herbal pages, not meaning.  
@@ -234,7 +234,7 @@ Every language cut into syllables of onset + rime with a break after each. Voyni
   - kain 󿐢󿐐󿐀󿐁 (根 gēn "root"): 6 % herbal, the opposite of the prediction.  
 - **f67r2** (12 sectors, 12 moon or planet faces, red outer ring): 7 of the 12 red items start with y- (ykshy, ykecho, ykeody, ykchy, ykar, ykees …). Word-initial y is rare elsewhere (y- opens 2.9 % of syllables). Middle Chinese 月 "moon, month" is ŋjwot, and y = ŋ-: possibly a month word in front of each sector. Lead, not tested.  
 
-# Facts about Marco Polo
+# Facts about Marco Polo  
 see ./notes/theories/marco_polo.md  
 Pietro d'Abano (a spa town) was a physician-astrologer in Padua and met Marco Polo in Venice around 1300–1303. In his Conciliator (a book reconciling medical and philosophical opinions) he records Polo's descriptions, outside "Il Millione".  
 Polos passed through Persia and stayed in Tabriz around 1293–94. That is the court where Rashid al-Din later had Chinese medicine translated. Giovanni Dondi, who built the astrarium (an astronomical clock), wrote on Abano's district's hot springs.  
@@ -246,7 +246,7 @@ Teachers and informants after the Polos would most likely be from there.
 Marco claims long stays in the south: Hangzhou (Quinsai), Yangzhou, Fujian. These are Wu and Min areas, not northern Mandarin.  
 
 
-## Position of the signs, Chinese reading (table in facts.md)
+## Position of the signs, Chinese reading (table in facts.md)  
   The stops and affricates (gallows, ch, sh) almost never end a word; the endings are y, m, iin/in, r, l and partly s. That is the Chinese pattern (stop initials; codas -i, -n, -ŋ, -m and, in the south, l/r-like stops), and it holds for every swap among k/t/p.  
 The commonest 400 cover 93.3 %, 1,300 cover 98.7 %. 68 % of the words have one syllable, 26 % two, 5 % three or more. As many syllables of Chinese medical texts: Tang 1,063 different (400 cover 93.7 %), Cantonese 867 (95.6 %). The same words cut at random: 4,890 (81.7 %). Limits: 12 % of the pieces are a bare l, y, s or ch without a vowel; if these stay with their neighbour there are 3,793 different (84.2 %). Pieces without a vowel are normal in Chinese (user: zi, shi): in Mandarin readings of medical texts si/shi 2.7 %, zi/zhi 5.4 %, ci/chi 1.2 %, er 1.9 % of all syllables; a bare s makes up 2.8 % of ours. Where they stand: s last 70 %, alone 26 %; l first 61 %, middle 31 %; y first 82 % (that is the front mark y-, no syllable); ch first 97 %, often before a second bench (chckhy, chcthy). A piece tells 0.41 bits about the next (random cuts 0.28, Chinese 0.9 to 1.0).  
 

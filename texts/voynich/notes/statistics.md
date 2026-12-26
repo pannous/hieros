@@ -1,5 +1,5 @@
 # Statistics of signs and words (already measured, do not count again)  
-Summary: facts.md; Chinese: ../chinese.md and chinese_facts.md; cipher: cipher_facts.md  
+Summary: facts.md; Chinese: chinese_facts.md; cipher: cipher_facts.md  
 
 How much a word tells about the next one (above chance inside the page, `probes/free_spellings.py`): Voynich A 0.05 bits, B 0.11; after the best merging of signs 0.15 and 0.27. Latin syllables 1.0, Bavarian syllables 0.8, Latin whole words 0.16, Bavarian whole words 0.44.  
 

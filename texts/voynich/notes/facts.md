@@ -24,7 +24,7 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 | words by section | sections.md, notes/section_words.md |  
 | f57v ring | notes/f57v_ring.md, 17.md |  
 | zodiac and sky pages | notes/zodiac.md |  
-| Chinese and dialects | chinese.md, notes/chinese_facts.md |  
+| Chinese and dialects | notes/chinese_facts.md |  
 | ciphers | notes/cipher_facts.md |  
 | magic names, f116v charm | notes/holy_names.md, notes/prison_charm_f116v.md |  
 | ideas tested and weakened | notes/theories/weakened_ideas.md |  
@@ -67,7 +67,7 @@ Four short lines, mostly in Latin letters, in a Latin and German mix. Some lette
 - in place 9 f or p  
 - in place 12 which looks like repeat r but likely s-like form of its own  
 - Ten of the signs are common in the text, the others rare. a, e, i, n, stand outside the ring but can be explained  
-- s, q, h likely 12, 17, 16 󿐆󿐏 gallow  󿐅/󿐌	󿑀≈󿐝  󿑏≈󿐊  
+- 󿑏≈󿐊 s, 󿑀≈󿐝 q 󿐅/󿐌 ch/ḫ likely 12, 17, 16 󿐆󿐏 gallow h (aspiration in chinese)  
 - 󿐔≈󿐐 or 󿐚≈󿐐  
 - 󿐀 i as 10  
 - 17 signs like Isidore's 17 letters, five or six lookalikes when shifted by one,  
