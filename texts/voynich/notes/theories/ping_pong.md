@@ -1283,6 +1283,15 @@ Probe: probes/zodiac_drift.py + .out. The main session saw the endings change af
 - The early labels are rarer shapes. They stand nearer to other labels than to running text (55 against 40 %), but no nearer than to the ring text. Even the other labels match the late list better (66 against 55 %), so there is no shared "label language" (main session's objection, accepted). The early list is a stock of its own. Special names are one possible reason; that is not shown.  
 - Shared by both sessions: one stock of words runs through all the ring text; only the label lists pick another part of it after Cancer.  
 
+## f116v "vntzifer": vermin or "decipher"?  
+
+- The user's idea: vntzifer = entziffer, so the page would explain how to decipher the script, with the Latin spell as an example.  
+- For vermin: "untzifer" is an attested spelling of Ungeziefer, in the Kuchenmeisterei of 1497; "untziber" is 15th century; "unzifer" is also used for parasites inside the body, which suits "leber innen". https://www.dwds.de/wb/dwb/ungeziefer · https://www.dwds.de/wb/etymwb/Ungeziefer  
+- Against decipher: the verb "entziffern" is first attested in 1673, and for reading coded text only in 1750. https://www.dwds.de/wb/dwb2/entziffern  
+- Left open: the noun "Ziffer" is in German from about 1400; its secret-writing sense is attested by 1577. https://www.dwds.de/wb/dwb/ziffer  
+- "so nim" (then take) is the usual wording of a recipe. The letters of vntzifer are themselves disputed (putrifer, k..pfer, and others).  
+- Still useful: the last line sets two Voynich words (aror/oror sheey) directly before German ones. Candidate only: they name the thing the German recipe is about.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
