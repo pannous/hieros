@@ -217,3 +217,12 @@ The test was common knowledge: real balsam makes goat's milk curdle.
 - Swiss forms that hide the name keep the o: Botz, from "Gotts". https://www.idiotikon.ch/wortgeschichten/gott  
 - **The hidden God may stand in line 1 instead:** pox leber as the oath "God's liver". Niklaus Manuel, Switzerland 1528: "sommer boxleber" = "so mir Gotts leber hilfe". Nuremberg 1525: "Das euch pox leber schend". Vienna 1449: Ebendorfer complains of pox oaths, without liver.  
 - Against: poxleber is also plain buck's liver, in the town law of Kitzbühel 1503 and an Augsburg fishing book of 1518. All exact examples are later than the vellum. Collected in https://www.voynich.ninja/thread-6088.html (originals not checked).  
+
+### "[furor sheng?] burn, so take me, Spirit, to yourself" (U, pure speculation by the user, 2026-12-26; parallels by C)  
+- **A real prayer has the same thought:** "Ure igne Sancti Spiritus renes nostros et cor nostrum, Domine", burn our kidneys and heart with the fire of the Holy Spirit. In the Sarum and Roman missals; age of the prayer not checked. https://sarum.neocities.org/  
+- **sengen fits as a word:** a Latin glossary (Diefenbach) has Latin urere = "swelen, senghen", the verb of that prayer (Low German or Dutch form). The noun "sengi", scorching, stands in Des Teufels Netz, a Lake Constance poem of about 1414-1420 (there: scorched vines). https://www.dwds.de/wb/dwb/sengen  
+- sheey 󿐊󿐏󿐆󿐆󿐗 as "seng" needs the final y 󿐗 to be n or ng. That comes from our Chinese key, so it is no independent support.  
+- furor is rage, not fire. aror, the other reading on the scan, is closer to Latin ardor, "blaze", but the d is missing.  
+- Against: sheey is spread evenly through the whole book (function_words.md). A word for scorching should gather in some places.  
+- Against: gas still lacks the i and t of Gaist, and "to yourself" is not in the letters (mich o = mich an, "accept me").  
+- Status: idea, not a reading. It would gain if a German or Latin charm with ardor / ure and "nim mich an" turned up.  
