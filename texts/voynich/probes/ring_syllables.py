@@ -130,6 +130,26 @@ def stroke_line(words, shifters, forward, alphabet):
     return read
 
 
+def ending_key_line(words, direction):
+    """Tabula along the ring: the last ring letter of the word before is the key; every ring letter of this word moves
+    back (or on) by that key's place, like Augustus' shift but with the step set by the previous ending."""
+    read, key = [], 0
+    for word in words:
+        letters = [RING_LETTERS.get(sign, STROKE_SIGNS.get(sign, "")) for sign in GLYPH.findall(word)]
+        read.append("".join(shifted(x, direction * key, ISIDORE_LATIN) for x in letters if x))
+        key = next((ISIDORE_LATIN.index(x) + 1 for x in reversed(letters) if x in ISIDORE_LATIN), key)
+    return read
+
+
+def ending_keys(lines):
+    for direction, label in ((-1, "back"), (1, "on")):
+        for pen, turn in DIRECTIONS.items():
+            print(f"\n### previous word's last ring letter shifts this word {label} by its place, {pen}")
+            for folio, _ in SAMPLES:
+                for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
+                    print(f"  {page}.{number:<3} {' '.join(ending_key_line(turn(line), direction))}")
+
+
 def strokes():
     """Read by eye only: sample lines with the strokes as next-letter shifts, forwards and with each word backwards."""
     lines = {}
@@ -144,6 +164,7 @@ def strokes():
                 for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
                     read = stroke_line([w.removeprefix(silent_front) for w in turn(line)], shifters, forward, alphabet)
                     print(f"  {page}.{number:<3} {' '.join(read)}\n  {'':8}{''.join(read).lower()}")
+    ending_keys(lines)
 
 
 def cut(word):

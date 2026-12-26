@@ -456,3 +456,9 @@ Strokes on the sign after them, a shift left at a word's end carried into the ne
 - Two more pen directions for every stroke key: every second word mirrored (boustrophedon by word), and the whole line from the right with the shift carried from the line's end. Nothing: f3r "SUOC COT BAG GATMO TAG" / from the right "GAT GATMO GAB COT CPTS", f78r "GAB SAFAO CAMO SATM SAN SAFO". Mirrored -dy words still start SB- or SC-.  
 
 Weakened, not ruled out: only the endings come close, and the one-back shift alone does that. Next near misses: the shift may count along the ring signs instead of the Latin alphabet, or the gallows may need their own shift.  
+
+## The previous word's ending as the shift key (2026-12-26, night shift)  
+Idea: a tabula along the ring. The last ring letter of the word before sets the shift for every ring letter of the next word (Augustus' "pro a b", but the step is the ending's place in Isidore's 17: -y = S = 15, -l = A = 1, -r = C = 3). That is the "ending carries over into the next word" a fluent scribe could keep in mind.  
+Test: `probes/ring_syllables.py --strokes`, last block (output `ring_syllables_strokes.out`), shift back and shift on, in all four pen directions (forwards, each word mirrored, every second word mirrored, whole line from the right).  
+Result: letter salad, worse than the plain ring letters: f3r "STOC PLU TSD ECLNU LNU", f78r "OFBS RIDU PDU OADU ROCE". Because -y is the commonest ending, most words get the same big shift, and the repeats survive (RIDU RIDU).  
+Weakened: an ending key over the whole next word scrambles it. Still open: the key moves only the next word's first sign.  
