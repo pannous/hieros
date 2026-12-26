@@ -27,7 +27,7 @@ Player: https://claude.ai/code/artifact/62dab8d6-3d3e-4dad-9b6a-1f43629100f1 (so
 ## Is there a melody in it?  
 - For: words are built like groups of notes. In 9,130 chants equal neighbours are about as common as in the Voynich, each line has its own small stock, and the next sign is easy to guess (h2 about 2.4–2.5, Voynich 2.1, Latin prose 3.3).  
 - Against: near twins (chedy shedy) are ten times rarer in chant. Voynich signs have fixed places in the word, which we do not know from melodies. No staves, no instruments in the book.  
-- No key can be checked by ear: other keys give other tunes that sound no worse. On f78r 56 % of the moves are small with the gamut key; forty shuffled keys give 27 to 81 %.  
+- No key can be checked by ear: other keys give other tunes that sound no worse. On f78r 56 % of the moves are small with the gamut key squeezed into one octave (forty shuffled keys: 27 to 81 %), and 20 % with all 17 notes (shuffled: 9 to 39 %).  
 - What does not depend on the key is the pattern of repeats. If a known chant had the same pattern, that would be a sign. Not tested.  
 
 Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (probes/chant_letters.py).  
