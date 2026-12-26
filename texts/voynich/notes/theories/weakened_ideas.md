@@ -791,3 +791,9 @@ Counted again with all spaces removed (Bavarian = Megenberg, joined too), what f
 - For it: pages do lean one way, and qo-, o- and l- words lean together (f108v 11 %, f107r 69 % -aiin/-ain, same hand and section).  
 - Against it: no star or bath page uses only one ending (11 to 69 %), the agreement fades from line to line (8.9 to 5.4 points, a strict key gives 32 throughout), and it goes on over the back of the leaf (3.4).  
 - What stays open: a loose preference that drifts while writing. Then -aiin and -eey could be two spellings of one thing, or the text changes its content slowly. Counts: notes/statistics.md, probes/page_setting.py.  
+
+## A moving shift that runs through the whole ring (2026-12-26, night shift, by reasoning, no new run)  
+- Idea: the shift carries over from word to word along the f57v ring, so in time every letter falls on every ring sign.  
+- Against it: then all 17 signs would be about equally used. But 󿑩 󿑪 󿑫 󿑀 (places 10, 13, 14, 17) stand almost only on f57v, and 󿐛 v (place 5) once outside it (vor, f3r).  
+- A fixed shift does no better: with Isidore's step the signs without use are E, M, P, R, and each of the 17 shifts loses at least one common Latin letter (gone through by hand).  
+- What stays open: the scribe steps over the unused signs, or writes them in another shape (󿑫 = 󿐀󿐁, 󿑀 = 󿐝, perhaps 󿐛 = 󿐐; 󿑩 and 󿑪 have no partner yet).  
