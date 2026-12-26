@@ -235,3 +235,11 @@ The test was common knowledge: real balsam makes goat's milk curdle.
 - Against: if sheey is sei, then shey 󿐊󿐏󿐆󿐗 wants to be sei too, and chey, cheey stand beside them in the same way. One word for one word is ruled out for the book as a whole (fact one), so this can hold only for this line, or for a few small words.  
 - Against: word 3 ends in -en on the scan, which favours palsen over valsch; balsem with -en is not checked.  
 - Status: best grammar so far for line 4, not a crib.  
+
+### Word 4: verbren, not probiren; word 3 back to valsch (U, 2026-12-26; scan by C, by eye)  
+- (U) pbren for proben / probiren looks like wrong spelling; vbren = verbren is clearer.  
+- **The scan agrees.** The first letter of word 4 has a short stem that hardly goes below the line, and no stroke or curl that would shorten pro. The p of portas has a longer stem and a lead-in stroke. (probes/data/f116v_line4_words.png, f116v_p_v.png)  
+- probiren needs a p, a missing abbreviation mark and a missing i. verbren needs only the missing mark for "er".  
+- "Burn" is common in Megenberg, but with Bavarian p and double n: verprennet, verprant. So verbren with b and one n is a little less Bavarian. "probieren" is in the cookery books, written out.  
+- Word 3 begins with the same letter, so it is v too, and palsen (balsam) loses its p. Its third sign 8 is the s that ends oladabas and portas, not d. Its last letter has a blotted stroke rising at the upper left, so -ch is possible after all: **valsch** or valsen. This takes back the preference for palsen above.  
+- **Line 4 now:** "[aror] sei valsch, verbren, so nim gaismilch", if [aror] be false, burn it, then take goat's milk. Megenberg also tests balsam by fire just before the milk. The balsam itself is no longer named in the line.  
