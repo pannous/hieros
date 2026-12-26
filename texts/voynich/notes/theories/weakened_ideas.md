@@ -734,6 +734,13 @@ Test: `probes/alphabet_orders.py` (+ .out). The ring signs get their letters (17
 - **Abjad** (user: "A B G D I C L N O S T V, abjad!"): with C as kaf (behind I) and S as samekh (before O = ayin), q left out as an extra sign, 0.2 % and 0.6 %, better than the Latin ring (1.2, 1.9 %). The gain comes from C as kaf alone; G as gimel in third place and S as samekh add nothing here. q as V = waw in sixth place spoils it (3 and 5 %).  
 - Standing: open. A slope in both halves of the book, better in abjad or Greek order than in Latin order, resting on one moved letter, found after many tries.  
 
+## One letter back for the whole ring, o and a included: qo = st (U and C, 2026-12-26)  
+From the user's (T) at o ≈ a in 17.md. Isidore's writer puts the next letter, so the reader goes one letter back, for every sign alike: o/a U→T, l A→U, d B→A, r C→B, k F→E, m G→F, f/p I→H, t M→L, s N→M, n P→O, y R→Q, c S→R, q T→S. No special rule. The earlier sweep left the vowels plain, so this was new.  
+- **Pretty:** q 󿐝 + o 󿐔 = S + T, and q is followed by o in 5,196 of 5,313 cases (98 %). "Trenne nie st" would explain the closest pair of the whole script. qok- 󿐝󿐔󿐢 = STE-, qol = STU.  
+- **Not saved by it:** s a 󿐊 󿐐 becomes M T, not ST. d a 󿐉󿐐 gives ST only if d goes forward (B→C≈S) while a goes back.  
+- By eye the rest is no language: daiin AT(ii)O, chedy R·AQ, ar and or TB, al and ol TU, f78r.4 "STE··AQ STE·AQ M·AQ LR·AQ TLTB TUE·AQ ATF". Too many T, and Q at every word end.  
+- Weakened as a reading; qo = st kept as a curiosity.  
+
 ## Whole lines of real speech between filler, letter for letter (U, 2026-12-26)  
 Idea of the user: nothing solves the entropy problem, but the text may contain some fragments of real speech.  
 Test: `probes/odd_lines.py` (+ .out). Every line is guessed from all other pages of its hand; real speech should be much harder to guess.  
