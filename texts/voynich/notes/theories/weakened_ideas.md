@@ -978,3 +978,18 @@ Test without knowing the key: `probes/key_word.py` (+ .out). Two places exactly 
 
 Weakened: a repeating key with one step for each word, whatever part of the word carries the letter.  
 Not covered: a long key that never repeats, such as a psalm or a prayer said along with the text; a key that steps with every letter while the letters are written with pieces of different length; a key of 68 with 16 free spellings in A (there the controls are too weak as well).  
+
+## A long text as the key, begun anew with every page, paragraph or line (2026-12-26, night shift)  
+Idea: a psalm or prayer is said along with the text and gives the shift for each word. It never repeats, so the test for a repeating key cannot see it.  
+Test without knowing the text: `probes/key_word.py prayer` (+ key_word_prayer.out). If the key begins anew, the n-th words of two pages are shifted alike, so equal words must be more common there than 1 to 8 places further. Also with one step for each line, and counted from the end.  
+
+| equal words at the same place, times the places beside | A | B |  
+|---|---|---|  
+| Latin, German, Bavarian with a passage as key (also with 16 free spellings) | 1.5 to 2.1 | 1.5 to 1.8 |  
+| Voynich, whole words, by page / paragraph / line | 0.97 / 0.98 / 1.10 | 0.99 / 1.02 / 1.05 |  
+| Voynich, highest part of the word, first word of the page or paragraph left out | 1.02 | 1.03 |  
+
+- With the first word kept, front mark + opening reach 1.20 in the paragraphs of B: that is the known p or t at the paragraph start, and it goes when the first word is left out.  
+
+Weakened: any key text with one step for each word or each line that begins anew with the page, the paragraph or the line.  
+Not covered: a key text that simply runs on from page to page; a key that steps with every letter while the letters are written with pieces of different length.  
