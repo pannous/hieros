@@ -1,4 +1,7 @@
 # Weakened, not rejected (syllable_ideas.py, 2026-12-21)  
+
+**⚠️ Fact number one: one Voynich word carries too little for one whole word of a European language.** About 10 bits a word, h2 about 2.2 (Latin 3.3), two or three real choices per word and the same few endings over and over. No key, shift, ring or gap count changes that. So a reading has to join several Voynich words into one word, or take one Voynich word as one syllable (as in Chinese) or one letter. An idea that reads one word as one Latin, German or Hebrew word is not worth a run.  
+
 There is no hard criterion: the dialect is unknown and may be unknowable, and each test rests on one scale choice. These ideas lost support in one test; they stay open, with what would revive them.  
 
 - Prefixes none / o- 󿐔 / qo- 󿐝󿐔 as tone marks (2026-12-21, probes/syllable_ideas.py A): the prefix barely depends on the coda (Cramér's V 0.07), while Cantonese tone class depends strongly on it (0.61: entering tone = stop coda; level tone ≈ 65 % before nasals, 31 % on open syllables). Words ending in -l 󿐚 / -r 󿐃, the candidate stop coda, carry all three prefixes (none 71 %)  

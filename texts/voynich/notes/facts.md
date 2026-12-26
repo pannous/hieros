@@ -1,4 +1,7 @@
 # Voynich manuscript — established facts  
+
+**⚠️ Fact number one: one Voynich word carries too little for one whole word of a European language.** About 10 bits a word, h2 about 2.2 (Latin 3.3), two or three real choices per word and the same few endings over and over. No key, shift, ring or gap count changes that. So a reading has to join several Voynich words into one word, or take one Voynich word as one syllable (as in Chinese) or one letter. An idea that reads one word as one Latin, German or Hebrew word is not worth a run.  
+
 Verifiable from the object, the archives or the transcription. Interpretation goes to beliefs.md / theories.md.  
 
 ## Object  
