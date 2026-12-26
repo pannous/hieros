@@ -27,3 +27,12 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
 - https://digi.ub.uni-heidelberg.de/diglit/cpg229 (images, date)  
 - http://voynich.net/Arch/2005/09/msg00026.html (reading of 2005)  
 - https://scienceblogs.de/klausis-krypto-kolumne/2013/10/11/top-25-der-ungeloesten-verschluesselungen-platz-1-das-voynich-manuskript/ (comments of 2013)  
+
+## The lone "o" at the end: a Bavarian prefix? (U, 2026-12-26; counts by C)  
+- (U) The last sign of f116v, "so nim gas mich o", may show what 󿐔 (EVA o) does in the script: a Bavarian prefix.  
+- (C) By sound rather an- or ab- (o'zapft = angezapft, obi = hinab) than auf- (auf/af). "nim … o" would be a split verb, nimm … an/ab, with the particle last as German wants it. Whether 15th-century scribes wrote o for an/ab is not checked.  
+- For, paragraph text (35,070 words): 20.1 % start with o-, and in 80 % of them the rest is a word of its own (3 times or more). Stems come bare, with o- and with qo-: keey 50 / 159 / 303, taiin 45 / 141 / 79.  
+- For: o also stands alone 147 times, often before a word that takes o- anyway (o kaiin, o tchy, o l), like a prefix written apart.  
+- Against: o- picks its next sign, k 29 %, t 26 %, l 21 %, r 8 %, but ch/sh hardly ever (c 2 %). A German prefix goes before any sound.  
+- Against: y-, d- and l- come off just as cleanly (79-89 %), so that alone does not make a prefix of meaning. A fifth of all words is also a lot for an- or ab-.  
+- Lone o is last in its line once in 147, by chance about 17. It leans on the next word; the split-verb place of f116v is not seen in the text.  
