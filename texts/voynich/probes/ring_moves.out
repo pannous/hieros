@@ -1,0 +1,86 @@
+
+## Currier A
+  ring        o   l   d   r   k   m   f   t   s   y   c   q
+  text's own  o   m   l   r   k   f   t   d   y   s   q   c
+  moved by    +0  +1  +5  +0  +0  -4  -1  -1  +1  -1  +1  -1   (under the ring's signs)
+  gap to next +5  -4  +2  +1  +2  +1  -5  +7  -1  +3  -1 -10   (under the text's signs, counted on the ring)
+  hidden: -    o m l r k f t d y s q c
+    ring, Latin ABC      places 16 (random 39.9, as few 0.22%)   swaps 10 (random 27.4, as few 0.26%)   lifted 4 (random 6.4, as few 2.45%)   laps 5 (random 6.0, as few 30.66%)
+    C as kaf             places 14 (random 39.9, as few 0.10%)   swaps 7 (random 27.4, as few 0.04%)   lifted 4 (random 6.4, as few 2.45%)   laps 5 (random 6.0, as few 30.66%)
+    C as kaf, G third    places 14 (random 39.9, as few 0.10%)   swaps 8 (random 27.4, as few 0.07%)   lifted 5 (random 6.4, as few 15.60%)   laps 6 (random 6.0, as few 69.59%)
+    abjad, V as waw      places 20 (random 39.9, as few 1.07%)   swaps 12 (random 27.4, as few 0.80%)   lifted 4 (random 6.4, as few 2.45%)   laps 5 (random 6.0, as few 30.66%)
+    abjad, V last        places 12 (random 39.9, as few 0.04%)   swaps 7 (random 27.4, as few 0.04%)   lifted 4 (random 6.4, as few 2.45%)   laps 5 (random 6.0, as few 30.66%)
+  hidden: o    l d s c t k y q f m r
+    ring, Latin ABC      places 26 (random 24.3, as few 71.07%)   swaps 17 (random 15.7, as few 69.44%)   lifted 6 (random 5.4, as few 93.53%)   laps 6 (random 5.5, as few 86.41%)
+    C as kaf             places 24 (random 24.3, as few 52.73%)   swaps 16 (random 15.7, as few 58.23%)   lifted 6 (random 5.4, as few 93.53%)   laps 6 (random 5.5, as few 86.41%)
+    C as kaf, G third    places 22 (random 24.3, as few 35.60%)   swaps 15 (random 15.7, as few 46.53%)   lifted 6 (random 5.4, as few 93.53%)   laps 6 (random 5.5, as few 86.41%)
+    abjad, V as waw      places 24 (random 24.3, as few 52.73%)   swaps 17 (random 15.7, as few 69.44%)   lifted 5 (random 5.4, as few 51.92%)   laps 6 (random 5.5, as few 86.41%)
+    abjad, V last        places 24 (random 24.3, as few 52.73%)   swaps 16 (random 15.7, as few 58.23%)   lifted 6 (random 5.4, as few 93.53%)   laps 6 (random 5.5, as few 86.41%)
+  hidden: d    o l r m k f t y s q c
+    ring, Latin ABC      places 6 (random 32.9, as few 0.01%)   swaps 3 (random 22.5, as few 0.01%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    C as kaf             places 6 (random 32.9, as few 0.01%)   swaps 3 (random 22.5, as few 0.01%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    C as kaf, G third    places 8 (random 32.9, as few 0.03%)   swaps 4 (random 22.5, as few 0.01%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    abjad, V as waw      places 14 (random 32.9, as few 0.75%)   swaps 7 (random 22.5, as few 0.27%)   lifted 2 (random 5.7, as few 0.07%)   laps 3 (random 5.5, as few 1.23%)
+    abjad, V last        places 6 (random 32.9, as few 0.01%)   swaps 3 (random 22.5, as few 0.01%)   lifted 2 (random 5.7, as few 0.07%)   laps 3 (random 5.5, as few 1.23%)
+  hidden: q    o l r m k t d y f s c
+    ring, Latin ABC      places 14 (random 32.9, as few 0.75%)   swaps 8 (random 22.5, as few 0.53%)   lifted 4 (random 5.7, as few 9.16%)   laps 4 (random 5.5, as few 13.48%)
+    C as kaf             places 10 (random 32.9, as few 0.10%)   swaps 5 (random 22.5, as few 0.03%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    C as kaf, G third    places 12 (random 32.9, as few 0.29%)   swaps 6 (random 22.5, as few 0.10%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    abjad, V as waw      places 10 (random 32.9, as few 0.10%)   swaps 5 (random 22.5, as few 0.03%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    abjad, V last        places 10 (random 32.9, as few 0.10%)   swaps 5 (random 22.5, as few 0.03%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+  hidden: q s  o l r m k t d y f c
+    ring, Latin ABC      places 12 (random 26.7, as few 1.34%)   swaps 7 (random 18.0, as few 1.04%)   lifted 3 (random 4.9, as few 4.79%)   laps 4 (random 5.0, as few 28.18%)
+    C as kaf             places 8 (random 26.7, as few 0.12%)   swaps 4 (random 18.0, as few 0.08%)   lifted 3 (random 4.9, as few 4.79%)   laps 4 (random 5.0, as few 28.18%)
+    C as kaf, G third    places 10 (random 26.7, as few 0.54%)   swaps 5 (random 18.0, as few 0.26%)   lifted 3 (random 4.9, as few 4.79%)   laps 4 (random 5.0, as few 28.18%)
+    abjad, V as waw      places 10 (random 26.7, as few 0.54%)   swaps 5 (random 18.0, as few 0.26%)   lifted 3 (random 4.9, as few 4.79%)   laps 4 (random 5.0, as few 28.18%)
+    abjad, V last        places 10 (random 26.7, as few 0.54%)   swaps 5 (random 18.0, as few 0.26%)   lifted 3 (random 4.9, as few 4.79%)   laps 4 (random 5.0, as few 28.18%)
+  hidden: o d  l s c t k y q f m r
+    ring, Latin ABC      places 22 (random 19.5, as few 81.76%)   swaps 14 (random 12.5, as few 75.36%)   lifted 6 (random 4.7, as few 99.81%)   laps 6 (random 5.0, as few 95.97%)
+    C as kaf             places 22 (random 19.5, as few 81.76%)   swaps 14 (random 12.5, as few 75.36%)   lifted 6 (random 4.7, as few 99.81%)   laps 6 (random 5.0, as few 95.97%)
+    C as kaf, G third    places 22 (random 19.5, as few 81.76%)   swaps 15 (random 12.5, as few 85.05%)   lifted 6 (random 4.7, as few 99.81%)   laps 6 (random 5.0, as few 95.97%)
+    abjad, V as waw      places 18 (random 19.5, as few 41.73%)   swaps 14 (random 12.5, as few 75.36%)   lifted 5 (random 4.7, as few 85.81%)   laps 6 (random 5.0, as few 95.97%)
+    abjad, V last        places 24 (random 19.5, as few 95.62%)   swaps 16 (random 12.5, as few 91.79%)   lifted 6 (random 4.7, as few 99.81%)   laps 6 (random 5.0, as few 95.97%)
+  pages drawn again, share of random orders as near to the ring, middle and worst tenth: places 0.22%, 0.56%   swaps 0.26%, 0.46%   lifted 15.60%, 15.60%   laps 30.66%, 69.59%
+
+## Currier B
+  ring        o   l   d   r   k   m   f   t   s   y   c   q
+  text's own  o   m   l   r   k   t   f   s   c   d   y   q
+  moved by    +0  +1  +7  +0  +0  -4  +0  -2  -1  +1  -2  +0   (under the ring's signs)
+  gap to next +5  -4  +2  +1  +3  -1  +2  +2  -8  +7  +2 -11   (under the text's signs, counted on the ring)
+  hidden: -    o m l r k t f s c d y q
+    ring, Latin ABC      places 18 (random 39.9, as few 0.56%)   swaps 12 (random 27.4, as few 0.80%)   lifted 4 (random 6.4, as few 2.45%)   laps 4 (random 6.0, as few 5.62%)
+    C as kaf             places 16 (random 39.9, as few 0.22%)   swaps 9 (random 27.4, as few 0.14%)   lifted 4 (random 6.4, as few 2.45%)   laps 4 (random 6.0, as few 5.62%)
+    C as kaf, G third    places 16 (random 39.9, as few 0.22%)   swaps 10 (random 27.4, as few 0.26%)   lifted 5 (random 6.4, as few 15.60%)   laps 5 (random 6.0, as few 30.66%)
+    abjad, V as waw      places 28 (random 39.9, as few 9.74%)   swaps 18 (random 27.4, as few 8.34%)   lifted 6 (random 6.4, as few 52.06%)   laps 6 (random 6.0, as few 69.59%)
+    abjad, V last        places 18 (random 39.9, as few 0.56%)   swaps 11 (random 27.4, as few 0.46%)   lifted 5 (random 6.4, as few 15.60%)   laps 5 (random 6.0, as few 30.66%)
+  hidden: o    l s c t k d y q m f r
+    ring, Latin ABC      places 28 (random 24.3, as few 86.90%)   swaps 20 (random 15.7, as few 92.06%)   lifted 6 (random 5.4, as few 93.53%)   laps 6 (random 5.5, as few 86.41%)
+    C as kaf             places 28 (random 24.3, as few 86.90%)   swaps 17 (random 15.7, as few 69.44%)   lifted 6 (random 5.4, as few 93.53%)   laps 5 (random 5.5, as few 50.58%)
+    C as kaf, G third    places 28 (random 24.3, as few 86.90%)   swaps 18 (random 15.7, as few 78.74%)   lifted 6 (random 5.4, as few 93.53%)   laps 5 (random 5.5, as few 50.58%)
+    abjad, V as waw      places 22 (random 24.3, as few 35.60%)   swaps 16 (random 15.7, as few 58.23%)   lifted 5 (random 5.4, as few 51.92%)   laps 5 (random 5.5, as few 50.58%)
+    abjad, V last        places 30 (random 24.3, as few 96.44%)   swaps 19 (random 15.7, as few 86.37%)   lifted 6 (random 5.4, as few 93.53%)   laps 5 (random 5.5, as few 50.58%)
+  hidden: d    o l k t m r f s c y q
+    ring, Latin ABC      places 10 (random 32.9, as few 0.10%)   swaps 6 (random 22.5, as few 0.10%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    C as kaf             places 10 (random 32.9, as few 0.10%)   swaps 6 (random 22.5, as few 0.10%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    C as kaf, G third    places 8 (random 32.9, as few 0.03%)   swaps 5 (random 22.5, as few 0.03%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+    abjad, V as waw      places 18 (random 32.9, as few 2.96%)   swaps 12 (random 22.5, as few 3.64%)   lifted 4 (random 5.7, as few 9.16%)   laps 5 (random 5.5, as few 49.56%)
+    abjad, V last        places 10 (random 32.9, as few 0.10%)   swaps 6 (random 22.5, as few 0.10%)   lifted 3 (random 5.7, as few 1.02%)   laps 4 (random 5.5, as few 13.48%)
+  hidden: q    o l m r k t f s c d y
+    ring, Latin ABC      places 16 (random 32.9, as few 1.52%)   swaps 11 (random 22.5, as few 2.40%)   lifted 4 (random 5.7, as few 9.16%)   laps 4 (random 5.5, as few 13.48%)
+    C as kaf             places 14 (random 32.9, as few 0.75%)   swaps 8 (random 22.5, as few 0.53%)   lifted 4 (random 5.7, as few 9.16%)   laps 4 (random 5.5, as few 13.48%)
+    C as kaf, G third    places 14 (random 32.9, as few 0.75%)   swaps 9 (random 22.5, as few 0.89%)   lifted 5 (random 5.7, as few 39.93%)   laps 5 (random 5.5, as few 49.56%)
+    abjad, V as waw      places 16 (random 32.9, as few 1.52%)   swaps 10 (random 22.5, as few 1.52%)   lifted 5 (random 5.7, as few 39.93%)   laps 5 (random 5.5, as few 49.56%)
+    abjad, V last        places 16 (random 32.9, as few 1.52%)   swaps 10 (random 22.5, as few 1.52%)   lifted 5 (random 5.7, as few 39.93%)   laps 5 (random 5.5, as few 49.56%)
+  hidden: q s  o l r m t f c k d y
+    ring, Latin ABC      places 20 (random 26.7, as few 18.02%)   swaps 12 (random 18.0, as few 12.58%)   lifted 4 (random 4.9, as few 27.61%)   laps 4 (random 5.0, as few 28.18%)
+    C as kaf             places 16 (random 26.7, as few 6.08%)   swaps 9 (random 18.0, as few 3.61%)   lifted 4 (random 4.9, as few 27.61%)   laps 3 (random 5.0, as few 4.06%)
+    C as kaf, G third    places 18 (random 26.7, as few 10.88%)   swaps 10 (random 18.0, as few 5.78%)   lifted 4 (random 4.9, as few 27.61%)   laps 3 (random 5.0, as few 4.06%)
+    abjad, V as waw      places 18 (random 26.7, as few 10.88%)   swaps 10 (random 18.0, as few 5.78%)   lifted 4 (random 4.9, as few 27.61%)   laps 3 (random 5.0, as few 4.06%)
+    abjad, V last        places 18 (random 26.7, as few 10.88%)   swaps 10 (random 18.0, as few 5.78%)   lifted 4 (random 4.9, as few 27.61%)   laps 3 (random 5.0, as few 4.06%)
+  hidden: o d  l s c k t y q m f r
+    ring, Latin ABC      places 22 (random 19.5, as few 81.76%)   swaps 12 (random 12.5, as few 50.03%)   lifted 5 (random 4.7, as few 85.81%)   laps 4 (random 5.0, as few 28.63%)
+    C as kaf             places 22 (random 19.5, as few 81.76%)   swaps 12 (random 12.5, as few 50.03%)   lifted 5 (random 4.7, as few 85.81%)   laps 4 (random 5.0, as few 28.63%)
+    C as kaf, G third    places 22 (random 19.5, as few 81.76%)   swaps 13 (random 12.5, as few 63.08%)   lifted 5 (random 4.7, as few 85.81%)   laps 4 (random 5.0, as few 28.63%)
+    abjad, V as waw      places 20 (random 19.5, as few 61.85%)   swaps 13 (random 12.5, as few 63.08%)   lifted 4 (random 4.7, as few 36.78%)   laps 4 (random 5.0, as few 28.63%)
+    abjad, V last        places 24 (random 19.5, as few 95.62%)   swaps 14 (random 12.5, as few 75.36%)   lifted 5 (random 4.7, as few 85.81%)   laps 4 (random 5.0, as few 28.63%)
+  pages drawn again, share of random orders as near to the ring, middle and worst tenth: places 0.56%, 6.21%   swaps 0.80%, 4.42%   lifted 2.45%, 15.60%   laps 5.62%, 30.66%

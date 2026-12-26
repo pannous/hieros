@@ -601,6 +601,15 @@ Result: every reading of the Voynich is worse than none, and a shift makes it wo
 By eye only loose usual words: f78r.3 "nullo terram benedictionem animam duodecim audite patris", f1r.1 "via omnesque tuum nobis sum sit iustitia timuerunt cuius si". No sentence.  
 Weakened: the carried shift on the first letter of a shortened Latin or Bavarian word. Not tested: whole syllables for start and ending, a shift on the middle or the ending.  
 
+## The gap is the letter: how many places further round the ring than the sign before (user, 2026-12-26)  
+Idea: not the sign counts but its distance from the one before. All 17 gaps can occur, so the key has no holes.  
+Test: `probes/gap_letters.py` (+ .out). Words apart or joined, with or without a reset at o 󿐔 (or o and a 󿐐), forwards or backwards; also the reverse, where the signs are the gaps and have to be added up.  
+By eye, no language given (`gap_letters_plain.out`, all 17 first letters): most rows cannot be spoken. The best row is words apart, backwards, reset at o and a, first letter L: daiin = en, dar = on, chedy = fre, shedy = fra, okaiin = es, qokain = esi; f78r.3 "onai fra frebi frpi fr msi fa". It does not hold: f1r.1 "comv msv o eb mc fsc catr f os fric", f103r.1 "mneb fra fmbsmdp fe fft fei mbi". All the fr- words are just the ending -dy 󿐉󿐗.  
+Against Latin (3.3 to 3.5 bits a letter): the plain alphabet needs at least 4.6, the best free key 3.7. For the gaps, dealt rings do as well or better almost everywhere. Only adding up, backwards, beats nearly all dealt rings in B, still at 3.7 to 5.0 bits and unreadable.  
+Small gaps (user: "we would get AAB, AAA"; `gap_letters_sizes.out`): partly so. In A 39 % of the gaps are at most 2 places either way (dealt rings 26 %, as many in 1 to 4 %), in B 28 to 31 % (nothing special). The commonest gap is +1 (15 %), mostly from qo and ol/al. So small gaps are favoured in A, but three in five are bigger.  
+Why it cannot be this alone: with the words apart the same word always gives the same letters, so it stays as repetitive as the Voynich itself.  
+Weakened: one gap = one letter. Not tested: two small steps for one letter, the distance between two equal signs, o as a signal that sets the ring anew with the next sign (Alberti). Background: `notes/gap_ciphers.md`.  
+
 ## A wheel that always turns the same way (2026-12-26, night shift)  
 Idea: the scribe goes on round the f57v ring from sign to sign, through the word and over the gap into the next one. Then every sign would have its fixed place in the word by itself, and an ending would set the next beginning.  
 Test: `probes/ring_turns.py` (+ .out). How much of a turn does a step cost, compared with the same ring with its places dealt again? Four ways of taking e and -iin, Currier A and B.  
@@ -613,15 +622,24 @@ Test: `probes/alphabet_orders.py` (+ .out). The ring signs get their letters (17
 | | order | in ring numbers |  
 |---|---|---|  
 | ring | o l d r k m f t s y c q | 1 2 3 4 7 8 9 11 12 15 16 17 |  
-| text's own, A | o l m r k f t d y s q c | 1 2 8 4 7 9 11 3 15 12 17 16 |  
+| text's own, A | o m l r k f t d y s q c | 1 8 2 4 7 9 11 3 15 12 17 16 |  
 | text's own, B | o m l r k t f s c d y q | 1 8 2 4 7 11 9 12 16 3 15 17 |  
 | Latin letters in Greek order | o l k r m d f t s y c q = A B G D I C L N O S T V | 1 2 7 4 8 3 9 11 12 15 16 17 |  
 - **Solid in both halves** (pages drawn again 60 times): d 󿐉 belongs late, just before y 󿐗, and m 󿐄 early, beside l and r. The rest changes from draw to draw; y/s/c/q have no firm order in A.  
-- **Latin letters in Greek order come first in A and second in B** (0.0 % and 0.6 % of dealt rings as cheap; the plain ring 0.2 % and 2 %). C = d 󿐉 goes to Kappa, behind I = m 󿐄; G = k 󿐢 goes to Gamma, third.  
+- **Latin letters in Greek order come first in A and third in B** (0.0 % and 0.7 % of dealt rings as cheap; the plain ring 0.2 % and 2 %). C = d 󿐉 goes to Kappa, behind I = m 󿐄; G = k 󿐢 goes to Gamma, third.  
 - **Only the C helps.** d behind m alone is as good or better (0.414 / 0.406 against 0.415 / 0.407), k in third place makes it slightly worse. Of all ways to move any two signs 3 to 4 % are as good, of all ways to move d and k 18 to 21 %.  
 - Without o 󿐔 it falls to chance as well (36 % and 19 %). And d late is mostly the ending -dy 󿐉󿐗.  
 - Standing: the user's guess "Latin against another alphabet" gives the best of the 152, for one letter: C counted as K. A lead for the value d 󿐉 = C/K, no proof.  
-- **Does the text give the ring back?** (`probes/ring_recovered.py` + .out) The computed order goes round in the same sense as the ring for 69 % of all threes of signs, in A and in B; random orders do so well in 0.3 to 0.7 % of cases. With d 󿐉 hidden 84 % and 79 %. With o 󿐔 hidden 42 % and 47 %: chance. Only the steps inside words show it, the steps over the gap do not (45 %, 56 %).  
+- **Does the text give the ring back?** (`probes/ring_recovered.py` + .out) The computed order goes round in the same sense as the ring for 67 % (A) and 69 % (B) of all threes of signs; random orders do so well in 0.9 and 0.6 % of cases. With d 󿐉 hidden 84 % and 73 %. With o 󿐔 hidden 42 % and 47 %: chance. Only the steps inside words show it, the steps over the gap do not (45 %, 51 %). (Corrected: the first search for the text's order did not always find the best one; it is exact now.)  
+- **Counting the gaps** (user; `probes/ring_moves.py` + .out): how many places is each sign away from its place on the ring?  
+
+  | | o | l | d | r | k | m | f | t | s | y | c | q | all | random |  
+  |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|  
+  | A | 0 | +1 | **+5** | 0 | 0 | **-4** | -1 | -1 | +1 | -1 | +1 | -1 | 16 | 40 |  
+  | B | 0 | +1 | **+7** | 0 | 0 | **-4** | 0 | -2 | -1 | +1 | -2 | 0 | 18 | 40 |  
+
+  In both halves only d 󿐉 and m 󿐄 really move, everything else stays within 2 places. As near in 0.2 % (A) and 0.6 % (B) of random orders; swaps of neighbours 10 and 12 instead of 27 (0.3 %, 0.8 %). Without d only 3 and 6 swaps (0.01 %, 0.1 %), but d was picked after looking.  
+  Limits: with o 󿐔 hidden nothing is left (17 and 20 swaps, random 16); without q and s, which we placed ourselves, A stays at 1 %, B falls to 13 %.  
 - So the likeness is one fact, a slope: the earlier a sign stands on the ring, the more often it comes after o/a and not before it.  
 
   | | l | d | r | k | m | f | t | s | y | c | q |  

@@ -13,7 +13,7 @@ from collections import Counter
 import numpy as np
 
 from letter_per_word import LANGUAGE
-from ring_turns import PLACES, READINGS, best_order, cost, places, share_as_low, table
+from ring_turns import PLACES, READINGS, best_wheel, cost, places, share_as_low, table
 from spell_key_without_x import LINES
 
 REDRAWN, SEED, CLEAR = 60, 1, .9
@@ -29,12 +29,6 @@ ALPHABETS = {
     "Tibetan": "cgtdnpfbmvzrlsaieo", "Chinese initials": "cgtdnpbmfvszaoeilr", "Latin, vowels first": "aeiovbcdfglmnprstz"}
 
 
-def wheel_from(order, used):
-    wheel = sorted(used, key=lambda i: order[i])
-    at = wheel.index(0)
-    return [SIGNS[i + 1] for i in wheel[at:] + wheel[:at]]
-
-
 def steps_of(lines):
     inside = [p for line in lines for w in line for p in zip(w, w[1:])]
     across = [(a[-1], b[0]) for line in lines for a, b in zip(line, line[1:]) if a and b]
@@ -47,14 +41,22 @@ def steps_of(lines):
 GREEK_ORDER = "o l k r m d f t s y c q".split()  # Latin letters, o = A, in Greek order
 
 
-def moved_signs(steps):
-    """cost of a wheel written as a list of signs, and the share of two-sign moves away from the ring that are as cheap as the Greek order"""
-    place = {sign: i - 1 for i, sign in SIGNS.items()}
+def own_wheel(steps):
+    return [SIGNS[i + 1] for i in best_wheel(steps, [i - 1 for i in SIGNS])]
 
+
+def cost_of(wheel, steps):
+    """cost of a wheel written as a list of signs, on the ring's twelve places"""
+    place = {sign: i - 1 for i, sign in SIGNS.items()}
+    order = np.arange(PLACES)
+    order[[place[sign] for sign in wheel]] = sorted(place.values())
+    return cost(steps, order)
+
+
+def moved_signs(steps):
+    """the share of two-sign moves away from the ring that are as cheap as the Greek order"""
     def wheel_cost(wheel):
-        order = np.arange(PLACES)
-        order[[place[sign] for sign in wheel]] = sorted(place.values())
-        return cost(steps, order)
+        return cost_of(wheel, steps)
 
     def moves(a, b):
         rest = [x for x in SIGNS.values() if x not in (a, b)]
@@ -81,13 +83,13 @@ def main():
             if LANGUAGE[folio] == currier:
                 pages.setdefault(folio, []).append([places(w, READINGS[READING]) for w in line])
         whole = steps_of([line for page in pages.values() for line in page])
-        low, order = best_order(whole, rng)
+        own = own_wheel(whole)
         ring = cost(whole, np.arange(PLACES))
-        print(f"\n## Currier {currier}: f57v ring {ring:.3f} of a turn a step, best order {low:.3f}: {' '.join(wheel_from(order, used))}")
+        print(f"\n## Currier {currier}: f57v ring {ring:.3f} of a turn a step, best order {cost_of(own, whole):.3f}: {' '.join(own)}")
         wheels = []
         for _ in range(REDRAWN):
             drawn = [line for f in rng.choices(list(pages), k=len(pages)) for line in pages[f]]
-            wheels.append(wheel_from(best_order(steps_of(drawn), rng)[1], used))
+            wheels.append(own_wheel(steps_of(drawn)))
         print("  pages drawn again, commonest orders: " + "; ".join(f"{w} ({n})" for w, n in Counter(map(" ".join, wheels)).most_common(4)) + f"; {len(set(map(tuple, wheels)))} different in {REDRAWN}")
         for sign in list(SIGNS.values())[1:]:
             spots = [w.index(sign) + 1 for w in wheels]

@@ -9,9 +9,9 @@ from itertools import combinations
 
 import numpy as np
 
-from alphabet_orders import READING, SIGNS, wheel_from
+from alphabet_orders import READING, SIGNS
 from letter_per_word import LANGUAGE
-from ring_turns import READINGS, best_order, places, table
+from ring_turns import READINGS, best_wheel, places, table
 from spell_key_without_x import LINES
 
 RANDOM_ORDERS, SEED = 10000, 1
@@ -62,11 +62,7 @@ def main():
                 shown = np.zeros(len(inside), bool)
                 shown[used] = True
                 steps = (inside * use_inside + across * use_across) * shown[:, None] * shown[None, :]
-                order = best_order(steps, rng)[1]
-                wheel = wheel_from(order, used) if "o" in ring else [SIGNS[i + 1] for i in sorted(used, key=lambda i: order[i])]
-                if "o" not in ring:
-                    at = wheel.index(ring[0])
-                    wheel = wheel[at:] + wheel[:at]
+                wheel = [SIGNS[i + 1] for i in best_wheel(steps, used)]
                 here = likeness(wheel, ring)
                 chance = sum(likeness(rng.sample(ring, len(ring)), ring) >= here for _ in range(RANDOM_ORDERS)) / RANDOM_ORDERS
                 print(f"  {name:13} hidden: {' '.join(hidden) or '-':4} {' '.join(wheel):24} like the ring {here:.0%}   random orders as like {chance:.1%}")

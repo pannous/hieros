@@ -1,0 +1,247 @@
+Real Latin, bits a letter: words apart 3.26, joined 3.47
+
+## Currier A: bits a letter; in brackets the middle of 30 dealt rings and how many of them are as close as the real one
+  case                                                             own | alphabet straight                | best letter for each gap
+  gap, words apart, no reset, forwards, e left out                2.64 | 4.99 (5.02, 10) Latin from g        | 4.04 (3.94, 27)
+  gap, words apart, no reset, forwards, e = c                     2.70 | 5.10 (5.04, 20) Latin from t        | 4.09 (3.99, 28)
+  gap, words apart, no reset, backwards, e left out               2.54 | 4.92 (4.85, 19) Greek from c        | 3.89 (3.81, 22)
+  gap, words apart, no reset, backwards, e = c                    2.60 | 5.11 (4.99, 23) Greek from c        | 4.02 (3.91, 27)
+  gap, words apart, reset by o, forwards, e left out              2.69 | 4.78 (4.73, 17) Latin from b        | 3.94 (3.87, 25)
+  gap, words apart, reset by o, forwards, e = c                   2.72 | 5.10 (4.89, 28) abjad from c        | 4.09 (3.97, 30)
+  gap, words apart, reset by o, backwards, e left out             2.62 | 5.08 (4.80, 29) Latin from t        | 3.87 (3.73, 29)
+  gap, words apart, reset by o, backwards, e = c                  2.66 | 5.11 (4.93, 28) abjad from l        | 3.98 (3.84, 27)
+  gap, words apart, reset by o and a, forwards, e left out        2.61 | 4.83 (4.59, 29) abjad from f        | 3.84 (3.68, 30)
+  gap, words apart, reset by o and a, forwards, e = c             2.64 | 4.97 (4.80, 30) Latin from l        | 4.05 (3.81, 30)
+  gap, words apart, reset by o and a, backwards, e left out       2.58 | 4.91 (4.68, 29) Latin from g        | 3.93 (3.71, 30)
+  gap, words apart, reset by o and a, backwards, e = c            2.62 | 4.95 (4.77, 27) abjad from c        | 4.04 (3.81, 30)
+  gap, joined, no reset, forwards, e left out                     3.37 | 5.02 (5.03, 14) Latin from b        | 4.28 (4.27, 18)
+  gap, joined, no reset, forwards, e = c                          3.34 | 5.11 (5.06, 21) Latin from t        | 4.39 (4.30, 26)
+  gap, joined, no reset, backwards, e left out                    3.34 | 5.10 (4.94, 26) Greek from c        | 4.27 (4.20, 21)
+  gap, joined, no reset, backwards, e = c                         3.31 | 5.17 (5.02, 28) Greek from c        | 4.38 (4.27, 26)
+  gap, joined, reset by o, forwards, e left out                   3.49 | 4.91 (5.01, 11) Latin from b        | 4.35 (4.26, 28)
+  gap, joined, reset by o, forwards, e = c                        3.47 | 5.19 (5.02, 29) Latin from b        | 4.52 (4.33, 30)
+  gap, joined, reset by o, backwards, e left out                  3.51 | 5.10 (4.96, 26) Greek from p        | 4.44 (4.26, 29)
+  gap, joined, reset by o, backwards, e = c                       3.46 | 5.26 (4.98, 30) abjad from l        | 4.47 (4.26, 29)
+  gap, joined, reset by o and a, forwards, e left out             3.49 | 5.13 (4.90, 29) Latin from b        | 4.35 (4.23, 30)
+  gap, joined, reset by o and a, forwards, e = c                  3.46 | 5.22 (4.95, 29) Latin from l        | 4.44 (4.30, 30)
+  gap, joined, reset by o and a, backwards, e left out            3.55 | 5.05 (5.02, 20) abjad from b        | 4.50 (4.27, 29)
+  gap, joined, reset by o and a, backwards, e = c                 3.49 | 5.15 (5.00, 26) abjad from c        | 4.51 (4.28, 30)
+  sum, words apart, no reset, forwards, e left out                2.82 | 5.39 (5.33, 24) Greek from i        | 4.71 (4.66, 25)
+  sum, words apart, no reset, forwards, e = c                     2.88 | 5.51 (5.42, 22) Greek from n        | 4.88 (4.74, 29)
+  sum, words apart, no reset, backwards, e left out               2.62 | 5.43 (5.29, 26) Latin from g        | 4.44 (4.54,  0)
+  sum, words apart, no reset, backwards, e = c                    2.63 | 5.38 (5.34, 18) Latin from b        | 4.53 (4.57,  8)
+  sum, words apart, reset by o, forwards, e left out              2.81 | 4.96 (4.87, 24) Greek from l        | 4.09 (4.06, 18)
+  sum, words apart, reset by o, forwards, e = c                   2.85 | 5.17 (5.02, 26) Greek from g        | 4.20 (4.18, 20)
+  sum, words apart, reset by o, backwards, e left out             2.66 | 4.90 (4.92, 14) Greek from l        | 4.13 (4.06, 26)
+  sum, words apart, reset by o, backwards, e = c                  2.69 | 4.89 (5.02,  7) Latin from b        | 4.17 (4.13, 20)
+  sum, words apart, reset by o and a, forwards, e left out        2.55 | 4.77 (4.53, 30) Greek from l        | 3.72 (3.66, 23)
+  sum, words apart, reset by o and a, forwards, e = c             2.61 | 4.96 (4.71, 26) Greek from g        | 3.77 (3.81,  8)
+  sum, words apart, reset by o and a, backwards, e left out       2.54 | 4.63 (4.65, 14) Greek from l        | 3.78 (3.71, 26)
+  sum, words apart, reset by o and a, backwards, e = c            2.56 | 4.75 (4.80, 12) Greek from l        | 3.91 (3.84, 27)
+  sum, joined, no reset, forwards, e left out                     3.30 | 5.58 (5.60,  9) Latin from f        | 5.16 (5.23,  1)
+  sum, joined, no reset, forwards, e = c                          3.25 | 5.55 (5.60, 11) Latin from a        | 5.06 (5.13,  0)
+  sum, joined, no reset, backwards, e left out                    3.27 | 5.56 (5.60, 10) Latin from b        | 5.11 (5.21,  0)
+  sum, joined, no reset, backwards, e = c                         3.22 | 5.53 (5.60, 10) Latin from b        | 5.03 (5.12,  1)
+  sum, joined, reset by o, forwards, e left out                   3.55 | 5.26 (5.24, 19) Greek from p        | 4.60 (4.65,  5)
+  sum, joined, reset by o, forwards, e = c                        3.43 | 5.22 (5.25, 11) Greek from p        | 4.55 (4.62,  4)
+  sum, joined, reset by o, backwards, e left out                  3.57 | 5.09 (5.23,  2) Latin from b        | 4.64 (4.70,  4)
+  sum, joined, reset by o, backwards, e = c                       3.51 | 5.05 (5.23,  3) Latin from b        | 4.62 (4.66,  7)
+  sum, joined, reset by o and a, forwards, e left out             3.32 | 5.04 (4.98, 22) Greek from t        | 4.36 (4.29, 26)
+  sum, joined, reset by o and a, forwards, e = c                  3.20 | 5.18 (5.06, 26) Latin from b        | 4.33 (4.29, 24)
+  sum, joined, reset by o and a, backwards, e left out            3.50 | 4.99 (4.99, 16) Latin from b        | 4.34 (4.34, 16)
+  sum, joined, reset by o and a, backwards, e = c                 3.44 | 4.93 (5.01,  9) Latin from b        | 4.34 (4.38,  9)
+
+  # A, alphabet straight, 4.63: sum, words apart, reset by o and a, backwards, e left out
+    gap 0–16 = l m n o p r s t v f a b g d e i c
+      f1r.1   bvsv mso o da mb elb betr e os eclb   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   elb osp o e os dav ob b oav oav dn   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   bbp mvc mi mav   <  tsheos qopal chol cthol
+      f78r.3   onds eca ecerc ecrc ec msc eo   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   ecrc ecrc eca ecet oa ecrs tn   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   mnlv eca egolivr et evf etc mac eca mnda dn ms ecln   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   dn sl ectro eomn ecer mbn vs o egr mb eop ob d s ece   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   ertrb ev dsc ecaba etc ob d o elmn tto   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=dn  ol=m  chedy=ece  aiin=d  shedy=eca  chol=mi  or=o  chey=eg  ar=o  s=b  qokeedy=ecrc  qokeey=eoc  dar=on  qokain=dsc  qokedy=ecrc  shey=ev  qokaiin=dsc  y=e  dy=ec  al=m  dal=mn  dain=dn  chor=oi  okaiin=ds
+
+  # A, alphabet straight, 4.75: sum, words apart, reset by o and a, backwards, e = c
+    gap 0–16 = l m n o p r s t v f a b g d e i c
+      f1r.1   bvsv mso o da mb elb bfgro e os eclb   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   elb osp o e os dav ob if oav oav dn   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   bifn mvc mi mav   <  tsheos qopal chol cthol
+      f78r.3   onlbp ecev ecegoc eceoc ec msc eo   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   ecegmc eceoc ecev ecegr oa eceop tn   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   mnlis eca egolidso egr egst egaoc mac ecev mnda dn ms ecln   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   dn spi ectro eomn ecego mbfl vsp o egr mb egacl ob d s eceg   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   ertrb egs dsc ecaba egaoc oif d o elmn ttoi   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=dn  ol=m  chedy=eceg  aiin=d  shedy=ecev  chol=mi  or=o  chey=ega  ar=o  s=b  qokeedy=ecegmc  qokeey=egacc  dar=on  qokain=dsc  qokedy=eceoc  shey=egs  qokaiin=dsc  y=e  dy=ec  al=m  dal=mn  dain=dn  chor=oi  okaiin=ds
+
+  # A, alphabet straight, 4.77: sum, words apart, reset by o and a, forwards, e left out
+    gap 0–16 = l m n o p r s t v f a b g d e i c
+      f1r.1   vigs eom o ad bm bol ivbr e so bmol   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   bol ipo o e so ivd bo b ivo ivo nd   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   apb cvm im ivm   <  tsheos qopal chol cthol
+      f78r.3   apso bda cvsvr csvr nc csm so   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   csvr csvr bda avat ao mtfs nt   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   vsvm bda etrnavr at mgf cat cam bda evam nd sm nmol   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   nd bl idpso nmso vsvr vnm is o avr bm mtp bo d s ile   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   spseb bv csd amgeb cat bo d o mnol ott   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=nd  ol=m  chedy=ile  aiin=d  shedy=bda  chol=im  or=o  chey=ig  ar=o  s=b  qokeedy=csvr  qokeey=cso  dar=no  qokain=csd  qokedy=csvr  shey=bv  qokaiin=csd  y=e  dy=nc  al=m  dal=nm  dain=nd  chor=io  okaiin=sd
+
+  # A, best letter for each gap, 3.72: sum, words apart, reset by o and a, forwards, e left out
+    gap 0–16 = l t v a n b i o r g p c f s d e m
+      f1r.1   refi dat a ps ct cal ercb d ia ctal   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   cal ena a d ia ers ca c era era vs   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   pnc mrt et ert   <  tsheos qopal chol cthol
+      f78r.3   pnia csp mrirb mirb vm mit ia   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   mirb mirb csp prpo pa togi vo   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   rirt csp dobvprb po tfg mpo mpt csp drpt vs it vtal   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   vs cl esnia vtia rirb rvt ei a prb ct ton ca s i eld   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   inidc cr mis ptfdc mpo ca s a tval aoo   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=vs  ol=t  chedy=eld  aiin=s  shedy=csp  chol=et  or=a  chey=ef  ar=a  s=c  qokeedy=mirb  qokeey=mia  dar=va  qokain=mis  qokedy=mirb  shey=cr  qokaiin=mis  y=d  dy=vm  al=t  dal=vt  dain=vs  chor=ea  okaiin=is
+
+  # A, best letter for each gap, 3.77: sum, words apart, reset by o and a, forwards, e = c
+    gap 0–16 = b t v a n g i o r l p c f s d e m
+      f1r.1   refi dat a ps ct cab ercla d ia ctab   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   cab ena a d ia ers ca cl era era vs   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   pnvc mrt et ert   <  tsheos qopal chol cthol
+      f78r.3   pnvna clcr mrinia minia vm mit ia   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   minvnt minia clcr prirg pa togon vo   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   rinit csp dogabria prg tfpo mpria mpt clcr drpt vs it vtab   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   vs cle esnia vtia rinia ribt esn a prg ct togab ca s i esef   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   inidc cli mis ptfdc mpria cla s a tvab eaoo   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=vs  ol=t  chedy=esef  aiin=s  shedy=clcr  chol=et  or=a  chey=esp  ar=a  s=c  qokeedy=minvnt  qokeey=minvm  dar=va  qokain=mis  qokedy=minia  shey=cli  qokaiin=mis  y=d  dy=vm  al=t  dal=vt  dain=vs  chor=ea  okaiin=is
+
+  # A, best letter for each gap, 3.78: sum, words apart, reset by o and a, backwards, e left out
+    gap 0–16 = g c t s b d o l m f v a n p e i r
+      f1r.1   amom cos s pv ca ega aeld e so erga   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   ega sob s e so pvm sa a svm svm pt   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   aab cmr ci cvm   <  tsheos qopal chol cthol
+      f78r.3   stpo erv eredr erdr er cor es   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   erdr erdr erv erel sv erdo lt   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   ctgm erv ensgimd el emf elr cvr erv ctpv pt co ergt   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   pt og erlds esct ered cat mo s end ca esb sa p o ere   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   edlda em por ervav elr sa p s egct lls   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=pt  ol=c  chedy=ere  aiin=p  shedy=erv  chol=ci  or=s  chey=en  ar=s  s=a  qokeedy=erdr  qokeey=esr  dar=st  qokain=por  qokedy=erdr  shey=em  qokaiin=por  y=e  dy=er  al=c  dal=ct  dain=pt  chor=si  okaiin=po
+
+## Currier B: bits a letter; in brackets the middle of 30 dealt rings and how many of them are as close as the real one
+  case                                                             own | alphabet straight                | best letter for each gap
+  gap, words apart, no reset, forwards, e left out                2.59 | 5.24 (5.07, 28) Greek from n        | 4.09 (3.95, 26)
+  gap, words apart, no reset, forwards, e = c                     2.56 | 5.28 (5.02, 26) abjad from v        | 3.98 (3.89, 27)
+  gap, words apart, no reset, backwards, e left out               2.47 | 5.18 (4.94, 30) Latin from d        | 3.89 (3.80, 27)
+  gap, words apart, no reset, backwards, e = c                    2.43 | 5.13 (5.00, 24) abjad from i        | 3.97 (3.85, 28)
+  gap, words apart, reset by o, forwards, e left out              2.66 | 5.21 (4.87, 30) abjad from a        | 4.01 (3.87, 26)
+  gap, words apart, reset by o, forwards, e = c                   2.56 | 4.87 (5.01,  8) abjad from a        | 3.90 (3.81, 25)
+  gap, words apart, reset by o, backwards, e left out             2.50 | 4.94 (4.77, 26) Latin from d        | 3.88 (3.75, 30)
+  gap, words apart, reset by o, backwards, e = c                  2.46 | 4.78 (4.89,  5) Greek from n        | 3.90 (3.77, 25)
+  gap, words apart, reset by o and a, forwards, e left out        2.59 | 4.92 (4.65, 28) Greek from n        | 3.81 (3.71, 28)
+  gap, words apart, reset by o and a, forwards, e = c             2.47 | 4.90 (4.77, 24) abjad from a        | 3.71 (3.67, 23)
+  gap, words apart, reset by o and a, backwards, e left out       2.45 | 4.74 (4.72, 19) Latin from l        | 3.78 (3.73, 24)
+  gap, words apart, reset by o and a, backwards, e = c            2.41 | 4.59 (4.82,  2) Greek from n        | 3.83 (3.73, 24)
+  gap, joined, no reset, forwards, e left out                     3.28 | 5.14 (4.94, 29) Greek from d        | 4.26 (4.18, 26)
+  gap, joined, no reset, forwards, e = c                          3.10 | 5.20 (4.99, 29) Greek from e        | 4.14 (4.16, 14)
+  gap, joined, no reset, backwards, e left out                    3.24 | 5.10 (4.95, 27) Greek from f        | 4.24 (4.15, 27)
+  gap, joined, no reset, backwards, e = c                         3.07 | 5.00 (4.95, 24) Latin from a        | 4.17 (4.12, 23)
+  gap, joined, reset by o, forwards, e left out                   3.39 | 5.09 (4.92, 30) Greek from g        | 4.32 (4.18, 28)
+  gap, joined, reset by o, forwards, e = c                        3.16 | 5.16 (4.89, 30) abjad from a        | 4.24 (4.11, 28)
+  gap, joined, reset by o, backwards, e left out                  3.38 | 5.04 (4.93, 25) Latin from p        | 4.24 (4.19, 23)
+  gap, joined, reset by o, backwards, e = c                       3.18 | 5.02 (4.96, 26) Greek from n        | 4.16 (4.13, 19)
+  gap, joined, reset by o and a, forwards, e left out             3.38 | 5.05 (4.86, 29) Greek from g        | 4.17 (4.14, 20)
+  gap, joined, reset by o and a, forwards, e = c                  3.14 | 5.09 (4.82, 30) Latin from p        | 4.11 (4.03, 25)
+  gap, joined, reset by o and a, backwards, e left out            3.44 | 4.95 (4.95, 16) Greek from f        | 4.43 (4.25, 30)
+  gap, joined, reset by o and a, backwards, e = c                 3.22 | 4.94 (4.95, 15) Greek from n        | 4.24 (4.11, 28)
+  sum, words apart, no reset, forwards, e left out                2.84 | 5.36 (5.33, 20) Greek from i        | 4.63 (4.57, 25)
+  sum, words apart, no reset, forwards, e = c                     2.88 | 5.55 (5.54, 19) Latin from l        | 4.63 (4.64,  8)
+  sum, words apart, no reset, backwards, e left out               2.53 | 5.18 (5.15, 18) Greek from m        | 4.42 (4.46,  8)
+  sum, words apart, no reset, backwards, e = c                    2.52 | 5.23 (5.28, 10) Latin from b        | 4.36 (4.46,  2)
+  sum, words apart, reset by o, forwards, e left out              2.89 | 5.31 (5.13, 26) Greek from i        | 4.30 (4.34,  6)
+  sum, words apart, reset by o, forwards, e = c                   2.90 | 5.38 (5.27, 24) Latin from l        | 4.44 (4.42, 16)
+  sum, words apart, reset by o, backwards, e left out             2.58 | 4.88 (4.90, 12) Latin from b        | 4.06 (4.09, 12)
+  sum, words apart, reset by o, backwards, e = c                  2.54 | 4.79 (5.09,  1) Latin from b        | 4.07 (4.10,  7)
+  sum, words apart, reset by o and a, forwards, e left out        2.64 | 4.95 (4.78, 24) Latin from l        | 3.91 (3.88, 24)
+  sum, words apart, reset by o and a, forwards, e = c             2.64 | 5.03 (4.99, 16) Latin from l        | 4.00 (4.03,  9)
+  sum, words apart, reset by o and a, backwards, e left out       2.49 | 4.61 (4.75,  2) Greek from l        | 3.77 (3.72, 20)
+  sum, words apart, reset by o and a, backwards, e = c            2.44 | 4.60 (4.98,  1) Latin from b        | 3.71 (3.86,  1)
+  sum, joined, no reset, forwards, e left out                     3.35 | 5.61 (5.61, 13) Latin from g        | 5.12 (5.22,  0)
+  sum, joined, no reset, forwards, e = c                          3.27 | 5.53 (5.61,  9) Latin from g        | 5.01 (5.08,  2)
+  sum, joined, no reset, backwards, e left out                    3.32 | 5.58 (5.60,  9) Latin from b        | 5.13 (5.21,  1)
+  sum, joined, no reset, backwards, e = c                         3.24 | 5.51 (5.59,  6) Latin from s        | 4.98 (5.06,  1)
+  sum, joined, reset by o, forwards, e left out                   3.52 | 5.33 (5.29, 20) Latin from b        | 4.61 (4.71,  0)
+  sum, joined, reset by o, forwards, e = c                        3.35 | 5.24 (5.30,  8) Greek from p        | 4.51 (4.64,  0)
+  sum, joined, reset by o, backwards, e left out                  3.44 | 5.04 (5.25,  0) Latin from b        | 4.65 (4.70,  4)
+  sum, joined, reset by o, backwards, e = c                       3.30 | 5.04 (5.27,  0) Latin from b        | 4.55 (4.61,  4)
+  sum, joined, reset by o and a, forwards, e left out             3.33 | 5.12 (5.05, 24) Latin from b        | 4.36 (4.35, 22)
+  sum, joined, reset by o and a, forwards, e = c                  3.13 | 5.20 (5.11, 24) Greek from p        | 4.30 (4.34,  7)
+  sum, joined, reset by o and a, backwards, e left out            3.43 | 4.88 (5.08,  0) Latin from b        | 4.44 (4.45, 11)
+  sum, joined, reset by o and a, backwards, e = c                 3.25 | 4.88 (5.13,  0) Latin from b        | 4.30 (4.42,  0)
+
+  # B, alphabet straight, 4.59: gap, words apart, reset by o and a, backwards, e = c
+    gap 0–16 = n o p r s t v f a b g d e i c l m
+      f1r.1   droa ova r ig od cvd dstft c rv ctmd   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   cvd rvb r c rv igt rd li rgt rgt ip   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   dlim oam ol ogt   <  tsheos qopal chol cthol
+      f78r.3   rpiim ctii ctingm ctiam ct ovm cb   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   ctinam ctiam ctii ctine rg ctiae fp   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   oping ctb cogvones coe coif conem ogm ctii opbr ip ov ctmp   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   ip vbi ctvfn cbop cting odsg afn r coe od conae rd i v ctin   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   cddia coi ivm ctbfg conem rli i r cvon ffrl   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=ip  ol=o  chedy=ctin  aiin=i  shedy=ctii  chol=ol  or=r  chey=con  ar=r  s=d  qokeedy=ctinam  qokeey=conam  dar=rp  qokain=ivm  qokedy=ctiam  shey=coi  qokaiin=ivm  y=c  dy=ct  al=o  dal=op  dain=ip  chor=rl  okaiin=iv
+
+  # B, alphabet straight, 4.60: sum, words apart, reset by o and a, backwards, e = c
+    gap 0–16 = b c d e f g i l m n o p r s t v a
+      f1r.1   pmim cie e so cp tbp pnrge t ei tabp   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   tbp eif e t ei som ep vn eom eom sd   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   pvnd cma cv com   <  tsheos qopal chol cthol
+      f78r.3   edbpf tatm tatrea tatea ta cia te   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   tatrca tatea tatm tatrg eo tatef ld   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   cdbvi tao trebvsie trg tril troea coa tatm cdso sd ci tabd   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   sd ifv talge tecd tatre cpnb mif e trg cp troab ep s i tatr   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   tglgp tri sia taopo troea evn s e tbcd llev   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=sd  ol=c  chedy=tatr  aiin=s  shedy=tatm  chol=cv  or=e  chey=tro  ar=e  s=p  qokeedy=tatrca  qokeey=troaa  dar=ed  qokain=sia  qokedy=tatea  shey=tri  qokaiin=sia  y=t  dy=ta  al=c  dal=cd  dain=sd  chor=ev  okaiin=si
+
+  # B, alphabet straight, 4.61: sum, words apart, reset by o and a, backwards, e left out
+    gap 0–16 = l m n o p r s t v f a b g d e i c
+      f1r.1   bvsv mso o da mb elb betr e os eclb   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   elb osp o e os dav ob b oav oav dn   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   bbp mvc mi mav   <  tsheos qopal chol cthol
+      f78r.3   onds eca ecerc ecrc ec msc eo   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   ecrc ecrc eca ecet oa ecrs tn   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   mnlv eca egolivr et evf etc mac eca mnda dn ms ecln   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   dn sl ectro eomn ecer mbn vs o egr mb eop ob d s ece   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   ertrb ev dsc ecaba etc ob d o elmn tto   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=dn  ol=m  chedy=ece  aiin=d  shedy=eca  chol=mi  or=o  chey=eg  ar=o  s=b  qokeedy=ecrc  qokeey=eoc  dar=on  qokain=dsc  qokedy=ecrc  shey=ev  qokaiin=dsc  y=e  dy=ec  al=m  dal=mn  dain=dn  chor=oi  okaiin=ds
+
+  # B, best letter for each gap, 3.71: sum, words apart, reset by o and a, backwards, e = c
+    gap 0–16 = g c o s p b i l m f a n r d e v t
+      f1r.1   nmim cis s da cn egn nfrbs e si etgn   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   egn sip s e si dam sn vf sam sam do   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   nvfo cmt cv cam   <  tsheos qopal chol cthol
+      f78r.3   sognp etem eterst etest et cit es   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   eterct etest etem eterb sa etesp lo   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   cogvi eta ersgvdis erb eril erast cat etem coda do ci etgo   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   do ipv etlbs esco eters cnfg mip s erb cn eratg sn d i eter   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   eblbn eri dit etana erast svf d s egco llsv   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=do  ol=c  chedy=eter  aiin=d  shedy=etem  chol=cv  or=s  chey=era  ar=s  s=n  qokeedy=eterct  qokeey=eratt  dar=so  qokain=dit  qokedy=etest  shey=eri  qokaiin=dit  y=e  dy=et  al=c  dal=co  dain=do  chor=sv  okaiin=di
+
+  # B, best letter for each gap, 3.71: gap, words apart, reset by o and a, forwards, e = c
+    gap 0–16 = v e l s i g p b a r n d t o f c m
+      f1r.1   acmf fre s no de dsd ctnto f ps deet   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   dsd cas s f ps cto ds di cts cts lo   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   neid mae ce cte   <  tsheos qopal chol cthol
+      f78r.3   neiis diit mabvit mprit lt mpe pa   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   mprvit mprit diit ngvit ns egrit lb   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   abvie dat fogvmdbm ngm enim mngvm mne diit ffae lo pe leet   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   lo dia cvndt lepa abvit aboe cvn s ngm de egrvm ds o p cvit   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   pripp dim mpo nenat mngvm dis o s evsd csbb   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=lo  ol=e  chedy=cvit  aiin=o  shedy=diit  chol=ce  or=s  chey=cvm  ar=s  s=d  qokeedy=mprvit  qokeey=mprvm  dar=ls  qokain=mpo  qokedy=mprit  shey=dim  qokaiin=mpo  y=f  dy=lt  al=e  dal=le  dain=lo  chor=cs  okaiin=po
+
+  # B, best letter for each gap, 3.77: sum, words apart, reset by o and a, backwards, e left out
+    gap 0–16 = f c i s p b o m l g a v n d e t r
+      f1r.1   vlol cos s da cv efv vemb e so erfv   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+      f1r.2   efv sop s e so dal sv v sal sal di   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+      f3r.1   vvp clr ct cal   <  tsheos qopal chol cthol
+      f78r.3   sido era erebr erbr er cor es   <  tshedor shedy qopchedy qokedy dy qokol oky
+      f78r.4   erbr erbr era erem sa erbo mi   <  qokeedy qokedy shedy tchedy otar olkedy dam
+      f103r.1   cifl era ensftlb em elg emr car era cida di co erfi   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+      f103r.2   di of ermbs esci ereb cvi lo s enb cv esp sv d o ere   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+      f116r.1   ebmbv el dor erava emr sv d s efci mms   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+      usual words: daiin=di  ol=c  chedy=ere  aiin=d  shedy=era  chol=ct  or=s  chey=en  ar=s  s=v  qokeedy=erbr  qokeey=esr  dar=si  qokain=dor  qokedy=erbr  shey=el  qokaiin=dor  y=e  dy=er  al=c  dal=ci  dain=di  chor=st  okaiin=do

@@ -60,6 +60,26 @@ def best_order(steps, rng):
     return found
 
 
+def best_wheel(steps, used):
+    """the cheapest order of the used places on a wheel with just so many places, exact; it starts with the first of them"""
+    first, *rest = used
+    n = len(used)
+    pull = steps[:, used].sum(1) - steps[used].sum(0)  # going out minus coming in
+    back_to_first = steps[:, first]
+    best = {0: (0, ())}
+    for spot in range(1, n):
+        longer = {}
+        for done, (so_far, order) in best.items():
+            for bit, sign in enumerate(rest):
+                if not done >> bit & 1:
+                    new = so_far - spot * pull[sign] + n * (back_to_first[sign] + sum(steps[sign, i] for i in order))
+                    key = done | 1 << bit
+                    if key not in longer or new < longer[key][0]:
+                        longer[key] = new, order + (sign,)
+        best = longer
+    return [first, *next(iter(best.values()))[1]]
+
+
 def share_as_low(steps, rng, skipped=()):
     """(cost on the ring, share of dealt rings as cheap), with the steps from and to some places left out"""
     steps = steps.copy()
