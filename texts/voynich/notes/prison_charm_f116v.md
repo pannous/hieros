@@ -166,7 +166,7 @@ o = a, e = i, y = e, a = o, ch = h, sh = p, k = r, t = l, l = y, r = x, d = c, s
 - The spells know nothing of the ring, so this is independent of how S1 was made. It asks for another alphabet than 17.md: 23 letters with o = A, not Isidore's 17 with l = A.  
 - The f49v column: only o = a fits. Filling the other signs from their ring places spoils the sound (okedy agicp).  
 
-**Later the same day: weakened.** Keys fitted to other texts (Juratus and Notoria names, Latin, German) give 0-2 matches, as by chance (theories/weakened_ideas.md).  
+Keys fitted to other texts (Juratus and Notoria names, Latin, German) give 0-2 matches, as by chance (theories/weakened_ideas.md).  
 
 **Does r have to be x?** No (`probes/spell_key_without_x.py`, + .out). r = x comes only from the target: 45 of the 72 spell words end in -x, 15 % of the Voynich words end in r, and 79 % of all r stand at the word end. With x given to the ring's own x sign, r becomes s: 3.61 bits a letter instead of 3.54. Names of the Semiphoras alone (none ends in -x) also give r = s. In both keys o = a, y = e, a = o, l = y stay.  
 
@@ -176,3 +176,27 @@ o = a, e = i, y = e, a = o, ch = h, sh = p, k = r, t = l, l = y, r = x, d = c, s
 - Holy names 84 (14), but they were in the target. By eye the zodiac labels do sound like such names: aroy, aloy, araye, ariam, alale, eliace.  
 - okey = arie(s) is on f72v3, not on the Aries pages.  
 - By the way: aiin = on in S1, and On is a name of God in the same books. Two letters, so only a candidate.  
+
+## Line 4 as a balsam test: "palsen probiren, so nim gaismilch" (U asked, web search and scan by C, 2026-12-26)  
+**Reading:** [oror sheey] palsen p(ro)b(i)ren, so nim gasmi(l)ch o = "[…] to test balsam, take goat's milk, o(r …)". The idea is from the forum (https://www.voynich.ninja/thread-6450.html, first Helmut Winkler 2018: "palden p(ro)b(i)ren so nim geis mi(l)ch"). It is a recipe, not a charm.  
+
+The test was common knowledge: real balsam makes goat's milk curdle.  
+| source | text |  
+|---|---|  
+| Megenberg, Buch der Natur, Regensburg about 1350 (checked in probes/data/german/megenberg.txt, line 24314) | nem man des balsems ainen tropfen und tuo in in ain gaizein milch, so gerinn si zehant … man erkennt in also vor **valschem balsem** |  
+| Schiltberger, travel book, 15th c. (Wikisource, read in extract) | nempt ein silbere schalen oder ein silberen pecher vol gaiß milch |  
+| forum, no shelfmarks, unchecked | in geiß milch **oder ander milch**; Eselmilch macht du die nit gehaben, **so nym Gaißmilch**; Von ainer pochs leber **So nimm** ain pochs leber |  
+
+- On the scan (probes/data/f116v_line4_words.png, by eye): word 3 ends in -en, not -sch: pal8en or val8en, 8 = s or d. Word 4 is pbren or vbren. The first Voynich word may be aror or oror.  
+- The last o may be "o(der)", or: Panofsky's idea, and the recipe has "or other milk".  
+- Needed: an l missing in milch, ei written a, and probiren shortened. Each is possible, all three together weaken it.  
+
+**What stands in recipes where oror sheey stands?**  
+| slot | example | fits oror sheey? |  
+|---|---|---|  
+| "wiltu (den)", if you want to | Wiltu … machen, so nim. In our cookery books (probes/data/corema) 307 of 1,123 "so nim" have wilt/wild in the seven words before | best by grammar; but such an opener should be frequent, and the pair is found only here and on f104r (aror,sheey, line 28, inside a line) |  
+| the thing itself | [balsam] valsch? probiren, so nim | only if word 3 is valsch, which the scan does not favour; a rare name would suit a rare pair |  
+| a heading | Von ainer pochs leber. So nimm … | possible |  
+
+- No charm found in which an ordinary word stands in this place.  
+- Limits: aror sheey is no crib yet. The two words may also be a pen test or a quotation from the book.  
