@@ -1,0 +1,46 @@
+Bavarian, vowels turned  ending of the word before  vowels                 AEIOU     3857 →  3282 different, saved 0.5490   N:4 R:3 Z:4 U:1 M:3 E:1 S:4
+Latin, vowels turned     ending of the word before  vowels                 AEIOU     1975 →  1623 different, saved 0.4459   S:4 A:2 E:1 U:1 M:3 N:4
+Voynich A                own front mark             tall signs in benches  cthcphckhcfh  2518 →  2516 different, saved 0.0022   qo:2
+Voynich A                ending of the word before  tall signs             kptf      3149 →  3148 different, saved 0.0004   e:2
+Voynich A                ending of the word before  tall signs in benches  cthckhcphcfh  3149 →  3149 different, saved 0.0003   d:1
+Voynich A                ending of the word before  k t                    kt        3149 →  3149 different, saved 0.0002   e:1
+Voynich A                place in the line          tall signs in benches  cthcphckhcfh  3149 →  3146 different, saved 0.0001   9:2
+Voynich A                opening of the word after  k t                    kt        3149 →  3148 different, saved 0.0001   y:1
+Voynich A, words dealt   own front mark             tall signs in benches  cthcphckhcfh  2518 →  2516 different, saved 0.0022   qo:2
+Voynich A, words dealt   ending of the word before  tall signs in benches  cthcphckhcfh  3149 →  3148 different, saved 0.0002   d:2
+Voynich B                ending of the word before  tall signs in benches  cthcphckhcfh  4732 →  4728 different, saved 0.0005   o:2 m:2
+Voynich B                own front mark             tall signs in benches  cthcphckhcfh  3746 →  3747 different, saved 0.0002   qo:2
+Voynich B                place in the line          tall signs in benches  cthcphckhcfh  4732 →  4729 different, saved 0.0001   8:2
+Voynich B                own ending                 tall signs in benches  cthcphckhcfh  2282 →  2282 different, saved 0.0001   ain:2
+Voynich B, words dealt   own front mark             tall signs in benches  cthcphckhcfh  3746 →  3747 different, saved 0.0002   qo:2
+Voynich B, words dealt   ending of the word before  tall signs in benches  cthcphckhcfh  4732 →  4729 different, saved 0.0002   o:2
+Voynich B, words dealt   own ending                 tall signs in benches  cthcphckhcfh  2282 →  2282 different, saved 0.0001   ain:2
+Voynich B, words dealt   opening of the word after  tall signs in benches  cthcphckhcfh  4732 →  4733 different, saved 0.0000   y:2
+Voynich A: 6 of 75 wheels and causes save anything
+Voynich A, words dealt: 2 of 75 wheels and causes save anything
+Voynich B: 4 of 75 wheels and causes save anything
+Voynich B, words dealt: 4 of 75 wheels and causes save anything
+Latin, vowels turned: 1 of 1 wheels and causes save anything
+Latin, as it is: 0 of 1 wheels and causes save anything
+Bavarian, vowels turned: 1 of 1 wheels and causes save anything
+Bavarian, as it is: 0 of 1 wheels and causes save anything
+
+## By eye, Voynich A: best wheel cthcphckhcfh, own front mark
+  f1r.1   fachys ykal ar ataiin shol shory cthres y kor sholdy
+         fachys kal ar ataiin shol shory cthres y kor sholdy
+  f1r.2   sory ckhar or y kair chtaiin shar ase cthar cthar dan
+         sory ckhar r y kair chtaiin shar ase cthar cthar dan
+  f3r.1   tsheos qopal chol cthol
+         tsheos pal chol cthol
+
+## By eye, Voynich B: best wheel cthcphckhcfh, ending of the word before
+  f78r.3   tshedor shedy qopchedy qokedy dy qokol oky
+         tshedor shedy qopchedy qokedy dy qokol oky
+  f78r.4   qokeedy qokedy shedy tchedy otar olkedy dam
+         qokeedy qokedy shedy tchedy otar olkedy dam
+  f103r.1   pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+         pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+  f103r.2   dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+         dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+  f116r.1   kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+         kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom

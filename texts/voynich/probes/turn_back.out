@@ -1,204 +1,81 @@
-
-## Voynich A: first sign
-  steps y:0 l:0 r:0 n:0 o:0 s:0 m:0 d:0
-  as written        9.712 bits a word,  3149 different
-  best steps        9.712 bits a word,  3149 different   dealt rings 9.712 to 9.712, as good or better 100 of 100
-  ring place, back  10.869 bits a word,  4393 different   dealt rings 10.634 to 10.986, as good or better 68 of 100
-  ring place, on    10.841 bits a word,  4362 different   dealt rings 10.602 to 10.985, as good or better 49 of 100
-
-## Voynich A: last sign, written backwards
-  steps ch:0 o:0 d:0 q:0 sh:0 y:0 k:0 s:0
-  as written        9.712 bits a word,  3149 different
-  best steps        9.712 bits a word,  3149 different   dealt rings 9.712 to 9.712, as good or better 100 of 100
-  ring place, back  11.075 bits a word,  4748 different   dealt rings 10.861 to 11.377, as good or better 18 of 100
-  ring place, on    11.038 bits a word,  4722 different   dealt rings 10.839 to 11.363, as good or better 10 of 100
-
-## Voynich A: first sign after qo-/o-/y-
-  steps y:0 l:0 r:0 n:0 o:0 s:0 m:0 d:0
-  as written        9.712 bits a word,  3149 different
-  best steps        9.712 bits a word,  3149 different   dealt rings 9.712 to 9.712, as good or better 100 of 100
-  ring place, back  10.848 bits a word,  4371 different   dealt rings 10.604 to 10.965, as good or better 70 of 100
-  ring place, on    10.817 bits a word,  4334 different   dealt rings 10.603 to 10.976, as good or better 54 of 100
-
-## Voynich A: first sign after qo-/o-/y-, moved by that mark
-  steps o:0 qo:0 y:0
-  as written        9.029 bits a word,  2518 different
-  best steps        9.029 bits a word,  2518 different   dealt rings 9.029 to 9.029, as good or better 100 of 100
-  ring place, back  9.441 bits a word,  2863 different   dealt rings 9.132 to 9.481, as good or better 81 of 100
-  ring place, on    9.376 bits a word,  2785 different   dealt rings 9.150 to 9.489, as good or better 49 of 100
-
-## Voynich A, words dealt inside the page: first sign
-  steps y:0 l:0 r:0 n:0 o:0 s:0 m:0 d:0
-  as written        9.712 bits a word,  3149 different
-  best steps        9.712 bits a word,  3149 different   dealt rings 9.712 to 9.712, as good or better 100 of 100
-  ring place, back  10.961 bits a word,  4526 different   dealt rings 10.711 to 11.102, as good or better 63 of 100
-  ring place, on    10.969 bits a word,  4516 different   dealt rings 10.696 to 11.104, as good or better 67 of 100
-
-## Voynich A, words dealt inside the page: last sign, written backwards
-  steps ch:0 o:0 d:0 q:0 sh:0 y:0 s:0 k:0
-  as written        9.712 bits a word,  3149 different
-  best steps        9.712 bits a word,  3149 different   dealt rings 9.712 to 9.712, as good or better 100 of 100
-  ring place, back  11.120 bits a word,  4845 different   dealt rings 10.938 to 11.464, as good or better 13 of 100
-  ring place, on    11.112 bits a word,  4807 different   dealt rings 10.923 to 11.456, as good or better 10 of 100
-
-## Voynich A, words dealt inside the page: first sign after qo-/o-/y-
-  steps y:0 l:0 r:0 n:0 o:0 s:0 m:0 d:0
-  as written        9.712 bits a word,  3149 different
-  best steps        9.712 bits a word,  3149 different   dealt rings 9.712 to 9.712, as good or better 100 of 100
-  ring place, back  10.940 bits a word,  4501 different   dealt rings 10.684 to 11.093, as good or better 67 of 100
-  ring place, on    10.942 bits a word,  4490 different   dealt rings 10.668 to 11.096, as good or better 64 of 100
-
-## Voynich A, words dealt inside the page: first sign after qo-/o-/y-, moved by that mark
-  steps o:0 qo:0 y:0
-  as written        9.029 bits a word,  2518 different
-  best steps        9.029 bits a word,  2518 different   dealt rings 9.029 to 9.029, as good or better 100 of 100
-  ring place, back  9.441 bits a word,  2863 different   dealt rings 9.132 to 9.481, as good or better 81 of 100
-  ring place, on    9.376 bits a word,  2785 different   dealt rings 9.150 to 9.489, as good or better 49 of 100
-
-## Voynich B: first sign
-  steps y:0 n:0 r:0 l:0 o:0 s:0 d:0 m:0
-  as written        9.778 bits a word,  4732 different
-  best steps        9.778 bits a word,  4732 different   dealt rings 9.778 to 9.778, as good or better 100 of 100
-  ring place, back  10.857 bits a word,  6504 different   dealt rings 10.627 to 11.005, as good or better 23 of 100
-  ring place, on    10.868 bits a word,  6530 different   dealt rings 10.625 to 11.010, as good or better 32 of 100
-
-## Voynich B: last sign, written backwards
-  steps o:0 q:0 ch:0 sh:0 a:0 l:0 d:0 k:0
-  as written        9.778 bits a word,  4732 different
-  best steps        9.778 bits a word,  4732 different   dealt rings 9.778 to 9.778, as good or better 100 of 100
-  ring place, back  11.247 bits a word,  7241 different   dealt rings 11.053 to 11.540, as good or better 20 of 100
-  ring place, on    11.230 bits a word,  7184 different   dealt rings 11.022 to 11.537, as good or better 16 of 100
-
-## Voynich B: first sign after qo-/o-/y-
-  steps y:0 n:0 r:0 l:0 o:0 s:0 d:0 m:0
-  as written        9.778 bits a word,  4732 different
-  best steps        9.778 bits a word,  4732 different   dealt rings 9.778 to 9.778, as good or better 100 of 100
-  ring place, back  10.852 bits a word,  6508 different   dealt rings 10.600 to 10.986, as good or better 48 of 100
-  ring place, on    10.831 bits a word,  6493 different   dealt rings 10.598 to 10.996, as good or better 39 of 100
-
-## Voynich B: first sign after qo-/o-/y-, moved by that mark
-  steps o:0 qo:0 y:0
-  as written        8.954 bits a word,  3746 different
-  best steps        8.954 bits a word,  3746 different   dealt rings 8.954 to 8.954, as good or better 100 of 100
-  ring place, back  9.491 bits a word,  4302 different   dealt rings 9.060 to 9.526, as good or better 81 of 100
-  ring place, on    9.398 bits a word,  4190 different   dealt rings 9.068 to 9.534, as good or better 36 of 100
-
-## Voynich B, words dealt inside the page: first sign
-  steps y:0 n:0 l:0 r:0 s:0 m:0 o:0 d:0
-  as written        9.778 bits a word,  4732 different
-  best steps        9.778 bits a word,  4732 different   dealt rings 9.778 to 9.778, as good or better 100 of 100
-  ring place, back  11.131 bits a word,  6975 different   dealt rings 10.810 to 11.251, as good or better 47 of 100
-  ring place, on    11.126 bits a word,  6987 different   dealt rings 10.812 to 11.260, as good or better 44 of 100
-
-## Voynich B, words dealt inside the page: last sign, written backwards
-  steps o:0 q:0 ch:0 sh:0 d:0 a:0 l:0 y:0
-  as written        9.778 bits a word,  4732 different
-  best steps        9.778 bits a word,  4732 different   dealt rings 9.778 to 9.778, as good or better 100 of 100
-  ring place, back  11.327 bits a word,  7456 different   dealt rings 11.148 to 11.728, as good or better 11 of 100
-  ring place, on    11.324 bits a word,  7471 different   dealt rings 11.143 to 11.730, as good or better 10 of 100
-
-## Voynich B, words dealt inside the page: first sign after qo-/o-/y-
-  steps y:0 n:0 l:0 r:0 s:0 m:0 o:0 d:0
-  as written        9.778 bits a word,  4732 different
-  best steps        9.778 bits a word,  4732 different   dealt rings 9.778 to 9.778, as good or better 100 of 100
-  ring place, back  11.076 bits a word,  6906 different   dealt rings 10.777 to 11.245, as good or better 48 of 100
-  ring place, on    11.076 bits a word,  6927 different   dealt rings 10.793 to 11.252, as good or better 46 of 100
-
-## Voynich B, words dealt inside the page: first sign after qo-/o-/y-, moved by that mark
-  steps o:0 qo:0 y:0
-  as written        8.954 bits a word,  3746 different
-  best steps        8.954 bits a word,  3746 different   dealt rings 8.954 to 8.954, as good or better 100 of 100
-  ring place, back  9.491 bits a word,  4302 different   dealt rings 9.060 to 9.526, as good or better 81 of 100
-  ring place, on    9.398 bits a word,  4190 different   dealt rings 9.068 to 9.534, as good or better 36 of 100
-
-## Latin syllables, no shift
-  steps I:0 E:0 S:0 T:0 A:0 M:0 O:0 N:0
-  as written        8.326 bits a word,  1264 different
-  best steps        8.326 bits a word,  1264 different   dealt rings 8.326 to 8.326, as good or better 100 of 100
-  ring place, back  9.594 bits a word,  2456 different   dealt rings 9.419 to 9.777, as good or better 48 of 100
-  ring place, on    9.598 bits a word,  2458 different   dealt rings 9.413 to 9.781, as good or better 49 of 100
-
-## Latin syllables with shift
-  steps I:8 S:17 T:18 E:4 A:0 M:11 N:12 O:13
-  as written        9.602 bits a word,  2473 different
-  best steps        8.939 bits a word,  1965 different   dealt rings 9.396 to 9.543, as good or better 0 of 100
-  ring place, back  8.939 bits a word,  1965 different   dealt rings 9.568 to 9.806, as good or better 0 of 100
-  ring place, on    9.716 bits a word,  2637 different   dealt rings 9.663 to 9.831, as good or better 25 of 100
-
-## Latin syllables with shift and filler
-  steps 5:6 4:0 I:3 T:13 E:22 S:12 A:18 M:6
-  as written        11.760 bits a word,  6770 different
-  best steps        11.274 bits a word,  5836 different   dealt rings 11.579 to 11.724, as good or better 0 of 100
-  ring place, back  11.085 bits a word,  5406 different   dealt rings 11.760 to 11.922, as good or better 0 of 100
-  ring place, on    11.821 bits a word,  7004 different   dealt rings 11.799 to 11.913, as good or better 9 of 100
-
-## Latin syllables moved by a front mark
-  steps 1:1 2:2 3:5
-  as written        9.505 bits a word,  2307 different
-  best steps        8.600 bits a word,  1503 different   dealt rings 9.176 to 9.422, as good or better 0 of 100
-  ring place, back  9.505 bits a word,  2307 different   dealt rings 9.505 to 9.505, as good or better 100 of 100
-  ring place, on    9.505 bits a word,  2307 different   dealt rings 9.505 to 9.505, as good or better 100 of 100
-
-## Bavarian syllables, no shift
-  steps N:0 T:0 R:0 E:0 Z:0 I:0 M:0 S:0
-  as written        8.656 bits a word,  2552 different
-  best steps        8.656 bits a word,  2552 different   dealt rings 8.656 to 8.656, as good or better 100 of 100
-  ring place, back  10.037 bits a word,  4158 different   dealt rings 9.733 to 10.106, as good or better 69 of 100
-  ring place, on    10.034 bits a word,  4156 different   dealt rings 9.684 to 10.133, as good or better 64 of 100
-
-## Bavarian syllables with shift
-  steps N:17 T:0 R:21 E:9 Z:4 I:13 M:16 S:22
-  as written        10.279 bits a word,  4429 different
-  best steps        9.728 bits a word,  3887 different   dealt rings 9.965 to 10.173, as good or better 0 of 100
-  ring place, back  9.449 bits a word,  3605 different   dealt rings 10.060 to 10.279, as good or better 0 of 100
-  ring place, on    10.338 bits a word,  4582 different   dealt rings 10.189 to 10.312, as good or better 100 of 100
-
-## Bavarian syllables with shift and filler
-  steps 5:6 4:0 N:7 R:11 T:13 E:22 Z:17 M:6
-  as written        12.191 bits a word,  9055 different
-  best steps        11.531 bits a word,  7681 different   dealt rings 11.837 to 12.055, as good or better 0 of 100
-  ring place, back  11.299 bits a word,  7203 different   dealt rings 12.046 to 12.226, as good or better 0 of 100
-  ring place, on    12.228 bits a word,  9233 different   dealt rings 12.071 to 12.238, as good or better 94 of 100
-
-## Bavarian syllables moved by a front mark
-  steps 2:2 1:1 3:5
-  as written        9.981 bits a word,  4010 different
-  best steps        9.005 bits a word,  2890 different   dealt rings 9.592 to 9.861, as good or better 0 of 100
-  ring place, back  9.981 bits a word,  4010 different   dealt rings 9.981 to 9.981, as good or better 100 of 100
-  ring place, on    9.981 bits a word,  4010 different   dealt rings 9.981 to 9.981, as good or better 100 of 100
-
-## By eye: Voynich B, first sign turned back
- by the ring place of the ending, back
-  f1r.1   fachys ykal ar ataiin shol shory cthres y kor sholdy
-         fachys ysal ar ataiin yol [10]ory cthres d for moldy
-  f1r.2   sory ckhar or y kair chtaiin shar ase cthar cthar dan
-         sory ckhar oq t fair staiin yar ase cthar cthar can
-  f3r.1   tsheos qopal chol cthol
-         tsheos qonal nol cthol
-  f78r.3   tshedor shedy qopchedy qokedy dy qokol oky
-         tshedor medy qotchedy qofedy [5]y qofol o[5]y
-  f78r.4   qokeedy qokedy shedy tchedy otar olkedy dam
-         qokeedy qofedy nedy [13]chedy o[13]ar oykedy [5]am
-  f103r.1   pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
-         pchedal [10]dy y[13]echypchy o[13]ey rshey qo[13]eey qo[13]al [10]edy yndal oain o[10]al oaldy
-  f103r.2   dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
-         dain yek fcphhdy [5]aloky otchedy teshol nep ar okchy nal qkeey nar ain o[10] fedy
-  f116r.1   kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
-         kchdpy ney qofain onalshdy qo[13]eey near ain ok ylory ihearamom
- by the ring place of the ending, on
-  f1r.1   fachys ykal ar ataiin shol shory cthres y kor sholdy
-         fachys ylal ar ataiin fol nory cthres [10] [5]or coldy
-  f1r.2   sory ckhar or y kair chtaiin shar ase cthar cthar dan
-         sory ckhar om l [5]air dtaiin far ase cthar cthar kan
-  f3r.1   tsheos qopal chol cthol
-         tsheos qoral ool cthol
-  f78r.3   tshedor shedy qopchedy qokedy dy qokol oky
-         tshedor cedy qokchedy qo[5]edy oy qo[5]ol ofy
-  f78r.4   qokeedy qokedy shedy tchedy otar olkedy dam
-         qokeedy qo[5]edy [10]edy fchedy ofar o[6]kedy oam
-  f103r.1   pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
-         pchedal ndy yfechypchy ofey qshey qofeey qofal nedy y[10]dal [5]ain oral [5]aldy
-  f103r.2   dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
-         dain fek [6]cphhdy oaloky okchedy keshol oep ar oychy [10]al rkeey [10]ar ain or [6]edy
-  f116r.1   kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
-         kchdpy [10]ey qo[5]ain omalshdy qofeey [10]ear ain oo [6]lory ihearamom
+bits a word saved by turning back; dealt = the best of the rings with dealt places
+Voynich A            ending of the word before  first   3149 →  3149 different, saved 0.000, dealt 0.000   y:0 l:0 r:0 n:0 o:0 s:0 m:0 d:0 e:0
+Voynich A            ending of the word before  middle  3149 →  3149 different, saved 0.000, dealt 0.000   y:0 l:0 r:0 n:0 o:0 s:0 m:0 d:0 e:0
+Voynich A            ending of the word before  last    3149 →  3149 different, saved 0.000, dealt 0.000   y:0 l:0 r:0 n:0 o:0 s:0 m:0 d:0 e:0
+Voynich A            ending of the word before  all     3149 →  3149 different, saved 0.000, dealt 0.000   y:0 l:0 r:0 n:0 o:0 s:0 m:0 d:0 e:0
+Voynich A            opening of the word after  first   3149 →  3149 different, saved 0.000, dealt 0.000   ch:0 o:0 d:0 q:0 sh:0 y:0 k:0 s:0 cth:0
+Voynich A            opening of the word after  middle  3149 →  3149 different, saved 0.000, dealt 0.000   ch:0 o:0 d:0 q:0 sh:0 y:0 k:0 s:0 cth:0
+Voynich A            opening of the word after  last    3149 →  3149 different, saved 0.000, dealt 0.000   ch:0 o:0 d:0 q:0 sh:0 y:0 k:0 s:0 cth:0
+Voynich A            opening of the word after  all     3149 →  3149 different, saved 0.000, dealt 0.000   ch:0 o:0 d:0 q:0 sh:0 y:0 k:0 s:0 cth:0
+Voynich A            own front mark             first   2518 →  2518 different, saved 0.000, dealt 0.000   o:0 qo:0 y:0
+Voynich A            own front mark             middle  2518 →  2518 different, saved 0.000, dealt 0.000   o:0 qo:0 y:0
+Voynich A            own front mark             last    2518 →  2518 different, saved 0.000, dealt 0.000   o:0 qo:0 y:0
+Voynich A            own front mark             all     2518 →  2518 different, saved 0.000, dealt 0.000   o:0 qo:0 y:0
+Voynich A            own ending                 first   1656 →  1656 different, saved 0.000, dealt 0.000   y:0 ol:0 aiin:0 or:0 dy:0 ey:0 o:0 ar:0 al:0
+Voynich A            own ending                 middle  1656 →  1656 different, saved 0.000, dealt 0.000   y:0 ol:0 aiin:0 or:0 dy:0 ey:0 o:0 ar:0 al:0
+Voynich A            own ending                 last    1656 →  1656 different, saved 0.000, dealt 0.000   y:0 ol:0 aiin:0 or:0 dy:0 ey:0 o:0 ar:0 al:0
+Voynich A            own ending                 all     1656 →  1656 different, saved 0.000, dealt -0.000   y:0 ol:0 aiin:0 or:0 dy:0 ey:0 o:0 ar:0 al:0
+Voynich A            place in the line          first   3149 →  3149 different, saved 0.000, dealt 0.000   1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+Voynich A            place in the line          middle  3149 →  3149 different, saved 0.000, dealt 0.000   1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+Voynich A            place in the line          last    3149 →  3149 different, saved 0.000, dealt 0.000   1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+Voynich A            place in the line          all     3149 →  3149 different, saved 0.000, dealt 0.000   1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+Voynich B            ending of the word before  first   4732 →  4732 different, saved 0.000, dealt 0.000   y:0 n:0 r:0 l:0 o:0 s:0 d:0 m:0 k:0
+Voynich B            ending of the word before  middle  4732 →  4732 different, saved 0.000, dealt 0.000   y:0 n:0 r:0 l:0 o:0 s:0 d:0 m:0 k:0
+Voynich B            ending of the word before  last    4732 →  4732 different, saved 0.000, dealt 0.000   y:0 n:0 r:0 l:0 o:0 s:0 d:0 m:0 k:0
+Voynich B            ending of the word before  all     4732 →  4732 different, saved 0.000, dealt 0.000   y:0 n:0 r:0 l:0 o:0 s:0 d:0 m:0 k:0
+Voynich B            opening of the word after  first   4732 →  4732 different, saved 0.000, dealt 0.000   o:0 q:0 ch:0 sh:0 a:0 l:0 d:0 k:0 y:0
+Voynich B            opening of the word after  middle  4732 →  4732 different, saved 0.000, dealt 0.000   o:0 q:0 ch:0 sh:0 a:0 l:0 d:0 k:0 y:0
+Voynich B            opening of the word after  last    4732 →  4732 different, saved 0.000, dealt 0.000   o:0 q:0 ch:0 sh:0 a:0 l:0 d:0 k:0 y:0
+Voynich B            opening of the word after  all     4732 →  4732 different, saved 0.000, dealt 0.000   o:0 q:0 ch:0 sh:0 a:0 l:0 d:0 k:0 y:0
+Voynich B            own front mark             first   3746 →  3746 different, saved 0.000, dealt 0.000   o:0 qo:0 y:0
+Voynich B            own front mark             middle  3746 →  3746 different, saved 0.000, dealt 0.000   o:0 qo:0 y:0
+Voynich B            own front mark             last    3746 →  3746 different, saved 0.000, dealt 0.000   o:0 qo:0 y:0
+Voynich B            own front mark             all     3746 →  3746 different, saved 0.000, dealt 0.000   o:0 qo:0 y:0
+Voynich B            own ending                 first   2282 →  2282 different, saved 0.000, dealt 0.000   edy:0 y:0 aiin:0 ar:0 dy:0 ey:0 ain:0 ol:0 eey:0
+Voynich B            own ending                 middle  2282 →  2282 different, saved 0.000, dealt 0.000   edy:0 y:0 aiin:0 ar:0 dy:0 ey:0 ain:0 ol:0 eey:0
+Voynich B            own ending                 last    2282 →  2282 different, saved 0.000, dealt 0.000   edy:0 y:0 aiin:0 ar:0 dy:0 ey:0 ain:0 ol:0 eey:0
+Voynich B            own ending                 all     2282 →  2282 different, saved 0.000, dealt 0.000   edy:0 y:0 aiin:0 ar:0 dy:0 ey:0 ain:0 ol:0 eey:0
+Voynich B            place in the line          first   4732 →  4732 different, saved 0.000, dealt 0.000   1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+Voynich B            place in the line          middle  4732 →  4732 different, saved 0.000, dealt 0.000   1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+Voynich B            place in the line          last    4732 →  4732 different, saved 0.000, dealt 0.000   1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+Voynich B            place in the line          all     4732 →  4732 different, saved 0.000, dealt 0.000   1:0 2:0 3:0 4:0 5:0 6:0 7:0 8:0 9:0
+Latin                ending of the word before  first   2473 →  1599 different, saved 0.977, dealt 0.325   I:8 S:17 T:18 E:4 A:0 M:11 N:12 O:13 R:16
+Latin with filler    ending of the word before  first   6753 →  5255 different, saved 0.683, dealt 0.306   5:6 4:0 I:3 S:12 E:22 T:13 A:18 M:6 O:8
+Latin                ending of the word before  middle  2813 →  1601 different, saved 0.628, dealt 0.210   I:8 E:4 S:17 T:18 A:0 M:11 O:13 N:12 R:16
+Latin with filler    ending of the word before  middle  6866 →  5162 different, saved 0.414, dealt 0.193   5:6 4:0 I:3 E:22 S:12 A:18 T:13 M:6 N:7
+Latin                ending of the word before  last    3781 →  3172 different, saved 0.675, dealt 0.292   I:8 N:12 A:0 T:18 M:11 E:4 R:16 O:13 S:17
+Latin with filler    ending of the word before  last    8326 →  7134 different, saved 0.554, dealt 0.294   4:17 5:0 A:12 F:17 O:2 Z:11 U:8 M:0 S:6
+Latin                ending of the word before  all     5816 →  4351 different, saved 0.912, dealt 0.172   I:8 N:12 A:0 T:18 M:11 E:4 R:16 O:13 S:17
+Latin with filler    ending of the word before  all     9754 →  7912 different, saved 0.668, dealt 0.163   4:17 5:0 A:12 F:17 O:2 Z:11 U:8 S:6 M:0
+Latin                own key                    first   2422 →  1655 different, saved 0.836, dealt 0.299   4:8 3:4 1:0 2:1
+Latin                own key                    middle  2861 →  1759 different, saved 0.592, dealt 0.278   1:15 4:0 3:19 2:16
+Latin                own key                    last    2754 →  1757 different, saved 1.055, dealt 0.451   3:19 1:15 2:16 4:0
+Latin                own key                    all     3333 →  1880 different, saved 1.277, dealt 0.324   3:19 1:15 4:0 2:16
+Latin                place in the line          first   2967 →  1895 different, saved 1.146, dealt 0.414   1:22 2:0 3:1 4:2 5:3 6:4 7:5 8:6 9:7
+Latin with filler    place in the line          first   7398 →  5141 different, saved 0.983, dealt 0.383   1:20 2:21 3:22 4:0 5:1 6:2 7:3 8:4 9:5
+Latin                place in the line          middle  3956 →  1720 different, saved 1.076, dealt 0.400   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
+Latin with filler    place in the line          middle  7968 →  4467 different, saved 0.790, dealt 0.306   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
+Latin                place in the line          last    3462 →  2114 different, saved 1.550, dealt 0.508   1:20 2:21 3:22 4:0 5:1 6:2 7:3 8:4 9:5
+Latin with filler    place in the line          last    8736 →  5483 different, saved 1.350, dealt 0.434   1:20 2:21 3:22 4:0 5:1 6:2 7:3 8:4 9:5
+Latin                place in the line          all     4940 →  1943 different, saved 2.311, dealt 0.442   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
+Latin with filler    place in the line          all    10560 →  4989 different, saved 1.917, dealt 0.380   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
+Bavarian             ending of the word before  first   4429 →  3152 different, saved 1.149, dealt 0.444   N:12 T:18 R:16 E:4 Z:22 I:8 M:11 S:17 D:3
+Bavarian with filler ending of the word before  first   9060 →  7086 different, saved 0.850, dealt 0.439   5:6 4:0 N:7 R:11 T:13 E:22 Z:17 I:3 M:6
+Bavarian             ending of the word before  middle  5152 →  3376 different, saved 1.187, dealt 0.478   N:12 T:18 R:16 E:4 Z:22 I:8 M:11 S:17 D:3
+Bavarian with filler ending of the word before  middle  9783 →  7322 different, saved 0.880, dealt 0.497   5:6 4:0 N:7 T:13 R:11 E:22 Z:17 I:3 M:6
+Bavarian             ending of the word before  last    6211 →  5094 different, saved 0.780, dealt 0.396   N:12 R:16 T:18 E:4 M:11 Z:22 B:1 A:0 F:5
+Bavarian with filler ending of the word before  last   10526 →  8648 different, saved 0.707, dealt 0.371   4:17 5:0 A:12 S:6 E:16 N:1 Y:10 R:5 Z:11
+Bavarian             ending of the word before  all     8006 →  6193 different, saved 1.057, dealt 0.114   N:12 R:16 T:18 E:4 M:11 Z:22 B:1 A:0 F:5
+Bavarian with filler ending of the word before  all    11899 →  9262 different, saved 0.900, dealt 0.060   5:6 4:0 A:18 S:12 E:22 N:7 G:1 Y:16 R:11
+Bavarian             own key                    first   4230 →  3116 different, saved 0.953, dealt 0.473   3:19 2:16 1:15 4:0
+Bavarian             own key                    middle  4757 →  3257 different, saved 1.021, dealt 0.618   4:4 2:20 1:19 3:0
+Bavarian             own key                    last    4591 →  3202 different, saved 1.112, dealt 0.541   2:20 3:0 1:19 4:4
+Bavarian             own key                    all     5052 →  3301 different, saved 1.289, dealt 0.168   1:15 2:16 4:0 3:19
+Bavarian             place in the line          first   5150 →  3003 different, saved 1.721, dealt 0.624   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
+Bavarian with filler place in the line          first   9786 →  6263 different, saved 1.459, dealt 0.547   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
+Bavarian             place in the line          middle  6284 →  3562 different, saved 1.641, dealt 0.803   1:20 2:21 3:22 4:0 5:1 6:2 7:3 8:4 9:5
+Bavarian with filler place in the line          middle 10852 →  6416 different, saved 1.549, dealt 0.719   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
+Bavarian             place in the line          last    5615 →  3494 different, saved 1.619, dealt 0.718   1:20 2:21 3:22 4:0 5:1 6:2 7:3 8:4 9:5
+Bavarian with filler place in the line          last   10632 →  7017 different, saved 1.353, dealt 0.576   1:20 2:21 3:22 4:0 5:1 6:2 7:3 8:4 9:5
+Bavarian             place in the line          all     6906 →  3285 different, saved 2.384, dealt 0.283   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
+Bavarian with filler place in the line          all    12176 →  6638 different, saved 1.934, dealt 0.225   1:1 2:2 3:3 4:4 5:5 6:6 7:7 8:8 9:9
