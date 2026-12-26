@@ -1,0 +1,62 @@
+onset + coda distance (half-L1); 20000 shuffles of each map's own classes
+
+## Chinese, mean of 5 varieties
+  naive EVA (Latin sounds)             0.540   shuffles: median 0.788, as good or better 58/20000 (p ≈ 0.0029)
+  our map, ch = TS                     0.510   shuffles: median 0.763, as good or better 6/20000 (p ≈ 0.0003)
+  our map, ch = K (breathy)            0.639   shuffles: median 0.793, as good or better 446/20000 (p ≈ 0.0223)
+
+## naive EVA against one language at a time
+  Mandarin                             0.597   shuffles: median 0.867, as good or better 90/20000 (p ≈ 0.0045)
+  Cantonese                            0.471   shuffles: median 0.733, as good or better 86/20000 (p ≈ 0.0043)
+  Sino-Korean                          0.525   shuffles: median 0.759, as good or better 320/20000 (p ≈ 0.0160)
+  Sino-Vietnamese                      0.584   shuffles: median 0.817, as good or better 403/20000 (p ≈ 0.0202)
+  Tang (Late MC)                       0.524   shuffles: median 0.761, as good or better 199/20000 (p ≈ 0.0100)
+  Latin, words                         0.742   shuffles: median 0.678, as good or better 14963/20000 (p ≈ 0.7482)
+  Latin, syllables                     0.655   shuffles: median 0.683, as good or better 7548/20000 (p ≈ 0.3774)
+  German recipes, 15th c., words       0.696   shuffles: median 0.758, as good or better 5443/20000 (p ≈ 0.2722)
+  German recipes, 15th c., syllables   0.586   shuffles: median 0.626, as good or better 6658/20000 (p ≈ 0.3329)
+  Basque, words                        0.699   shuffles: median 0.766, as good or better 5476/20000 (p ≈ 0.2738)
+  Basque, syllables                    0.559   shuffles: median 0.703, as good or better 1418/20000 (p ≈ 0.0709)
+  Finnish, words                       0.646   shuffles: median 0.792, as good or better 1916/20000 (p ≈ 0.0958)
+  Finnish, syllables                   0.572   shuffles: median 0.715, as good or better 1418/20000 (p ≈ 0.0709)
+  Turkish, words                       0.539   shuffles: median 0.611, as good or better 4755/20000 (p ≈ 0.2378)
+  Turkish, syllables                   0.544   shuffles: median 0.660, as good or better 1777/20000 (p ≈ 0.0889)
+
+## the same, front o-/qo- kept as a vowel / K
+  Chinese, mean                        0.604   shuffles: median 0.833, as good or better 81/20000 (p ≈ 0.0041)
+  Latin, words                         0.564   shuffles: median 0.535, as good or better 12450/20000 (p ≈ 0.6225)
+  Latin, syllables                     0.541   shuffles: median 0.562, as good or better 7893/20000 (p ≈ 0.3947)
+  German recipes, 15th c., words       0.669   shuffles: median 0.748, as good or better 4107/20000 (p ≈ 0.2054)
+  German recipes, 15th c., syllables   0.487   shuffles: median 0.541, as good or better 5294/20000 (p ≈ 0.2647)
+  Basque, words                        0.514   shuffles: median 0.623, as good or better 2784/20000 (p ≈ 0.1392)
+  Basque, syllables                    0.527   shuffles: median 0.655, as good or better 1481/20000 (p ≈ 0.0741)
+  Finnish, words                       0.531   shuffles: median 0.678, as good or better 1591/20000 (p ≈ 0.0796)
+  Finnish, syllables                   0.498   shuffles: median 0.608, as good or better 2050/20000 (p ≈ 0.1025)
+  Turkish, words                       0.372   shuffles: median 0.491, as good or better 1765/20000 (p ≈ 0.0883)
+  Turkish, syllables                   0.575   shuffles: median 0.653, as good or better 3311/20000 (p ≈ 0.1656)
+
+## the same, ch = K as in Latin
+  Chinese, mean                        0.670   shuffles: median 0.816, as good or better 1135/20000 (p ≈ 0.0568)
+  Latin, words                         0.748   shuffles: median 0.666, as good or better 15996/20000 (p ≈ 0.7998)
+  Latin, syllables                     0.677   shuffles: median 0.687, as good or better 9162/20000 (p ≈ 0.4581)
+  German recipes, 15th c., words       0.720   shuffles: median 0.762, as good or better 6834/20000 (p ≈ 0.3417)
+  German recipes, 15th c., syllables   0.607   shuffles: median 0.631, as good or better 7990/20000 (p ≈ 0.3995)
+  Basque, words                        0.777   shuffles: median 0.781, as good or better 9637/20000 (p ≈ 0.4819)
+  Basque, syllables                    0.633   shuffles: median 0.721, as good or better 3740/20000 (p ≈ 0.1870)
+  Finnish, words                       0.647   shuffles: median 0.762, as good or better 3001/20000 (p ≈ 0.1501)
+  Finnish, syllables                   0.575   shuffles: median 0.703, as good or better 1828/20000 (p ≈ 0.0914)
+  Turkish, words                       0.553   shuffles: median 0.593, as good or better 6742/20000 (p ≈ 0.3371)
+  Turkish, syllables                   0.577   shuffles: median 0.665, as good or better 3126/20000 (p ≈ 0.1563)
+
+## the same, both
+  Chinese, mean                        0.725   shuffles: median 0.854, as good or better 1988/20000 (p ≈ 0.0994)
+  Latin, words                         0.570   shuffles: median 0.529, as good or better 13560/20000 (p ≈ 0.6780)
+  Latin, syllables                     0.563   shuffles: median 0.570, as good or better 9328/20000 (p ≈ 0.4664)
+  German recipes, 15th c., words       0.693   shuffles: median 0.758, as good or better 5077/20000 (p ≈ 0.2539)
+  German recipes, 15th c., syllables   0.508   shuffles: median 0.549, as good or better 6313/20000 (p ≈ 0.3157)
+  Basque, words                        0.591   shuffles: median 0.638, as good or better 6457/20000 (p ≈ 0.3229)
+  Basque, syllables                    0.601   shuffles: median 0.669, as good or better 4432/20000 (p ≈ 0.2216)
+  Finnish, words                       0.533   shuffles: median 0.658, as good or better 2274/20000 (p ≈ 0.1137)
+  Finnish, syllables                   0.501   shuffles: median 0.600, as good or better 2549/20000 (p ≈ 0.1275)
+  Turkish, words                       0.386   shuffles: median 0.479, as good or better 2683/20000 (p ≈ 0.1342)
+  Turkish, syllables                   0.609   shuffles: median 0.661, as good or better 5210/20000 (p ≈ 0.2605)

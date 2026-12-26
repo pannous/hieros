@@ -482,3 +482,9 @@ Idea: o- = al-, qo- = wa-l- "and the", and each ring sign = the Arabic letter wi
 Test: `probes/ring_syllables.py --abjad` (output `ring_syllables_abjad.out`), 558 sky labels and four sample lines, values shifted 0, −1, +1, forwards and backwards; hits against 58 star, mansion and zodiac names, compared with the same letters dealt to the signs at random.  
 Result: 0-4 names per version, random keys give 1.3-2.8. The best are octhy = q-m-r "moon" (backwards) and otshey = n-s-r "Nasr" (shifted +1); both are within chance. The sample lines show nothing readable.  
 Weakened: these letter values. The article idea for o- does not depend on them.  
+
+## Neighbours on the ring change places; first syllables of the Greek letter names (2026-12-26, night shift)  
+Idea: "y = x" goes one letter back, "d = e" one on; one rule for both is that neighbours swap. The vowel signs o a e i stay as they are, because shifting them breaks every word. Second idea: each ring sign is the first syllable of its Greek name (al be ga de ze io ka la mi ni pi ro si ta fi), which keeps the sign entropy low.  
+Test: `probes/ring_syllables.py --neighbours` (output `ring_syllables_neighbours.out`), pairs 1-2, 3-4 … and 2-3, 4-5 …, Latin and Greek letters, forwards and each word backwards; the syllables also one back and one on.  
+Result by eye: no words. Pairs 1-2 give pronounceable strings with one ending, f78r "oeat oeeat seat seet olab"; the syllables give Greek-sounding noise, f1r "kaatasini sizeaal aga amiaiin nioal niogasi".  
+Weakened: these keys. The rule that vowels stay put is worth keeping: it is what makes the output pronounceable.  

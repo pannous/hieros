@@ -167,6 +167,40 @@ def constant_shifts(lines):
 LATIN_NAMES = dict(zip(ISIDORE_LATIN, ["a", "be", "ce", "de", "e", "ef", "ge", "i", "el", "em", "en", "o", "pe", "er",
                                        "es", "te", "u"]))
 
+# one rule for "y = x" (back) and "d = e" (on): neighbours on the ring change places; the vowel signs o a e i stay as they are
+GREEK_SYLLABLES = dict(zip(CADMUS_GREEK, ["al", "be", "ga", "de", "e", "ze", "io", "ka", "la", "mi", "ni", "o", "pi", "ro", "si", "ta", "fi"]))
+SPOKEN_ALONE = {x: x.lower() for x in ISIDORE_LATIN}
+
+
+def exchanged(first):
+    """place -> place, with pairs starting at index first (0: 1-2, 3-4 ...; 1: 2-3, 4-5 ...)"""
+    order = list(range(17))
+    for i in range(first, 16, 2):
+        order[i], order[i + 1] = order[i + 1], order[i]
+    return order
+
+
+def neighbours():
+    """Read by eye only: neighbours exchanged, letters or first syllables of the Greek letter names."""
+    lines = {}
+    for t in tokens():
+        if t.locus == "P":
+            lines.setdefault((t.folio, t.line), []).append(t.word)
+    orders = {"as they stand": list(range(17)), "pairs 1-2, 3-4 ...": exchanged(0), "pairs 2-3, 4-5 ...": exchanged(1),
+              "one back": [(i - 1) % 17 for i in range(17)], "one on": [(i + 1) % 17 for i in range(17)]}
+    for alphabet, spoken, what in ((ISIDORE_LATIN, SPOKEN_ALONE, "Latin letters"), (CADMUS_GREEK, SPOKEN_ALONE | {"K": "k", "Z": "z"}, "Greek letters"),
+                                   (CADMUS_GREEK, GREEK_SYLLABLES, "first syllables of the Greek names")):
+        for name, order in orders.items():
+            if name == "as they stand" and spoken is not GREEK_SYLLABLES or name.startswith("one") and spoken is not GREEK_SYLLABLES:
+                continue  # already read in constant_shifts
+            for pen in ("forwards", "each word backwards"):
+                print(f"\n### {what}, {name}, {pen}")
+                for folio, _ in SAMPLES:
+                    for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
+                        print(f"  {page}.{number:<3} " + " ".join("".join(
+                            spoken[alphabet[order[ISIDORE_LATIN.index(RING_LETTERS[x])]]] if x in RING_LETTERS
+                            else STROKE_SIGNS.get(x, x).lower() for x in GLYPH.findall(w)) for w in DIRECTIONS[pen](line)))
+
 
 def letter_names(lines):
     for steps in (0, -1, 1):
@@ -410,4 +444,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(bodies() if "--bodies" in sys.argv else strokes() if "--strokes" in sys.argv else abjad() if "--abjad" in sys.argv else main())
+    sys.exit(bodies() if "--bodies" in sys.argv else strokes() if "--strokes" in sys.argv else abjad() if "--abjad" in sys.argv else neighbours() if "--neighbours" in sys.argv else main())

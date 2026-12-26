@@ -34,7 +34,18 @@ The naive EVA map gives each EVA letter its Latin sound (d = t/d stop, y = vowel
 | our map, ch = K (breathy) | 0.603 | 0.732 | 553 / 20,000 (the classes cannot split k into velar + affricate) |  
 
 - (C) The naive EVA values, chosen by look alone, beat 99.5 % of random assignments against Chinese. So the shapes predict sounds that fit Chinese, and the convergence is not only our tie-breaking.  
-- Still open: whether naive EVA fits a European language as well. If it does, the test shows "Latin letters with Latin values", not "Chinese" in particular.  
+- **Against European languages (2026-12-26, output probes/eva_shuffle.out, now with a class for final -s):** the plain Latin sounds fit no European text better than random dealing.  
+
+  | naive EVA against | as good or better by chance |  
+  |---|---|  
+  | Chinese, mean of five; each alone | 0.3 %; 0.4–2 % |  
+  | Latin words / syllables | 75 % / 38 % |  
+  | German recipes, 15th c., words / syllables | 27 % / 33 % |  
+  | Basque, Finnish, Turkish | 7–27 % |  
+
+- (C) So the fit is not only "Latin letters with Latin values": with these sounds the text looks Chinese, not Latin or German.  
+- **It hangs mostly on ch 󿐌󿐏 = ts/tsh.** With ch = k, as in Latin, Chinese falls to 6 % (10 % if o-/qo- also stay in the word), Latin stays at 46–80 %, Finnish 9–15 %.  
+- **Not an identification:** it compares only first and last sounds. In plain distance Turkish words come closest (0.37 with o-/qo- kept, Chinese 0.60).  
 
 ## Shapes against Latin hands of about 1400–1450 (C, from memory, not checked against scans)  
 - 󿐐 a, 󿐔 o: the round a and o of a Gothic/humanist minuscule.  
