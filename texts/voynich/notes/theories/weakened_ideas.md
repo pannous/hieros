@@ -961,3 +961,20 @@ Test: `probes/part_phrases.py chosen` (+ part_phrases_chosen.out). Chosen are: w
 Weakened: a running text with phrases in words chosen by one simple sign or by counting, where 1,500 words or more are left.  
 Not covered: a choice that leaves few words; a choice by two signs together or by a table; a key that also changes from page to page.  
 
+
+## A key word said again and again over the text (2026-12-26, night shift)  
+Idea: every word (or every sign) is shifted by the next place of a repeating key, for example once round the f57v ring (17) or its whole band (68). This would explain the missing phrases: the same phrase rarely meets the same place of the key.  
+Test without knowing the key: `probes/key_word.py` (+ .out). Two places exactly one key length apart are shifted alike, so equal words must be more common there than at the distances just beside. Key lengths 2 to 80; whole words, every part of the word, single signs; also a key that starts again with every line.  
+
+| equal pairs 17, 34, 51 … words apart, found / expected | A | B |  
+|---|---|---|  
+| Latin, key of 17 | 2811 / 1548 | 18815 / 11018 |  
+| Latin, key of 17, 16 free spellings for each letter | 157 / 94 | 1160 / 699 |  
+| Voynich, whole words | no more than expected (+0.2 times the scatter) | no more than expected (+1.3) |  
+
+- No key length from 2 to 80 stands out for words or parts of words: the highest is 2.8 times the scatter, among about 700 tries for each hand. Latin and German controls stand at 6 to 180 for keys of 5 and 17.  
+- Single signs in B repeat every 6 and 12 signs (+11.4). Read as the usual length of a word, not as a key.  
+- Key anew in every line: Latin 2044 against 1108; Voynich words 268 against 243 (A), 723 against 699 (B).  
+
+Weakened: a repeating key with one step for each word, whatever part of the word carries the letter.  
+Not covered: a long key that never repeats, such as a psalm or a prayer said along with the text; a key that steps with every letter while the letters are written with pieces of different length; a key of 68 with 16 free spellings in A (there the controls are too weak as well).  
