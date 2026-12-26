@@ -147,7 +147,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) f57v has the look of a Llullian combinatorial wheel.  
 
 ## The last page (f116v)  
-- (U) There may be more to the zeros of f116v (2026-12-26): its first line ends with the word for zero, vnt**zifer**, and its last line ends with a 0, "so nim gaf mich **o**". This holds whether the setting is German or not. In our numbers 󿐔 o is also 0/1. Weak belief, and weaker again since the word can also mean just "digit" (U), unless the whole text is about digits: then both senses fit. Details in prison_charm_f116v.md.  
+- (U) There may be more to the zeros of f116v (2026-12-26): its first line ends with the word for zero, vnt**zifer**, and its last line ends with a 0, "so nim gaf mich **o**". This holds whether the setting is German or not. In our numbers 󿐔 o is also 0/1. Strengthened (U): sifra / zifer is either "zero" or "digit", and both fit. Details in prison_charm_f116v.md.  
 - (C) The Hebrew word fits the time: Ibn Ezra (about 1150) drew zero as a circle o and is said to have called it galgal "wheel" or sifra, from Arabic ṣifr; his other digits were Hebrew letters. Open: the first word is also read as vermin (untzifer) or putrifer, and the last o may be only a letter.  
 
 ### theories.md  
