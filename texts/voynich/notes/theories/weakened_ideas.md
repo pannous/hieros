@@ -464,3 +464,9 @@ Result: letter salad, worse than the plain ring letters: f3r "STOC PLU TSD ECLNU
 Weakened: an ending key over the whole next word scrambles it.  
 Next tried: the key moves only the next word's first ring letter, which is where the junction pattern sits (same output file, eight blocks: back/on × four pen directions). The rest of the word stays plain ring letters, so it reads like the plain key with a changed first letter: f3r "STOC POC TAG EMTAG LAG", backwards "COTS EOT IAB EATMO OAT", f78r "RFBS PBS OTBS RMAC". The repeats lose their sameness only in the first letter (RFBS RFBS). No word.  
 Weakened as well: the junction is not a ring shift of the next word's first letter.  
+
+## Every ring sign a fixed number of letters away, Latin or Greek (2026-12-26, night shift)  
+Idea: Augustus' recipe undone the plain way: each ring sign stands for the letter 1 or 2 places before or after its own place, in Isidore's Latin 17 or in Cadmus' Greek 17 (A B G D E Z I K L M N O P R S T F). The vowels o, a, the minims and n stay as they are.  
+Test: `probes/ring_syllables.py --strokes`, last blocks (output `ring_syllables_strokes.out`), shifts −2, −1, +1, +2, forwards and the whole line from the right.  
+Result: nothing. The best-looking line is +1 Latin f1r.1 "LaUTO TGaB aD aNaiin OoB OoDT UNDO T GoD OoBCT" (UNDO, GOD by chance). The -dy ending becomes a consonant pair everywhere (−1: AR, +1: CT, +2: DU), and the qokedy repeats stay repeats (oEAR oEAR).  
+Weakened: a constant shift of the ring letters does not turn the text into Latin or Greek.  

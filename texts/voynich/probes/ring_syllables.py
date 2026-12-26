@@ -144,6 +144,24 @@ def ending_key_line(words, direction, first_only=False):
     return read
 
 
+# Cadmus' 17 Greek letters in Isidore's order, written in Latin: the ring may be Greek, not Latin
+CADMUS_GREEK = "ABGDEZIKLMNOPRSTF"
+CONSTANT_SHIFTS = (-2, -1, 1, 2)
+
+
+def constant_shifts(lines):
+    """Augustus undone: every ring sign stands for a letter a fixed number of places away, in Latin or Greek."""
+    for alphabet, language in ((ISIDORE_LATIN, "Latin"), (CADMUS_GREEK, "Greek")):
+        for steps in CONSTANT_SHIFTS:
+            for pen in ("forwards", "whole line from the right"):
+                print(f"\n### every ring letter {steps:+d} in Isidore's {language} 17, {pen}")
+                for folio, _ in SAMPLES:
+                    for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
+                        print(f"  {page}.{number:<3} " + " ".join("".join(
+                            alphabet[(ISIDORE_LATIN.index(RING_LETTERS[x]) + steps) % 17] if x in RING_LETTERS
+                            else STROKE_SIGNS.get(x, "").lower() for x in GLYPH.findall(w)) for w in DIRECTIONS[pen](line)))
+
+
 def ending_keys(lines):
     for first_only, what in ((False, "this word"), (True, "only this word's first ring letter")):
         for direction, label in ((-1, "back"), (1, "on")):
@@ -169,6 +187,7 @@ def strokes():
                     read = stroke_line([w.removeprefix(silent_front) for w in turn(line)], shifters, forward, alphabet)
                     print(f"  {page}.{number:<3} {' '.join(read)}\n  {'':8}{''.join(read).lower()}")
     ending_keys(lines)
+    constant_shifts(lines)
 
 
 def cut(word):
