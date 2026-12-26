@@ -1,0 +1,101 @@
+## Bits a sign, lower = closer to the language
+  Bavarian, Isidore's 17, o = A, forwards                                        ring 3.30   dealt 3.18, best 2.87, as good or better 78%   | the language written so 2.90, 38% of the endings come back
+  Bavarian, Isidore's 17, o = A, whole line from the right                       ring 3.37   dealt 3.27, best 2.90, as good or better 72%   | the language written so 2.66, 13% of the endings come back
+  Bavarian, Isidore's 17, o = start, l = A, forwards                             ring 3.46   dealt 3.25, best 2.83, as good or better 85%   | the language written so 2.87, 5% of the endings come back
+  Bavarian, Isidore's 17, o = start, l = A, whole line from the right            ring 3.29   dealt 3.28, best 2.86, as good or better 53%   | the language written so 2.82, 14% of the endings come back
+  Bavarian, full 22, o = A, forwards                                             ring 4.80   dealt 3.84, best 3.21, as good or better 98%   | the language written so 2.75, 47% of the endings come back
+  Bavarian, full 22, o = A, whole line from the right                            ring 4.50   dealt 3.86, best 3.36, as good or better 98%   | the language written so 2.86, 18% of the endings come back
+  Bavarian, full 22, o = start, l = A, forwards                                  ring 4.05   dealt 4.28, best 3.61, as good or better 43%   | the language written so 3.05, 10% of the endings come back
+  Bavarian, full 22, o = start, l = A, whole line from the right                 ring 3.97   dealt 4.33, best 3.76, as good or better 27%   | the language written so 2.74, 14% of the endings come back
+  German recipes, Isidore's 17, o = A, forwards                                  ring 3.65   dealt 3.47, best 2.99, as good or better 80%   | the language written so 2.74, 24% of the endings come back
+  German recipes, Isidore's 17, o = A, whole line from the right                 ring 3.75   dealt 3.56, best 3.10, as good or better 78%   | the language written so 2.65, 27% of the endings come back
+  German recipes, Isidore's 17, o = start, l = A, forwards                       ring 3.75   dealt 3.60, best 3.08, as good or better 80%   | the language written so 2.60, 21% of the endings come back
+  German recipes, Isidore's 17, o = start, l = A, whole line from the right      ring 3.68   dealt 3.61, best 3.08, as good or better 60%   | the language written so 2.58, 20% of the endings come back
+  German recipes, full 22, o = A, forwards                                       ring 5.07   dealt 4.33, best 3.61, as good or better 95%   | the language written so 2.70, 17% of the endings come back
+  German recipes, full 22, o = A, whole line from the right                      ring 5.27   dealt 4.46, best 3.66, as good or better 97%   | the language written so 2.80, 23% of the endings come back
+  German recipes, full 22, o = start, l = A, forwards                            ring 4.24   dealt 4.70, best 3.94, as good or better 13%   | the language written so 2.86, 13% of the endings come back
+  German recipes, full 22, o = start, l = A, whole line from the right           ring 4.44   dealt 4.98, best 4.16, as good or better 15%   | the language written so 2.76, 18% of the endings come back
+  Latin, Isidore's 17, o = A, forwards                                           ring 3.83   dealt 3.49, best 2.99, as good or better 98%   | the language written so 3.00, 7% of the endings come back
+  Latin, Isidore's 17, o = A, whole line from the right                          ring 3.90   dealt 3.45, best 3.02, as good or better 100%   | the language written so 2.93, 12% of the endings come back
+  Latin, Isidore's 17, o = start, l = A, forwards                                ring 3.71   dealt 3.56, best 2.98, as good or better 68%   | the language written so 2.81, 10% of the endings come back
+  Latin, Isidore's 17, o = start, l = A, whole line from the right               ring 3.65   dealt 3.60, best 2.86, as good or better 55%   | the language written so 2.74, 18% of the endings come back
+  Latin, full 22, o = A, forwards                                                ring 5.05   dealt 4.08, best 3.43, as good or better 98%   | the language written so 2.86, 9% of the endings come back
+  Latin, full 22, o = A, whole line from the right                               ring 4.76   dealt 4.00, best 3.45, as good or better 98%   | the language written so 2.88, 9% of the endings come back
+  Latin, full 22, o = start, l = A, forwards                                     ring 5.06   dealt 5.15, best 4.07, as good or better 45%   | the language written so 3.23, 8% of the endings come back
+  Latin, full 22, o = start, l = A, whole line from the right                    ring 5.51   dealt 5.28, best 4.16, as good or better 68%   | the language written so 3.24, 10% of the endings come back
+
+### German recipes, full 22, o = start, l = A, forwards: a=A/U e=E/I i=I n=N o=O/A l=A d=B r=C k=F m=G f=H p=H t=K s=L y=O c=P q=Q
+  f1r.1   HUPON FUKELLACHPKCIN FLAA
+  f1r.2   LACH PFFERPKLALEPKPKERB
+  f3r.1   KLEAS HINPPK
+  f78r.3   KLEBELEHPEFEFF
+  f78r.4   FIE FELEKPEKCHAFERB
+  f103r.1   HPIBELKEPOHPEKER ALEIN KEIN KLELBERBF BUA
+  f103r.2   BLEFPPHEBUAOFHPEHEL PEHKPLAFEIN LOFPE
+  f116r.1   FPBHLEIN FEN KUALS KEIN LEIN SAAACHIEUCUG
+  closest lines of the book:
+  2.20 f79r.17  FLEN ALEIN AUCK PER A   <  qokaiin shy lsheey ls air or aror otaiin ches olol ol
+  2.32 f38v.2   PACHLEIN FEL OPHAFEF   <  choiin shey key sho oiin s chol ldy okeaiin o kom
+  2.34 f114r.23  PEKCH FIB AINPE   <  or cheo al taiin qokedaiin oeain al s ain ches
+  2.36 f78v.27  AIN FLACHLEINPEHAKCHAF   <  lol kar shr r ol ols sheey ol chedy oltar olkaiin
+  2.37 f75v.42  LEIN ALEFF PAC   <  o l sheey qolshey qokain okaiin charor
+  2.40 f80v.30  HAF AIFFEFFLEHAF   <  pol or olkain oikhy qokaiin okain okar shey qolky
+  2.44 f75r.18  LLEIN LEKCH PLA   <  sol sheedy qol shedy qol otain char sar oly
+  2.46 f78r.13  FEFEFFEFEKKEI   <  qokedy ol kedy qokain okedy kedy tol dy qoteedy dy
+
+### German recipes, full 22, o = start, l = A, whole line from the right: a=A/U e=E/I i=I n=N o=O/A l=A d=B r=C k=F m=G f=H p=H t=K s=L y=O c=P q=Q
+  f1r.1   SAALUF EICKPACOLL KAUF OPAH
+  f1r.2   ABGKPEKPELUELKPFFPACOL
+  f3r.1   KPPHOELK
+  f78r.3   UFFEF GEPHELBELK
+  f78r.4   ABEFAKEPKEL GEFUEIF
+  f103r.1   AUBF AB EIBLAIL KAEEKELAIKAPHOPEKALBEPH
+  f103r.2   GEPFALEIFALPK HIPLEH GEPHEFOAUBEHPPFELB
+  f116r.1   GUCUEISCAAAILIIKLAUKFEL MACHBPF
+  closest lines of the book:
+  1.79 f58v.26  AUFFEL SAFF AIFF AUF   <  ykaly qokal ol al qokeos okal ar okos al shekar qokair alam
+  2.18 f86v5.23  SIIPFELFOPFF   <  ykaiin or aiin okol chokar sheol qokar cheey or aiin ody
+  2.36 f82v.26  FELF EILPFELL   <  saiin shey qokol chol qol sheedy qokal shedy qokaiin
+  2.37 f75r.22  UOL GEPFEL GEPFELB   <  odar shey qokain chedy or shey kar chedy sar
+  2.39 f33v.6   PFAPPFAB GEP   <  ycheo dar olaiin okar chdy chdy oldy okar chdy
+  2.40 f75r.18  ALSPEKELEILL   <  sol sheedy qol shedy qol otain char sar oly
+  2.49 f83v.25  AUFELBF PEKEL   <  y shey otechd ar okol dal shedy qokaly
+  2.51 f107v.9   KUGK FAFFAFEFFEFELL   <  saiin shey kedy qokain qokedy qokaiin y lkaiin qoky lkal tar aty
+
+### Bavarian, full 22, o = start, l = A, whole line from the right: a=A/U e=E/I i=I n=N o=O/A l=A d=B r=C k=F m=G f=H p=H t=K s=L y=O c=P q=Q
+  f1r.1   AALFECKP CALL KAUF OPUH
+  f1r.2   ABKPUKPILULKPFAUFP COL
+  f3r.1   KPAPHAELK
+  f78r.3   FFEF GEPHILBELK
+  f78r.4   BEFA KUEPKELEFUEEF
+  f103r.1   AUBF B BLUEL KUEEKELAEKAPHOPEKALBEPH
+  f103r.2   GEPFALIEFALMPKHEPLEHEPH FAAUBHPPFELB
+  f116r.1   GUCUEICOAAILIEKLAUK FELHBPF
+  closest lines of the book:
+  2.04 f58v.26  AUFFEL OFFAEFF AUF   <  ykaly qokal ol al qokeos okal ar okos al shekar qokair alam
+  2.08 f75r.22  LEPFELEPFELB   <  odar shey qokain chedy or shey kar chedy sar
+  2.16 f4v.12  PLEIFEFLAEF   <  qokey sho okeol s keey shar char ody
+  2.17 f113v.32  FAUPFEIFEL   <  sheo l keey qokain char ar olar aiiin okar
+  2.31 f86v5.23  DIEPFEL FOPF F   <  ykaiin or aiin okol chokar sheol qokar cheey or aiin ody
+  2.31 f76v.38  B GEPFLAEEFELIPL   <  saiin chedy shedy qokeedy lol saiiin qokain chey r al r aiin dl
+  2.32 f75r.18  ALPUKELEILL   <  sol sheedy qol shedy qol otain char sar oly
+  2.34 f82v.26  FEL FUEEL PFELL   <  saiin shey qokol chol qol sheedy qokal shedy qokaiin
+
+### Bavarian, full 22, o = start, l = A, forwards: a=A/U e=E/I i=I n=N o=O/A l=A d=B r=C k=F m=G f=H p=H t=K s=L y=O c=P q=Q
+  f1r.1   HAPOEFEUKELLACEPKCER FLAA
+  f1r.2   LACEPFEFPKEL ALIPKPK B
+  f3r.1   KLIAEHEPPK
+  f78r.3   KLEBLIDHPER FEFF
+  f78r.4   FIE FELIKPER KRAFEB
+  f103r.1   HPIBELKEPOHPERKEN ALINKEIN KLILB BENFT BUA
+  f103r.2   BLEFPPH BUAAFEHPER HELPEHKPLAFIE LAFPE
+  f116r.1   FPBHLEF KUALKEILIAAACIIACUG
+  closest lines of the book:
+  2.20 f79r.17  FL ALIE AUCKEN PER A   <  qokaiin shy lsheey ls air or aror otaiin ches olol ol
+  2.39 f78v.27  A FLAN LEIPIAKRAF   <  lol kar shr r ol ols sheey ol chedy oltar olkaiin
+  2.39 f75r.18  LLEILIK PLA   <  sol sheedy qol shedy qol otain char sar oly
+  2.40 f112r.20  PER FIA FEFIIEB   <  qoaiin or aiin cheol keody qol keol okeeey dal aiin ody
+  2.41 f40r.10  LAPEIPPER FFEF   <  saiin olcheey chdy ychey oky ykedy okair ody
+  2.41 f33r.7   B PAPEIFF FIIE   <  dar chos aiin or aiin cheekaiin okain ar okeeey
+  2.42 f75v.40  BALISTF BLIE PEIBLEIFT A   <  dlshedy qokain dal qol qol ol sheedy cheey dol ol sheey qokain olol
+  2.44 f40r.6   KLAFT ALISTF PFC   <  tor or ar shok or am o lshedy qokam chdy kar oraiin
