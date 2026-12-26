@@ -77,3 +77,17 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
 - Another split that needs no verb: **vnt zifer** = "and Ziffer", with vnt a common spelling of und. Around 1430 that would be "and number / zero", not "and secret writing".  
 - zifer and zero are one word (from memory): Arabic ṣifr "empty" → Latin cifra, German zifer, and also zephirum (Fibonacci 1202) → Italian zefiro, zevero → zero, where the f was lost. Hebrew, looked up 2026-12-26: Abraham ibn Ezra (Sefer ha-Mispar, about 1150) wrote the numbers with the first nine Hebrew letters and a circle o for zero, and called it galgal "wheel" or sifra (the second name only secondhand, Ifrah 1981: https://mathshistory.st-andrews.ac.uk/Miller/mathsym/constants/). Today sifra ספרה is "digit" (1912) and zero is efes אפס, as the name of the digit only since 1796 (https://www.elongilad.com/en/etymology/%D7%90%D7%A4%D7%A1).  
 - It does not suit the liver beside it; vermin (untzifer, printed 1497) does. The letters themselves are disputed (also read putrifer).  
+
+## vntzifer or putrifer? The letters on the scan (C, 2026-12-26, by eye)  
+Yale scan https://collections.library.yale.edu/iiif/2/1006277/full/full/0/default.jpg, compared with sure letters of the same hand on the page.  
+| letter | looks like | speaks for |  
+|---|---|---|  
+| 1 | long lead-in stroke, two stems, smeared marks below the line | p (as in pox, portas) slightly more than v (valsch) |  
+| 2 | two strokes joined at the bottom, like the v of vix; n is joined at the top here (umen, nim) | u, not n |  
+| 3 | stem with a bar to the right | t |  
+| 4 | "7" with a small hook, the same shape as the last letter r | r; no sure z on the page to compare |  
+| 5-8 | i f e r and a dot | both |  
+
+- **putrifer fits better, mainly by letters 2 and 4.** Latin putri- + -fer would be "bringing rot". vntzifer needs an n joined at the bottom and a z that looks like r.  
+- Not settled: letter 1 is smeared and letter 4 stands on a stain. Ultraviolet images were not looked at.  
+- The last o of line 4 is a clear, separate, closed ring, larger than the o before nim, with two specks above it (perhaps ö).  
