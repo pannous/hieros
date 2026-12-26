@@ -63,8 +63,25 @@ as read, front mark left out                          47074 pieces   3793 differ
     386 tiⁿ        ty tu  (2 spellings)
   once, for example: faHᵑS tarn ŋʰəKʰ SʰUtŠˡ ŋKən pᵊŠot fʰES ŋKʰUS c@178;aʳ NEaˡ rʰʳ SKaˡ yairN HUEⁿ ŠəᵑK KhUng HEUN NEUl llm lKiː
 
+## Pieces without a vowel: where in the word (front mark left out)
+  l    2123  first 61%  middle 31%  alone 9%   l 189 lkaiin 48 olkeedy 45 lshedy 40 lkeey 39 olkeey 38 lkeedy 37 olkain 34 lkain 34
+  y    1729  first 82%  alone 18%   y 306 ykeey 57 ykaiin 46 ytaiin 39 ykar 36 ykeedy 33 yteey 31 yteedy 29 ytar 24
+  s    1498  last 70%  alone 26%  first 3%  middle 1%   s 353 ches 42 chos 39 chees 38 cheos 37 os 33 oteos 26 ols 22 okees 19
+  ch    876  first 97%  middle 2%  alone 1%  last 0%   chckhy 141 chcthy 81 chckhey 30 chdar 24 chdal 19 chkaiin 18 chky 17 chs 17 chdaiin 17
+  sh    341  first 77%  middle 11%  alone 7%  last 5%   shckhy 60 shcthy 32 sh 22 shky 13 shckhey 11 shdar 10 shckhedy 6 shkaiin 5 shcthey 5
+
 ## Beside it
 same words cut at random, as many pieces              53653 pieces   4890 different   2932 once   commonest 400: 81.7%  1300: 92.0%  3800: 98.0%
+
+## Syllables with a consonant only in Chinese medical texts, share of all syllables
+  Mandarin   si, shi              2.7%   四 672 十 643 死 583 時 527 是 462 食 413 實 347 濕 229 始 222 失 219
+  Mandarin   zi, zhi              5.4%   之 5978 治 1068 至 759 知 519 子 448 止 260 自 206 指 187 枝 173 支 135
+  Mandarin   ci, chi              1.2%   刺 862 此 745 赤 198 尺 134 次 102 遲 65 持 63 齒 55 池 42 豉 26
+  Mandarin   ri                   0.4%   日 806
+  Mandarin   er (Wu: l)           1.9%   而 2638 二 961 耳 203 兒 23 爾 12 餌 6 迩 6 邇 1 尓 1
+  Cantonese  ng                   0.7%   五 1249 午 32 吳 11 誤 5 寤 5 伍 5 梧 4 吾 4 悟 3 悞 1
+  Cantonese  m                    0.0%   
+
 Cantonese, medical text, with tones where written     53653 pieces    867 different     98 once   commonest 400: 95.6%  1300: 100.0%  3800: 100.0%
 Tang, medical text, with tones where written          53653 pieces   1063 different    173 once   commonest 400: 93.7%  1300: 100.0%  3800: 100.0%
 Mandarin, medical text, with tones where written      53653 pieces    749 different     75 once   commonest 400: 97.0%  1300: 100.0%  3800: 100.0%

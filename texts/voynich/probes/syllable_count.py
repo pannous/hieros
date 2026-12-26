@@ -6,6 +6,7 @@ Beside it: the same words cut at random places into as many pieces, and as many 
 link: how much a piece tells about the next one in the line, above the same page dealt again (free_spellings.Text).
 usage: PYTHONPATH=. python3 syllable_count.py > syllable_count.out"""
 import random
+import re
 from collections import Counter
 from itertools import groupby
 
@@ -18,6 +19,9 @@ from voynich_corpus import tokens
 COVER, SHOWN = (400, 1300, 3800), 25
 SEED, READINGS = 1, {"kCantonese": "Cantonese", "kTang": "Tang", "kMandarin": "Mandarin"}
 MEDICAL = ["傷寒論", "本草", "黃帝內經"]
+BARE = ("l", "y", "s", "ch", "sh")
+SYLLABIC = [("kMandarin", "Mandarin", {"si, shi": "sh?[iīíǐì]", "zi, zhi": "zh?[iīíǐì]", "ci, chi": "ch?[iīíǐì]", "ri": "r[iīíǐì]", "er (Wu: l)": "[eēéěè]r"}),
+            ("kCantonese", "Cantonese", {"ng": "ng[1-6]", "m": "m[1-6]"})]
 TOKENS = list(tokens())
 WORDS = [t.word for t in TOKENS]
 
@@ -48,6 +52,30 @@ def link(places, lines):
     return (text.link(text.kinds, True) + text.link(text.kinds, False)) / 2
 
 
+def bare_pieces():
+    """pieces without a vowel (as in zi, shi, or a syllabic ng, m, l): where they stand, and how often Chinese has such syllables"""
+    print("\n## Pieces without a vowel: where in the word (front mark left out)")
+    places, whole = {}, {}
+    for w in WORDS:
+        parts = without_mark(w)
+        for i, x in enumerate(parts):
+            if x in BARE:
+                where = "alone" if len(parts) == 1 else "first" if not i else "last" if i == len(parts) - 1 else "middle"
+                places.setdefault(x, Counter())[where] += 1
+                whole.setdefault(x, Counter())[w] += 1
+    for x in BARE:
+        print(f"  {x:3} {places[x].total():5}  " + "  ".join(f"{k} {n / places[x].total():.0%}" for k, n in places[x].most_common()) + "   " + " ".join(f"{w} {n}" for w, n in whole[x].most_common(9)))
+
+
+def syllabic_in_chinese(signs, table):
+    print("\n## Syllables with a consonant only in Chinese medical texts, share of all syllables")
+    for field, language, kinds in SYLLABIC:
+        known = [table[field][c] for c in signs if c in table[field]]
+        for name, pattern in kinds.items():
+            hits = Counter(c for c in signs if re.fullmatch(pattern, table[field].get(c, "")))
+            print(f"  {language:10} {name:18} {hits.total() / len(known):6.1%}   " + " ".join(f"{c} {n}" for c, n in hits.most_common(10)))
+
+
 def comparisons():
     rng = random.Random(SEED)
     print("\n## Beside it")
@@ -65,6 +93,8 @@ def comparisons():
             table.setdefault(field, {})[chr(int(code[2:], 16))] = value.split()[0].strip("*")
     signs = [c for name in MEDICAL for c in HAN.findall(body(DATA / TEXTS[name]))]
     signs = [c for part in signs for c in part]
+    syllabic_in_chinese(signs, table)
+    print()
     for field, language in READINGS.items():
         known = [table[field][c] for c in signs if c in table[field]]
         start = len(known) // 2
@@ -95,6 +125,7 @@ def main():
             print(f"  {n:5} {s:10} {' '.join(e for e, _ in spellings[s].most_common(5))}  ({len(spellings[s])} spellings)")
         once = [s for s, k in count.items() if k == 1]
         print("  once, for example:", " ".join(once[::max(1, len(once) // 20)][:20]))
+    bare_pieces()
     comparisons()
 
 
