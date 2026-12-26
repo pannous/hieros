@@ -54,6 +54,7 @@ input{accent-color:var(--verdigris)}
 <label>Key<select id="mode"></select></label>
 <label>Sound<select id="voice"><option value="pluck">Psaltery</option><option value="organ">Small organ</option><option value="sung">Voice</option></select></label>
 <label>Tempo<input id="tempo" type="range" min="90" max="420" value="230"></label>
+<label>Last note of a word<select id="last"><option value="1">Same length</option><option value="1.5">1½ times</option><option value="2" selected>Twice as long</option><option value="3">3 times</option><option value="4">4 times</option></select></label>
 <label class="tick"><input type="checkbox" id="fold" checked>Keep in one octave</label>
 <label class="tick"><input type="checkbox" id="drone">Drone</label>
 </div>
@@ -153,7 +154,8 @@ function stop(){if(playing){clearTimeout(playing.timer);playing=null}lit(null);$
 function start(from){
   stop();ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();playing={};$("play").textContent="Stop";droneSet();
   const next=i=>{if(!playing)return;const n=notes[i];if(!n){stop();return}
-    const beat=(510-$("tempo").value)/1000,len=beat*n.beats,after=notes[i+1],pause=!after?0:after.li!==n.li?beat*2:after.wi!==n.wi?beat*.6:0;
+    const beat=(510-$("tempo").value)/1000,after=notes[i+1],newLine=!after||after.li!==n.li,wordEnd=newLine||after.wi!==n.wi,
+      len=beat*n.beats*(wordEnd?+$("last").value:1),pause=!after?0:newLine?beat*1.5:wordEnd?beat*.25:0;
     tone(hz(n.cents),ctx.currentTime+.02,len);lit(n.id);playing.timer=setTimeout(()=>next(i+1),(len+pause)*1000)};
   next(from)}
 $("play").onclick=()=>playing?stop():start(0);
