@@ -1292,6 +1292,25 @@ Probe: probes/zodiac_drift.py + .out. The main session saw the endings change af
 - "so nim" (then take) is the usual wording of a recipe. The letters of vntzifer are themselves disputed (putrifer, k..pfer, and others).  
 - Still useful: the last line sets two Voynich words (aror/oror sheey) directly before German ones. Candidate only: they name the thing the German recipe is about.  
 
+## The magic books and charms against our circles (U asked, 2026-12-26)  
+
+Read: Olsan 1992, the prison charm collection, Juratus and Raziel in the passages on circles, letters and counts (not cover to cover); the two blogs through a page summary.  
+
+**Fits the f57v ring**  
+- Four quarters: Raziel says the four letters of God's name are likened to the 4 parts of the world, 4 elements, 4 complexions and 4 natures of beasts. (C) Candidate for why one row stands four times around four figures. The four-part world is common everywhere, so this is weak. https://www.esotericarchives.com/raziel/raziel.htm  
+- Drawing: the Seal of God in Juratus has single letters at equal distance between two circles, starting right of a cross at the top, which is called the south. South at the top is one of our two readings of f57v. https://www.esotericarchives.com/juratus/juratus.htm  
+- Letters as powers: Raziel gives each of 22 letters a number and an effect (5 honour, 7 riches, 17 health). A row of letters can be a list to look things up in, not a text.  
+- Not meant to be spoken: Olsan notes charms made only of signs or letters. One bleeding charm (Sloane 122, f. 48) lays "caractas" on the patient. https://journal.oraltradition.org/wp-content/uploads/files/articles/7i/9_olsan.pdf  
+
+**Does not fit**  
+- No list of 17 letters found in any of them. Raziel insists on 22 "and no more"; the Juratus ring also uses 22 different letters.  
+- The Juratus ring has 72 places and does not repeat by quarters; f57v has 68 and does.  
+- "In annulo" in the prison charm (Cpg 229) is a finger ring, not a drawn circle.  
+- pax nax vax, max max pax and the f116v spell carry no number and no circle. The number 17 appears only as an item in long numbered lists.  
+- f67v1 (17 rays, 12 rim labels): nothing on 17 rays. Juratus lists angels for the 12 months, which could suit 12 labels; not compared.  
+
+**Result:** they support the kind of object (a circle of powerful letters in four parts), not our number values. Isidore's 17 letters stay the only source for the count.  
+
 ## Two consonant series  
 - No cipher found in which one series takes vowel marks and the other does not.  
 - Cham's Curve-Line System explains half: 󿐃 r and 󿐚 l are built on a line, so the curve 󿐆 e should not follow. 󿐉 d and 󿐊 s are curve signs, so their missing 󿐆 e is not explained by shape.  
