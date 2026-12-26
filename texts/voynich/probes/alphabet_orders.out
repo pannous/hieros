@@ -1,0 +1,62 @@
+
+## Currier A: f57v ring 0.423 of a turn a step, best order 0.406: o l m r k f t d y s q c
+  pages drawn again, commonest orders: o l m r k f t d y s q c (6); o m l r k f t d y s q c (5); o r l m k f t d y s q c (5); o m l r k f t d s c y q (4); 29 different in 60
+    l: ring spot  2, own order: middle  3, from 2 to 4
+    d: ring spot  3, own order: middle  8, from 7 to 8
+    r: ring spot  4, own order: middle  3, from 2 to 4
+    k: ring spot  5, own order: middle  5, from 5 to 7
+    m: ring spot  6, own order: middle  3, from 2 to 4
+    f: ring spot  7, own order: middle  6, from 5 to 9
+    t: ring spot  8, own order: middle  7, from 6 to 10
+    s: ring spot  9, own order: middle 10, from 8 to 10
+    y: ring spot 10, own order: middle  9, from 8 to 11
+    c: ring spot 11, own order: middle 12, from 9 to 12
+    q: ring spot 12, own order: middle 11, from 11 to 12
+  pairs surely the other way round than on the ring: r<d k<d m<d f<d m<k
+  Latin letters in Greek order 0.415, ring 0.423
+    only d behind m: 0.414; only k before r: 0.425
+    d and k put anywhere: as cheap in 21% of 110
+    any two signs put anywhere: as cheap in 3% of 6050
+  152 orders tried, so about 2 should be under 1 % by luck. Best ten (share of dealt rings as cheap; the same without o/a):
+      0.0%  0.418  without o  36%  Greek, letters Latin, o = A                          o l k r m d f t s y c q
+      0.0%  0.418  without o  26%  Armenian, letters Latin, o = A                       o l k r m f d t s y q c
+      0.1%  0.421  without o  87%  South Arabian, letters Greek, l = A                  o l r k m t f y d q c s
+      0.1%  0.423  without o  66%  Greek, letters Greek, o = A                          o l d r k m f t s y c q
+      0.2%  0.423  without o  64%  Cyrillic, letters Greek, o = A                       o l d r k m f t s y c q
+      0.2%  0.423  without o  64%  Latin, letters Latin, o = A                          o l d r k m f t s y c q
+      0.2%  0.423  without o  66%  Cyrillic, letters Greek, l = A                       o l d r k m f t s y c q
+      0.3%  0.423  without o  64%  Georgian, letters Greek, l = A                       o l d r k m f t s y c q
+      0.3%  0.423  without o  65%  Latin, letters Latin, l = A                          o l d r k m f t s y c q
+      0.3%  0.423  without o  65%  Georgian, letters Greek, o = A                       o l d r k m f t s y c q
+  best without o/a: Ethiopic backwards, letters Latin, l = A 2.4%; Gothic backwards, letters Latin, o = A 2.9%; Tibetan backwards, letters Latin, o = A 3.6%; Indian backwards, letters Greek, o = A 3.9%
+
+## Currier B: f57v ring 0.429 of a turn a step, best order 0.351: o m l r k t f s c d y q
+  pages drawn again, commonest orders: o m l r k t f s c d y q (38); o m l r t f s c k d y q (8); o m l r t f c k s d y q (6); o m r l k t f s c d y q (4); 6 different in 60
+    l: ring spot  2, own order: middle  3, from 3 to 4
+    d: ring spot  3, own order: middle 10, from 10 to 10
+    r: ring spot  4, own order: middle  4, from 3 to 4
+    k: ring spot  5, own order: middle  5, from 5 to 9
+    m: ring spot  6, own order: middle  2, from 2 to 2
+    f: ring spot  7, own order: middle  7, from 5 to 7
+    t: ring spot  8, own order: middle  6, from 5 to 8
+    s: ring spot  9, own order: middle  8, from 7 to 9
+    y: ring spot 10, own order: middle 11, from 11 to 11
+    c: ring spot 11, own order: middle  9, from 6 to 9
+    q: ring spot 12, own order: middle 12, from 12 to 12
+  pairs surely the other way round than on the ring: m<l r<d k<d m<d f<d t<d s<d c<d m<r m<k t<f c<y
+  Latin letters in Greek order 0.407, ring 0.429
+    only d behind m: 0.406; only k before r: 0.431
+    d and k put anywhere: as cheap in 18% of 110
+    any two signs put anywhere: as cheap in 4% of 6050
+  152 orders tried, so about 2 should be under 1 % by luck. Best ten (share of dealt rings as cheap; the same without o/a):
+      0.6%  0.403  without o   5%  South Arabian backwards, letters Latin, l = A        o r t f m l k s c q d y
+      0.6%  0.409  without o  19%  Greek, letters Latin, o = A                          o l k r m d f t s y c q
+      0.7%  0.409  without o  12%  Armenian, letters Latin, o = A                       o l k r m f d t s y q c
+      0.9%  0.411  without o   6%  Arabic, west, letters Latin, o = A                   o l c k r d f t s y q m
+      2.1%  0.429  without o  42%  Georgian, letters Greek, o = A                       o l d r k m f t s y c q
+      2.1%  0.427  without o  37%  Greek, letters Latin, l = A                          o k l d m f r t s y c q
+      2.2%  0.429  without o  43%  Latin, letters Latin, l = A                          o l d r k m f t s y c q
+      2.2%  0.429  without o  36%  Gothic, letters Greek, l = A                         o l d r k m f t s y c q
+      2.3%  0.429  without o  42%  Greek, letters Greek, l = A                          o l d r k m f t s y c q
+      2.4%  0.429  without o  42%  Cyrillic, letters Greek, l = A                       o l d r k m f t s y c q
+  best without o/a: Tibetan backwards, letters Latin, o = A 1.4%; Chinese initials backwards, letters Latin, o = A 1.6%; Arabic, east, letters Greek, o = A 2.4%; South Arabian backwards, letters Latin, l = A 5.0%

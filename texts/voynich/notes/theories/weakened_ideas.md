@@ -593,3 +593,17 @@ Test: `probes/ring_turns.py` (+ .out). How much of a turn does a step cost, comp
 Result: at first sight yes: 0.43 to 0.44 of a turn a step (0.5 = no direction), only 0.2 to 5 % of dealt rings are as cheap, in A and B alike. But it hangs on one sign. Without o/a 󿐔󿐐 27 to 65 % of dealt rings are as cheap, without o/a and q 󿐝 42 to 79 %.  
 So it only repeats what was known: q before o (place 17 before 1; q = the last ring sign was partly chosen because of qo) and l, r after o/a (places 2 and 4 after 1). The other signs do not follow the ring.  
 Weakened: the ring as a wheel with one direction. What stays: o 󿐔 stands between q 󿐝 and l 󿐚 both on the ring and in the words.  
+
+### Follow-up: which alphabet has the text's own order? (user, 2026-12-26) — open  
+Test: `probes/alphabet_orders.py` (+ .out). The ring signs get their letters (17 Latin or 17 Greek, not shifted or shifted), then stand in the order of 19 alphabets, forwards and backwards: 152 orders.  
+| | order | in ring numbers |  
+|---|---|---|  
+| ring | o l d r k m f t s y c q | 1 2 3 4 7 8 9 11 12 15 16 17 |  
+| text's own, A | o l m r k f t d y s q c | 1 2 8 4 7 9 11 3 15 12 17 16 |  
+| text's own, B | o m l r k t f s c d y q | 1 8 2 4 7 11 9 12 16 3 15 17 |  
+| Latin letters in Greek order | o l k r m d f t s y c q = A B G D I C L N O S T V | 1 2 7 4 8 3 9 11 12 15 16 17 |  
+- **Solid in both halves** (pages drawn again 60 times): d 󿐉 belongs late, just before y 󿐗, and m 󿐄 early, beside l and r. The rest changes from draw to draw; y/s/c/q have no firm order in A.  
+- **Latin letters in Greek order come first in A and second in B** (0.0 % and 0.6 % of dealt rings as cheap; the plain ring 0.2 % and 2 %). C = d 󿐉 goes to Kappa, behind I = m 󿐄; G = k 󿐢 goes to Gamma, third.  
+- **Only the C helps.** d behind m alone is as good or better (0.414 / 0.406 against 0.415 / 0.407), k in third place makes it slightly worse. Of all ways to move any two signs 3 to 4 % are as good, of all ways to move d and k 18 to 21 %.  
+- Without o 󿐔 it falls to chance as well (36 % and 19 %). And d late is mostly the ending -dy 󿐉󿐗.  
+- Standing: the user's guess "Latin against another alphabet" gives the best of the 152, for one letter: C counted as K. A lead for the value d 󿐉 = C/K, no proof.  
