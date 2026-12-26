@@ -32,6 +32,13 @@ Player: https://claude.ai/code/artifact/62dab8d6-3d3e-4dad-9b6a-1f43629100f1 (so
 
 Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (probes/chant_letters.py).  
 
+## Can the notes of a word sound together?  
+- With the notes in ring order, all 17 shifts and six scales tried, no key turns every word into a chord. (33,544 words with two or more different notes.)  
+- Five notes (A C D E G) never clash. At shift +16, 55 % of the words are plain major or minor chords or part of one.  
+- White keys: at most 32 % such chords (from A, shift +2); at most 89 % without a clash (from G, shift +14). Half tones: at most 17 % and 29 %.  
+- Mixed-up rings do as well as the real one, so this says nothing about the ring. Counts: probes/melody_harmony.out.  
+- Idea of the user: the bench is a sharp. There is no separate flat sign, but there are two benches, 󿐌󿐏 (ch) and 󿐊󿐏 (sh) with a plume; the plumed one could be the flat. Both can be heard in the player. Not tested.  
+
 ## Sources  
 - al-Urmawi: https://muslimheritage.com/safi-al-din-urmawi-theory-music/ , manuscript https://www.qdl.qa/en/archive/81055/vdc_100108803339.0x00007a , 17 and 18 https://toc.ui.ac.ir/article_29736_0be7167d32c941d14be0a1ef041a046b.pdf  
 - Prosdocimus: https://chmtl.indiana.edu/tml/15th/PROPAR_TEXT.html , Ugolino: https://www.academia.edu/291975/Pythagorean_intonation_and_the_rise_of_the_triad  

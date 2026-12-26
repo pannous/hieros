@@ -1,0 +1,37 @@
+33544 words with two or more different notes
+
+## white keys from A (A B C D)
+  chord  +0:22% +1:9% +2:32% +3:24% +4:24% +5:18% +6:13% +7:16% +8:14% +9:17% +10:16% +11:15% +12:9% +13:17% +14:19% +15:15% +16:26%
+  smooth +0:80% +1:25% +2:58% +3:77% +4:52% +5:44% +6:77% +7:59% +8:33% +9:66% +10:69% +11:30% +12:51% +13:85% +14:58% +15:27% +16:62%
+  best shift, chord, 150 commonest sign sets: ring 36%; dealt rings middle 42%, top 67%; 70% do as well
+  best shift, smooth, 150 commonest sign sets: ring 88%; dealt rings middle 87%, top 100%; 47% do as well
+
+## white keys from G (G A B C)
+  chord  +0:22% +1:21% +2:19% +3:24% +4:24% +5:24% +6:8% +7:16% +8:16% +9:14% +10:17% +11:16% +12:15% +13:9% +14:20% +15:17% +16:24%
+  smooth +0:75% +1:84% +2:44% +3:63% +4:77% +5:52% +6:44% +7:80% +8:59% +9:34% +10:66% +11:74% +12:30% +13:51% +14:89% +15:70% +16:41%
+  best shift, chord, 150 commonest sign sets: ring 27%; dealt rings middle 41%, top 64%; 98% do as well
+  best shift, smooth, 150 commonest sign sets: ring 90%; dealt rings middle 92%, top 100%; 60% do as well
+
+## white keys from C (C D E F)
+  chord  +0:22% +1:21% +2:32% +3:18% +4:23% +5:24% +6:13% +7:17% +8:16% +9:15% +10:11% +11:17% +12:16% +13:13% +14:20% +15:17% +16:23%
+  smooth +0:60% +1:84% +2:66% +3:44% +4:77% +5:67% +6:33% +7:66% +8:69% +9:31% +10:56% +11:85% +12:58% +13:27% +14:79% +15:87% +16:45%
+  best shift, chord, 150 commonest sign sets: ring 36%; dealt rings middle 42%, top 67%; 76% do as well
+  best shift, smooth, 150 commonest sign sets: ring 89%; dealt rings middle 93%, top 100%; 68% do as well
+
+## half tones (A A# B C C#)
+  chord  +0:14% +1:13% +2:17% +3:6% +4:6% +5:6% +6:11% +7:13% +8:13% +9:13% +10:12% +11:12% +12:12% +13:12% +14:9% +15:11% +16:14%
+  smooth +0:19% +1:19% +2:29% +3:16% +4:16% +5:16% +6:17% +7:19% +8:19% +9:19% +10:19% +11:19% +12:19% +13:19% +14:21% +15:20% +16:26%
+  best shift, chord, 150 commonest sign sets: ring 21%; dealt rings middle 25%, top 45%; 72% do as well
+  best shift, smooth, 150 commonest sign sets: ring 34%; dealt rings middle 42%, top 67%; 79% do as well
+
+## five tones (A C D E G)
+  chord  +0:46% +1:29% +2:21% +3:53% +4:21% +5:38% +6:44% +7:16% +8:42% +9:25% +10:27% +11:51% +12:16% +13:38% +14:31% +15:26% +16:55%
+  smooth +0:100% +1:100% +2:100% +3:100% +4:100% +5:100% +6:100% +7:100% +8:100% +9:100% +10:100% +11:100% +12:100% +13:100% +14:100% +15:100% +16:100%
+  best shift, chord, 150 commonest sign sets: ring 62%; dealt rings middle 65%, top 98%; 56% do as well
+  best shift, smooth, 150 commonest sign sets: ring 100%; dealt rings middle 100%, top 100%; 100% do as well
+
+## fifths (A E B F#)
+  chord  +0:29% +1:29% +2:27% +3:20% +4:20% +5:20% +6:17% +7:15% +8:15% +9:15% +10:15% +11:18% +12:18% +13:18% +14:15% +15:26% +16:23%
+  smooth +0:56% +1:59% +2:62% +3:49% +4:49% +5:49% +6:32% +7:24% +8:24% +9:24% +10:25% +11:37% +12:37% +13:37% +14:40% +15:54% +16:48%
+  best shift, chord, 150 commonest sign sets: ring 35%; dealt rings middle 31%, top 53%; 31% do as well
+  best shift, smooth, 150 commonest sign sets: ring 67%; dealt rings middle 57%, top 96%; 22% do as well
