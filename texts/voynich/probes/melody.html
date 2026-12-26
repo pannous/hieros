@@ -62,11 +62,11 @@ input{accent-color:var(--verdigris)}
 <label class="tick"><input type="checkbox" id="drone">Drone</label>
 </div>
 <div class="cols">
-<div><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
+<div><p id="linkproblem" role="alert" hidden></p><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
 <aside class="key">
 <h2>The key</h2>
 <p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q sounds in two octaves at once.</p>
-<div class="btns"><button id="copy">Copy page</button><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
+<div class="btns"><button id="link">Copy link</button><button id="copy">Copy page</button><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
 <div class="meter" id="meter"></div>
 <div class="rows" id="rows"></div>
 </aside>
@@ -79,6 +79,7 @@ const SIGNS=["o","a","l","d","r","v","x","k","m","f","p","1","t","2","s","n","3"
 const LABEL={1:"@169",2:"•s",3:"@170",4:"@171",5:"@172"};
 const BOTH_OCTAVES="q5"; // q and its ring form sound with their octave
 const HALF_TONE=100;
+const PLAYER_LINK="https://claude.ai/code/artifact/62dab8d6-3d3e-4dad-9b6a-1f43629100f1";
 const HOLD="hold",SILENT="silent";
 const PYTH=[0,204,408,498,702,906,996],AEOL=[0,204,294,498,702,792,996],SOFT=[0,200,366.7,500,700,900,1066.7],SOFT_LOW_ZO=[...SOFT.slice(0,6),996];
 const rep=n=>Array.from({length:17},(_,i)=>n[i%7]+(i>6?"′":"")+(i>13?"′":""));
@@ -170,14 +171,44 @@ function droneSet(){if(droneNode){droneNode.forEach(o=>o.stop());droneNode=null}
 function lit(id){document.querySelectorAll(".sung .on").forEach(e=>e.classList.remove("on"));const es=[id].flat().map(i=>$("n"+i)).filter(Boolean),e=es[0];if(!e)return;es.forEach(x=>x.classList.add("on"));const b=e.getBoundingClientRect();if(b.bottom>innerHeight-20||b.top<120)e.closest(".sys").scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
 function stop(){if(playing){clearTimeout(playing.timer);playing=null}lit(null);$("play").textContent="Play";if(droneNode){droneNode.forEach(o=>o.stop());droneNode=null}}
 function start(from){
-  stop();ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();if(!master){master=ctx.createDynamicsCompressor();master.connect(ctx.destination)}playing={};$("play").textContent="Stop";droneSet();
+  stop();ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();if(!master){master=ctx.createDynamicsCompressor();master.connect(ctx.destination)}playing={};startedAt=notes[from]&&{li:notes[from].li,wi:notes[from].wi};$("play").textContent="Stop";droneSet();
   const next=i=>{if(!playing)return;const n=notes[i];if(!n){stop();return}
     const beat=(510-$("tempo").value)/1000,together=$("chords").checked?notes.slice(i).findIndex(x=>x.li!==n.li||x.wi!==n.wi):1,
       group=notes.slice(i,together<0?undefined:i+together),after=notes[i+group.length],newLine=!after||after.li!==n.li,wordEnd=newLine||after.wi!==n.wi,
       len=beat*Math.max(...group.map(x=>x.beats))*(wordEnd?+$("last").value:1),pause=!after?0:newLine?beat*1.5:wordEnd?beat*.25:0;
     [...new Set(group.flatMap(x=>[x.cents,x.octave]).filter(c=>c!==undefined))].sort((a,b)=>a-b).forEach((c,k)=>tone(hz(c),ctx.currentTime+.02+k*.015,len));lit(group.map(x=>x.id));playing.timer=setTimeout(()=>next(i+group.length),(len+pause)*1000)};
   next(from)}
-$("play").onclick=()=>playing?stop():start(0);
+$("play").onclick=()=>{if(playing)return stop();const from=cue?wordStart(cue.li,cue.wi):0;cue=null;start(from)};
+const wordStart=(li,wi)=>Math.max(0,notes.findIndex(n=>n.li===li&&n.wi>=wi||n.li>li));
+// Everything one hears, written into the hash with letters, digits, - and _ only: page-f78r_key-greek_shift-0_...
+let cue=null,startedAt=null; // cue: the word a link starts from; startedAt: the word last played from
+const CONTROLS={shift:"shift",bench:"bench",sound:"voice",tempo:"tempo",last:"last"},TICKS={chords:"chords",octave:"fold",drone:"drone"};
+const NOTE_CODES=Object.fromEntries([...Array.from({length:17},(_,i)=>[i,String.fromCharCode(97+i)]),[-1,"W"],[-2,"X"],[-3,"Y"],[-4,"Z"],[HOLD,"H"],[SILENT,"S"]]);
+const NOTE_OF=Object.fromEntries(Object.entries(NOTE_CODES).map(([v,c])=>[c,isNaN(v)?v:+v]));
+function configuration(){
+  const parts={page:$("page").value,key:mode};
+  for(const[name,id]of Object.entries(CONTROLS))parts[name]=$(id).value.replace(".","p")||"none";
+  for(const[name,id]of Object.entries(TICKS))parts[name]=$(id).checked?"on":"off";
+  parts.signs=SIGNS.map(s=>NOTE_CODES[key[s]]).join("");
+  const word=cue||startedAt;if(word)parts.from=`${word.li+1}-${word.wi+1}`;
+  return Object.entries(parts).map(p=>p.join("-")).join("_")}
+function configure(hash){
+  const problems=[],parts=Object.fromEntries(hash.split("_").map(p=>{const at=p.indexOf("-");return[p.slice(0,at),p.slice(at+1)]}));
+  const choose=(name,id,value)=>{const e=$(id),before=e.value;e.value=value;if(e.value!==value){e.value=before;problems.push(`${name} “${value}”`)}};
+  stop();if(parts.page)choose("page","page",parts.page);
+  if(parts.key)choose("key","mode",parts.key);
+  setMode($("mode").value);
+  for(const[name,id]of Object.entries(CONTROLS))if(parts[name])choose(name,id,parts[name]==="none"?"":parts[name].replace("p","."));
+  for(const[name,id]of Object.entries(TICKS))if(parts[name])$(id).checked=parts[name]==="on";
+  if(parts.signs){const v=[...parts.signs].map(c=>NOTE_OF[c]);if(v.length===SIGNS.length&&!v.includes(undefined))SIGNS.forEach((s,i)=>key[s]=v[i]);else problems.push(`signs “${parts.signs}”`)}
+  rows();draw();
+  const at=parts.from?.match(/^(\d+)-(\d+)$/);startedAt=null;cue=at?{li:at[1]-1,wi:at[2]-1}:null;
+  if(cue){if(lines()[cue.li]?.split(" ")[cue.wi])lit(notes[wordStart(cue.li,cue.wi)]?.id);else{problems.push(`word “${parts.from}”`);cue=null}}
+  $("linkproblem").hidden=!problems.length;$("linkproblem").textContent=`The link asks for something this player does not have: ${problems.join(", ")}. The rest was set.`}
+const remember=()=>{try{history.replaceState(null,"","#"+configuration())}catch{}}; // a frame may refuse; "Copy link" works anyway
+$("link").onclick=e=>copy(e.currentTarget,PLAYER_LINK+"#"+configuration());
+for(const event of ["change","click"])document.addEventListener(event,remember);
+addEventListener("hashchange",()=>configure(location.hash.slice(1)));
 const PITCH="C C♯ D D♯ E F F♯ G G♯ A A♯ B".split(" ");
 const pitchName=c=>{const midi=Math.round(69+12*Math.log2(hz(c)/440));return PITCH[midi%12]+(Math.floor(midi/12)-1)};
 const lineText=li=>{const words=lines()[li].split(" ");return [words.map(w=>[...w].map(s=>GLYPH[s]||"").join("")).join(" "),words.join(" "),words.map((_,wi)=>notes.filter(n=>n.li===li&&n.wi===wi).map(n=>pitchName(n.cents)).join(" ")).join(" | ")].join("\n")};
@@ -187,14 +218,15 @@ async function copy(button,text){let ok;try{await navigator.clipboard.writeText(
 $("copy").onclick=e=>copy(e.currentTarget,`${$("page").value}, ${M().name}\n\n`+lines().map((_,li)=>lineText(li)).join("\n\n"));
 $("sung").onkeydown=e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".w")){e.preventDefault();e.target.click()}};
 $("sung").onclick=e=>{const c=e.target.closest("[data-copy]");if(c)return copy(c,lineText(+c.dataset.copy));
-  if(e.target.matches(".e")||!getSelection().isCollapsed)return;const b=e.target.closest(".w");if(b){const i=notes.findIndex(n=>n.li==b.dataset.l&&n.wi>=b.dataset.w||n.li>b.dataset.l);if(i>=0)start(i)}};
+  if(e.target.matches(".e")||!getSelection().isCollapsed)return;const b=e.target.closest(".w");if(b){cue=null;start(wordStart(+b.dataset.l,+b.dataset.w))}};
 $("page").innerHTML=Object.keys(PAGES).map(p=>`<option value="${p}">${p}</option>`).join("");
 $("mode").innerHTML=Object.entries(MODES).map(([k,m])=>`<option value="${k}">${m.name}</option>`).join("");
 $("shift").innerHTML=Array.from({length:17},(_,i)=>`<option value="${i}">${i?"+"+i:"none"}</option>`).join("");
 $("page").value="f78r";
-$("page").onchange=()=>{stop();draw()};$("mode").onchange=e=>setMode(e.target.value);$("fold").onchange=()=>{stop();draw()};$("drone").onchange=droneSet;$("shift").onchange=$("bench").onchange=()=>{rows();stop();draw()};
+$("page").onchange=()=>{cue=startedAt=null;stop();draw()};$("mode").onchange=e=>setMode(e.target.value);$("fold").onchange=()=>{stop();draw()};$("drone").onchange=droneSet;$("shift").onchange=$("bench").onchange=()=>{rows();stop();draw()};
 $("rows").onchange=e=>{const v=e.target.value;key[e.target.dataset.s]=isNaN(v)?v:+v;save();stop();draw()};
 $("shuffle").onclick=()=>{key=shuffled(key);save();rows();stop();draw()};
 $("restore").onclick=()=>{key={...M().key};save();rows();stop();draw()};
 setMode("gamut");
+if(location.hash.includes("page-"))configure(location.hash.slice(1));
 </script>
