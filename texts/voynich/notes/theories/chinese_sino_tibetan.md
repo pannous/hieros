@@ -134,3 +134,16 @@ Same 50,000 characters of 西遊記 read in Mandarin, Cantonese, Sino-Korean, Si
 - **Ring as numbers: possible in principle.** A word = number of the initial + number of the rhyme, as in a rhyme table. Weakened already (table_coordinates.md): in Chinese the two halves are strongly tied, in the Voynich nearly free.  
 - **Weights: the arithmetic goes together, but does not decide.** 1 斤 = 16 兩 as 1 pound = 16 ounces = 32 Lot; Chinese weight sets of 1 2 4 8 兩 and 1 2 3 6 12 銖 (Chu bronze rings, from memory, not checked). But the inner row of f57v holds 14 of the numbers 1-17, so almost any weight set can be found in it; only the order 1 2 4 8 counts, and that has a 5 in it.  
 - **Person who could join both:** a Latin-trained friar in Yuan China, with Isidore's list from the book and the language by ear. A story, no evidence.  
+
+## Do the weight names sound like the ring signs? (U, 2026-12-26)  
+User's question: one, liang, er down the weight table of 17.md; could m 󿐄 be read 4?  
+| Sign | Counted in Lot | Counted in 兩 |  
+|---|---|---|  
+| 󿐔 o 1 | 半兩 – no | 一 it, ʔir (numbers.md: yi) |  
+| 󿐚 l 2 | 兩 lioŋ, lian, ljaŋ – yes | 兩 – yes |  
+| 󿐃 r 4 | 二兩, r = 二 as on f49v; r-sound only in Wu | 四 si, numbers.md: "si", sign close to 󿑏 |  
+| 󿐄 m 8 | 四兩 needs m = 四 si | 八 pat or 半斤 pan, numbers.md: mba / ba |  
+| 󿐌 c 16 | 半斤 – no | 斤, Wu cin |  
+- m = 4 is in no earlier note. 4 is 󿐌 c on f49v and 󿐃 r on the ring. Of 39,018 words only 12 begin with m, 11 of them the lone sign, so it hardly begins a syllable si. As a bare number sign it stays possible.  
+- Counted in 兩 every line has a match, and 半斤 = 八兩 makes both names of 8 begin with p.  
+- Partly circular: the sounds in numbers.md were chosen from the Chinese numerals in this order. New are only 兩 as a weight and 󿐌 c = 斤.  
