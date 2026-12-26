@@ -180,6 +180,62 @@ def letter_names(lines):
                         for w in DIRECTIONS[pen](line)))
 
 
+# the ring's Greek number values as the Arabic letters of the same value (abjad); o- = al-, qo- = wa-l- "and the"
+ABJAD = dict(zip([*range(1, 10), *range(10, 100, 10), *range(100, 1001, 100)],
+                 "ʾ b j d h w z ḥ ṭ y k l m n s ʿ f ṣ q r š t ṯ ḫ ḏ ḍ ẓ ġ".split()))
+SIGN_VALUES = {"l": 1, "d": 2, "r": 3, "v": 4, "x": 5, "k": 7, "m": 10, "f": 20, "p": 20, "@169;": 30, "t": 40, "s": 50,
+               "@170;": 70, "@171;": 80, "y": 100, "c": 200, "@172;": 300}
+ARTICLES = (("qo", "wa-l-"), ("o", "al-"))
+SKY_FOLIOS = ("f67", "f68", "f69", "f70", "f71", "f72", "f73")
+# moon mansions and bright stars, consonants only, without the article
+STAR_NAMES = {"dbrn": "Aldebaran", "ṯry": "Thurayya", "nṭḥ": "Nath", "hqʿ": "Haqʿa", "hnʿ": "Hanʿa", "ḏrʿ": "Dhiraʿ",
+              "nṯr": "Nathra", "ṭrf": "Tarf", "jbh": "Jabha", "zbr": "Zubra", "ṣrf": "Sarfa", "ʿwʾ": "ʿAwwa", "smk": "Simak",
+              "ġfr": "Ghafr", "zbn": "Zubana", "kll": "Iklil", "qlb": "Qalb", "šwl": "Shawla", "nʿm": "Naʿaim", "bld": "Balda",
+              "sʿd": "Saʿd", "frġ": "Fargh", "ršʾ": "Risha", "bṭn": "Butayn", "šrṭn": "Sharatan", "rjl": "Rijl", "ġwl": "Ghul",
+              "nsr": "Nasr", "ṭʾr": "Tair", "wqʿ": "Waqiʿ", "fkk": "Fakka", "ḏnb": "Dhanab", "frs": "Faras", "ʿyq": "ʿAyyuq",
+              "šʿr": "Shiʿra", "shyl": "Suhail", "rdf": "Ridf", "rʾs": "Raʾs", "ḥwʾ": "Hawwa", "kf": "Kaff", "mnkb": "Mankib",
+              "jnb": "Janb", "db": "Dubb", "qmr": "Qamar moon", "šms": "Shams sun", "njm": "Najm star", "brj": "Burj sign",
+              "ḥml": "Hamal", "ṯwr": "Thawr", "jwzʾ": "Jawza", "srṭn": "Saratan", "ʾsd": "Asad", "mzn": "Mizan",
+              "ʿqrb": "ʿAqrab", "qws": "Qaws", "jdy": "Jady", "dlw": "Dalw", "ḥwt": "Hut"}
+RANDOM_KEYS = 1000
+
+
+def abjad_shifted(steps):
+    values = list(ABJAD)
+    return {sign: ABJAD[values[(values.index(v) + steps) % len(values)]] for sign, v in SIGN_VALUES.items()}
+
+
+def abjad_read(word, key, pen=lambda signs: signs):
+    article, rest = next(((a, word[len(front):]) for front, a in ARTICLES if word.startswith(front) and len(word) > len(front)),
+                         ("", word))
+    return article, "".join(key.get(sign, "") for sign in pen(GLYPH.findall(rest)))
+
+
+def abjad():
+    """Read by eye: sky labels and sample lines; then star names hit, against the same letters dealt to the signs at random."""
+    labels = [(t.folio, t.word) for t in tokens() if t.locus == "L" and t.folio.startswith(SKY_FOLIOS)]
+    pens = {"forwards": lambda signs: signs, "backwards": lambda signs: signs[::-1]}
+    rng = random.Random(SEED)
+    for steps in (0, -1, 1):
+        key = abjad_shifted(steps)
+        for pen, turn in pens.items():
+            def hits(k):
+                return Counter((w, STAR_NAMES[r]) for _, w in labels if (r := abjad_read(w, k, turn)[1]) in STAR_NAMES)
+            found = hits(key)
+            letters, chance = list(key.values()), []
+            for _ in range(RANDOM_KEYS):
+                rng.shuffle(letters)
+                chance.append(sum(hits(dict(zip(key, letters))).values()))
+            print(f"\n### abjad, shifted {steps:+d}, {pen}: {sum(found.values())} of {len(labels)} sky labels are star names, "
+                  f"random keys {sum(chance) / RANDOM_KEYS:.1f}, as many or more in {sum(c >= sum(found.values()) for c in chance) / RANDOM_KEYS:.0%}")
+            print("  hits:", ", ".join(f"{w} = {name}" + (f" x{n}" if n > 1 else "") for (w, name), n in found.items()) or "none")
+            for folio in dict.fromkeys(f for f, _ in labels):
+                print(f"  {folio:6} " + " ".join("".join(abjad_read(w, key, turn)) for f, w in labels if f == folio)[:230])
+            for folio, _ in SAMPLES:
+                line = [t.word for t in tokens() if t.locus == "P" and t.folio == folio][:24]
+                print(f"  {folio:6} text: " + " ".join("".join(abjad_read(w, key, turn)) or "-" for w in line))
+
+
 def ending_keys(lines):
     for first_only, what in ((False, "this word"), (True, "only this word's first ring letter")):
         for direction, label in ((-1, "back"), (1, "on")):
@@ -354,4 +410,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(bodies() if "--bodies" in sys.argv else strokes() if "--strokes" in sys.argv else main())
+    sys.exit(bodies() if "--bodies" in sys.argv else strokes() if "--strokes" in sys.argv else abjad() if "--abjad" in sys.argv else main())

@@ -476,3 +476,9 @@ Idea: one sign = one syllable keeps the low sign entropy that rules out letters.
 Test: `probes/ring_syllables.py --strokes`, letter-name blocks (output `ring_syllables_strokes.out`), names shifted 0, −1, +1, forwards, each word backwards, whole line from the right.  
 Result: vowel-rich pseudo-Romance, but no words: f3r "esteoce teoce beage oemteage teage", f78r "oefbees oefbees enbees emtebees"; −1 backwards "eraeo eraeo eraem eraesel". The only hits are by chance or English (bean, ace, bees).  
 Weakened: plain letter names give the right look (open syllables), not the right words. Still open: Greek letter names (alpha, beta …) or only the first syllable of each name.  
+
+## The ring's number values as Arabic letters (2026-12-26, night shift)  
+Idea: o- = al-, qo- = wa-l- "and the", and each ring sign = the Arabic letter with the same number value (l 1 alif, d 2 b, r 3 j, k 7 z, p/f 20 k, t 40 m, s 50 n, y 100 q, c 200 r).  
+Test: `probes/ring_syllables.py --abjad` (output `ring_syllables_abjad.out`), 558 sky labels and four sample lines, values shifted 0, −1, +1, forwards and backwards; hits against 58 star, mansion and zodiac names, compared with the same letters dealt to the signs at random.  
+Result: 0-4 names per version, random keys give 1.3-2.8. The best are octhy = q-m-r "moon" (backwards) and otshey = n-s-r "Nasr" (shifted +1); both are within chance. The sample lines show nothing readable.  
+Weakened: these letter values. The article idea for o- does not depend on them.  

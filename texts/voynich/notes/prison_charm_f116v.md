@@ -41,3 +41,9 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
   - ʿain as a plain letter suits the o inside words, but not half of all labels starting with it.  
   - The Arabic article al- suits the start best (star and drug names: Aldebaran, alkali), and qo- could be a joined word before it (wa-l- "and the", bi-l- "with the"), which running text needs and labels do not. The article begins with alif, not ʿain; a European ear may not tell them apart.  
   - Against al- too: it would also go before ch/sh, where o- is rare.  
+
+### What was meant: o as a vowel with an n in it (U, 2026-12-26)  
+- (U) Not a prefix: the vowel may carry an n sound, as in Bavarian an. There is probably hardly any true Bavarian in the text, because the entropy is too low for it. So this is a hint about the sound of 󿐔 only, not about the language.  
+- (C) It joins the ʿain reading: some Jewish traditions speak ʿain as ng (Italy, Amsterdam), and Yiddish Yankev has its n from the ʿain of Yaʿaqov. From memory, no source checked.  
+- For (probes/nasal_o.py, paragraph text): n, m, in, iin follow a in 39-50 % of cases, but o in only 1-3 %, as if o had its n already. At word start 70 % of o stand before a gallows sign, where an n is easiest to hear (nk, nt, mp) if the gallows are stops.  
+- Against: e and y never take n or m either, so a is the special one rather than o; y- also goes mostly before gallows (61 %).  
