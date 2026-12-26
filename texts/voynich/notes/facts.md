@@ -14,7 +14,7 @@ words cut by our Chinese syllable split (`probes/syllable_count.py`): 39,018 wor
 
 Verifiable from the object, the archives or the transcription. Interpretation goes to beliefs.md / theories.md.  
 
-## Where the details are  
+## Extended fact details  
 | topic | file |  
 |---|---|  
 | the book: material, history, origin, hands, other writing | notes/manuscript.md |  
@@ -46,14 +46,14 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - p and f are mostly ornamental openers of paragraphs and look like one letter in two forms.  
 - Spaces after -r, -s, -l, -o are unreliable; after -y and -n they are firm.  
 - Rare signs are mostly variants of common ones: b u g of y, x v of s.  
-- No small, evenly spread function words like "and" or "in" have been found.  
+- No small, evenly spread function words like "and" or "in" have been found, only bound qo, o  
 - Labels are rarely found again in the text beside them.  
 
 ## The f57v ring  
-- 17 single signs, written four times around, the only alphabet-like row in the book. Two places differ or are doubtful: f or p, and place 11, which looks like r but is a form of its own.  
+- 17 single signs, written four times around, the only alphabet-like row in the book. Two places differ or are doubtful: f or p, and place 11, which looks like r but is an s-like form of its own.  
 - Ten of the signs are common in the text, the others rare. a, e, i, n, s, q, h stand outside the ring.  
 
 ## Languages and keys, in short  
-- Replacing sign by letter gives no language, European or Chinese.  
+- Replacing sign by letter gives no known language, certainly not European  
 - Cut by our Chinese split, the number of different syllables comes near Tang Chinese. The order of the syllables fits none of the dialect tables we have.  
-- No list of moon stations or star names fits the star and zodiac labels better than chance.  
+- No list of moon stations or star names fits the star and zodiac labels better than chance, by structure, regardless of phonetic key  
