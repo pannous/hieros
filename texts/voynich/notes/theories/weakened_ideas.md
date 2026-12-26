@@ -785,3 +785,9 @@ Counted again with all spaces removed (Bavarian = Megenberg, joined too), what f
 - Voynich: 82 % (A) and 84 % (B) inside words, 49 % and 60 % over the space. Plain Latin letters 78 % and 48 % (vowels and consonants), Bavarian 72 % and 37 %, Voynich signs stirred inside each word 62–63 %.  
 - So no strict rune cipher, and no letter cut in two by the space as a rule. The turns are broken by e+y, e+o, ee+y, l+k, ch+d, t+ch, k+ch.  
 - Still open: the split found is {o y a e ee} against all the rest. Read as pairs "one of o y a e ee + the sign after it" the text has 2.7 (A) and 2.9 (B) pairs a word, and in B 3.37 bits a pair after the pair before; real letters have 3.45 (Latin) and 3.31 (Bavarian). But it has 32–36 usual pairs (95 % of the text) where real letters have 15–16.  
+
+## A key for the whole page chooses the ending (2026-12-26, night shift)  
+- Idea: the page has a setting, and it decides whether a stem gets -aiin or -eey/-eedy.  
+- For it: pages do lean one way, and qo-, o- and l- words lean together (f108v 11 %, f107r 69 % -aiin/-ain, same hand and section).  
+- Against it: no star or bath page uses only one ending (11 to 69 %), the agreement fades from line to line (8.9 to 5.4 points, a strict key gives 32 throughout), and it goes on over the back of the leaf (3.4).  
+- What stays open: a loose preference that drifts while writing. Then -aiin and -eey could be two spellings of one thing, or the text changes its content slowly. Counts: notes/statistics.md, probes/page_setting.py.  

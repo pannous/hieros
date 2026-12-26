@@ -96,7 +96,14 @@ Same rest of the word: how much more often the part agrees than in the whole gro
 
 - In B the ending agrees between front and back of a leaf as well as inside one page: more like a habit or a longer passage than one page's subject. Front mark and first sign stop at the page.  
 - Currier A: too weak to tell (ending 0.5 and -0.4). Herbal A: ending 3.0 (1.8) inside the page, 0.8 (0.7) on the back.  
-- By eye, star pages: whole pages lean to -aiin/-ain (f107v, f113v, f111v) or to -eey/-eedy (f103r, f108v, f111r), and qok-, ok- and lk- lean the same way together. Front and back of f111 lean opposite ways. Not yet tested.  
+- By eye, star pages: whole pages lean to -aiin/-ain (f107v, f113v, f111v) or to -eey/-eedy (f103r, f108v, f111r), and qok-, ok- and lk- lean the same way together. Front and back of f111 lean opposite ways. Tested in the next section.  
+
+## Does a whole page prefer -aiin or -eey? (2026-12-26, probes/page_setting.py + .out)  
+Currier B, 4,894 words with a tall sign before the ending, 36 % of them with -aiin/-ain, the others with -(e)ey/-(e)edy.  
+- Yes, with every stem alike. Same section, same hand: f108v 11 %, f111r 12 %, f107r 69 % -aiin/-ain. On f108v qo- 5:77, o- 7:45, l- 4:14; on f107r qo- 20:9, o- 20:15, l- 11:3. Bath pages 12 % (f84v) to 68 % (f80r, f80v). Herbal hand 2: 0 % (f26r) to 79 % (f50r).  
+- How much more often two words with different stems take the same ending than chance (points): same line 8.9, next line 8.3, 2–3 lines 7.0, 4–8 lines 6.7, 9 and more lines 5.4, other side of the leaf 3.4, other pages −0.6. All far beyond chance.  
+- A strict page key would give 32 at every distance and nothing on the other side of the leaf. The text leans, the lean fades slowly with distance and goes on over the leaf.  
+- Front and back mostly agree (f80 68/68, f108 12/11, f113 59/60, f106 56/60, f114 54/54). Two star leaves turn over: f105 20/68, f111 12/61.  
 
 ## The link over the word space: which side gives way? (2026-12-26, probes/link_direction.py + .out)  
 Word = front mark (qo, o, y, none) + body + ending. Bits beyond chance (words dealt inside their page):  
