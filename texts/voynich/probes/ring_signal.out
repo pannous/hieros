@@ -1,0 +1,62 @@
+Real Latin, words apart: 3.31 bits a letter, 100% of the letters found again
+Real Latin, joined: 3.54 bits a letter, 100% of the letters found again
+
+## Currier A
+  signal o, forwards, joined               4.68   dealt rings 4.75, as close 6 of 20
+  signal o, backwards, joined              4.74   dealt rings 4.71, as close 16 of 20
+  signal o and a, forwards, joined         4.68   dealt rings 4.63, as close 15 of 20
+  signal o and a, backwards, joined        4.73   dealt rings 4.83, as close 7 of 20
+  two steps, forwards, words apart         3.71   dealt rings 3.84, as close 3 of 20
+  two steps, forwards, joined              4.75   dealt rings 4.95, as close 3 of 20
+  two steps, backwards, words apart        3.49   dealt rings 3.62, as close 2 of 20
+  two steps, backwards, joined             4.65   dealt rings 4.88, as close 2 of 20
+
+  # A, two steps, backwards, words apart, 3.49
+    f1r.1   ng ex e it e co lx - e ca   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+    f1r.2   co es e - e it e t et et i   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+    f3r.1   tr es e et   <  tsheos qopal chol cthol
+    f78r.3   ev c cor cv c es o   <  tshedor shedy qopchedy qokedy dy qokol oky
+    f78r.4   cv cv c co et cv s   <  qokeedy qokedy shedy tchedy otar olkedy dam
+    f103r.1   ee c itv a a am et c ev i es ca   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+    f103r.2   i x cx oni co er x e it e o e i s c   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+    f116r.1   or a is cto am e i e ci sse   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+
+  # A, two steps, forwards, words apart, 3.71
+    f1r.1   nd ca m ph i it ci - n iv   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+    f1r.2   it ba m - n ch i p co co s   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+    f3r.1   an en e co   <  tsheos qopal chol cthol
+    f78r.3   ah i ert eh t en f   <  tshedor shedy qopchedy qokedy dy qokol oky
+    f78r.4   eh eh i it po mh s   <  qokeedy qokedy shedy tchedy otar olkedy dam
+    f103r.1   rs i dhi p t ea ei i dh s fa sv   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+    f103r.2   s q gq ssr fo oo c m ph i x i z f e   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+    f116r.1   nx a en poi ea i z m .e mbi   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+
+## Currier B
+  signal o, forwards, joined               4.56   dealt rings 4.52, as close 16 of 20
+  signal o, backwards, joined              4.44   dealt rings 4.58, as close 2 of 20
+  signal o and a, forwards, joined         4.51   dealt rings 4.46, as close 16 of 20
+  signal o and a, backwards, joined        4.55   dealt rings 4.61, as close 5 of 20
+  two steps, forwards, words apart         4.01   dealt rings 3.93, as close 13 of 20
+  two steps, forwards, joined              4.69   dealt rings 4.82, as close 2 of 20
+  two steps, backwards, words apart        3.49   dealt rings 3.49, as close 11 of 20
+  two steps, backwards, joined             4.58   dealt rings 4.80, as close 1 of 20
+
+  # B, two steps, backwards, words apart, 3.49
+    f1r.1   vq sc s er s ia lc - s id   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+    f1r.2   ia st s - s er s r sr sr e   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+    f3r.1   rm st s sr   <  tsheos qopal chol cthol
+    f78r.3   sn i iam in i st a   <  tshedor shedy qopchedy qokedy dy qokol oky
+    f78r.4   in in i ia sr in t   <  qokeedy qokedy shedy tchedy otar olkedy dam
+    f103r.1   ss i ern d d do sr i sn e st id   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+    f103r.2   e c ic ave ia sm c s er s a s e t i   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+    f116r.1   am d et ira do s e s ie tts   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+
+  # B, two steps, forwards, words apart, 4.01
+    f1r.1   na ci d pt m mo cm - n mq   <  fachys ykal ar ataiin shol shory cthres y kor sholdy
+    f1r.2   mo fi d - n ct m p cl cl s   <  sory ckhar or y kair chtaiin shar ase cthar cthar dan
+    f3r.1   in en e cl   <  tsheos qopal chol cthol
+    f78r.3   it m ero et o en v   <  tshedor shedy qopchedy qokedy dy qokol oky
+    f78r.4   et et m mo pl dt s   <  qokeedy qokedy shedy tchedy otar olkedy dam
+    f103r.1   rs m atm p o ei em m at s vi sq   <  pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+    f103r.2   s h gh ssr vl ll c d pt m b m z v e   <  dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+    f116r.1   nb i en plm ei m z d .e dfm   <  kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom

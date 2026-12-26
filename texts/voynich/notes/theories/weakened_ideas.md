@@ -610,6 +610,13 @@ Small gaps (user: "we would get AAB, AAA"; `gap_letters_sizes.out`): partly so. 
 Why it cannot be this alone: with the words apart the same word always gives the same letters, so it stays as repetitive as the Voynich itself.  
 Weakened: one gap = one letter. Not tested: two small steps for one letter, the distance between two equal signs, o as a signal that sets the ring anew with the next sign (Alberti). Background: `notes/gap_ciphers.md`.  
 
+## o as a signal that sets the ring anew; two steps for one letter (2026-12-26, night shift)  
+Idea 1 (Alberti's signal): o 󿐔 has no letter, the sign after it is the new start of the ring, the following signs are counted from there until the next o.  
+Idea 2: the way to the next sign is none, short or long, forwards or back (five kinds); two ways together are one letter, a table of five by five.  
+Test: `probes/ring_signal.py` (+ .out), best letter for each value by Latin letter pairs. Check: real Latin with a made-up key gives 3.3 to 3.5 bits a letter and 100 % of the letters back.  
+Result: the signal gives 4.4 to 4.7 bits, no better than most dealt rings. Two steps with the words apart reach 3.5, but dealt rings do so as well (2 of 20 in A, 11 of 20 in B), and only one or two letters are left per word: f78r.3 "sn i iam in i st a". With the words joined the real ring beats most dealt ones (as close in 1 to 3 of 20), but at 4.6 to 4.8 bits it is far from Latin.  
+Weakened: both, for Latin. Not tested: other languages, short and long divided elsewhere than at 4 places.  
+
 ## Lists that move on steadily, like star tables or moon places (user, 2026-12-26)  
 Idea: Babylonian measurements, moon places (13 to 14 degrees a day) or epacts (+11 a year) give numbers that move on by nearly the same step.  
 Test: `probes/steady_steps.py` (+ .out). Zodiac labels, other sky labels, ring texts, line beginnings, star paragraphs and the words of a line; seven parts of the word, each as a ring place or a count; order as in the transcription.  
