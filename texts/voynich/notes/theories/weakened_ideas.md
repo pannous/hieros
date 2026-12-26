@@ -796,4 +796,7 @@ Counted again with all spaces removed (Bavarian = Megenberg, joined too), what f
 - Idea: the shift carries over from word to word along the f57v ring, so in time every letter falls on every ring sign.  
 - Against it: then all 17 signs would be about equally used. But 󿑩 󿑪 󿑫 󿑀 (places 10, 13, 14, 17) stand almost only on f57v, and 󿐛 v (place 5) once outside it (vor, f3r).  
 - A fixed shift does no better: with Isidore's step the signs without use are E, M, P, R, and each of the 17 shifts loses at least one common Latin letter (gone through by hand).  
-- What stays open: the scribe steps over the unused signs, or writes them in another shape (󿑫 = 󿐀󿐁, 󿑀 = 󿐝, perhaps 󿐛 = 󿐐; 󿑩 and 󿑪 have no partner yet).  
+- Way out 1, the unused signs in another shape (󿑫 = 󿐀󿐁, 󿑀 = 󿐝, perhaps 󿐛 = 󿐐): open; 󿑩 and 󿑪 have no partner yet.  
+- Way out 2, the scribe steps over the unused signs, so the ring has only 13 places (n 󿐁 kept at place 14, q 󿐝 at 17): tested (`probes/turn_back.py used` → turn_back_used.out). Eleven causes for the shift (ending before, opening after, own front mark or ending, place in the line, two signs together, sums), four choices of what moves, a e i standing still or moving too, Currier A and B: 176 combinations.  
+  - No shift at all fits best nearly everywhere. The most any shift saves is 0.012 bits a word (dealt rings 0.007), and even then there are more different words than before (1656 → 1661). Latin and Bavarian with real shifts saved far more in the earlier rounds; they were not run again on the short ring.  
+  - Weakened as well.  

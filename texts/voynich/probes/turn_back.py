@@ -8,7 +8,9 @@ signs outside the ring (a e i h) stay. Each cause gets the step that leaves the 
 signs dealt to other places, and Latin and Bavarian syllables really written with such a shift, plain and with filler.
 Second set ("joint"): two signs together, or the sum of ring places of the word before / of the line so far, say how far. Each sign alone then
 shows nothing, so the first set cannot see it.
-usage: PYTHONPATH=. python3 turn_back.py > turn_back.out; PYTHONPATH=. python3 turn_back.py joint > turn_back_joint.out"""
+usage: PYTHONPATH=. python3 turn_back.py > turn_back.out; PYTHONPATH=. python3 turn_back.py joint > turn_back_joint.out
+Third set ("used"): the scribe steps over the ring signs that the text never writes (v x @169 @170 @171), so the ring closes up to 13 places;
+once with a e i standing still, once in the place of o c n. PYTHONPATH=. python3 turn_back.py used > turn_back_used.out"""
 import random
 import re
 import sys
@@ -26,6 +28,7 @@ from spell_key_without_x import LINES
 SEED, DEALT_RINGS, ROUNDS, COMMON_CAUSES = 1, 25, 4, 9
 VOYNICH_RING = RING | {"C": RING["c"], "S": RING["s"], "n": 14}
 RING_SIZE = 17
+HOMES = {"a": "o", "e": "c", "i": "n", "T": "t", "K": "k", "P": "p", "F": "f"}
 LATIN_RING = {x: i for i, x in enumerate(FULL)}
 FRONT_MARK, OWN_ENDING = re.compile("^(qo|o|y)(?=.)"), re.compile("(?<=.)(e*d?y|a?i*[nrlm]|o[lr]|[ylrnmso])$")
 TEST_KEY = re.compile("(?<=.)[1-4]$")  # own ending of the Latin and Bavarian test words
@@ -94,6 +97,16 @@ class Shifted:
         return steps
 
 
+def closed_up(ring):
+    """the ring without its empty places"""
+    places = sorted(set(ring.values()))
+    return {s: places.index(p) + 1 for s, p in ring.items()}
+
+
+USED_RING = closed_up(VOYNICH_RING)
+USED_RINGS = {"13 used signs": USED_RING, "13, all signs move": USED_RING | {s: USED_RING[home] for s, home in HOMES.items()}}
+
+
 def dealt_ring(ring, rng):
     places = list(ring.values())
     rng.shuffle(places)
@@ -137,14 +150,16 @@ def measure(job):
 
 
 def main():
-    rng, jobs, joint = random.Random(SEED), [], sys.argv[1:] == ["joint"]
-    voynich_causes = JOINT_CAUSES if joint else [cause for cause in CAUSES if cause != "own key"]
+    rng, jobs, joint, used = random.Random(SEED), [], sys.argv[1:] == ["joint"], sys.argv[1:] == ["used"]
+    voynich_causes = list(JOINT_CAUSES) if joint else [cause for cause in CAUSES if cause != "own key"]
     controls = [(cause, None) for cause in JOINT_CONTROLS] if joint else [("ending of the word before", None), ("own ending", "own key"), ("place in the line", None)]
     for hand in "AB":
         lines = [[one_sign(w) for w in line] for place, line in LINES.items() if LANGUAGE[place[0]] == hand and len(line) > 1]
-        jobs += [(f"Voynich {hand}", lines, cause, moved, VOYNICH_RING, RING_SIZE) for cause in voynich_causes for moved in MOVED]
+        rings = [(f" {name}", ring, max(ring.values())) for name, ring in USED_RINGS.items()] if used else [("", VOYNICH_RING, RING_SIZE)]
+        jobs += [(f"Voynich {hand}{name}", lines, cause, moved, ring, places) for name, ring, places in rings
+                 for cause in (voynich_causes + list(JOINT_CAUSES) if used else voynich_causes) for moved in MOVED]
     size = sum(map(len, lines))
-    for language in ("Latin", "Bavarian"):
+    for language in () if used else ("Latin", "Bavarian"):
         units = in_lines(syllables(language)[:size], lines)
         for cause, read_as in controls:
             for moved in MOVED:
