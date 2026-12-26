@@ -80,7 +80,7 @@ const LABEL={1:"@169",2:"•s",3:"@170",4:"@171",5:"@172"};
 const BOTH_OCTAVES="q5"; // q and its ring form sound with their octave
 const HALF_TONE=100;
 const HOLD="hold",SILENT="silent";
-const PYTH=[0,204,408,498,702,906,996],AEOL=[0,204,294,498,702,792,996],SOFT=[0,200,366.7,500,700,900,1066.7];
+const PYTH=[0,204,408,498,702,906,996],AEOL=[0,204,294,498,702,792,996],SOFT=[0,200,366.7,500,700,900,1066.7],SOFT_LOW_ZO=[...SOFT.slice(0,6),996];
 const rep=n=>Array.from({length:17},(_,i)=>n[i%7]+(i>6?"′":"")+(i>13?"′":""));
 // places in the ring; a = o and p = f share a place, n looks like •s, s is •s, q is the last sign
 const placed=()=>{const k={};[...RING].forEach((s,i)=>k[s]=i);return{...k,a:0,p:8,s:11,n:11,q:16,e:HOLD,i:HOLD,h:SILENT}};
@@ -89,15 +89,15 @@ gamut:{name:"The medieval gamut, o = Γ",base:98,cents:PYTH,names:"Γ A B C D E 
 why:"The scale every singer learned began one step before A, with a separate sign, the Greek Γ. The ring does the same: 󿐔 stands before 󿐚, which looks like an alpha. So 󿐚 is A, 󿐉 is B, 󿐃 is C, up to 󿑀."},
 isidore:{name:"Isidore’s next letter, o = A",base:110,cents:AEOL,names:"A B C D E F G a b c d e f g aa bb cc".split(" "),key:placed(),
 why:"The same ring moved on by one letter. 󿐔 is A, 󿐚 is B. Nearly the same key, and the tune changes its character."},
-greek:{name:"Byzantine note names, l = Πα",base:130.8,cents:SOFT,names:rep("Νη Πα Βου Γα Δι Κε Ζω".split(" ")),key:placed(),
-why:"Πα, Βου, Γα, Δι, Κε, Ζω, Νη hide the letters Α Β Γ Δ Ε Ζ Η. 󿐛 looks like Δ and stands fourth, where Δι is. These names date from about 1814, so they are far too young for the manuscript. Tuned to the soft church scale, not to piano keys."},
+greek:{name:"Byzantine note names, l = Πα",base:130.8,cents:SOFT_LOW_ZO,names:rep("Νη Πα Βου Γα Δι Κε Ζω".split(" ")),key:placed(),
+why:"Πα, Βου, Γα, Δι, Κε, Ζω, Νη hide the letters Α Β Γ Δ Ε Ζ Η. 󿐛 looks like Δ and stands fourth, where Δι is. These names date from about 1814, so they are far too young for the manuscript. Tuned to the soft church scale, not to piano keys. Ζω, the note of 󿐢, is sung low, as singers do when the tune goes down."},
 white:{name:"White keys from G, best shift",base:98,cents:PYTH,shift:14,names:"G A B C D E F g a b c d e f g′ a′ b′".split(" "),key:placed(),
 why:"The notes follow the ring in order. Of all 17 shifts on the white keys this one lets the most words sound clean as chords: over the whole manuscript, in 89 % of the words with two or more notes no two notes rub against each other. Tick “Words as chords”."},
 five:{name:"Five notes, A C D E G",base:110,cents:[0,294,498,702,996],shift:16,names:"A C D E G a c d e g a′ c′ d′ e′ g′ a″ c″".split(" "),key:placed(),
 why:"The five-note scale of many folk songs, also Chinese ones. No two of its notes rub, so every word harmonizes with every shift. At this shift 55 % of the words with two or more notes are plain major or minor chords, or part of one."},
 half:{name:"Half tones, A A♯ B C C♯",base:110,cents:Array.from({length:12},(_,i)=>i*100),names:"A A♯ B C C♯ D D♯ E F F♯ G G♯ a a♯ b c c♯".split(" "),key:placed(),
 why:"Every ring place is one half tone higher. Signs that stand side by side in the ring rub hard, so most words clash as chords, whatever the shift."},
-neumes:{name:"Byzantine neumes, signs are steps",base:130.8,cents:SOFT,step:true,key:{o:0,a:0,l:1,d:-1,r:1,v:4,x:2,k:-1,m:-4,f:4,p:4,1:-2,t:2,2:-1,s:-1,n:-2,3:0,4:1,y:-2,c:1,q:0,5:0,e:HOLD,i:HOLD,h:SILENT},
+neumes:{name:"Byzantine neumes, signs are steps",base:130.8,cents:SOFT,step:true,key:{o:0,a:0,l:1,d:-1,r:1,v:4,x:2,k:2,m:-4,f:4,p:4,1:-2,t:2,2:-1,s:-1,n:-2,3:0,4:1,y:-2,c:1,q:0,5:0,e:HOLD,i:HOLD,h:SILENT},
 why:"In medieval Byzantine books a sign gives no pitch. It says how far to move from the note before: stay, one up, two down. Which Voynich sign means which step is pure guesswork here. The tune is brought back an octave when it wanders off."},
 urmawi:{name:"Al-Urmawi’s 17 notes, 13th century",base:130.8,full:[0,90,180,204,294,384,408,498,588,678,702,792,882,906,996,1086,1176],names:"ا ب ج د ه و ز ح ط ي يا يب يج يد يه يو يز".split(" "),key:placed(),
 why:"Seventeen notes in one octave, named with the letters of the Arabic alphabet in order. One ring sign for each note. Neighbouring notes lie very close together."},
