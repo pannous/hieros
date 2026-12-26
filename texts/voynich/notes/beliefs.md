@@ -57,6 +57,12 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (C) Done for 20 calendars (Chinese ×4, Korean, Vietnamese, Tibetan ×3, Mongolian ×2, Japanese, Persian, Arabic, Syriac, Babylonian, Hebrew, Latin, Romance, Coptic) by name-similarity fingerprints: none fits after correcting for 20 tries; Sino-Tibetan sets are all at chance; the top two are Hebrew/Syriac (p 0.02–0.04, one Babylonian-derived family). The labels are probably not a straight month list, or their names don't share pieces the way any of these calendars do. Details: theories/f67r1_months.md.  
 
 
+## Music  
+- (B) If the text is music, one word is one chord, not a run of single notes: the signs have fixed places in the word, the notes of a tune do not (notes.md).  
+- (U) The rare ring signs are gaps in the scale. An octave is 7 ring places, and with o 󿐔 = A (Isidore) 󿑩 (place 10) and 󿑀 (place 17) are both C, one octave apart; 󿐜 x (place 6) and 󿑪 (place 13) are both F, also one octave apart. So F has no usual sign in either octave.  
+  - (C) Caution: six gaps on 17 places give about one such pair by luck, here are two. 󿐛 v (E) and 󿑫 (G) have no partner.  
+- (U) A letter that appears twice in one chord means that both octaves are played.  
+
 # CHINESE  
 - (U) Even if the text were certainly Chinese, could it be undecipherable for these reasons (lost varieties, phonetic spelling without tones)?  
 - (C) Possible, not inevitable. Toneless Chinese alone is decodable — pinyin input methods and Dungan/Xiao'erjing readers do it from context (Mandarin ≈ 400 toneless syllables vs ≈ 1,300 toned, from memory). What blocks it is three unknowns at once: glyph → syllable values, the variety/register (no model of a lost dialect), and segmentation — plus the scribe's ear and copying errors. One crib (a plant label with a known Chinese name, the f67r1 months, numbers, or the f57v alphabet as a syllable list) would turn it into a solvable search over ~38k tokens.  

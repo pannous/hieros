@@ -68,7 +68,7 @@ input{accent-color:var(--verdigris)}
 <div><p id="linkproblem" role="alert" hidden></p><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
 <aside class="key">
 <h2>The key</h2>
-<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q, and y at the end of a word, sound in two octaves at once. A word of one sign rings long. With “Words as chords”, a word that ends on its first note closes an octave higher, and a second tall sign (<span style="font-family:Voy">󿐢 󿐣 󿐡 󿐠</span>) or a later <span style="font-family:Voy">󿐝</span> begins a new chord. Signs written twice (olol) strike the chord twice. Where o and a share a note, a sounds an octave away.</p>
+<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q, and y at the end of a word, sound in two octaves at once. A word of one sign rings long. With “Words as chords”, a sign that comes twice in a chord sounds in both octaves, and a second tall sign (<span style="font-family:Voy">󿐢 󿐣 󿐡 󿐠</span>) or a later <span style="font-family:Voy">󿐝</span> begins a new chord. Signs written twice (olol) strike the chord twice. Where o and a share a note, a sounds an octave away.</p>
 <div class="btns"><button id="link">Copy link</button><button id="copy">Copy page</button><input id="paste" placeholder="Paste a link here" aria-label="Paste a link here"><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
 <div class="meter" id="meter"></div>
 <div class="rows" id="rows"></div>
@@ -147,11 +147,11 @@ function wordNotes(word,k,state){
   if(out.length===1&&out[0].cents!==undefined)out[0].beats*=LONE_SIGN;
   const last=out.at(-1);if(last?.s==="y"&&last.cents!==undefined)last.octave=otherOctave(last.cents);
   let rests=0;for(const n of out){if(n.cents!==undefined){n.rests=rests;rests=0}else if(!n.accidental)rests++}
-  let at=0;chordsOf(word).forEach((signs,chord)=>{const part=out.slice(at,at+=signs.length);part.forEach(n=>n.chord=chord);if($("chords").checked)closeAnOctaveUp(part)});
+  let at=0;chordsOf(word).forEach((signs,chord)=>{const part=out.slice(at,at+=signs.length);part.forEach(n=>n.chord=chord);if($("chords").checked)playBothOctaves(part)});
   return out}
-// in a chord the same note twice is heard once, so a word that comes back to its first note closes an octave higher
-function closeAnOctaveUp(word){const sung=word.filter(n=>n.cents!==undefined),first=sung[0],last=sung.at(-1);
-  if(sung.length>1&&first.cents===last.cents&&last.octave===undefined)last.cents+=1200}
+// in a chord the same note twice is heard once, so a letter that comes back sounds in the other octave: both octaves are played
+function playBothOctaves(chord){const sung=chord.filter(n=>n.cents!==undefined);
+  sung.forEach((n,i)=>{if(n.octave===undefined&&sung.slice(0,i).some(m=>m.cents===n.cents))n.cents=otherOctave(n.cents)})}
 const lines=()=>PAGES[$("page").value];
 const COL=17,TOP=20,UNIT=5;
 function draw(){
