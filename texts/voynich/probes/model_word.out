@@ -1,0 +1,169 @@
+635 paragraphs of 24 words or more; most central words: cheody 20, chody 19, chedy 16, qokchedy 14, olchedy 13, chor 12, okaiin 12, chol 11, okedy 11, chodaiin 10, qokedy 10, qokeedy 10, otchedy 9, cheol 9, okal 8, chory 7, okar 7, qotchedy 7, qolchedy 7, olkedy 7
+
+## 1 Likeness (0-1) of the second half of a paragraph to the candidate from its first half
+  first word                               own 0.304   nearby paragraphs 0.299   own closer in 352 of 635 (55%)
+  first word without its opening gallows   own 0.321   nearby paragraphs 0.315   own closer in 354 of 635 (56%)
+  second word                              own 0.314   nearby paragraphs 0.305   own closer in 359 of 635 (57%)
+  most frequent word                       own 0.315   nearby paragraphs 0.300   own closer in 381 of 635 (60%)
+  most central word                        own 0.392   nearby paragraphs 0.369   own closer in 426 of 635 (67%)
+
+## 2 Likeness to an earlier word, by distance in words, same paragraph
+  to the first word  1: 0.354  2: 0.352  3: 0.334  5: 0.327  8: 0.314  12: 0.311  20: 0.308  30: 0.316  45: 0.287
+  to any word        1: 0.309  2: 0.320  3: 0.312  5: 0.309  8: 0.308  12: 0.309  20: 0.306  30: 0.306  45: 0.307
+
+## 3 What each word changes against the most central word of its paragraph
+
+### signs put in: 76688 letters; one tells 0.415 bits about the next, stirred 0.407; A17% S15% I13% E9% N8% F7% C6% M6%
+  f1r model cthoary
+    .1   ISN SFA - AIIN SA S EN - F SAB                                         | from the right: BASFNESASNIIAAFSNSI
+    .2   N F - - FI SIIN S NE - - BN                                            | from the right: NBENSNIISIFFN
+    .3   NSII SEF - SFIIN SB - EN BAIIN N                                       | from the right: NNIIABNEBSNIIFSFESIISN
+    .4   NIIN OEE OEN COAO I BIIN FIIN - FN                                     | from the right: NFNIIFNIIBIOAOCNEOEEONIIN
+  f3r model chol
+    .1   MSEN QIA - TM BAIG                                                     | from the right: GIABMTAIQNESM
+    .2   SEC C BAG QOMAG AG                                                     | from the right: GAGAMOQGABCCES
+    .3   OC QOEC - BAIIN TMS                                                    | from the right: SMTNIIABCEOQCO
+    .4   NES C A A AG -                                                         | from the right: GAAACSEN
+  f49v model dchol
+    .2   FSC S TIOF TIS                                                         | from the right: SITFOITSCSF
+    .4   QOFS QOFB S TFS                                                        | from the right: SFTSBFOQSFOQ
+    .6   MSS TMS TMES FOBS                                                      | from the right: SBOFSEMTSMTSSM
+    .8   OFEOS MSO AG                                                           | from the right: GAOSMSOEFO
+  f78r model okedy
+    .3   MSOC S QIS Q - QOA -                                                   | from the right: AOQQSIQSCOSM
+    .4   QE Q S MS MAC A AG                                                     | from the right: GAACAMSMSQEQ
+    .5   QT SE BA S Q QAIN A                                                    | from the right: ANIAQQSABESTQ
+    .6   SME QMAA BA S QAC STM MOC BC C                                         | from the right: CCBCOMMTSCAQSABAAMQEMS
+  f103r model chedaraly
+    .1   I S SMEISS OM AS QOME QOM S SS IN OF B                                 | from the right: BFONISSSMOQEMOQSAMOSSIEMSSI
+    .2   IN SF TI OF OI ISO I - OM N AFE N IN OF -                              | from the right: FONINEFANMOIOSIIOFOITFSNI
+    .3   SSIN SEF OM EOF - TF O OO OFIIN E OM F OM -                            | from the right: MOFMOENIIFOOOOFTFOEMOFESNISS
+    .4   S QOF OF QOFE OF - O OM -                                              | from the right: MOOFOEFOQFOFOQS
+  f116r model shear
+    .1   FSBIS S QOFIN OMAABS QOMES - IN O AAOS IAGOG                           | from the right: GOGAISOAAONISEMOQSBAAMONIFOQSSIBSF
+    .2   IN SO IN OFES OFES S A - IIIN OFS S - OFIN SFNAG                       | from the right: GANFSNIFOSSFONIIIASSEFOSEFONIOSNI
+    .3   BIN SA AS TMS ABS OMO S QO NAS                                         | from the right: SANOQSOMOSBASMTSAASNIB
+
+### ring signs put in, one letter back: 35334 letters; one tells 0.099 bits about the next, stirred 0.086; U16% E14% R14% B13% L13% A11% M6% S5%
+  f1r model cthoary
+    .1   GM REU - - U - M - E UA                                                | from the right: AUEMUUERMG
+    .2   M E - - E - - M - - A                                                  | from the right: AMEEM
+    .3   MR E - RE A - M A M                                                    | from the right: MAMAERERM
+    .4   M - M BU - A E - E                                                     | from the right: EEAUBMM
+  f3r model chol
+    .1   LM G - SL AF                                                           | from the right: FALSGML
+    .2   RB B AF LF F                                                           | from the right: FFLFABBR
+    .3   B B - A SLR                                                            | from the right: RLSABB
+    .4   MR B - - F -                                                           | from the right: FBRM
+  f49v model dchol
+    .2   EB - SGE SGR                                                           | from the right: RGSEGSBE
+    .4   ER EA - SER                                                            | from the right: RESAERE
+    .6   LR SLR SLR EAR                                                         | from the right: RAERLSRLSRL
+    .8   E L F                                                                  | from the right: FLE
+  f78r model okedy
+    .3   LB - G - - U -                                                         | from the right: UGBL
+    .4   - - - L LB U F                                                         | from the right: FUBLL
+    .5   S - AU - - - U                                                         | from the right: UUAS
+    .6   RL LU AU - B SL LB AB B                                                | from the right: BBABLLSBUAULLR
+  f103r model chedaraly
+    .1   G - RLGR L U L L - R - E A                                             | from the right: AERLLULRGLRG
+    .2   - E SG E G G G - L M UE M - E -                                        | from the right: EMEUMLGGGEGSE
+    .3   R E L E - SE - - E - L E L -                                           | from the right: LELEESELER
+    .4   R E E E E - - L -                                                      | from the right: LEEEER
+  f116r model shear
+    .1   EAGR R E LUAR LR - - - UUR FF                                          | from the right: FFRUURLRAULERRGAE
+    .2   - - - ER ER R U - - ER - - E REF                                       | from the right: FEREREURRERE
+    .3   A U UR SLR UAR L R - MUR                                               | from the right: RUMRLRAURLSRUUA
+
+### ring signs put in, one letter on: 35334 letters; one tells 0.099 bits about the next, stirred 0.086; B16% G14% T14% D13% N13% C11% O6% U5%
+  f1r model cthoary
+    .1   LO TGB - - B - O - G BC                                                | from the right: CBGOBBGTOL
+    .2   O G - - G - - O - - C                                                  | from the right: COGGO
+    .3   OT G - TG C - O C O                                                    | from the right: OCOCGTGTO
+    .4   O - O DB - C G - G                                                     | from the right: GGCBDOO
+  f3r model chol
+    .1   NO L - UN CI                                                           | from the right: ICNULON
+    .2   TD D CI NI I                                                           | from the right: IINICDDT
+    .3   D D - C UNT                                                            | from the right: TNUCDD
+    .4   OT D - - I -                                                           | from the right: IDTO
+  f49v model dchol
+    .2   GD - ULG ULT                                                           | from the right: TLUGLUDG
+    .4   GT GC - UGT                                                            | from the right: TGUCGTG
+    .6   NT UNT UNT GCT                                                         | from the right: TCGTNUTNUTN
+    .8   G N I                                                                  | from the right: ING
+  f78r model okedy
+    .3   ND - L - - B -                                                         | from the right: BLDN
+    .4   - - - N ND B I                                                         | from the right: IBDNN
+    .5   U - CB - - - B                                                         | from the right: BBCU
+    .6   TN NB CB - D UN ND CD D                                                | from the right: DDCDNNUDBCBNNT
+  f103r model chedaraly
+    .1   L - TNLT N B N N - T - G C                                             | from the right: CGTNNBNTLNTL
+    .2   - G UL G L L L - N O BG O - G -                                        | from the right: GOGBONLLLGLUG
+    .3   T G N G - UG - - G - N G N -                                           | from the right: NGNGGUGNGT
+    .4   T G G G G - - N -                                                      | from the right: NGGGGT
+  f116r model shear
+    .1   GCLT T G NBCT NT - - - BBT II                                          | from the right: IITBBTNTCBNGTTLCG
+    .2   - - - GT GT T B - - GT - - G TGI                                       | from the right: IGTGTGBTTGTG
+    .3   C B BT UNT BCT N T - OBT                                               | from the right: TBOTNTCBTNUTBBC
+
+### ring signs taken out: 47050 letters; one tells 0.304 bits about the next, stirred 0.298; B25% S24% F19% A15% C7% M7% T2% I1%
+  f1r model cthoary
+    .1   TMC TMCS TMS TCS TMCS TM S TMC TMS TMC                                 | from the right: CMTSMTCMTSMTSCMTSCTSMTSCMTCMT
+    .2   TM MS TMS TMC TMS TCS TMS TMCS S S TMCS                                | from the right: SCMTSSSCMTSMTSCTSMTCMTSMTSMMT
+    .3   TMS TMC TMS TMCS TMCS - CS TMS TMC                                     | from the right: CMTSMTSCSCMTSCMTSMTCMTSMT
+    .4   TMCS TC TCS TC S TMCS TMCS TMS TMCS                                    | from the right: SCMTSMTSCMTSCMTSCTSCTCTSCMT
+  f3r model chol
+    .1   A - - - A                                                              | from the right: AA
+    .2   A A A A A                                                              | from the right: AAAAA
+    .3   A A - A A                                                              | from the right: AAAA
+    .4   A A - A A A                                                            | from the right: AAAAA
+  f49v model dchol
+    .2   BA B B BA                                                              | from the right: ABBBAB
+    .4   BA BA BA BA                                                            | from the right: ABABABAB
+    .6   BA BA BA A                                                             | from the right: AABABAB
+    .8   A B A                                                                  | from the right: ABA
+  f78r model okedy
+    .3   FS F F - F BS B                                                        | from the right: BSBFFFSF
+    .4   - - F F FBS - FS                                                       | from the right: SFSBFFF
+    .5   - B FBS F - BS -                                                       | from the right: SBFSBFB
+    .6   F FBS FBS F S FB FBS FBS FBS                                           | from the right: SBFSBFSBFBFSFSBFSBFF
+  f103r model chedaraly
+    .1   CS CA BCA BCA BCA BCA BCS CA CS CAS BCS C                              | from the right: CSCBSACSCACSCBACBACBACBACBACSC
+    .2   CAS BCAS CA C CA BCS BCAS BAS BCA BCS BCA BAS BCAS BCAS CA             | from the right: ACSACBSACBSABACBSCBACBSABSACBSCBACCACSACBSAC
+    .3   CAS BCAS BCA BCS CA BCA BAS BS BCAS BCS BCAS BAS BAS BCS               | from the right: SCBSABSABSACBSCBSACBSBSABACBACSCBACBSACBSAC
+    .4   CA CA CA BCA BCA AS BCS BC -                                           | from the right: CBSCBSAACBACBACACAC
+  f116r model shear
+    .1   C C C C C - C - - -                                                    | from the right: CCCCCC
+    .2   C - C C C C - - C C - - C C                                            | from the right: CCCCCCCCC
+    .3   C C C C C - C C C                                                      | from the right: CCCCCCCC
+
+### steps on the ring from the model's sign to the new one: 24856 letters; one tells 0.086 bits about the next, stirred 0.079; D11% E10% P10% L8% O8% R8% A7% I7%
+  f1r model cthoary
+    .1   LA TPS - - B - P - G BL                                                | from the right: LBGPBSPTAL
+    .2   O P - - G - - O - - C                                                  | from the right: COGPO
+    .3   OE G - TP C - I C O                                                    | from the right: OCICPTGEO
+    .4   O - O DS - C G - G                                                     | from the right: GGCSDOO
+  f3r model chol
+    .1   L - - - A                                                              | from the right: AL
+    .2   R B A L F                                                              | from the right: FLABR
+    .3   B B - A S                                                              | from the right: SABB
+    .4   M B - - F -                                                            | from the right: FBM
+  f49v model dchol
+    .2   DB - R RG                                                              | from the right: GRRBD
+    .4   DR DA - RE                                                             | from the right: ERADRD
+    .6   IR RL RL E                                                             | from the right: ELRLRRI
+    .8   E I F                                                                  | from the right: FIE
+  f78r model okedy
+    .3   DE - B - - T -                                                         | from the right: TBED
+    .4   - - - D DA - A                                                         | from the right: AADD
+    .5   - - PT - - - -                                                         | from the right: TP
+    .6   L DT PT - E MI DA PA R                                                 | from the right: RAPADIMETPTDL
+  f103r model chedaraly
+    .1   E - PGG I T I I - O - D T                                              | from the right: TDOIITIGGPE
+    .2   - D PG C E F F - I L TC L - D -                                        | from the right: DLCTLIFFECGPD
+    .3   O D I D - RC - - D - I D I -                                           | from the right: IDIDCRDIDO
+    .4   O C C D D - - I -                                                      | from the right: IDDCCO
+  f116r model shear
+    .1   C O C G G - - - - -                                                    | from the right: GGCOC
+    .2   - - - C C O - - - C - - C O                                            | from the right: OCCOCC
+    .3   T S S P S - O - I                                                      | from the right: IOSPSST

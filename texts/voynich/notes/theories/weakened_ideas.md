@@ -500,7 +500,7 @@ Idea, from the spell "marix morix vix": the scribe copies a word, keeps its endi
 Test: `probes/ring_syllables.py --changes` (output `ring_syllables_changes.out`). Model of each word: the word before, the word above, or the most similar of both. Read: signs put in, signs taken out, ring signs one letter back, steps on the ring from the old to the new sign.  
 Result by eye: no words. Steps on the ring look most like letters, f1r.1 "GIG E G I B A T I OT", but nothing reads.  
 Count: one change tells hardly more about the next than when the words of the line are stirred (0.585 against 0.537 bits for signs put in, 0.022 against 0.017 for steps from the most similar word). A running text should lose much more by stirring.  
-Weakened: changes read in the order of the words. Not tested: changes against a fixed model word per page or paragraph.  
+Weakened: changes read in the order of the words. Changes against a fixed model word per paragraph: tested next, see "One model word per paragraph".  
 
 ## The ring counted through the full 23-letter alphabet, o = A (2026-12-26, night shift)  
 Idea: in the spell key S1 the signs o d t s got the letters of their own ring places 1, 3, 11, 12 (prison_charm_f116v.md). So the ring may run a b c d e f g h i k l m n …, with o = A.  
@@ -508,3 +508,11 @@ Test: `probes/ring_full_alphabet.py` (+ .out). First, best keys for texts that h
 Result: the matches do not come back: Liber Juratus names 0, Ars Notoria names 1 (o = a), Latin 2 at best (m = h, t = l), German 1 (s = m), all within chance.  
 By eye nothing reads: f1r.1 "iohpm pgob od olon sab sadp", backwards "mphoi bogp do nolo bas pdas". Final y = P gives an ending -cp / -dp that no language has.  
 Weakened: the four matches of S1 look like luck, and this ring alphabet with it.  
+
+## One model word per paragraph, every word a variation of it (2026-12-26, night shift)  
+Idea: the scribe takes one word per paragraph (the first, the second, the most frequent or the most central) and varies it; what changes is the message.  
+Test: `probes/model_word.py` (+ .out), 635 paragraphs of 24 words or more. The candidate is chosen from the first half and measured on the second half, beside the candidates of up to 12 nearby paragraphs in the same Currier language.  
+Result: no model word. Likeness to the own first word 0.304, to first words of nearby paragraphs 0.299 (own closer in 55 %). Most central word 0.392 against 0.369 (67 %): the paragraph has a slightly own vocabulary, not a model.  
+Likeness between two words of a paragraph is flat from 1 to 45 words apart (0.31), so no slow drift from word to word either. Only the first few words after the first word are closer to it (0.35).  
+By eye, against the most central word: put in, one letter back, one letter on, taken out, steps on the ring, forwards and from the right: nothing reads, e.g. f1r.1 "LA TPS B P G BL". Order again tells almost nothing: 0.086 bits, stirred 0.079 (steps on the ring).  
+Weakened: with this both forms of "the message is the change" are tried. Not tested: a model that changes from line to line by a rule.  
