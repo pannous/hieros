@@ -1,0 +1,105 @@
+0 of 3726 readings left out: nearly always the same symbol (0 kinds at most)
+
+## A, texts: 18 readings, half of them above 23.7x
+Bavarian        4000 letters, 12 kinds                                  12 kinds    6 words:  12937 pairs, dealt   6.2    7 words:   6358 pairs, dealt   0.3
+Bavarian        1500 letters, 12 kinds                                  12 kinds    5 words:   3583 pairs, dealt  11.7    6 words:   1431 pairs, dealt   1.2
+Bavarian        4000 letters, 6 kinds                                    6 kinds    8 words:   3675 pairs, dealt  15.5   10 words:    373 pairs, dealt   0.8
+German recipes  4000 letters, 12 kinds                                  12 kinds    6 words:   1428 pairs, dealt  12.2    7 words:    788 pairs, dealt   1.3
+German recipes  4000 letters, 6 kinds                                    6 kinds    8 words:    630 pairs, dealt   6.5   10 words:    235 pairs, dealt   0.2
+German recipes  1500 letters, 12 kinds                                  12 kinds    5 words:    401 pairs, dealt   4.7    6 words:    188 pairs, dealt   0.8
+Bavarian        1500 letters, 6 kinds                                    6 kinds    7 words:    506 pairs, dealt   7.3    8 words:    227 pairs, dealt   1.8
+Latin           4000 letters, 12 kinds                                  12 kinds    6 words:    534 pairs, dealt  16.8    7 words:    240 pairs, dealt   0.8
+Bavarian        600 letters, 6 kinds                                     6 kinds    5 words:    106 pairs, dealt   3.8    6 words:     18 pairs, dealt   0.5
+Bavarian        600 letters, 12 kinds                                   12 kinds    4 words:    277 pairs, dealt  11.7    5 words:     92 pairs, dealt   1.0
+Latin           1500 letters, 12 kinds                                  12 kinds    5 words:    122 pairs, dealt   6.0    6 words:     41 pairs, dealt   1.0
+German recipes  1500 letters, 6 kinds                                    6 kinds    6 words:    267 pairs, dealt  20.8    7 words:    116 pairs, dealt   2.5
+Latin           4000 letters, 6 kinds                                    6 kinds    8 words:    127 pairs, dealt  11.5   10 words:     38 pairs, dealt   0.7
+German recipes  600 letters, 12 kinds                                   12 kinds    4 words:     68 pairs, dealt   9.7    5 words:     13 pairs, dealt   1.5
+Latin           1500 letters, 6 kinds                                    6 kinds    6 words:    145 pairs, dealt  22.0    7 words:     35 pairs, dealt   3.0
+Latin           600 letters, 12 kinds                                   12 kinds    4 words:     38 pairs, dealt   5.8    5 words:      9 pairs, dealt   0.2
+
+## A, Voynich: 1740 readings, half of them above 1.0x
+Voynich         has: has a tall sign | ring signs, no a o y            641 kinds    4 words:     11 pairs, dealt   1.5    5 words:      3 pairs, dealt   0.2
+      qk k k T  |  k k T t  |  tcr t tcl Tl  |  k T T qk  |  tr tcr t tcl  |  k k t ck
+Voynich         after: has no o | ring signs, no a o y                 437 kinds    4 words:      5 pairs, dealt   1.0    5 words:      0 pairs, dealt   0.0
+      l dr qk s  |  d d T qt  |  c d - d  |  k t d d  |  cl c d -
+Voynich         has: opening d | benches                                 9 kinds    5 words:      5 pairs, dealt   0.5    6 words:     14 pairs, dealt   9.2
+      - C S C -  |  C S C - -  |  CC - C C -  |  - S C - C  |  S - S - C
+Voynich         has: has a bench | whole word                         1840 kinds    3 words:     12 pairs, dealt   2.5    4 words:      0 pairs, dealt   0.0
+      chor chol chy  |  chor chol sho  |  chol chy chaiin  |  shor shol char  |  shor cthy chol  |  cthor chol chor
+Voynich         after: has no n | no e i, no a o y                     861 kinds    4 words:      8 pairs, dealt   1.7    5 words:      0 pairs, dealt   0.0
+      - kn dn Tl  |  Cr Cl kl C  |  Cl dn Cl Cr  |  r n n dn  |  Cr T qkl dn  |  - r C s
+Voynich         after: has no i | whole word                          2343 kinds    3 words:     15 pairs, dealt   3.3    4 words:      1 pairs, dealt   0.0
+      ykeey chey daiin  |  daiin chol chor  |  chol daiin chor  |  chor cthy daiin  |  chol chy chaiin  |  daiin cthy shaiin
+Voynich         after: has no tall sign | whole word                  1713 kinds    3 words:      6 pairs, dealt   1.3    4 words:      0 pairs, dealt   0.0
+      chol daiin cthy  |  cho s chol  |  aiin dal s  |  daiin d s  |  chy daiin chey  |  chody daiin shol
+Voynich         after: has no y | no e i, no a o y                     693 kinds    4 words:      6 pairs, dealt   1.3    5 words:      0 pairs, dealt   0.0
+      s S Cl dn  |  S l Cr C  |  Cl C Cr Cr  |  n s kr C  |  s Cr C Cr  |  r n Cl dn
+Voynich         after: front none | whole word                        2160 kinds    3 words:     11 pairs, dealt   2.5    4 words:      0 pairs, dealt   0.2
+      dar shey cthar  |  cthor chol chor  |  chaiin chcthy ctho  |  sho cthy daiin  |  daiin cthy chocthy  |  chody daiin shol
+Voynich         has: has no a | no e i, no a o y                       770 kinds    4 words:      7 pairs, dealt   1.7    5 words:      0 pairs, dealt   0.0
+      Cl Cl kr S  |  Ck S k C  |  S t s S  |  - Cl Cl dr  |  - r C s  |  Cl Tl s -
+Voynich         has: long word | middle signs                         1357 kinds    4 words:      4 pairs, dealt   1.0    5 words:      0 pairs, dealt   0.0
+      Co tC ok aii  |  tCo aii otaii Co  |  aii eo eo aii  |  aii ko eo aii
+Voynich         after: short word | whole word                        1255 kinds    3 words:      4 pairs, dealt   0.8    4 words:      0 pairs, dealt   0.0
+      daiin chol chor  |  cheol qol cheo
+Voynich         has: has no i | whole word                            2607 kinds    3 words:     11 pairs, dealt   2.8    4 words:      0 pairs, dealt   0.0
+      dar shey cthar  |  cho s chol  |  chy s ar  |  d dal s  |  cthor chol chor  |  chy kchy dy
+Voynich         word 1 of the line | first sign                         18 kinds    5 words:     39 pairs, dealt  10.3    6 words:      7 pairs, dealt   1.5
+      o q o d y  |  y o s q y  |  o s q y o  |  p o q C t  |  d y d t y  |  t y o q y
+Voynich         has: has a tall sign | first sign                       21 kinds    7 words:     15 pairs, dealt   4.0    8 words:      8 pairs, dealt   0.7
+      o o C q q o q  |  o C q q o q t  |  q o o C q q o  |  o C o T o t C  |  k o C o T o t  |  k T q o y q o
+Voynich         after: long word | ring signs, no a o y                621 kinds    4 words:      8 pairs, dealt   2.2    5 words:      1 pairs, dealt   0.0
+      Tr s d K  |  Tl cl k T  |  c d c d  |  s - kr d  |  d d T qt  |  s k T cts
+
+## B, texts: 18 readings, half of them above 19.7x
+Bavarian        4000 letters, 12 kinds                                  12 kinds    7 words:   6908 pairs, dealt   9.3    8 words:   3063 pairs, dealt   1.2
+Bavarian        4000 letters, 6 kinds                                    6 kinds    8 words:   4601 pairs, dealt   7.3   10 words:    525 pairs, dealt   0.2
+Bavarian        1500 letters, 12 kinds                                  12 kinds    5 words:   3837 pairs, dealt  19.5    6 words:   1890 pairs, dealt   2.8
+German recipes  4000 letters, 12 kinds                                  11 kinds    6 words:   1630 pairs, dealt  12.8    7 words:    882 pairs, dealt   1.2
+Bavarian        1500 letters, 6 kinds                                    6 kinds    7 words:    789 pairs, dealt   8.3    8 words:    385 pairs, dealt   2.3
+Latin           4000 letters, 12 kinds                                  11 kinds    6 words:    523 pairs, dealt  10.2    7 words:    219 pairs, dealt   0.2
+German recipes  4000 letters, 6 kinds                                    6 kinds    7 words:   1002 pairs, dealt  27.7    8 words:    609 pairs, dealt   6.5
+German recipes  1500 letters, 12 kinds                                  12 kinds    5 words:    435 pairs, dealt  12.7    6 words:    199 pairs, dealt   2.7
+Bavarian        600 letters, 12 kinds                                   12 kinds    4 words:    456 pairs, dealt  18.0    5 words:    153 pairs, dealt   1.0
+Latin           4000 letters, 6 kinds                                    6 kinds    8 words:    148 pairs, dealt   7.5   10 words:     64 pairs, dealt   0.3
+Bavarian        600 letters, 6 kinds                                     6 kinds    5 words:    198 pairs, dealt  10.8    6 words:     54 pairs, dealt   1.0
+Latin           1500 letters, 12 kinds                                  12 kinds    5 words:    160 pairs, dealt  12.5    6 words:     59 pairs, dealt   1.8
+Latin           1500 letters, 6 kinds                                    6 kinds    7 words:     55 pairs, dealt   4.3    8 words:     24 pairs, dealt   1.0
+German recipes  1500 letters, 6 kinds                                    6 kinds    6 words:    282 pairs, dealt  23.8    7 words:    120 pairs, dealt   3.3
+German recipes  600 letters, 12 kinds                                   12 kinds    4 words:    102 pairs, dealt  11.2    5 words:     30 pairs, dealt   0.8
+German recipes  600 letters, 6 kinds                                     6 kinds    5 words:     36 pairs, dealt   6.7    6 words:     10 pairs, dealt   0.8
+
+## B, Voynich: 1950 readings, half of them above 1.0x
+Voynich         has: has no r | ring signs, no a o y                   883 kinds    5 words:     10 pairs, dealt   0.8    6 words:      2 pairs, dealt   0.0
+      t - kl l k  |  qkd qkd qkl cd qk  |  qk s d cl t  |  lcd qk s d cl  |  cd qk Sd qk cd  |  c k cl l tl
+Voynich         has: front none | ring signs, no a o y                1000 kinds    5 words:     12 pairs, dealt   1.3    6 words:      2 pairs, dealt   0.2
+      r l s - c  |  r r - - l  |  c r r - -  |  lcd cd cd d cK  |  l d c l cd  |  ck c k c k
+Voynich         every 4. word of the line | rest                       578 kinds    7 words:      7 pairs, dealt   1.0    8 words:      1 pairs, dealt   0.5
+      - e ch e - o e  |  che - - e - she e  |  - - - e ee ee ee  |  e - ee e e - -  |  - e e e ee - -  |  ee e e - - ee e
+Voynich         after: has no e | no e i, no a o y                     891 kinds    4 words:     39 pairs, dealt   6.3    5 words:      2 pairs, dealt   0.2
+      r n - kn  |  r l s n  |  l s n l  |  r n tn l  |  kr r n Cr  |  l l k Cd
+Voynich         has: has no o | ring signs, no a o y                   679 kinds    5 words:      6 pairs, dealt   0.8    6 words:      0 pairs, dealt   0.0
+      s Sd Sd cd cd  |  lcd cd cd d cK  |  Sd cd Sd td cd  |  Sd cd d Sd cd  |  Sd s r - cd  |  r l s - c
+Voynich         has: has no n | front + opening                         76 kinds    7 words:      7 pairs, dealt   1.3    8 words:      2 pairs, dealt   0.2
+      - sh - k ok qot ch  |  ch ol ok ol - - -  |  ol ok ol - - - ch  |  qot d sh qok qok qok ch  |  - - k ch a p -  |  - - - k ch a p
+Voynich         has: has e | last sign                                  15 kinds    7 words:     14 pairs, dealt   2.7    8 words:     13 pairs, dealt   4.0
+      y r l y y l l  |  r l y y y l l  |  r y y l y l l  |  d y r l l y y  |  y r l y r r y  |  y y r y l l l
+Voynich         has: front none | whole word                          3050 kinds    4 words:      5 pairs, dealt   0.7    5 words:      0 pairs, dealt   0.0
+      shedy sheedy chedy chedy  |  or ol s aiin  |  shey ol shedy ol  |  chedy chedy ol shedy  |  ol s aiin ol
+Voynich         has: has no tall sign | no e i, no a o y               399 kinds    5 words:     10 pairs, dealt   2.0    6 words:      0 pairs, dealt   0.0
+      r l s n C  |  Cd dn Sd Cd s  |  r n C r ld  |  C r l r n  |  ql ql Cd l Sd  |  C lC r n l
+Voynich         has: front none | no e i, no a o y                    1181 kinds    4 words:     76 pairs, dealt  16.7    5 words:      4 pairs, dealt   0.7
+      l s n C  |  r l s n  |  r l r n  |  n l s n  |  l Cd S l  |  Cd Cd l Sd
+Voynich         has: has no s | no e i, no a o y                      1270 kinds    4 words:     60 pairs, dealt  13.2    5 words:      1 pairs, dealt   0.3
+      r n - kn  |  r l r n  |  l Sd qkd qkd  |  r l n C  |  kd Sd dr Cd  |  r n tn l
+Voynich         has: has no bench | middle signs                      1006 kinds    5 words:      6 pairs, dealt   1.3    6 words:      0 pairs, dealt   0.0
+      - ii - a aii  |  a ii - a -  |  oked kee - - a  |  - aii ai - aii  |  a oka - kaii ta  |  ii - o ii taii
+Voynich         has: has no d | whole word                            2829 kinds    3 words:     87 pairs, dealt  20.2    4 words:      0 pairs, dealt   0.2
+      ol s aiin  |  or aiin ol  |  s aiin chey  |  or aiin okaiin  |  al ar aiin  |  l s aiin
+Voynich         after: has no n | whole word                          3560 kinds    3 words:     68 pairs, dealt  16.0    4 words:      1 pairs, dealt   0.3
+      ol shedy qokedy  |  ol s aiin  |  chey qol chedy  |  l s aiin  |  ar aiin dam  |  s aiiin shedy
+Voynich         after: has no i | whole word                          3475 kinds    3 words:     64 pairs, dealt  15.5    4 words:      1 pairs, dealt   0.0
+      ol shedy qokedy  |  ol s aiin  |  l s aiin  |  chey qol chedy  |  s aiiin shedy  |  dar ar al
+Voynich         after: has no e | ring signs, no a o y                 748 kinds    4 words:     66 pairs, dealt  16.2    5 words:      4 pairs, dealt   0.3
+      r - - k  |  r l s -  |  - d cd l  |  l s - l  |  r - k t  |  - td - cd

@@ -943,3 +943,21 @@ Test: `probes/part_phrases.py` (+ .out). Front mark, opening, rest of the body, 
 Weakened: one fixed part of the word as carrier of a running text with phrases, whatever the key. Together with the sections before: fixed tables, ring shifts, free front marks, k/t and e/ee, and free word order with one spelling all fail on the same point, the missing phrases.  
 Not covered: the carrying part changes from word to word; free choice inside the carrying part; a text without phrases.  
 
+## Only some words count, a sign tells the reader which: phrases in the chosen words (2026-12-26, night shift)  
+Idea: most words are empty (nulls). Then the empty words hide the phrases, and the chosen words alone must show them.  
+Test: `probes/part_phrases.py chosen` (+ part_phrases_chosen.out). Chosen are: words with or without a certain sign, tall sign, bench, front mark; short or long words; the word after such a one; every 2nd to 5th word; a fixed place in the line. Each choice was read with every single part of the word and with the whole word, 3,690 readings together. Counted: varied stretches that stand on two different pages, against the chosen words dealt inside their page.  
+
+| pairs found / by chance | A | B |  
+|---|---|---|  
+| Voynich, middle reading | 1.0 times chance | 1.0 times chance |  
+| Voynich, readings with the most pairs over chance | 11 / 1.5, 39 / 10.3 | 10 / 0.8, 66 / 16.2 |  
+| Latin, 4,000 letters, 12 kinds | 534 / 16.8 | 523 / 10.2 |  
+| Latin, 1,500 letters, 12 kinds | 122 / 6.0 | 160 / 12.5 |  
+| Latin, 600 letters, 12 kinds | 38 / 5.8 | below the 16 best printed |  
+
+- The best Voynich readings are what the luckiest of 3,690 look like: few pairs, short stretches, and mostly common words next to each other (chor chol chy, ol s aiin, l s aiin).  
+- With 1,500 chosen words or more a Latin text would stand clearly above them. With only 600 it would not: there the test is too weak to say anything.  
+
+Weakened: a running text with phrases in words chosen by one simple sign or by counting, where 1,500 words or more are left.  
+Not covered: a choice that leaves few words; a choice by two signs together or by a table; a key that also changes from page to page.  
+
