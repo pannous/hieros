@@ -226,3 +226,12 @@ The test was common knowledge: real balsam makes goat's milk curdle.
 - Against: sheey is spread evenly through the whole book (function_words.md). A word for scorching should gather in some places.  
 - Against: gas still lacks the i and t of Gaist, and "to yourself" is not in the letters (mich o = mich an, "accept me").  
 - Status: idea, not a reading. It would gain if a German or Latin charm with ardor / ure and "nim mich an" turned up.  
+
+### sheey 󿐊󿐏󿐆󿐆󿐗 as "sei / sey", be (U, 2026-12-26; checked by C)  
+- **Reading:** "[aror] sey palsen? probiren: so nim gaismilch", if [aror] be balsam, test it: so take goat's milk. With valsch as word 3: if [aror] be false. aror 󿐐󿐃󿐔󿐃 would then be the name of the stuff.  
+- **The sentence form is real, in the same balsam chapter of Megenberg:** "**ist der balsem valsch** oder ist ez therebinten-zäher, **so wirt** daz wazzer trüeb". He has ist, not sei. No "sei … so nim" found close together in Megenberg or the cookery books.  
+- It explains the "so", which needs a clause before it, and why sheey stands evenly through the whole book: a small everyday word may do that. This is better than sengen.  
+- The sound is close to our reading of labels (sheey = ʂeiᵝ), but that is our own key again.  
+- Against: if sheey is sei, then shey 󿐊󿐏󿐆󿐗 wants to be sei too, and chey, cheey stand beside them in the same way. One word for one word is ruled out for the book as a whole (fact one), so this can hold only for this line, or for a few small words.  
+- Against: word 3 ends in -en on the scan, which favours palsen over valsch; balsem with -en is not checked.  
+- Status: best grammar so far for line 4, not a crib.  
