@@ -11,7 +11,7 @@ voynich.eva.pure.txt all folios in the eva encoding
 voynich.unicode.txt all folios in the unicode encoding (PUA)  
 voynich.v101.pure.txt all folios in the v101 encoding (Not used here)  
 
-facts.md  
+read full @facts.md when starting up and occasionally to remind yourself  
 
 FACTS:  
 Whatever this document is, it is not directly a European language.  
