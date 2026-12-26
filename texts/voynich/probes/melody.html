@@ -13,7 +13,7 @@
 *{box-sizing:border-box}
 body{background:var(--ground);color:var(--ink);font:17px/1.5 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ground)}
-.wrap{max-width:1180px;margin:auto;padding-block:28px 60px}
+.wrap{max-width:2400px;margin:auto;padding-block:28px 60px}
 h1{font:600 46px/1 var(--display);margin:0 0 8px;text-wrap:balance}
 h2{font:600 26px/1.1 var(--display);margin:0}
 p{margin:0;max-width:65ch}
@@ -29,9 +29,9 @@ input{accent-color:var(--verdigris)}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;margin-top:20px;align-items:start}
 .about{display:grid;gap:6px;margin-bottom:16px}
 .sung{background:var(--leaf);padding:14px 12px 20px;display:grid;gap:14px}
-.sys{display:flex;flex-wrap:wrap;row-gap:8px;align-items:stretch}
-.no{width:40px;background:none;border:0;padding-inline:0;text-align:left;display:block;color:var(--rubric);font:500 18px var(--display);padding-top:28px}
-.w{background:none;border:0;border-radius:0;padding:0;min-height:0;display:block;color:var(--ink)}.no small{display:block;font:12px var(--body);color:var(--soft)}
+.sys{display:flex;align-items:stretch;min-width:0}
+.no{flex:none;width:40px;background:none;border:0;padding-inline:0;text-align:left;display:block;color:var(--rubric);font:500 18px var(--display);padding-top:28px}
+.w{flex:none;zoom:var(--squeeze,1);background:none;border:0;border-radius:0;padding:0;min-height:0;display:block;color:var(--ink)}.no small{display:block;font:12px var(--body);color:var(--soft)}
 .w svg{display:block}.w:hover{background:var(--glow)}
 .w .ln{stroke:var(--rubric);stroke-width:1}.w .nt{fill:var(--ink)}.w .acc{fill:var(--rubric);font:15px serif;text-anchor:middle}.w .tie{stroke:var(--ink)}.w .hold{stroke:var(--ink);stroke-width:2}
 .w text{fill:var(--ink);text-anchor:middle}.w .g{font:23px Voy}.w .ne{font:27px Neume}.w .e{display:block;text-align:center;font:14px/1.4 var(--body);color:var(--soft);user-select:text;-webkit-user-select:text;cursor:text}.w svg{user-select:none;-webkit-user-select:none}.w{cursor:pointer}
@@ -153,6 +153,11 @@ function wordNotes(word,k,state){
 function playBothOctaves(chord){const sung=chord.filter(n=>n.cents!==undefined);
   sung.forEach((n,i)=>{if(n.octave===undefined&&sung.slice(0,i).some(m=>m.cents===n.cents))n.cents=otherOctave(n.cents)})}
 const lines=()=>PAGES[$("page").value];
+// a line of the manuscript stays one line: when it is wider than the screen, its words get smaller
+function squeeze(){for(const line of document.querySelectorAll(".sys")){
+  const wide=[...line.querySelectorAll("svg")].reduce((sum,word)=>sum+ +word.getAttribute("width"),0),room=line.clientWidth-line.firstElementChild.offsetWidth;
+  line.style.setProperty("--squeeze",Math.min(1,room/wide))}}
+new ResizeObserver(squeeze).observe($("sung"));
 const COL=17,TOP=20,UNIT=5;
 function draw(){
   const state={at:0},all=lines().map(l=>l.split(" ").map(w=>wordNotes(w,key,state)));
@@ -171,7 +176,7 @@ function draw(){
       g+=`<g ${n.cents!==undefined?`id="n${id}"`:""}>${inner}<text class="g" x="${x}" y="${h+(neu?52:26)}">${GLYPH[n.s]||""}</text></g>`});
     const H=h+(neu?60:34);
     return `<div class="w" role="button" tabindex="0" data-l="${li}" data-w="${wi}" aria-label="Play from ${lines()[li].split(" ")[wi]}"><svg width="${W}" height="${H}">${g}</svg><span class="e">${lines()[li].split(" ")[wi].replace(/[1-5]/g,"·")}</span></div>`}).join("")+"</div>").join("");
-  meter()}
+  squeeze();meter()}
 // share of moves of at most a third: what makes a line singable
 function smooth(k){const state={at:0};let n=0,s=0;for(const l of lines()){let p=null;for(const w of l.split(" "))for(const x of wordNotes(w,k,state))if(x.cents!==undefined){if(p!==null){n++;if(Math.abs(x.cents-p)<=410)s++}p=x.cents}}return n?s/n:0}
 function shuffled(k){const vs=SIGNS.filter(s=>typeof k[s]==="number"),v=vs.map(s=>k[s]);for(let i=v.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[v[i],v[j]]=[v[j],v[i]]}const o={...k};vs.forEach((s,i)=>o[s]=v[i]);return o}
