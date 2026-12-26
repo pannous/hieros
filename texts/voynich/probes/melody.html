@@ -53,8 +53,8 @@ input{accent-color:var(--verdigris)}
 <label>Page<select id="page"></select></label>
 <label>Key<select id="mode"></select></label>
 <label>Shift<select id="shift"></select></label>
-<label>Bench<select id="bench"><option value="">silent</option><option value="sharp">sharp ♯</option><option value="both">plain ♯, plumed ♭</option></select></label>
-<label class="tick"><input type="checkbox" id="chords">Words as chords</label>
+<label>Bench<select id="bench"><option value="">silent</option><option value="sharp">sharp ♯</option><option value="both">plain ♯, plumed ♭</option><option value="roll">rolls the chord</option></select></label>
+<label class="tick"><input type="checkbox" id="chords" checked>Words as chords</label>
 <label>Sound<select id="voice"><option value="pluck">Psaltery</option><option value="organ">Small organ</option><option value="sung">Voice</option></select></label>
 <label>Tempo<input id="tempo" type="range" min="90" max="420" value="230"></label>
 <label>Last note of a word<select id="last"><option value="1">Same length</option><option value="1.5">1½ times</option><option value="2" selected>Twice as long</option><option value="3">3 times</option><option value="4">4 times</option></select></label>
@@ -66,7 +66,7 @@ input{accent-color:var(--verdigris)}
 <div><p id="linkproblem" role="alert" hidden></p><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
 <aside class="key">
 <h2>The key</h2>
-<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q sounds in two octaves at once. With “Words as chords”, a word that ends on its first note closes an octave higher.</p>
+<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q, and y at the end of a word, sound in two octaves at once. A word of one sign rings long. With “Words as chords”, a word that ends on its first note closes an octave higher.</p>
 <div class="btns"><button id="link">Copy link</button><button id="copy">Copy page</button><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
 <div class="meter" id="meter"></div>
 <div class="rows" id="rows"></div>
@@ -80,6 +80,9 @@ const SIGNS=["o","a","l","d","r","v","x","k","m","f","p","1","t","2","s","n","3"
 const LABEL={1:"@169",2:"•s",3:"@170",4:"@171",5:"@172"};
 const BOTH_OCTAVES="q5"; // q and its ring form sound with their octave
 const HALF_TONE=100;
+const STRUM=.015,ROLL=.11; // seconds between the notes of a chord, plain and rolled
+const LONE_SIGN=2; // a word of one sign sounds this many times longer
+const otherOctave=c=>c+(c<1200?1200:-1200);
 const PLAYER_LINK="https://claude.ai/code/artifact/62dab8d6-3d3e-4dad-9b6a-1f43629100f1";
 const HOLD="hold",SILENT="silent";
 const PYTH=[0,204,408,498,702,906,996],AEOL=[0,204,294,498,702,792,996],SOFT=[0,200,366.7,500,700,900,1066.7],SOFT_LOW_ZO=[...SOFT.slice(0,6),996];
@@ -104,7 +107,9 @@ why:"In medieval Byzantine books a sign gives no pitch. It says how far to move 
 urmawi:{name:"Al-Urmawi’s 17 notes, 13th century",base:130.8,full:[0,90,180,204,294,384,408,498,588,678,702,792,882,906,996,1086,1176],names:"ا ب ج د ه و ز ح ط ي يا يب يج يد يه يو يز".split(" "),key:placed(),
 why:"Seventeen notes in one octave, named with the letters of the Arabic alphabet in order. One ring sign for each note. Neighbouring notes lie very close together."},
 padua:{name:"Padua 1413, 17 notes",base:130.8,full:[0,90,114,204,294,318,408,498,588,612,702,792,816,906,996,1020,1110],names:"C D♭ C♯ D E♭ D♯ E F G♭ F♯ G A♭ G♯ A B♭ A♯ B".split(" "),key:placed(),
-why:"Prosdocimus de Beldemandis divided the string into seven plain notes, five flats and five sharps. Again one ring sign for each note."}};
+why:"Prosdocimus de Beldemandis divided the string into seven plain notes, five flats and five sharps. Again one ring sign for each note."},
+perfect:{name:"The perfect key, made for chords",base:98,home:700,full:[0,200,400,500,700,900,1000,1200,1400,1500,1600,1700,1900,2100,2200,2400,2600],names:"G A B c d e f g a b♭ b c′ d′ e′ f′ g′ a′".split(" "),key:{y:4,o:8,a:11,l:14,d:7,r:13,v:0,x:2,k:1,m:5,f:9,p:10,t:16,c:12,q:6,s:15,n:3,1:10,2:15,3:11,4:3,5:6,e:HOLD,i:HOLD,h:SILENT},
+why:"Made for one chord per word. Every letter of the text has its own note. The home note is D, the first church mode: 󿐗, the usual word ending, is D, and 󿐁, the other great ending, is an open C. The other notes were chosen by a search so that the words sound as clean as possible. They do not follow the order of the ring, so this key says nothing about the manuscript."}};
 const NEUME={0:"𝁆",1:"𝁇",2:"𝁏","-1":"𝁑","-2":"𝁕",4:"𝁐","-4":"𝁖"},STEPS={0:"stay (ison)",1:"1 up (oligon)",2:"2 up (kentima)",4:"4 up (ypsili)","-1":"1 down (apostrofos)","-2":"2 down (elafron)","-4":"4 down (chamili)"};
 const $=id=>document.getElementById(id);
 let mode="gamut",key={},notes=[],playing=null,ctx,droneNode;
@@ -117,18 +122,20 @@ const shifted=v=>(v+ +$("shift").value)%17;
 function wordNotes(word,k,state){
   const out=[];
   for(const s of word){const v=k[s],bent=out.at(-1);
-    if(s==="h"&&v===SILENT&&$("bench").value&&bent?.cents!==undefined){ // the bench bends the sign it closes on
+    if(s==="h"&&v===SILENT&&["sharp","both"].includes($("bench").value)&&bent?.cents!==undefined){ // the bench bends the sign it closes on
       const flat=$("bench").value==="both"&&bent.s==="s";bent.cents+=flat?-HALF_TONE:HALF_TONE;out.push({s,mute:true,accidental:flat?"♭":"♯"});continue}
     if(v===undefined||v===SILENT){out.push({s,mute:true});continue}
     if(v===HOLD){const last=out.findLast(n=>!n.mute&&!n.held);if(last)last.beats++;out.push({s,held:!!last,mute:!last});continue}
     let c;
     if(M().step){state.at+=v;while(state.at>8)state.at-=7;while(state.at<-4)state.at+=7;c=centsAt(state.at,false)}else c=centsAt(shifted(v),$("fold").checked);
-    out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?c+(c<1200?1200:-1200):undefined,beats:BOTH_OCTAVES.includes(s)?+$("qlength").value:1,val:v})}
+    out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?otherOctave(c):undefined,beats:BOTH_OCTAVES.includes(s)?+$("qlength").value:1,val:v})}
+  if(out.length===1&&out[0].cents!==undefined)out[0].beats*=LONE_SIGN;
+  const last=out.at(-1);if(last?.s==="y"&&last.cents!==undefined)last.octave=otherOctave(last.cents);
   if($("chords").checked)closeAnOctaveUp(out);
   return out}
 // in a chord the same note twice is heard once, so a word that comes back to its first note closes an octave higher
 function closeAnOctaveUp(word){const sung=word.filter(n=>n.cents!==undefined),first=sung[0],last=sung.at(-1);
-  if(sung.length>1&&first.cents===last.cents)last.cents+=1200}
+  if(sung.length>1&&first.cents===last.cents&&last.octave===undefined)last.cents+=1200}
 const lines=()=>PAGES[$("page").value];
 const COL=17,TOP=20,UNIT=5;
 function draw(){
@@ -172,7 +179,7 @@ function tone(hz,t,len){
 const hz=c=>M().base*(M().base<120?2:1)*2**(c/1200);
 function droneSet(){if(droneNode){droneNode.forEach(o=>o.stop());droneNode=null}
   if(!playing||!$("drone").checked)return;const g=ctx.createGain();g.gain.value=.05;g.connect(ctx.destination);
-  droneNode=[1,.5].map(k=>{const o=ctx.createOscillator();o.type="triangle";o.frequency.value=hz(0)*k;o.connect(g);o.start();return o})}
+  droneNode=[1,.5].map(k=>{const o=ctx.createOscillator();o.type="triangle";o.frequency.value=hz(M().home||0)*k;o.connect(g);o.start();return o})}
 function lit(id){document.querySelectorAll(".sung .on").forEach(e=>e.classList.remove("on"));const es=[id].flat().map(i=>$("n"+i)).filter(Boolean),e=es[0];if(!e)return;es.forEach(x=>x.classList.add("on"));const b=e.getBoundingClientRect();if(b.bottom>innerHeight-20||b.top<120)e.closest(".sys").scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
 function stop(){if(playing){clearTimeout(playing.timer);playing=null}lit(null);$("play").textContent="Play";if(droneNode){droneNode.forEach(o=>o.stop());droneNode=null}}
 function start(from){
@@ -181,7 +188,8 @@ function start(from){
     const beat=(510-$("tempo").value)/1000,together=$("chords").checked?notes.slice(i).findIndex(x=>x.li!==n.li||x.wi!==n.wi):1,
       group=notes.slice(i,together<0?undefined:i+together),after=notes[i+group.length],newLine=!after||after.li!==n.li,wordEnd=newLine||after.wi!==n.wi,
       len=beat*Math.max(...group.map(x=>x.beats))*(wordEnd?+$("last").value:1),pause=!after?0:newLine?beat*1.5:wordEnd?beat*.25:0;
-    [...new Set(group.flatMap(x=>[x.cents,x.octave]).filter(c=>c!==undefined))].sort((a,b)=>a-b).forEach((c,k)=>tone(hz(c),ctx.currentTime+.02+k*.015,len));lit(group.map(x=>x.id));playing.timer=setTimeout(()=>next(i+group.length),(len+pause)*1000)};
+    const gap=$("bench").value==="roll"&&lines()[n.li].split(" ")[n.wi].includes("h")?ROLL:STRUM;
+    [...new Set(group.flatMap(x=>[x.cents,x.octave]).filter(c=>c!==undefined))].sort((a,b)=>a-b).forEach((c,k)=>tone(hz(c),ctx.currentTime+.02+k*gap,len));lit(group.map(x=>x.id));playing.timer=setTimeout(()=>next(i+group.length),(len+pause)*1000)};
   next(from)}
 $("play").onclick=()=>{if(playing)return stop();const from=cue?wordStart(cue.li,cue.wi):0;cue=null;start(from)};
 const wordStart=(li,wi)=>Math.max(0,notes.findIndex(n=>n.li===li&&n.wi>=wi||n.li>li));

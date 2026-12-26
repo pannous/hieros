@@ -39,6 +39,11 @@ Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (
 - Mixed-up rings do as well as the real one, so this says nothing about the ring. Counts: probes/melody_harmony.out.  
 - Idea of the user: the bench is a sharp. There is no separate flat sign, but there are two benches, 󿐌󿐏 (ch) and 󿐊󿐏 (sh) with a plume; the plumed one could be the flat. Both can be heard in the player. Not tested.  
 
+## One word = one chord (user and assistant agree, 2026-12-26)  
+- One sign = one note of a tune makes little sense: signs have fixed places in the word (󿐝 first, 󿐗 last), the notes of a tune do not. A chord is always written in the same order, so fixed places fit it better.  
+- In a chord the order of the signs, the place of a held sign and the silent bench are no longer heard: chey and cey sound alike. The player can let the bench roll the chord.  
+- "Perfect key" (probes/melody_perfect.py): 17 letters, 17 different notes, home note D for 󿐗, open C for 󿐁. 93 % of all words have no clashing notes, in the Isidore key 81 %. Letters were placed freely, so it says nothing about the manuscript.  
+
 ## daldy, heard as the end of a song (user, 2026-12-26)  
 - 󿐉󿐐󿐚󿐉󿐗 (daldy) in the Byzantine key: same, same, one up, back, a third down (sol sol la sol mi). The first notes of "Silent Night" are sol la sol mi.  
 - Where the tune gets too low, the player lifts the last note by an octave: sol sol la sol, then up a sixth (f38v, f68v2, f112v). That is close to "Happy Birthday".  
