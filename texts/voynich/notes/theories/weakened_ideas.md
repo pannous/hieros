@@ -800,3 +800,17 @@ Counted again with all spaces removed (Bavarian = Megenberg, joined too), what f
 - Way out 2, the scribe steps over the unused signs, so the ring has only 13 places (n 󿐁 kept at place 14, q 󿐝 at 17): tested (`probes/turn_back.py used` → turn_back_used.out). Eleven causes for the shift (ending before, opening after, own front mark or ending, place in the line, two signs together, sums), four choices of what moves, a e i standing still or moving too, Currier A and B: 176 combinations.  
   - No shift at all fits best nearly everywhere. The most any shift saves is 0.012 bits a word (dealt rings 0.007), and even then there are more different words than before (1656 → 1661). Latin and Bavarian with real shifts saved far more in the earlier rounds; they were not run again on the short ring.  
   - Weakened as well.  
+
+## The shift is set by a hidden plain letter of the neighbour (2026-12-26, night shift)  
+Idea: the next word moves by the last (or first) letter of the word before as it was meant, not as it is written. Isidore's step carried over is the case "that letter + 1". The earlier test (turn_back.py) read its causes from the written signs and could not see this.  
+Test: `probes/hidden_key.py` (+ .out). Each line is turned back word by word; step = factor x ring place of the plain letter + extra, all factors and extras. Four parts of the word that move, key letter last or first, read forwards or backwards, ring of 17 or 13 places, a e i standing still or moving. Signs on one ring place (a and o) now count as the same sign; before, they were kept apart, which favoured "no shift".  
+
+| | different words as written | best shift turned back | bits a word |  
+|---|---|---|---|  
+| Latin, all letters, Isidore's step | 3715 to 4352 | 1264 (all of the plain words) | 2.1 to 2.4 fewer |  
+| Bavarian, the same | 5665 to 6110 | 2552 (all of the plain words) | 2.1 to 2.5 fewer |  
+| Voynich A, best of all | 3046 | 4112 | 0.69 more |  
+| Voynich B, best of all | 4627 | 6133 | 0.71 more |  
+
+In all 64 Latin and Bavarian texts the true factor and extra come out exactly. In all 128 Voynich combinations every shift makes the words more varied, and in the best ones our ring does worse than the best of 12 dealt rings.  
+Weakened: a carried-over shift along the ring, also with a hidden key letter. Not covered: a key running on over the line end, a free (not regular) table from letter to step, several signs for one letter, words cut or joined at will.  
