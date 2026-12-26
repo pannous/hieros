@@ -608,4 +608,13 @@ Test: `probes/alphabet_orders.py` (+ .out). The ring signs get their letters (17
 - Without o 󿐔 it falls to chance as well (36 % and 19 %). And d late is mostly the ending -dy 󿐉󿐗.  
 - Standing: the user's guess "Latin against another alphabet" gives the best of the 152, for one letter: C counted as K. A lead for the value d 󿐉 = C/K, no proof.  
 - **Does the text give the ring back?** (`probes/ring_recovered.py` + .out) The computed order goes round in the same sense as the ring for 69 % of all threes of signs, in A and in B; random orders do so well in 0.3 to 0.7 % of cases. With d 󿐉 hidden 84 % and 79 %. With o 󿐔 hidden 42 % and 47 %: chance. Only the steps inside words show it, the steps over the gap do not (45 %, 56 %).  
-- So the likeness is one fact: the ring signs 2 to 11 (l r k m f t) follow o/a, the signs 12 to 17 (s y c q) come before it, d 󿐉 is the exception. About 1 in 65 by luck; and the places of q (17), s (12) and a (with o) were chosen by us.  
+- So the likeness is one fact, a slope: the earlier a sign stands on the ring, the more often it comes after o/a and not before it.  
+
+  | | l | d | r | k | m | f | t | s | y | c | q |  
+  |---|---|---|---|---|---|---|---|---|---|---|---|  
+  | after o/a, A | 84 % | 36 % | 77 % | 52 % | 89 % | 46 % | 48 % | 20 % | 19 % | 15 % | 5 % |  
+  | after o/a, B | 79 % | 32 % | 62 % | 57 % | 92 % | 56 % | 58 % | 16 % | 4 % | 15 % | 1 % |  
+
+- Random orders have such a slope in 0.3 % (A) and 0.5 % (B) of cases; without q 󿐝 1.2 and 1.9 %; without q and s 󿐊, whose places we chose ourselves, 4 and 7 %.  
+- **Abjad** (user: "A B G D I C L N O S T V, abjad!"): with C as kaf (behind I) and S as samekh (before O = ayin), q left out as an extra sign, 0.2 % and 0.6 %, better than the Latin ring (1.2, 1.9 %). The gain comes from C as kaf alone; G as gimel in third place and S as samekh add nothing here. q as V = waw in sixth place spoils it (3 and 5 %).  
+- Standing: open. A slope in both halves of the book, better in abjad or Greek order than in Latin order, resting on one moved letter, found after many tries.  

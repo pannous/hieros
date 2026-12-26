@@ -2,6 +2,7 @@
 """Does the text give back the f57v ring? (user 2026-12-26) The order with the least turning (ring_turns.py) is computed from the text alone, then
 laid beside the ring. Likeness = share of all threes of signs that go round in the same sense (half = chance). Beside it random orders, and the
 same with signs hidden from the computer, and with only the steps inside words or only those over the gap.
+Then the plain fact behind it: how often each sign comes after o/a rather than before it, ranked against the ring and against abjad orders.
 usage: PYTHONPATH=. python3 ring_recovered.py > ring_recovered.out"""
 import random
 from itertools import combinations
@@ -13,9 +14,31 @@ from letter_per_word import LANGUAGE
 from ring_turns import READINGS, best_order, places, table
 from spell_key_without_x import LINES
 
-RANDOM_ORDERS, SEED = 4000, 1
+RANDOM_ORDERS, SEED = 10000, 1
 HIDDEN = ((), ("o",), ("q",), ("o", "q"), ("d",), ("l",), ("y",))
 KEEP = {"all steps": (True, True), "inside words": (True, False), "over the gap": (False, True)}
+
+# letters by the shifted ring (o = A, l = B, d = C, r = D, k = G, m = I, f = L, t = N, s = O, y = S, c = T, q = V)
+ORDERS = {"ring, Latin ABC": "l d r k m f t s y c q", "C as kaf": "l r k m d f t s y c q", "C as kaf, G third": "l k r m d f t s y c q",
+          "abjad, V as waw": "l k r q m d f t y s c", "abjad, V last": "l k r m d f t y s c q"}
+UNSURE = ((), ("q",), ("q", "s"))  # signs whose place on the ring was chosen by us
+
+
+def rank_match(order, share):
+    ranked = sorted(order, key=lambda sign: -share[sign])
+    n = len(order)
+    return 1 - 6 * sum((order.index(sign) - ranked.index(sign)) ** 2 for sign in order) / (n * (n * n - 1))
+
+
+def after_o(steps, rng):
+    share = {sign: steps[0, i - 1] / (steps[0, i - 1] + steps[i - 1, 0]) for i, sign in SIGNS.items() if sign != "o"}
+    print("  comes after o/a (rest: before it): " + "  ".join(f"{sign} {x:.0%}" for sign, x in share.items()))
+    for unsure in UNSURE:
+        for name, order in ORDERS.items():
+            order = [sign for sign in order.split() if sign not in unsure]
+            here = rank_match(order, share)
+            chance = sum(rank_match(rng.sample(order, len(order)), share) >= here for _ in range(RANDOM_ORDERS)) / RANDOM_ORDERS
+            print(f"    left out: {' '.join(unsure) or '-':4} {name:20} rank match {here:.2f}   random orders as good {chance:.2%}")
 
 
 def likeness(order, ring):
@@ -31,9 +54,7 @@ def main():
         inside = table(p for line in lines for w in line for p in zip(w, w[1:]))
         across = table((a[-1], b[0]) for line in lines for a, b in zip(line, line[1:]) if a and b)
         print(f"\n## Currier {currier}")
-        both = inside + across
-        print("  steps with o/a: share where the sign comes after it, in ring order: " + "  ".join(
-            f"{sign} {both[0, i - 1] / (both[0, i - 1] + both[i - 1, 0]):.0%}" for i, sign in SIGNS.items() if sign != "o"))
+        after_o(inside + across, rng)
         for name, (use_inside, use_across) in KEEP.items():
             for hidden in HIDDEN:
                 ring = [s for s in SIGNS.values() if s not in hidden]
