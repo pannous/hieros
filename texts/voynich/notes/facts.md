@@ -1,13 +1,16 @@
 # Voynich manuscript — established facts  
 
-**⚠️ Fact number one: one Voynich word carries too little for one whole word of a European language.** About 10 bits a word, h2 about 2.2 (Latin 3.3), two or three real choices per word and the same few endings over and over. No key, shift, ring or gap count changes that. An idea that reads one word as one Latin, German or Hebrew word is not worth a run.  
+put secondary inferences and plausible theories into beliefs.md  
 
-**⚠️ Fact number two: one Voynich word is not simply one syllable or one letter either; there are far too many different words (user, 2026-12-26).** 39,018 words, **8,247 different ones**, 5,746 of them only once (all text, ZL transcription; don't count again). Chinese has about 400 syllables without tones and about 1,300 with them (Mandarin), some 3,800 in the Tang rhyme books. The commonest 400 Voynich words cover only 64 % of the text, 1,300 cover 78 %, 3,800 cover 89 %. So a syllable reading has to say why one syllable is written in many ways (free signs, filler, a shift carried over from the word before), and a reading by joined words has to say which parts are joined.  
+⚠️ one Voynich word carries too little for one whole word of a European language. About 10 bits a word, h2 about 2.2 (Latin 3.3), two or three real choices per word and the same few endings over and over. No key, shift, ring or gap count changes that. An idea that reads one word as one Latin, German or Hebrew word is not worth a run.  
 
-**The same count, words cut by our Chinese syllable split** (`probes/syllable_count.py`, front marks o-/qo- left out; don't count again): 39,018 words = **53,653 syllables, 2,006 different ones**, 967 of them only once. The commonest 400 cover 93.3 %, 1,300 cover 98.7 %. 68 % of the words have one syllable, 26 % two, 5 % three or more. As many syllables of Chinese medical texts: Tang 1,063 different (400 cover 93.7 %), Cantonese 867 (95.6 %). The same words cut at random: 4,890 (81.7 %). Limits: 12 % of the pieces are a bare l, y, s or ch without a vowel; if these stay with their neighbour there are 3,793 different (84.2 %). Pieces without a vowel are normal in Chinese (user: zi, shi): in Mandarin readings of medical texts si/shi 2.7 %, zi/zhi 5.4 %, ci/chi 1.2 %, er 1.9 % of all syllables; a bare s makes up 2.8 % of ours. Where they stand: s last 70 %, alone 26 %; l first 61 %, middle 31 %; y first 82 % (that is the front mark y-, no syllable); ch first 97 %, often before a second bench (chckhy, chcthy). A piece tells 0.41 bits about the next (random cuts 0.28, Chinese 0.9 to 1.0).  
+don't count again if it's already measured before, either by us or in the internet, we already have many statistics: search local files / content  
 
-**Chinese and dialects: already measured, look here before measuring again.** Syllable counts, endings and starts: chinese_facts.md. Sound shares, with the unwritten vowels: sound_shares.md (bare l, s, ch, d 13 % of syllables, about the size of the missing i 14 %; so zi, shi, er would fill the gap). All dialect tables: dialect_sweep.md, theories/sloppy_dialects.md. A lost dialect: key_search.md, isomorph_cribs.md. New on 2026-12-26 (`probes/vowelless_dialects.py`, 1,386 tables): our bare s 2.9 %, ch/sh 2.3 %, l 4.1 %; in the middle dialect s + ɿ 1.9 %, ts + ɿ 6.3 %, er/l 0 %; s is reached by 474 tables, ts by 901, l only by 4 (highest: 8.6 % in a misread table). Open contradiction: chinese_facts.md finds no link between neighbouring Chinese syllables (Voynich 0.48 bits), free_spellings.py finds 0.9 to 1.0 (Voynich 0.41); the methods differ.  
+Don't put too many numbers in here. Put them into statistics.md or Statistics for a specific theory, chinese/statistics.md etc Reserve this file for summaries.  
 
+one Voynich word is not simply one syllable or one letter either; there are far too many different words  39,018 words, 8,247 different ones, 5,746 of them only once  
+
+words cut by our Chinese syllable split (`probes/syllable_count.py`): 39,018 words = 53,653 syllables, 2,006 different ones, 967 of them only once.  
 How much a word tells about the next one (above chance inside the page, `probes/free_spellings.py`): Voynich A 0.05 bits, B 0.11; after the best merging of signs 0.15 and 0.27. Latin syllables 1.0, Bavarian syllables 0.8, Latin whole words 0.16, Bavarian whole words 0.44.  
 
 Verifiable from the object, the archives or the transcription. Interpretation goes to beliefs.md / theories.md.  
@@ -23,71 +26,8 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - later retouching of faded text (Stolfi): f1r f3v f26v f57v f67r2 f71r f72v1 f72v3 f73r  
 - Davis & Layfield 2026 (Digital Medievalist): bifolia were probably independent units (singulions) before binding; LSA finds the inner faces of a bifolio semantically closest to each other (not reproduced by our tf-idf probe); conservator: one sewing only → theories/original_order.md  
 
-## Bifolios: pages per sheet (current binding, outer → inner; ✗ = lost)  
-Checked 2026-12-21: ZL 3b ($Q/$B/$P) and the 2017 EVA file ($Q/$P) agree on quire and position for all 227 pages (EVA 2017 omits the f12 slot in Q2); losses as voynich.nu/descr.html; hands per bifolio as Davis 2025/26. Caveat: 57·66 may not be one original sheet (Davis: held by conservation tissue; Zandbergen disagrees). Panel order inside foldouts is ZL's.  
-Folio = one leaf (recto r + verso v). Bifolio = one folded sheet = two conjoint leaves = 4 pages (foldouts more).  
-Laid flat, a sheet shows on its inside the first leaf's verso + the second leaf's recto, and on its outside the second leaf's verso + the first leaf's recto.  
-
-| quire | bifolio (sheet) | pages | lang / hand |  
-|---|---|---|---|  
-| Q1 | 1 · 8 | f1r f1v · f8r f8v | A 1 |  
-| | 2 · 7 | f2r f2v · f7r f7v | A 1 |  
-| | 3 · 6 | f3r f3v · f6r f6v | A 1 |  
-| | 4 · 5 | f4r f4v · f5r f5v | A 1 |  
-| Q2 | 9 · 16 | f9r f9v · f16r f16v | A 1 |  
-| | 10 · 15 | f10r f10v · f15r f15v | A 1 |  
-| | 11 · 14 | f11r f11v · f14r f14v | A 1 |  
-| | 12✗ · 13 | (f12 cut, stub) · f13r f13v | A 1 |  
-| Q3 | 17 · 24 | f17r f17v · f24r f24v | A 1 |  
-| | 18 · 23 | f18r f18v · f23r f23v | A 1 |  
-| | 19 · 22 | f19r f19v · f22r f22v | A 1 |  
-| | 20 · 21 | f20r f20v · f21r f21v | A 1 |  
-| Q4 | 25 · 32 | f25r f25v · f32r f32v | A 1 |  
-| | 26 · 31 | f26r f26v · f31r f31v | **B 2** |  
-| | 27 · 30 | f27r f27v · f30r f30v | A 1 |  
-| | 28 · 29 | f28r f28v · f29r f29v | A 1 |  
-| Q5 | 33 · 40 | f33r f33v · f40r f40v | **B 2** |  
-| | 34 · 39 | f34r f34v · f39r f39v | **B 2** |  
-| | 35 · 38 | f35r f35v · f38r f38v | A 1 |  
-| | 36 · 37 | f36r f36v · f37r f37v | A 1 |  
-| Q6 | 41 · 48 | f41r f41v · f48r f48v | **B 5** |  
-| | 42 · 47 | f42r f42v · f47r f47v | A 1 |  
-| | 43 · 46 | f43r f43v · f46r f46v | **B 2** |  
-| | 44 · 45 | f44r f44v · f45r f45v | A 1 |  
-| Q7 | 49 · 56 | f49r f49v · f56r f56v | A 1 |  
-| | 50 · 55 | f50r f50v · f55r f55v | **B 2** |  
-| | 51 · 54 | f51r f51v · f54r f54v | A 1 |  
-| | 52 · 53 | f52r f52v · f53r f53v | A 1 |  
-| Q8 | 57 · 66 | f57r f57v (ring) · f66r f66v | B, hands 1 + 5 (mixed) |  
-| | 58 · 65 | f58r f58v · f65r f65v | A 3 |  
-| | 59 · 64 ✗, 60 · 63 ✗, 61 · 62 ✗ | lost centre | |  
-| Q9 | 67 · 68 foldouts | f67r1 f67r2 f67v2 f67v1 · f68r1 f68r2 f68r3 f68v3 f68v2 f68v1 | 4 (sewn through the wrong fold) |  
-| Q10 | 69 · 70 | f69r f69v · f70r1 f70r2 f70v2 f70v1 | 4 |  
-| Q11 | 71 · 72 | f71r f71v · f72r1 f72r2 f72r3 f72v3 f72v2 f72v1 | 4 |  
-| Q12 | 73 · 74✗ | f73r f73v · (f74 cut, stub) | 4 |  
-| Q13 | 75 · 84 | f75r f75v · f84r f84v | B 2 |  
-| | 76 · 83 | f76r f76v · f83r f83v | B 2 |  
-| | 77 · 82 | f77r f77v · f82r f82v | B 2 |  
-| | 78 · 81 | f78r f78v · f81r f81v | B 2 (drawing f78v → f81r across the gutter) |  
-| | 79 · 80 | f79r f79v · f80r f80v | B 2 |  
-| Q14 | 85 · 86 Rosettes foldout | f85r1 f85r2 fRos f86v4 f86v6 f86v5 f86v3 | B, hands 2 + 4 (mixed) |  
-| Q15 | 87 · 90 | f87r f87v · f90r1 f90r2 f90v2 f90v1 | A 1 |  
-| | 88 · 89 | f88r f88v · f89r1 f89r2 f89v2 f89v1 | A 1 |  
-| Q16 | 91 · 92 ✗ | lost | |  
-| Q17 | 93 · 96 | f93r f93v · f96r f96v | A 1 |  
-| | 94 · 95 | f94r f94v · f95r1 f95r2 f95v2 f95v1 | B 3 |  
-| Q18 | 97 · 98 ✗ | lost | |  
-| Q19 | 99 · 102 | f99r f99v · f102r1 f102r2 f102v2 f102v1 | A 1 |  
-| | 100 · 101 | f100r f100v · f101r f101v | A 1 |  
-| Q20 | 103 · 116 | f103r f103v · f116r f116v | B 3 |  
-| | 104 · 115 | f104r f104v · f115r f115v | B 3 |  
-| | 105 · 114 | f105r f105v · f114r f114v | B 3 |  
-| | 106 · 113 | f106r f106v · f113r f113v | B 3 |  
-| | 107 · 112 | f107r f107v · f112r f112v | B 3 |  
-| | 108 · 111 | f108r f108v · f111r f111v | B 3 |  
-| | 109 · 110 ✗ | lost centre | |  
-
 ## Binding order: physical traces  
+see binding.md  
 - drawings break off at the current binding: waterspouts on f78v continue across the gutter into pools on its conjoint f81r (Pelling); pictures on f84v and f78r join across a fold → these were facing pages at a former Q13 centrefold  
 - paint offsets fit the CURRENT binding (33v|40r blue, 58v|65r green, 76v|83r arm; Davis & Layfield 2026, Zandbergen) → painting after the disorder; f78v→f81r is a drawing across the gutter, not an offset; Pelling's blue f84v↔f78r offset unconfirmed; Q13 was painted blue first, green added much later on top  
 - the f84v quire mark sits on a bifolio now flipped and misplaced → quire numbers were written after the scramble  
@@ -106,7 +46,7 @@ Laid flat, a sheet shows on its inside the first leaf's verso + the second leaf'
 - Collegio Romano (Beckx ex libris) → 1912 Wilfrid Voynich → 1930 Ethel Voynich → 1961 Anne Nill → H.P. Kraus → 1969 Yale  
 - scans online since 2004; full digitisation 2020; multispectral scans of 10 pages 2024  
 
-## Place of origin: the Alpine band, northern Italy – southern Germany (verified 2026-12-20)  
+## Place of origin: the Alpine band, northern Italy – southern Germany  
 Each piece below is independent; together they narrow the place to the Alpine band.  
 - vellum 1404–1438 (radiocarbon, Arizona 2009); the consensus range is "southern Germany, Switzerland, northern Italy", all within the Holy Roman Empire then (Wikipedia, citing Zandbergen)  
 - swallowtail (Ghibelline) merlons on the Rosettes castle: mostly a northern-Italian form, closely linked with the Scaliger of Verona from the 14th c.; also found in central Europe (voynich.nu/origin.html)  
@@ -127,7 +67,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - four gallows f p k t (+ pedestalled cfh cph ckh cth), ascending above the line  
 - word length almost always 2–10 glyphs; binomial-like length distribution  
 - Zipf's law holds; ~10 bits per word; second-order conditional entropy h2 ≈ 2 (natural languages 3–4)  
-- words repeat up to 5× in a row; ~1,000 labels, rarely repeated, rarely found near their own label in the running text  
+- words repeat up to 5× in a row! ~1,000 labels, rarely repeated, sometimes repeated over different topics, rarely found near their own label in the running text  
 - no obvious punctuation  
 - strong positional rules (this corpus, probes/ring_sign_profile.py):  
   EVA q 99% word-initial; y 87% final; m 95% final; r 75% final; l 54% final; k t 84–88% medial; c never final  
@@ -140,7 +80,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - trigram repetition 1.2% vs 23% in a genre-matched medieval herbal (anomaly audit)  
 - a bigram chain on the vocabulary regenerates 28.8% of word types vs 3.5–6.6% for matched natural languages (anomaly audit)  
 
-## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py; counts from backup/voynich.2017.eva.txt unless marked ZL 3b; forum claims, 2026-12-20)  
+## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py)  
 - totals: daiin 848, ol 559, chedy 508, aiin 500, or 396, qokeedy 307, qokedy 276, qokaiin 266, dain 216, otedy 163, okedy 119, ain 118  
 - daiin thins out from A to B: herbal A 1 word in 21, pharma A 1 in 27, herbal B 1 in 47, bio B 1 in 85, stars B 1 in 91 (Zandbergen)  
 - B marker words: chedy 498× in B, 1× in A; okedy 114× in B, 0× in A; bigram ed 40.4 vs 0.57 per 1000 glyphs (~70×); lk 8.2 vs 0.7 (~12×)  
@@ -169,7 +109,7 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - qol 󿐝󿐔󿐚: 16.3 per 1000 words in the bath pages, 0.4 on herbal pages by the same hand, 2.2 in the stars; the next word starts with ch 󿐌󿐏 / sh 󿐊󿐏 in 48 % of cases (22 % expected)  
 
 ## Languages and hands  
-- **Working rule (user, 2026-12-26): every comparison with German starts with the old Bavarian dialect** (Bavarian of the 14th-15th century, e.g. Megenberg); other German dialects and standard Middle High German come after it, modern German last.  
+- Working rule  every comparison with German starts with the old Bavarian dialect (Bavarian of the 14th-15th century, e.g. Megenberg); other German dialects and standard Middle High German come after it, modern German last.  
   - Fits f116v: p written for b in "pox" (Bock) and "palsen" (Balsam) is a Bavarian habit, though Alemannic scribes also have it.  
 - Currier: two statistical "languages" A and B, correlated with hand and section  
 - Davis 2020 (shape of k, DigiPal/Archetype): 5 scribes; hand 1 = language A (herbal A, pharmaceutical); hands 2, 3 = language B; hands alternate by bifolio; only 57|66 (hands 1+5) and 85|86 (2+4) are mixed  
@@ -197,11 +137,11 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 
 ## The books of holy names: Liber Razielis and Liber Juratus (2026-12-26)  
 Latin magic books that teach the secret names of God; the charm name on f116v belongs to their tradition.  
-- **What they are:** the Liber Razielis ends with the *Semiphoras*, the names spoken by Adam (7 sets) and Moses (7 sets). The Liber Juratus has 100 numbered names of God and the ring of 72 single letters (Sigillum Dei, theories/f57v_72_names.md).  
-- **The name of f116v:** "anchiton oladabas" ≈ Anthionadabas (Heidelberg Cpg 229) ≈ **Athionadabir**, no. 53 of the 100 names, right after Adonay. In the prayer it is the name "who hast set the Sun and the Moon and all the stars in the height of Heaven". The names there stand between crosses, + name +, as on f116v.  
-- **Its use:** Sloane 3846 f. 158r, after the end of Raziel: "the name with which Joshua made the sun stand … *Bachianodobalizlior* … who bears it with him, a prison may not hold him, neither in battles may he be overcome". The rhymed charm says the same: *a quo portatur, invictus esse probatur*.  
-- **Low variety of some lists:** the names on Aaron run "eya, hyeba, vea, vaha, oyaha, eye, oye, ha, hya, haya, zahya, hahyha, eyey, yaia". Only this list (28 words) is poorer than Latin (h2 2.12 against 2.38; Voynich 1.52 at that length). All other lists are as rich as Latin (probes/holy_names.py).  
-- **Limits:** that Anthionadabas and Athionadabir are one name rests on the likeness and on the shared use; no scholarly source found. Texts read in editions, not on manuscript images. Clm 51 (Raziel) is of 1487, younger than the vellum; Juratus manuscripts go back to the 14th century.  
+- What they are: the Liber Razielis ends with the *Semiphoras*, the names spoken by Adam (7 sets) and Moses (7 sets). The Liber Juratus has 100 numbered names of God and the ring of 72 single letters (Sigillum Dei, theories/f57v_72_names.md).  
+- The name of f116v: "anchiton oladabas" ≈ Anthionadabas (Heidelberg Cpg 229) ≈ Athionadabir, no. 53 of the 100 names, right after Adonay. In the prayer it is the name "who hast set the Sun and the Moon and all the stars in the height of Heaven". The names there stand between crosses, + name +, as on f116v.  
+- Its use: Sloane 3846 f. 158r, after the end of Raziel: "the name with which Joshua made the sun stand … *Bachianodobalizlior* … who bears it with him, a prison may not hold him, neither in battles may he be overcome". The rhymed charm says the same: *a quo portatur, invictus esse probatur*.  
+- Low variety of some lists: the names on Aaron run "eya, hyeba, vea, vaha, oyaha, eye, oye, ha, hya, haya, zahya, hahyha, eyey, yaia". Only this list (28 words) is poorer than Latin (h2 2.12 against 2.38; Voynich 1.52 at that length). All other lists are as rich as Latin (probes/holy_names.py).  
+- Limits: that Anthionadabas and Athionadabir are one name rests on the likeness and on the shared use; no scholarly source found. Texts read in editions, not on manuscript images. Clm 51 (Raziel) is of 1487, younger than the vellum; Juratus manuscripts go back to the 14th century.  
 - Sources: https://www.esotericarchives.com/raziel/raziel.htm, https://www.esotericarchives.com/juratus/juratus.htm, https://github.com/voynichtalk/prison-charm-attestations (readings made by an AI, unchecked). Copies in probes/data/holy_names/.  
 
 ## Physical and historical, confirmed by a second source  
@@ -406,10 +346,10 @@ Rings of about 28 items: f69v (28 radial labels), the f67r2 red ring (28 words),
 | list | f69v | f67r2 red ring | f68r1 |  
 |---|---|---|---|  
 | Arabic manāzil | 0.132 | 0.705 | 0.353 |  
-| Chinese 二十八宿 | **0.043** | **0.012** | 0.835 |  
+| Chinese 二十八宿 | 0.043 | 0.012 | 0.835 |  
 | Sanskrit nakṣatra | 0.183 | 0.445 | 0.218 |  
 | Persian (Bundahišn) | 0.126 | 0.062 | 0.395 |  
-| Tibetan rgyu skar | 0.405 | **0.032** | 0.408 |  
+| Tibetan rgyu skar | 0.405 | 0.032 | 0.408 |  
 
 - 15 tests, threshold 0.0033: nothing is significant. The first run drew single words for the null against f69v's whole labels and made every list look good (p 0.009–0.019); fixed.  
 - The Chinese lead on both ordered rings rests on one-consonant matches of single characters (斗 dǒu = otody 󿐔󿐣󿐔󿐉󿐗, 鬼 guǐ = okeey dy, 虛 xū = oeesy, 角 jiǎo = chy, 翼 yì = chky): the kind of match the user distrusts. The long-name lists (Arabic, Sanskrit, Persian) find nothing.  
@@ -461,18 +401,17 @@ ar and or seldom end a line, as a connective would. They do not join look-alike 
 - Under the Chinese key no two-word Chinese term occurs (主治, 北斗, 太陽 … 0-5 times).  
 
 ## Findings 2026-12-23 to 12-25, in short  
-- **f57v ring written freehand, copy A first:** the angle from o to 󿑩 is steady (42.5-46.5°) while the spans of the copies narrow (A 98°, B 87, C 85, D 81); the circle was closed at about 300-308° with a pale ruled line at 304° (notes/theories/f57v_dial.md).  
-- **Ring 17, not 18:** 󿑫 (@171) has stem and 8-loop joined in all four copies; an 18 can only come from a model it was copied from (18.md).  
-- **f67v1:** 17 text rays; ray 7 carries two flames joined at the tip, at the foot of a 󿐡 p, so 18 flames on 17 rays (user). Rays split 10 o-openers + 7 others, the 7 nearly a block (0.6 % by chance), but nothing else on the page marks the two groups (notes/theories/f67v_17_rays.md). Every group of 17 in the manuscript: 17.md.  
-- **Which signs can be joined** (frame test: does the word still choose between the two signs once both neighbours and the kind of page are fixed; probes/gallows_frames.py, partner): f/p no (0.00, one letter in two forms, chosen by the sign before); r/s 0.10 and a/o inside words 0.10 almost only by their neighbours; ee/eee 0.11, final l/r 0.12, e/ee 0.13; ch/sh 0.18, in/iin 0.20 and k/t 0.21 (control) are separate. Caveat: two real letters that rarely meet the same neighbours look the same. in/iin go with the word start (in 51 % after qoka-, 21 % after da-).  
-- **The prefix is not a free filler** (probes/prefix_drop.py): beside the previous ending (0.065 bits) it also depends on its own word. On k/t words with the ending and page fixed: +0.027 bits for k against t, +0.036 for the rest of the word, +0.010 for in/iin. Fits an article that changes form with the next sound.  
-- **h 󿐏 is always joined** (99.7 %), like Isidore's H "pro sola aspiratione … aspiratio putatur esse, non littera" (Etym. I.4.11). Isidore's 17 "legitimae" = A B C D E F G I L M N O P R S T U (18.md). Reading the benches as H in a substitution scored worse (theories/weakened_ideas.md).  
-- **f/p swap:** p→f 14 % vs k→f 7 %, f→p 36 % vs k→p 12 % existing words (probes/gallows_swap.py); on paragraph-first lines the p→f lead vanishes. Long j for i is the medieval model of one letter in two shapes, but i/j depends on position and the sign after, f/p on the sign before.  
+- f57v ring written freehand, copy A first: the angle from o to 󿑩 is steady (42.5-46.5°) while the spans of the copies narrow (A 98°, B 87, C 85, D 81); the circle was closed at about 300-308° with a pale ruled line at 304° (notes/theories/f57v_dial.md).  
+- Ring 17, not 18: 󿑫 (@171) has stem and 8-loop joined in all four copies; an 18 can only come from a model it was copied from (18.md).  
+- f67v1: 17 text rays; ray 7 carries two flames joined at the tip, at the foot of a 󿐡 p, so 18 flames on 17 rays (user). Rays split 10 o-openers + 7 others, the 7 nearly a block (0.6 % by chance), but nothing else on the page marks the two groups (notes/theories/f67v_17_rays.md). Every group of 17 in the manuscript: 17.md.  
+- Which signs can be joined (frame test: does the word still choose between the two signs once both neighbours and the kind of page are fixed; probes/gallows_frames.py, partner): f/p no (0.00, one letter in two forms, chosen by the sign before); r/s 0.10 and a/o inside words 0.10 almost only by their neighbours; ee/eee 0.11, final l/r 0.12, e/ee 0.13; ch/sh 0.18, in/iin 0.20 and k/t 0.21 (control) are separate. Caveat: two real letters that rarely meet the same neighbours look the same. in/iin go with the word start (in 51 % after qoka-, 21 % after da-).  
+- The prefix is not a free filler (probes/prefix_drop.py): beside the previous ending (0.065 bits) it also depends on its own word. On k/t words with the ending and page fixed: +0.027 bits for k against t, +0.036 for the rest of the word, +0.010 for in/iin. Fits an article that changes form with the next sound.  
+- h 󿐏 is always joined (99.7 %), like Isidore's H "pro sola aspiratione … aspiratio putatur esse, non littera" (Etym. I.4.11). Isidore's 17 "legitimae" = A B C D E F G I L M N O P R S T U (18.md). Reading the benches as H in a substitution scored worse (theories/weakened_ideas.md).  
+- f/p swap: p→f 14 % vs k→f 7 %, f→p 36 % vs k→p 12 % existing words (probes/gallows_swap.py); on paragraph-first lines the p→f lead vanishes. Long j for i is the medieval model of one letter in two shapes, but i/j depends on position and the sign after, f/p on the sign before.  
 - Period ciphers (Alberti, Simonetta, Lavinde) used nulls, syllable and word signs and key-change capitals, none chosen by the previous word's ending (cipher_facts.md).  
 
 ## f48v: text around the flowers  
 - f48v line 3 (Yale scan, IIIF 1006169, checked by eye 2026-12-20): left of the flower alchey.kor.y.keody.olkeeey.chody.chedy.daly, right okeeor.aiin.otar,air,am, as in ZL; the first word has five glyphs a l ch e y (no d). The text wraps around both flower heads, so the flowers were drawn before the text. Stolfi: same plant as pharma f89v1, whose nine labels (okoraldy, otchar, olaiin …) do not occur on f48v  
-
 
 dary is 4 to 10 times more frequent on the astronomical pages than anywhere else. On f68v2 it labels a cluster of stars (choteey dary). The sound fits too. If d is read as t, dary reads "tari", close to Sanskrit and Hindi tārā "star", Middle Persian stārag and Persian sitāra. However, given the entropy, these can only be loans.  
 

@@ -11,15 +11,18 @@ voynich.eva.pure.txt all folios in the eva encoding
 voynich.unicode.txt all folios in the unicode encoding (PUA)  
 voynich.v101.pure.txt all folios in the v101 encoding (Not used here)  
 
+facts.md  
+
 FACTS:  
 Whatever this document is, it is not directly a European language.  
-Many elements are certainly European, but might be understood as a conversion between European and an unknown system, So everything needs to be understood "in the light of" the Central European context of ≈  
+Many elements are certainly European, but might be understood as a conversion between European and an unknown system, So everything needs to be understood "in the light of" the Central European context of 1400 ± 100 AD  
 
 
 # Structure  
-voynich.zl3b.txt               Zandbergen ZL 3b (2025), IVTFF 2.0 with paragraph markup <%> … <$>; used by probes  
-voynich.eva.txt                the default transcription: link to voynich.zl3b.txt; the 2017 one and its derived files are in backup/voynich.2017.*  
-number_abc_mapping.txt         "the alphabet" (our name): the 17/18 f57v ring signs dividing a season; the user's tentative letter values (󿐔=0 󿐚=a 󿐉=b 󿐃=c …)  
+voynich.zl3b.txt               Zandbergen ZL 3b (2025), IVTFF 2.0  
+voynich.eva.txt                the default transcription  
+number_abc_mapping.txt         "the radicals" (our name): the 17/18 f57v ring signs dividing a season; tentative letter values (󿐔=0 󿐚=a 󿐉=b 󿐃=c …)  
+17.md  Everything about this very revealing four times seven scheme  
 
 probes/                        scripts only, no findings  
   voynich_corpus.py            parser + claim checker: `python3 probes/voynich_corpus.py REGEX --by L --where locus=P`  
@@ -33,5 +36,5 @@ notes/                         Claude's notes; never write into the user's notes
   theories.md                  short index of good open theories → one file each in notes/theories/  
   <topic>.md                   positive findings of a task (e.g. ring_alphabet_spelling.md)  
   Negatives/                   all negative findings, same file name as the positive note  
-    facts.md                   checked claims that do not hold  
+    anti-facts.md                   checked claims that do not hold  
     bad_theories.md            theories we don't follow and refuted ones, one short reason each → details in Negatives/theories/  
