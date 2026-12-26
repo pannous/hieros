@@ -65,6 +65,7 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
   - Why: o becomes p or n and a becomes b or z, so the commonest vowels are lost. A shift would have to leave them alone.  
   - Against: 40 % of all words would end in x, and it does not help the entropy. For: a fixed ending -ex/-ix is what a spell has.  
 - Reading of line 4: ZL 3b has "oror sheey valsch vbren so nim gaf mich o", not "aror … palsen pbren". The idea 藥油水 beside "balsam" needs the second reading.  
+- (U) oror sheey as Chinese numbers "er er san" / "yi er san": theories/f49v_numerals.md, last section. Candidate, the vowel of san does not fit.  
 
 ## Does this page speak against a cipher? (U, weak belief of the user, 2026-12-26)  
 - For the belief: line 4 puts two Voynich words (oror sheey) straight before readable German, in one line. That looks like someone who writes a second script, not like someone who hides a text. A secret would not be left beside plain writing.  

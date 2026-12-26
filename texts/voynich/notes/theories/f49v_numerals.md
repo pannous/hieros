@@ -71,3 +71,16 @@ Could a sign called "san" stand for -n or -an?
 - **Inside Chinese, a rule could cover 3 and 6:** take the first sound unless it is taken, else the last. 三 s- clashes with 四 and 七 (c, s), so -m = y. 六 l- would clash with l 󿐚 = 兩 "two" on the ring, so -k = k. Against: f49v itself has r for 2, not l; and the rule was made up to fit.  
 - **Outside Chinese:** Latin sex, German sechs (seks) have the k inside x = ks, as weak as liuk. Better is x 󿐜 = 6 on the ring: six, sex, sechs all have the x. k = 7 has no European number word; Chinese 七 qi, Cantonese cat fits loosely.  
 - 3 in -m and 6 in -k together is what Chinese and its neighbours have (Tibetan gsum, drug; Korean sam, yuk). No European language has both.  
+
+## f116v, oror sheey 󿐔󿐃󿐔󿐃 󿐊󿐏󿐆󿐆󿐗 as "er er san" or "yi er san" (user's idea, 2026-12-26) (U)  
+Probe: er_er_san.py (+ .out). No key was changed.  
+| Reading | oror 󿐔󿐃󿐔󿐃 | sheey 󿐊󿐏󿐆󿐆󿐗 | Numbers |  
+|---|---|---|---|  
+| f49v column, sign by sign | o r o r = 1 2 1 2 | s h e e y = 7 4 4 4 3 | 1 2 1 2 … 3 |  
+| Our Chinese key, syllable by syllable | or·or = i(r)·i(r) | ŠEⁿ = sen | 2 2 3, or 1 1 3, or 1 2 3 |  
+- **or 󿐔󿐃 = 二 "two"**: er in 445 of 1446 dialect tables; with r as a mere mark also Min and Cantonese ji. It stood in chinese_facts.md before this question.  
+- **or 󿐔󿐃 = 一 "one"**: at Dunhuang 一 is written ʔir, ʔjir in 50 of 116 places in Tibetan letters, also in the multiplication table; the other 66 are ʔi, ʔji, ʔje. So oror could be 一二, "yi er", if 二 was also heard as "ir".  
+- **二 as "ir" in Uyghur letters rests on one place** (二太 irtay, a Manichaean calendar and divination text from Turfan). The Uyghur-letter sutras have šy, sy for 二, Brahmi has śī, Dunhuang ʑi.  
+- **sheey 󿐊󿐏󿐆󿐆󿐗 = 三 is the weak half**: the key says sen, not san. Only 36 of 1446 tables have that vowel, 17 of them with er for 二 (11 by chance): Ningbo in the 19th century (el, sɛŋ), Taixing, Hai'an and Rugao north of the Yangtze, Yan'an. Uyghur and Dunhuang letters have sam. san in our key is saiin 󿐊󿐐󿐀󿐀󿐁.  
+- Elsewhere: f104r.28 has "or aror sheey", f84r.14 "or sheey"; no longer row of numbers was seen around them.  
+- Standing: candidate. It fits without a new rule, but or and sheey are common words (391 and 149 times) and the key is coarse.  
