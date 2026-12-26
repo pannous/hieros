@@ -66,7 +66,7 @@ input{accent-color:var(--verdigris)}
 <div><p id="linkproblem" role="alert" hidden></p><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
 <aside class="key">
 <h2>The key</h2>
-<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q, and y at the end of a word, sound in two octaves at once. A word of one sign rings long. With “Words as chords”, a word that ends on its first note closes an octave higher.</p>
+<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q, and y at the end of a word, sound in two octaves at once. A word of one sign rings long. With “Words as chords”, a word that ends on its first note closes an octave higher, and a second tall sign (<span style="font-family:Voy">󿐢 󿐣 󿐡 󿐠</span>) or a later <span style="font-family:Voy">󿐝</span> begins a new chord.</p>
 <div class="btns"><button id="link">Copy link</button><button id="copy">Copy page</button><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
 <div class="meter" id="meter"></div>
 <div class="rows" id="rows"></div>
@@ -119,6 +119,9 @@ const M=()=>MODES[mode];
 function centsAt(p,fold){const m=M();if(m.full)return m.full[p];const L=m.cents.length;if(fold)p=p%L;return m.cents[((p%L)+L)%L]+1200*Math.floor(p/L)}
 const shifted=v=>(v+ +$("shift").value)%17;
 // signs of a word → notes {signs, cents, beats, val}
+// A word has one tall sign and q only in front. A second tall sign, or a q further on, begins a new chord: tchdol·tdy
+const NEW_CHORD=/(?<=[ktpf].*)(?=c[ktpf]h|(?<!c)[ktpf]|(?<=c)[ktpf](?!h))|(?<=.)(?=q)/;
+const chordsOf=word=>word.split(NEW_CHORD);
 function wordNotes(word,k,state){
   const out=[];
   for(const s of word){const v=k[s],bent=out.at(-1);
@@ -131,7 +134,7 @@ function wordNotes(word,k,state){
     out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?otherOctave(c):undefined,beats:BOTH_OCTAVES.includes(s)?+$("qlength").value:1,val:v})}
   if(out.length===1&&out[0].cents!==undefined)out[0].beats*=LONE_SIGN;
   const last=out.at(-1);if(last?.s==="y"&&last.cents!==undefined)last.octave=otherOctave(last.cents);
-  if($("chords").checked)closeAnOctaveUp(out);
+  let at=0;chordsOf(word).forEach((signs,chord)=>{const part=out.slice(at,at+=signs.length);part.forEach(n=>n.chord=chord);if($("chords").checked)closeAnOctaveUp(part)});
   return out}
 // in a chord the same note twice is heard once, so a word that comes back to its first note closes an octave higher
 function closeAnOctaveUp(word){const sung=word.filter(n=>n.cents!==undefined),first=sung[0],last=sung.at(-1);
@@ -160,9 +163,9 @@ function draw(){
 function smooth(k){const state={at:0};let n=0,s=0;for(const l of lines()){let p=null;for(const w of l.split(" "))for(const x of wordNotes(w,k,state))if(x.cents!==undefined){if(p!==null){n++;if(Math.abs(x.cents-p)<=410)s++}p=x.cents}}return n?s/n:0}
 function shuffled(k){const vs=SIGNS.filter(s=>typeof k[s]==="number"),v=vs.map(s=>k[s]);for(let i=v.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[v[i],v[j]]=[v[j],v[i]]}const o={...k};vs.forEach((s,i)=>o[s]=v[i]);return o}
 const clean=w=>{const p=[...new Set(w.filter(n=>n.cents!==undefined).map(n=>Math.round(n.cents/100)%12))].map(x=>(x+12)%12);return p.every((a,i)=>p.slice(i+1).every(b=>![1,6,11].includes((a-b+12)%12)))};
-function harmonious(){const state={at:0},w=lines().flatMap(l=>l.split(" ").map(x=>wordNotes(x,key,state)));return w.filter(clean).length/w.length}
+function harmonious(){const state={at:0},w=lines().flatMap(l=>l.split(" ").map(x=>wordNotes(x,key,state)));const chords=w.flatMap(x=>Object.values(Object.groupBy(x,n=>n.chord)));return chords.filter(clean).length/chords.length}
 function meter(){const own=smooth(key),r=Array.from({length:40},()=>smooth(shuffled(key))).sort((a,b)=>a-b),p=x=>Math.round(x*100)+" %";
-  $("meter").innerHTML=`<span>Small, singable moves on this page: <strong>${p(own)}</strong></span><span>40 shuffled keys: ${p(r[0])} to ${p(r[39])}</span><span>Words that sound clean as a chord: <strong>${p(harmonious())}</strong></span>`}
+  $("meter").innerHTML=`<span>Small, singable moves on this page: <strong>${p(own)}</strong></span><span>40 shuffled keys: ${p(r[0])} to ${p(r[39])}</span><span>Chords without a clash: <strong>${p(harmonious())}</strong></span>`}
 function rows(){const m=M(),opts=m.step?[0,1,2,4,-1,-2,-4].map(v=>[v,STEPS[v]]):m.names.map((_,i)=>[i,m.names[shifted(i)]]);
   $("rows").innerHTML=SIGNS.map(s=>`<div class="row"><b>${GLYPH[s]}</b><i>${LABEL[s]||s}</i><select id="k-${s}" data-s="${s}" aria-label="Note for ${LABEL[s]||s}">${[...opts,[HOLD,"hold"],[SILENT,"silent"]].map(([v,t])=>`<option value="${v}" ${String(key[s])===String(v)?"selected":""}>${t}</option>`).join("")}</select></div>`).join("")}
 function setMode(m){mode=m;key={...M().key,...(load(m)||{})};$("name").textContent=M().name;$("why").innerHTML=M().why.replace(/[\u{F0000}-\u{FFFFF}]/gu,c=>`<span style="font-family:Voy">${c}</span>`);$("fold").disabled=!!(M().step||M().full);$("shift").disabled=!!M().step;$("shift").value=M().shift||0;rows();stop();draw();droneSet()}
@@ -185,7 +188,7 @@ function stop(){if(playing){clearTimeout(playing.timer);playing=null}lit(null);$
 function start(from){
   stop();ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();if(!master){master=ctx.createDynamicsCompressor();master.connect(ctx.destination)}playing={};startedAt=notes[from]&&{li:notes[from].li,wi:notes[from].wi};$("play").textContent="Stop";droneSet();
   const next=i=>{if(!playing)return;const n=notes[i];if(!n){stop();return}
-    const beat=(510-$("tempo").value)/1000,together=$("chords").checked?notes.slice(i).findIndex(x=>x.li!==n.li||x.wi!==n.wi):1,
+    const beat=(510-$("tempo").value)/1000,together=$("chords").checked?notes.slice(i).findIndex(x=>x.li!==n.li||x.wi!==n.wi||x.chord!==n.chord):1,
       group=notes.slice(i,together<0?undefined:i+together),after=notes[i+group.length],newLine=!after||after.li!==n.li,wordEnd=newLine||after.wi!==n.wi,
       len=beat*Math.max(...group.map(x=>x.beats))*(wordEnd?+$("last").value:1),pause=!after?0:newLine?beat*1.5:wordEnd?beat*.25:0;
     const gap=$("bench").value==="roll"&&lines()[n.li].split(" ")[n.wi].includes("h")?ROLL:STRUM;

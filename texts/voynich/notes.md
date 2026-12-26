@@ -42,6 +42,7 @@ Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (
 ## One word = one chord (user and assistant agree, 2026-12-26)  
 - One sign = one note of a tune makes little sense: signs have fixed places in the word (󿐝 first, 󿐗 last), the notes of a tune do not. A chord is always written in the same order, so fixed places fit it better.  
 - In a chord the order of the signs, the place of a held sign and the silent bench are no longer heard: chey and cey sound alike. The player can let the bench roll the chord.  
+- A word with a second tall sign, or with 󿐝 further inside, is played as two chords: tchdoltdy (f78r, line 15) = tchdol + tdy. Such words are probably two words written together.  
 - "Perfect key" (probes/melody_perfect.py): 17 letters, 17 different notes, home note D for 󿐗, open C for 󿐁. 93 % of all words have no clashing notes, in the Isidore key 81 %. Letters were placed freely, so it says nothing about the manuscript.  
 
 ## daldy, heard as the end of a song (user, 2026-12-26)  
