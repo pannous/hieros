@@ -1,0 +1,78 @@
+words, uncut                                          39018 pieces   8247 different   5746 once   commonest 400: 63.8%  1300: 78.3%  3800: 88.6%
+read as loans and left whole: 58 words, 8 different
+
+## our split; syllables a word without the front mark: 1: 68.4%  2: 26.4%  3: 4.5%  4: 0.6%  5: 0.1%
+as written, front mark a piece of its own             65830 pieces   2094 different   1012 once   commonest 400: 94.1%  1300: 98.8%  3800: 100.0%
+as written, front mark left out                       53653 pieces   2094 different   1013 once   commonest 400: 92.8%  1300: 98.5%  3800: 100.0%
+as read, front mark left out                          53653 pieces   2006 different    967 once   commonest 400: 93.3%  1300: 98.7%  3800: 100.0%
+   2123 l          l  (1 spellings)
+   1730 ŋ          y u  (2 spellings)
+   1518 S          s x  (2 spellings)
+   1451 Nian       daiin daiiin  (2 spellings)
+    927 HU         cho  (1 spellings)
+    876 H          ch  (1 spellings)
+    827 Kian       kaiin kaiiin  (2 spellings)
+    806 KEⁿ        keey keeb  (2 spellings)
+    741 Kiⁿ        ky  (1 spellings)
+    736 Naʳ        dar  (1 spellings)
+    660 Šeng       shedy  (1 spellings)
+    653 Hə         che  (1 spellings)
+    653 KEng       keedy  (1 spellings)
+    644 Kuan       kain  (1 spellings)
+    601 yan        aiin aiiin  (2 spellings)
+    570 Keng       kedy  (1 spellings)
+    562 ᴵˡ         ol  (1 spellings)
+    560 tʰiⁿ       cthy tchy  (2 spellings)
+    549 Heng       chedy  (1 spellings)
+    535 Kaʳ        kar  (1 spellings)
+    532 Naˡ        dal  (1 spellings)
+    511 liⁿ        ly  (1 spellings)
+    493 a          a  (1 spellings)
+    485 Kaˡ        kal  (1 spellings)
+    484 ŠU         sho  (1 spellings)
+  once, for example: Sᵑiaiʳ c@196;həⁿ Šᵑ@140; NEUˡ tUmUng pʰEuang Nʰiaʳ Ei tʰonᵑ HEuang kʰEN lʰEUʳ fang tUia rʰᵑ NaUn ᴵnUˡ ŠUUʳ iiʳ HʰEⁿ
+
+## certain split; syllables a word without the front mark: 1: 80.7%  2: 18.0%  3: 1.3%  4: 0.0%
+as written, front mark a piece of its own             58269 pieces   3844 different   2227 once   commonest 400: 87.1%  1300: 95.1%  3800: 99.9%
+as written, front mark left out                       47074 pieces   3834 different   2223 once   commonest 400: 84.2%  1300: 94.0%  3800: 99.9%
+as read, front mark left out                          47074 pieces   3793 different   2191 once   commonest 400: 84.2%  1300: 94.1%  3800: 100.0%
+   1386 Nian       daiin daiiin  (2 spellings)
+    790 HU         cho  (1 spellings)
+    694 Kian       kaiin kaiiin  (2 spellings)
+    689 KEⁿ        keey  (1 spellings)
+    666 Naʳ        dar  (1 spellings)
+    647 Kiⁿ        ky  (1 spellings)
+    601 yan        aiin aiiin  (2 spellings)
+    579 Kuan       kain  (1 spellings)
+    578 KEng       keedy  (1 spellings)
+    577 Hə         che  (1 spellings)
+    562 ᴵˡ         ol  (1 spellings)
+    546 Heng       chedy  (1 spellings)
+    542 ᴵl         ol  (1 spellings)
+    537 Šeng       shedy  (1 spellings)
+    512 Keng       kedy  (1 spellings)
+    506 liⁿ        ly  (1 spellings)
+    491 Naˡ        dal  (1 spellings)
+    452 Kaˡ        kal  (1 spellings)
+    447 Kaʳ        kar  (1 spellings)
+    411 HUˡ        chol  (1 spellings)
+    410 tʰiⁿ       cthy tchy  (2 spellings)
+    403 aʳ         ar  (1 spellings)
+    396 Həⁿ        chey  (1 spellings)
+    391 ᴵʳ         or  (1 spellings)
+    386 tiⁿ        ty tu  (2 spellings)
+  once, for example: faHᵑS tarn ŋʰəKʰ SʰUtŠˡ ŋKən pᵊŠot fʰES ŋKʰUS c@178;aʳ NEaˡ rʰʳ SKaˡ yairN HUEⁿ ŠəᵑK KhUng HEUN NEUl llm lKiː
+
+## Beside it
+same words cut at random, as many pieces              53653 pieces   4890 different   2932 once   commonest 400: 81.7%  1300: 92.0%  3800: 98.0%
+Cantonese, medical text, with tones where written     53653 pieces    867 different     98 once   commonest 400: 95.6%  1300: 100.0%  3800: 100.0%
+Tang, medical text, with tones where written          53653 pieces   1063 different    173 once   commonest 400: 93.7%  1300: 100.0%  3800: 100.0%
+Mandarin, medical text, with tones where written      53653 pieces    749 different     75 once   commonest 400: 97.0%  1300: 100.0%  3800: 100.0%
+
+## Link to the next piece in the line, bits
+  our split            0.41
+  cut at random        0.28
+  words, uncut         0.11
+  Cantonese            0.96
+  Tang                 1.01
+  Mandarin             0.93
