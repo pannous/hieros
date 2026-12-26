@@ -17,6 +17,9 @@ Our sound map, fitted only to Chinese frequencies, keeps arriving at the EVA let
 | 󿐆 | e | ə; ee = e/i | close |  
 | 󿐌󿐏 | ch | hʰ; aspiration after a consonant | the plume = h |  
 
+## Place among the theories (U, 2026-12-26)  
+The opposite of the European cipher: the EVA letters are close to plain text in Latin letters, but the language is Chinese. No key, no shift; the low entropy comes from the short Chinese syllables.  
+
 ## Two readings  
 - (C) **Shapes carry sounds:** the inventor built the script from a Latin hand and gave the letters roughly Latin values. That fits someone trained in Latin script writing Chinese and Semitic loans, about 250 years before Ricci's romanization. The plume 󿐏 = h marks aspiration, as h does in the later Wade–Giles spellings pʰ/tʰ.  
 - (C) **Our own bias:** we split words into EVA units, and where two readings fit about equally we took the familiar one.  

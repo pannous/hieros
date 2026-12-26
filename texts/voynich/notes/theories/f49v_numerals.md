@@ -53,3 +53,14 @@ Could a sign called "san" stand for -n or -an?
 - **Sanskrit / Siddham:** aṃ (nasal), aḥ: value last; these alphabets were also written out in Chinese characters  
 - **Chinese rhyme tables (Song, Yuan):** the 16 rhyme groups 攝 are named by a sample word; **山 "san" = the group -an**, 咸 = -am, 通 = -oŋ. In fanqie the second character likewise gives only the ending  
 - **For us:** fits 󿐗 (EVA y, f49v place 3), which is mostly word-final. Weaker for 󿐉 (EVA d = n, ring place 3), which often begins words  
+
+## Does y 󿐗 = 3 = -an/-am need Chinese? (user's question, 2026-12-26; scribal facts from memory, not looked up) (U)  
+| Source | Gives 3 | Gives -m / -n | Place in the word | Against |  
+|---|---|---|---|---|  
+| Latin 3-shaped mark ꝫ, written for a final -m (also -et, -ue) | by shape | yes, -am -um -em | end, as y | our sign is a 9, not a 3 |  
+| Latin ꝯ / ꝰ, the 9-shaped mark | no | yes at the start: con-, com-, cum | start and end, as y | -us at the end, not -m |  
+| Greek γ | yes, γ' = 3 | yes, γκ γγ γχ = ŋk ŋg ŋx | start before k, as in yk- | never ends a Greek word; the ring has d at 3 |  
+| Yogh ȝ, English | by shape | no, sounds y | start | explains only the EVA name y |  
+- Best without Chinese: the Latin marks. ꝫ and ꝯ both stand for a nasal, and scribes mixed abbreviation shapes. Then 3 beside y on f49v would be a reader who saw the 3-shaped mark.  
+- Greek γ is the only one with value 3 and a nasal in one sign, and its lower-case shape is close to 󿐗.  
+- Against all Latin versions: 40 % of our words end in y 󿐗; in Caesar 16 % end in -m, 23 % in -m or -us. Against γ: after a first y comes k 37 %, but t almost as often, 31 %, and γ is no nasal before t.  
