@@ -66,7 +66,7 @@ input{accent-color:var(--verdigris)}
 <div><p id="linkproblem" role="alert" hidden></p><div class="about"><h2 id="name"></h2><p id="why"></p></div><div class="sung" id="sung"></div></div>
 <aside class="key">
 <h2>The key</h2>
-<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q, and y at the end of a word, sound in two octaves at once. A word of one sign rings long. With “Words as chords”, a word that ends on its first note closes an octave higher, and a second tall sign (<span style="font-family:Voy">󿐢 󿐣 󿐡 󿐠</span>) or a later <span style="font-family:Voy">󿐝</span> begins a new chord. Signs written twice (olol) strike the chord twice.</p>
+<p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q, and y at the end of a word, sound in two octaves at once. A word of one sign rings long. With “Words as chords”, a word that ends on its first note closes an octave higher, and a second tall sign (<span style="font-family:Voy">󿐢 󿐣 󿐡 󿐠</span>) or a later <span style="font-family:Voy">󿐝</span> begins a new chord. Signs written twice (olol) strike the chord twice. Where o and a share a note, a sounds an octave away.</p>
 <div class="btns"><button id="link">Copy link</button><button id="copy">Copy page</button><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
 <div class="meter" id="meter"></div>
 <div class="rows" id="rows"></div>
@@ -118,6 +118,8 @@ const save=()=>{try{localStorage.setItem("songbook-"+mode,JSON.stringify(key))}c
 const M=()=>MODES[mode];
 function centsAt(p,fold){const m=M();if(m.full)return m.full[p];const L=m.cents.length;if(fold)p=p%L;return m.cents[((p%L)+L)%L]+1200*Math.floor(p/L)}
 const shifted=v=>(v+ +$("shift").value)%17;
+// o and a on the same note would sound alike, so a sings an octave away: above a low o, below a high one
+const apartFromO=(s,k)=>s==="a"&&k.a===k.o;
 // signs of a word → notes {signs, cents, beats, val}
 // A word has one tall sign and q only in front. A second tall sign, or a q further on, begins a new chord: tchdol·tdy
 const NEW_CHORD=/(?<=[ktpf].*)(?=c[ktpf]h|(?<!c)[ktpf]|(?<=c)[ktpf](?!h))|(?<=.)(?=q)/;
@@ -137,6 +139,7 @@ function wordNotes(word,k,state){
     if(v===HOLD){const last=out.findLast(n=>!n.mute&&!n.held);if(last)last.beats++;out.push({s,held:!!last,mute:!last});continue}
     let c;
     if(M().step){state.at+=v;while(state.at>8)state.at-=7;while(state.at<-4)state.at+=7;c=centsAt(state.at,false)}else c=centsAt(shifted(v),$("fold").checked);
+    if(apartFromO(s,k))c=otherOctave(c);
     out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?otherOctave(c):undefined,beats:BOTH_OCTAVES.includes(s)?+$("qlength").value:1,val:v})}
   if(out.length===1&&out[0].cents!==undefined)out[0].beats*=LONE_SIGN;
   const last=out.at(-1);if(last?.s==="y"&&last.cents!==undefined)last.octave=otherOctave(last.cents);

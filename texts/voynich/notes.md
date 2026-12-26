@@ -44,6 +44,7 @@ Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (
 - In a chord the order of the signs, the place of a held sign and the silent bench are no longer heard: chey and cey sound alike. The player can let the bench roll the chord.  
 - A word with a second tall sign, or with 󿐝 further inside, is played as two chords: tchdoltdy (f78r, line 15) = tchdol + tdy. Such words are probably two words written together.  
 - Signs written twice in a row strike the same chord twice: olol = ol + ol, oror = or + or (user).  
+- Where o and a share a note (all the ring keys), a sounds one octave away: above a low o, below a high one (user).  
 - "Perfect key" (probes/melody_perfect.py): 17 letters, 17 different notes, home note D for 󿐗, open C for 󿐁. 93 % of all words have no clashing notes, in the Isidore key 81 %. Letters were placed freely, so it says nothing about the manuscript.  
 
 ## daldy, heard as the end of a song (user, 2026-12-26)  
