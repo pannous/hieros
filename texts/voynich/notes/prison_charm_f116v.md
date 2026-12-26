@@ -129,3 +129,24 @@ The runs with the most rhyme, picked by script from 3,006 lines of 7 words or mo
 
 - For: these lines rhyme like the spell, one ending kept and the front changed.  
 - Against: lines where every word ends in -y are rare, 6 of 3,006. Most lines mix in -aiin, -ol, -ar, which no x-spell has. Real spells are also only 3 to 6 words long.  
+
+## Best substitution from Voynich to magic words (U, 2026-12-26; probes/spell_shift.py + .out)  
+(U) Take a plain substitution from Voynich nonsense to magic nonsense, find the best one, and use it as the new prior. By eye only; axiom zero stands.  
+One sign = one letter; best = letter pairs, beginnings and endings most like the spells.  
+
+**Key S1** (ch, sh, iin, in as one sign each; target: rhyming spells and Semiphoras names; most signs agree in 7-8 of 8 starts):  
+o = a, e = i, y = e, a = o, ch = h, sh = p, k = r, t = l, l = y, r = x, d = c, s = m, q = v, iin = n, in = s  
+| place | EVA | S1 |  
+|---|---|---|  
+| f49v.50 | chol chor ches chkalchy | hay hax him hroyhe |  
+| f56v.15 | otchol chol chol daiin chotaiin | alhay hay hay con halon |  
+| f15v.10 | sor chor | max hax |  
+| f10r.9 | shor chor | pax hax |  
+| f49r.5 | chor sheor chey teey qotan | hax piax hie liie valoq |  
+| f75r.38 | qokeedy qokeedy qokedy qokedy qokeedy | variice variice varice varice variice |  
+
+- For: o, a, e, y all come out as vowels, unasked. chor, shor, sor are hax, pax, max, the words of the known spell.  
+- Against: hax, pax and max were in the target, so the key was built to find them. Spell words stand side by side 35 times, 27 times with stirred lines: chance or a little more. "hax pax max" in a row is nowhere.  
+- Fit: 3.54 bits a letter; the spells themselves 3.15, Latin 4.08, German 4.15 with their own best keys. Part of this lead is only the low entropy of the Voynich text.  
+- With the rhyming spells alone, y = x comes out in 8 of 8 starts (o = a in 7), as the user guessed; the other signs are not stable. d is not e there: -edy becomes -thx.  
+- **It is no shift:** the signs move by different steps, so no single turn of the alphabet gives S1.  
