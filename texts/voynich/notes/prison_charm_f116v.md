@@ -36,3 +36,8 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
 - Against: o- picks its next sign, k 29 %, t 26 %, l 21 %, r 8 %, but ch/sh hardly ever (c 2 %). A German prefix goes before any sound.  
 - Against: y-, d- and l- come off just as cleanly (79-89 %), so that alone does not make a prefix of meaning. A fifth of all words is also a lot for an- or ab-.  
 - Lone o is last in its line once in 147, by chance about 17. It leans on the next word; the split-verb place of f116v is not seen in the text.  
+- (U) Bavarian an-, or our Arabic ʿain reading (𐤏, dictionary.tsv line 0/1). (C) Counts: words starting with o- are 21 % of the text but 53 % of the labels; qo- is 15 % of the text but 1 % of the labels; 40 % of all o stand inside words, everywhere.  
+  - an- does not suit labels: names of stars or plants rarely start with it.  
+  - ʿain as a plain letter suits the o inside words, but not half of all labels starting with it.  
+  - The Arabic article al- suits the start best (star and drug names: Aldebaran, alkali), and qo- could be a joined word before it (wa-l- "and the", bi-l- "with the"), which running text needs and labels do not. The article begins with alif, not ʿain; a European ear may not tell them apart.  
+  - Against al- too: it would also go before ch/sh, where o- is rare.  
