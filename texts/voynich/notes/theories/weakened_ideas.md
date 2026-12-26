@@ -554,3 +554,19 @@ Test: `probes/letter_per_word.py` (+ .out), no key needed. In a real text one le
 Result: too little link by a factor of 3 to 10 in every single part, in A as in B. So no single part carries the letters of a running text one by one, with any fixed key or with a shift by the word before.  
 What does fit: openings and endings behave like the first and last letters of whole words in a real text. That speaks for one Voynich word = a whole word or something as independent as a word.  
 Limit: a filler rule that is not regular, a scrambled order, or letters taken now from one part and now from another are not covered. Opening + ending together (0.246, 379 kinds) is too thinly filled to judge.  
+
+## One Voynich word = one shortened word, one sign a letter (2026-12-26, night shift)  
+Idea: follow-up of the part-of-the-word test. The scribe shortens every word by a fluent rule (first letters + ending, first + last syllable, consonants + ending, last three or four letters …), with or without a shift or mark carried over from the word before.  
+Test: `probes/shortened_words.py` (+ .out). Latin and Bavarian written by 9 rules x 3 spellings x 3 ways of carrying over, compared with Voynich B in eight measures. Then the best key back for six of them, with the commonest words each short form may stand for.  
+Result: with one sign a letter no rule comes near. h2 stays at 2.8 to 3.2 (Voynich 2.18), near twins side by side 0.0 to 0.7 % (2.38 %), the same word twice 0.1 to 0.6 % (0.88 %). Read back by eye nothing: f1r.2 "dost xvlas os t vaps ecam fas", f78r.4 "pervvis pervis qvis lcvis".  
+Weakened: one sign = one letter of a shortened word.  
+**Lead that stays open: the same shortening with wordy letters.** First and last letter are each written with two signs (a table of five by five), the middle letter with one, the second sign of the start and the first of the end come from one set, and the last sign of a word moves the first sign of the next word one place on.  
+
+| | signs a word | h1 | h2 | different in 3000 | top ten | same twice | near twins | end-start link |  
+|---|---|---|---|---|---|---|---|---|  
+| Voynich B | 4.42 | 3.82 | 2.18 | 1097 | 17.8 % | 0.88 % | 2.38 % | 0.25 |  
+| Latin, first + last vowel + last | 4.75 | 4.03 | 1.96 | 627 | 22.5 % | 0.39 % | 2.53 % | 0.30 |  
+| Latin, first two + last | 4.79 | 4.21 | 2.08 | 790 | 21.1 % | 0.20 % | 1.65 % | 0.30 |  
+| Bavarian, first + last vowel + last | 4.80 | 3.98 | 1.91 | 525 | 27.4 % | 0.33 % | 2.19 % | 0.21 |  
+
+Still wrong: too few different words, and the same word twice in a row is 2 to 4 times too rare. The tables are invented, not read from the ring, and the shared set and the kind of shift were chosen after a first run. So this shows that the build is possible, not that it is the right one.  

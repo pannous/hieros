@@ -1,0 +1,184 @@
+## 1 Written by a rule; distance = mean steps from Voynich B
+                                                                                                    signs a word  h1  h2  different in 3000  top ten %  twice %  near twins %  end-start link
+  Voynich A                                                                                             4.04  3.85  2.38  1193.33  18.44  0.90  0.86  0.14
+  Voynich B                                                                                             4.42  3.82  2.18  1096.86  17.79  0.88  2.38  0.25
+  0.98 Bavarian: whole word, sounds and vowels alike = one sign, first letter shifted by the end before     4.43  3.67  2.85  1024.33  26.77  0.18  0.11  0.30
+  0.99 Bavarian: whole word, sounds alike = one sign, first letter shifted by the end before            4.43  3.88  3.01  1040.00  26.34  0.14  0.06  0.28
+  0.99 Latin: first two + last two, first letter shifted by the end before                              3.49  3.86  3.17  1222.50  19.46  0.12  0.67  0.26
+  1.01 Bavarian: first syllable + last syllable, sounds alike = one sign, first letter shifted by the end before     3.98  3.85  2.94  998.00  26.34  0.14  0.16  0.28
+  1.01 Latin: first letter + last syllable, first letter shifted by the end before                      3.45  3.89  3.21  1190.50  19.29  0.12  0.59  0.26
+  1.04 Bavarian: first syllable + last syllable, sounds and vowels alike = one sign, first letter shifted by the end before     3.98  3.64  2.77  968.50  26.77  0.18  0.22  0.30
+  1.05 Bavarian: consonants + last vowel on, sounds and vowels alike = one sign, first letter shifted by the end before     3.94  3.68  2.91  973.50  27.34  0.21  0.15  0.28
+  1.06 Bavarian: consonants + last vowel on, sounds alike = one sign, first letter shifted by the end before     3.94  3.86  3.02  989.17  26.92  0.17  0.09  0.28
+  1.06 Latin: first syllable + last letter, first letter shifted by the end before                      2.81  3.75  2.96  785.50  22.46  0.63  0.05  0.26
+  1.07 Bavarian: first letter + last syllable, sounds alike = one sign, first letter shifted by the end before     3.61  3.84  2.92  864.50  26.35  0.17  0.52  0.28
+  1.08 Bavarian: last four letters, sounds alike = one sign, first letter shifted by the end before     3.40  3.82  2.82  748.00  26.68  0.22  0.58  0.28
+  1.08 Bavarian: first two + last two, sounds alike = one sign, first letter shifted by the end before     3.40  3.82  2.85  828.50  26.34  0.17  0.52  0.28
+  1.08 Latin: first syllable + last syllable, first letter shifted by the end before                    4.01  3.92  3.18  1393.17  19.29  0.08  0.19  0.26
+  1.08 Bavarian: whole word, first letter shifted by the end before                                     4.43  3.97  3.23  1059.50  26.32  0.13  0.04  0.22
+  1.10 Bavarian: first syllable + last syllable, first letter shifted by the end before                 3.98  3.91  3.17  1037.67  26.32  0.13  0.10  0.22
+  1.12 Bavarian: first letter + last syllable, sounds and vowels alike = one sign, first letter shifted by the end before     3.61  3.65  2.80  839.67  26.78  0.21  0.59  0.30
+  2.46 Latin: last three letters, sounds and vowels alike = one sign, mark set by the end before        3.32  3.25  2.47  442.17  24.24  0.72  0.49  0.89
+  2.48 Latin: whole word, sounds alike = one sign, mark set by the end before                           5.87  3.81  3.05  1460.67  20.29  0.13  0.09  0.89
+  2.51 Latin: whole word, sounds and vowels alike = one sign, mark set by the end before                5.88  3.47  2.81  1437.50  20.28  0.13  0.12  0.89
+  by rule, closest case: whole word 0.98; first letter + last two 1.17; first two + last two 0.99; first letter + last syllable 1.01; first syllable + last letter 1.06; first syllable + last syllable 1.01; last three letters 1.27; last four letters 1.08; consonants + last vowel on 1.05
+
+  with wordy letters
+  0.77 Latin: first + last vowel + last; second sign of the start = first of the end; last sign moves the next first sign     4.75  4.03  1.96  627.33  22.47  0.39  2.53  0.30
+  0.79 Latin: first two + last; second sign of the start = first of the end; last sign moves the next first sign        4.79  4.21  2.08  790.33  21.10  0.20  1.65  0.30
+  0.80 Latin: first + first vowel + last; second sign of the start = first of the end; last sign moves the next first sign     4.75  4.05  1.97  657.33  22.29  0.28  2.06  0.30
+  0.90 Bavarian: first + last vowel + last; second sign of the start = first of the end; last sign moves the next first sign     4.80  3.98  1.91  525.17  27.41  0.33  2.19  0.21
+  0.92 Bavarian: first + first vowel + last; second sign of the start = first of the end; last sign moves the next first sign     4.80  4.00  1.95  582.33  27.49  0.27  1.78  0.21
+  0.97 Latin: first two + last two; second sign of the start = first of the end; last sign moves the next first sign     5.48  4.38  2.35  1189.83  20.33  0.16  0.52  0.30
+  0.99 Bavarian: first two + last; second sign of the start = first of the end; last sign moves the next first sign     4.90  4.18  2.02  659.83  27.14  0.22  1.30  0.21
+  1.01 Latin: first + last vowel + last; own signs for start and end; last sign moves the next first sign               4.75  4.32  1.67  627.33  22.47  0.39  2.53  0.30
+  1.02 Bavarian: first two + last two; second sign of the start = first of the end; last sign moves the next first sign     5.40  4.32  2.23  876.00  26.54  0.17  0.51  0.21
+  1.03 Latin: first two + last; own signs for start and end; last sign moves the next first sign                        4.79  4.50  1.79  790.33  21.10  0.20  1.65  0.30
+  1.04 Latin: first two + last two; own signs for start and end; last sign moves the next first sign                    5.48  4.64  2.10  1189.83  20.33  0.16  0.52  0.30
+  1.04 Latin: first + first vowel + last; own signs for start and end; last sign moves the next first sign              4.75  4.34  1.68  657.33  22.29  0.28  2.06  0.30
+  1.17 Bavarian: first + last vowel + last; own signs for start and end; last sign moves the next first sign            4.80  4.30  1.59  525.17  27.41  0.33  2.19  0.21
+  1.19 Bavarian: first + first vowel + last; own signs for start and end; last sign moves the next first sign           4.80  4.33  1.63  582.33  27.49  0.27  1.78  0.21
+  1.22 Bavarian: first two + last two; own signs for start and end; last sign moves the next first sign                 5.40  4.61  1.93  876.00  26.54  0.17  0.51  0.21
+  1.25 Bavarian: first two + last; own signs for start and end; last sign moves the next first sign                     4.90  4.50  1.70  659.83  27.14  0.22  1.30  0.21
+  1.27 Latin: first + first vowel + last; second sign of the start = first of the end; no shift                         4.75  4.00  1.90  526.83  25.92  0.45  2.36  0.00
+  1.27 Latin: first + last vowel + last; second sign of the start = first of the end; no shift                          4.75  3.98  1.89  512.00  26.42  0.62  2.78  0.00
+  1.30 Latin: first two + last; second sign of the start = first of the end; no shift                                   4.79  4.16  2.01  617.83  25.07  0.31  2.05  0.00
+  1.36 Latin: first two + last two; second sign of the start = first of the end; no shift                               5.48  4.34  2.29  996.50  23.94  0.24  0.64  0.00
+  1.37 Bavarian: first + last; second sign of the start = first of the end; last sign moves the next first sign         3.99  3.63  1.86  281.33  33.50  0.73  6.20  0.21
+  1.37 Bavarian: first + last vowel + last; second sign of the start = first of the end; no shift                       4.80  3.95  1.86  435.33  32.26  0.49  2.27  0.02
+  1.39 Bavarian: first + first vowel + last; second sign of the start = first of the end; no shift                      4.80  3.97  1.89  485.33  32.24  0.40  1.92  0.02
+  1.41 Latin: first + last; second sign of the start = first of the end; last sign moves the next first sign            3.99  3.66  1.83  243.33  27.24  1.14  7.10  0.30
+  1.48 Latin: first two + last two; own signs for start and end; no shift                                               5.48  4.60  2.03  996.50  23.94  0.24  0.64  0.00
+  1.48 Bavarian: first two + last; second sign of the start = first of the end; no shift                                4.90  4.15  1.96  544.33  31.80  0.31  1.46  0.02
+  1.49 Bavarian: first two + last two; second sign of the start = first of the end; no shift                            5.40  4.29  2.18  739.00  30.82  0.25  0.54  0.02
+  1.51 Latin: first + first vowel + last; own signs for start and end; no shift                                         4.75  4.29  1.61  526.83  25.92  0.45  2.36  0.00
+  1.51 Latin: first + last vowel + last; own signs for start and end; no shift                                          4.75  4.27  1.60  512.00  26.42  0.62  2.78  0.00
+  1.52 Bavarian: first + last; own signs for start and end; last sign moves the next first sign                         3.99  4.01  1.48  281.33  33.50  0.73  6.20  0.21
+  1.54 Latin: first two + last; own signs for start and end; no shift                                                   4.79  4.45  1.72  617.83  25.07  0.31  2.05  0.00
+  1.55 Latin: first + last; own signs for start and end; last sign moves the next first sign                            3.99  3.99  1.50  243.33  27.24  1.14  7.10  0.30
+  1.64 Bavarian: first + last vowel + last; own signs for start and end; no shift                                       4.80  4.27  1.53  435.33  32.26  0.49  2.27  0.02
+  1.67 Bavarian: first + first vowel + last; own signs for start and end; no shift                                      4.80  4.30  1.57  485.33  32.24  0.40  1.92  0.02
+  1.73 Bavarian: first two + last two; own signs for start and end; no shift                                            5.40  4.59  1.88  739.00  30.82  0.25  0.54  0.02
+  1.75 Bavarian: first two + last; own signs for start and end; no shift                                                4.90  4.47  1.64  544.33  31.80  0.31  1.46  0.02
+  1.93 Bavarian: first + last; second sign of the start = first of the end; no shift                                    3.99  3.59  1.79  237.67  39.52  1.01  6.48  0.02
+  2.05 Bavarian: first + last; own signs for start and end; no shift                                                    3.99  3.97  1.42  237.67  39.52  1.01  6.48  0.02
+  2.16 Latin: first + last; second sign of the start = first of the end; no shift                                       3.99  3.60  1.75  189.17  32.34  1.65  7.72  0.00
+  2.25 Latin: first + last; own signs for start and end; no shift                                                       3.99  3.94  1.41  189.17  32.34  1.65  7.72  0.00
+
+  end-start link by kind of shift (median of all rules): Latin, no shift 0.02; Latin, first letter shifted by the end before 0.49; Latin, mark set by the end before 0.89; Bavarian, no shift 0.06; Bavarian, first letter shifted by the end before 0.28; Bavarian, mark set by the end before 0.51
+
+## 2 Best key back; bits a letter against the shortened text
+
+### Latin: first two + last two, first letter shifted by the end before: Voynich 3.61, the shortened language itself 3.21; letters at their ring place or one back: f=h q=q
+  o=o e=i y=t a=a d=n C=e k=v l=r r=s t=c q=q S=f N=m s=d h=l c=x M=b p=g i=p m=z f=h n=k x=y
+  f1r.1   haetd tvar as acam for fost xclsid t vos fornt
+         = ? ? ? accipiam/acceptam ? ? ? t vos ?
+  f1r.2   dost xvlas os t vaps ecam fas adi xclas xclas nak
+         = ? ? os t ? ecclesiam ? ? ? ? ?
+  f3r.1   cfiod qogar eor xclor
+         = ? ? ? ?
+  f78r.3   cfinos fint qogeint qovint nt qovor ovt
+         = ? fiant/fiunt ? ? ? ? ?
+  f78r.4   qoviint qovint fint ceint ocas orvint naz
+         = ? ? fiant/fiunt ? occidas ? ?
+  f103r.1   geinar fnt tcietget ocit rfit qociit qocar fint tfnar nab ovar narnt
+         = ? ? ? occidit/occupabit ? ? ? fiant/fiunt ? ? ? ?
+  f103r.2   nab fiv exgllnt narovt ogeint gifor eig as ocet dar rviit das ab ov eint
+         = ? ? ? ? ? ? ? ? occidet/occurreret ? ? das ab ? eicerent/eiciunt
+  f116r.1   vengt fit qovab ocarfnt qociit fias ab os rrost pliasazoz
+         = ? fit ? ? ? filias/fissuras ab os ? ?
+
+### Latin: first letter + last syllable, first letter shifted by the end before: Voynich 3.57, the shortened language itself 3.26; letters at their ring place or one back: m=h t=l
+  o=e e=v y=s a=a d=i C=c k=r l=t r=n t=l q=p S=q N=m s=b h=o c=x M=z p=g i=d m=h f=f n=k x=y
+  f1r.1   facsb srat an alam qet qens xlonvb s ren qetis
+         = ? sperat/steterat an ancillam/aelam ? ? ? s ? ?
+  f1r.2   bens xroan en s radn clam qan abv xloan xloan iak
+         = bens ? en s ? clam/cellam ? ? ? ? ?
+  f3r.1   lqveb pegat cet xloet
+         = ? ? ? ?
+  f78r.3   lqvien qvis pegcvis pervis is peret ers
+         = ? quis ? ? is ? ?
+  f78r.4   pervvis pervis qvis lcvis elan etrvis iah
+         = ? ? quis ? ? ? ?
+  f103r.1   gcviat qis slvcsgcs elvs tqvs pelvvs pelat qvis sqiat iaz erat iatis
+         = ? ? ? ? ? ? ? quis ? ? erat/emerat ?
+  f103r.2   iaz qvr cxgoois iaters egcvis gvqet cvg an elcs bat trvvs ban az er cvis
+         = ? ? ? ? ? ? ? an ? bat ? ? ? ? ?
+  f116r.1   rcigs qvs peraz elatqis pelvvs qvan az en ttens dovanaheh
+         = ? ? ? ? ? ? ? en ? ?
+
+### Latin: first syllable + last letter, first letter shifted by the end before: Voynich 3.81, the shortened language itself 2.99; letters at their ring place or one back: c=q t=l p=h
+  o=i e=a y=t a=o d=e C=x k=v l=s r=n t=l q=f S=p N=m s=d h=y c=q M=r p=h i=b m=c f=k n=z x=g
+  f1r.1   koxtd tvos on olom pis pint qlynad t vin piset
+         = ? tuos onan ? pisces/pilatus ? ? t ? ?
+  f1r.2   dint qvyon in t vobn xlom pon oda qlyon qlyon eoz
+         = ? ? in/idithun t ? ? ? ? ? ? ?
+  f3r.1   lpaid fihos xis qlyis
+         = ? ? ? ?
+  f78r.3   lpaein paet fihxaet fivaet et fivis ivt
+         = ? paenituit/paenitebit ? ? et/est ? iudicabit/iurauit
+  f78r.4   fivaaet fivaet paet lxaet ilon isvaet eoc
+         = ? ? paenituit/paenitebit ? ? ? ?
+  f103r.1   hxaeos pet tlaxthxt ilat spat filaat filos paet tpeos eor ivos eoset
+         = ? peperit/percussit ? ? spargit/sparget ? ? paenituit/paenitebit ? ? ? ?
+  f103r.2   eor pav xqhyyet eosivt ihxaet hapis xah on ilxt dos svaat don or iv xaet
+         = ? pastu/partu ? ? ? ? ? onan ? dominus/domus ? dothain operantur/orietur interitu/impetu ?
+  f116r.1   vxeht pat fivor ilospet filaat paon or in ssint byaonocic
+         = ? parauit/pariet ? ? ? ? operantur/orietur in/idithun ? ?
+
+### Bavarian: whole word, sounds and vowels alike = one sign, first letter shifted by the end before: Voynich 4.21, the shortened language itself 2.89; letters at their ring place or one back: -
+  o=e e=o y=t a=a d=n C=f k=l l=r r=m t=c q=v S=g N=s s=d h=p c=b M=i p=q i=x m=k f=z n=y x=h
+  f1r.1   zaftd tlar am acas ger gemt bcpmod t lem gernt
+         = ? ? am ? ? ? ? d/t lem/lim ?
+  f1r.2   demt blpam em t laxm fcas gam ado bcpam bcpam nay
+         = ? ? im/em d/t ? ? ? ? ? ? ?
+  f3r.1   cgoed veqar fer bcper
+         = ? ? ver/vir ?
+  f78r.3   cgonem gont veqfont velont nt veler elt
+         = ? ? ? ? nt/nd ? ?
+  f78r.4   veloont velont gont cfont ecam erlont nak
+         = ? ? ? ? ? ? ?
+  f103r.1   qfonar gnt tcoftqft ecot rgot vecoot vecar gont tgnar nai elar narnt
+         = ? ? ? ekot ? ? ? ? ? ? ? ?
+  f103r.2   nai gol fbqppnt narelt eqfont qoger foq am ecft dar rloot dam ai el font
+         = ? ? ? ? ? ? ? am ? ? ? ? ? el/il vont/vund
+  f116r.1   lfnqt got velai ecargnt vecoot goam ai em rremt xpoamakek
+         = ? ? ? ? ? ? ? im/em ? ?
+
+### Bavarian: first syllable + last syllable, sounds alike = one sign, first letter shifted by the end before: Voynich 3.84, the shortened language itself 3.00; letters at their ring place or one back: o=a f=h
+  o=a e=c y=t a=e d=p C=v k=i l=s r=n t=f q=d S=k N=r s=q h=o c=b M=m p=g i=x m=l f=h n=z x=y
+  f1r.1   hevtq ties en efer kas kant bfoncq t ian kaspt
+         = ? dies en ever/entver ? ? ? d/t ian ?
+  f1r.2   qant bioen an t iexn vfer ken eqc bfoen bfoen pez
+         = ? ? an d/t ? ufer/unfruhtpfer ? ? ? ? ?
+  f3r.1   fkcaq dages vas bfoas
+         = ? ? ? ?
+  f78r.3   fkcpan kcpt dagvcpt daicpt pt daias ait
+         = ? ? ? ? bd ? ait
+  f78r.4   daiccpt daicpt kcpt fvcpt afen asicpt pel
+         = ? ? ? ? affen/angreifen ? bel/pel
+  f103r.1   gvcpes kpt tfcvtgvt afct skct dafcct dafes kcpt tkpes pem aies pespt
+         = ? ? ? ? ? ? ? ? ? ? ? ?
+  f103r.2   pem kci vbgoopt pesait agvcpt gckas vcg en afvt qes sicct qen em ai vcpt
+         = ? ? ? ? ? ? ? en ? ? sicht ? em ai ?
+  f116r.1   ivpgt kct daiem afeskpt dafcct kcen em an ssant xocenelal
+         = ? ? ? ? ? ? em an ? ?
+
+### Bavarian: consonants + last vowel on, sounds and vowels alike = one sign, first letter shifted by the end before: Voynich 4.22, the shortened language itself 2.96; letters at their ring place or one back: d=c
+  o=e e=s y=t a=p d=c C=f k=l l=n r=m t=o q=v S=d N=r s=g h=a c=b M=z p=q i=i m=k f=x n=y x=h
+  f1r.1   xpftg tlpn pm popr den demt boamsg t lem denct
+         = ? ? pm ? ? ? ? d/t lem/olim ?
+  f1r.2   gemt blapm em t lpim fopr dpm pgs boapm boapm cpy
+         = ? ? im/em d/t ? ? ? ? ? ? ?
+  f3r.1   odseg veqpn fen boaen
+         = ? ? ven/aufen ?
+  f78r.3   odscem dsct veqfsct velsct ct velen elt
+         = ? ? ? ? ht/kt ? ?
+  f78r.4   velssct velsct dsct ofsct eopm enlsct cpk
+         = ? ? ? ? ? ? ?
+  f103r.1   qfscpn dct tosftqft eost ndst veosst veopn dsct tdcpn cpz elpn cpnct
+         = ? ? ? ? ? ? ? ? ? ? ? ?
+  f103r.2   cpz dsl fbqaact cpnelt eqfsct qsden fsq pm eoft gpn nlsst gpm pz el fsct
+         = ? ? ? ? ? ? ? pm ? ? ? ? ? el/il ?
+  f116r.1   lfcqt dst velpz eopndct veosst dspm pz em nnemt iaspmpkek
+         = ? ? ? ? ? ? ? im/em ? ?
