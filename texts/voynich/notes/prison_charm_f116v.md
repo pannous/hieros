@@ -71,3 +71,8 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
 - For the belief: the readable part is itself odd and spell-like (six marix morix vix), so odd words need no key.  
 - Against: it is open whether the same hand and time wrote the page as the book; a later reader could have copied two words. Pages of ciphers also carry plain notes.  
 - It weighs only against a cipher made to hide. It does not decide between a private script, Chinese by ear, and spells.  
+
+## vntzifer: could "Ziffer" be in it? (U, 2026-12-26; sources in theories/ping_pong.md)  
+- The noun Ziffer is in German from about 1400, but its secret-writing sense only by 1577 and the verb entziffern only from 1673. "Decipher" stays a stretch (user agrees).  
+- Another split that needs no verb: **vnt zifer** = "and Ziffer", with vnt a common spelling of und. Around 1430 that would be "and number / zero", not "and secret writing".  
+- It does not suit the liver beside it; vermin (untzifer, printed 1497) does. The letters themselves are disputed (also read putrifer).  
