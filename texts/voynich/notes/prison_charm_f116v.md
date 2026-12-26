@@ -58,4 +58,8 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
   - f82r rshedy qoteedy qokeedy lochedy (-edy)  
 - None of them is a crib: they are what the text does everywhere.  
 - What stays is the way of making words: spell words by changing one letter would give fixed endings and near-repeats. Open: it does not explain why the end of a word fits the start of the next, nor 35,000 words of it.  
+- (U, user's idea) y 󿐗 = x and d 󿐉 = e: then -dy 󿐉󿐗 = -ex, close to the -ix of the spell. y = x goes one letter back, d = e one letter forward.  
+  - One rule covers both: neighbours swap places (d↔e, f↔g … x↔y, in the 24-letter alphabet with u and v, without j and w).  
+  - By eye only, a few lines of f1r, f2r, f3r, f103r, f111r: nothing readable, with the two letters or with the full swap. shedy → sheex, qokeedy → qokeeex, daiin → eaiin.  
+  - Against: 40 % of all words would end in x, and it does not help the entropy. For: a fixed ending -ex/-ix is what a spell has.  
 - Reading of line 4: ZL 3b has "oror sheey valsch vbren so nim gaf mich o", not "aror … palsen pbren". The idea 藥油水 beside "balsam" needs the second reading.  

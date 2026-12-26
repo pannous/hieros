@@ -1,0 +1,28 @@
+numbers 1-17 in the row: 14; missing [10, 11, 17]
+doubling 1 2 4 8 16 (兩 up to 1 斤; Lot up to 1 Mark) [aiin = 32]: missing none; in order yes, stirred 2.9%
+Lot doubling with the pound, 1 2 4 8 16 32 [aiin = 32]: missing none; in order no, stirred 0.5%
+Lot doubling with the pound, 1 2 4 8 16 32 [aiin = 30]: missing [32]; in order no, stirred 0.0%
+Lot doubling with the pound, 1 2 4 8 16 32 [aiin = 10]: missing [32]; in order no, stirred 0.0%
+small to large: 24 銖 = 兩, 16 兩 = 斤, 30 斤 = 鈞, 4 鈞 = 石 [aiin = 32]: missing [30]; in order no, stirred 0.0%
+small to large: 24 銖 = 兩, 16 兩 = 斤, 30 斤 = 鈞, 4 鈞 = 石 [aiin = 30]: missing none; in order no, stirred 1.4%
+small to large: 24 銖 = 兩, 16 兩 = 斤, 30 斤 = 鈞, 4 鈞 = 石 [aiin = 10]: missing [30]; in order no, stirred 0.0%
+large to small: 4 鈞, 30 斤, 16 兩, 24 銖 [aiin = 32]: missing [30]; in order no, stirred 0.0%
+large to small: 4 鈞, 30 斤, 16 兩, 24 銖 [aiin = 30]: missing none; in order yes, stirred 1.4%
+large to small: 4 鈞, 30 斤, 16 兩, 24 銖 [aiin = 10]: missing [30]; in order no, stirred 0.0%
+same without the 24 [aiin = 32]: missing [30]; in order no, stirred 0.0%
+same without the 24 [aiin = 30]: missing none; in order yes, stirred 25.2%
+same without the 24 [aiin = 10]: missing [30]; in order no, stirred 0.0%
+銖 weights 1 2 3 6 12 [aiin = 32]: missing none; in order no, stirred 1.8%
+兩 = 10 錢, 斤 = 16 兩 [aiin = 32]: missing [10]; in order no, stirred 0.0%
+兩 = 10 錢, 斤 = 16 兩 [aiin = 30]: missing [10]; in order no, stirred 0.0%
+兩 = 10 錢, 斤 = 16 兩 [aiin = 10]: missing none; in order yes, stirred 49.8%
+2 4 8 side by side [aiin = 32]: missing none; in order yes, stirred 2.0%
+apothecary 3 scruples, 8 drams, 12 ounces [aiin = 32]: missing none; in order no, stirred 16.6%
+
+weight names by dialect
+  Min (Taiwan)              銖 –         兩 lioŋ      斤 kin       鈞 kun       石 sik       錢 tsinn     分 hun     
+  Wu (Shanghai)             銖 –         兩 lian      斤 cin       鈞 cun       石 zah       錢 zhi       分 fen     
+  Hakka (Meixian, 1900s)    銖 ʃu        兩 lioŋ      斤 kin       鈞 kiun      石 ʃak       錢 tsʰien    分 fun     
+  Cantonese                 銖 zyu       兩 loeŋ      斤 gan       鈞 gwan      石 sek       錢 cin       分 fan     
+  Tang                      銖 dʑu       兩 lˠɑŋ      斤 kˠɨn      鈞 kʲwin     石 dʑak      錢 dzʲen     分 fun     
+  Dunhuang                  銖 ɕu        兩 ljaŋ      斤 kin       鈞 gjwin     石 ɕeg       錢 dzen      分 pʰun    

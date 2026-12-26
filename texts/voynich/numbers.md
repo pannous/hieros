@@ -40,3 +40,27 @@ The alphabet rhyme number “radicals”
 ## 150 (C, 2026-12-25)  
 s y 󿐊󿐗 = Ν Ρ = 50 100, written smallest-first = 150, the number of the Psalms. It stands in all three text rings of f57v.  
 Greek ρν' = 150, Hebrew קנ. Rosary: 150 = 15 decades × 10. Details in hebrew.md, under "150: the Psalms".  
+
+## Weights: pound and 斤 (C, 2026-12-26)  
+1 斤 = 16 兩, as 1 pound = 16 ounces = 32 Lot.  
+| Lot | Europe | China | sign |  
+|---|---|---|---|  
+| 1 | Lot | 半兩 | 󿐔 o |  
+| 2 | Unze | 兩 (also "two") | 󿐚 l |  
+| 4 | Vierding | 二兩 | 󿐃 r |  
+| 8 | half mark | 四兩 | 󿐄 m |  
+| 16 | Mark | 半斤 = 八兩 | 󿐌 c |  
+| 32 | Pfund | 斤 | 󿐐󿐀󿐀󿐁 aiin |  
+
+More: 24 銖 = 1 兩, 10 錢 = 1 兩, 30 斤 = 1 鈞, 4 鈞 = 1 石.  
+| | Min | Wu | Hakka | Cantonese | Tang | Dunhuang |  
+|---|---|---|---|---|---|---|  
+| 銖 | – | – | ʃu | zyu | dʑu | ɕu |  
+| 兩 | lioŋ | lian | lioŋ | loeŋ | lˠɑŋ | ljaŋ |  
+| 斤 | kin | cin | kin | gan | kˠɨn | kin |  
+| 鈞 | kun | cun | kiun | gwan | kʲwin | gjwin |  
+| 石 | sik | zah | ʃak | sek | dʑak | ɕeg |  
+| 錢 | tsinn | zhi | tsʰien | cin | dzʲen | dzen |  
+
+Fits: 2 󿐚 l = liang, as in the f57b list above. The steps 1 2 4 8 16 stand in order in the inner row of f57v.  
+Does not decide: Europe has the same steps, and 32 stands before 16. Details in 17.md, under "1 Pound = 32 Lot".  
