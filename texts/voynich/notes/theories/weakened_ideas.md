@@ -438,3 +438,9 @@ Idea: front marks (qo-/o-/y-) and endings (-y, -dy, -n, -r, -l) are joining form
 Test: `probes/ring_syllables.py --bodies` (output `ring_syllables_bodies.out`) reads the first lines of f1r, f3r, f78r, f103r with fronts and endings silent, four keys (ring openings with e/i/a/o or dot vowels, benches as aspirates, only vowels shifted), word by word and run together.  
 Result: open syllables in a short loop, f3r "SO SEO SO BA SM", f78r "FE FA FE SCE FE SCE F". Not one Latin word, and no word boundary shows up in the run-together text.  
 Weakened, not ruled out: the body may still be a ring syllable, but then the strokes (e/ee/a/o) are not vowels, or the openings are not the ring's next letters.  
+
+## Strokes as next-letter shifts (2026-12-26, night shift)  
+Idea: the ring gives Isidore's 17 Latin letters (l A, d B, r C, v D, x E, k F, m G, f/p I, t M, s N, @170 O, @171 P, y S, c T, @172 U). The ring has no sign for many letters, so the scribe reaches them fluently with Augustus' recipe "pro a b": each stroke e (or i) after a sign moves it one letter on (ch = T, che = U, d = B, de = C).  
+Test: `probes/ring_syllables.py --strokes` (output `ring_syllables_strokes.out`), o = O, a = A, n = N, h and q silent. Two variants (e and i shift / only e shifts), each word read forwards and backwards.  
+Result: consonant clumps, e.g. f78r forwards "OGBS OGBS NBBS", f3r "STOC TOC BAG OMTAG TAG", backwards "SCFOSCFO". The -dy ending becomes BS everywhere. No Latin word.  
+Weakened, not ruled out: the shift may run backwards (e = one letter back) or count along the ring signs instead of the Latin alphabet.  

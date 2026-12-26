@@ -70,6 +70,43 @@ def bodies():
                 print(f"  {page}.{number:<3} {' '.join(r or '-' for r in read)}\n  {'':8}{''.join(read).lower()}")
 
 
+# Isidore's 17 Latin letters in ring order (o = start/zero), and Augustus' recipe "pro a b": each stroke e or i written
+# after a sign moves it one letter on, so a fluent scribe reaches the letters that have no sign of their own
+ISIDORE_LATIN = "ABCDEFGILMNOPRSTU"
+RING_LETTERS = dict(zip(["l", "d", "r", "v", "x", "k", "m", "f", "t", "s", "@170;", "@171;", "y", "c", "@172;"],
+                        "ABCDEFGIMNOPSTU")) | {"p": "I"}
+STROKE_KEYS = {"strokes e and i shift the letter before; o = O, a = A, n = N, h and q silent": "ei",
+               "only e shifts; i = I": "e"}
+STROKE_SIGNS = {"o": "O", "a": "A", "n": "N", "i": "I", "h": "", "q": ""}
+GLYPH = re.compile(r"@\d+;|.")
+
+
+def stroke_read(word, shifters):
+    letters = []
+    for sign in GLYPH.findall(word):
+        if sign in shifters and letters and letters[-1] and letters[-1] in ISIDORE_LATIN:
+            letters[-1] = ISIDORE_LATIN[(ISIDORE_LATIN.index(letters[-1]) + 1) % len(ISIDORE_LATIN)]
+        else:
+            letters.append(RING_LETTERS.get(sign, STROKE_SIGNS.get(sign, "" if sign in shifters else "?")) or "")
+            letters = [x for x in letters if x]
+    return "".join(letters)
+
+
+def strokes():
+    """Read by eye only: sample lines with the strokes as next-letter shifts, forwards and with each word backwards."""
+    lines = {}
+    for t in tokens():
+        if t.locus == "P":
+            lines.setdefault((t.folio, t.line), []).append(t.word)
+    for name, shifters in STROKE_KEYS.items():
+        for direction, turn in (("forwards", lambda w: w), ("each word backwards", lambda w: w[::-1])):
+            print(f"\n### {name}, {direction}")
+            for folio, _ in SAMPLES:
+                for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
+                    read = [stroke_read(turn(w), shifters) for w in line]
+                    print(f"  {page}.{number:<3} {' '.join(read)}\n  {'':8}{''.join(read).lower()}")
+
+
 def cut(word):
     """word -> [(front, opening, strokes, ending)], None if a sign is left over"""
     parts, at = [], 0
@@ -215,4 +252,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(bodies() if "--bodies" in sys.argv else main())
+    sys.exit(bodies() if "--bodies" in sys.argv else strokes() if "--strokes" in sys.argv else main())
