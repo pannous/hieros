@@ -1,0 +1,56 @@
+
+## e left out, -iin at 14
+  A inside words  0.425 of a turn a step (no direction: .5)   dealt rings as cheap 4.9%   best possible 0.327
+  A over the gap  0.465 of a turn a step (no direction: .5)   dealt rings as cheap 16.8%   best possible 0.272
+  A both          0.434 of a turn a step (no direction: .5)   dealt rings as cheap 1.8%   best possible 0.405
+  A both, one sign left out: oa 0.494 37.3%   l 0.452 7.0%   d 0.418 0.5%   r 0.434 1.5%   k 0.426 2.3%   m 0.434 1.7%   fp 0.433 1.9%   t 0.428 2.1%   s 0.431 2.2%   y 0.425 3.7%   c 0.433 2.9%   q 0.447 7.0%
+  A both, without q and o/a: 0.503 55.3%
+  A the text's own wheel: oa n l m r k fp d c t y s q
+  B inside words  0.451 of a turn a step (no direction: .5)   dealt rings as cheap 14.7%   best possible 0.296
+  B over the gap  0.404 of a turn a step (no direction: .5)   dealt rings as cheap 3.3%   best possible 0.273
+  B both          0.440 of a turn a step (no direction: .5)   dealt rings as cheap 4.8%   best possible 0.358
+  B both, one sign left out: oa 0.481 34.6%   l 0.453 10.4%   d 0.406 0.4%   r 0.437 5.2%   k 0.428 4.2%   m 0.440 4.2%   fp 0.439 4.7%   t 0.434 4.0%   s 0.434 3.4%   y 0.436 3.1%   c 0.443 8.0%   q 0.472 20.2%
+  B both, without q and o/a: 0.510 57.0%
+  B the text's own wheel: oa m n l r t fp s c k d y q
+
+## e = c 16, -iin at 14
+  A inside words  0.427 of a turn a step (no direction: .5)   dealt rings as cheap 6.9%   best possible 0.314
+  A over the gap  0.465 of a turn a step (no direction: .5)   dealt rings as cheap 17.1%   best possible 0.273
+  A both          0.436 of a turn a step (no direction: .5)   dealt rings as cheap 3.0%   best possible 0.392
+  A both, one sign left out: oa 0.510 64.7%   l 0.452 9.4%   d 0.420 1.3%   r 0.435 3.9%   k 0.429 3.8%   m 0.436 3.9%   fp 0.435 3.4%   t 0.430 3.6%   s 0.433 3.6%   y 0.416 2.2%   c 0.431 3.2%   q 0.448 8.3%
+  A both, without q and o/a: 0.519 75.7%
+  A the text's own wheel: oa n l m r k fp t d s ce y q
+  B inside words  0.440 of a turn a step (no direction: .5)   dealt rings as cheap 10.5%   best possible 0.271
+  B over the gap  0.403 of a turn a step (no direction: .5)   dealt rings as cheap 3.2%   best possible 0.273
+  B both          0.432 of a turn a step (no direction: .5)   dealt rings as cheap 4.3%   best possible 0.335
+  B both, one sign left out: oa 0.467 27.1%   l 0.443 7.6%   d 0.416 0.9%   r 0.429 4.5%   k 0.424 3.9%   m 0.432 4.0%   fp 0.431 3.5%   t 0.428 3.8%   s 0.429 4.1%   y 0.411 1.4%   c 0.436 5.9%   q 0.460 13.7%
+  B both, without q and o/a: 0.489 41.7%
+  B the text's own wheel: oa m n l r k t fp s ce d y q
+
+## e left out, -iin at 13
+  A inside words  0.421 of a turn a step (no direction: .5)   dealt rings as cheap 4.2%   best possible 0.327
+  A over the gap  0.473 of a turn a step (no direction: .5)   dealt rings as cheap 22.7%   best possible 0.272
+  A both          0.434 of a turn a step (no direction: .5)   dealt rings as cheap 1.8%   best possible 0.404
+  A both, one sign left out: oa 0.498 47.4%   l 0.451 6.8%   d 0.417 0.4%   r 0.433 1.5%   k 0.425 1.8%   m 0.434 1.9%   fp 0.432 1.6%   t 0.427 1.8%   s 0.430 1.8%   y 0.424 3.0%   c 0.431 2.8%   q 0.447 6.6%
+  A both, without q and o/a: 0.507 63.3%
+  A the text's own wheel: oa n l m r k fp t d y s c q
+  B inside words  0.448 of a turn a step (no direction: .5)   dealt rings as cheap 13.7%   best possible 0.298
+  B over the gap  0.414 of a turn a step (no direction: .5)   dealt rings as cheap 4.7%   best possible 0.272
+  B both          0.439 of a turn a step (no direction: .5)   dealt rings as cheap 4.2%   best possible 0.357
+  B both, one sign left out: oa 0.484 39.8%   l 0.453 10.3%   d 0.405 0.4%   r 0.437 5.3%   k 0.428 3.9%   m 0.440 4.2%   fp 0.438 3.9%   t 0.434 3.8%   s 0.433 4.0%   y 0.436 3.7%   c 0.442 6.9%   q 0.471 19.0%
+  B both, without q and o/a: 0.514 61.8%
+  B the text's own wheel: oa m n l r fp c k t s d y q
+
+## e and -iin left out
+  A inside words  0.402 of a turn a step (no direction: .5)   dealt rings as cheap 1.0%   best possible 0.339
+  A over the gap  0.518 of a turn a step (no direction: .5)   dealt rings as cheap 68.0%   best possible 0.263
+  A both          0.432 of a turn a step (no direction: .5)   dealt rings as cheap 0.2%   best possible 0.418
+  A both, one sign left out: oa 0.509 65.0%   l 0.449 1.5%   d 0.415 0.0%   r 0.431 0.1%   k 0.422 0.2%   m 0.432 0.2%   fp 0.430 0.1%   t 0.425 0.2%   s 0.429 0.4%   y 0.419 0.1%   c 0.415 0.1%   q 0.442 1.5%
+  A both, without q and o/a: 0.516 78.7%
+  A the text's own wheel: oa l m r k fp d s c t y q
+  B inside words  0.430 of a turn a step (no direction: .5)   dealt rings as cheap 5.9%   best possible 0.306
+  B over the gap  0.466 of a turn a step (no direction: .5)   dealt rings as cheap 27.7%   best possible 0.258
+  B both          0.439 of a turn a step (no direction: .5)   dealt rings as cheap 3.7%   best possible 0.364
+  B both, one sign left out: oa 0.490 42.1%   l 0.453 9.8%   d 0.402 0.1%   r 0.436 3.9%   k 0.426 3.1%   m 0.439 3.6%   fp 0.438 3.9%   t 0.433 3.9%   s 0.434 3.7%   y 0.432 2.4%   c 0.431 4.3%   q 0.470 18.6%
+  B both, without q and o/a: 0.520 64.6%
+  B the text's own wheel: oa m l r t fp c k s d y q

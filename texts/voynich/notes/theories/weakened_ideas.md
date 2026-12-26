@@ -586,3 +586,10 @@ Result: in the Voynich start, middle and ending do go together (1.1 to 1.2 bits 
 By eye: loose usual words, because only usual words are offered: f1r.1 "regno exsurge sum finem iusti iniquitates habeo spiritus exulta irent". No sentence.  
 Weakened: exactly this rule, for Latin and Bavarian. Not tested: first two letters + last, whole syllables for start and ending, the start read together with the ending before it (the front mark as the carried shift), Currier A.  
 Correction to the two rounds before: the helper that cuts real texts into lines lost one word at every line end. Fixed and run again; the numbers move by 0.02 at most in the link table and no conclusion changes.  
+
+## A wheel that always turns the same way (2026-12-26, night shift)  
+Idea: the scribe goes on round the f57v ring from sign to sign, through the word and over the gap into the next one. Then every sign would have its fixed place in the word by itself, and an ending would set the next beginning.  
+Test: `probes/ring_turns.py` (+ .out). How much of a turn does a step cost, compared with the same ring with its places dealt again? Four ways of taking e and -iin, Currier A and B.  
+Result: at first sight yes: 0.43 to 0.44 of a turn a step (0.5 = no direction), only 0.2 to 5 % of dealt rings are as cheap, in A and B alike. But it hangs on one sign. Without o/a 󿐔󿐐 27 to 65 % of dealt rings are as cheap, without o/a and q 󿐝 42 to 79 %.  
+So it only repeats what was known: q before o (place 17 before 1; q = the last ring sign was partly chosen because of qo) and l, r after o/a (places 2 and 4 after 1). The other signs do not follow the ring.  
+Weakened: the ring as a wheel with one direction. What stays: o 󿐔 stands between q 󿐝 and l 󿐚 both on the ring and in the words.  
