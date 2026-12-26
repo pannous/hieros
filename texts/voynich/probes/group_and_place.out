@@ -1,0 +1,82 @@
+
+## Voynich, Currier A
+  split by turns inside words   : inside 82.2%, over the space 49.3%   { ch d l k r t iin sh q s cth ckh m }  { o y a e ee }
+     letter = first set + other:  152 kinds,  52 cover 95%; 5.23 bits a letter, 3.88 after the letter before   o l r y cho da iin qo che dy sho s k t chy a d ko ka ke to she m ch
+     letter = second set + other:  132 kinds,  36 cover 95%; 4.78 bits a letter, 3.73 after the letter before   ch y ol d e or ok aiin sh q o od ot al s k ar ee cth t yk ain yt ckh
+  split by turns over spaces too: inside 80.2%, over the space 62.5%   { d l k r e t iin q s ee cth ckh m }  { o y ch a sh }
+     letter = first set + other:  184 kinds,  65 cover 95%; 5.66 bits a letter, 4.06 after the letter before   o da l y qo eo ch dy iin k r ey lch tch rch a kch lo ko sh ka ro eey to
+     letter = second set + other:  144 kinds,  45 cover 95%; 5.15 bits a letter, 4.09 after the letter before   ch ol y ok or d aiin od ot sh che e al ar q yd o s yk yq ee yt she k
+
+## Voynich, Currier A, front mark off
+  split by turns inside words   : inside 80.1%, over the space 42.0%   { o y a e ee p }  { ch d l k r t iin sh s cth ckh m }
+     letter = first set + other:  128 kinds,  32 cover 95%; 4.63 bits a letter, 3.65 after the letter before   y ch d k ol e t aiin sh or o od al s ar ee cth l r ckh ain ok am os
+     letter = second set + other:  155 kinds,  53 cover 95%; 5.32 bits a letter, 3.93 after the letter before   l r cho da o iin y che dy sho s k t a chy d ko ka ke to she m ch p
+  split by turns over spaces too: inside 77.8%, over the space 55.4%   { d l k r e t iin s ee cth ckh m p }  { o ch y a sh }
+     letter = first set + other:  184 kinds,  63 cover 95%; 5.63 bits a letter, 3.98 after the letter before   o l da eo iin r y ch dy k ey lch tch rch kch a ko sh ka eey to s iinch m
+     letter = second set + other:  153 kinds,  46 cover 95%; 5.19 bits a letter, 4.11 after the letter before   ch ol d y aiin or k sh od t e che yk al ar yd s yt ee o ok she cth l
+
+## Voynich, Currier A, signs stirred inside each word
+  split by turns inside words   : inside 63.0%, over the space 49.4%   { ch d l k r t iin sh q s cth ckh m }  { o y a e ee }
+     letter = first set + other:  175 kinds,  59 cover 95%; 5.34 bits a letter, 4.86 after the letter before   o y ch d l a r k e iin t sh cho lo q s ko ro chy da ee iina do to
+     letter = second set + other:  176 kinds,  60 cover 95%; 5.34 bits a letter, 4.85 after the letter before   o y ch d l a r k e t iin ol och sh s q ok ych or ad ee od aiin oq
+  split by turns over spaces too: inside 62.9%, over the space 49.6%   { ch d l k r t iin sh q s cth ckh m }  { o y a e ee }
+     letter = first set + other:  194 kinds,  66 cover 95%; 5.63 bits a letter, 5.00 after the letter before   o ch y d l r k cho e a lo iin t ko sh chy ro q da do s iina to ee
+     letter = second set + other:  196 kinds,  68 cover 95%; 5.63 bits a letter, 4.97 after the letter before   o ch y d l a r k e och ol t iin ok or ych sh od s q ad aiin ot oq
+
+## Voynich, Currier B
+  split by turns inside words   : inside 83.7%, over the space 59.9%   { d k l ch q r t sh iin in s p m }  { o y a e ee }
+     letter = first set + other:  159 kinds,  45 cover 95%; 5.04 bits a letter, 3.58 after the letter before   o dy l qo y che r ka iin da a she kee in ch ta ke k d te p s cho t
+     letter = second set + other:  141 kinds,  32 cover 95%; 4.76 bits a letter, 3.37 after the letter before   y ch ok q ed ol d e sh aiin ot ar al k ee l ain eed or od o s t p
+  split by turns over spaces too: inside 81.7%, over the space 69.6%   { d e k l q r t iin in s p m }  { o y a ch ee sh }
+     letter = first set + other:  195 kinds,  60 cover 95%; 5.49 bits a letter, 3.78 after the letter before   dy e qo o l ka y da kee ch ey k eo lch ta ra ee lo ro iino sh t lsh a
+     letter = second set + other:  151 kinds,  40 cover 95%; 5.14 bits a letter, 3.79 after the letter before   y d ok che ol yq aiin ot ar e al ch k ee she ain eed or q od sh yl yd chd
+
+## Voynich, Currier B, front mark off
+  split by turns inside words   : inside 80.9%, over the space 54.0%   { d k l ch r t sh iin in s m ckh }  { y a e o ee p }
+     letter = first set + other:  165 kinds,  45 cover 95%; 5.13 bits a letter, 3.77 after the letter before   dy l che r y ka iin da a o she kee in ch ta ke p k d te s cho t m
+     letter = second set + other:  143 kinds,  29 cover 95%; 4.56 bits a letter, 3.35 after the letter before   y k ch ed t d l e sh aiin ar al ee ol ain eed r od s or o pch am air
+  split by turns over spaces too: inside 78.0%, over the space 64.4%   { d e k l r t iin in s p m ckh }  { y a ch o ee sh }
+     letter = first set + other:  197 kinds,  59 cover 95%; 5.49 bits a letter, 3.82 after the letter before   dy e l ka da y kee r ey o ch iin k lch eo ta ra ee sh in t lsh iinch a
+     letter = second set + other:  157 kinds,  40 cover 95%; 5.15 bits a letter, 3.93 after the letter before   d k che y yk aiin e ar al t ch ol ee she yt l ain yl eed od sh yd or chd
+
+## Voynich, Currier B, signs stirred inside each word
+  split by turns inside words   : inside 61.6%, over the space 49.4%   { d k l ch q r t sh iin in s p m }  { o y a e ee }
+     letter = first set + other:  191 kinds,  57 cover 95%; 5.38 bits a letter, 4.94 after the letter before   o y d a l e k ch q r ee t sh iin dy lo ko chy qo in de s ky do
+     letter = second set + other:  192 kinds,  57 cover 95%; 5.39 bits a letter, 4.94 after the letter before   o y d a l e k ch q r ee t sh iin yd ol ok ych oq s ed in od yk
+  split by turns over spaces too: inside 61.6%, over the space 49.5%   { d k l ch q r t sh iin in s p m }  { o y a e ee }
+     letter = first set + other:  213 kinds,  64 cover 95%; 5.67 bits a letter, 5.08 after the letter before   o y d l e ch k a q r dy ee t lo ko sh chy iin do qo ky de ra la
+     letter = second set + other:  204 kinds,  64 cover 95%; 5.67 bits a letter, 5.07 after the letter before   o y d l ch a k e q r yd t ee ol ok sh iin ych od oq yk ed al ar
+
+## Latin, plain letters
+  split by turns inside words   : inside 78.3%, over the space 48.4%   { T S N R M C D L P B Q G F }  { E I U A O }
+     letter = first set + other:  105 kinds,  63 cover 95%; 5.57 bits a letter, 4.30 after the letter before   E S T N I A U M R O TE TU TI QU RA RI DI RE C DE MI TA SU NI
+     letter = second set + other:  107 kinds,  58 cover 95%; 5.67 bits a letter, 4.43 after the letter before   T I U E A ET S ER IN C D R IT UM US IS P N ES ON M EN L O
+  split by turns over spaces too: inside 78.3%, over the space 48.4%   { T S N R M C D L P B Q G F }  { E I U A O }
+     letter = first set + other:  105 kinds,  66 cover 95%; 5.82 bits a letter, 4.59 after the letter before   S E N T I U A M TE R TI TU ME O SE QU TA RI RE RA MI DI SU SI
+     letter = second set + other:  108 kinds,  62 cover 95%; 5.79 bits a letter, 4.56 after the letter before   T U I ET E ER IN A S IT UM US R C D IS ES ON EN P N OR L AM
+     real letters:   23 kinds,  15 cover 95%; 3.92 bits a letter, 3.45 after the letter before
+
+## Latin in a rune cipher, two signs for some numbers
+  split by turns inside words   : inside 100.0%, over the space 100.0%   { s r a e o y n b }  { C S d l k t }
+     letter = first set + other:   62 kinds,  49 cover 95%; 5.67 bits a letter, 4.32 after the letter before   e t sd k sl rC rS y r s C S ak al at ad sC aC sS aS ek rk rt et
+     letter = second set + other:   45 kinds,  33 cover 95%; 5.06 bits a letter, 4.65 after the letter before   ks ts lr dr de le Ca Sa ly dy Cs Ss Co So Sr Sn Cr Cn ka ta to ko ke te
+  split by turns over spaces too: inside 100.0%, over the space 100.0%   { s r a e o y n b }  { C S d l k t }
+     letter = first set + other:   62 kinds,  44 cover 95%; 5.52 bits a letter, 4.83 after the letter before   sd sl rC rS ek et ak rk at rt sC eC sS al eS ad aC aS st sk ot ok ol od
+     letter = second set + other:   45 kinds,  33 cover 95%; 5.06 bits a letter, 4.65 after the letter before   ks ts lr dr de le Ca Sa ly dy Cs Ss Co So Sr Sn Cr Cn ka ta to ko ke te
+
+## Bavarian, plain letters
+  split by turns inside words   : inside 71.7%, over the space 36.5%   { E I A T O C P }  { N U D R S H L M Z G B }
+     letter = first set + other:  116 kinds,  48 cover 95%; 5.23 bits a letter, 4.02 after the letter before   D U T EN ER S E N I A IN CH L G M H EM ON R Z O AN AZ IS
+     letter = second set + other:  116 kinds,  55 cover 95%; 5.38 bits a letter, 3.98 after the letter before   N R I E DE U A T Z M D L UO DA ST C UE S GE H LE DI HE P
+  split by turns over spaces too: inside 71.2%, over the space 39.9%   { E I A T O C P }  { N U D R S H L M Z G B }
+     letter = first set + other:  128 kinds,  56 cover 95%; 5.49 bits a letter, 4.16 after the letter before   D U EN ER N A T S I E IN CH M L G EM ON AN IS H AZ Z TU O
+     letter = second set + other:  134 kinds,  61 cover 95%; 5.60 bits a letter, 4.13 after the letter before   N E R I DE U T A DA Z UO ST UE C L M GE D S DI LE H HE NT
+     real letters:   23 kinds,  16 cover 95%; 3.97 bits a letter, 3.31 after the letter before
+
+## Bavarian in a rune cipher, two signs for some numbers
+  split by turns inside words   : inside 100.0%, over the space 100.0%   { s a r e o y n b }  { t k S C d l }
+     letter = first set + other:   62 kinds,  49 cover 95%; 5.58 bits a letter, 3.96 after the letter before   s t k rt rk e sC sS sd l a d sl r rS at ak rC S C et ek aS sk
+     letter = second set + other:   45 kinds,  33 cover 95%; 5.04 bits a letter, 4.44 after the letter before   ts ks Cs Ss dr lr kr tr da ta la de le ka Sa Ca dy ly So Co to ko tb Ce
+  split by turns over spaces too: inside 100.0%, over the space 100.0%   { s a r e o y n b }  { t k S C d l }
+     letter = first set + other:   62 kinds,  46 cover 95%; 5.46 bits a letter, 4.68 after the letter before   rt rk sd sC sl sS sk st at ak et ek rS rC al aS ad aC oS oC od ol yt ot
+     letter = second set + other:   45 kinds,  33 cover 95%; 5.04 bits a letter, 4.44 after the letter before   ts ks Cs Ss dr lr kr tr da ta la de le ka Sa Ca dy ly So Co to ko tb Ce

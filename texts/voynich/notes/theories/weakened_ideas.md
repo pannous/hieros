@@ -778,3 +778,10 @@ Counted again with all spaces removed (Bavarian = Megenberg, joined too), what f
 - Example, f27r: ·y begins with ch 7, sh 4, d 4 there, on f14v with d 6, cth 2, t 2. In the star pages -kaiin with l in front stands seven times each on f107r and f107v.  
 - So neither the first sign nor qo-/o-/y- can simply be dropped. The ending tells the page most of all (0.095 in B).  
 - Not excluded: a joint sign chosen by a habit that changes from page to page inside one hand. It would look the same. Also open: a sign that is joint and message at once, such as a letter shifted by the ending before.  
+
+## Rune cipher: one letter = group sign + place sign (2026-12-26, night shift)  
+- Idea: the rune row was cut into three groups; a letter is written as two numbers, group and place. Two sets of signs then take turns. The two halves of a letter may lie on both sides of a word space.  
+- Test without a key (`probes/group_and_place.py`, out: `probes/group_and_place.out`): every split of the 18 commonest signs into two sets. A planted rune cipher takes turns in 100 % of the steps, also over the spaces.  
+- Voynich: 82 % (A) and 84 % (B) inside words, 49 % and 60 % over the space. Plain Latin letters 78 % and 48 % (vowels and consonants), Bavarian 72 % and 37 %, Voynich signs stirred inside each word 62–63 %.  
+- So no strict rune cipher, and no letter cut in two by the space as a rule. The turns are broken by e+y, e+o, ee+y, l+k, ch+d, t+ch, k+ch.  
+- Still open: the split found is {o y a e ee} against all the rest. Read as pairs "one of o y a e ee + the sign after it" the text has 2.7 (A) and 2.9 (B) pairs a word, and in B 3.37 bits a pair after the pair before; real letters have 3.45 (Latin) and 3.31 (Bavarian). But it has 32–36 usual pairs (95 % of the text) where real letters have 15–16.  
