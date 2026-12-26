@@ -51,3 +51,10 @@ Our prefix follows the ending of the word before (statistics.md → The prefix f
 - Arabic: al- loses its a after a vowel (wa-l-).  
 - Tibetan: the indefinite article cig / zhig / shig follows the last letter of the word before, but it belongs to that word.  
 - Against all of them: ours is a preference of 45-60 %, and it touches almost every k/t word, far more words than an article would.  
+
+## Coptic: 󿐔 as Φ is an article (U idea, C check from memory, 2026-12-26, not tested on the text)  
+The user reads 󿐔 in the ring as U / Φ and lists Coptic ⲟ (Greek article in Greek words) and ⲟⲩ- "a".  
+- **Bohairic, the northern dialect and the church language of the time:** "the" (masculine) is ⲡ-, and ⲫ- (ph) before ⲃ ⲓ ⲗ ⲙ ⲛ ⲟⲩ ⲣ: ⲫⲣⲏ "the sun", ⲫⲛⲟⲩϯ "God". It comes from Egyptian pꜣ 𓅮.  
+- **ⲟⲩ-** is "a". So both of the user's values for 󿐔, U and Φ, are articles in one language.  
+- For it: o- 󿐔 stands freely before l 󿐚 (14 % of the o- words), one of the sounds that call for ⲫ-. Labels take o-.  
+- Against it: o- stands most of all before k 󿐢 and t 󿐣, where Bohairic has ⲡ-. The Coptic article follows the sound after it, ours follows the ending before it. qo- stays unexplained.  
