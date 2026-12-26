@@ -3,32 +3,6 @@
 Keep the facts.md file slim!  
 put secondary inferences and plausible theories into beliefs.md and theories.md  
 
-⚠️ one Voynich word carries too little for one whole word of a European language. About 10 bits a word, h2 about 2.2 (Latin 3.3), two or three real choices per word and the same few endings over and over. No key, shift, ring or gap count changes that. An idea that reads one word as one Latin, German or Hebrew word is not worth a run.  
-
-don't count again if it's already measured before, either by us or in the internet, we already have many statistics: search local files / content  
-
-Don't put too many numbers in here. Put them into statistics.md or Statistics for a specific theory, chinese/statistics.md etc Reserve this file for summaries.  
-
-one Voynich word is not simply one syllable or one letter either; there are far too many different words  39,018 words, 8,247 different ones, 5,746 of them only once  
-
-words cut by our Chinese syllable split (`probes/syllable_count.py`): 39,018 words = 53,653 syllables, 2,006 different ones, 967 of them only once.  
-
-Verifiable from the object, the archives or the transcription. Interpretation goes to beliefs.md / theories.md.  
-
-## Extended fact details  
-| topic | file |  
-|---|---|  
-| the book: material, history, origin, hands, other writing | notes/manuscript.md |  
-| order of the sheets, pages per sheet | binding.md |  
-| **all counts of signs and words** | notes/statistics.md |  
-| words by section | sections.md, notes/section_words.md |  
-| f57v ring | notes/f57v_ring.md, 17.md |  
-| zodiac and sky pages | notes/zodiac.md |  
-| Chinese and dialects | notes/chinese_facts.md |  
-| ciphers | notes/cipher_facts.md |  
-| magic names, f116v charm | notes/holy_names.md, notes/prison_charm_f116v.md |  
-| ideas tested and weakened | notes/theories/weakened_ideas.md |  
-
 ## The book  
 - Vellum of 1404–1438, iron-gall ink, about 240 pages left, 14 leaves lost. Made in the Alpine band, northern Italy to southern Germany; first certain mention 1639 in Prague.  
 - The sheets are bound in the wrong order, and this happened before the page numbers were written. Never take today's page order as the order of writing.  
@@ -61,6 +35,34 @@ Four short lines, mostly in Latin letters, in a Latin and German mix. Some lette
 - No small, evenly spread function words like "and" or "in" have been found, only bound qo, o  
 - Labels are rarely found again in the text beside them.  
 
+
+⚠️ one Voynich word carries too little for one whole word of a European language. About 10 bits a word, h2 about 2.2 (Latin 3.3), two or three real choices per word and the same few endings over and over. No key, shift, ring or gap count changes that. An idea that reads one word as one Latin, German or Hebrew word is not worth a run.  
+
+don't count again if it's already measured before, either by us or in the internet, we already have many statistics: search local files / content  
+
+Don't put too many numbers in here. Put them into statistics.md or Statistics for a specific theory, chinese/statistics.md etc Reserve this file for summaries.  
+
+one Voynich word is not simply one syllable or one letter either; there are far too many different words  39,018 words, 8,247 different ones, 5,746 of them only once  
+
+words cut by our Chinese syllable split (`probes/syllable_count.py`): 39,018 words = 53,653 syllables, 2,006 different ones, 967 of them only once.  
+
+Verifiable from the object, the archives or the transcription. Interpretation goes to beliefs.md / theories.md.  
+
+## Extended fact details  
+| topic | file |  
+|---|---|  
+| the book: material, history, origin, hands, other writing | notes/manuscript.md |  
+| order of the sheets, pages per sheet | binding.md |  
+| **all counts of signs and words** | notes/statistics.md |  
+| words by section | sections.md, notes/section_words.md |  
+| f57v ring | notes/f57v_ring.md, 17.md |  
+| zodiac and sky pages | notes/zodiac.md |  
+| Chinese and dialects | notes/chinese_facts.md |  
+| ciphers | notes/cipher_facts.md |  
+| magic names, f116v charm | notes/holy_names.md, notes/prison_charm_f116v.md |  
+| ideas tested and weakened | notes/theories/weakened_ideas.md |  
+
+
 ## The f57v ring  
 - see 17.md (and 18.md in chinese theories)  
 - 17 single signs, written four times around, the only alphabet-like row in the book. Two places differ or are doubtful:  
@@ -69,7 +71,7 @@ Four short lines, mostly in Latin letters, in a Latin and German mix. Some lette
 - Ten of the signs are common in the text, the others rare. a, e, i, n, stand outside the ring but can be explained  
 - 󿑏≈󿐊 s, 󿑀≈󿐝 q 󿐅/󿐌 ch/ḫ likely 12, 17, 16 󿐆󿐏 gallow h (aspiration in chinese)  
 - 󿐔≈󿐐 or 󿐚≈󿐐  
-- 󿐀 i as 10  
+- 󿐀 i as 10  󿐁 נ ן final form  󿐈≈󿐗  
 - 17 signs like Isidore's 17 letters, five or six lookalikes when shifted by one,  
 - 󿑩 as "L 9 Λ" right after the ninth letter,  
 - permuted weight row 1 2 4 8 16 maybe 32 still summing up to 153, 50 + 100 = 150 psalms  
