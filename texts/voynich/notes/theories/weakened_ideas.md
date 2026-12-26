@@ -578,7 +578,26 @@ Test: `probes/free_spellings.py` (+ .out), no key needed. Signs are dropped, sho
 The search works: it takes the invented fillers off the real syllables one by one until only the syllables are left. In the Voynich it stops at a third to a sixth of what syllables have.  
 What it does find free in both hands: e, the i-strokes, k = t, a = o (in B also ch = sh). After that a row reads like "qytmy qytmy shmy tshmy" (f78r.4, qokeedy qokedy shedy tchedy): the same few forms, no text.  
 Weakened: one word = one syllable with free signs, and one word = one syllable with a shift carried over from the word before.  
-Limit: both together (free signs and carried shift) hide the link so well that the search finds nothing in real syllables either. But that makes 14,000 to 16,000 different words where the Voynich has 4,732. A milder mix is not tested.  
+Limit: both together (free signs and carried shift) hide the link so well that the search finds nothing in real syllables either. But that makes 14,000 to 16,000 different words where the Voynich has 4,732. A milder mix: see the next section.  
+
+## A carried shift on one sign, turned back without a key (2026-12-26, night shift)  
+Idea, after fact number two: there are so many different words because the ending of one word moves the first sign of the next along the f57v ring. Turned back by the right steps, the different words must become fewer.  
+Test: `probes/turn_back.py` (+ .out), no sounds and no language needed. Each ending may take any step from 0 to 16; the steps that leave the fewest bits a word win. Tried: the first sign, the first sign after qo-/o-/y-, the same with qo-/o-/y- itself as the shift sign, and the last sign moved by the next word (written backwards).  
+
+| | different words as written | after the best steps | steps found |  
+|---|---|---|---|  
+| Voynich A, all four ways | 3149 (2518 without the front mark) | the same | 0 for every ending |  
+| Voynich B, all four ways | 4732 (3746 without the front mark) | the same | 0 for every ending |  
+| Latin syllables written with such a shift | 2473 | 1965 | all true |  
+| the same with filler in front and behind | 6770 | 5836 | all true (*) |  
+| Bavarian syllables written with such a shift | 4429 | 3887 | all true (*) |  
+| Latin syllables moved by a front mark | 2307 | 1503 | all true |  
+
+(*) apart from one offset common to all endings, which changes nothing.  
+
+Every shift makes the Voynich worse: turned back by the ring place of the ending, B grows from 4,732 to about 6,500 different words. 100 rings with their signs dealt to other places do no better and no worse. In the controls the true ring beats all 100.  
+Weakened: the f57v ring as a shift on the first or last sign, set by the neighbouring word or by the front mark. This also covers the milder mix of filler and carried shift left open above.  
+Not tested: a shift on a middle sign, a shift set by more than one sign, or a ring whose signs are also free spellings of each other.  
 
 ## One Voynich word = one shortened word, one sign a letter (2026-12-26, night shift)  
 Idea: follow-up of the part-of-the-word test. The scribe shortens every word by a fluent rule (first letters + ending, first + last syllable, consonants + ending, last three or four letters …), with or without a shift or mark carried over from the word before.  

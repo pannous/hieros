@@ -35,6 +35,18 @@ Verifiable from the object, the archives or the transcription. Interpretation go
 - Later or foreign writing in it: Romance month names in the zodiac, German on f66r and f116v, a distorted Latin charm on f116v. Its name "anchiton oladabas" belongs to the medieval books of holy names.  
 - Comparisons with German start with old Bavarian.  
 
+## The last page (f116v)  
+Four short lines, mostly in Latin letters, in a Latin and German mix. Many letters are disputed. Details: notes/prison_charm_f116v.md  
+| line | common reading | what it is |  
+|---|---|---|  
+| 1 | poxleber umen putrifer | German "goat's liver", then disputed words |  
+| 2 | + anchiton oladabas + multas + te + … cere + portas + | a distorted Latin charm that opens prison doors; close parallels in German charm collections |  
+| 3 | six + marix + morix + vix + ahia + maria | rhyming spell words between crosses, like the healing charms around "pax nax vax"; closes with holy names |  
+| 4 | oror sheey valsch vbren so nim gaf mich o | two Voynich words (󿐔󿐃󿐔󿐃 󿐊󿐏󿐆󿐆󿐗), then German |  
+
+- **The last word of line 1 is probably putrifer, not vntzifer** (by eye on the Yale scan): the second letter is a u, the fourth an r. It belongs to Latin putris, "rotten", as in putrefy: "bringing rot". So it is probably no "decipher". Not settled: the first letter is smeared, the fourth stands on a stain, and ultraviolet images were not looked at.  
+- The page explains no Voynich word. Whether the hand that wrote the book also wrote this page is open.  
+
 ## The text  
 - Written left to right, fluently, without clear punctuation. About 20 to 25 common signs and some rare ones.  
 - Far more regular than any European text we compared: the next sign is easy to guess, and most words have 2 to 10 signs.  
