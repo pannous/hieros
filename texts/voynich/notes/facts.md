@@ -10,15 +10,15 @@ put secondary inferences and plausible theories into beliefs.md and theories.md
 - Later or foreign writing in it: Romance month names in the zodiac, German on f66r and f116v, a distorted Latin charm on f116v. Its name "anchiton oladabas" belongs to the medieval books of holy names.  
 - Comparisons with German start with old Bavarian.  
 
-## The last page (f116v)  
+## The last.md page (f116v)  
 Four short lines, mostly in Latin letters, in a Latin and German mix. Some letters are disputed. Details: notes/prison_charm_f116v.md  
 | line | common reading | what it is |  
 |---|---|---|  
 | 1 | poxleber umen putrifer  | German "goat's liver", then disputed words |  
 | 2 | + anchiton oladabas + multas + te + … cere + portas + | a distorted Latin charm that opens prison doors; close parallels in German charm collections |  
 | 3 | six + marix + morix + vix + ahia + ma⁺ria | rhyming spell words between crosses, like healing charms around "pax nax vax"; closes with holy names matria |  
-| 4 | oror sheey valsch vbren so nim gas mich o | two Voynich words (󿐔󿐃󿐔󿐃 󿐊󿐏󿐆󿐆󿐗), then German (ſ≈s/f) Geiß Milch? |  
-
+| 4 | oror sheey valsch vbren so nim gaſ mich ó | two Voynich words (󿐔󿐃󿐔󿐃 󿐊󿐏󿐆󿐆󿐗), then German (ſ≈s/f) Geiß Milch? So nimm Geist/Gott mich an? |  
+- potz and box swearing/euphemisms for God  
 - **The last word of line 1 is probably putrifer, not vntzifer** : the second letter is a u, the fourth an r. It belongs to Latin putris, "rotten", as in putrefy: "bringing rot". So it is probably no "decipher".  
 
 ## The text  
