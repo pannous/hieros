@@ -444,4 +444,9 @@ Idea: the ring gives Isidore's 17 Latin letters (l A, d B, r C, v D, x E, k F, m
 Test: `probes/ring_syllables.py --strokes` (output `ring_syllables_strokes.out`), o = O, a = A, n = N, h and q silent. Two variants (e and i shift / only e shifts), each word read forwards and backwards.  
 Result: consonant clumps, e.g. f78r forwards "OGBS OGBS NBBS", f3r "STOC TOC BAG OMTAG TAG", backwards "SCFOSCFO". The -dy ending becomes BS everywhere. No Latin word.  
 Shift one letter back (third variant, same output file): just as dense, f78r "OEBS OEBS MBS", f3r "BAG OMTAG TAG".  
-Weakened, not ruled out: the shift may count along the ring signs instead of the Latin alphabet, or the strokes may belong to the sign after them.  
+Strokes on the sign after them, a shift left at a word's end carried into the next word (three more variants, same output file, 2026-12-26):  
+- One letter on: "OFCS NCS TCS", no better.  
+- **One letter back:** the endings turn Latin-looking, -dy = AS, -aiin = AL/AM, so f78r.5 reads "TFAS TES BOA TAS OFAS OFAM OAFAS" and f103r.2 "BAM NE TTIBS … OMTS NAA". But the words are the Voynich repeats (qokedy qokedy = OFAS OFAS), the openings stay consonant clumps (OF-, TF-, SN-), and no line makes sense.  
+- Read backwards, every -dy word starts SB-.  
+
+Weakened, not ruled out: only the endings come close, and the one-back shift alone does that. Next near misses: the shift may count along the ring signs instead of the Latin alphabet, or the gallows may need their own shift.  
