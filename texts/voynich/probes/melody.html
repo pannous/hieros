@@ -93,7 +93,7 @@ const rep=n=>Array.from({length:17},(_,i)=>n[i%7]+(i>6?"′":"")+(i>13?"′":"")
 // places in the ring; a = o and p = f share a place, n looks like •s, s is •s, q is the last sign
 const placed=()=>{const k={};[...RING].forEach((s,i)=>k[s]=i);return{...k,a:0,p:8,s:11,n:11,q:16,e:HOLD,i:HOLD,h:SILENT}};
 const MODES={
-gamut:{name:"The medieval gamut, o = Γ",base:98,cents:PYTH,names:"Γ A B C D E F G a b c d e f g aa bb".split(" "),key:placed(),
+gamut:{name:"The medieval gamut, o = Γ",base:98,cents:PYTH,names:"Γ ut|A re|B mi|C fa ut|D sol re|E la mi|F fa ut|G sol re ut|a la mi re|b fa, ♮ mi|c sol fa ut|d la sol re|e la mi|f fa ut|g sol re ut|aa la mi re|bb fa, ♮♮ mi".split("|"),key:placed(),
 why:"The scale every singer learned began one step before A, with a separate sign, the Greek Γ. The ring does the same: 󿐔 stands before 󿐚, which looks like an alpha. So 󿐚 is A, 󿐉 is B, 󿐃 is C, up to 󿑀."},
 isidore:{name:"Isidore’s next letter, o = A",base:110,cents:AEOL,names:"A B C D E F G a b c d e f g aa bb cc".split(" "),key:placed(),
 why:"The same ring moved on by one letter. 󿐔 is A, 󿐚 is B. Nearly the same key, and the tune changes its character."},

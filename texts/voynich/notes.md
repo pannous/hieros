@@ -59,3 +59,10 @@ Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (
 - al-Urmawi: https://muslimheritage.com/safi-al-din-urmawi-theory-music/ , manuscript https://www.qdl.qa/en/archive/81055/vdc_100108803339.0x00007a , 17 and 18 https://toc.ui.ac.ir/article_29736_0be7167d32c941d14be0a1ef041a046b.pdf  
 - Prosdocimus: https://chmtl.indiana.edu/tml/15th/PROPAR_TEXT.html , Ugolino: https://www.academia.edu/291975/Pythagorean_intonation_and_the_rise_of_the_triad  
 - The gamut, the Byzantine note names and the neumes: from memory.  
+
+## Do re mi and the ring (2026-12-26, worked out by hand, no test)  
+- In the 1400s there were six syllables, ut re mi fa sol la (Guido). Si and do came only around 1600. Six-note ladders start on G, C and F, so one note has several names (C fa ut).  
+- With o 󿐔 = Γ ut, the bottom of the medieval scale: 󿐔 Γ ut, 󿐚 A re, 󿐉 B mi, 󿐃 C fa, (󿐛 D sol), (󿐜 E la), 󿐢 F, 󿐄 G, 󿐠 a, (󿑩 b), 󿐣 c, 󿑏 d, (󿑪 e), (󿑫 f), 󿐗 g, 󿐌 aa, (󿑀 bb). Rare signs in brackets.  
+- 󿑩 and 󿑀, an octave apart, fall on b and bb. These are the only two places of the old scale with two notes each (soft b = fa, hard b = mi). The low B has only one (mi), and its sign 󿐉 is common.  
+- Against: 󿐛 󿐜 󿑪 󿑫 (D, E, e, f) are just as rare and ordinary notes. Seen only after the fact.  
+- daiin 󿐉󿐐󿐀󿐀󿐁 is a clean three-note chord in every seven-note key (n read as 󿑏): B G D here, C A E in the Isidore key.  
