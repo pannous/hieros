@@ -150,3 +150,24 @@ o = a, e = i, y = e, a = o, ch = h, sh = p, k = r, t = l, l = y, r = x, d = c, s
 - Fit: 3.54 bits a letter; the spells themselves 3.15, Latin 4.08, German 4.15 with their own best keys. Part of this lead is only the low entropy of the Voynich text.  
 - With the rhyming spells alone, y = x comes out in 8 of 8 starts (o = a in 7), as the user guessed; the other signs are not stable. d is not e there: -edy becomes -thx.  
 - **It is no shift:** the signs move by different steps, so no single turn of the alphabet gives S1.  
+
+## Does key S1 go with the number system, and does it read labels? (U asked, 2026-12-26; probes/spell_key_checks.py + .out)  
+**Numbers: one candidate.** Four signs get the letter that stands at their own ring place, counted in the full Latin alphabet (a b c d e f g h i k l m …):  
+| sign | ring place | S1 letter | place in the alphabet |  
+|---|---|---|---|  
+| 󿐔 o | 1 | a | 1 |  
+| 󿐉 d | 3 | c | 3 |  
+| 󿐣 t | 11 | l | 11 |  
+| 󿐊 s (ring 󿑏) | 12 | m | 12 |  
+
+- m 󿐄 is one off (8, letter g = 7). l r k f p y c q do not fit.  
+- Chance: the same letters dealt to the same signs do as well in 0.2 %. S1 was the best of four searches, so about 1 % in fairness. Weaker searches give 1-3 hits. s = m comes in only 2 of 8 starts, d = c in 5, t = l in 6, o = a in all.  
+- The spells know nothing of the ring, so this is independent of how S1 was made. It asks for another alphabet than 17.md: 23 letters with o = A, not Isidore's 17 with l = A.  
+- The f49v column: only o = a fits. Filling the other signs from their ring places spoils the sound (okedy agicp).  
+
+**Labels: no reading.** S1 on 1,000 labels against months, zodiac signs, planets, stars and plants, small slips allowed, beside dealt keys:  
+- Months: none (dealt keys 1.6). Signs and planets 2 (1.6), stars 2 (2.8).  
+- Plants 23 (4.1), but nearly all are one word: otaly = aloye ~ aloe, on f88r among plant parts and also on several zodiac pages, where aloe makes no sense.  
+- Holy names 84 (14), but they were in the target. By eye the zodiac labels do sound like such names: aroy, aloy, araye, ariam, alale, eliace.  
+- okey = arie(s) is on f72v3, not on the Aries pages.  
+- By the way: aiin = on in S1, and On is a name of God in the same books. Two letters, so only a candidate.  
