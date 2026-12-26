@@ -146,6 +146,10 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (C) Plausible as a "maybe", not as a belief: the Devisement has astrology (Cambaluc astrologers, astrolabe, tacuin almanacs, 12-year cycle) and pole-star observations, but no tables, diagrams, herbals or Chinese script, and the vellum is ~100 years younger than Polo. The "poorly informed copy" framing fits the facts better than an original: it would explain European drawing conventions around non-European content. See theories/marco_polo.md.  
 - (U) f57v has the look of a Llullian combinatorial wheel.  
 
+## The last page (f116v)  
+- (U) There may be more to the zeros of f116v (2026-12-26): its first line ends with the word for zero, vnt**zifer**, and its last line ends with a 0, "so nim gaf mich **o**". This holds whether the setting is German or not. In our numbers 󿐔 o is also 0/1. Weak belief; details in prison_charm_f116v.md.  
+- (C) The word is Semitic, but Arabic rather than Hebrew: ṣifr "empty, zero" → cifra, zifer. Open: the first word is also read as vermin (untzifer) or putrifer, and the last o may be only a letter.  
+
 ### theories.md  
 NOT FULL BELIEVS (yet?)  
 - (U) ch marks aspiration (pʰ tʰ kʰ): it ligates with p, t, k, f and is mostly word-initial.  
