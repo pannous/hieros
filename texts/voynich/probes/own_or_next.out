@@ -1,43 +1,246 @@
-## Bits a letter (lower = more Latin); Latin itself 3.09
-  forwards, Isidore's 17, own or the letter before                       ring 3.85   dealt 3.65, best 3.31, as good or better 85%   | Latin written so 2.86, 76% of letters come back, no sign for P
-  forwards, Isidore's 17, own or the letter after                        ring 3.60   dealt 3.59, best 3.36, as good or better 54%   | Latin written so 2.94, 75% of letters come back, no sign for FR
-  forwards, full 22, own or the letter before                            ring 4.19   dealt 4.32, best 3.90, as good or better 31%   | Latin written so 3.17, 77% of letters come back, no sign for STXYZ
-  forwards, full 22, own or the letter after                             ring 4.32   dealt 3.98, best 3.59, as good or better 92%   | Latin written so 3.02, 78% of letters come back, no sign for FTXYZ
-  each word backwards, Isidore's 17, own or the letter before            ring 3.86   dealt 3.73, best 3.41, as good or better 78%   | Latin written so 2.86, 76% of letters come back, no sign for P
-  each word backwards, Isidore's 17, own or the letter after             ring 3.57   dealt 3.66, best 3.42, as good or better 22%   | Latin written so 2.94, 75% of letters come back, no sign for FR
-  each word backwards, full 22, own or the letter before                 ring 4.46   dealt 4.39, best 4.00, as good or better 58%   | Latin written so 3.17, 77% of letters come back, no sign for STXYZ
-  each word backwards, full 22, own or the letter after                  ring 4.65   dealt 4.04, best 3.70, as good or better 100%   | Latin written so 3.02, 78% of letters come back, no sign for FTXYZ
-  whole line from the right, Isidore's 17, own or the letter before      ring 3.84   dealt 3.72, best 3.39, as good or better 74%   | Latin written so 2.86, 76% of letters come back, no sign for P
-  whole line from the right, Isidore's 17, own or the letter after       ring 3.61   dealt 3.65, best 3.41, as good or better 38%   | Latin written so 2.94, 75% of letters come back, no sign for FR
-  whole line from the right, full 22, own or the letter before           ring 4.50   dealt 4.39, best 3.95, as good or better 66%   | Latin written so 3.17, 77% of letters come back, no sign for STXYZ
-  whole line from the right, full 22, own or the letter after            ring 4.65   dealt 4.03, best 3.65, as good or better 100%   | Latin written so 3.02, 78% of letters come back, no sign for FTXYZ
 
-### each word backwards, Isidore's 17, own or the letter after: a=AU e=EI i=I n=NM o=OA l=BC d=CD r=DE k=GI m=IL f=LM p=LM t=NO s=OP y=ST c=TU q=UA
-  f1r.1   OTUUM CUIT EA NIIANA BOP TEAP PIENT T EAI TCCAP
-  f1r.2   TDOP EUIT EO S EIUI NIIUNT EAP IOA DUNT EUNT MAD
+# Bavarian, free choice: bits a letter, lower = closer
+  forwards, Isidore's 17, own or the letter before                       ring 3.66   dealt 3.63, best 3.43, as good or better 54%   | the language written so 2.59, 81% of letters come back, no sign for P
+  forwards, Isidore's 17, own or the letter after                        ring 3.60   dealt 3.67, best 3.44, as good or better 20%   | the language written so 2.75, 82% of letters come back, no sign for FR
+  forwards, full 22, own or the letter before                            ring 4.39   dealt 4.20, best 3.94, as good or better 94%   | the language written so 2.77, 87% of letters come back, no sign for STXYZ
+  forwards, full 22, own or the letter after                             ring 4.28   dealt 3.98, best 3.72, as good or better 98%   | the language written so 2.70, 84% of letters come back, no sign for FTXYZ
+  each word backwards, Isidore's 17, own or the letter before            ring 3.74   dealt 3.74, best 3.48, as good or better 47%   | the language written so 2.59, 81% of letters come back, no sign for P
+  each word backwards, Isidore's 17, own or the letter after             ring 3.71   dealt 3.77, best 3.53, as good or better 25%   | the language written so 2.75, 82% of letters come back, no sign for FR
+  each word backwards, full 22, own or the letter before                 ring 4.40   dealt 4.31, best 4.05, as good or better 74%   | the language written so 2.77, 87% of letters come back, no sign for STXYZ
+  each word backwards, full 22, own or the letter after                  ring 4.27   dealt 4.08, best 3.66, as good or better 91%   | the language written so 2.70, 84% of letters come back, no sign for FTXYZ
+  whole line from the right, Isidore's 17, own or the letter before      ring 3.72   dealt 3.74, best 3.46, as good or better 43%   | the language written so 2.59, 81% of letters come back, no sign for P
+  whole line from the right, Isidore's 17, own or the letter after       ring 3.72   dealt 3.76, best 3.52, as good or better 27%   | the language written so 2.75, 82% of letters come back, no sign for FR
+  whole line from the right, full 22, own or the letter before           ring 4.43   dealt 4.31, best 4.05, as good or better 82%   | the language written so 2.77, 87% of letters come back, no sign for STXYZ
+  whole line from the right, full 22, own or the letter after            ring 4.27   dealt 4.08, best 3.62, as good or better 91%   | the language written so 2.70, 84% of letters come back, no sign for FTXYZ
+
+### forwards, Isidore's 17, own or the letter after, Bavarian
+  f1r.1   LATSO SIAC AE UOAIIN POC PAET UNDIP S IAE POCCT
+  f1r.2   POES TGAD OE S IUIE UOAIIN PAE UOE TNAE TNAE CUN
+  f3r.1   NPEOP UOMAC TAB UNAB
+  f78r.3   OOEDOE PICT UOLTICT UOGECS CT UOGAB AIS
+  f78r.4   UOGEICT UOGECT OECT OTICT ANAD OCIECT DAI
+  f103r.1   MTICAC OCS TNITSLUS ANIS COES UONIES UONAC OECT SODAC CAIN AIUC CUCCT
+  f103r.2   CAIN PEI TUMDS CABAIT ALTICT LEPOC UEL AD ANTS OUC CIIES PAE UIN AI TICT
+  f116r.1   ITCLS OES UOGAIN ANACOCT UONIES PIAE UIN AE CCAET IEAEULAI
+  closest lines of the book:
+  2.76 f29r.2   COE SIUS UANT AIS TA C TUONS TAIS TS OS CT   <  dshe ykchy choty oky cho l chchoty choky chy ty dy
+  2.84 f116r.19  MOETES PEICT UONAIN UENAE UONAD AE UDOCS TUOT DAIN ANIT AN S CAIN   <  porchey sheedy qotain chetar qotar ar arody chcthy rain otey ot y dain
+  2.89 f103r.54  CPEIT UONIEES CAETICT UOGES UONS   <  dsheey qoteeey darchedy qokey qoty
+  2.92 f44r.10  AAITAD AITS UONA SIAC TAIS TAIS TAB DAI   <  qokchor okchy qoto ykol choky choky chol dam
+  2.94 f103r.50  PPEIS C OES UOC UEIS TES UOGEIT AIIES UOGAIN UEES UONAIN   <  ssheey l shey qol cheey chey qokeey okeey qokain cheey qotain
+  2.98 f77r.31  UOGAIN TUIT UOGEIT UONICT UONICT UONAET   <  qokain chckhy qokeey qotedy qotedy qotary
+  2.99 f115v.18  MUOCAIN UONAIN TAIS CTAIN CLUCAIN DACTICT UONACTICT UOLTICT   <  pchodain chotain choky lchain lpchdain dalchedy qotolchedy qopchedy
+  2.99 f79v.42  AITICT UOGAIN PEIS TICT AB AIN T DAEUC   <  okchedy qokain sheky chedy ol ain y daral
+
+### each word backwards, Isidore's 17, own or the letter after, Bavarian
+  f1r.1   OSTUM BAIT DA MIIANA COP TDAP OEENU S DAI SCBAP
+  f1r.2   TDAP EAIT DA S DIUI NIIANT DUO EPA EUOT DANT MAC
+  f3r.1   POEPO CULAU CAU CANT
+  f78r.3   DOCION SCIP TDIULAU SDIGAU SC BAIAU SGA
+  f78r.4   TDIEGAU SDIGAU SCIP TDIUN DANA SCEICA IAC
+  f103r.1   BADIUM SCO TUMSTENS TENA TIOC SEINAU CANAU SCIO BUCOT NIUC CAIA SCBAD
+  f103r.2   NIAD IEO SCLUT SIABAC TDIUMA CAPIL LET DA STNO CUO TIEIC EUO NIU GO TDIU
+  f116r.1   TMCUI TIO NIUGAU SCOCANA SEINAA DUIO NIU DA SDOCC LAIAEUEI
+  closest lines of the book:
+  2.82 f81r.9   TPEINAU SCENAU SDIEGAU SELTU   <  qoteesy qotedy qokeedy chcphey
+  2.82 f76v.14  TDIEGAU CAU SDIEU SCENA TDENT SCENA TDIENAU SCENUO TDIEGIEAU SDIED   <  qokeedy qol cheedy otedy cthedy otedy qoteedy shcthedy qoeekeedy deedy
+  2.90 f96v.5   TGUON SENT SCAIEGT DA SEISEIE   <  tockhy cthey ckheeody ar eeeykey
+  2.94 f80v.1   TDIUM TDIUMBAC TDIEGAU SCENAU SDIUMBANAU SCAE   <  pchedy dolfchedy qokeedy qotedy qotolfchedy roly
+  2.95 f111r.43  TDIEGO TDIEIC DACEIC TDIEGO TDIU   <  okeedy lkeedy lkedar okeedy chedy
+  2.96 f78v.9   S ICAEU A SDIEIC TDIGAU CA BADIU SDIEGO TDENAU CAEUDAE   <  y cheolk o lkeedy qokedy ol chedol okeedy qotedy rorarol
+  2.98 f83r.27  NIAC TDIU SDIEGAU SDIGUO TDIGUO   <  dain chedy qokeedy shckhedy shckhedy
+  2.98 f112r.6   BADIU SDIENA TIEGO TDIEGAU SDIEICA IUDASEINA   <  chedal oteedy okeey qokeedy olkeedy oteeyoram
+
+# Bavarian, the ending before decides: bits a letter, lower = closer
+  forwards, Isidore's 17, own or the letter before                       ring 4.12   dealt 4.23, best 3.92, as good or better 21%   | neighbour after none
+  forwards, Isidore's 17, own or the letter after                        ring 4.12   dealt 4.26, best 3.92, as good or better 15%   | neighbour after none
+  forwards, full 22, own or the letter before                            ring 5.48   dealt 5.09, best 4.42, as good or better 92%   | neighbour after l n other r
+  forwards, full 22, own or the letter after                             ring 5.67   dealt 4.87, best 4.42, as good or better 100%   | neighbour after l n other r
+  each word backwards, Isidore's 17, own or the letter before            ring 4.24   dealt 4.36, best 4.10, as good or better 18%   | neighbour after none
+  each word backwards, Isidore's 17, own or the letter after             ring 4.22   dealt 4.39, best 4.07, as good or better 10%   | neighbour after y
+  each word backwards, full 22, own or the letter before                 ring 5.56   dealt 5.21, best 4.61, as good or better 86%   | neighbour after other r y
+  each word backwards, full 22, own or the letter after                  ring 5.44   dealt 5.01, best 4.43, as good or better 93%   | neighbour after l other r
+  whole line from the right, Isidore's 17, own or the letter before      ring 4.22   dealt 4.36, best 4.09, as good or better 16%   | neighbour after none
+  whole line from the right, Isidore's 17, own or the letter after       ring 4.22   dealt 4.39, best 4.10, as good or better 10%   | neighbour after y
+  whole line from the right, full 22, own or the letter before           ring 5.60   dealt 5.21, best 4.62, as good or better 88%   | neighbour after other r
+  whole line from the right, full 22, own or the letter after            ring 5.44   dealt 5.00, best 4.38, as good or better 96%   | neighbour after other
+
+### whole line from the right, Isidore's 17, own or the letter after, Bavarian; neighbour after y
+  f1r.1   SCBAO DAG S PIEOU SDAO BAO MIIANA DU BAGS PTUAM
+  f1r.2   MAC DANT DANT IOA DUO NIIANT DIUG S EA DUGT SDAO
+  f3r.1   BANT BAT BALAU OAION
+  f78r.3   SGA BAGAU SC SCIGAU SCETLAU SCIO DOCION
+  f78r.4   IAC SCIGBA DANA SCETN SCIO SCIGAU SCIEGAU
+  f103r.1   SCBAC BAGA NIUC BACOS TDIP BANAU SEINAU SIOB SENA STLSTENS TDP BACETL
+  f103r.2   SCIT GA NIA DUO SEIGB BUO STNA DU LIT BAOEL SCETLA SGABUC SCLTT GEO NIUC
+  f116r.1   IAIADUEI SDABB DA NIA DUIO SEINAU SCOBANA NIUGAU SIO SLCTG
+  closest lines of the book:
+  3.07 f26r.2   OB SCENTET SC SCENS TDIU SENTIGS TDAEEDA SETC   <  dchey adeeody ykecthey chedy ytedy dy checthedy ls
+  3.28 f76v.14  SCEIC SCIEGIEAU SCENTO SCEINAU SCENA SCENT SCENA SCEIT BAU SCIEGAU   <  qokeedy qol cheedy otedy cthedy otedy qoteedy shcthedy qoeekeedy deedy
+  3.34 f88r.30  BALO STNIT DAEGAU BAIT SENAET DAET SIIEGS   <  ykeeey cheor cheotey cheol qokeor chetchy ofal
+  3.35 f26v.5   DU OT STLO SCETLO SCENAU SCENAU SCAGAU SCEINAU SCAIT BAEIC   <  deeol cheody qoteedy qokody qotedy qotedy opchedy ofchy chs ar
+  3.36 f78v.15  OB SCIGAU SCEN SIGTT LEIT DA SIGAU SCETBAU SEIT   <  cheey qolchedy qokey or cheef chckhey tedy qokedy ls
+  3.40 f81r.8   SBA SEINA SENAU SNA SEIGAU SCETL   <  pchedy qokeey oty qotey oteey oly
+  3.44 f108r.38  SET SIIEU SCENA SCIEGAU SCEIT SCAEETC   <  dcheeody cheedy qokeedy otedy qeeey chey
+  3.44 f75r.42  DOC SCEINAU SEINAU SCIEGAU SCIGAU SCIOC   <  dshedy qokedy qokeedy qoteey qoteedy dor
+
+### each word backwards, Isidore's 17, own or the letter after, Bavarian; neighbour after y
+  f1r.1   OSTAL BAGS EU MIIANA BAO SDOO OEDNT S EAI SCBAO
+  f1r.2   SDAO DAGT DA S EIAI NIIANT DUO IOA DUNT DANT MAC
+  f3r.1   OAION BALAU BAT BANT
+  f78r.3   DOCION SCIO SCETLAU SCIGAU SC BAGAU SGA
+  f78r.4   SCIEGAU SCIGAU SCIO SCETN DANA SCIGBA IAC
+  f103r.1   BACETL SCO STLSTENS TIOA SIOB SEINAU BANAU SCIO BUCOS NIAD BAGA SCBAC
+  f103r.2   NIUC GEO SCLTT SGABUC SCETLA BAOEL LET DA STNA BUO SEIGB DUO NIU GA SCET
+  f116r.1   SLCTG SIO NIUGAU SCOBANA SEINAU DUIO NIU DA SDABB IAIADUEI
+  closest lines of the book:
+  3.24 f76v.14  SCIEGAU BAU SCEIT SCENA SCENT SCENA SCEINAU SCENTO SCIEGIEAU SCEIC   <  qokeedy qol cheedy otedy cthedy otedy qoteedy shcthedy qoeekeedy deedy
+  3.33 f96v.4   OAIOC SEIO SENTAIN SCOCAEENT   <  dsheos sheey teocthey cteeodody
+  3.37 f26v.5   BOEIC SCAIT SCEINAU SCAGAU SCENAU SCENAU SCETLO STLA OT DA   <  deeol cheody qoteedy qokody qotedy qotedy opchedy ofchy chs ar
+  3.39 f26r.2   SETC SCAEICA SENTIGS TDIU SCENS TD SCENTET OB   <  dchey adeeody ykecthey chedy ytedy dy checthedy ls
+  3.39 f96v.5   SGTAN SENT SCAIEGT DA SIGSEIE   <  tockhy cthey ckheeody ar eeeykey
+  3.41 f67r1.4   MIIACAIT SIEGET O DA DIU O A DA SEIT DIUC SENT   <  cheodaiin chekeey s ar air s o ar cheey dair cthey
+  3.43 f79v.12  SCOL SCTLO SCIGAU SCEINAU SCIGAU SCENBAU SCENAU SGA   <  pshdy ofchdy qokedy qoteedy qokedy qoltedy qotedy oky
+  3.45 f81r.9   SOEENAU SCENAU SCIEGAU SELTT   <  qoteesy qotedy qokeedy chcphey
+
+# German recipes, free choice: bits a letter, lower = closer
+  forwards, Isidore's 17, own or the letter before                       ring 3.73   dealt 3.76, best 3.40, as good or better 37%   | the language written so 2.68, 84% of letters come back, no sign for P
+  forwards, Isidore's 17, own or the letter after                        ring 3.64   dealt 3.85, best 3.49, as good or better 4%   | the language written so 2.78, 84% of letters come back, no sign for FR
+  forwards, full 22, own or the letter before                            ring 4.92   dealt 4.72, best 4.42, as good or better 88%   | the language written so 3.09, 85% of letters come back, no sign for STXYZ
+  forwards, full 22, own or the letter after                             ring 4.62   dealt 4.38, best 3.91, as good or better 86%   | the language written so 2.91, 85% of letters come back, no sign for FTXYZ
+  each word backwards, Isidore's 17, own or the letter before            ring 4.10   dealt 4.04, best 3.71, as good or better 66%   | the language written so 2.68, 84% of letters come back, no sign for P
+  each word backwards, Isidore's 17, own or the letter after             ring 4.16   dealt 4.12, best 3.85, as good or better 67%   | the language written so 2.78, 84% of letters come back, no sign for FR
+  each word backwards, full 22, own or the letter before                 ring 5.26   dealt 4.92, best 4.50, as good or better 98%   | the language written so 3.09, 85% of letters come back, no sign for STXYZ
+  each word backwards, full 22, own or the letter after                  ring 4.98   dealt 4.57, best 4.03, as good or better 97%   | the language written so 2.91, 85% of letters come back, no sign for FTXYZ
+  whole line from the right, Isidore's 17, own or the letter before      ring 4.07   dealt 4.05, best 3.67, as good or better 55%   | the language written so 2.68, 84% of letters come back, no sign for P
+  whole line from the right, Isidore's 17, own or the letter after       ring 4.14   dealt 4.12, best 3.82, as good or better 68%   | the language written so 2.78, 84% of letters come back, no sign for FR
+  whole line from the right, full 22, own or the letter before           ring 5.32   dealt 4.92, best 4.49, as good or better 99%   | the language written so 3.09, 85% of letters come back, no sign for STXYZ
+  whole line from the right, full 22, own or the letter after            ring 4.99   dealt 4.57, best 4.06, as good or better 96%   | the language written so 2.91, 85% of letters come back, no sign for FTXYZ
+
+### forwards, Isidore's 17, own or the letter after, German recipes
+  f1r.1   LATSO TGAB UE ANUIIN PAC PAES UNDIP S IAD PACCS
+  f1r.2   POES TGUE AE S IUIE UNUIIN PUE UPE TNUE UNUE DAN
+  f3r.1   NPEAP UOLAC TAB UNAC
+  f78r.3   NPECAE PECS UOLTECS UAIECT CS UOGAB AIS
+  f78r.4   AAIEICT UAIECS PECS OUIDS ONUE ACIECS DAI
+  f103r.1   MUEDAC OCT SOITTMUS ONIS COES UONEIS UONAC PECT SODAC DAIN AIAC DACCS
+  f103r.2   CAIN PEI TULCS DACAIS OLTECS LEPAC TEM UE ANTS OUC CGEES OUE AIN AI TECT
+  f116r.1   ITCLS OIT UOGAIN ANACOCS UONEIS PEUD AIN AE CCAES IEUDAIAL
+  closest lines of the book:
+  2.73 f80r.45  OGAIN PECS UOGAN UECS UONAIN UEIS CNEIS COCAL   <  okain shedy qokan chedy qotain cheky lteey lolom
+  2.87 f79r.35  MACTECS PECS UONEICT UONAIN ACS TUGEP ONAC   <  polchedy shedy qoteedy qotain ody chckhes otal
+  2.87 f79r.12  AAITS UONUIS CDAIN PECS UONAIIN PAC   <  qokchy qotchey ldain shedy qotaiin sal
+  2.91 f37v.1   NPACS UAUOT UONACCS UOLDAIN PAC   <  tshody qocthy qotoldy chopdain sol
+  2.91 f77r.37  OIEACAIN UES UONEICT UOGAIN UEICT UEIS CUECT   <  teeolain chey qoteedy qokain cheedy cheey lchedy
+  2.91 f77r.31  AAIAIN TUIS UOGEES UONICT UONICT UONUES   <  qokain chckhy qokeey qotedy qotedy qotary
+  2.92 f115v.18  MUOCAIN UONAIN TAIS CUAIN CLTDAIN DACTECS UONACTECS UOLTECT   <  pchodain chotain choky lchain lpchdain dalchedy qotolchedy qopchedy
+  2.93 f76v.5   P ONAIN AIAIN TTNICT UONEID S IECT AIECT UECS ONICT   <  s otain okain chcthedy qoteed y kedy okedy chedy otedy
+
+### forwards, Isidore's 17, own or the letter before, German recipes
+  f1r.1   LASSO RGAB AC ANUIIN NOB NACS TNDEN S FAC NOBCS
+  f1r.2   NOCS TGUD AC S GAIC TMAIIN NAC UNE SMAC TMAC CUN
+  f3r.1   MNIAN UOLUA SOA SMAB
+  f78r.3   MNICOC NICS UALSECS UOGIBS CS UOGAB AGS
+  f78r.4   TAGEECS UOGIBS NICS NSECS OMAC ABGIBS CAI
+  f103r.1   ITECUA NCS SMITSITS ONER ANER UONEIS UONUA NICS ROCUA CAIN OFUA BUACS
+  f103r.2   BAIN NIG SSIBS CABAGS ALSECS IINAB SEL AC ANTS OUA BGEER NAC AIN AG SICS
+  f116r.1   FSCLS OIS TOFAIN ANUANCS UONEIS NEUC AIN AC ABACS IEACAIAI
+  closest lines of the book:
+  2.77 f81r.9   UONEINS UONICS UOGEIBS SSIER   <  qoteesy qotedy qokeedy chcphey
+  2.79 f56v.2   NOCNER UONEIER UONEIS CUIIN UONEIS SMAC   <  shodshey qoteeey qoteey daiin qoteey cthar
+  2.84 f75v.1   ITECUC ALSECS UOGIBS ALSECS UALCS CAIN SENUO SSIS UONAI   <  pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+  2.84 f115v.18  LTABAIN SONAIN SOGR ATAIN AISCAIN CUASECS UONABSICS UALSECS   <  pchodain chotain choky lchain lpchdain dalchedy qotolchedy qopchedy
+  2.91 f77v.6   TENICS NICS UONAB ACUA SUA BAC TAINECS UONICS UONICS UOGIBS CUA   <  qetedy shedy qotol odal chal dar qopshedy qotedy qotedy qokedy dal
+  2.94 f102v2.23  OGES OGES NES AFER AIEIN AC EIS   <  okey okey shey okey oiees or eey
+  2.95 f79r.35  IOBSICS NICS UONEICS UONAIN ACS SSGEN ANUA   <  polchedy shedy qoteedy qotain ody chckhes otal
+  2.96 f78v.7   OMAC S NICS ONICS NICS UOGEECS UOGIBS OMAC ONICS   <  otor y shedy otedy shedy qokeedy qokedy otar otedy
+
+# German recipes, the ending before decides: bits a letter, lower = closer
+  forwards, Isidore's 17, own or the letter before                       ring 4.43   dealt 4.67, best 4.18, as good or better 14%   | neighbour after none
+  forwards, Isidore's 17, own or the letter after                        ring 4.43   dealt 4.71, best 4.18, as good or better 11%   | neighbour after none
+  forwards, full 22, own or the letter before                            ring 6.65   dealt 6.15, best 5.16, as good or better 85%   | neighbour after l other r
+  forwards, full 22, own or the letter after                             ring 6.75   dealt 5.75, best 4.92, as good or better 100%   | neighbour after l other r
+  each word backwards, Isidore's 17, own or the letter before            ring 4.94   dealt 4.94, best 4.51, as good or better 50%   | neighbour after l
+  each word backwards, Isidore's 17, own or the letter after             ring 4.93   dealt 5.01, best 4.50, as good or better 34%   | neighbour after l y
+  each word backwards, full 22, own or the letter before                 ring 7.01   dealt 6.34, best 5.41, as good or better 92%   | neighbour after other r
+  each word backwards, full 22, own or the letter after                  ring 7.04   dealt 5.98, best 5.09, as good or better 100%   | neighbour after l other r
+  whole line from the right, Isidore's 17, own or the letter before      ring 4.90   dealt 4.94, best 4.52, as good or better 44%   | neighbour after none
+  whole line from the right, Isidore's 17, own or the letter after       ring 4.89   dealt 5.01, best 4.51, as good or better 29%   | neighbour after y
+  whole line from the right, full 22, own or the letter before           ring 7.07   dealt 6.34, best 5.40, as good or better 94%   | neighbour after other r
+  whole line from the right, full 22, own or the letter after            ring 7.04   dealt 5.98, best 5.05, as good or better 100%   | neighbour after l other
+
+### forwards, Isidore's 17, own or the letter after, German recipes; neighbour after none
+  f1r.1   LATSO SGAB UD ANUIIN OAB OADS TNDIO S GOD OABCS
+  f1r.2   OODS TGUD AD S GUID TNAIIN OUD UOI TNAD TNAD CUN
+  f3r.1   NOEAO UOLUB TAB TNAB
+  f78r.3   NOECOD OECS UOLTECS UOGECS CS UOGAB AGS
+  f78r.4   UOGEECS UOGECS OICS NTECS ONAD ABGECS CAI
+  f103r.1   LTECUB OCS SNITSLTS ONES BOES UONEIS UONAB OECS SOCAB CAIN AGAB CABCS
+  f103r.2   CAIN OEG TTLCS CABAGS OLTECS LIOAB TEL UD ANTS OAB BGEES OUD AIN AG TECS
+  f116r.1   GTCLS OIS UOGAIN ANABOCS UONEIS OEUD AIN OD BBODS IEUDAIAI
+  closest lines of the book:
+  3.30 f56v.2   OOCOES UONEIES UONEIS CUIIN UONEIS TNAD   <  shodshey qoteeey qoteey daiin qoteey cthar
+  3.30 f77r.31  UOGAIN TTGS UOGEES UONICS UONICS UONADS   <  qokain chckhy qokeey qotedy qotedy qotary
+  3.31 f75v.1   LTECUD ALTECS UOGECS OLTECS UALCS CAIN TENUO TTLS UONAI   <  pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+  3.33 f77r.42  UOGEECS UONICS UOGEECS UOGEECS UOGEES O UIIN AB   <  qokeedy qotedy qokeedy qokeedy qokeey s aiin al
+  3.33 f108r.38  CTIEACS TEICS UOGEECS ONICS UEEIS TES   <  dcheeody cheedy qokeedy otedy qeeey chey
+  3.35 f108v.4   CTECS OICS UOGEIC UONEICS UONEICS UDAIN AB GEECS   <  dchedy shedy qokeed qoteedy qoteedy arain al keedy
+  3.35 f77r.43  C TIE AB TEICS UONAIIN UONEICS UONICS DUIIN   <  d chee ol cheedy qotaiin qoteedy qotedy raiin
+  3.36 f116r.13  OUD AIN NES TENAIN ONTES OGES TECS UONEICS UOGAIN OENS OGEICAI   <  sar ain tey chetain shtchey okey chedy qoteedy qokain shety okeedam
+
+### forwards, Isidore's 17, own or the letter before, German recipes; neighbour after none
+  f1r.1   LATSO SGAB UD ANUIIN OAB OADS TNDIO S GOD OABCS
+  f1r.2   OODS TGUD AD S GUID TNAIIN OUD UOI TNAD TNAD CUN
+  f3r.1   NOEAO UOLUB TAB TNAB
+  f78r.3   NOECOD OECS UOLTECS UOGECS CS UOGAB AGS
+  f78r.4   UOGEECS UOGECS OICS NTECS ONAD ABGECS CAI
+  f103r.1   LTECUB OCS SNITSLTS ONES BOES UONEIS UONAB OECS SOCAB CAIN AGAB CABCS
+  f103r.2   CAIN OEG TTLCS CABAGS OLTECS LIOAB TEL UD ANTS OAB BGEES OUD AIN AG TECS
+  f116r.1   GTCLS OIS UOGAIN ANABOCS UONEIS OEUD AIN OD BBODS IEUDAIAI
+  closest lines of the book:
+  3.30 f56v.2   OOCOES UONEIES UONEIS CUIIN UONEIS TNAD   <  shodshey qoteeey qoteey daiin qoteey cthar
+  3.30 f77r.31  UOGAIN TTGS UOGEES UONICS UONICS UONADS   <  qokain chckhy qokeey qotedy qotedy qotary
+  3.31 f75v.1   LTECUD ALTECS UOGECS OLTECS UALCS CAIN TENUO TTLS UONAI   <  pchedar opchedy qokedy opchedy qopdy dain chetas chcphhy qotam
+  3.33 f77r.42  UOGEECS UONICS UOGEECS UOGEECS UOGEES O UIIN AB   <  qokeedy qotedy qokeedy qokeedy qokeey s aiin al
+  3.33 f108r.38  CTIEACS TEICS UOGEECS ONICS UEEIS TES   <  dcheeody cheedy qokeedy otedy qeeey chey
+  3.35 f108v.4   CTECS OICS UOGEIC UONEICS UONEICS UDAIN AB GEECS   <  dchedy shedy qokeed qoteedy qoteedy arain al keedy
+  3.35 f77r.43  C TIE AB TEICS UONAIIN UONEICS UONICS DUIIN   <  d chee ol cheedy qotaiin qoteedy qotedy raiin
+  3.36 f116r.13  OUD AIN NES TENAIN ONTES OGES TECS UONEICS UOGAIN OENS OGEICAI   <  sar ain tey chetain shtchey okey chedy qoteedy qokain shety okeedam
+
+# Latin, free choice: bits a letter, lower = closer
+  forwards, Isidore's 17, own or the letter before                       ring 3.76   dealt 3.59, best 3.27, as good or better 81%   | the language written so 2.81, 77% of letters come back, no sign for P
+  forwards, Isidore's 17, own or the letter after                        ring 3.48   dealt 3.53, best 3.29, as good or better 36%   | the language written so 2.89, 76% of letters come back, no sign for FR
+  forwards, full 22, own or the letter before                            ring 4.19   dealt 4.32, best 3.90, as good or better 31%   | the language written so 3.17, 77% of letters come back, no sign for STXYZ
+  forwards, full 22, own or the letter after                             ring 4.32   dealt 3.98, best 3.59, as good or better 92%   | the language written so 3.02, 78% of letters come back, no sign for FTXYZ
+  each word backwards, Isidore's 17, own or the letter before            ring 3.76   dealt 3.63, best 3.28, as good or better 78%   | the language written so 2.81, 77% of letters come back, no sign for P
+  each word backwards, Isidore's 17, own or the letter after             ring 3.47   dealt 3.55, best 3.31, as good or better 20%   | the language written so 2.89, 76% of letters come back, no sign for FR
+  each word backwards, full 22, own or the letter before                 ring 4.45   dealt 4.39, best 4.00, as good or better 58%   | the language written so 3.17, 77% of letters come back, no sign for STXYZ
+  each word backwards, full 22, own or the letter after                  ring 4.65   dealt 4.04, best 3.70, as good or better 100%   | the language written so 3.02, 78% of letters come back, no sign for FTXYZ
+  whole line from the right, Isidore's 17, own or the letter before      ring 3.74   dealt 3.62, best 3.26, as good or better 76%   | the language written so 2.81, 77% of letters come back, no sign for P
+  whole line from the right, Isidore's 17, own or the letter after       ring 3.50   dealt 3.55, best 3.30, as good or better 37%   | the language written so 2.89, 76% of letters come back, no sign for FR
+  whole line from the right, full 22, own or the letter before           ring 4.50   dealt 4.39, best 3.95, as good or better 66%   | the language written so 3.17, 77% of letters come back, no sign for STXYZ
+  whole line from the right, full 22, own or the letter after            ring 4.64   dealt 4.03, best 3.65, as good or better 100%   | the language written so 3.02, 78% of letters come back, no sign for FTXYZ
+
+### each word backwards, Isidore's 17, own or the letter after, Latin
+  f1r.1   OTUUM CUIT EU MIIANA BOP TEAP PIENT T EAI TCCAP
+  f1r.2   TDOP EUIT EO S EIUI MIIUNT EAP IOA DUNT EUNT MAD
   f3r.1   OAION CULOA BAT CONT
-  f78r.3   EADION SDEO SDEUMAU TDIGAU TC COGAU TIO
-  f78r.4   SDIEGAU TDIGAU TDEO SDEUN DANO SDEICA LUC
-  f103r.1   CADEUM SCO SUMSUENT SINA TIOC TIINAA BANAU TDEO CADOS NIAC CUIA SCCAD
-  f103r.2   NIUD IEO SCLUU SIOCAD SCETLO CAPIL LIT EU STNO CAP SEIIC EUO NIU IA SCIT
-  f116r.1   TMCUI TIO NIUIAU TCOBANO SEINAU EAIO NIA EO SDOCC IAIUDAEI
-  most Latin lines of the book:
-  2.87 f108v.29  DUC TIT A BOET SEIDEU SDIEGOA UIT   <  dar chey o cheol chedeey qokeedy chea
+  f78r.3   EACIPO SDEO SDEUMAU TDIGAU TC COGAU TIO
+  f78r.4   TDIEGAU TDIGAU TDEO SDEUN DANO SDEICA LUC
+  f103r.1   CADEUM SCO SUMSUENT SINA TIOC TIINAA CUOAU TDEO CADOS NIAC CUIA SCCAD
+  f103r.2   NIAC IEO SCLUU SIOCAD SCETLO CAPIL LIT EU STNO CUO SEIIC EUO NIU IA SCIT
+  f116r.1   TMCUI TIO NIUIAU TCOBANO SEINAU EAIO NIA EO SEOCC IAIUDAEI
+  closest lines of the book:
+  2.86 f108v.29  DUC TIT A BOET SEIDEU SDIEGOA UIT   <  dar chey o cheol chedeey qokeedy chea
+  2.89 f26v.3   DUCUM EAMA DUC CAEIU SCULO SDEOA DUCA TDEU SCENT SCUIA   <  pchdar opar dar cheeol ofchdy otedy odar chedy ytedy okchdy
   2.90 f85r2.8   SDETNO SINAU TENTAU TEINA CO NIUDAUOCA   <  otchedy chotey qocthey oteey ol oloqorain
-  2.95 f78v.15  SEIU SDETCAU TEGOA DO MEIU SEIUU SCEN TDEGOU OC   <  cheey qolchedy qokey or cheef chckhey tedy qokedy ls
-  2.98 f81r.8   SDEUM TEEGAU TNO SINAU TEINA SCO   <  pchedy qokeey oty qotey oteey oly
-  2.99 f114v.29  DIACUL AP SETLAU DIETNO SCIT AETLAU E SCAELUA SCUMA LUDIAMAU   <  pchdair sho qopchey otcheed chedy qopcheo r ocpheody opchdy qopairam
-  3.03 f76v.15  SDEUN TDIEOC CADEU SDEU SENTET   <  tchedy lsheedy chedal chedy checthey
-  3.03 f87v.2   SETO SEINU SPOTAU P TIOETC O NT   <  schey ctheey qocthsy s dcheoky s cth
-  3.03 f49r.19  OETD E SEIU SETCAEI CATIAT MAGAT   <  dcheo r cheey keolchey chokchol chokan
-  3.04 f26v.3   DUCUM EAMA DUC CAEIU SCULO SDEOA DUCA TDEU SCENT SCUIA   <  pchdar opar dar cheeol ofchdy otedy odar chedy ytedy okchdy
-  3.04 f96v.5   SITAN TINU SCAEEIU DA TEISEIE   <  tockhy cthey ckheeody ar eeeykey
-  3.05 f77r.37  NIABOEIN TIU SDEINAA NIUIAU TDEIU SEIU SDETC   <  teeolain chey qoteedy qokain cheedy cheey lchedy
-  3.06 f80v.26  TNOA NIIUNTUSET SIU SDEUB SCIP SETCO   <  qoty cheyqytaiin chey lchedy shedy olchey
-  3.07 f79v.42  SCITIO NIUIAU TIEO SDET CO NIU S CAEAD   <  okchedy qokain sheky chedy ol ain y daral
-  3.08 f80r.32  SETCOP TIAU E NIUISET SITIO NIUIAA NIUIA CO   <  solchey qoky r cheykain sheckhy qokain okain ol
+  2.90 f114v.5   SDEU SDIEGAU TCUIO NIADEIU SCEP   <  chedy qokeedy okaly cheedain shedy
+  2.91 f79v.42  TDITIO NIUIAU TIEO SDIT CO NIU S CUEAD   <  okchedy qokain sheky chedy ol ain y daral
+  2.92 f86v6.12  EOCUIEIS CUIAU DANO SICAEIUIT   <  ykeealor qokal otar ykairolky
+  2.92 f78v.15  SEIU SCITCAU TEGOA DO MEIU SEIUU SCEN TDEGOU OC   <  cheey qolchedy qokey or cheef chckhey tedy qokedy ls
+  2.93 f85r2.20  DO MIIA UDEIU DO MIU SETCO CUIAU TDEO   <  or aiin ckheda or ain olchey qokal shedy
 
-### forwards, full 22, own or the letter before: a=AU e=EI i=I n=NM o=OA l=BA d=CB r=DC k=GF m=HG f=IH p=IH t=LK s=ML y=PO c=QP q=RQ
+### forwards, full 22, own or the letter before, Latin
   f1r.1   IAPPL OGAB AC ULUIIN MOB LACO PLDEL O FAC LAACO
   f1r.2   MODO PFAC OC O GUID PLUIIN MAD UMI PLAD PLAC CUM
   f3r.1   LLIAM RAHAB POB PLAB
@@ -46,7 +249,7 @@
   f103r.1   HPECUA MBO OLIPPHPP ALIO AMEO RALIIP ROLUA MECP OLCAB BAIN AGAB BAACO
   f103r.2   CAIN LEG PPICO BABAGO AIPECP HELOA PEI UD ALPO LAB AGIIP LAC UIM AG PECO
   f116r.1   FQCHO MIP ROFUIM ALUAMCO RALIIP LIUD AIN OC ABODP IEADAGOG
-  most Latin lines of the book:
+  closest lines of the book:
   3.25 f105r.6   IAD UCABO MICIEIP ROIPECO RABO RALIACO UIIN OLIACO RAFAC OBILICO   <  par arody shedeeey qopchedy qody qoteody aiin yteody qokor olpshedy
   3.27 f75r.13  HPECO GIECP ROFECP ROFECP ROFECP ROFECP ROFUIN OBLICO   <  pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy
   3.32 f78r.7   ROGAB OLICO ROFECP ROFECO BAB ROFECP ROFECO M   <  qokal otedy qokedy qokedy dal qokedy qokedy s
@@ -55,59 +258,55 @@
   3.39 f31r.6   LMAGIOBP ROFECO RALICO PIIAM PECU L UIIN CAB   <  tshokeody qokedy qotedy chepos cheda s aiin dal
   3.40 f17v.17  QAUIN MAD LI CAB RAHQUIIN PLAC   <  qoain sar she dol qopchaiin cthor
   3.40 f87r.6   KOL LI GIOCUIIN IPIAM MEA MA MFIACO LOCUIIN   <  tos she keodaiin pcheos sheo so shkeody soraiin
-  3.45 f32r.4   MPAC CLAC OLLO CAIN CUIIN PACCAB   <  schor dshor ytsho dain daiin choddal
-  3.46 f86v3.1   KPECO RAGIEBO RAECO RAIPO CUIIN ABIPEP ROFUIIN   <  tchedy qokeedy qoedy qopchy raiin olpchey qokaiin
-  3.47 f79v.19  OFUIA MP ROAUD MEP ROFECP ROFECP ROFECO BAC OBFUIN PUG   <  ykail shy qolar shey qokedy qokedy qokedy dar olkain cham
-  3.47 f78r.3   LLICAD LICO RAIPECP ROFECO BP ROGAB OFO   <  tshedor shedy qopchedy qokedy dy qokol oky
-  3.47 f67r1.1   LIIACUIIN MEO EIUIDABO OMUIIN OLIIAEP LIO EIUIIN A UIIN   <  teeodaiin shey epairody osaiin yteeoey shey epaiin o aiin
-  3.48 f80v.14  LLECP ROFUIN MECP ROGAM ALAB RAILICO RALO APECO RAHABOC   <  tshedy qokain shedy qokas otal qopshedy qoty lchedy qopalor
 
-### whole line from the right, Isidore's 17, own or the letter after: a=AU e=EI i=I n=NM o=OA l=BC d=CD r=DE k=GI m=IL f=LM p=LM t=NO s=OP y=ST c=TU q=UA
-  f1r.1   TCCAP EOI S PIENU SDOO CAO NIIANA DU CUIT OTUUM
-  f1r.2   MAD EUNT EUNT IOA DUO NIIUNT EIUI T EA DUIU SEOP
-  f3r.1   BANT CAT CULAU OAION
-  f78r.3   TIA COGAU TC TDIGAU TDEUMAU TDEO EODION
-  f78r.4   IAD TDEICA EANO SDEUN TDEO SDIGAU TDIEGOA
-  f103r.1   TCCAC CAIO NIAC CADOS TDEO CANAU TEINAU TIOC TINA TUMSUENT SCO BADEUM
-  f103r.2   SCIT IO NIA DUO SEIIC CAP TUOA DU MET CAPEL SDEUMA TIOCAD SCLUT IIO NIAC
-  f116r.1   IAIUDAEI SDOCC EA MIU DAEO SEINAU TCOBANO NIUIAU TEO SMCUI
-  most Latin lines of the book:
-  2.95 f79v.29  TNO SEINO NIAC CAN TINA SCENAU TDEUMA TIB SCIENTIO NIAC   <  dain sheyteedy lky opchedy qotedy otey tal dain oteey oty
-  2.95 f87v.2   OU O SIOETC O SPOTAU TEINU SETP   <  schey ctheey qocthsy s dcheoky s cth
-  2.96 f87v.10  BOETMET D OET SITEMU SNU SEIUMA   <  opcheey cthhy cpheckhy cheo r chepcheol
-  2.97 f77r.28  LOC EUO SDIETCO NIUIAU TINAU TETCO   <  olchey qotey qokain olcheedy sar lom
-  2.97 f84v.24  TCO NIIAP SETCO NIUICA SCIEGO SEIU S   <  y cheey okeedy olkain olchey saiin oly
-  2.99 f80r.32  CO NIAIO NIUIAU TITIO NIUISET E TIAU TETCAP   <  solchey qoky r cheykain sheckhy qokain okain ol
-  3.01 f6v.3   OAUTE COGA TIU SAUIET SITATIO CAU TIU DIAAU   <  qoair ckhy chol oechockhy chekchoy ckhy okol rychos
-  3.02 f78v.15  OB SCEGOA SCEN TEIUU MEIU DA TIGAU TDETCAU TEIU   <  cheey qolchedy qokey or cheef chckhey tedy qokedy ls
-  3.02 f56r.3   SPIAU TEEGAU TEEGAU TEEI SET CATIAU TETCO   <  olchey chokchol chey keey qokeey chokeey choksy
-  3.03 f81r.8   SBA TEINA TINAU TNO SEIGAU TDEUM   <  pchedy qokeey oty qotey oteey oly
-  3.03 f46v.9   LIAD SCENU SDEIUIU SDEO SDIENT   <  yteedy shedy checkedy chtedy daim
-  3.03 f26v.3   TCUIA SCENT SCIT EADA SCENO SCULO CAEIU EAD EUMA DUCUM   <  pchdar opar dar cheeol ofchdy otedy odar chedy ytedy okchdy
-  3.05 f43v.4   IUIA TIUIT EUIAU TEU SCENTAU TO MIA PIET SCIEIS SETD   <  dchhey ykeedy chees ain shy qocthedy chey qokar checkhy okam
-  3.06 f99r.44  APIEO SCAU DIA NIIA TIEIS SEIU SEIU SET TEEIU SEGOA   <  qokey chkeey chey ckhey ckhey ykeey oiin air chody oeksa
+# Latin, the ending before decides: bits a letter, lower = closer
+  forwards, Isidore's 17, own or the letter before                       ring 4.49   dealt 4.38, best 3.91, as good or better 68%   | neighbour after l
+  forwards, Isidore's 17, own or the letter after                        ring 4.45   dealt 4.29, best 3.94, as good or better 81%   | neighbour after l n other r
+  forwards, full 22, own or the letter before                            ring 5.76   dealt 5.32, best 4.35, as good or better 86%   | neighbour after l r
+  forwards, full 22, own or the letter after                             ring 5.72   dealt 5.28, best 4.35, as good or better 88%   | neighbour after l n other r y
+  each word backwards, Isidore's 17, own or the letter before            ring 4.49   dealt 4.46, best 4.06, as good or better 55%   | neighbour after l
+  each word backwards, Isidore's 17, own or the letter after             ring 4.36   dealt 4.34, best 4.01, as good or better 56%   | neighbour after l other y
+  each word backwards, full 22, own or the letter before                 ring 6.19   dealt 5.43, best 4.58, as good or better 99%   | neighbour after l r
+  each word backwards, full 22, own or the letter after                  ring 5.80   dealt 5.39, best 4.58, as good or better 88%   | neighbour after l other r
+  whole line from the right, Isidore's 17, own or the letter before      ring 4.50   dealt 4.46, best 4.02, as good or better 56%   | neighbour after r y
+  whole line from the right, Isidore's 17, own or the letter after       ring 4.42   dealt 4.33, best 4.00, as good or better 73%   | neighbour after l other r y
+  whole line from the right, full 22, own or the letter before           ring 6.24   dealt 5.43, best 4.61, as good or better 99%   | neighbour after l
+  whole line from the right, full 22, own or the letter after            ring 5.86   dealt 5.38, best 4.61, as good or better 91%   | neighbour after l other y
 
-### forwards, Isidore's 17, own or the letter after: a=AU e=EI i=I n=NM o=OA l=BC d=CD r=DE k=GI m=IL f=LM p=LM t=NO s=OP y=ST c=TU q=UA
-  f1r.1   LAUTO TIAC AE ANUIIN PAC OADS UNDEP T IAD PACCT
-  f1r.2   OAES TIUD AE T IUIE TNUIIN OUE API TNAE TNAE CUM
-  f3r.1   OPIAP UOLUC TAB UNAC
-  f78r.3   OPECAE PECT UAMTECT UAGIDS CT UAGAB OIS
-  f78r.4   AAGIECT UAGIDS PECT OTECT ANUD ABIECT CUL
-  f103r.1   MUIDAB ODS TOIUSMUS ANIS COET UONEET UONAB OECS TODUC CAIN AIAC CABCT
-  f103r.2   CAIN OEI UUMCT CABOIS ALUIDS MEPAC TIM AD ANUS PAC CIEET PUE AIN AI TECT
-  f116r.1   IUDMS PIT UAIAIN ONABOCT UONIES PIAE AIN AE CCAET IEADUIAI
-  most Latin lines of the book:
-  2.83 f87v.10  ALTIES UNT UMETIS TIO E TEMUIAC   <  opcheey cthhy cpheckhy cheo r chepcheol
-  2.99 f116r.50  OADUC T AC TUOS TUIT UOC AIN AET   <  sodal ch al chcthy chckhy qol ain ary
-  2.99 f8v.15  OE TAC TUM TUIT UAE TIAIN TAD TEEIS UAE ET   <  or chol chan chcky chor cheain char cheeky chor ry
-  3.01 f6r.1   LAUE S PAC TABOE TLAC TAE TUI TALTAB ANTUI   <  foar y shol cholor cphol chor chck chopchol otcham
-  3.01 f81r.13  DUOB PECT UONECT UOC UICT UENTES   <  dchol shedy qotedy qol chedy chetyry
-  3.04 f88v.8   AAUIIN TIOS ACTIACT UAEGIAC TA TUIT UAEET IES TIAIUI   <  qoaiin cheoy olcheody qoekeol cho chckhy qoeey key cheokam
-  3.04 f88r.30  TGEIES TIOE TIONES TIOC UAGIOE TINUS ALUC   <  ykeeey cheor cheotey cheol qokeor chetchy ofal
-  3.05 f49v.48  AANTIAC TIS UAE TAIACT UAE DUC TUIIN C   <  qotcheol chey chor chokaly chor dal chaiin d
-  3.05 f6v.3   AAUIE TIS TAB OETATIS TIITAT UIT AIAC ESTOP   <  qoair ckhy chol oechockhy chekchoy ckhy okol rychos
-  3.06 f30r.11  AANTAE TIOE TES TIOE TES TDET PAE CUIIN   <  qotchor cheor chey cheor chey ydey sor daiin
-  3.06 f54r.2   TNOCUIIN ONUIT ANTET UAUIADAB OAUIACT OUE   <  ytodaiin otchey otchey qockhodal sockhody sar
-  3.06 f95r1.4   TTEET IT ABIAIN UIT IAIN TABIT TECT UAIUIIN US IUIIN CT   <  ycheey ky olkain chey kain cholky chedy qokaiin chy kaiin ly
-  3.06 f82v.37  PAC TIS D UCTIS UOC ABIAC TUIT DUCTUIT ABIAIN ACIEISE   <  sol chey r alchey chol olkol chckhy dalchckhy olkain olkeeyr
-  3.06 f114v.34  ACIEIUS AB OUIIN UIIN TATOET UONEDUC ATOS PONES TIOP UID   <  olkeechy ol oaiin aiin chocthey qotedal octhy sotey cheos air
+### each word backwards, Isidore's 17, own or the letter before, Latin; neighbour after l
+  f1r.1   OSTAL BAGS DA MIIANA BOO SDOO OIDNT S DOG SCBOO
+  f1r.2   SDOO DUGT DO S DIAG NIIUNT DUO EOA DUNT DANT MAC
+  f3r.1   OAION BULAU BAT BANT
+  f78r.3   DACION SCIO SCETLAU SCEGAU SC BOGAU SGA
+  f78r.4   SCIEGAU SCEGAU SCIO SCETN DANO SCEGBO IAC
+  f103r.1   BACITL SCO STLSTINS SINO SEOB RIEMAT BANAU SCIO BACOS NIAC BAGO SCBAC
+  f103r.2   NIAC GIO SCLTT SGABAC SCETLA BOOIL LET DU STNO BUO SEIGB CAN NIA GO SCIT
+  f116r.1   SLCTG SIO NIUGAU SCOBANO SEINAU DAIO NIU DA SDABB GOGACUII
+  closest lines of the book:
+  3.20 f104r.2   A DU MIIU SCAEINS MIIACIET DUCAET O MIIU SET DIAN OO MIIU SCENTT IADUCIEN   <  o ar aiin yteeody cheedaiin cheodar s aiin chey tair os aiin chcthedy teedaram
+  3.21 f86v3.27  OAEIN MIIU SEINS SEINAU SETNO SCAEINAU DAEET MIIACIET   <  teeos aiin yteey qoteey otchey qoteeody cheeor cheedaiin
+  3.27 f85r2.8   SCETNO SINAT SINTAU SEINA BO NIUDAUOBA   <  otchedy chotey qocthey oteey ol oloqorain
+  3.36 f108v.29  DUC SET A BOET SEICIT SCIEGOU AET   <  dar chey o cheol chedeey qokeedy chea
+  3.36 f112v.19  O NIUDA NIA BU SEIEOU OINAU DA BOMIIIU DABAT   <  s arain ain al qoeeey qoteo ar aiiinol chalor
+  3.41 f17v.16  BOETGA BAT BOEGA BANT IABOETNO   <  okcheol chol okeol cthol otcheolom
+  3.44 f96r.2   BONS DAEINA BOEO SEINO SCAEGAU SCAEEGAU SENT   <  ytol oteeor sheol oteey qokeody qokeeody cthey
+  3.48 f112r.3   DA DUCET SIET SCIENO SCIENO MIIANO SNO OSCO   <  or chedar cheey oteedy oteedy otaiin oty odys
+
+### each word backwards, Isidore's 17, own or the letter after, Latin; neighbour after l other y
+  f1r.1   OSTUL CUIT EU MIIUOA COP TEAP PIEOU T EAI TDCAP
+  f1r.2   SDOO EUIU EA T EIUI MIIUOU EAP EPU EUOU EUOU MAD
+  f3r.1   OAION CUMAA CAU CAOU
+  f78r.3   DACION TDEP TDEUMOA TDEIAA TD CAIOA TIO
+  f78r.4   SCIEGAU TDEIAA TDEP TDEUO EUOA TDEICA LUD
+  f103r.1   BACITL TDP TUMTUIOT TIOA TEPC TIIOAA CUOAA TDEP CADPT NIAD CUIA TDCAD
+  f103r.2   NIAC IIP TDMUU TIOCAD TDEUMO CAPEM MEU EA TUOO CAP TIEIC EAP NIU IA TDEU
+  f116r.1   SLCTG TEP NIUIAA TDPCUOA TEEOAA EAEP NIA EA TEOCC LALUEAEI
+  closest lines of the book:
+  3.31 f95r1.4   SIETS TI NIUICA TIU MIUI TICAU TDEU MIIUIAA TU MIIUI TC   <  ycheey ky olkain chey kain cholky chedy qokaiin chy kaiin ly
+  3.40 f58v.4   DO MIIA EIUIA T EIUD CA CUIAA MIIUIAA TCUIAA EUIA TCUICA CUIA   <  or aiin okair y dair al qokal qokaiin qokaly okar olkaly okal
+  3.43 f108r.12  SION TIUIO NIAD MIIACU TEIUO MIIUIAA LUCU MIIUIA CUIO NIAI LACU   <  tshey okchey dain aloiin ocheey qokaiin chlam okaiin okal kain alam
+  3.46 f49v.48  BOETNOU TEU EAU TCUIAU EAU CAD MIIAU D   <  qotcheol chey chor chokaly chor dal chaiin d
+  3.46 f3v.4   DUCAU PEE TEI CAEUI CUIA AD E DUIT MEI   <  qodar ees eey kcheol okal do r chear een
+  3.49 f33r.6   SEINS TDOP TDEUI TD EUIEU MIIUIA MIIUIA MIIAD CUIA   <  yteey shody kchedy dy chekar okaiin okaiin daiin okal
+  3.49 f86v6.19  BAL TIUMAEP TEMUIUM EA MIIIA MIIUIAA EUICAU   <  pol sheopchey pchecfhey or aiiin qokaiin cholkar
+  3.50 f38r.1   DABAN TIUAU TIO NIIAU CAPIA TCA TIO   <  tolor chockhy oky choiin okshol oly oky
