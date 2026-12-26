@@ -136,7 +136,7 @@ Same 50,000 characters of 西遊記 read in Mandarin, Cantonese, Sino-Korean, Si
 - **Person who could join both:** a Latin-trained friar in Yuan China, with Isidore's list from the book and the language by ear. A story, no evidence.  
 
 ## Do the weight names sound like the ring signs? (U, 2026-12-26)  
-User's question: one, liang, er down the weight table of 17.md; could m 󿐄 be read 4?  
+User's question: ban, liang, er down the weight table of 17.md; could m 󿐄 be read 4?  
 | Sign | Counted in Lot | Counted in 兩 |  
 |---|---|---|  
 | 󿐔 o 1 | 半兩 – no | 一 it, ʔir (numbers.md: yi) |  
