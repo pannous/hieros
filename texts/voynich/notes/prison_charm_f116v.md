@@ -91,3 +91,41 @@ Yale scan https://collections.library.yale.edu/iiif/2/1006277/full/full/0/defaul
 - **putrifer fits better, mainly by letters 2 and 4.** Latin putri- + -fer would be "bringing rot". vntzifer needs an n joined at the bottom and a z that looks like r.  
 - Not settled: letter 1 is smeared and letter 4 stands on a stain. Ultraviolet images were not looked at.  
 - The last o of line 4 is a clear, separate, closed ring, larger than the o before nim, with two specks above it (perhaps ö).  
+
+## The "secret name for God" and the number system (U asked, 2026-12-26)  
+- **anchiton oladabas** comes from the books of holy names (facts.md → The books of holy names): no. 53 of 100 names of God, the one who set sun, moon and stars.  
+- **ahia** may be a second name of God: Ehyeh אהיה, "I am" (Exodus 3:14). Latin magic writes it eye, eya, haya. (C) The picture says only "holy?", and other readers see abia, so this is a candidate.  
+- Link to our numbers, weak:  
+  - Ehyeh = 1 + 5 + 10 + 5 = 21. The innermost ring of f57v opens 󿐔 󿐛 = 1 5, the first half of it, but goes on 2 4 8, not 10 5.  
+  - Holy names come in counts: 4, 7, 42, 72, 100. 17.md has aiiin = 42.  
+- Link to f57v, better: the same book, the Liber Juratus, holds both a relative of the f116v name and a ring of 72 single letters. It shows one tradition where such a ring and such a charm belong together, not that f57v is from it.  
+
+## What the spell "six + marix + morix + vix" relates to (U asked, 2026-12-26)  
+The exact words are found nowhere else. They fit the healing charms around **rex pax nax**, rhyming x-words between crosses. (C) So the line is probably a healing spell put beside the prison charm.  
+| words | against | where, when |  
+|---|---|---|  
+| Rex pax nax in Christo filio | toothache, written on the jaw | Harley 585, 11th c.; John of Gaddesden, 14th c. |  
+| pax + nax vax, with the Seven Sleepers | fever | amulet, Prague, 14th c. |  
+| + pax nax rex Johannes decolatus est | bleeding | German charm, 15th c. |  
+| fres + prares + res + pax + vax + nax | bleeding | Royal Irish Academy 23 D 43, before 1486 |  
+| Nox pax mox | fever | shelfmark not found (Voynich Portal 2016) |  
+| max, píax, ríax | purpose not given | Iceland, AM 434a, about 1500 |  
+| hax pax max Deus adimax | rabies | Wierus 1564 |  
+
+- max → píax → ríax and marix → morix → vix are made the same way: keep -x, change the front. rex and pax are real words (king, peace); nax has no sense, the rhyme made it (Kieckhefer, Olsan).  
+- The next words fit too: such charms close with a holy name (in Christo filio), here ahia + maria.  
+- Sources: https://ciphermysteries.com/2020/02/21/pax-nax-vax-revisited, https://journal.oraltradition.org/wp-content/uploads/files/articles/7i/9_olsan.pdf, https://voynichportal.com/2016/01/04/voynich-folio-116v-a-charming-discovery/. Mostly read in extracts.  
+
+## Is the whole book marix morix? Samples with y 󿐗 = x and d 󿐉 = e (U, 2026-12-26)  
+The runs with the most rhyme, picked by script from 3,006 lines of 7 words or more:  
+| page, line | EVA | with x and e |  
+|---|---|---|  
+| f75r.38 | qokeedy qokeedy qokedy qokedy qokeedy | qokeeex qokeeex qokeex qokeex qokeeex |  
+| f84v.14 | otedy okedy okedy qokedy | oteex okeex okeex qokeex |  
+| f36v.4 | y ky ty dy | x kx tx ex |  
+| f4v.2 | chey chy cthy | chex chx cthx |  
+| f108v.34, whole line | tolshey ochey qokeey qotedy choteey qokey cholkeedy lkedy lchedy qokeey | tolshex ochex qokeex qoteex choteex qokex cholkeeex lkeex lcheex qokeex |  
+| f82r.17, whole line | dshedy qoteey chedy qokeeey qokedy lteedy qokeedy ralchey | esheex qoteex cheex qokeeex qokeex lteeex qokeeex ralchex |  
+
+- For: these lines rhyme like the spell, one ending kept and the front changed.  
+- Against: lines where every word ends in -y are rare, 6 of 3,006. Most lines mix in -aiin, -ol, -ar, which no x-spell has. Real spells are also only 3 to 6 words long.  
