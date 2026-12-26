@@ -747,3 +747,17 @@ Test: `probes/odd_lines.py` (+ .out). Every line is guessed from all other pages
 - Still possible: single words or names inside a line, speech in the usual Voynich word forms, and text in Latin letters as on f116v.  
 - Hardest lines, to look at by eye: f24v.3 octhyl odchees oesearies okam chcth; f27v.6 dsho kchrrr okeedy dchschy sotchdy; f116r.31 pchallarar al ckhal rain alolfchy rpchey shfy ches ar opchekan dlr.  
 - f116r.31 is the hardest line of all B and stands on the last page of text, in front of f116v. But it opens a paragraph, and such lines are often odd (more p, f and rare forms). The lines after it are ordinary.  
+
+## a 󿐐 = t: aiin = ten, s a = st cut in two (U, 2026-12-26)  
+Idea of the user: aiin 󿐐󿐀󿐀󿐁 = ten, so 󿐊 󿐐 = s-t. With an unwritten e the whole family would read ar al aiin am = -ter -tel -ten -tem.  
+What follows the sign, in per cent (quick count, words of LINES in probes/spell_key_without_x.py; Bavarian = Megenberg):  
+
+| | r | l | i- or n-group | m | last in the word |  
+|---|---|---|---|---|---|  
+| Voynich B, a 󿐐 | 24 | 21 | 48 | 5 | 0 |  
+| Bavarian t | 4 | 1 | under 1 | under 1 | **58** |  
+| Bavarian e | 24 | 8 | 24 (n) | 5 | 8 |  
+
+- **Weakened: a = plain t.** A German t ends every second word it stands in, a 󿐐 never does. As "te" it could still pass.  
+- **Better: a = e.** ar al aiin am = -er -el -en -em, the four commonest endings of this kind. Not special to German: any vowel before r l n m does this. As a whole-text reading it falls with fact one.  
+- **The cut is real:** s and a stand apart 208 times and joined 302 times in Currier B (A: 66 and 111), often as a lone s: s aiin 35, saiin 85. So the scribe does part this pair, whatever it sounds like (see statistics.md, unreliable space before a-).  
