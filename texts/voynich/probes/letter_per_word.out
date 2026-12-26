@@ -1,0 +1,52 @@
+
+## Voynich, Currier A: 11168 words
+  front mark                                                            4 kinds  1.28 bits each   next 0.004   over one 0.005
+  opening                                                              26 kinds  3.41 bits each   next 0.056   over one 0.029
+  front mark + opening                                                 78 kinds  4.30 bits each   next 0.087   over one 0.034
+  rest of the body                                                     87 kinds  2.80 bits each   next 0.038   over one 0.013
+  ending                                                               27 kinds  3.54 bits each   next 0.049   over one 0.014
+  opening + ending                                                    368 kinds  6.70 bits each   next 0.176   over one 0.006
+  all but the front mark, long bodies as one                         1391 kinds  8.39 bits each   next 0.139   over one 0.001
+  joint: ending + front mark and opening of the next word             550 kinds  7.33 bits each   next 0.033   over one -0.001
+  60 commonest words, others by their ending                           77 kinds  5.03 bits each   next 0.098   over one 0.017
+
+## Voynich, Currier B: 23047 words
+  front mark                                                            4 kinds  1.50 bits each   next 0.006   over one 0.008
+  opening                                                              27 kinds  3.32 bits each   next 0.060   over one 0.022
+  front mark + opening                                                 78 kinds  4.31 bits each   next 0.114   over one 0.038
+  rest of the body                                                     98 kinds  2.84 bits each   next 0.022   over one 0.014
+  ending                                                               28 kinds  3.42 bits each   next 0.049   over one 0.013
+  opening + ending                                                    379 kinds  6.53 bits each   next 0.246   over one 0.019
+  all but the front mark, long bodies as one                         1681 kinds  8.12 bits each   next 0.216   over one 0.011
+  joint: ending + front mark and opening of the next word             593 kinds  7.24 bits each   next 0.058   over one 0.002
+  60 commonest words, others by their ending                           76 kinds  5.06 bits each   next 0.156   over one 0.020
+
+## Bavarian, one letter a word, lines as in B
+  plain, or any fixed key                                              23 kinds  3.99 bits each   next 0.734   over one 0.474
+  two signs for every letter, chosen at random                         45 kinds  4.99 bits each   next 0.731   over one 0.344
+  shifted by the letter before                                         23 kinds  4.41 bits each   next 0.360   over one 0.625
+  shifted by the sign before                                           23 kinds  4.51 bits each   next 0.565   over one 0.701
+  shifted by the sign before, two signs for every letter               46 kinds  5.51 bits each   next 0.565   over one 0.406
+  every second word is filler                                          23 kinds  4.41 bits each   next 0.022   over one 0.142
+  one word a unit (the first letter of every word)                     23 kinds  3.72 bits each   next 0.093   over one 0.042
+  one word a unit (the last letter of every word)                      23 kinds  3.42 bits each   next 0.104   over one 0.061
+
+## German recipes, one letter a word, lines as in B
+  plain, or any fixed key                                              23 kinds  4.04 bits each   next 0.715   over one 0.599
+  two signs for every letter, chosen at random                         46 kinds  5.04 bits each   next 0.705   over one 0.418
+  shifted by the letter before                                         23 kinds  4.44 bits each   next 0.313   over one 0.720
+  shifted by the sign before                                           23 kinds  4.52 bits each   next 0.504   over one 0.660
+  shifted by the sign before, two signs for every letter               46 kinds  5.52 bits each   next 0.500   over one 0.322
+  every second word is filler                                          23 kinds  4.43 bits each   next 0.019   over one 0.093
+  one word a unit (the first letter of every word)                     22 kinds  3.79 bits each   next 0.095   over one 0.092
+  one word a unit (the last letter of every word)                      22 kinds  3.59 bits each   next 0.117   over one 0.093
+
+## Latin, one letter a word, lines as in B
+  plain, or any fixed key                                              23 kinds  3.92 bits each   next 0.442   over one 0.430
+  two signs for every letter, chosen at random                         45 kinds  4.92 bits each   next 0.429   over one 0.281
+  shifted by the letter before                                         23 kinds  4.47 bits each   next 0.208   over one 0.591
+  shifted by the sign before                                           23 kinds  4.52 bits each   next 0.613   over one 0.387
+  shifted by the sign before, two signs for every letter               46 kinds  5.52 bits each   next 0.609   over one 0.176
+  every second word is filler                                          23 kinds  4.40 bits each   next 0.035   over one 0.079
+  one word a unit (the first letter of every word)                     21 kinds  3.89 bits each   next 0.035   over one 0.029
+  one word a unit (the last letter of every word)                      18 kinds  3.24 bits each   next 0.065   over one 0.033

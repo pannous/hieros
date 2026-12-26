@@ -533,3 +533,24 @@ Result: 24 cases, the ring order never stands out. Best: German recipes, 22 lett
 By eye: German-sounding bits because the free endings bring them in: f79r.17 "FLEN ALEIN AUCK PER A", f38v.2 "PACHLEIN FEL OPHAFEF", f1r.1 from the right "SAALUF EICKPACOLL KAUF OPAH". No line makes sense.  
 Limit: only 5 to 47 % of the endings of a real text come back, so with free endings even the right key would be hard to read. A writer could not read such a text back either.  
 Weakened: with the ring in its written order. This also fits the count in ping_pong.md: the next word explains only 1 to 3 % of an ending, so most of the ending is not a joining form.  
+
+## The ending (or another part of the word) carries one letter, the rest is filler: tested without any key (2026-12-26, night shift)  
+Idea: only the endings, the openings, or ending + next opening are the message, one letter a word, perhaps with the shift carried over from the word before.  
+Test: `probes/letter_per_word.py` (+ .out), no key needed. In a real text one letter tells about the next. No key can add to this link, and several signs for one letter cannot either. If the word before shifts the next one, the link shows one step further on ("over one": the part before tells about the part after, the middle one known).  
+
+| | bits about the next one | over one |  
+|---|---|---|  
+| Voynich B: opening / ending | 0.060 / 0.049 | 0.022 / 0.013 |  
+| Voynich B: front mark + opening | 0.114 | 0.038 |  
+| Voynich B: joint of ending and next opening | 0.058 | 0.002 |  
+| Voynich B: 60 commonest words, others by ending | 0.156 | 0.020 |  
+| Latin, one letter a word, any fixed key | 0.44 | 0.43 |  
+| Latin, shifted by the letter / the sign before | 0.21 / 0.61 | 0.59 / 0.39 |  
+| Bavarian, any fixed key | 0.73 | 0.47 |  
+| Bavarian, shifted by the letter / the sign before | 0.36 / 0.57 | 0.63 / 0.70 |  
+| Latin, first / last letter of every whole word | 0.035 / 0.065 | 0.029 / 0.033 |  
+| Bavarian, first / last letter of every whole word | 0.093 / 0.104 | 0.042 / 0.061 |  
+
+Result: too little link by a factor of 3 to 10 in every single part, in A as in B. So no single part carries the letters of a running text one by one, with any fixed key or with a shift by the word before.  
+What does fit: openings and endings behave like the first and last letters of whole words in a real text. That speaks for one Voynich word = a whole word or something as independent as a word.  
+Limit: a filler rule that is not regular, a scrambled order, or letters taken now from one part and now from another are not covered. Opening + ending together (0.246, 379 kinds) is too thinly filled to judge.  
