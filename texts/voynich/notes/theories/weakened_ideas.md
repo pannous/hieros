@@ -925,3 +925,21 @@ Weakened: free order with one fixed spelling for each unit.
 **Open: free order together with free forms.** There the test sees hardly more in Latin than in the Voynich, so it cannot decide. Neither freedom is enough alone (see the section on front mark, k/t and e/ee). Against it (C): a reader would have to put every line in order again.  
 Lines that share most, to look at: f80r.17 solky sheckhy sheky shkeol qokar sheky chetain, f84v.19 solkes olokar sheky shkol qokar chdy tal; f55r.2 okair or aiin chody ykair y qokar okar ol ykar ar al, f86v5.15 ykar ar alody or eees aiin okar qokaiin ykar ar ol chsky.  
 
+## One part of every word carries the text, the rest is free filler: phrases in the parts (2026-12-26, night shift)  
+Idea: whole words never repeat as phrases because part of each is filler. Then the carrying part alone must show the phrases.  
+Test: `probes/part_phrases.py` (+ .out). Front mark, opening, rest of the body, ending, in all 15 combinations; also tall signs, benches, first sign, last sign, middle signs, number of signs, e and i counted, ring signs alone; words without the part kept or left out; the symbols run on over the lines of a page. Counted: equal stretches in two places, against words dealt inside their line.  
+
+| times more than dealt | A | B |  
+|---|---|---|  
+| Voynich, front mark / opening / ending alone | 1.1 / 2.6 / 0.9 | 0.7 / 0.0 / 0.3 |  
+| Voynich, highest of all choices | 9.0 (3 pairs) | 8.0 (8 pairs) |  
+| Voynich, highest with 30 pairs or more | 6.7 | 4.4 |  
+| Latin, a letter a word, 23 kinds | 334 | 2986 |  
+| Latin, put together until 6 kinds are left | 102 | 97 |  
+
+- Even when the reader confuses the letters down to 6 kinds, Latin, Bavarian and German recipes stay about 100 times above chance or more. No part of the Voynich word does.  
+- A shift by the ring in one part alone (17 places) would take away a factor of about 17 (reckoned, not run): Latin with 23 kinds would still stand at 20 (A) and 175 (B).  
+
+Weakened: one fixed part of the word as carrier of a running text with phrases, whatever the key. Together with the sections before: fixed tables, ring shifts, free front marks, k/t and e/ee, and free word order with one spelling all fail on the same point, the missing phrases.  
+Not covered: the carrying part changes from word to word; free choice inside the carrying part; a text without phrases.  
+

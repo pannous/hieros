@@ -1,0 +1,98 @@
+A  Bavarian        a letter a word, 23 kinds                       23 kinds    7 words:  37752 pairs, dealt   3.7 = 10296.0x    8 words:  12927 pairs, dealt   0.2 = 64635.0x
+A  Bavarian        a letter a word, 12 kinds                       12 kinds    7 words:  57544 pairs, dealt  16.5 = 3487.5x    8 words:  21635 pairs, dealt   2.0 = 10817.5x
+A  German recipes  a letter a word, 23 kinds                       21 kinds    6 words:  11044 pairs, dealt  14.8 =  744.5x    7 words:   6413 pairs, dealt   0.8 = 7695.6x
+A  German recipes  a letter a word, 12 kinds                       12 kinds    7 words:   6999 pairs, dealt  13.5 =  518.4x    8 words:   4350 pairs, dealt   1.2 = 3728.6x
+A  Latin           a letter a word, 23 kinds                       23 kinds    6 words:   4226 pairs, dealt  12.7 =  333.6x    7 words:   2239 pairs, dealt   0.5 = 4478.0x
+A  Bavarian        a letter a word, 6 kinds                         6 kinds   10 words:   3059 pairs, dealt  10.0 =  305.9x   12 words:    422 pairs, dealt   0.5 =  844.0x
+A  Latin           a letter a word, 12 kinds                       12 kinds    8 words:   1547 pairs, dealt   7.0 =  221.0x   10 words:    666 pairs, dealt   0.0 = 3330.0x
+A  German recipes  a letter a word, 6 kinds                         6 kinds    9 words:   3418 pairs, dealt  16.5 =  207.2x   11 words:   1566 pairs, dealt   0.7 = 2349.0x
+A  Latin           a letter a word, 6 kinds                         6 kinds    9 words:   1075 pairs, dealt  10.5 =  102.4x   11 words:    480 pairs, dealt   0.3 = 1440.0x
+A  Voynich         opening + rest + ending                       2541 kinds    4 words:      3 pairs, dealt   0.3 =    9.0x    5 words:      0 pairs, dealt   0.0 =    0.0x
+A  Voynich         middle signs, empty left out                  1379 kinds    5 words:     30 pairs, dealt   4.5 =    6.7x    6 words:     10 pairs, dealt   0.3 =   30.0x
+A  Voynich         tall sign                                       40 kinds   16 words:    113 pairs, dealt  19.0 =    5.9x   20 words:     18 pairs, dealt   0.0 =   90.0x
+A  Voynich         front + opening + rest                        1731 kinds    5 words:     14 pairs, dealt   4.2 =    3.4x    6 words:      1 pairs, dealt   0.5 =    2.0x
+A  Voynich         rest + ending, empty left out                 1404 kinds    5 words:      8 pairs, dealt   2.5 =    3.2x    6 words:      1 pairs, dealt   0.0 =    5.0x
+A  Voynich         opening + rest                                1411 kinds    5 words:     37 pairs, dealt  14.0 =    2.6x    6 words:      6 pairs, dealt   0.8 =    7.2x
+A  Voynich         opening                                         26 kinds    8 words:     22 pairs, dealt   8.3 =    2.6x   10 words:      0 pairs, dealt   0.3 =    0.0x
+A  Voynich         front + opening + rest + ending               3153 kinds    3 words:     28 pairs, dealt  11.8 =    2.4x    4 words:      0 pairs, dealt   0.2 =    0.0x
+A  Voynich         last sign                                       17 kinds   10 words:     21 pairs, dealt  10.8 =    1.9x   12 words:      2 pairs, dealt   0.3 =    6.0x
+A  Voynich         rest + ending                                 1405 kinds    5 words:      8 pairs, dealt   4.3 =    1.8x    6 words:      1 pairs, dealt   0.3 =    3.0x
+A  Voynich         front + rest + ending                         1861 kinds    4 words:     21 pairs, dealt  12.3 =    1.7x    5 words:      0 pairs, dealt   0.5 =    0.0x
+A  Voynich         rest                                           762 kinds   16 words:     46 pairs, dealt  27.3 =    1.7x   20 words:      1 pairs, dealt   0.7 =    1.5x
+A  Voynich         opening + ending                               364 kinds    4 words:     24 pairs, dealt  14.7 =    1.6x    5 words:      0 pairs, dealt   1.0 =    0.0x
+A  Voynich         front + rest + ending, empty left out         1860 kinds    4 words:     21 pairs, dealt  13.2 =    1.6x    5 words:      0 pairs, dealt   0.5 =    0.0x
+A  Voynich         number of signs                                 12 kinds    9 words:     13 pairs, dealt   8.2 =    1.6x   11 words:      0 pairs, dealt   0.5 =    0.0x
+A  Voynich         middle signs                                  1380 kinds    5 words:     44 pairs, dealt  28.0 =    1.6x    6 words:      2 pairs, dealt   1.5 =    1.3x
+A  Voynich         opening, empty left out                         25 kinds    8 words:     29 pairs, dealt  19.8 =    1.5x   10 words:      0 pairs, dealt   0.8 =    0.0x
+A  Voynich         front + rest                                   990 kinds   10 words:     18 pairs, dealt  12.7 =    1.4x   12 words:      3 pairs, dealt   1.3 =    2.2x
+A  Voynich         front + opening                                 77 kinds    7 words:     22 pairs, dealt  16.0 =    1.4x    8 words:      4 pairs, dealt   2.3 =    1.7x
+A  Voynich         no e i, no a o y, empty left out              1079 kinds    4 words:      7 pairs, dealt   5.3 =    1.3x    5 words:      0 pairs, dealt   0.0 =    0.0x
+A  Voynich         opening + rest, empty left out                1410 kinds    5 words:      8 pairs, dealt   6.5 =    1.2x    6 words:      0 pairs, dealt   0.3 =    0.0x
+A  Voynich         front + ending                                  97 kinds    6 words:     12 pairs, dealt  10.3 =    1.2x    7 words:      1 pairs, dealt   0.8 =    1.2x
+A  Voynich         first sign                                      23 kinds    8 words:      6 pairs, dealt   5.2 =    1.2x   10 words:      0 pairs, dealt   0.0 =    0.0x
+A  Voynich         benches                                         31 kinds   19 words:     23 pairs, dealt  20.0 =    1.1x   23 words:      3 pairs, dealt   1.7 =    1.8x
+A  Voynich         front                                            4 kinds   38 words:     30 pairs, dealt  27.0 =    1.1x   47 words:      1 pairs, dealt   1.5 =    0.7x
+A  Voynich         ring signs, no a o y                           884 kinds    4 words:     20 pairs, dealt  18.2 =    1.1x    5 words:      0 pairs, dealt   0.8 =    0.0x
+A  Voynich         no e i, no a o y                              1080 kinds    4 words:      7 pairs, dealt   6.7 =    1.1x    5 words:      0 pairs, dealt   0.3 =    0.0x
+A  Voynich         front + ending, empty left out                  96 kinds    6 words:     16 pairs, dealt  15.5 =    1.0x    7 words:      1 pairs, dealt   0.8 =    1.2x
+A  Voynich         ending                                          27 kinds    8 words:     11 pairs, dealt  12.3 =    0.9x   10 words:      1 pairs, dealt   0.2 =    5.0x
+A  Voynich         ring signs, no a o y, empty left out           883 kinds    4 words:     15 pairs, dealt  17.2 =    0.9x    5 words:      0 pairs, dealt   0.3 =    0.0x
+A  Voynich         front + opening + ending                       727 kinds    4 words:      3 pairs, dealt   3.5 =    0.9x    5 words:      0 pairs, dealt   0.0 =    0.0x
+A  Voynich         rest, empty left out                           761 kinds    6 words:     12 pairs, dealt  14.2 =    0.8x    7 words:      3 pairs, dealt   2.2 =    1.4x
+A  Voynich         front, empty left out                            3 kinds   12 words:     15 pairs, dealt  19.3 =    0.8x   15 words:      0 pairs, dealt   1.3 =    0.0x
+A  Voynich         ending, empty left out                          26 kinds    8 words:     15 pairs, dealt  23.7 =    0.6x   10 words:      1 pairs, dealt   0.8 =    1.2x
+A  Voynich         front + opening, empty left out                 76 kinds    8 words:      5 pairs, dealt   9.7 =    0.5x   10 words:      0 pairs, dealt   0.7 =    0.0x
+A  Voynich         e and i counted                                 15 kinds   25 words:      7 pairs, dealt  14.8 =    0.5x   31 words:      0 pairs, dealt   0.2 =    0.0x
+A  Voynich         tall sign, empty left out                       39 kinds   16 words:      7 pairs, dealt  15.3 =    0.5x   20 words:      0 pairs, dealt   0.7 =    0.0x
+A  Voynich         benches, empty left out                         30 kinds   17 words:      4 pairs, dealt  11.3 =    0.4x   21 words:      0 pairs, dealt   0.5 =    0.0x
+A  Voynich         front + rest, empty left out                   989 kinds    5 words:      0 pairs, dealt   3.0 =    0.0x    6 words:      0 pairs, dealt   0.3 =    0.0x
+A  Voynich         front + opening + rest, empty left out        1730 kinds    5 words:      0 pairs, dealt   1.8 =    0.0x    6 words:      0 pairs, dealt   0.0 =    0.0x
+B  Bavarian        a letter a word, 23 kinds                       23 kinds    7 words:  49270 pairs, dealt   5.8 = 8446.3x    8 words:  18817 pairs, dealt   0.8 = 22580.4x
+B  Bavarian        a letter a word, 12 kinds                       12 kinds    8 words:  22139 pairs, dealt   3.7 = 6037.9x   10 words:   3517 pairs, dealt   0.0 = 17585.0x
+B  German recipes  a letter a word, 23 kinds                       22 kinds    7 words:  17514 pairs, dealt   3.3 = 5254.2x    8 words:  10545 pairs, dealt   0.2 = 52725.0x
+B  Latin           a letter a word, 23 kinds                       23 kinds    7 words:   9953 pairs, dealt   3.3 = 2985.9x    8 words:   5882 pairs, dealt   0.3 = 17646.0x
+B  German recipes  a letter a word, 12 kinds                       12 kinds    8 words:  12111 pairs, dealt   9.0 = 1345.7x   10 words:   5056 pairs, dealt   0.2 = 25280.0x
+B  Bavarian        a letter a word, 6 kinds                         6 kinds   10 words:   8413 pairs, dealt   7.7 = 1097.3x   12 words:   1890 pairs, dealt   0.0 = 9450.0x
+B  Latin           a letter a word, 12 kinds                       12 kinds    8 words:   6417 pairs, dealt  12.2 =  527.4x   10 words:   2631 pairs, dealt   0.2 = 13155.0x
+B  German recipes  a letter a word, 6 kinds                         6 kinds   10 words:   5364 pairs, dealt  11.3 =  473.3x   12 words:   2382 pairs, dealt   0.2 = 11910.0x
+B  Latin           a letter a word, 6 kinds                         6 kinds   11 words:   2219 pairs, dealt  23.0 =   96.5x   13 words:   1228 pairs, dealt   2.5 =  491.2x
+B  Voynich         ring signs, no a o y                          1253 kinds    5 words:      8 pairs, dealt   1.0 =    8.0x    6 words:      1 pairs, dealt   0.0 =    5.0x
+B  Voynich         front + opening + rest                        2491 kinds    5 words:     27 pairs, dealt   4.5 =    6.0x    6 words:      3 pairs, dealt   0.0 =   15.0x
+B  Voynich         middle signs                                  2222 kinds    5 words:     16 pairs, dealt   3.2 =    5.1x    6 words:      2 pairs, dealt   0.0 =   10.0x
+B  Voynich         ring signs, no a o y, empty left out          1252 kinds    5 words:      6 pairs, dealt   1.3 =    4.5x    6 words:      1 pairs, dealt   0.0 =    5.0x
+B  Voynich         front + rest + ending, empty left out         2888 kinds    4 words:     30 pairs, dealt   6.8 =    4.4x    5 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         opening + rest                                2000 kinds    6 words:      8 pairs, dealt   2.2 =    3.7x    7 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         front + rest + ending                         2889 kinds    4 words:     30 pairs, dealt   8.2 =    3.7x    5 words:      0 pairs, dealt   0.2 =    0.0x
+B  Voynich         no e i, no a o y                              1495 kinds    4 words:     66 pairs, dealt  18.0 =    3.7x    5 words:      5 pairs, dealt   0.5 =   10.0x
+B  Voynich         no e i, no a o y, empty left out              1494 kinds    4 words:     63 pairs, dealt  19.8 =    3.2x    5 words:      5 pairs, dealt   0.7 =    7.5x
+B  Voynich         front + opening + rest + ending               4739 kinds    4 words:      1 pairs, dealt   0.3 =    3.0x    5 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         opening + ending                               374 kinds    5 words:     13 pairs, dealt   4.7 =    2.8x    6 words:      0 pairs, dealt   0.5 =    0.0x
+B  Voynich         front + rest, empty left out                  1453 kinds    6 words:     20 pairs, dealt   7.5 =    2.7x    7 words:      1 pairs, dealt   0.5 =    2.0x
+B  Voynich         front + opening + ending                       771 kinds    4 words:     38 pairs, dealt  14.5 =    2.6x    5 words:      2 pairs, dealt   0.8 =    2.4x
+B  Voynich         middle signs, empty left out                  2221 kinds    4 words:     21 pairs, dealt   8.5 =    2.5x    5 words:      0 pairs, dealt   0.2 =    0.0x
+B  Voynich         rest, empty left out                          1109 kinds    8 words:     17 pairs, dealt   8.3 =    2.0x   10 words:      1 pairs, dealt   0.0 =    5.0x
+B  Voynich         front + opening + rest, empty left out        2490 kinds    5 words:      2 pairs, dealt   1.0 =    2.0x    6 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         opening + rest, empty left out                1999 kinds    5 words:     22 pairs, dealt  11.8 =    1.9x    6 words:      3 pairs, dealt   0.3 =    9.0x
+B  Voynich         opening + rest + ending                       3787 kinds    4 words:      4 pairs, dealt   2.2 =    1.8x    5 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         number of signs                                 13 kinds   10 words:      9 pairs, dealt   5.2 =    1.7x   12 words:      1 pairs, dealt   0.0 =    5.0x
+B  Voynich         front + opening, empty left out                 77 kinds    7 words:     11 pairs, dealt   7.0 =    1.6x    8 words:      1 pairs, dealt   0.7 =    1.5x
+B  Voynich         first sign                                      22 kinds    9 words:      5 pairs, dealt   3.3 =    1.5x   11 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         front + opening                                 78 kinds    7 words:      8 pairs, dealt   5.7 =    1.4x    8 words:      0 pairs, dealt   0.7 =    0.0x
+B  Voynich         tall sign                                       48 kinds   17 words:     26 pairs, dealt  19.5 =    1.3x   21 words:      0 pairs, dealt   0.2 =    0.0x
+B  Voynich         front + ending                                  96 kinds    6 words:     14 pairs, dealt  10.8 =    1.3x    7 words:      0 pairs, dealt   0.7 =    0.0x
+B  Voynich         front + rest                                  1454 kinds    8 words:      5 pairs, dealt   4.2 =    1.2x   10 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         rest + ending                                 2172 kinds    5 words:     11 pairs, dealt  10.7 =    1.0x    6 words:      1 pairs, dealt   0.0 =    5.0x
+B  Voynich         rest + ending, empty left out                 2171 kinds    5 words:     11 pairs, dealt  11.2 =    1.0x    6 words:      1 pairs, dealt   0.2 =    5.0x
+B  Voynich         benches, empty left out                         29 kinds   23 words:     28 pairs, dealt  29.2 =    1.0x   28 words:      5 pairs, dealt   1.7 =    3.0x
+B  Voynich         opening, empty left out                         26 kinds    9 words:     11 pairs, dealt  12.3 =    0.9x   11 words:      0 pairs, dealt   0.3 =    0.0x
+B  Voynich         benches                                         30 kinds   25 words:     13 pairs, dealt  17.2 =    0.8x   31 words:      0 pairs, dealt   0.8 =    0.0x
+B  Voynich         front                                            4 kinds   22 words:     17 pairs, dealt  22.8 =    0.7x   27 words:      0 pairs, dealt   1.0 =    0.0x
+B  Voynich         front + ending, empty left out                  95 kinds    6 words:     14 pairs, dealt  18.8 =    0.7x    7 words:      0 pairs, dealt   1.0 =    0.0x
+B  Voynich         last sign                                       17 kinds   16 words:      9 pairs, dealt  14.0 =    0.6x   20 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         front, empty left out                            3 kinds   32 words:     15 pairs, dealt  23.8 =    0.6x   40 words:      0 pairs, dealt   0.0 =    0.0x
+B  Voynich         ending, empty left out                          27 kinds   10 words:      5 pairs, dealt   9.7 =    0.5x   12 words:      0 pairs, dealt   0.7 =    0.0x
+B  Voynich         tall sign, empty left out                       47 kinds   19 words:      9 pairs, dealt  18.3 =    0.5x   23 words:      0 pairs, dealt   0.5 =    0.0x
+B  Voynich         e and i counted                                 18 kinds   17 words:     11 pairs, dealt  23.7 =    0.5x   21 words:      0 pairs, dealt   0.7 =    0.0x
+B  Voynich         ending                                          28 kinds   10 words:      4 pairs, dealt  12.5 =    0.3x   12 words:      0 pairs, dealt   1.8 =    0.0x
+B  Voynich         rest                                          1110 kinds   14 words:      1 pairs, dealt  16.3 =    0.1x   17 words:      0 pairs, dealt   2.7 =    0.0x
+B  Voynich         opening                                         27 kinds    9 words:      0 pairs, dealt   4.0 =    0.0x   11 words:      0 pairs, dealt   0.0 =    0.0x
