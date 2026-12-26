@@ -149,3 +149,22 @@ User's question: ban, liang, er down the weight table of 17.md; could m 󿐄 be 
 - Not circular for f49v (corrected 2026-12-26 by the user): the sounds are the EVA letters, named by others without Chinese in mind; the comparison with yi er san si wu liu qi ba came afterwards (voynich.md, 2023-11). r = er, v = wu, p = ba and c = si are untouched EVA; only o = yi was adjusted, with ʿain, German ein and yi(n) behind it.  
 - On the ring the later adjustments are 4 = si (EVA r) and 8 = mba (EVA m). So the untouched matches in the weight table are l = liang (both ways of counting), r = er (Lot) and c = cin (兩).  
 - Condition: EVA letters were chosen mostly by shape. The match counts as sound only if the signs sound like the letters they resemble.  
+
+## Can one page or one lock decide it? (U, 2026-12-26)  
+(U) Many dialects and many tweaks allow many readings; nothing nails one down. Best would be one page where much makes sense in Chinese. None is known, maybe because it is not there, maybe because the approach is wrong. The same holds for the European readings.  
+
+**Link between neighbours, no key and no dialect** (probes/chinese_lock.py): how much more often a pair of neighbours comes back than on a stirred page.  
+| text | page stirred | first and last signs kept in place |  
+|---|---|---|  
+| Voynich words | 2.46 | 1.35 |  
+| Chinese medical syllables, six varieties | 2.7-4.9 | 1.30-1.57 |  
+| Latin / German words | 0.75 / 1.39 | 1.25 / 1.31 |  
+| Latin / German syllables | 4.1 / 5.6 | 1.07 / 1.07 |  
+
+- A Voynich word links to its neighbour like a Chinese syllable or a European word, not like a European syllable. It does not separate the first two.  
+- If the text is Chinese, few syllables can be misspelled: with 30 % wrong at random the link (page stirred) of the medical text falls to 1.4-2.0, below the Voynich. So "badly heard Chinese" is not a free excuse.  
+- First sound × ending with plain EVA sounds: no likeness to any Chinese variety (-0.14 to 0.05; dealt keys as good or better in 32-82 %).  
+
+**Every page alone, our key, 12 varieties** (probes/page_reading.py, 202 pages): the best page is no better than the best page of a nonsense key (medical texts 3.7 against 4.1-5.0; Buddhist and verse 4.7 against 4.1-5.0).  
+- By eye the best is f103v in Hakka, with 鍼刺 "needle prick", 病 "illness", 箭翎 "arrow feather" in one line; the words round it make no sense and every second syllable has no character.  
+- (C) So with this key there is no such page. A different key is not ruled out.  

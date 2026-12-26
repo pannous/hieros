@@ -488,3 +488,9 @@ Idea: "y = x" goes one letter back, "d = e" one on; one rule for both is that ne
 Test: `probes/ring_syllables.py --neighbours` (output `ring_syllables_neighbours.out`), pairs 1-2, 3-4 … and 2-3, 4-5 …, Latin and Greek letters, forwards and each word backwards; the syllables also one back and one on.  
 Result by eye: no words. Pairs 1-2 give pronounceable strings with one ending, f78r "oeat oeeat seat seet olab"; the syllables give Greek-sounding noise, f1r "kaatasini sizeaal aga amiaiin nioal niogasi".  
 Weakened: these keys. The rule that vowels stay put is worth keeping: it is what makes the output pronounceable.  
+
+## One page that reads as Chinese with our present key (2026-12-26)  
+Idea: even if the whole does not read, one page might.  
+Test: `probes/page_reading.py`, 202 pages, 12 varieties, medical, Buddhist and verse texts as models; the same readings dealt at random as control.  
+Result: no page beats the best page of a nonsense key; by eye only single words (f103v 鍼刺, 病).  
+Weakened: this key, not Chinese as such (theories/chinese_sino_tibetan.md).  
