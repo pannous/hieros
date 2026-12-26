@@ -1,0 +1,128 @@
+## Bits a word, lower = closer to the language
+  Latin     front mark left out            forwards                     9.98   parts unconnected 9.37, their real tie 1.21, the reading explains -0.61; two best tries read alike 12%
+  Latin     front mark left out            from the right               10.01   parts unconnected 9.39, their real tie 1.21, the reading explains -0.61; two best tries read alike 70%
+  Latin     front mark left out            forwards, parts dealt again  10.51   parts unconnected 9.37, their real tie -0.00, the reading explains -1.15; two best tries read alike 10%
+  Latin     front mark part of the start   forwards                     10.51   parts unconnected 10.13, their real tie 1.19, the reading explains -0.37; two best tries read alike 0%
+  Latin     front mark part of the start   from the right               10.53   parts unconnected 9.96, their real tie 1.14, the reading explains -0.57; two best tries read alike 52%
+  Latin     front mark part of the start   forwards, parts dealt again  11.01   parts unconnected 10.13, their real tie 0.00, the reading explains -0.88; two best tries read alike 4%
+  Latin     real text: Latin               written so                   10.23   parts unconnected 11.75, their real tie 1.53, the reading explains +1.52; two best tries read alike 100%   right words 100%; the right key gives 10.22
+  Bavarian  front mark left out            forwards                     10.09   parts unconnected 9.37, their real tie 1.21, the reading explains -0.72; two best tries read alike 79%
+  Bavarian  front mark left out            from the right               10.03   parts unconnected 9.39, their real tie 1.21, the reading explains -0.63; two best tries read alike 62%
+  Bavarian  front mark left out            forwards, parts dealt again  10.59   parts unconnected 9.37, their real tie 0.00, the reading explains -1.22; two best tries read alike 42%
+  Bavarian  front mark part of the start   forwards                     10.71   parts unconnected 10.13, their real tie 1.19, the reading explains -0.58; two best tries read alike 58%
+  Bavarian  front mark part of the start   from the right               10.57   parts unconnected 9.96, their real tie 1.14, the reading explains -0.61; two best tries read alike 21%
+  Bavarian  front mark part of the start   forwards, parts dealt again  11.19   parts unconnected 10.13, their real tie -0.00, the reading explains -1.05; two best tries read alike 15%
+  Bavarian  real text: Bavarian            written so                   9.83   parts unconnected 11.42, their real tie 1.77, the reading explains +1.59; two best tries read alike 99%   right words 100%; the right key gives 9.82
+  Bavarian  real text: German recipes      written so                   10.92   parts unconnected 11.79, their real tie 2.13, the reading explains +0.87; two best tries read alike 50%   right words 53%; the right key gives 11.49
+
+### Latin, front mark left out, forwards
+  start  k=e ch=d t=v ∅=s l=p sh=i d=c p=a s=t r=m a=f o=o f=r e=n q=q cth=h ckh=l cph=g c=r i=b cfh=b y=n ih=b oh=g …=q
+  middle ∅=v e=i ee=- che=i ch=- k=a ed=a she=a eo=i o=a ckh=o kee=o d=a al=o …=e
+  end    dy=t y=s aiin=m ar=m ol=i ain=m al=e or=a s=o o=o am=r l=i d=a air=m ∅=n r=l aiiin=d iin=v …=r
+  starts at their ring place in the full alphabet: d
+  f1r.1   regno/recto exsurge/euge sum/suum finem/faciem iusti/iuraui iniquitates/iustificationes habeo/hedo spiritus/seruus exulta/expugna irent/intret
+  f1r.2   tres/testes locum/lignum sua/supra spiritus/seruus eum/eorum diem/decem iudicium/illum flumen/foramen hominum/holocaustum hominum/holocaustum confundantur/confundentur
+  f3r.1   vero/utero absque/atque discipuli/domui habui/holocausti
+  f78r.3   verba/vestra inquit/inuenit ait/abiit erit/exaudiuit sunt/sicut exaudi/exquisiui eius/egressus
+  f78r.4   et/est erit/exaudiuit inquit/inuenit venit/vidit verbum/unum potest/pariet confundantur/confundentur
+  f103r.1   adferte/ascende inuenerunt/intellexerunt videntes/videns vobis/vestris portas/pars urbs/us usque/virtute inquit/inuenit iustitiae/iniquitate cum/canticum exsurge/euge (cot)
+  f103r.2   cum/canticum (ien) dicet/dicent ciuitates/cogitationes ait/abiit angeli/argenti (den) sum/suum urbs/us tulitque/teque populos/paruulos tuum/tuorum sum/suum onan dixit/dicit
+  f116r.1   euntes/extendens illis/ignis eum/eorum veniet/venient urbs/us interim sum/suum sua/supra principes/pedes blasphemer
+
+### Latin, front mark left out, from the right
+  start  dy=e y=d aiin=s ar=a ol=i ain=c al=p or=m s=t o=v am=f l=o d=n air=q ∅=r r=b aiiin=l iin=l aiir=h om=g an=h m=v iiin=l in=h …=g
+  middle ∅=v e=- ee=a che=e ch=e k=e ed=a she=o eo=- o=o ckh=i kee=o d=o al=e …=i
+  end    k=t ch=e t=s ∅=m l=s sh=o d=i p=a s=r r=m a=i o=a f=c e=n q=v cth=d ckh=r cph=x …=l
+  starts at their ring place in the full alphabet: -
+  f1r.1   exultatio/exordio miserunt/mittunt dominum/deum (tid) domino/dico iusto/iniquo sibi/semini aeternum/assyriorum peribunt/posuerunt (tic)
+  f1r.2   habui/holocausti apud/aliud apud/aliud reppulisti/redemisti auro/altitudo sine/sanguine quaerunt/quaesierunt dominum/deum meum/manum auferetur/assur (dir)
+  f3r.1   illud/istud itaque/inique pascua/paupercula tuis/tenebris
+  f78r.3   dixerunt/dicunt inuenerunt/intellexerunt eum/eorum et/est extenta/expecta ego/eo meis/maris
+  f78r.4   fui/figuli eis/estis aduersus/auribus euntes/extendens ego/eo et/est erat/erant
+  f103r.1   elegi/excelsi peribunt/posuerunt cui/clamaui porro/pretioso ego/eo populus/psalmus duas/derelinquas duos/discipulos (d-s) discipulis/dextris effundo/eunucho pluuia/primogenita
+  f103r.2   ecce/esse rebecca/repleta cum/canticum auferetur/assur duos/discipulos pascentur/pulchr dicens/dies aeternum/assyriorum respice/recedite iustitia/iudicia extenta/expecta domini/dixi eripe/emite retributio/relicto cui/clamaui
+  f116r.1   (gil) discipulis/dextris meum/manum cum/canticum agro/anno duas/derelinquas eis/estis caput/ceciderunt do dixit/dicit
+
+### Latin, front mark part of the start, forwards
+  start  ch=e qok=d ∅=s sh=i ok=a d=c ot=m l=f ol=p qot=n k=t t=t s=o p=p a=r r=l yk=g yt=b op=v o=q qo=q qop=h or=h q=p …=v
+  middle ∅=v e=- ee=i che=a ch=i k=a ed=o she=o eo=- o=a ckh=- kee=a d=a al=i …=e
+  end    dy=e y=t aiin=m ar=m ol=i ain=s al=s or=s s=a o=o am=r l=i d=a air=r ∅=o r=m aiiin=l iin=o …=n
+  starts at their ring place in the full alphabet: d
+  f1r.1   verba/vestra gentibus/gregibus sum/suum regem/rem iusti/iuraui irent/intret verba/vestra sunt/sicut tuus/tribus intende/itinere
+  f1r.2   occident/operiet verbum/unum spiritus/seruus sunt/sicut tribularentur/tolletur eodem/esurientem iudicium/illum regno/recto verbum/unum verbum/unum (cvn)
+  f3r.1   terra/talenta hominibus/huius exaudi/exquisiui vocaui/volui
+  f78r.3   tres/testes ipse/ille habitare/hypocritae de surge/serue discipuli/domui aut/accesserunt
+  f78r.4   domine/die de ipse/ille terrae/tuae meum/manum pondere/parere confundantur/confundentur
+  f103r.1   principes/pedes itaque/inique bibent/bibet (m-t) (fot) nouit/noluit nubibus/nationibus ipse/ille veritas/vias cuius/corpus aduersus/auribus capite/cubile
+  f103r.2   cuius/corpus ideo/inferno egredere/eligere cadent/comedet vae/valde pharisaei/pueri excelso/extremo sum/suum misit/mandauit omnibus/opus fiat/faciat omnium/obprobrium spiritus/seruus quando/quanto ecce/esse
+  f116r.1   tradent/timent ist dominus/deus miserere/mense nouit/noluit (i-m) spiritus/seruus spiritus/seruus faciet/faceret verumtamen/velamen
+
+### Latin, front mark part of the start, from the right
+  start  dy=e y=v aiin=d ar=s ol=a ain=p al=c or=i s=t o=f am=n l=m d=q air=o ∅=r r=g aiiin=b iin=l aiir=h om=h an=l m=m iiin=l in=m …=o
+  middle ∅=v e=- ee=a che=o ch=e k=e ed=e she=o eo=- o=e ckh=- kee=o d=e al=e …=i
+  end    ch=t qok=m ∅=m sh=t ok=i d=s ot=e l=s ol=r qot=o k=e t=s s=s p=a a=a r=s yk=a yt=n …=s
+  starts at their ring place in the full alphabet: -
+  f1r.1   erit/exaudiuit itaque/inique verbum/unum tuis/tenebris venit/vidit aut/accesserunt daemonia/derelicta sum/suum cuncta/causa tuis/tenebris
+  f1r.2   locutus/locus spiritus/seruus spiritus/seruus ruina/relicta sunt/sicut dixit/dicit omnesque/occulte verbum/unum iudicium/illum spiritus/seruus vobis/vestris
+  f3r.1   aduersus/auribus aut/accesserunt cuius/corpus tuis/tenebris
+  f78r.3   vocaui/volui aeternum/assyriorum eum/eorum (e-m) eos/enos et/est illis/ignis
+  f78r.4   nubibus/nationibus (eir) surge/serue eos/enos et/est (e-m) eam/etiam
+  f103r.1   euntes/extendens cui/clamaui populus/psalmus ciuitates/cogitationes et/est continuo/culmo visitabo/vocabo vos/vestros unde/urbe (vin) erunt/exultabunt circa/capita
+  f103r.2   et/est respondens/reges populum/peccatum spiritus/seruus vos/vestros cuius/corpus vespere/videte sum/suum respondit/regnauit anima/alleluia eos/enos vobis/vestris erit/exaudiuit respondit/regnauit populus/psalmus
+  f116r.1   his/hominis vobis/vestris iudicium/illum populum/peccatum (s-t) visitabo/vocabo eripe/emite populum/peccatum ut venite/vide
+
+### Bavarian, front mark left out, forwards
+  start  k=v ch=s t=a ∅=i l=d sh=h d=e p=g s=b r=m a=p o=f f=l e=t q=k cth=z ckh=r cph=o c=c i=n cfh=c y=t ih=d oh=p …=e
+  middle ∅=- e=i ee=e che=v ch=o k=a ed=a she=e eo=i o=a ckh=e kee=a d=a al=e …=e
+  end    dy=t y=n aiin=- ar=r ol=m ain=d al=z or=e s=i o=h am=s l=n d=l air=b ∅=v r=n aiiin=a iin=f …=o
+  starts at their ring place in the full alphabet: -
+  f1r.1   lei/leiplei unz/usz ir/irr (pe-) htm haben/haizen zveifei/zvei in/irn ve/unde habent/haet
+  f1r.2   beslozzen/ben rr/rnrrr ie/inne in/irn umb/vb (se-) (h-r) paideu/pfaev (z-r) (z-r) eo/ego
+  f3r.1   amsei/aggredi grbz/grmz stm/svm (z-m)
+  f78r.3   augenpraeve/andere haizt/hilft gepurt/gesunt virt/vergift ist/izt um/unm un/undcn
+  f78r.4   verdent/verlt virt/vergift haizt/hilft aeugst/anetkraut ar/abstr duenst/dunket es/ers
+  f103r.1   groez/gruetz ht/hftt ainen/andern ain/allain den/denn ainen/andern az/alz haizt/hilft harz/haz erd/end unz/usz ezzent/element
+  f103r.2   erd/end herteu/holeu sprechent/stet ezzen/ersten gepurt/gesunt groezem/gesalzem seineu/snelleu ir/irr aichorn/abeston (b-z) dann/dan br ird/id frav/flatu sint/spricht
+  f116r.1   venn/verden hin/hirn und/vmd aendert/antvuert ainen/andern hueenrair/hir ird/id ie/inne den/denn desto
+
+### Bavarian, front mark left out, from the right
+  start  dy=s y=a aiin=d ar=v ol=m ain=g al=d or=p s=h o=l am=k l=o d=i air=t ∅=e r=n aiiin=z iin=b aiir=r om=f an=f m=e iiin=f in=b …=c
+  middle ∅=e e=i ee=i che=- ch=- k=a ed=o she=- eo=a o=a ckh=v kee=- d=v al=v …=-
+  end    k=n ch=t t=n ∅=r l=i sh=h d=m p=- s=s r=e a=- o=d f=v e=z q=l cth=g ckh=f cph=k …=b
+  starts at their ring place in the full alphabet: -
+  f1r.1   sch/sh peinen/pluomen aber/ander (h-g) ach/asch mensch/mermuench d vazzer/ver den/denn hu
+  f1r.2   faulem/fadem veg/vlieg veg/vlieg e verch/veh dft trucken/tiern aber/ander pleter/pezzer verf/velff als/ass
+  f3r.1   mueg/meng machent/muegent (de-) (h-n)
+  f78r.3   ainen/andern menschen/magen seiner/selber sein/stain s sich/sprich (p-n)
+  f78r.4   koem/kainem si/scli venn/verden stn/svn sich/sprich sein/stain sein/stain
+  f103r.1   siehtum/schaeum den/denn groezem/gesalzem durch/daeutsch sich/sprich den/denn ain/allain adi/ai ain/allain an/atn siech/sieh d
+  f103r.2   sint/spricht egyptenland/elephand groezer/glider vazzers/ves adi/ai des/dentes an/atn vazzer/ver et/est m s am/arm st/smt ech/erch groezem/gesalzem
+  f116r.1   (f-b) adi/ai pleter/pezzer groezer/glider visch/vunderleich ain/allain stn/svn gegen/gen aigenleich/aich an/atn
+
+### Bavarian, front mark part of the start, forwards
+  start  ch=a qok=v ∅=d sh=s ok=m d=d ot=g l=i ol=e qot=n k=h t=k s=o p=p a=i r=r yk=l yt=z op=t o=f qo=b qop=p or=c q=i …=s
+  middle ∅=e e=i ee=a che=o ch=v k=- ed=e she=v eo=v o=i ckh=i kee=- d=e al=e …=-
+  end    dy=t y=n aiin=r ar=r ol=m ain=l al=n or=s s=d o=z am=- l=e d=h air=r ∅=i r=g aiiin=o iin=a …=v
+  starts at their ring place in the full alphabet: -
+  f1r.1   sd/ssd laeuten/leben der/diser ir/irr seinem/saem stn/svn sd/ssd den/denn hundes/haers st/smt
+  f1r.2   orn/on seiner/selber des/dentes den/denn her/haer ar/abstr seiner/selber ii/isi seiner/selber seiner/selber deu/dreu
+  f3r.1   (k-d) peinen/pluomen ainem/aetem seinem/saem
+  f78r.3   (k-s) sint/spricht pluot/pruot virt/vergift duenst/dunket vem/vuerm menschen/magen
+  f78r.4   vast/vart virt/vergift sint/spricht krot/kocht groezer/glider et/est (de-)
+  f103r.1   (p-n) sprechent/stet (z-n) gemain/gezeuglein iun/ingrun nueehtarn/nieman namen/nasen sint/spricht sunnen/seinen dunkel/dingel menschen/magen duenst/dunket
+  f103r.2   dunkel/dingel si/scli art/aht (d-n) tuot/tot pm adi/ai der/diser gepaurn/getrun oben/oern in/irn oder/oefter dunkel/dingel fri/fi allermaist/arbait
+  f116r.1   (h-n) sein/stain vogel/vel gst/ggt nueehtarn/nieman seinr/saphir dunkel/dingel des/dentes in/irn svv/stv
+
+### Bavarian, front mark part of the start, from the right
+  start  dy=s y=a aiin=d ar=v ol=m ain=g al=v or=h s=e o=l am=t l=p d=i air=k ∅=i r=o aiiin=f iin=z aiir=n om=r an=b m=r iiin=c in=c …=b
+  middle ∅=e e=i ee=i che=v ch=v k=a ed=o she=a eo=a o=a ckh=i kee=- d=o al=e …=-
+  end    ch=n qok=n ∅=r sh=t ok=n d=r ot=t l=m ol=i qot=h k=e t=z s=l p=d a=- r=g yk=v yt=a …=s
+  starts at their ring place in the full alphabet: -
+  f1r.1   st/smt hoehe/hieze aber/ander es/ers art/aht machent/muegent d vazzer/ver velheu/undaev es/ers
+  f1r.2   besunder/behender vazzers/ves vazzers/ves i verdent/verlt (d-n) kerze/kaufherre aber/ander her/haer vazzers/ves all/al
+  f3r.1   morgens/mannes menschen/magen vazzers/ves ez/ezz
+  f78r.3   ainen/andern menschen/magen seiner/selber sein/stain solinus/sanctus sint/spricht (h-z)
+  f78r.4   tier/ter si/scli verdent/verlt strauz/sevurz sint/spricht sein/stain sein/stain
+  f103r.1   seiner/selber venn/verden groezer/glider verlos/volfs sint/spricht verch/veh aigenleich/aich adam/amraam allermaist/arbait aa/aba sprechent/stet und/vmd
+  f103r.2   sein/stain intrans/isaias groezer/glider vogel/vel am/arm vogel/vel aeugst/anetkraut vazzer/ver in/irn mhd/md solinus/sanctus ar/abstr stn/svn ist/izt groezer/glider
+  f116r.1   (r-s) am/arm her/haer groezer/glider virt/vergift aigenleich/aich st/smt gegen/gen allermaist/arbait ae/alle

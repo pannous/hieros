@@ -77,7 +77,7 @@ def cut_like(units, lines):
     """a running text cut into lines as long as the Voynich ones"""
     source, out = iter(units), []
     for line in lines:
-        out.append([x for x, _ in zip(source, line)])
+        out.append([x for _, x in zip(line, source)])  # line first: zip would otherwise take one unit too many
     return [line for line in out if len(line) > 1]
 
 

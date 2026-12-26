@@ -569,4 +569,20 @@ Weakened: one sign = one letter of a shortened word.
 | Latin, first two + last | 4.79 | 4.21 | 2.08 | 790 | 21.1 % | 0.20 % | 1.65 % | 0.30 |  
 | Bavarian, first + last vowel + last | 4.80 | 3.98 | 1.91 | 525 | 27.4 % | 0.33 % | 2.19 % | 0.21 |  
 
-Still wrong: too few different words, and the same word twice in a row is 2 to 4 times too rare. The tables are invented, not read from the ring, and the shared set and the kind of shift were chosen after a first run. So this shows that the build is possible, not that it is the right one.  
+Still wrong: too few different words, and the same word twice in a row is 2 to 4 times too rare. The tables are invented, not read from the ring, and the shared set and the kind of shift were chosen after a first run. So this shows that the build is possible, not that it is the right one. Read back in the next round: see "Shortened words read back".  
+
+## Shortened words read back: start = first letter, middle = last inner vowel, ending = last letter (2026-12-26, night shift)  
+Idea: the open lead above in reverse. Every Voynich word is one Latin or Bavarian word; its start, middle and ending each stand for one letter, several signs may share a letter.  
+Test: `probes/read_shortened.py` (+ .out), Voynich B. No table is assumed, the best one is searched. With the front mark (qo-, o-, y-) left out or as part of the start, forwards and from the right.  
+Check: real text written this way with as many different signs is read back with 100 % of the words right (Latin, Bavarian). German recipes read with the letter habits of another book (Megenberg) still give 53 %. So such a text would have been found.  
+
+| bits a word that the reading explains | |  
+|---|---|  
+| Latin / Bavarian written this way | +1.52 / +1.59 |  
+| German recipes, read with another book's habits | +0.87 |  
+| Voynich, best of 8 cases | -0.37 |  
+
+Result: in the Voynich start, middle and ending do go together (1.1 to 1.2 bits a word), but not as the letters of Latin or Bavarian words do. The best table is worse than none, and two searches mostly give different readings.  
+By eye: loose usual words, because only usual words are offered: f1r.1 "regno exsurge sum finem iusti iniquitates habeo spiritus exulta irent". No sentence.  
+Weakened: exactly this rule, for Latin and Bavarian. Not tested: first two letters + last, whole syllables for start and ending, the start read together with the ending before it (the front mark as the carried shift), Currier A.  
+Correction to the two rounds before: the helper that cuts real texts into lines lost one word at every line end. Fixed and run again; the numbers move by 0.02 at most in the link table and no conclusion changes.  
