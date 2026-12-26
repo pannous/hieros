@@ -1,0 +1,58 @@
+Bavarian, as long as A     11 signs:  4666 pairs, dealt   14.0, joints 1564.0   13 signs:  1883 pairs, dealt    0.6, joints  551.2   one sign a letter
+Bavarian, as long as A      7 signs:   543 pairs, dealt   29.6, joints  445.4    8 signs:   137 pairs, dealt    4.2, joints  111.2   two signs a letter
+Bavarian, as long as A     10 signs:  1057 pairs, dealt    8.2, joints  403.2   12 signs:   318 pairs, dealt    0.6, joints  109.4   two signs a letter, half
+Bavarian, as long as B     12 signs:  9940 pairs, dealt   14.8, joints  720.2   15 signs:  2861 pairs, dealt    0.6, joints  139.6   one sign a letter
+Bavarian, as long as B      8 signs:   377 pairs, dealt    9.6, joints  213.2   10 signs:    21 pairs, dealt    0.0, joints   10.0   two signs a letter
+Bavarian, as long as B     10 signs:  4068 pairs, dealt   21.4, joints  586.0   12 signs:  1293 pairs, dealt    1.4, joints  138.4   two signs a letter, half
+German recipes, as long as A 11 signs:  3996 pairs, dealt   11.4, joints 1258.4   13 signs:  1552 pairs, dealt    1.8, joints  403.6   one sign a letter
+German recipes, as long as A  7 signs:   296 pairs, dealt   15.4, joints  245.4    8 signs:    59 pairs, dealt    1.0, joints   47.6   two signs a letter
+German recipes, as long as A  9 signs:  1789 pairs, dealt   19.8, joints  751.0   11 signs:   408 pairs, dealt    1.2, joints  128.8   two signs a letter, half
+German recipes, as long as B 12 signs: 11063 pairs, dealt   17.6, joints  784.2   15 signs:  2684 pairs, dealt    0.8, joints  105.8   one sign a letter
+German recipes, as long as B  8 signs:   404 pairs, dealt    7.6, joints  192.2   10 signs:    34 pairs, dealt    0.0, joints   10.2   two signs a letter
+German recipes, as long as B 10 signs:  4141 pairs, dealt   27.2, joints  680.4   12 signs:  1050 pairs, dealt    2.6, joints  129.0   two signs a letter, half
+Latin, as long as A        10 signs:  5958 pairs, dealt   28.4, joints 1619.8   12 signs:  2584 pairs, dealt    4.0, joints  493.8   one sign a letter
+Latin, as long as A         7 signs:   264 pairs, dealt   10.8, joints  214.8    8 signs:    70 pairs, dealt    1.8, joints   58.2   two signs a letter
+Latin, as long as A         9 signs:  2158 pairs, dealt   20.6, joints  826.6   11 signs:   566 pairs, dealt    0.6, joints  179.4   two signs a letter, half
+Latin, as long as B        12 signs:  8637 pairs, dealt   12.2, joints  374.6   15 signs:  2724 pairs, dealt    0.4, joints   52.0   one sign a letter
+Latin, as long as B         8 signs:   289 pairs, dealt    5.6, joints  133.4   10 signs:    24 pairs, dealt    0.2, joints    8.6   two signs a letter
+Latin, as long as B        10 signs:  2849 pairs, dealt   10.8, joints  295.0   12 signs:   644 pairs, dealt    0.4, joints   50.4   two signs a letter, half
+
+Voynich A                  15 signs:    50 pairs, dealt   11.0, joints   16.6   18 signs:     1 pairs, dealt    0.0, joints    0.4   as written
+Voynich A                  17 signs:    58 pairs, dealt   12.0, joints   11.6   21 signs:     5 pairs, dealt    0.4, joints    0.0   t k p f + a o y + n m + no q
+Voynich A                  15 signs:    75 pairs, dealt   16.2, joints   17.6   18 signs:     3 pairs, dealt    0.6, joints    0.4   i runs + a o y + r s + n m + no q
+Voynich A                  17 signs:    73 pairs, dealt   16.6, joints   18.0   21 signs:     7 pairs, dealt    0.4, joints    0.2   t k p f + a o y + r s + l d + n m + no q
+Voynich A                  17 signs:    80 pairs, dealt   17.0, joints   20.6   21 signs:     7 pairs, dealt    0.4, joints    0.2   t k p f + e runs + a o y + r s + l d + n m + no q
+Voynich A                  16 signs:    54 pairs, dealt   10.8, joints   14.2   20 signs:     0 pairs, dealt    0.0, joints    0.8   a o y + r s + n m
+Voynich A                  16 signs:    56 pairs, dealt   10.0, joints   14.8   20 signs:     1 pairs, dealt    0.0, joints    0.2   a o y + r s + no q
+    oiinotchodoiincth          f10v.2 choiin qot chodaiin cthy | f22r.3 dykaiin o kchy daiin cthol | f22r.4 pchaiin ofchy daiin cfhy
+    ootcholdoiinotcho          f2r.1 kydainy ypchol daiin otchal | f28r.1 chocphy opchol daiin otchol
+    cheorcholdoiincth          f3r.3 qocheor chol daiin cthy | f15v.11 cheor chol daiin cthy
+    chodoiinchocthoot          f5r.3 chy daiin chocthy otchy | f10r.3 tchy daiin chocthy qotchy
+    oiincthorcholchor          f9v.2 chkaiin cthor chol chor | f15v.12 daiin cthor chol chor
+    choiinchcthocthoc          f10r.4 chaiin chcthy ctho ckhy | f44v.12 chaiin chcthy ctho cthol
+    otolchoiinotchord          f11r.6 otol chaiin ykchor dair | f45v.5 qotol choiin okchar dar
+    odoiinchotchotcho          f14r.13 sodaiin chy kchy kchy | f49v.30 chokchodaiin chokchy tchol
+    hotocthochotchodo          f14v.6 choky cthy chokchy dy | f96r.9 shokocfhy chopcho dory
+    hootoiinotoiincho          f16v.9 dshy okaiin okaiin chol | f58v.1 shokchy opaiin opaiin chofaly
+    odoiinotololdoiin          f17v.3 odaiin okal oldaiin | f89v1.5 opolsy daiin qopol oldaiin
+    otchooteeodoiindo          f19v.5 qotchy qoteey daiin doty | f20r.12 otchy tchy qoteey daiin dar
+
+Voynich B                  19 signs:   147 pairs, dealt   23.6, joints   44.4   23 signs:     8 pairs, dealt    1.4, joints    2.2   as written
+Voynich B                  19 signs:   178 pairs, dealt   22.6, joints   14.2   23 signs:    10 pairs, dealt    0.6, joints    0.0   e runs + i runs + a o y + n m + no q
+Voynich B                  21 signs:   171 pairs, dealt   25.2, joints   14.2   26 signs:     4 pairs, dealt    0.0, joints    0.6   t k p f + e runs + a o y + no q
+Voynich B                  19 signs:   193 pairs, dealt   29.6, joints   16.4   23 signs:    10 pairs, dealt    0.8, joints    0.0   e runs + a o y + r s + l d + n m + no q
+Voynich B                  21 signs:   185 pairs, dealt   28.8, joints   16.8   26 signs:     4 pairs, dealt    0.2, joints    0.0   t k p f + e runs + i runs + a o y + r s + l d + n m + no q
+Voynich B                  21 signs:   174 pairs, dealt   25.4, joints   16.0   26 signs:     4 pairs, dealt    0.0, joints    0.4   t k p f + e runs + i runs + a o y + r s + no q
+Voynich B                  21 signs:   171 pairs, dealt   25.2, joints   15.8   26 signs:     4 pairs, dealt    0.0, joints    0.8   t k p f + e runs + i runs + a o y + no q
+    okedookedookedooked        f31r.10 okedy okedy qokedy qokeedy | f75r.13 pchedy keedy qokedy qokedy qokedy | f75r.13 qokedy qokedy qokedy qokedy | f75r.38 qokeedy qokeedy qokedy qokedy
+    okedookedookedoched        f84r.15 qokedy qokeedy qokedy chedy | f84r.22 qokedy qokeedy qokeedy chedy | f108v.8 qokeedy okeedy okeedy chedal | f112v.33 okeedy qokedy qokeedy chedaiin
+    chedookedookedookeo        f103r.4 ychedy qokedy okedy qokeey | f103r.36 chedy okeedy qokeedy qokeey | f108r.49 lchedy qokeedy qokeedy qokeo | f108v.42 qolcheedy qokeedy okeedy qokey
+    hedoolchedookoinchc        f75r.33 shedy qo l chedy qokain chcthedy | f80v.3 schedy qolchedy qokaiin chcthy | f81v.17 shedy qolchedy qokain chckhy
+    chedookedoopchedook        f76r.6 solchedy qokeedy qopchedy qokeeo | f108r.29 polchedy okedy qopchedy okeolkey | f111v.2 okechedy qokedy qopchedy qokedam
+    hedookedootedochedo        f76v.3 dchedy qokeedy oteedy chedaiin | f76v.13 sheedy okeeedy qoteedy chedy | f82r.13 olchedy qokeedy qotedy chedar
+    ookoinshedookoinshe        f80r.30 chcthy qokain shedy okaiin shey | f80v.8 olteedy qokaiin shedy qokain sheol | f106r.25 lchey qokaiin shedy okain shear
+    okolotedookedookedo        f26r.8 ok ol ytedy qokeedy qokedy | f78r.7 qokal otedy qokedy qokedy
+    heolokedookedochedo        f31r.7 sheol qokedy ykeedy chedy | f108v.52 cheol qokeedy qokeedy chedy
+    kedookedochedookedo        f41r.7 chkedy qokedy chedy qokedy | f108v.33 qokedy qokeedy cheedy qokeedar
+    opchedookedoopchedo        f75v.1 opchedy qokedy opchedy | f78v.10 shedy pchedy okedy opchedy
+    shedookedookedootor        f75v.47 shedy qokedy qokeedy qotar | f78v.7 shedy qokeedy qokedy otar

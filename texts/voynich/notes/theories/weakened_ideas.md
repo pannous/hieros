@@ -821,4 +821,29 @@ This first round takes for granted that every line starts without a shift. If th
 - Voynich A and B: no gain anywhere. Best of "pages" 0.78 bits a word more, best of "starts" 1.31 more.  
 - Still blind: steps of 3 x the letter with an unknown start are found in only 2 of 16 test texts, because a wrong start then runs away. So this round speaks for steps like Isidore's (letter + a fixed number), not for multiples.  
 
-Weakened: Isidore's step carried from word to word along the ring, with a hidden key letter, within the line or through the page. Not covered: multiples with an unknown start, a free (not regular) table from letter to step, several signs for one letter, words cut or joined at will.  
+Weakened: Isidore's step carried from word to word along the ring, with a hidden key letter, within the line or through the page. Not covered: multiples with an unknown start, a free table with an unknown start, several signs for one letter.  
+
+**No regular step, every key letter has a step of its own** (same night, `hidden_key.py table`, + .out). The table is searched letter by letter; every line starts without a shift.  
+- 31 of the 32 Latin and Bavarian test texts come back to exactly the plain words (Latin, all letters: 3338 to 3951 → 1264); one stops at 1267.  
+- Voynich A and B: in all 128 combinations the best table is "no shift at all", nothing gained.  
+
+## Several signs for one letter, spaces put anywhere (2026-12-26, night shift)  
+Idea: the scribe chose freely between signs for one letter and cut the stream where it suited the pen. Then no phrase looks the same twice, but phrases come back once the right signs are put together and the spaces are closed. No key needed.  
+Test: `probes/phrases_across_spaces.py` (+ .out). Spaces closed inside the line; all 512 combinations of nine mergers (t k p f; ch sh; e runs; i runs; a o y; r s; l d; n m; q left out). Counted: pairs of places with the same stretch of signs, against the same words dealt inside their line. The stretch is as long as gives at most 30 pairs by chance, so its length differs.  
+
+| | stretch | pairs | dealt in the line |  
+|---|---|---|---|  
+| Latin, one sign a letter, cut anywhere | 12 signs | 8637 | 12 |  
+| Latin, two signs a letter | 8 | 289 | 6 |  
+| the same, half of the letters put together again | 10 | 2849 | 11 |  
+| Voynich B as written | 19 | 147 | 24 |  
+| Voynich B, among the best mergers | 21 | 185 | 29 |  
+| Voynich A as written | 15 | 50 | 11 |  
+| Voynich A, among the best mergers | 17 | 80 | 17 |  
+
+- In Latin and Bavarian, putting even half of the signs together multiplies the phrases that come back. In the Voynich no merger does: 5 to 6 times chance before and after.  
+- What comes back in B is mostly chains of one word: qokedy qokeedy qokedy chedy (f84r.22, f108v.8). A few more signs and nearly nothing is left (19 signs 147 pairs, 23 signs 8).  
+- Pairs in A to look at: f3r.3 cheor chol daiin cthy = f15v.11 cheor chol daiin cthy; f11r.6 otol chaiin ykchor dair, f45v.5 qotol choiin okchar dar; f9v.2 chkaiin cthor chol chor, f15v.12 daiin cthor chol chor.  
+- Second chance level, words exchanged inside the page only with words that begin and end alike: the Voynich stays above it (B, among the best mergers: 185 against 17), but so do the test texts, and with two signs a letter only twice (289 against 133). By this measure alone the idea would not be weakened.  
+
+Weakened: free choice inside these nine groups, with spaces that mean nothing. Not covered: three or more signs for a letter, groups across these nine (such as o = e), a letter written with whole pieces like aiin or edy, a text without set phrases.  
