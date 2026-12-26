@@ -198,3 +198,103 @@
           aacatoicacfoscnumotfocafasincoaafoscnmscafcamosbfo
   f103r.6   UTO NIAB GN SDFO TFO SCN SBABFO SMTN SCMO OMO AMO NAN GA
           utoniabgnsdfotfoscnsbabfosmtnscmoomoamonanga
+
+### e and i shift one letter back, forwards
+  f1r.1   IATSN SFAA AC AMTN NOA NOCS TMBN S FOC NOABS
+          iatsnsfaaacamtnnoanocstmbnsfocnoabs
+  f1r.2   NOCS TFAC OC S FUC TMTN NAC AM TMAC TMAC BAN
+          nocstfacocsfuctmtnnacamtmactmacban
+  f1r.3   NSTC MFS OC SFTN NOB TMOACS TLN BACTN NS
+          nstcmfsocsftnnobtmoacstlnbactnns
+  f1r.4   NMN OIS OLON COAOMS TLAC BTN OFTN OC OFAN
+          nmnoisoloncoaomstlacbtnoftnocofan
+  f1r.5   NUC S SAC TMTN TIAC TITN
+          nucssactmtntiactitn
+  f1r.6   SBACUNS
+          sbacuns
+  f3r.1   MMON OIAA TOA TMOA BUG?
+          mmonoiaatoatmoabug?
+  f3r.2   SSOC TOC BAG OMTAG TAG
+          ssoctocbagomtagtag
+  f3r.3   OTOC OSOC TOA BTN TMS
+          otocosoctoabtntms
+  f3r.4   NSS TOC TAA TA? TAG TO
+          nsstoctaata?tagto
+  f3r.5   OFOA TOAOAS N TAG TMOA
+          ofoatoaoasntagtmoa
+  f3r.6   STMTN TOC TMOG OMAABAG
+          stmtntoctmogomaabag
+  f78r.3   MMBOC MBS OISBS OEBS BS OFOA OFS
+          mmbocmbsoisbsoebsbsofoaofs
+  f78r.4   ODBS OEBS MBS MSBS OMAC OAEBS BAG
+          odbsoebsmbsmsbsomacoaebsbag
+  f78r.5   TEBS SFS BOA SBS OEBS OFUN OAEBS
+          tebssfsboasbsoebsofunoaebs
+  f78r.6   SIBS OMAA BOA MBS OEBAC TTLS OMOC BOC OC
+          sibsomaaboambsoebacttlsomocbococ
+  f78r.7   OFAA OLBS OEBS OEBS BAA OEBS OEBS N ?AG
+          ofaaolbsoebsoebsbaaoebsoebsn?ag
+  f78r.8   BMBS OEBS OFAC OEBS MBS SEBS MBS OFS
+          bmbsoebsofacoebsmbssebsmbsofs
+  f103r.1   ISBAA NBS SLTSITS OLS AMS OIS OMAA MBS SNBAA BUN OFAA BAABS
+          isbaanbssltsitsolsamsoisomaambssnbaabunofaabaabs
+  f103r.2   BUN MF TTIBS BAAOFS OISBS GNOA SI AC OMTS NAA ADS NAC UN OF SBS
+          bunmfttibsbaaofsoisbsgnoasiacomtsnaaadsnacunofsbs
+  f103r.3   SNBUN LF SOMS OFAA SBS TTFS OC OCOA OFTN AA OM FAC OMAC TAA
+          snbunlfsomsofaasbsttfsococoaoftnaaomfacomactaa
+  f103r.4   SSBS OEBS OEBS ODS OES TBAC OA AOMS SBACAAS
+          ssbsoebsoebsodsoestbacoaaomssbacaas
+  f103r.5   IOTACAA OEBAC MBS OIS OES AFAC LFS OFAAOC MBS SM CFAC OMA OFBS
+          iotacaaoebacmbsoisoesafaclfsofaaocmbssmcfacomaofbs
+  f103r.6   ORS BUN MF ODBS OES MBS OEAABS NTMS OLBS OMO OMA NAN AG
+          orsbunmfodbsoesmbsoeaabsntmsolbsomoomananag
+
+### e and i shift one letter back, each word backwards
+  f1r.1   NSTAI AAFS CA LAMA AON SCON MCMT S COF SBAON
+          nstaiaafscalamaaonsconmcmtscofsbaon
+  f1r.2   SCON CAFT CO S BAF LAMT CAN NA CAMT CAMT NAB
+          sconcaftcosbaflamtcannacamtcamtnab
+  f1r.3   AASN SEN CO LAFS BON SCAOMT MMT LACAB SN
+          aasnsencolafsbonscaomtmmtlacabsn
+  f1r.4   LON PMO NNMO SMOAOC CUMT LAB LAFO CO NAFO
+          lonpmonnmosmoaoccumtlablafoconafo
+  f1r.5   BAN S CUT LAMT CAIT LAIT
+          banscutlamtcaitlait
+  f1r.6   SMACABS
+          smacabs
+  f3r.1   NNNM AAIO AOT AOMT ?FAB
+          nnnmaaioaotaomt?fab
+  f3r.2   CNTS COT GAB GATMO GAT
+          cntscotgabgatmogat
+  f3r.3   COTO CNTO AOT LAB SMT
+          cotocntoaotlabsmt
+  f3r.4   RTN COT AAT ?AT GAT OT
+          rtncotaat?atgatot
+  f3r.5   AOFO SAOAOT N GAT AOMT
+          aofosaoaotngataomt
+  f3r.6   LAMTS COT GOMT GABAAMO
+          lamtscotgomtgabaamo
+  f78r.3   COANM SAN SATIO SAFO SB AOFO SFO
+          coanmsansatiosafosbaofosfo
+  f78r.4   SUFO SAFO SAN SATM CAMO SAFAO GAB
+          sufosafosansatmcamosafaogab
+  f78r.5   SAFT SET AOB SAT SAFO MAFO SAFAO
+          saftsetaobsatsafomafosafao
+  f78r.6   SUMS AAMO AOB SAN CAAFO RMTT COMO COB CO
+          sumsaamoaobsancaaformttcomocobco
+  f78r.7   AAFO SAMO SAFO SAFO AAB SAFO SAFO N GA?????
+          aafosamosafosafoaabsafosafonga?????
+  f78r.8   SANB SAFO CAFO SAFO SAN SAFS SAN SFO
+          sanbsafocafosafosansafssansfo
+  f103r.1   AAATI SBN STISSMS RMO RNA PMO AAMO SAN AABNS MAB AAFO SBAAB
+          aaatisbnstissmsrmornapmoaamosanaabnsmabaafosbaab
+  f103r.2   MAB EN SBITT SFOAAB SATIO AOMI GT CA STMO AAN PFA CAN MA FO SAT
+          mabensbittsfoaabsatioaomigtcastmoaanpfacanmafosat
+  f103r.3   MABNS DN SMNT AAFM SAT SFTT CO AOCO LAFO AT MO CAF CAMO AAT
+          mabnsdnsmntaafmsatsfttcoaocolafoatmocafcamoaat
+  f103r.4   SATS SAFO SAFO PFO RFO CABT AO SMOA SAACAAT
+          satssafosafopforfocabtaosmoasaacaat
+  f103r.5   AACATOI CAAFO SAN PMO RFO CAFA SDN COAAFO SAN MS CAFC AMO SBFO
+          aacatoicaafosanpmorfocafasdncoaafosanmscafcamosbfo
+  f103r.6   PTO MAB EN SUFO RFO SAN SBAUFO SMTN SAMO OMO AMO NAN GA
+          ptomabensuforfosansbaufosmtnsamoomoamonanga

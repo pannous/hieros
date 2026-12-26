@@ -75,17 +75,18 @@ def bodies():
 ISIDORE_LATIN = "ABCDEFGILMNOPRSTU"
 RING_LETTERS = dict(zip(["l", "d", "r", "v", "x", "k", "m", "f", "t", "s", "@170;", "@171;", "y", "c", "@172;"],
                         "ABCDEFGIMNOPSTU")) | {"p": "I"}
-STROKE_KEYS = {"strokes e and i shift the letter before; o = O, a = A, n = N, h and q silent": "ei",
-               "only e shifts; i = I": "e"}
+STROKE_KEYS = {"strokes e and i shift the letter before; o = O, a = A, n = N, h and q silent": ("ei", 1),
+               "only e shifts; i = I": ("e", 1),
+               "e and i shift one letter back": ("ei", -1)}
 STROKE_SIGNS = {"o": "O", "a": "A", "n": "N", "i": "I", "h": "", "q": ""}
 GLYPH = re.compile(r"@\d+;|.")
 
 
-def stroke_read(word, shifters):
+def stroke_read(word, shifters, step):
     letters = []
     for sign in GLYPH.findall(word):
         if sign in shifters and letters and letters[-1] and letters[-1] in ISIDORE_LATIN:
-            letters[-1] = ISIDORE_LATIN[(ISIDORE_LATIN.index(letters[-1]) + 1) % len(ISIDORE_LATIN)]
+            letters[-1] = ISIDORE_LATIN[(ISIDORE_LATIN.index(letters[-1]) + step) % len(ISIDORE_LATIN)]
         else:
             letters.append(RING_LETTERS.get(sign, STROKE_SIGNS.get(sign, "" if sign in shifters else "?")) or "")
             letters = [x for x in letters if x]
@@ -98,12 +99,12 @@ def strokes():
     for t in tokens():
         if t.locus == "P":
             lines.setdefault((t.folio, t.line), []).append(t.word)
-    for name, shifters in STROKE_KEYS.items():
+    for name, (shifters, step) in STROKE_KEYS.items():
         for direction, turn in (("forwards", lambda w: w), ("each word backwards", lambda w: w[::-1])):
             print(f"\n### {name}, {direction}")
             for folio, _ in SAMPLES:
                 for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
-                    read = [stroke_read(turn(w), shifters) for w in line]
+                    read = [stroke_read(turn(w), shifters, step) for w in line]
                     print(f"  {page}.{number:<3} {' '.join(read)}\n  {'':8}{''.join(read).lower()}")
 
 
