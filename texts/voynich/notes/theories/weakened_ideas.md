@@ -843,7 +843,7 @@ Test: `probes/phrases_across_spaces.py` (+ .out). Spaces closed inside the line;
 
 - In Latin and Bavarian, putting even half of the signs together multiplies the phrases that come back. In the Voynich no merger does: 5 to 6 times chance before and after.  
 - What comes back in B is mostly chains of one word: qokedy qokeedy qokedy chedy (f84r.22, f108v.8). A few more signs and nearly nothing is left (19 signs 147 pairs, 23 signs 8).  
-- Pairs in A to look at: f3r.3 cheor chol daiin cthy = f15v.11 cheor chol daiin cthy; f11r.6 otol chaiin ykchor dair, f45v.5 qotol choiin okchar dar; f9v.2 chkaiin cthor chol chor, f15v.12 daiin cthor chol chor.  
+- Pairs in A to look at: f3r.3 qocheor chol daiin cthy, f15v.11 cheor chol daiin cthy; f11r.6 otol chaiin ykchor dair, f45v.5 qotol choiin okchar dar; f9v.2 chkaiin cthor chol chor, f15v.12 daiin cthor chol chor.  
 - Second chance level, words exchanged inside the page only with words that begin and end alike: the Voynich stays above it (B, among the best mergers: 185 against 17), but so do the test texts, and with two signs a letter only twice (289 against 133). By this measure alone the idea would not be weakened.  
 
 Weakened: free choice inside these nine groups, with spaces that mean nothing. Not covered: three or more signs for a letter, groups across these nine (such as o = e), a letter written with whole pieces like aiin or edy, a text without set phrases.  
