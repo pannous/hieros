@@ -871,3 +871,22 @@ Weakened: every fixed table, letter or syllable, and every ring shift with few p
 What stays possible (C): about 6 to 12 free ways to write each letter; a text without phrases, such as numbers or lists; a key with many more places than the ring; no language at all.  
 Not covered: the tables are invented and give no Voynich-like words; free choice that follows the neighbour or the page instead of chance; a text with much rarer phrases than the Bible or Caesar.  
 
+## Free choice of front mark, k/t and e/ee; phrases that come back almost the same (2026-12-26, night shift)  
+Idea, left open by the section before: every letter has many free spellings (qo, o, y or nothing; k or t; e or ee: 16 forms), and the scribe takes the one that flows best. Then phrases come back with small changes, and the changes show what is free.  
+Test: `probes/near_phrases.py` (+ .out). Every stretch of 4 and of 6 words beside every other one of the same hand, word by word, by edit distance; close words count more the rarer such closeness is. No list of free signs is given. Score limit = 40 pairs of lines in the dealt text. Beside it Latin in Voynich-like words with these 16 forms chosen by chance.  
+
+| pairs of lines, 4 words / 6 words | as long as A | as long as B |  
+|---|---|---|  
+| **Voynich** | **78 / 1** | **114 / 21** |  
+| dealt inside the line | 40 / 2 | 40 / 3 |  
+| Latin, a word a letter | 253 / 8 | 299 / 80 |  
+| Latin, a word a letter pair | 355 / 63 | 809 / 363 |  
+| Latin, a word a syllable | 525 / 74 | 1397 / 716 |  
+
+- In the Latin texts the method also finds the free signs by itself: k/t stands at 193 against 28 by chance (letter pairs, B), qo/y at 116 against 28.  
+- In the Voynich no change stands out like that: k/t 4 against 5 (A) and 16 against 9 (B), qo/y not among the commonest.  
+- Closest pairs, to look at: f10r.4 sor chaiin chcthy ctho, f44v.12 teol chaiin chcthy ctho; f13v.4 okos oaiin okshy qocky, f18v.2 or oaiin okshy qokchy; f66r.74 tolchedy lsheody qoky daiin, f76v.35 tolchedy lchedy qoky saiin; f103r.49 okeey lr ain l, f103v.13 okeey lr ain okan.  
+
+Weakened: a word = a letter, a letter pair or a syllable with these free forms, for a text with phrases like the Bible.  
+Not covered: words left out or put in (the stretches are laid word on word), units that do not follow the word spaces, a body that is itself chosen freely, a text without phrases (numbers, lists).  
+
