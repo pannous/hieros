@@ -58,6 +58,8 @@ WORDS = {
     "馬": (["dar"], "horse; Cantonese maa, Min bé", "sound, 2026-12-23"),
     "那": (["dar", "dal", "da"], "that; the reading of da by our key, d = n", "open, the reading our key gives dar"),
     "也": (["air", "ar", "al"], "also; closes a sentence", "best idea for ar, theories/small_words.md"),
+    "藥": (["ar", "aror"], "medicine, drug; ar = Hakka iok, Min ioh, Cantonese joek, Wu iaʔ; aror sheey = 藥油水 / 藥水 on f116v line 4, right before palsen 'balsam'", "user's idea, f116v marginalia, 2026-12-26"),
+    "油": (["or", "aror"], "oil; or = Hakka/Min iu, Cantonese jau; 藥油 medicated oil, the Chinese word for a balm", "user's idea, f116v marginalia, 2026-12-26"),
     "下": (["ar", "al"], "under, down", "second idea for ar, theories/small_words.md"),
     "焉": (["aiin"], "in it, there; closes a sentence", "fits the sound, aiin is too frequent, theories/small_words.md"),
     "土": (["oto"], "earth; in otochedy = 土星 Saturn", "user's idea, only as first part"),
