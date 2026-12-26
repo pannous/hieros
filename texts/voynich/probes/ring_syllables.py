@@ -2,6 +2,7 @@
 """One Voynich word = one (or two) Latin syllables: front + opening + strokes + ending, each piece learned by heart.
 Reads the text with keys made by hand (ring table, dot vowels, abbreviations), then searches the key that looks most Latin.
 Checks of the search: Latin written in the same system with a random key (must be found again) and the text with stirred word order."""
+import difflib
 import html
 import math
 import random
@@ -200,6 +201,66 @@ def neighbours():
                         print(f"  {page}.{number:<3} " + " ".join("".join(
                             spoken[alphabet[order[ISIDORE_LATIN.index(RING_LETTERS[x])]]] if x in RING_LETTERS
                             else STROKE_SIGNS.get(x, x).lower() for x in GLYPH.findall(w)) for w in DIRECTIONS[pen](line)))
+
+
+# a spell like "marix morix vix" keeps the ending and changes the front: the scribe copies a word and alters it, and the message is the change
+MODELS = {"the word before": lambda line, above, i: line[i - 1] if i else None,
+          "the word above": lambda line, above, i: above[i] if above and i < len(above) else None,
+          "the most similar of the word before and the line above": lambda line, above, i: max(
+              [*line[max(0, i - 1):i], *(above or [])], key=lambda w: difflib.SequenceMatcher(None, w, line[i], False).ratio(), default=None)}
+
+
+def change(model, word):
+    """(signs taken out, signs put in) when a word is made from its model; ch and sh count as one sign"""
+    one = [GLYPH.findall(w.replace("ch", "C").replace("sh", "S")) for w in (model, word)]
+    out, put = [], []
+    for kind, a, b, c, d in difflib.SequenceMatcher(None, *one, False).get_opcodes():
+        if kind != "equal":
+            out += one[0][a:b]
+            put += one[1][c:d]
+    return out, put
+
+
+def changes():
+    """Read by eye: only what each word changes against its model, as ring letters or as steps along the ring; then how much one
+    change tells about the next, beside the same words stirred within their lines."""
+    lines = {}
+    for t in tokens():
+        if t.locus == "P" and t.word.isalpha():
+            lines.setdefault((t.folio, t.line), []).append(t.word)
+    letters = RING_LETTERS | {"o": "O", "a": "A", "n": "N", "i": "I", "e": "E", "C": "S", "S": "S", "q": "Q"}
+    ways = {"signs put in": lambda out, put: "".join(letters.get(x, "") for x in put),
+            "signs taken out": lambda out, put: "".join(letters.get(x, "") for x in out),
+            "ring signs put in, one letter back": lambda out, put: "".join(shifted(RING_LETTERS[x], -1, ISIDORE_LATIN) for x in put if x in RING_LETTERS),
+            "steps on the ring from old to new sign": lambda out, put: "".join(
+                ISIDORE_LATIN[(ISIDORE_LATIN.index(RING_LETTERS[b]) - ISIDORE_LATIN.index(RING_LETTERS[a]) - 1) % 17]
+                for a, b in zip([x for x in out if x in RING_LETTERS], [x for x in put if x in RING_LETTERS]))}
+
+    def read(text, model, way):
+        found, before = {}, (None, None)
+        for (page, number), line in text.items():
+            above = before[1] if before[0] == page else None
+            pairs = [(model(line, above, i), w) for i, w in enumerate(line)]
+            found[page, number] = [way(*change(m, w)) if m else "" for m, w in pairs]
+            before = page, line
+        return found
+
+    def told(found):
+        """bits a letter tells about the next one"""
+        run = "".join("".join(line) for line in found.values())
+        single, pairs = Counter(run), Counter(zip(run, run[1:]))
+        return sum(n / len(run) * math.log2(n * len(run) / single[a] / single[b]) for (a, b), n in pairs.items()), len(run)
+
+    rng = random.Random(SEED)
+    stirred = {k: rng.sample(v, len(v)) for k, v in lines.items()}
+    for source, model in MODELS.items():
+        for name, way in ways.items():
+            found = read(lines, model, way)
+            (real, size), (chance, _) = told(found), told(read(stirred, model, way))
+            print(f"\n### {name}, against {source}: {size} letters; one tells {real:.3f} bits about the next, stirred {chance:.3f}")
+            for folio, _ in SAMPLES:
+                for key in [k for k in lines if k[0] == folio][:BODY_LINES]:
+                    print(f"  {key[0]}.{key[1]:<3} {' '.join(x or '-' for x in found[key])}")
 
 
 def letter_names(lines):
@@ -444,4 +505,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(bodies() if "--bodies" in sys.argv else strokes() if "--strokes" in sys.argv else abjad() if "--abjad" in sys.argv else neighbours() if "--neighbours" in sys.argv else main())
+    sys.exit(changes() if "--changes" in sys.argv else bodies() if "--bodies" in sys.argv else strokes() if "--strokes" in sys.argv else abjad() if "--abjad" in sys.argv else neighbours() if "--neighbours" in sys.argv else main())

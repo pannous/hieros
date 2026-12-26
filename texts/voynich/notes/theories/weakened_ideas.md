@@ -494,3 +494,10 @@ Idea: even if the whole does not read, one page might.
 Test: `probes/page_reading.py`, 202 pages, 12 varieties, medical, Buddhist and verse texts as models; the same readings dealt at random as control.  
 Result: no page beats the best page of a nonsense key; by eye only single words (f103v 鍼刺, 病).  
 Weakened: this key, not Chinese as such (theories/chinese_sino_tibetan.md).  
+
+## The message is the change from word to word (2026-12-26, night shift)  
+Idea, from the spell "marix morix vix": the scribe copies a word, keeps its ending and alters one or two signs; only the alteration carries a letter. This would be fluent and would give the fixed endings and the near-repeats.  
+Test: `probes/ring_syllables.py --changes` (output `ring_syllables_changes.out`). Model of each word: the word before, the word above, or the most similar of both. Read: signs put in, signs taken out, ring signs one letter back, steps on the ring from the old to the new sign.  
+Result by eye: no words. Steps on the ring look most like letters, f1r.1 "GIG E G I B A T I OT", but nothing reads.  
+Count: one change tells hardly more about the next than when the words of the line are stirred (0.585 against 0.537 bits for signs put in, 0.022 against 0.017 for steps from the most similar word). A running text should lose much more by stirring.  
+Weakened: changes read in the order of the words. Not tested: changes against a fixed model word per page or paragraph.  
