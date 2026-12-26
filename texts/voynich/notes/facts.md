@@ -3,6 +3,9 @@
 Keep the facts.md file slim!  
 put secondary inferences and plausible theories into beliefs.md and theories.md  
 
+⚠️ Remember: one Voynich word carries too little entropy for a whole word of a European language! About 10 bits a word, h2 about 2.2 (Latin 3.3), two or three real letter choices per word and the same few endings over and over. No key, shift, ring or gap count changes that. An idea that reads one word as one Latin, German or Hebrew word is not worth a run.  
+
+
 ## The book  
 - Vellum of 1404–1438, iron-gall ink, about 240 pages left, 14 leaves lost. Made in the Alpine band, northern Italy to southern Germany; first certain mention 1639 in Prague.  
 - The sheets are bound in the wrong order, and this happened before the page numbers were written. Never take today's page order as the order of writing.  
