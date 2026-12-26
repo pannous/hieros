@@ -197,6 +197,26 @@ def autokey():
                         print(f"{number:3} {' '.join(read):45} {' '.join(words)}")
 
 
+def reversed_autokey():
+    """Night shift: the whole line written backwards (words in reverse order, each word reversed). Then the ending
+    that looks ahead to the next written word is a plaintext first letter chosen by the plaintext word before it, an
+    ordinary autokey: each plaintext word is moved on by the ring place of the last letter of the word before it.
+    Read in plaintext order (the line from its end), the shift starting unshifted or one back. Read by eye only."""
+    for start_name, start in STARTS.items():
+        print(f"\n# whole line backwards, autokey from the plaintext word before, line start {start_name}")
+        for title, folio, numbers in SCHEMA_LISTS:
+            print(f"\n## {title}")
+            for number, locus, words in lines(folio, numbers):
+                shift, read = start, []
+                for w in reversed(words):
+                    places = [ISIDORE.index(SCHEMA_UNSHIFTED[x]) for x in schema_spell(w, {})[::-1]
+                              if x not in MARKS and len(SCHEMA_UNSHIFTED.get(x, "")) == 1 and SCHEMA_UNSHIFTED[x] in ISIDORE]
+                    read.append("".join(ISIDORE[(q - shift) % len(ISIDORE)] for q in places).lower() or "·")
+                    shift = places[-1] if places else shift
+                if len(words) <= 20:
+                    print(f"{number:3} {' '.join(read):45} {' '.join(reversed(words))}")
+
+
 VOWELS = {"o": "o", "a": "a", "e": "e", "i": "i", "h": ""}
 STOP_ENDING = re.compile(r"(y|am)$")
 
@@ -443,6 +463,6 @@ def endings():
         print("bodies:  " + "  ".join(f"{b or '-'} {glyphs(b)}" for b, _ in split))
 
 
-MODES = {"--endings": endings, "--mirror-starts": mirror_starts, "--mirror-ring": mirror_ring, "--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
+MODES = {"--reversed-autokey": reversed_autokey, "--endings": endings, "--mirror-starts": mirror_starts, "--mirror-ring": mirror_ring, "--skeleton": skeleton, "--shift-sweep": shift_sweep, "--dividers": dividers, "--ring-step": ring_step, "--line-carry": line_carry, "--positional": positional, "--mirror": mirror, "--ending-carry": ending_carry, "--autokey": autokey, "--schema": schema, "--label-pieces": label_pieces, "--moving-key": moving_key, "--lists-of-17": lists_of_17}
 if __name__ == "__main__":
     MODES.get(sys.argv[-1], main)()

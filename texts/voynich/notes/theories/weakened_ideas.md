@@ -426,3 +426,9 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Idea: the ending chooses the next word's opening (gallows after -y, bench after -n/-r/-l; spelled_numbers.md). Perhaps -y means "read the next word one ring place on".  
 - Test: the stem's first f57v ring place after -y against after -n/-r/-l, with the second moved by -3 … +3 places (probes/junction_spacing.py, report_ring_shift).  
 - Result: shift 0 fits best by far (distance 0.50, every other shift 1.52-1.84). After -y the same signs open the next stem, only weighted differently (k 32 % against 17 %, t 16 against 11, c 19 against 30, o 5 against 12). A reweighting, not a move along the ring.  
+
+## Whole lines written backwards, autokey from the plaintext word before (night shift, 2026-12-26)  
+
+- Idea: if a whole line is written backwards (word order and letters reversed), the ending that looks ahead to the next written word becomes a plaintext first letter chosen by the previous plaintext word's last letter. That is a plain autokey, easy to write fluently.  
+- Test: the lists (f67v1 rims and rays, f57v, f70v2 zodiac, f101v) read from the line's end, each word reversed, through the user's sign table of 17, each word moved on by the ring place of the last letter of the word before; line start unshifted or one back (probes/eyeball_lists.py --reversed-autokey, output eyeball_lists_reversed_autokey.out).  
+- Result by eye: consonant clusters only ("sgt fe pre lel", "sbcddl", "scbgd"). Many words start with s, the final -y read as a first letter. Nothing readable.  
