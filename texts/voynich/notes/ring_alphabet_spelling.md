@@ -11,3 +11,8 @@
 - 󿐉 (6.9%) is almost never final (5%) → fits θ/Th (B), never final in Greek  
 - 󿑩 󿑪 󿑫 󿑀 occur only 4–6 times, standing alone → ring signs, not text letters  
 - best so far: B's ring order with 󿐔 = a (vowel), not F  
+
+## The 16 younger runes + solhengethe on the ring (U and C, 2026-12-26)  
+- Counted from 󿐔 = 1, no sign meets its rune. Counted from 󿐔 = 0, so 󿐚 = ᚠ fé: 󿐜 x = ᚱ r, 󿐢 k = ᚴ k (6), 󿑏 •s = ᛋ s (11), 󿑀 = ᛦ y (16).  
+- Only 󿑀 is a match of shape (Y, the rune is a Y upside down) and of sound. k and s match by their EVA names, which are only modern labels. Three such matches turn up by chance in 4.5 % of dealt rows (better of the two counts). Weak.  
+- Not tested: rune ciphers write one letter as two numbers, group (3) and place in the group (up to 6). That is a wordy cipher with few signs (Isruna tract, 9th-10th century, from memory).  
