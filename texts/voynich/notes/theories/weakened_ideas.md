@@ -909,3 +909,19 @@ Test: `probes/down_the_page.py` (+ .out, and `avoid` → `down_the_page_avoid.ou
 
 Weakened: one ring letter a line, running on down the page. Open: what the rule is. It may be no more than a wish for a different look at the margin.  
 
+## The words of a line put in the order that flows best (2026-12-26, night shift)  
+Idea: the scribe is free in the order of the words and lets each ending choose the next beginning. Then no phrase comes back, but its words still meet in one line.  
+Test: `probes/jumbled_lines.py` (+ .out). Every line beside every other line of the same hand on another page, as a bag of words: order, added and dropped words do not matter, words may differ by a few signs. Chance = the words of a page dealt again over its lines; score limit = 40 pairs of lines by chance.  
+
+| pairs of lines | as long as A | as long as B |  
+|---|---|---|  
+| **Voynich** | **68** | **98** |  
+| Latin jumbled, a word a letter pair, one spelling | 158 | 420 |  
+| Latin jumbled, a word a syllable, one spelling | 255 | 982 |  
+| Latin jumbled, a word a letter pair, 16 free forms | 63 | 89 |  
+| Latin jumbled, a word a syllable, 16 free forms | 66 | 154 |  
+
+Weakened: free order with one fixed spelling for each unit.  
+**Open: free order together with free forms.** There the test sees hardly more in Latin than in the Voynich, so it cannot decide. Neither freedom is enough alone (see the section on front mark, k/t and e/ee). Against it (C): a reader would have to put every line in order again.  
+Lines that share most, to look at: f80r.17 solky sheckhy sheky shkeol qokar sheky chetain, f84v.19 solkes olokar sheky shkol qokar chdy tal; f55r.2 okair or aiin chody ykair y qokar okar ol ykar ar al, f86v5.15 ykar ar alody or eees aiin okar qokaiin ykar ar ol chsky.  
+
