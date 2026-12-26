@@ -58,6 +58,7 @@ input{accent-color:var(--verdigris)}
 <label>Sound<select id="voice"><option value="pluck">Psaltery</option><option value="organ">Small organ</option><option value="sung">Voice</option></select></label>
 <label>Tempo<input id="tempo" type="range" min="90" max="420" value="230"></label>
 <label>Last note of a word<select id="last"><option value="1">Same length</option><option value="1.5">1½ times</option><option value="2" selected>Twice as long</option><option value="3">3 times</option><option value="4">4 times</option></select></label>
+<label>Length of q<select id="qlength"><option value="1">Same length</option><option value="2" selected>Twice as long</option></select></label>
 <label class="tick"><input type="checkbox" id="fold">Keep in one octave</label>
 <label class="tick"><input type="checkbox" id="drone">Drone</label>
 </div>
@@ -122,7 +123,7 @@ function wordNotes(word,k,state){
     if(v===HOLD){const last=out.findLast(n=>!n.mute&&!n.held);if(last)last.beats++;out.push({s,held:!!last,mute:!last});continue}
     let c;
     if(M().step){state.at+=v;while(state.at>8)state.at-=7;while(state.at<-4)state.at+=7;c=centsAt(state.at,false)}else c=centsAt(shifted(v),$("fold").checked);
-    out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?c+(c<1200?1200:-1200):undefined,beats:1,val:v})}
+    out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?c+(c<1200?1200:-1200):undefined,beats:BOTH_OCTAVES.includes(s)?+$("qlength").value:1,val:v})}
   if($("chords").checked)closeAnOctaveUp(out);
   return out}
 // in a chord the same note twice is heard once, so a word that comes back to its first note closes an octave higher
@@ -186,7 +187,7 @@ $("play").onclick=()=>{if(playing)return stop();const from=cue?wordStart(cue.li,
 const wordStart=(li,wi)=>Math.max(0,notes.findIndex(n=>n.li===li&&n.wi>=wi||n.li>li));
 // Everything one hears, written into the hash with letters, digits, - and _ only: page-f78r_key-greek_shift-0_...
 let cue=null,startedAt=null; // cue: the word a link starts from; startedAt: the word last played from
-const CONTROLS={shift:"shift",bench:"bench",sound:"voice",tempo:"tempo",last:"last"},TICKS={chords:"chords",octave:"fold",drone:"drone"};
+const CONTROLS={shift:"shift",bench:"bench",sound:"voice",tempo:"tempo",last:"last",q:"qlength"},TICKS={chords:"chords",octave:"fold",drone:"drone"};
 const NOTE_CODES=Object.fromEntries([...Array.from({length:17},(_,i)=>[i,String.fromCharCode(97+i)]),[-1,"W"],[-2,"X"],[-3,"Y"],[-4,"Z"],[HOLD,"H"],[SILENT,"S"]]);
 const NOTE_OF=Object.fromEntries(Object.entries(NOTE_CODES).map(([v,c])=>[c,isNaN(v)?v:+v]));
 function configuration(){
@@ -227,7 +228,7 @@ $("page").innerHTML=Object.keys(PAGES).map(p=>`<option value="${p}">${p}</option
 $("mode").innerHTML=Object.entries(MODES).map(([k,m])=>`<option value="${k}">${m.name}</option>`).join("");
 $("shift").innerHTML=Array.from({length:17},(_,i)=>`<option value="${i}">${i?"+"+i:"none"}</option>`).join("");
 $("page").value="f78r";
-$("page").onchange=()=>{cue=startedAt=null;stop();draw()};$("mode").onchange=e=>setMode(e.target.value);$("fold").onchange=$("chords").onchange=()=>{stop();draw()};$("drone").onchange=droneSet;$("shift").onchange=$("bench").onchange=()=>{rows();stop();draw()};
+$("page").onchange=()=>{cue=startedAt=null;stop();draw()};$("mode").onchange=e=>setMode(e.target.value);$("fold").onchange=$("qlength").onchange=$("chords").onchange=()=>{stop();draw()};$("drone").onchange=droneSet;$("shift").onchange=$("bench").onchange=()=>{rows();stop();draw()};
 $("rows").onchange=e=>{const v=e.target.value;key[e.target.dataset.s]=isNaN(v)?v:+v;save();stop();draw()};
 $("shuffle").onclick=()=>{key=shuffled(key);save();rows();stop();draw()};
 $("restore").onclick=()=>{key={...M().key};save();rows();stop();draw()};
