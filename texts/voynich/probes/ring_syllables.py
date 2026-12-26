@@ -46,6 +46,30 @@ HAND = {"ring openings, dot vowels, ring endings": [SILENT, RING_OPEN, DOTS, RIN
         "benches = aspirates, ring endings": [SILENT, ASPIRATE_OPEN, DOTS, RING_END]}
 
 
+SILENT_END = dict.fromkeys(ENDINGS, "")
+# night shift: front marks and endings are partly joining forms chosen by the neighbours, so read the body alone
+BODY_KEYS = {"body only: ring openings, e/i/a/o vowels": [SILENT, RING_OPEN, SOUND, SILENT_END],
+             "body only: ring openings, dot vowels": [SILENT, RING_OPEN, DOTS, SILENT_END],
+             "body only: benches = aspirates, e/i/a/o vowels": [SILENT, ASPIRATE_OPEN, SOUND, SILENT_END],
+             "body only: only vowels shifted (k = E)": [SILENT, VOWEL_SHIFT, SOUND, SILENT_END]}
+BODY_LINES = 6
+
+
+def bodies():
+    """Read by eye only: the first lines of the sample pages through the body-only keys, word by word and run
+    together (one Voynich word is not one Latin word)."""
+    lines = {}
+    for t in tokens():
+        if t.locus == "P" and (parts := cut(t.word)):
+            lines.setdefault((t.folio, t.line), []).append((t.word, parts))
+    for name, key in BODY_KEYS.items():
+        print(f"\n### {name}")
+        for folio, _ in SAMPLES:
+            for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
+                read = ["".join(sound(p, key) for p in parts) for _, parts in line]
+                print(f"  {page}.{number:<3} {' '.join(r or '-' for r in read)}\n  {'':8}{''.join(read).lower()}")
+
+
 def cut(word):
     """word -> [(front, opening, strokes, ending)], None if a sign is left over"""
     parts, at = [], 0
@@ -191,4 +215,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(bodies() if "--bodies" in sys.argv else main())

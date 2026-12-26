@@ -432,3 +432,9 @@ Soft-ended words (-r/-s/-l/-o) joined to the next until a hard ending; each unit
 - Idea: if a whole line is written backwards (word order and letters reversed), the ending that looks ahead to the next written word becomes a plaintext first letter chosen by the previous plaintext word's last letter. That is a plain autokey, easy to write fluently.  
 - Test: the lists (f67v1 rims and rays, f57v, f70v2 zodiac, f101v) read from the line's end, each word reversed, through the user's sign table of 17, each word moved on by the ring place of the last letter of the word before; line start unshifted or one back (probes/eyeball_lists.py --reversed-autokey, output eyeball_lists_reversed_autokey.out).  
 - Result by eye: consonant clusters only ("sgt fe pre lel", "sbcddl", "scbgd"). Many words start with s, the final -y read as a first letter. Nothing readable.  
+
+## Ring key on the word body alone (2026-12-26, night shift)  
+Idea: front marks (qo-/o-/y-) and endings (-y, -dy, -n, -r, -l) are joining forms chosen by the neighbouring words, so only the body carries the ring letters.  
+Test: `probes/ring_syllables.py --bodies` (output `ring_syllables_bodies.out`) reads the first lines of f1r, f3r, f78r, f103r with fronts and endings silent, four keys (ring openings with e/i/a/o or dot vowels, benches as aspirates, only vowels shifted), word by word and run together.  
+Result: open syllables in a short loop, f3r "SO SEO SO BA SM", f78r "FE FA FE SCE FE SCE F". Not one Latin word, and no word boundary shows up in the run-together text.  
+Weakened, not ruled out: the body may still be a ring syllable, but then the strokes (e/ee/a/o) are not vowels, or the openings are not the ring's next letters.  
