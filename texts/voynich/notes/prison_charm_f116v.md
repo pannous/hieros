@@ -200,3 +200,13 @@ The test was common knowledge: real balsam makes goat's milk curdle.
 
 - No charm found in which an ordinary word stands in this place.  
 - Limits: aror sheey is no crib yet. The two words may also be a pen test or a quotation from the book.  
+
+## Line 4 as a prayer in the fire: "… verbren, so nim, Gaist, mich an" (U, 2026-12-26; checked by C)  
+- (U) Feuer proben … so nimm, Geist / Gott, mich an?  
+- For: the last o becomes a word. Bavarian writes a before n also as o, so on = an, with the n as a stroke above the o (the user's earlier idea that this o carries an n). "nim … mich an" is one split verb, and it ends the line where German puts the "an". Goat's milk leaves the o hanging.  
+- For: the page already calls on holy names (line 3), so a prayer fits it.  
+- Against, on the scan (probes/data/f116v_line4_end.png, by eye): only two or three specks stand above the last o, no clear stroke. gas has no t, and the a has no i: Gaist needs both. Gott needs an o and t, but a and long s are written.  
+- Feuer is not in the letters. Fire can come in by the verb: vbren = v(er)bren, "burn", as others read it (falten, verbrennen). With pbren it is probiren, "test". One word cannot be both.  
+- Megenberg tests balsam by fire too, just before the milk: "in anzünd, so prinn er". So fire and test also meet in the balsam reading.  
+- No old text with "so nim mich an" found. Nearest: Niklaus von Flüe (1417-1487), "nimm mich mir" (only a modern spelling seen).  
+- Beside goat's milk: that one needs an l and ei, has recipes as parallels, but no use for the o except "o(der)".  
