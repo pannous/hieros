@@ -847,3 +847,27 @@ Test: `probes/phrases_across_spaces.py` (+ .out). Spaces closed inside the line;
 - Second chance level, words exchanged inside the page only with words that begin and end alike: the Voynich stays above it (B, among the best mergers: 185 against 17), but so do the test texts, and with two signs a letter only twice (289 against 133). By this measure alone the idea would not be weakened.  
 
 Weakened: free choice inside these nine groups, with spaces that mean nothing. Not covered: three or more signs for a letter, groups across these nine (such as o = e), a letter written with whole pieces like aiin or edy, a text without set phrases.  
+
+## A piece of signs for every letter, fixed or moved by the ring (2026-12-26, night shift)  
+Idea: aiin, edy, qok … each write one letter, and the ring with Isidore's step moves the table, by the letter before or running on through the line.  
+Thought: such a cipher cannot hide repeated phrases. Where the same phrase meets the same ring place, it gives the same signs. If only the letter before moves the table, that is so after the first letter; if the shift adds up, the ring still has only 17 places, so it happens about once in 17. Writing backwards changes nothing.  
+Test: `probes/phrases_across_spaces.py ciphers` → `phrases_ciphers.out`. Pairs of equal stretches, against the same words dealt inside their line; the stretch is as long as gives at most 30 pairs by chance. The Bible (Latin) and Caesar, random invented tables, 23 letters, as much text as Currier A and B.  
+
+| times more than dealt | as long as A | as long as B |  
+|---|---|---|  
+| **Voynich** | **4.5** | **6.2** |  
+| a fixed piece a letter | 307 to 428 | 1149 to 1738 |  
+| piece by the letter before | 824 | 2016 |  
+| shift adds up in the line (23 places) | 165 to 193 | 394 to 484 |  
+| 2 free pieces a letter | 32 to 44 | 65 to 88 |  
+| 4 free pieces | 9 to 15 | 12 to 14 |  
+| 6 free pieces | 6 to 7 | 8 to 13 |  
+| 8 to 12 free pieces | 3 to 6 | 4 to 7 |  
+| Chinese novel, a word a syllable | 63 | 138 |  
+| random numbers in words, Italian | 0.8 | 0.7 |  
+| Timm's copying machine | 0.9 | (sample too short) |  
+
+Weakened: every fixed table, letter or syllable, and every ring shift with few places, for running prose of this kind.  
+What stays possible (C): about 6 to 12 free ways to write each letter; a text without phrases, such as numbers or lists; a key with many more places than the ring; no language at all.  
+Not covered: the tables are invented and give no Voynich-like words; free choice that follows the neighbour or the page instead of chance; a text with much rarer phrases than the Bible or Caesar.  
+

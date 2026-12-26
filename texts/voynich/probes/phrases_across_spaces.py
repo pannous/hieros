@@ -6,19 +6,27 @@ the joined lines; counted are equal stretches of signs in two places, beside the
 as makes about CHANCE_PAIRS pairs by chance. Second chance level ("joints"): words change places only inside their page and only with words that begin
 and end alike, so that the known link from an ending to the next beginning stays. Beside it Latin and Bavarian, every letter with two signs chosen freely, cut into pieces at random places; "half" = only every other
 letter's two signs put together again.
-usage: PYTHONPATH=. python3 phrases_across_spaces.py > phrases_across_spaces.out"""
+usage: PYTHONPATH=. python3 phrases_across_spaces.py > phrases_across_spaces.out
+"ciphers": which ways of writing hide the phrases of a text? Latin with a piece of signs for every letter (one fixed piece; the piece chosen by the letter
+before, a shift with a short memory; a shift that adds up along the line; two to four free pieces a letter), and texts that may have few phrases of
+their own: numbers, Chinese. PYTHONPATH=. python3 phrases_across_spaces.py ciphers > phrases_ciphers.out"""
 import random
 import re
+import sys
 from collections import Counter, defaultdict
-from itertools import combinations
+from itertools import combinations, islice, product
 from multiprocessing import Pool
 
-from free_spellings import LANGUAGES, spelled
+from entropy_languages import han, jyutping, latin as latin_text
+from free_spellings import LANGUAGES, in_lines, spelled
 from letter_per_word import LANGUAGE
 from own_or_next import FULL
+from repeat_pool import timm_sample
 from spell_key_without_x import LINES
+from spelled_numbers import spell_big
 
-SEED, DEALS, CHANCE_PAIRS, LENGTHS, SHOWN, EXAMPLES = 1, 5, 30, range(5, 40), 6, 12
+PIECE_SIGNS, ROWS, LETTERS_A_WORD, TOP_NUMBER, FREE_PIECES = "abcdefghijkl", 5, (1, 2, 3), 9999, (2, 3, 4, 6, 8, 12)
+SEED, DEALS, CHANCE_PAIRS, LENGTHS, SHOWN, EXAMPLES = 1, 5, 30, range(5, 60), 6, 12
 MERGES = {"t k p f": ("[kpf]", "t"), "ch sh": ("sh", "ch"), "e runs": ("e+", "e"), "i runs": ("i+", "i"), "a o y": ("[ay]", "o"),
           "r s": ("s(?!h)", "r"), "l d": ("d", "l"), "n m": ("m", "n"), "no q": ("q", "")}
 ORDER = sorted(MERGES, key=lambda name: name != "ch sh")  # sh must go before s
@@ -89,6 +97,52 @@ def examples(lines, places, names, length):
             yield stretch, where
 
 
+def grouped(units, shape, rng):
+    """units in lines and words; every word holds one to three of them"""
+    source = iter(units)
+    return [[w for _ in line if (w := "".join(islice(source, rng.choice(LETTERS_A_WORD))))] for line in shape]
+
+
+def written_in_pieces(text, shape, way, rng, free=1):
+    """every letter a piece of one to three signs; the table has rows, and the way says which row comes next"""
+    pieces = ["".join(p) for n in (1, 2, 3) for p in product(PIECE_SIGNS, repeat=n)]
+    table = dict(zip(product(range(max(ROWS, free, len(FULL))), FULL), rng.sample(pieces, max(ROWS, free, len(FULL)) * len(FULL))))
+    out = []
+    for line in grouped(text, shape, rng):
+        row, coded = 0, []
+        for word in line:
+            signs = ""
+            for letter in word:
+                signs += table[rng.randrange(free) if way == "free" else row, letter]
+                place = FULL.index(letter) + 1
+                row = {"before": place % ROWS, "adds up": (row + place) % len(FULL)}.get(way, 0)
+            coded.append(signs)
+        out.append(coded)
+    return out
+
+
+def ciphers():
+    rng, jobs = random.Random(SEED), []
+    latin, caesar = spelled(LANGUAGES["Latin"], FULL), spelled("".join(latin_text()).upper().split(), FULL)
+    for hand in "AB":
+        places = [p for p, line in LINES.items() if LANGUAGE[p[0]] == hand and len(line) > 1]
+        shape, pages = [LINES[p] for p in places], [p[0] for p in places]
+        size = sum(map(len, shape))
+        numbers = [spell_big("Italian", int(TOP_NUMBER ** rng.random())) for _ in range(size)]
+        chinese = [x for x in "".join(jyutping(han("pg23962.txt"), False)).split()]
+        texts = {"Voynich": shape, "Timm's copying machine": in_lines(timm_sample()[0], shape), "Latin, a fixed piece a letter": written_in_pieces(latin, shape, "fixed", rng),
+                 "Latin, piece by the letter before": written_in_pieces(latin, shape, "before", rng),
+                 "Latin, shift adds up in the line": written_in_pieces(latin, shape, "adds up", rng)}
+        texts |= {f"Latin, {n} free pieces a letter": written_in_pieces(latin, shape, "free", rng, n) for n in FREE_PIECES}
+        texts |= {f"Caesar, {n} free pieces a letter": written_in_pieces(caesar, shape, "free", rng, n) for n in (1, *FREE_PIECES)}
+        texts |= {"Caesar, shift adds up in the line": written_in_pieces(caesar, shape, "adds up", rng)}
+        texts |= {name: in_lines(units, shape) for name, units in (("random numbers, Italian", numbers), ("Chinese novel, syllables", chinese))}
+        jobs += [((f"{hand}: {name}", ""), text, pages) for name, text in texts.items()]
+    with Pool() as pool:
+        for name, rows in pool.map(measured, jobs, chunksize=1):
+            print(f"{name[0]:38} " + "   ".join(f"{n:2} signs: {k:6} pairs, dealt {c:6.1f} = {k / max(c, .2):7.1f}x" for n, k, c, _ in rows))
+
+
 def main():
     rng = random.Random(SEED)
     combos = [c for n in range(len(MERGES) + 1) for c in combinations(MERGES, n)]
@@ -122,4 +176,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    ciphers() if "ciphers" in sys.argv else main()

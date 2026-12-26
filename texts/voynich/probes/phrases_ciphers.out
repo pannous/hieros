@@ -1,0 +1,42 @@
+A: Voynich                             15 signs:     50 pairs, dealt   11.0 =     4.5x   18 signs:      1 pairs, dealt    0.0 =     5.0x
+A: Timm's copying machine              17 signs:     18 pairs, dealt   20.0 =     0.9x   21 signs:      3 pairs, dealt    1.6 =     1.9x
+A: Latin, a fixed piece a letter       19 signs:  10260 pairs, dealt   24.0 =   427.5x   23 signs:   3979 pairs, dealt    1.0 =  3979.0x
+A: Latin, piece by the letter before   16 signs:  12860 pairs, dealt   15.6 =   824.4x   20 signs:   4306 pairs, dealt    0.6 =  7176.7x
+A: Latin, shift adds up in the line    13 signs:   3521 pairs, dealt   21.4 =   164.5x   16 signs:   1536 pairs, dealt    5.2 =   295.4x
+A: Latin, 2 free pieces a letter       15 signs:    586 pairs, dealt   13.2 =    44.4x   18 signs:     93 pairs, dealt    0.2 =   465.0x
+A: Latin, 3 free pieces a letter       13 signs:    313 pairs, dealt   21.8 =    14.4x   16 signs:     43 pairs, dealt    1.0 =    43.0x
+A: Latin, 4 free pieces a letter       13 signs:    106 pairs, dealt    7.2 =    14.7x   16 signs:      4 pairs, dealt    0.0 =    20.0x
+A: Latin, 6 free pieces a letter       11 signs:    127 pairs, dealt   18.6 =     6.8x   13 signs:     10 pairs, dealt    0.8 =    12.5x
+A: Latin, 8 free pieces a letter       11 signs:     46 pairs, dealt    8.4 =     5.5x   13 signs:      4 pairs, dealt    0.4 =    10.0x
+A: Latin, 12 free pieces a letter      10 signs:     36 pairs, dealt    6.8 =     5.3x   12 signs:      7 pairs, dealt    0.0 =    35.0x
+A: Caesar, 1 free pieces a letter      19 signs:   8099 pairs, dealt   26.4 =   306.8x   23 signs:   2680 pairs, dealt    3.0 =   893.3x
+A: Caesar, 2 free pieces a letter      15 signs:    930 pairs, dealt   28.8 =    32.3x   18 signs:    195 pairs, dealt    1.8 =   108.3x
+A: Caesar, 3 free pieces a letter      13 signs:    334 pairs, dealt   22.0 =    15.2x   16 signs:     45 pairs, dealt    0.8 =    56.2x
+A: Caesar, 4 free pieces a letter      12 signs:    256 pairs, dealt   28.8 =     8.9x   15 signs:     14 pairs, dealt    0.8 =    17.5x
+A: Caesar, 6 free pieces a letter      11 signs:    112 pairs, dealt   18.6 =     6.0x   13 signs:     11 pairs, dealt    1.8 =     6.1x
+A: Caesar, 8 free pieces a letter      11 signs:     31 pairs, dealt    6.8 =     4.6x   13 signs:      6 pairs, dealt    0.4 =    15.0x
+A: Caesar, 12 free pieces a letter     10 signs:     29 pairs, dealt    9.8 =     3.0x   12 signs:      4 pairs, dealt    0.2 =    20.0x
+A: Caesar, shift adds up in the line   13 signs:   2976 pairs, dealt   15.4 =   193.2x   16 signs:   1033 pairs, dealt    1.8 =   573.9x
+A: random numbers, Italian             42 signs:     18 pairs, dealt   23.8 =     0.8x   52 signs:      0 pairs, dealt    0.8 =     0.0x
+A: Chinese novel, syllables            11 signs:    882 pairs, dealt   14.0 =    63.0x   13 signs:    386 pairs, dealt    2.0 =   193.0x
+B: Voynich                             19 signs:    147 pairs, dealt   23.6 =     6.2x   23 signs:      8 pairs, dealt    1.4 =     5.7x
+B: Timm's copying machine              18 signs:      6 pairs, dealt   12.8 =     0.5x   22 signs:      0 pairs, dealt    0.6 =     0.0x
+B: Latin, a fixed piece a letter       21 signs:  31637 pairs, dealt   18.2 =  1738.3x   26 signs:  10741 pairs, dealt    0.0 = 53705.0x
+B: Latin, piece by the letter before   17 signs:  46762 pairs, dealt   23.2 =  2015.6x   21 signs:  17252 pairs, dealt    1.4 = 12322.9x
+B: Latin, shift adds up in the line    14 signs:  11034 pairs, dealt   28.0 =   394.1x   17 signs:   4539 pairs, dealt    1.4 =  3242.1x
+B: Latin, 2 free pieces a letter       16 signs:   1854 pairs, dealt   28.4 =    65.3x   20 signs:    318 pairs, dealt    0.8 =   397.5x
+B: Latin, 3 free pieces a letter       14 signs:    849 pairs, dealt   26.2 =    32.4x   17 signs:     96 pairs, dealt    0.6 =   160.0x
+B: Latin, 4 free pieces a letter       13 signs:    356 pairs, dealt   29.4 =    12.1x   16 signs:     32 pairs, dealt    0.6 =    53.3x
+B: Latin, 6 free pieces a letter       12 signs:    246 pairs, dealt   30.0 =     8.2x   15 signs:     19 pairs, dealt    0.4 =    47.5x
+B: Latin, 8 free pieces a letter       12 signs:     73 pairs, dealt   12.8 =     5.7x   15 signs:      0 pairs, dealt    0.0 =     0.0x
+B: Latin, 12 free pieces a letter      11 signs:     43 pairs, dealt    6.0 =     7.2x   13 signs:      2 pairs, dealt    0.0 =    10.0x
+B: Caesar, 1 free pieces a letter      21 signs:  19540 pairs, dealt   17.0 =  1149.4x   26 signs:   5069 pairs, dealt    0.0 = 25345.0x
+B: Caesar, 2 free pieces a letter      16 signs:   1660 pairs, dealt   18.8 =    88.3x   20 signs:    233 pairs, dealt    0.4 =   582.5x
+B: Caesar, 3 free pieces a letter      14 signs:    665 pairs, dealt   24.2 =    27.5x   17 signs:     93 pairs, dealt    0.4 =   232.5x
+B: Caesar, 4 free pieces a letter      13 signs:    319 pairs, dealt   23.4 =    13.6x   16 signs:     41 pairs, dealt    1.0 =    41.0x
+B: Caesar, 6 free pieces a letter      13 signs:     50 pairs, dealt    4.0 =    12.5x   16 signs:      1 pairs, dealt    0.0 =     5.0x
+B: Caesar, 8 free pieces a letter      12 signs:     64 pairs, dealt   11.0 =     5.8x   15 signs:      1 pairs, dealt    0.0 =     5.0x
+B: Caesar, 12 free pieces a letter     11 signs:     30 pairs, dealt    8.0 =     3.8x   13 signs:      3 pairs, dealt    0.2 =    15.0x
+B: Caesar, shift adds up in the line   14 signs:   9008 pairs, dealt   18.6 =   484.3x   17 signs:   3587 pairs, dealt    1.8 =  1992.8x
+B: random numbers, Italian             45 signs:     16 pairs, dealt   24.0 =     0.7x   56 signs:      0 pairs, dealt    2.0 =     0.0x
+B: Chinese novel, syllables            12 signs:   2602 pairs, dealt   18.8 =   138.4x   15 signs:    761 pairs, dealt    1.6 =   475.6x
