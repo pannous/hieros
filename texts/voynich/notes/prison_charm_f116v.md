@@ -61,5 +61,7 @@ Sense: the name [opens] many doors out of prison; whoever carries it is proven u
 - (U, user's idea) y 󿐗 = x and d 󿐉 = e: then -dy 󿐉󿐗 = -ex, close to the -ix of the spell. y = x goes one letter back, d = e one letter forward.  
   - One rule covers both: neighbours swap places (d↔e, f↔g … x↔y, in the 24-letter alphabet with u and v, without j and w).  
   - By eye only, a few lines of f1r, f2r, f3r, f103r, f111r: nothing readable, with the two letters or with the full swap. shedy → sheex, qokeedy → qokeeex, daiin → eaiin.  
+  - Every letter shifted (f1r, f3r, f76r, f78r, f103r, f111r, f116r, by eye): nothing readable. shedy = tidex with neighbours swapped, rgdcx one back, tifez one forward; otedy = psdex, nsdcx, pufez.  
+  - Why: o becomes p or n and a becomes b or z, so the commonest vowels are lost. A shift would have to leave them alone.  
   - Against: 40 % of all words would end in x, and it does not help the entropy. For: a fixed ending -ex/-ix is what a spell has.  
 - Reading of line 4: ZL 3b has "oror sheey valsch vbren so nim gaf mich o", not "aror … palsen pbren". The idea 藥油水 beside "balsam" needs the second reading.  
