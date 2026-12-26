@@ -73,6 +73,8 @@ def bodies():
 # Isidore's 17 Latin letters in ring order (o = start/zero), and Augustus' recipe "pro a b": each stroke e or i written
 # after a sign moves it one letter on, so a fluent scribe reaches the letters that have no sign of their own
 ISIDORE_LATIN = "ABCDEFGILMNOPRSTU"
+# Augustus shifted in the full alphabet of his day, so the shift may step over letters the ring has no sign for
+FULL_LATIN = "ABCDEFGHIKLMNOPQRSTVXYZ".replace("V", "U")
 RING_LETTERS = dict(zip(["l", "d", "r", "v", "x", "k", "m", "f", "t", "s", "@170;", "@171;", "y", "c", "@172;"],
                         "ABCDEFGIMNOPSTU")) | {"p": "I"}
 STROKES_ON, STROKES_BACK, E_ON = {"e": 1, "i": 1}, {"e": -1, "i": -1}, {"e": 1}
@@ -83,18 +85,21 @@ STROKE_KEYS = {"strokes e and i shift the letter before; o = O, a = A, n = N, h 
                "e and i shift the next letter, carried over word ends": (STROKES_ON, True),
                "e shifts the next letter, carried over; i = I": (E_ON, True),
                "e and i shift the next letter back, carried over": (STROKES_BACK, True),
-               "same, gallows k t p f are shifts back by 1 2 3 4 too, word-initial o silent": (GALLOWS_BACK, True, "o")}
+               "same, gallows k t p f are shifts back by 1 2 3 4 too, word-initial o silent": (GALLOWS_BACK, True, "o"),
+               "full 23-letter alphabet: e and i shift the letter before": (STROKES_ON, False, "", FULL_LATIN),
+               "full alphabet: e and i shift the next letter, carried over": (STROKES_ON, True, "", FULL_LATIN),
+               "full alphabet: e and i shift the next letter back, carried over": (STROKES_BACK, True, "", FULL_LATIN)}
 STROKE_SIGNS = {"o": "O", "a": "A", "n": "N", "i": "I", "h": "", "q": ""}
 GLYPH = re.compile(r"@\d+;|.")
 
 
-def shifted(letter, steps):
-    if letter not in ISIDORE_LATIN or not steps:
+def shifted(letter, steps, alphabet):
+    if letter not in alphabet or not steps:
         return letter
-    return ISIDORE_LATIN[(ISIDORE_LATIN.index(letter) + steps) % len(ISIDORE_LATIN)]
+    return alphabet[(alphabet.index(letter) + steps) % len(alphabet)]
 
 
-def stroke_line(words, shifters, forward):
+def stroke_line(words, shifters, forward, alphabet):
     """Strokes shift the letter before them, or (forward) the next letter, a shift left at a word's end carrying over
     into the next word, as a scribe would hold it in mind while writing on."""
     read, pending = [], 0
@@ -105,10 +110,10 @@ def stroke_line(words, shifters, forward):
                 if forward:
                     pending += shifters[sign]
                 elif letters:
-                    letters[-1] = shifted(letters[-1], shifters[sign])
+                    letters[-1] = shifted(letters[-1], shifters[sign], alphabet)
             elif letter := RING_LETTERS.get(sign, STROKE_SIGNS.get(sign, "?")):
-                letters.append(shifted(letter, pending) if forward else letter)
-                pending = 0 if forward and letter in ISIDORE_LATIN else pending
+                letters.append(shifted(letter, pending, alphabet) if forward else letter)
+                pending = 0 if forward and letter in alphabet else pending
         read.append("".join(letters))
     return read
 
@@ -119,13 +124,13 @@ def strokes():
     for t in tokens():
         if t.locus == "P":
             lines.setdefault((t.folio, t.line), []).append(t.word)
-    for name, (shifters, forward, *front) in STROKE_KEYS.items():
-        silent_front = front[0] if front else ""
+    for name, key in STROKE_KEYS.items():
+        shifters, forward, silent_front, alphabet = key + ("", ISIDORE_LATIN)[len(key) - 2:]
         for direction, turn in (("forwards", lambda w: w), ("each word backwards", lambda w: w[::-1])):
             print(f"\n### {name}, {direction}")
             for folio, _ in SAMPLES:
                 for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
-                    read = stroke_line([turn(w).removeprefix(silent_front) for w in line], shifters, forward)
+                    read = stroke_line([turn(w).removeprefix(silent_front) for w in line], shifters, forward, alphabet)
                     print(f"  {page}.{number:<3} {' '.join(read)}\n  {'':8}{''.join(read).lower()}")
 
 

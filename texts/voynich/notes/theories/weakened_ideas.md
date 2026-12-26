@@ -451,4 +451,6 @@ Strokes on the sign after them, a shift left at a word's end carried into the ne
 
 - Gallows as shifts too (k t p f = 1 2 3 4 letters back, carried on), word-initial o silent: the OF- clumps go, but f3r reads "STNC TOC BAG ORAG TAG", f78r "OUS OUS BAA OUS OUS". Gallows as shifts kill the letters they stood for and help nothing.  
 
+- Shift in Augustus' full 23-letter alphabet (H, K, Q, X, Y, Z between the ring letters) instead of Isidore's 17: three variants, nearly the same output, f3r "STNC TOC BAG OMTAG TAG", f78r "OFAS NAS MTAS OMAC". The new letters (OHBS, OFZS, NZB) only make it worse.  
+
 Weakened, not ruled out: only the endings come close, and the one-back shift alone does that. Next near misses: the shift may count along the ring signs instead of the Latin alphabet, or the gallows may need their own shift.  
