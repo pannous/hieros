@@ -1,0 +1,216 @@
+# Statistics of signs and words (already measured, do not count again)  
+Summary: facts.md; Chinese: ../chinese.md and chinese_facts.md; cipher: cipher_facts.md  
+
+How much a word tells about the next one (above chance inside the page, `probes/free_spellings.py`): Voynich A 0.05 bits, B 0.11; after the best merging of signs 0.15 and 0.27. Latin syllables 1.0, Bavarian syllables 0.8, Latin whole words 0.16, Bavarian whole words 0.44.  
+
+## Script and text  
+- left to right; ~170,000 glyphs; 37,919 word tokens, 8,114 types (EVA counts vary with transcription)  
+- core inventory ~20–25 glyphs + a few dozen rare ones, many hapax  
+- four gallows f p k t (+ pedestalled cfh cph ckh cth), ascending above the line  
+- word length almost always 2–10 glyphs; binomial-like length distribution  
+- Zipf's law holds; ~10 bits per word; second-order conditional entropy h2 ≈ 2 (natural languages 3–4)  
+- words repeat up to 5× in a row! ~1,000 labels, rarely repeated, sometimes repeated over different topics, rarely found near their own label in the running text  
+- no obvious punctuation  
+- strong positional rules (this corpus, probes/ring_sign_profile.py):  
+  EVA q 99% word-initial; y 87% final; m 95% final; r 75% final; l 54% final; k t 84–88% medial; c never final  
+- line is a unit (Currier 1976): line-initial/-final glyph counts differ from mid-line; S/Z-initial words ~0.1× expected at line start; one glyph (m) 85% line-final; no repeated phrase runs across a line break; first word of a line ~1 glyph longer (Vogt 2012)  
+- line-final m/g is a line-wrap effect in language B: 22.2% of B lines that continue the paragraph end in m/g vs 8.4% of paragraph-final lines (ZL 3b, 479 paragraph ends; Bouchard Round 7, matched panels: 24.6% vs 8.4%)  
+- within a line, a word after -n starts with o/qo 36.4% of the time, after -l 27.0% (our corpus; Bouchard Round 7: same sign on all 13 comparable sheets)  
+- unreliable space before a-: a lone s 󿐊 / r 󿐃 is mostly the detached first sign of the next word. Recipes: lone s → i-run word 19/34 = 56 %, lone r 19/40 = 48 % (average 20 %; 0 of 1000 paragraph shuffles reach it; herbal s 28 % vs 16 %, p < 0.001). saiin / raiin stand as one word 37× / 41× vs split "s aiin" 12× / "r aiin" 13×; after lone s/r the next word starts with a 62–65 % (all words 9 %); after -r words (or, ar) 47–55 % (probes/recipe_weights.py --units, 2026-12-25)  
+- soft and hard word ends: of adjacent pairs whose joined form also occurs as one word, after -r/-s/-l/-o 40–56 % before a-/k-/d-/l- (o|r 57 %, s|a 47 %, o|l 46 %, r|a 43 %, l|k 42 %), after -y/-n only 7–12 % (y|k 12 %, n|y 7 %). Commonest: s aiin 58× apart vs saiin 122×, or aiin 54× vs oraiin 31×, ol shedy 24× vs olshedy 22×. Cutting the text only after -y/-n/-m gives units of mean 7.9 signs, 10,122 types vs 10,505 (words shuffled first) and 11,591 (random cuts) (probes/space_reliability.py, 2026-12-25)  
+- across a line break the -y → qo- word coupling (Z = +344 within line) vanishes (Z = +0.07) (arXiv 2612.17262)  
+- trigram repetition 1.2% vs 23% in a genre-matched medieval herbal (anomaly audit)  
+- a bigram chain on the vocabulary regenerates 28.8% of word types vs 3.5–6.6% for matched natural languages (anomaly audit)  
+
+## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py)  
+- totals: daiin 848, ol 559, chedy 508, aiin 500, or 396, qokeedy 307, qokedy 276, qokaiin 266, dain 216, otedy 163, okedy 119, ain 118  
+- daiin thins out from A to B: herbal A 1 word in 21, pharma A 1 in 27, herbal B 1 in 47, bio B 1 in 85, stars B 1 in 91 (Zandbergen)  
+- B marker words: chedy 498× in B, 1× in A; okedy 114× in B, 0× in A; bigram ed 40.4 vs 0.57 per 1000 glyphs (~70×); lk 8.2 vs 0.7 (~12×)  
+- qo- starts 14% of words overall but only 1.2% on the zodiac pages (Pelling)  
+- gallows frequency k > t > p > f (11093, 6998, 1675, 501 incl. bench forms); bench forms ckh 902, cth 921, cph 213, cfh 73  
+- e after gallows: te 1873, ke 4015, but pe 13 and fe 4 (Stolfi)  
+- m follows a or o in 92% of cases (985/1071); g is word-final in 91% (145/159) (Stolfi)  
+- q is word-initial in 99.4% (33 exceptions in 5432) (Stolfi)  
+- x 41×, eeee 8×, deedy 5× (rare forms; counts vary by transcription)  
+- line-initial words in quire 20: sain 79%, saiin 74%, sar 67%, dair 41%, dain 41%, daiin 40%, dar 30% of their occurrences (~11% expected) (agnosticvoynich)  
+- paragraphs (ZL 3b): 740; 615 (83%) open with a gallows; 372 (50%) opening words occur nowhere else  
+- quire 20: 285 paragraphs, 251 open with a gallows (p 155, t 61, k 20, f 15); 55% of those words are unique in the manuscript (agnosticvoynich: 58/26/9/7%, 57%)  
+- word inventory under variant merges (ZL 3b running text, probes/variant_merge.py): raw 7,537 types, 147 / 1,441 / 4,106 types cover 50 / 80 / 90%; after sh=ch, e-runs, i-runs, f=k p=t, cKh=K, dropping paragraph-initial gallows: 5,491 types, 80 / 618 / 2,060; adding qo-=o- and a=o: 4,592 types, 50 / 378 / 1,304  
+- 38% of the hapax (1,419 of 3,781 after plausible merges) split into two of the 500 commonest words; shuffled-glyph control 1%  
+- Currier A and B share most of their vocabulary (ZL 3b, after plausible merges): 73.7% of B tokens are words that also occur in A; mixing equal A and B samples adds only +6.7% distinct words (B|B control 0%); per 5,000 tokens A has 1,586 types, B 1,314 (A is the more varied one); B's frequent B-only words are all -edy (qokedy, otedy, okedy, lchedy, qotedy, kedy)  
+- lines made of a single glyph: f66r 31, f49v 26, f76r 9, f75v 6, f69r 5, f1r 3 (plus the f57v ring)  
+- zodiac labels repeat within one ring: okaly and okal 2× on f72r2, otaly 2× on f73r, oteody and ykey 2× on f73v  
+- star labels: f68r1 29 (all stars labelled), f68r2 24, f68r3 12 label lines  
+- label words recur as labels in other sections at ~3× frequency-matched chance, whatever the source diagram (f67r1 ×3.5, f68r stars ×2.8, zodiac ×3.3, bio ×2.8, into pharma labels; probes/label_reuse.py, ZL 3b); herbal pages have almost no labels (37 tokens, 26 of them the f49v column)  
+- otoky: f67r1 sector label, f88r label, f99v label (ZL 3b)  
+- ykeeody (v101 9hcco89; ZL f102v1 reads yk[ee:ch]ody) 12×: f67r1 sector label 9, f73v zodiac label, f68v2 circle, f102v1 paragraph start, herbal f41v f48r, f58v ×2, f66r ×2, f69v, f86v3  
+
+## Typical words of each section → [section_words.md](section_words.md)  
+- published tf-idf and keyword lists (Adelaide 2014, Montemurro & Zanette, Amancio, Bloem, Sterneck, Zandbergen, Stolfi), downloaded and compared with our own, which holds language A/B fixed  
+- bath qol 󿐝󿐔󿐚 sol 󿐊󿐔󿐚 olkain 󿐔󿐚󿐢󿐐󿐀󿐁 qokain 󿐝󿐔󿐢󿐐󿐀󿐁; stars cheo 󿐌󿐏󿐆󿐔 lkeey 󿐚󿐢󿐆󿐆󿐗 lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁; pharma okeol 󿐔󿐢󿐆󿐔󿐚 qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗; herbal A cthor 󿐌󿐣󿐏󿐔󿐃 cthy 󿐌󿐣󿐏󿐗 qotchy 󿐝󿐔󿐣󿐌󿐏󿐗; herbal B kchdy 󿐢󿐌󿐏󿐉󿐗 chdy 󿐌󿐏󿐉󿐗  
+- qol 󿐝󿐔󿐚: 16.3 per 1000 words in the bath pages, 0.4 on herbal pages by the same hand, 2.2 in the stars; the next word starts with ch 󿐌󿐏 / sh 󿐊󿐏 in 48 % of cases (22 % expected)  
+
+## Gallows variants in v101 (probes/gallows_variants.py)  
+- v101 does not split EVA k: 96.6 % is v101 h (k 1.8 %, W 1.0 %); EVA t is 98.2 % v101 k. Nobody has transcribed a k shape distinction; finding one needs measurements on the scans  
+- v101 splits the plumed gallows: EVA p = g 57 % / j 41 %, EVA f = f 51 % / u 36 % / w 10 %. The split is positional, not by hand (all hands use both): g is in a line-first word 43 % of the time (j 9 %), f 22 % (u 6 %). An initial/ornamental form against a running form, not evidence of two sounds  
+
+## p words on paragraph-first lines (2026-12-21)  
+- 73 % of words with p 󿐡 stand on paragraph-first lines. Of the p-words that open a paragraph, 56 % are p 󿐡 + a common word (pchor 󿐡󿐌󿐏󿐔󿐃 = p + chor 198×, pshol 󿐡󿐊󿐏󿐔󿐚 = p + shol 175×, paiin 󿐡󿐐󿐀󿐀󿐁 = p + aiin 496×); elsewhere 79 %  
+
+## l 󿐚 / r 󿐃 as final letters (syllable_ideas.py D, 2026-12-21)  
+- Final l/r minimal pairs (22 with both words ≥ 30×) sit at median 0.37 on a per-pair scale (1 = each word with itself, 0 = with words of the same frequency): mostly different words (ol/or 0.21, sal/sar 0.09, okal/okar 0.25), some interchangeable (chol/chor 1.00, cheol/cheor 1.18, dal/dar 0.90). e/ee pairs by contrast sit at 0.83  
+- Which vowel comes before final l/r: after a, r is 57 %; after o, 40 %; after eo, 33 %; after ai, 96 %; after i, 93 %. The common vowels take both marks, so the l/r choice is not set by the vowel. -air/-iir (624 words) are the r-twins of -ain/-iin.  
+
+## Prefixes in labels and in running text (2026-12-21)  
+The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two signs.  
+
+| where | o- | qo- | none |  
+|---|---|---|---|  
+| running text | 17.5 % | 15.7 % | 67 % |  
+| circle text on the sky pages | 30 % | 4.6 % | 65 % |  
+| labels on the sky pages | 50 % | 1.9 % | 48 % |  
+| labels on other pages | 42 % | 1.7 % | 56 % |  
+| first word of a paragraph | 4 % | 3.5 % | 92 % |  
+
+Labels take o- more than running text does, and almost never take qo-.  
+
+## The prefix follows the ending before it (2026-12-24, probes/minimal_pairs.py, minimal_pairs_slots.out)  
+qo- 󿐝󿐔, o- 󿐔, y- 󿐗 and no prefix, before one and the same stem, on the same pages. Strength of the link in standard deviations above chance:  
+
+| pair of forms | with the word before | with the word after |  
+|---|---|---|  
+| qo- / o- | 119 | 2.5 |  
+| o- / none | 56 | 3.5 |  
+| qo- / none | 56 | 2.8 |  
+| y- / none | 29 | 2.7 |  
+
+- Before k/t stems in Currier B: after -y 󿐗 qo- 52 %, after -n 󿐁 o- 60 %, after -r 󿐃 o- 54 %, after -l 󿐚 no prefix 33 % and o- 29 %, after -o 󿐔 l- 45 %. Currier A has the same rule, weaker.  
+- It is a strong preference, not a law: the likeliest form takes 45 to 60 %.  
+- It works inside the line only: +0.205 bits there, +0.017 across the line break (A: +0.120, none). The published -y → qo- result agrees (arXiv 2612.17262).  
+- For comparison of words, the forms therefore count as one word: qokaiin, okaiin, ykaiin, kaiin = stem kaiin. Half of the running text is then 77 words instead of 141.  
+- Proven is the dependence on the word before. That the prefix is an article "the" is a reading of it (beliefs.md); a joining sound or a joining sign without meaning would give the same table.  
+- Best tested before k and t. Before d, l, r, ch, sh the same dependence is seen with fewer words; before p, f and the benched gallows there are too few pairs to tell.  
+- In the scripts: `voynich_corpus.stem_tokens()` and `stem()`; the written forms stay in `tokens()`.  
+
+## Words before stems that take o- (2026-12-21)  
+For each word below, the table looks at the unprefixed word that follows it on the same line and measures how often that word's stem carries o- 󿐔 elsewhere. The average over all unprefixed words is 6.8 %.  
+
+| word before | how often the next stem carries o- elsewhere | next word itself carries o- |  
+|---|---|---|  
+| a detached o 󿐔 | 16.3 % | 1.7 % |  
+| y 󿐗 | 14.8 % | |  
+| al 󿐐󿐚 | 11.3 % | 16.7 % (baseline 19.6 %) |  
+| dal | 4.7 % | |  
+| ar 󿐐󿐃 | 3.1 % | |  
+| dar | 3.0 % | |  
+| s | 2.4 % | |  
+| aiin | 2.0 % | |  
+
+A detached o behaves like the prefix written apart: its stems are o-stems and the next word almost never repeats o-. Some cases may be spacing in the transcription (o l 25×). al leans the same way, but more weakly.  
+
+## First sign after each prefix (2026-12-21)  
+Share of each row:  
+
+| prefix | k | t | ch | sh | l | d | words |  
+|---|---|---|---|---|---|---|---|  
+| o- 󿐔 | 33 % | 32 % | 1 % | 0 % | 14 % | 3 % | 7496 |  
+| y- 󿐗 | 37 % | 30 % | 13 % | 5 % | 0 % | 4 % | 1564 |  
+| qo- 󿐝󿐔 | 62 % | 22 % | 0 % | 0 % | 2 % | 2 % | 4991 |  
+| none | 5 % | 4 % | 25 % | 13 % | 6 % | 15 % | 24204 |  
+
+o- and y- split the stems: y- goes before ch/sh, o- before l. Both go before k/t. qo- prefers k.  
+
+## Rare signs as variants (2026-12-21)  
+Test: put a common sign in place of the rare one and count how many of the resulting words exist (at least 2 tokens); then compare where in the word the two signs stand (word start, middle, end).  
+
+| rare sign | n | start/mid/end | best common sign | words exist | position match | examples |  
+|---|---|---|---|---|---|---|  
+| b 󿐈 | 15 | 0/13/87 % | y 󿐗 | 73 % | 90 % | oleeeb → oleeey, oteeeb → oteeey |  
+| u 󿐑 | 9 | 11/0/89 % | y 󿐗 | 50 % | 95 % | du → dy, teedu → teedy |  
+| g 󿐋 | 154 | 10/8/81 % | y 󿐗 (r 󿐃 next) | 34 % | 97 % | dairg → dairy, chag → char |  
+| j 󿐂 | 14 | 14/57/29 % | d 󿐉 (also l, r) | 21 % | 76 % | chetejy → chetedy, cheojam → cheodam |  
+| x 󿐜 | 41 | 51/29/20 % | s 󿐊 (also l, d) | 27 % | 91 % | xor → sor, xol → sol, xar → sar |  
+| v 󿐛 | 15 | 73/0/27 % | s 󿐊 | 29 % | 75 % | vor → sor; 8 of the 15 stand alone |  
+| z 󿐞 | 9 | 22/67/11 % | o or d | ≤ 33 % | | undecided |  
+
+- m 󿐄 (94 % at the end) swaps with r and l in existing words (am/ar/al 70 % and 68 %). n 󿐁 swaps with r (daiin/daiir 59 %). Both are endings.  
+- i 󿐀 is never at the start or end: it is a stroke inside in/iin/ir.  
+- The user's radical table had already paired b with y, put g and j in the d row (γ), and put x in the ζ slot (σ ≈ ζ).  
+
+## What a line-final -am 󿐐󿐄 stands for (2026-12-21)  
+- 74 % of the -am words stand at the line end.  
+- Their stems, found in the middle of a line, end like every other word there:  
+
+  | ending | stems of line-final -am words | all mid-line words |  
+  |---|---|---|  
+  | -aiin | 36 % | 33 % |  
+  | -ar | 23 % | 25 % |  
+  | -al | 18 % | 18 % |  
+  | -ain | 12 % | 14 % |  
+
+- The endings written with extra i-strokes are slightly favoured: -aiiin ×1.66, -aiir ×1.48, -air ×1.27.  
+- So -am is a general line-end shorthand for 'a + coda', not a specific -m; it saves most where the i-strokes would have been longest.  
+- If -am = -aiin (ian), then ajam 󿐐󿐂󿐐󿐄 / cheojam may read m·ian rather than mam, and the m…m objection to j = m falls away. j is still too rare (13 tokens) to be the common m-.  
+
+## Benched gallows against plain gallows (2026-12-21)  
+- What follows each gallows:  
+
+  | gallows | a | ee | y |  
+  |---|---|---|---|  
+  | plain k / t | 27–31 % | 14–22 % | 8 % |  
+  | benched ckh / cth | 4–7 % | 2–3 % | 39–49 % |  
+
+  Benched forms are mostly followed directly by the ending y (cthy, ckhy). They seldom take a or ee, as if the bench already holds the vowel. They do not prefer an i-like vowel, so they are not palatalized k/t (Mandarin j/q).  
+
+## ch 󿐌󿐏 as aspiration (2026-12-21)  
+- p 󿐡 is followed directly by ch in 52 % of cases, f 󿐠 in 45 %, t in 16 %, k in 10 %. pch/kch/tch would then be the written-out aspirates, and the benched cph/ckh/cth the same as ligatures.  
+
+## Where each sign stands in the word (2026-12-22, probes/onset_permutations.py)  
+- Position, the coarse sense, after the prefix:  
+
+| sign | start | middle | end |  
+|---|---|---|---|  
+| k 󿐢 / t 󿐣 / p 󿐡 / f 󿐠 | 67 / 75 / 75 / 59 % | 23–36 % | 1–4 % |  
+| ckh cth cph cfh | 33–66 % | 34–66 % | 0 % |  
+| ch 󿐌󿐏 / sh 󿐊󿐏 | 55 / 71 % | 45 / 29 % | 0 % |  
+| d 󿐉 | 30 % | 66 % | 4 % |  
+| s 󿐊 / l 󿐚 / r 󿐃 | 48 / 31 / 15 % | 15–22 % | 37 / 47 / 69 % |  
+| y 󿐗 / m 󿐄 / iin 󿐀󿐀󿐁 | 11 / 3 / 1 % | 3–5 % | 84 / 92 / 96 % |  
+
+  The stops (gallows, ch, sh) almost never end a word; the endings are y, m, iin/in, r, l and partly s.  
+
+## Function words from structure alone (2026-12-22, probes/function_words.py; user: treat it as an unknown language)  
+Language-blind: frequent words clustered by their left and right neighbours only (12 classes), evenness over pages (Gries' DP, 0 = spread like the text), share at line start/end. Calibrated on Caesar and 西遊記 (characters as words, clauses as lines).  
+- Calibration: the clusters find grammar unaided. Latin: prepositions (in ad ex ab de a per pro inter sub), conjunctions (et cum atque ut neque aut), case classes. Chinese: pronouns/adverbs (不 我 他 你 也 又 就), numerals (一 那 個 這 三 兩), verbs and coverbs (是 有 見 在 與 將 把 和 為), clause-final 了 來 去 (39–42 % clause-final).  
+- Voynich clusters are spelling families: qok- words (qokeey qokeedy qokain qokedy qokaiin qokal); ch/sh-edy/-ey with ol, dar (chedy shedy chey shey dal okaiin); short a-/o- words (aiin ar or al ain air); s o sar sain sol saiin; l-/k- words (l kaiin keedy lchey lkaiin). Two members of one class share their first two signs 2.39× as often as two random clustered words (Latin 1.62×, from inflected forms of one lemma). The context a Voynich word stands in follows its spelling more than in a language.  
+- No grammar class of short, unlike-looking, evenly spread words: the most even Voynich words (daiin, aiin, ol, chey, y; DP 0.36–0.39) are far less even than Latin in/ad/et/cum (0.12–0.20).  
+- Position candidates: dy 󿐉󿐗 ends 43 % of its lines (like Chinese clause-final 了/來/去); daiin 󿐉󿐐󿐀󿐀󿐁 starts 20 %, y 󿐗 25 %, o 󿐔 18 %; dal 21 % line-final.  
+- The 'joins likes' score (a word between two neighbours of one class, as "X and Y") fails on Latin itself (et 0.76), so it says nothing about an "and"; the high Voynich values for qok- words (1.6–2.8) only repeat that like follows like.  
+
+## ar and or as "and" (2026-12-21)  
+Running text, words between two neighbours on the same line. "Alike" means the two neighbours share their first two signs after a prefix.  
+
+| word | tokens | neighbours alike | line-final |  
+|---|---|---|---|  
+| ar 󿐐󿐃 | 299 | 5.0 % | 7 % |  
+| or 󿐔󿐃 | 305 | 8.2 % | 5 % |  
+| al 󿐐󿐚 | 183 | 10.4 % | 13 % |  
+| ol 󿐔󿐚 | 449 | 12.7 % | 8 % |  
+| dar | 185 | 7.6 % | 16 % |  
+| daiin | 482 | 13.1 % | 16 % |  
+| baseline | | 10.0 % | |  
+
+ar and or seldom end a line, as a connective would. They do not join look-alike words.  
+
+## Word boundaries and language fits, in short (details in chinese_facts.md)  
+- The last sign of a word predicts the first sign of the next by +0.178 bits above shuffled order; Tibetan syllables +0.123, Latin words +0.037, Chinese read in Hakka +0.011. Within the line only.  
+- A one-unit-one-letter key fitted on odd pages and judged on even pages (probes/key_fit.py) identifies every disguised calibration text, but for the Voynich no language wins: Latin, Arabic, Hebrew and five Chinese readings lie within 0.25 bits, and the best leaves 1.26 bits unexplained. Simple substitution into any tested language does not fit; the row's profile looks like the alphabetic texts, not like Chinese.  
+- Under the Chinese key no two-word Chinese term occurs (主治, 北斗, 太陽 … 0-5 times).  
+
+## Findings 2026-12-23 to 12-25, in short  
+- Which signs can be joined (frame test: does the word still choose between the two signs once both neighbours and the kind of page are fixed; probes/gallows_frames.py, partner): f/p no (0.00, one letter in two forms, chosen by the sign before); r/s 0.10 and a/o inside words 0.10 almost only by their neighbours; ee/eee 0.11, final l/r 0.12, e/ee 0.13; ch/sh 0.18, in/iin 0.20 and k/t 0.21 (control) are separate. Caveat: two real letters that rarely meet the same neighbours look the same. in/iin go with the word start (in 51 % after qoka-, 21 % after da-).  
+- The prefix is not a free filler (probes/prefix_drop.py): beside the previous ending (0.065 bits) it also depends on its own word. On k/t words with the ending and page fixed: +0.027 bits for k against t, +0.036 for the rest of the word, +0.010 for in/iin. Fits an article that changes form with the next sound.  
+- h 󿐏 is always joined (99.7 %), like Isidore's H "pro sola aspiratione … aspiratio putatur esse, non littera" (Etym. I.4.11). Isidore's 17 "legitimae" = A B C D E F G I L M N O P R S T U (18.md). Reading the benches as H in a substitution scored worse (theories/weakened_ideas.md).  
+- f/p swap: p→f 14 % vs k→f 7 %, f→p 36 % vs k→p 12 % existing words (probes/gallows_swap.py); on paragraph-first lines the p→f lead vanishes. Long j for i is the medieval model of one letter in two shapes, but i/j depends on position and the sign after, f/p on the sign before.  
+- Period ciphers (Alberti, Simonetta, Lavinde) used nulls, syllable and word signs and key-change capitals, none chosen by the previous word's ending (cipher_facts.md).  
+

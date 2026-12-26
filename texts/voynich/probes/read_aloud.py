@@ -31,7 +31,7 @@ ONSETS = {"k": PLAIN_AFFRICATE_OR_K, "t": "t", "p": "p", "f": "f", "d": NASAL_ON
           "y": "ŋ", "ckh": "kʰ", "cth": "tʰ", "cph": "pʰ", "cfh": "pʰ"}  # benched = aspirated (user 2026-12-21)
 FINAL_Y = "ⁿ"  # a nasal ending, as in oteey 天 tʰẽ and 三 sã (user 2026-12-23; was iᵝ)
 FINAL_Y_VOWEL = "i"  # spoken before ⁿ when y follows a consonant: sy = Siⁿ
-# final l/r by dialect key (user 2026-12-21; facts.md → Coda variants): normal = Mandarin, open ending + tone/length mark
+# final l/r by dialect key (user 2026-12-21; statistics.md → Coda variants): normal = Mandarin, open ending + tone/length mark
 # (coda fit 0.038); south = Cantonese/Tang, l the entering stop -t/-k as in Sino-Korean -l < -t, r open (≈ 0.10)
 FINAL_LR = {"normal": {"l": "ˡ", "r": "ʳ"}, "south": {"l": "ᵗ", "r": "ʳ"}}
 CODAS = {"dy": "ng", "d": NASAL_ONSET, "iin": "n", "in": "n", "m": "m", **FINAL_LR["normal"], "y": FINAL_Y}
@@ -94,7 +94,7 @@ def ipa(word):
 # every other long word is read as Chinese syllables. Seed: the zodiac and star names argued in notes/beliefs.md.
 LOANS = {"okary", "oteesed", "orchey", "osarsheeeo", "odairan", "otair", "otalef", "okeos"}
 FOREIGN_MARKS = "‹›"
-# rare signs read as variants of common ones (substitution + position test, 2026-12-21; facts.md → Rare signs as variants)
+# rare signs read as variants of common ones (substitution + position test, 2026-12-21; statistics.md → Rare signs as variants)
 VARIANT_SIGNS = str.maketrans({"b": "y", "u": "y", "j": "d", "x": "s"})
 WORD_INITIAL_ONLY = {"y"}  # y opens a syllable only at the word start
 LOAN_ENDINGS = {"y": "b", "l": "l", "r": "r"}  # inside a loan the last sign is a consonant: okary = ʿaqrab, alef, sartan

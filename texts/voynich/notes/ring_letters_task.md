@@ -4,7 +4,7 @@
 ## Read first  
 - `notes/theories/seventeen_europe.md`: the whole current idea, with tables and sources (most important)  
 - `notes/theories/f57v_dial.md`: shapes of each sign from the scan, slots 10, 13, 14, 17 in detail, the layout of the page  
-- `notes/facts.md` → "f57v ring"; `number_abc_mapping.txt` (the user's own tentative letter values, read only)  
+- `notes/f57v_ring.md`; `number_abc_mapping.txt` (the user's own tentative letter values, read only)  
 - `notes/theories/f49v_numerals.md`, `notes/theories/f57v_f66r_link.md`: the other two sign lists  
 - `AGENTS.md` and, in the notes folder, how findings are filed  
 

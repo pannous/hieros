@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Night shift: is "the ending of one word influences the beginning of the next" (notes/facts.md: +0.178 bits above
+"""Night shift: is "the ending of one word influences the beginning of the next" (notes/statistics.md: +0.178 bits above
 shuffled order, Latin words +0.037) simply what happens when spaces are put into a running stream at places that are
 not word boundaries? Cutting a stream splits natural letter pairs, so the sign before a space should predict the sign
 after it. Measured the same way for: Voynich lines; Latin prose with its own spaces and with spaces at random; spelled

@@ -7,7 +7,7 @@ Plain, short sentences. No statistics jargon, no abbreviations of your own. Ever
 ## Read first  
 - `17.md`: the user's own current table (read only). Their judgements there count more than ours  
 - `notes/theories/seventeen_europe.md` and `notes/theories/letter_mysticism.md`  
-- `notes/facts.md`, section "f57v ring"; `number_abc_mapping.txt` (read only)  
+- `notes/f57v_ring.md`; `number_abc_mapping.txt` (read only)  
 - `probes/ring_mapping.py` (tables, HOMES, `--sample`), `probes/ring_sample.out`, `probes/ring_latin_hits.py` + `.out`  
 
 ## What we have  

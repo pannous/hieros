@@ -102,7 +102,7 @@ def page_order_lists(words):
             "other topic of the same language (log-odds of relative frequencies, in z; some topics are alike); the smallest gap, against the most similar topic, beside it: "
             f"high in both = unique to the topic. At least {MIN_COUNT} times on {MIN_PAGES} pages. "
             "Candidates from probes/homonyms.py (all uncertain, best lead first; ✗ = the ending disagrees). "
-            "The forms with qo-, o-, y- and without are counted as one word, shown by its stem (facts.md → The prefix follows the ending before it). EVA and glyphs are cut (·) between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' stronger candidates. "
+            "The forms with qo-, o-, y- and without are counted as one word, shown by its stem (statistics.md → The prefix follows the ending before it). EVA and glyphs are cut (·) between full syllables; a bare consonant stays joined. A word without candidates shows its syllables' stronger candidates. "
             "The paper's topic clusters: topic-clusters.md.", ""]
     for topic, (own, rows, pages) in topic_gaps(words).items():
         print(f"{topic} ({own.total()} words, {pages} pages)")

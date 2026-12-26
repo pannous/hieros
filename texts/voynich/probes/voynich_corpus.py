@@ -27,7 +27,7 @@ INLINE_COMMENT = re.compile(r"<[^>]*>")
 ALTERNATIVE = re.compile(r"\[([^:\]]*):[^\]]*\]")  # keep the first reading of [a:b]
 WORD_SPLIT = re.compile(r"[.,\s]+")
 GLYPH = re.compile(r"@\d+;|.")
-# qo-, o-, y- are chosen by the ending of the word before and leave the word after unchanged: forms of one word (notes/facts.md → The prefix follows
+# qo-, o-, y- are chosen by the ending of the word before and leave the word after unchanged: forms of one word (notes/statistics.md → The prefix follows
 # the ending before it). Only before a consonant sign, with at least one more sign after it: ol, or, oaiin stay whole
 PREFIX = re.compile(r"^(qo|o|y)(?=[ktpfcsdlr].)")
 

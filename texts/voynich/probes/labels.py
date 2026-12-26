@@ -18,7 +18,7 @@ KINDS = {"Lz": "zodiac nymph labels", "Ls": "star labels", "La": "astronomical l
          "Lc": "jar labels (pharma)", "Ln": "nymph labels (bath pages)", "Lt": "tube and pool labels (bath pages)",
          "L0": "other labels", "Lx": "labels outside the drawing"}
 TWELVE = [("f67r1", "Ri"), ("f67r2", "Ls"), ("f67v1", "L0"), ("f68v2", "Ro")]  # the 12-item lists
-# later hand, Latin script, in the zodiac centres (facts.md → Non-Voynich writing), by sign
+# later hand, Latin script, in the zodiac centres (manuscript.md → Non-Voynich writing), by sign
 LATIN_MONTHS = {"pisces": "mars", "aries": "aberil", "taurus": "may", "gemini": "jong", "cancer": "iollet",
                 "leo": "augst", "virgo": "septe(m)b(r)", "libra": "octe(m)bre", "scorpio": "nove(m)bre",
                 "sagittarius": "decebre"}

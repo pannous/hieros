@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Follow-up of the fact 'lone s / r is the detached first sign of the next word' (notes/facts.md): which word spaces
+"""Follow-up of the fact 'lone s / r is the detached first sign of the next word' (notes/statistics.md): which word spaces
 are unreliable? For every adjacent pair a b on a line whose joined form ab also occurs as a word, count split against
 joined. Summed by junction (last sign of a | first sign of b) and by the first word, against the junction's
 expectation; also where on the line the split forms stand, and how the vocabulary shrinks when the unreliable spaces

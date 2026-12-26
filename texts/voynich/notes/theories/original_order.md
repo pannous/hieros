@@ -1,7 +1,7 @@
 # Original leaf order (order without binding)  
-State 2026-12-21. Web sources checked this day; own tests: probes/bifolio_order.py. Physical traces: facts.md → Binding order.  
+State 2026-12-21. Web sources checked this day; own tests: probes/bifolio_order.py. Physical traces: manuscript.md → Binding order.  
 
-Pages per sheet (bifolio table): facts.md → Bifolios.  
+Pages per sheet (bifolio table): binding.md → Bifolios.  
 Viewer: local clone of Voynich Viewer (github.com/writtenbyalina/voynichviewer; no licence → local use only) in texts/voynich/voynichviewer (git-ignored), branch local-annotations: our order "uruk" and our sheet notes (source UE) in data/orders.json; served by `python3 -m http.server 8408` there, open http://127.0.0.1:8408/#read/uruk/f57v  
 
 ## Known (physical)  

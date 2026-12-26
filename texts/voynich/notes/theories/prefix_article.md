@@ -4,7 +4,7 @@ What we have measured:
 - The stem predicts the prefix (0.40 of 1.24 bits); the context predicts it only a little.  
 - o- and qo- share 86 % of their stems.  
 - qo- follows a -dy word in 24 % of cases.  
-- Labels take o- (42–50 %) but almost never qo- (under 2 %); facts.md → Prefixes in labels.  
+- Labels take o- (42–50 %) but almost never qo- (under 2 %); statistics.md → Prefixes in labels.  
 
 The candidates are listed from the closest fit:  
 
@@ -43,7 +43,7 @@ Tests that would separate them:
 So there may be two layers: in labels o- = al- (Arabic names, fused); in running text o- = 一 yi or a classifier (Chinese grammar).  
 
 ## Languages where the word before shapes the article (2026-12-24, from memory, not tested on the text)  
-Our prefix follows the ending of the word before (facts.md → The prefix follows the ending before it), only inside the line.  
+Our prefix follows the ending of the word before (statistics.md → The prefix follows the ending before it), only inside the line.  
 - **Old Italian, 13th-15th century (Gröber's law):** il / 'l after a vowel, lo after a consonant and at the start of a verse or sentence: vedere il, but per lo, messer lo re. Closest in time and place, and it has a rule for the start of a unit.  
 - Old Occitan, Catalan: lo becomes 'l after a vowel (no'l, que'l).  
 - Galician, Old Portuguese: o becomes lo after -r and -s (come-lo, todo-los), no after a nasal.  

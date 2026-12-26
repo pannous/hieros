@@ -94,7 +94,7 @@ Yale scan https://collections.library.yale.edu/iiif/2/1006277/full/full/0/defaul
 - The last o of line 4 is a clear, separate, closed ring, larger than the o before nim, with two specks above it (perhaps ö).  
 
 ## The "secret name for God" and the number system (U asked, 2026-12-26)  
-- **anchiton oladabas** comes from the books of holy names (facts.md → The books of holy names): no. 53 of 100 names of God, the one who set sun, moon and stars.  
+- **anchiton oladabas** comes from the books of holy names (holy_names.md → The books of holy names): no. 53 of 100 names of God, the one who set sun, moon and stars.  
 - **ahia** may be a second name of God: Ehyeh אהיה, "I am" (Exodus 3:14). Latin magic writes it eye, eya, haya. (C) The picture says only "holy?", and other readers see abia, so this is a candidate.  
 - Link to our numbers, weak:  
   - Ehyeh = 1 + 5 + 10 + 5 = 21. The innermost ring of f57v opens 󿐔 󿐛 = 1 5, the first half of it, but goes on 2 4 8, not 10 5.  
