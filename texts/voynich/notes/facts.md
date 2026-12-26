@@ -158,6 +158,8 @@ Each piece below is independent; together they narrow the place to the Alpine ba
 - qol 󿐝󿐔󿐚: 16.3 per 1000 words in the bath pages, 0.4 on herbal pages by the same hand, 2.2 in the stars; the next word starts with ch 󿐌󿐏 / sh 󿐊󿐏 in 48 % of cases (22 % expected)  
 
 ## Languages and hands  
+- **Working rule (user, 2026-12-26): every comparison with German starts with the old Bavarian dialect** (Bavarian of the 14th-15th century, e.g. Megenberg); other German dialects and standard Middle High German come after it, modern German last.  
+  - Fits f116v: p written for b in "pox" (Bock) and "palsen" (Balsam) is a Bavarian habit, though Alemannic scribes also have it.  
 - Currier: two statistical "languages" A and B, correlated with hand and section  
 - Davis 2020 (shape of k, DigiPal/Archetype): 5 scribes; hand 1 = language A (herbal A, pharmaceutical); hands 2, 3 = language B; hands alternate by bifolio; only 57|66 (hands 1+5) and 85|86 (2+4) are mixed  
 - topic models (Sterneck, Polish, Bowern 2021): topics cluster with hands; astrological section clusters with hand 4  

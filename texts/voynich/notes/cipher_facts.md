@@ -10,7 +10,7 @@ This says nothing against the f57v ring as a key. The open question is **how it 
 - Read a few paragraphs by eye after every test; the eye may see what the score misses.  
 - List candidates first; chance only as a side note. One failed test = weakened, never rejected.  
 - Every reading must be something a scribe could write fluently over 200 pages: a small key learned by heart, no counting or tables per letter.  
-- Target languages: Latin (good or bad), Bavarian / Middle High German; Hebrew unlikely.  
+- Target languages: Latin (good or bad), German; Hebrew unlikely. For German always compare with old Bavarian first (user, 2026-12-26; facts.md, Languages and hands).  
 
 ## The hard lead: the f57v ring = Isidore's 17 letters  
 - One ring: 17 single signs, written 4 times: 󿐔 󿐚 󿐉 󿐃 󿐛 󿐜 󿐢 󿐄 󿐠/󿐡 󿑩 󿐣 󿐃 󿑪 󿑫 󿐗 󿐅/󿐌 󿑀 (EVA o l d r v x k m f/p @169v t r @170 @171 y c @172).  
