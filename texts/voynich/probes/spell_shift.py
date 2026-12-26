@@ -43,11 +43,16 @@ def costs(spells):
     return {(a, b): -math.log2((pairs[a, b] + PSEUDO * plain[b]) / (first[a] + PSEUDO)) for a in "^" + LATIN for b in plain}
 
 
-def best_keys(cost, words, signs, rng):
-    """(bits, key) of every start, best first: swap letters, keep what helps, and less and less often what does not"""
-    pairs, found = letter_pairs(words), []
+def best_keys(cost, words, signs, rng, fixed=None):
+    """(bits, key) of every start, best first: swap letters, keep what helps, and less and less often what does not;
+    fixed = signs whose letter is given"""
+    pairs, found, fixed = letter_pairs(words), [], fixed or {}
+    held = {signs.index(s) for s in fixed}
     for _ in range(STARTS):
         letters = rng.sample(LATIN, len(LATIN))
+        for sign, letter in fixed.items():
+            i, j = signs.index(sign), letters.index(letter)
+            letters[i], letters[j] = letters[j], letters[i]
 
         def bits():
             key = dict(zip(signs, letters)) | {"^": "^", "$": "$"}
@@ -55,6 +60,8 @@ def best_keys(cost, words, signs, rng):
         now = bits()
         for step in range(STEPS):
             i, j = rng.randrange(len(signs)), rng.randrange(len(LATIN))
+            if i in held or j in held:
+                continue
             letters[i], letters[j] = letters[j], letters[i]
             new = bits()
             if new <= now or rng.random() < math.exp((now - new) / (.03 * (1 - step / STEPS) + 1e-6)):

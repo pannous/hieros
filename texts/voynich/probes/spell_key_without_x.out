@@ -1,0 +1,163 @@
+## Bits a letter against the spells; the lower the closer
+  3.542  nothing given                              o=a e=i y=e a=o d=c C=h k=r l=y r=x t=l q=v S=p N=n s=m h=d c=f M=s p=t i=b m=g f=z n=q x=k
+  3.614  ring x = x                                 o=a e=i y=e a=o d=c C=h k=r l=y r=s t=l q=p S=m N=n s=t h=d c=f M=g p=b i=v m=z f=q n=k x=x
+  3.523  names of the Semiphoras only, ring x = x   o=a e=v y=e a=o d=l C=h k=c l=y r=s t=b q=z S=q N=n s=t h=i c=m M=g p=p i=r m=d f=f n=k x=x
+  5.208  every sign that looks Latin is that letter o=o e=a y=y a=e d=d C=v k=k l=l r=r t=t q=q S=b N=n s=s h=h c=c M=g p=p i=i m=m f=f n=z x=x
+  3.847  r = a                                      o=y e=o y=e a=i d=n C=m k=r l=s r=a t=l q=h S=p N=c s=z h=d c=f M=v p=g i=b m=t f=q n=k x=x
+  3.719  r = b                                      o=a e=i y=e a=o d=c C=h k=r l=y r=b t=l q=v S=p N=n s=m h=d c=f M=s p=t i=g m=z f=q n=k x=x
+  3.641  r = c                                      o=a e=i y=e a=o d=m C=h k=r l=y r=c t=l q=p S=g N=n s=v h=d c=f M=s p=t i=b m=z f=q n=k x=x
+  3.655  r = d                                      o=a e=v y=e a=o d=m C=h k=c l=y r=d t=l q=p S=q N=n s=t h=i c=f M=s p=b i=r m=g f=z n=k x=x
+  3.808  r = e                                      o=i e=v y=a a=o d=m C=h k=c l=n r=e t=t q=p S=q N=y s=l h=z c=s M=r p=b i=d m=g f=f n=k x=x
+  3.825  r = f                                      o=a e=i y=e a=o d=m C=h k=c l=y r=f t=l q=p S=r N=n s=t h=v c=b M=s p=z i=g m=d f=q n=k x=x
+  3.740  r = g                                      o=e e=i y=a a=o d=m C=r k=l l=y r=g t=c q=v S=p N=n s=t h=h c=b M=s p=f i=d m=z f=q n=k x=x
+  3.711  r = h                                      o=a e=i y=e a=o d=c C=m k=r l=y r=h t=l q=v S=p N=n s=t h=d c=f M=s p=z i=b m=g f=q n=k x=x
+  3.786  r = i                                      o=a e=v y=e a=o d=l C=h k=c l=y r=i t=r q=p S=q N=n s=m h=t c=f M=s p=b i=g m=d f=z n=k x=x
+  4.016  r = k                                      o=a e=i y=e a=o d=c C=h k=r l=y r=k t=l q=v S=p N=n s=m h=d c=f M=s p=t i=b m=g f=z n=q x=x
+  3.641  r = l                                      o=a e=v y=e a=o d=m C=h k=c l=y r=l t=r q=p S=q N=n s=t h=i c=f M=s p=b i=d m=g f=z n=k x=x
+  3.666  r = m                                      o=a e=c y=e a=i d=h C=y k=r l=s r=m t=l q=p S=b N=n s=v h=o c=f M=t p=z i=g m=d f=q n=k x=x
+  3.618  r = n                                      o=a e=v y=e a=o d=m C=h k=c l=y r=n t=l q=p S=q N=s s=t h=i c=b M=g p=z i=r m=d f=f n=k x=x
+  3.799  r = o                                      o=a e=i y=e a=y d=m C=h k=r l=s r=o t=l q=v S=p N=n s=z h=d c=f M=g p=b i=c m=t f=q n=k x=x
+  3.855  r = p                                      o=a e=i y=e a=o d=c C=h k=r l=y r=p t=l q=v S=m N=n s=t h=d c=f M=s p=b i=g m=z f=q n=k x=x
+  3.908  r = q                                      o=a e=i y=e a=o d=c C=h k=r l=y r=q t=l q=v S=p N=n s=m h=d c=f M=s p=t i=b m=g f=z n=k x=x
+  3.621  r = r                                      o=a e=v y=e a=o d=m C=h k=c l=y r=r t=l q=p S=q N=n s=t h=i c=b M=s p=z i=g m=d f=f n=k x=x
+  3.614  r = s                                      o=a e=i y=e a=o d=c C=h k=r l=y r=s t=l q=p S=m N=n s=t h=d c=f M=g p=b i=v m=z f=q n=k x=x
+  3.716  r = t                                      o=a e=o y=e a=i d=n C=y k=r l=s r=t t=l q=p S=b N=m s=h h=d c=f M=c p=z i=v m=g f=q n=k x=x
+  3.671  r = v                                      o=a e=i y=e a=o d=c C=h k=r l=y r=v t=l q=p S=m N=n s=t h=d c=f M=s p=b i=q m=g f=z n=k x=x
+  3.542  r = x                                      o=a e=i y=e a=o d=c C=h k=r l=y r=x t=l q=v S=p N=n s=m h=d c=f M=s p=t i=b m=g f=z n=q x=k
+  3.633  r = y                                      o=a e=i y=e a=o d=m C=v k=r l=s r=y t=l q=h S=p N=n s=t h=d c=f M=g p=z i=b m=c f=q n=k x=x
+  3.762  r = z                                      o=a e=i y=e a=o d=c C=h k=r l=y r=z t=l q=v S=p N=n s=m h=d c=f M=s p=t i=b m=g f=q n=k x=x
+
+## S1, r = x
+  f1r.1   zohem eroy ox olon pay paxe fldxim e rax payce
+  f1r.2   maxe frdox ax e robx hlon pox omi fldox fldox coq
+  f1r.3   meobbx pire ax eron pac fldaoxe fldim coxon me
+  f1r.4   man aliie aliam xayale fldbox con aron ax aroq
+  f3r.1   lpiam vatoy hay flday
+  f3r.2   ehiax hax cog valhog hog
+  f3r.3   ahax vahiax hay con flde
+  f3r.4   mhie hax hoy hog ha
+  f49v.2   rpax pay ftdarhay hfzdde
+  f49v.4   varhe varhac pa frde
+  f49v.6   halhe hflde fldie racce
+  f49v.8   ariacpa halpay cog
+  f78r.3   lpicax pice vathice varice ce varay are
+  f78r.4   variice varice pice lhice alox ayrice cog
+  f78r.5   vfrdice hire cay hice varice varos ayrice
+  f78r.6   eliice valoy cay pice varicox hfldie alax cax ax
+  f103r.1   thicoy pce elihethe alie ypie valiie valoy pice epcoy cos aroy coyce
+  f103r.2   cos pir hftddce coyare athice tipay hit ox alhe moy yriie mox os ar hice
+  f103r.3   epcos piir hiale iiaroy hice hfrde ax axay aron iioy al rox alox hoy
+  f103r.4   ehice varice arice variie arie hcox ay yale hicoxoye
+  f116r.1   rhcte pie varos aloypce valiie piox os ax yyaxe bdioxogag
+  f116r.2   pos hiax os ariie ariie pe yox ox obn are hox ox aros eroqog
+  f116r.3   cos hy ypie flde ypice aliax pie va moye
+  f116r.4   tocox pie apiire vay yon hfrde arog hice aliice valox oxoyox e
+
+## ring x = x
+  f1r.1   qohet eroy os olon may mase fldsit e ras mayce
+  f1r.2   tase frdos as e rovs hlon mos oti fldos fldos cok
+  f1r.3   teovvs mire as eron mac fldaose fldit coson te
+  f1r.4   tan aliie aliat sayale fldvos con aron as arok
+  f3r.1   lmiat paboy hay flday
+  f3r.2   ehias has coz palhoz hoz
+  f3r.3   ahas pahias hay con flde
+  f3r.4   thie has hoy hoz ha
+  f49v.2   rmas may fbdarhay hfqdde
+  f49v.4   parhe parhac ma frde
+  f49v.6   halhe hflde fldie racce
+  f49v.8   ariacma halmay coz
+  f78r.3   lmicas mice pabhice parice ce paray are
+  f78r.4   pariice parice mice lhice alos ayrice coz
+  f78r.5   pfrdice hire cay hice parice parog ayrice
+  f78r.6   eliice paloy cay mice paricos hfldie alas cas as
+  f103r.1   bhicoy mce elihebhe alie ymie paliie paloy mice emcoy cog aroy coyce
+  f103r.2   cog mir hfbddce coyare abhice bimay hib os alhe toy yriie tos og ar hice
+  f103r.3   emcog miir hiale iiaroy hice hfrde as asay aron iioy al ros alos hoy
+  f103r.4   ehice parice arice pariie arie hcos ay yale hicosoye
+  f116r.1   rhcbe mie parog aloymce paliie mios og as yyase vdiosozaz
+  f116r.2   mog hias og ariie ariie me yos os ovn are hos os arog erokoz
+  f116r.3   cog hy ymie flde ymice alias mie pa toye
+  f116r.4   bocos mie amiire pay yon hfrde aroz hice aliice palos osoyos e
+
+## names of the Semiphoras only, ring x = x
+  f1r.1   fohet ecoy os obon qay qase mbisvt e cas qayle
+  f1r.2   tase mcios as e cors hbon qos otv mbios mbios lok
+  f1r.3   teorrs qvce as econ qal mbiaose mbivt loson te
+  f1r.4   tan abvve abvat sayabe mbiros lon acon as acok
+  f3r.1   bqvat zapoy hay mbiay
+  f3r.2   ehvas has lod zabhod hod
+  f3r.3   ahas zahvas hay lon mbie
+  f3r.4   thve has hoy hod ha
+  f49v.2   cqas qay mpiachay hmfiie
+  f49v.4   zache zachal qa mcie
+  f49v.6   habhe hmbie mbive calle
+  f49v.8   acvalqa habqay lod
+  f78r.3   bqvlas qvle zaphvle zacvle le zacay ace
+  f78r.4   zacvvle zacvle qvle bhvle abos aycvle lod
+  f78r.5   zmcivle hvce lay hvle zacvle zacog aycvle
+  f78r.6   ebvvle zaboy lay qvle zacvlos hmbive abas las as
+  f103r.1   phvloy qle ebvhephe abve yqve zabvve zaboy qvle eqloy log acoy loyle
+  f103r.2   log qvc hmpiile loyace aphvle pvqay hvp os abhe toy ycvve tos og ac hvle
+  f103r.3   eqlog qvvc hvabe vvacoy hvle hmcie as asay acon vvoy ab cos abos hoy
+  f103r.4   ehvle zacvle acvle zacvve acve hlos ay yabe hvlosoye
+  f116r.1   chlpe qve zacog aboyqle zabvve qvos og as yyase rivosodad
+  f116r.2   qog hvas og acvve acvve qe yos os orn ace hos os acog ecokod
+  f116r.3   log hy yqve mbie yqvle abvas qve za toye
+  f116r.4   polos qve aqvvce zay yon hmcie acod hvle abvvle zabos osoyos e
+
+## every sign that looks Latin is that letter
+  f1r.1   fevys ykel er eten bol bory cthras y kor boldy
+  f1r.2   sory ckher or y keir vten ber esa cther cther dez
+  f1r.3   syeiir baky or yken bod cthoery cthas deren sy
+  f1r.4   son otaay otaos roloty cthier den oken or okez
+  f3r.1   tbaos qopel vol cthol
+  f3r.2   yvaor vor dem qotvem vem
+  f3r.3   ovor qovaor vol den cthy
+  f3r.4   svay vor vel vem vo
+  f49v.2   kbor bol cphokvol vcfhhy
+  f49v.4   qokvy qokvod bo ckhy
+  f49v.6   votvy vcthy cthay koddy
+  f49v.8   okaodbo votbol dem
+  f78r.3   tbador bady qopvady qokady dy qokol oky
+  f78r.4   qokaady qokady bady tvady oter olkady dem
+  f78r.5   qckhady vaky dol vady qokady qokeg olkady
+  f78r.6   ytaady qotel dol bady qokader vcthay otor dor or
+  f103r.1   pvadel bdy ytavypvy otay lbay qotaay qotel bady ybdel deg okel deldy
+  f103r.2   deg bak vcphhdy deloky opvady pabol vap er otvy sel lkaay ser eg ok vady
+  f103r.3   ybdeg baak vaoty aaokel vady vckhy or orol oken aael ot ker oter vel
+  f103r.4   yvady qokady okady qokaay okay vder ol loty vaderely
+  f116r.1   kvdpy bay qokeg otelbdy qotaay baer eg or llory ihaeremom
+  f116r.2   beg vaor eg okaay okaay by ler er ein oky ver er okeg ykezem
+  f116r.3   deg vl lbay cthy lbady otaor bay qo sely
+  f116r.4   peder bay obaaky qol len vckhy okem vady otaady qoter ereler y
+
+## EVA
+  f1r.1   fachys ykal ar ataiin shol shory cthres y kor sholdy
+  f1r.2   sory ckhar or y kair chtaiin shar ase cthar cthar dan
+  f1r.3   syaiir sheky or ykaiin shod cthoary cthes daraiin sy
+  f1r.4   soiin oteey oteos roloty cthiar daiin okaiin or okan
+  f3r.1   tsheos qopal chol cthol
+  f3r.2   ycheor chor dam qotcham cham
+  f3r.3   ochor qocheor chol daiin cthy
+  f3r.4   schey chor chal cham cho
+  f49v.2   kshor shol cphokchol chcfhhy
+  f49v.4   qokchy qokchod sho ckhy
+  f49v.6   chotchy chcthy cthey koddy
+  f49v.8   okeodsho chotshol dam
+  f78r.3   tshedor shedy qopchedy qokedy dy qokol oky
+  f78r.4   qokeedy qokedy shedy tchedy otar olkedy dam
+  f78r.5   qckhedy cheky dol chedy qokedy qokain olkedy
+  f78r.6   yteedy qotal dol shedy qokedar chcthey otor dor or
+  f103r.1   pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy
+  f103r.2   dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok chedy
+  f103r.3   yshdain sheek cheoty eeokal chedy chckhy or orol okaiin eeal ot kar otar chal
+  f103r.4   ychedy qokedy okedy qokeey okey chdar ol loty chedaraly
+  f116r.1   kchdpy shey qokain otalshdy qoteey shear ain or llory ihearamom
+  f116r.2   shain cheor ain okeey okeey shy lar ar aiiin oky char ar okain ykanam
+  f116r.3   dain chl lshey cthy lshedy oteor shey qo saly
+  f116r.4   padar shey osheeky qol laiin chckhy okam chedy oteedy qotar aralar y
+
+rhyming spells: words ending in x 45 of 72
+
+names of the Semiphoras: words ending in x 0 of 148
+Voynich words ending in r: 14.9%; r not at the end: 21% of all r

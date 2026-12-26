@@ -167,6 +167,8 @@ o = a, e = i, y = e, a = o, ch = h, sh = p, k = r, t = l, l = y, r = x, d = c, s
 
 **Later the same day: weakened.** Keys fitted to other texts (Juratus and Notoria names, Latin, German) give 0-2 matches, as by chance (theories/weakened_ideas.md).  
 
+**Does r have to be x?** No (`probes/spell_key_without_x.py`, + .out). r = x comes only from the target: 45 of the 72 spell words end in -x, 15 % of the Voynich words end in r, and 79 % of all r stand at the word end. With x given to the ring's own x sign, r becomes s: 3.61 bits a letter instead of 3.54. Names of the Semiphoras alone (none ends in -x) also give r = s. In both keys o = a, y = e, a = o, l = y stay.  
+
 **Labels: no reading.** S1 on 1,000 labels against months, zodiac signs, planets, stars and plants, small slips allowed, beside dealt keys:  
 - Months: none (dealt keys 1.6). Signs and planets 2 (1.6), stars 2 (2.8).  
 - Plants 23 (4.1), but nearly all are one word: otaly = aloye ~ aloe, on f88r among plant parts and also on several zodiac pages, where aloe makes no sense.  
