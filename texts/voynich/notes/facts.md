@@ -16,8 +16,8 @@ Four short lines, mostly in Latin letters, in a Latin and German mix. Some lette
 |---|---|---|  
 | 1 | poxleber umen putrifer  | German "goat's liver", then disputed words |  
 | 2 | + anchiton oladabas + multas + te + … cere + portas + | a distorted Latin charm that opens prison doors; close parallels in German charm collections |  
-| 3 | six + marix + morix + vix + ahia + maria | rhyming spell words between crosses, like healing charms around "pax nax vax"; closes with holy names |  
-| 4 | oror sheey valsch vbren so nim gaf mich o | two Voynich words (󿐔󿐃󿐔󿐃 󿐊󿐏󿐆󿐆󿐗), then German |  
+| 3 | six + marix + morix + vix + ahia + ma⁺ria | rhyming spell words between crosses, like healing charms around "pax nax vax"; closes with holy names matria |  
+| 4 | oror sheey valsch vbren so nim gas mich o | two Voynich words (󿐔󿐃󿐔󿐃 󿐊󿐏󿐆󿐆󿐗), then German (ſ≈s/f) Geiß Milch? |  
 
 - **The last word of line 1 is probably putrifer, not vntzifer** : the second letter is a u, the fourth an r. It belongs to Latin putris, "rotten", as in putrefy: "bringing rot". So it is probably no "decipher".  
 
