@@ -85,6 +85,19 @@ Bits beyond the ending before and the rest of the word, less chance; in brackets
 - Latin syllables 0.05–0.07 a part, Bavarian 0.10–0.12; a planted joint sign 0.001–0.003.  
 - No part of the word is idle.  
 
+## Do endings follow the subject of the page or a habit? (2026-12-26, probes/subject_or_habit.py + .out)  
+Same rest of the word: how much more often the part agrees than in the whole group (same section, hand, language), in percent points, z in brackets.  
+| Currier B | halves of one page | front and back of a leaf | two leaves of a sheet |  
+|---|---|---|---|  
+| front mark | 1.6 (2.6) | -0.1 (-0.3) | 0.8 (2.2) |  
+| first sign of body | 2.0 (3.7) | 0.2 (0.4) | 0.6 (1.8) |  
+| rest of body | 1.7 (3.4) | 2.0 (5.1) | 0.6 (1.7) |  
+| ending | 1.6 (4.4) | 1.5 (4.4) | 0.2 (1.0) |  
+
+- In B the ending agrees between front and back of a leaf as well as inside one page: more like a habit or a longer passage than one page's subject. Front mark and first sign stop at the page.  
+- Currier A: too weak to tell (ending 0.5 and -0.4). Herbal A: ending 3.0 (1.8) inside the page, 0.8 (0.7) on the back.  
+- By eye, star pages: whole pages lean to -aiin/-ain (f107v, f113v, f111v) or to -eey/-eedy (f103r, f108v, f111r), and qok-, ok- and lk- lean the same way together. Front and back of f111 lean opposite ways. Not yet tested.  
+
 ## The link over the word space: which side gives way? (2026-12-26, probes/link_direction.py + .out)  
 Word = front mark (qo, o, y, none) + body + ending. Bits beyond chance (words dealt inside their page):  
 | | ending – next front mark | ending – next body | ending – first sign of the next body | front mark – body before |  
