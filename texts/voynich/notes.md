@@ -45,7 +45,7 @@ Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (
 - A word with a second tall sign, or with 󿐝 further inside, is played as two chords: tchdoltdy (f78r, line 15) = tchdol + tdy. Such words are probably two words written together.  
 - Signs written twice in a row strike the same chord twice: olol = ol + ol, oror = or + or (user).  
 - A letter that comes twice in one chord, not side by side as a group, is played in both octaves (user).  
-- Where o and a share a note (all the ring keys), a sounds one octave away: above a low o, below a high one (user).  
+- Where o and a share a note (all the ring keys), a sounds one octave away (user), in the nearest octave that no other sign has: mostly below o. One octave above would be the note of m 󿐄 (7 places on), so a and m in dam would sound alike.  
 - "Chord: like a harp" plucks the signs one after another in writing order and lets them ring together; e, i and the bench h are short rests between the strings.  
 - "Perfect key" (probes/melody_perfect.py): 17 letters, 17 different notes, home note D for 󿐗, open C for 󿐁. 93 % of all words have no clashing notes, in the Isidore key 81 %. Letters were placed freely, so it says nothing about the manuscript.  
 

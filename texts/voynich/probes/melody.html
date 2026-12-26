@@ -121,8 +121,12 @@ const save=()=>{try{localStorage.setItem("songbook-"+mode,JSON.stringify(key))}c
 const M=()=>MODES[mode];
 function centsAt(p,fold){const m=M();if(m.full)return m.full[p];const L=m.cents.length;if(fold)p=p%L;return m.cents[((p%L)+L)%L]+1200*Math.floor(p/L)}
 const shifted=v=>(v+ +$("shift").value)%17;
-// o and a on the same note would sound alike, so a sings an octave away: above a low o, below a high one
+// o and a on the same note would sound alike, so a sings the nearest octave of o that no other sign has, below first
+const OCTAVES_AWAY=[-1200,1200,-2400,2400];
 const apartFromO=(s,k)=>s==="a"&&k.a===k.o;
+function freeOctave(c,k){if(M().step)return OCTAVES_AWAY[0];
+  const taken=SIGNS.filter(s=>s!=="a"&&typeof k[s]==="number").map(s=>centsAt(shifted(k[s]),$("fold").checked));
+  return OCTAVES_AWAY.find(away=>!taken.includes(c+away))}
 // signs of a word → notes {signs, cents, beats, val}
 // A word has one tall sign and q only in front. A second tall sign, or a q further on, begins a new chord: tchdol·tdy
 const NEW_CHORD=/(?<=[ktpf].*)(?=c[ktpf]h|(?<!c)[ktpf]|(?<=c)[ktpf](?!h))|(?<=.)(?=q)/;
@@ -142,7 +146,7 @@ function wordNotes(word,k,state){
     if(v===HOLD){const last=out.findLast(n=>!n.mute&&!n.held);if(last)last.beats++;out.push({s,held:!!last,mute:!last});continue}
     let c;
     if(M().step){state.at+=v;while(state.at>8)state.at-=7;while(state.at<-4)state.at+=7;c=centsAt(state.at,false)}else c=centsAt(shifted(v),$("fold").checked);
-    if(apartFromO(s,k))c=otherOctave(c);
+    if(apartFromO(s,k))c+=freeOctave(c,k);
     out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?otherOctave(c):undefined,beats:BOTH_OCTAVES.includes(s)?+$("qlength").value:1,val:v})}
   if(out.length===1&&out[0].cents!==undefined)out[0].beats*=LONE_SIGN;
   const last=out.at(-1);if(last?.s==="y"&&last.cents!==undefined)last.octave=otherOctave(last.cents);
