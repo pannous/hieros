@@ -600,7 +600,14 @@ Why it fails: a turn of the whole ring puts signs where they never stand in a wo
 **Small wheels** keep the fixed places (`probes/small_wheels.py` + .out): tall signs turn only among tall signs, endings among endings, and so on. 15 wheels, all orders, the same five causes. The best saving is 0.002 bits a word, and the words dealt at random reach the same. Latin and Bavarian with vowels really turned by the ending before: 0.45 and 0.55 bits.  
 
 Weakened: a letter shift that changes from word to word, along the ring or in small wheels, set by any of these five causes. A sign seems to stay the same sign whatever stands around it.  
-Not tested: a shift that stays the same for a hand (tested next section, weakened), a cause made of two signs together, or a shift combined with several signs for one letter.  
+Not tested: a shift combined with several signs for one letter.  
+
+**Two signs together, or a whole word, set the shift** (third round, `probes/turn_back.py joint` → turn_back_joint.out). If the step is the sum of two signs, each sign alone shows nothing, so the first rounds could not see it.  
+- Causes: the last two signs before; ending before + opening after; ending before + own qo-/o-/y-; ending before + own ending; the sum of the ring places of the word before; the sum of the line so far.  
+- Voynich A and B, all 48 combinations: at most 0.010 bits a word saved, dealt rings reach 0.009. For both sums the best step is 0 throughout.  
+- Latin and Bavarian with such shifts put in, 48 texts: all found, 0.24 to 3.24 bits saved, always more than the dealt rings. Shifts by the sum of the word before are undone completely (Latin 5871 → 1264 different words).  
+
+Weakened: also a shift that carries over by adding up signs along the ring.  
 
 ## Currier B is Currier A with its signs moved (2026-12-26, night shift)  
 Idea: a shift that never changes inside one hand would leave no trace in turn_back.py. Then B would be A after a turn of the ring.  
