@@ -146,4 +146,6 @@ User's question: ban, liang, er down the weight table of 17.md; could m 󿐄 be 
 | 󿐌 c 16 | 半斤 – no | 斤, Wu cin |  
 - m = 4 is in no earlier note. 4 is 󿐌 c on f49v and 󿐃 r on the ring. Of 39,018 words only 12 begin with m, 11 of them the lone sign, so it hardly begins a syllable si. As a bare number sign it stays possible.  
 - Counted in 兩 every line has a match, and 半斤 = 八兩 makes both names of 8 begin with p.  
-- Partly circular: the sounds in numbers.md were chosen from the Chinese numerals in this order. New are only 兩 as a weight and 󿐌 c = 斤.  
+- Not circular for f49v (corrected 2026-12-26 by the user): the sounds are the EVA letters, named by others without Chinese in mind; the comparison with yi er san si wu liu qi ba came afterwards (voynich.md, 2023-11). r = er, v = wu, p = ba and c = si are untouched EVA; only o = yi was adjusted, with ʿain, German ein and yi(n) behind it.  
+- On the ring the later adjustments are 4 = si (EVA r) and 8 = mba (EVA m). So the untouched matches in the weight table are l = liang (both ways of counting), r = er (Lot) and c = cin (兩).  
+- Condition: EVA letters were chosen mostly by shape. The match counts as sound only if the signs sound like the letters they resemble.  
