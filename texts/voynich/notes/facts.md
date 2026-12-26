@@ -8,9 +8,25 @@ put secondary inferences and plausible theories into beliefs.md and theories.md
 # line is a unit  
 first lines have many p  
 only last word ends with m  
+- in numbers: about three of four -am words and 85 % of all m stand at the line end; three of four p words stand in the first line of a paragraph  
+- -am is mostly a short form of other endings, more often where the paragraph goes on than at its end  
+- the first word is longer: a sign like s, d, t or y is put in front; bare aiin, chedy, ol hardly ever open a line  
+- neighbouring lines avoid the same first sign, lines two apart like it  
+- the link from an ending to the next word stops at the line end, and at a drawing inside the line  
+- no rhyme at the line ends, no phrase that runs on over the line break  
 
 # page is a unit  
 each page has a favourite ending, and all its words follow it  
+- a lean, not a law (Currier B): -aiin/-ain against -eey/-edy goes from 11 % to 69 % between star pages of one hand, with qo-, o- and l- words alike  
+- strongest in the same line, fades slowly down the page, mostly goes on over the back of the leaf (f80, f108, f113), sometimes turns over (f105, f111)  
+
+# paragraph is a unit  
+- 83 % open with a tall sign, mostly p or t; half of these first words occur nowhere else  
+- take the p away and a common word is often left: p + chor, p + aiin  
+- neighbouring lines share fewer words across a paragraph break than inside a paragraph, as in cookery books  
+
+# word is a unit  
+- fixed order: front mark (qo, o, y) + body + ending; 12 endings cover 95 % of the words  
 
 
 ## The book  
@@ -38,7 +54,6 @@ Four short lines, mostly in Latin letters, in a Latin and German mix. Some lette
 - **The ending of a word influences the start of the next one**, more than in any natural text we compared, but only inside a line. After -y comes qo-, after -n and -r comes o-, after -l often nothing. It is a strong habit, not a law.  
 - qo-, o-, y- and no front mark before the same stem count as forms of one word. Labels like o- and almost never take qo-.  
 - **Otherwise neighbouring words hardly know each other**, about as little as whole Latin words. Words often repeat right away; longer phrases almost never come back.  
-- The line is a unit. Its first and last words differ from the others; -am at the line end is mostly a short form of other endings.  
 - p and f are mostly ornamental openers of paragraphs and look like one letter in two forms.  
 - Spaces after -r, -s, -l, -o are unreliable; after -y and -n they are firm.  
 - Rare signs are mostly variants of common ones: b u g of y, x v of s.  
