@@ -85,4 +85,4 @@ Probe: er_er_san.py (+ .out). No key was changed.
 - **By Dunhuang alone** (user: trust Dunhuang): 一 ʔir / ʔi, 二 ʑi (47 places, never with -r), 三 sam (103, ɦsam 5, sag 2). Then or 󿐔󿐃 = 一 and sheey 󿐊󿐏󿐆󿐆󿐗 is nearer to 二 ʑi, Uyghur šy, than to 三: oror sheey = 一一二 "1 1 2", and or sheey on f84r.14 = 一二. Open: ʑi has no nasal, our key gives final y a weak one; šy also writes 是 施 事 聲 in the same sutras.  
 - 三 sam would be sam 󿐊󿐐󿐄 or sham 󿐊󿐏󿐐󿐄: 18 times, 15 of them the last word of the line, so more likely a line-end form than a number.  
 - Elsewhere: f104r.28 has "or aror sheey", f84r.14 "or sheey"; no longer row of numbers was seen around them.  
-- Standing: candidate. It fits without a new rule, but or and sheey are common words (391 and 149 times) and the key is coarse.  
+- Standing: set aside (user, 2026-12-26). The same two words give 1 1 2, 2 2 3 or 1 2 3 depending on the dialect, so they decide nothing. Worth reopening only with a longer row of numbers, where the order itself is a check.  
