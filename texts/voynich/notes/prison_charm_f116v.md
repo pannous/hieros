@@ -210,3 +210,10 @@ The test was common knowledge: real balsam makes goat's milk curdle.
 - Megenberg tests balsam by fire too, just before the milk: "in anzünd, so prinn er". So fire and test also meet in the balsam reading.  
 - No old text with "so nim mich an" found. Nearest: Niklaus von Flüe (1417-1487), "nimm mich mir" (only a modern spelling seen).  
 - Beside goat's milk: that one needs an l and ei, has recipes as parallels, but no use for the o except "o(der)".  
+
+### Could "gas" be a Swiss spelling of Gott? (U asked, 2026-12-26; web search by C)  
+- No example of gas, gats or gast for Gott found, in Switzerland or elsewhere. Not checked: the main entry "Gott" in the Swiss dictionary (Idiotikon, vol. 2).  
+- The a-spelling exists, but in the wrong place: Grimm's dictionary gives gades and similar forms as Middle Low German, so northern, mostly from the 15th century and only in forms with an ending. https://www.dwds.de/wb/dwb/gott  
+- Swiss forms that hide the name keep the o: Botz, from "Gotts". https://www.idiotikon.ch/wortgeschichten/gott  
+- **The hidden God may stand in line 1 instead:** pox leber as the oath "God's liver". Niklaus Manuel, Switzerland 1528: "sommer boxleber" = "so mir Gotts leber hilfe". Nuremberg 1525: "Das euch pox leber schend". Vienna 1449: Ebendorfer complains of pox oaths, without liver.  
+- Against: poxleber is also plain buck's liver, in the town law of Kitzbühel 1503 and an Augsburg fishing book of 1518. All exact examples are later than the vellum. Collected in https://www.voynich.ninja/thread-6088.html (originals not checked).  
