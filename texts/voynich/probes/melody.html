@@ -25,6 +25,7 @@ button{cursor:pointer}button:hover{border-color:var(--verdigris)}
 #play{background:var(--verdigris);color:var(--on-verdigris);border-color:var(--verdigris);min-width:92px;font-weight:700}
 :focus-visible{outline:3px solid var(--verdigris);outline-offset:2px}
 input{accent-color:var(--verdigris)}
+#paste{flex:1 1 160px;min-width:0;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:4px;padding:6px 10px}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;margin-top:20px;align-items:start}
 .about{display:grid;gap:6px;margin-bottom:16px}
 .sung{background:var(--leaf);padding:14px 12px 20px;display:grid;gap:14px}
@@ -55,6 +56,7 @@ input{accent-color:var(--verdigris)}
 <label>Shift<select id="shift"></select></label>
 <label>Bench<select id="bench"><option value="">silent</option><option value="sharp">sharp ♯</option><option value="both">plain ♯, plumed ♭</option><option value="roll">rolls the chord</option></select></label>
 <label class="tick"><input type="checkbox" id="chords" checked>Words as chords</label>
+<label>Chord<select id="strum"><option value="">all at once</option><option value="harp">like a harp, in writing order</option></select></label>
 <label>Sound<select id="voice"><option value="pluck">Psaltery</option><option value="organ">Small organ</option><option value="sung">Voice</option></select></label>
 <label>Tempo<input id="tempo" type="range" min="90" max="420" value="230"></label>
 <label>Last note of a word<select id="last"><option value="1">Same length</option><option value="1.5">1½ times</option><option value="2" selected>Twice as long</option><option value="3">3 times</option><option value="4">4 times</option></select></label>
@@ -67,7 +69,7 @@ input{accent-color:var(--verdigris)}
 <aside class="key">
 <h2>The key</h2>
 <p class="small">Change any sign and listen again. “Hold” makes the note before it longer. q, and y at the end of a word, sound in two octaves at once. A word of one sign rings long. With “Words as chords”, a word that ends on its first note closes an octave higher, and a second tall sign (<span style="font-family:Voy">󿐢 󿐣 󿐡 󿐠</span>) or a later <span style="font-family:Voy">󿐝</span> begins a new chord. Signs written twice (olol) strike the chord twice. Where o and a share a note, a sounds an octave away.</p>
-<div class="btns"><button id="link">Copy link</button><button id="copy">Copy page</button><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
+<div class="btns"><button id="link">Copy link</button><button id="copy">Copy page</button><input id="paste" placeholder="Paste a link here" aria-label="Paste a link here"><button id="shuffle">Shuffle the key</button><button id="restore">Restore</button></div>
 <div class="meter" id="meter"></div>
 <div class="rows" id="rows"></div>
 </aside>
@@ -81,6 +83,7 @@ const LABEL={1:"@169",2:"•s",3:"@170",4:"@171",5:"@172"};
 const BOTH_OCTAVES="q5"; // q and its ring form sound with their octave
 const HALF_TONE=100;
 const STRUM=.015,ROLL=.11; // seconds between the notes of a chord, plain and rolled
+const HARP=.4; // beats between two strings when a chord is played like a harp
 const LONE_SIGN=2; // a word of one sign sounds this many times longer
 const otherOctave=c=>c+(c<1200?1200:-1200);
 const PLAYER_LINK="https://claude.ai/code/artifact/62dab8d6-3d3e-4dad-9b6a-1f43629100f1";
@@ -143,6 +146,7 @@ function wordNotes(word,k,state){
     out.push({s,cents:c,octave:BOTH_OCTAVES.includes(s)?otherOctave(c):undefined,beats:BOTH_OCTAVES.includes(s)?+$("qlength").value:1,val:v})}
   if(out.length===1&&out[0].cents!==undefined)out[0].beats*=LONE_SIGN;
   const last=out.at(-1);if(last?.s==="y"&&last.cents!==undefined)last.octave=otherOctave(last.cents);
+  let rests=0;for(const n of out){if(n.cents!==undefined){n.rests=rests;rests=0}else if(!n.accidental)rests++}
   let at=0;chordsOf(word).forEach((signs,chord)=>{const part=out.slice(at,at+=signs.length);part.forEach(n=>n.chord=chord);if($("chords").checked)closeAnOctaveUp(part)});
   return out}
 // in a chord the same note twice is heard once, so a word that comes back to its first note closes an octave higher
@@ -200,6 +204,10 @@ function start(from){
     const beat=(510-$("tempo").value)/1000,together=$("chords").checked?notes.slice(i).findIndex(x=>x.li!==n.li||x.wi!==n.wi||x.chord!==n.chord):1,
       group=notes.slice(i,together<0?undefined:i+together),after=notes[i+group.length],newLine=!after||after.li!==n.li,wordEnd=newLine||after.wi!==n.wi,
       len=beat*Math.max(...group.map(x=>x.beats))*(wordEnd?+$("last").value:1),pause=!after?0:newLine?beat*1.5:wordEnd?beat*.25:0;
+    if($("strum").value==="harp"&&$("chords").checked){ // every string in the order of writing; e, i and h are short rests between them
+      let offset=0;const plucked=group.map((x,k)=>({x,at:offset+=k?(1+x.rests)*HARP*beat:0})),whole=Math.max(len,offset+beat);
+      for(const{x,at}of plucked)for(const c of[x.cents,x.octave])if(c!==undefined)tone(hz(c),ctx.currentTime+.02+at,whole-at);
+      lit(group.map(x=>x.id));playing.timer=setTimeout(()=>next(i+group.length),(whole+pause)*1000);return}
     const gap=$("bench").value==="roll"&&lines()[n.li].split(" ")[n.wi].includes("h")?ROLL:STRUM;
     [...new Set(group.flatMap(x=>[x.cents,x.octave]).filter(c=>c!==undefined))].sort((a,b)=>a-b).forEach((c,k)=>tone(hz(c),ctx.currentTime+.02+k*gap,len));lit(group.map(x=>x.id));playing.timer=setTimeout(()=>next(i+group.length),(len+pause)*1000)};
   next(from)}
@@ -207,14 +215,16 @@ $("play").onclick=()=>{if(playing)return stop();const from=cue?wordStart(cue.li,
 const wordStart=(li,wi)=>Math.max(0,notes.findIndex(n=>n.li===li&&n.wi>=wi||n.li>li));
 // Everything one hears, written into the hash with letters, digits, - and _ only: page-f78r_key-greek_shift-0_...
 let cue=null,startedAt=null; // cue: the word a link starts from; startedAt: the word last played from
-const CONTROLS={shift:"shift",bench:"bench",sound:"voice",tempo:"tempo",last:"last",q:"qlength"},TICKS={chords:"chords",octave:"fold",drone:"drone"};
+const CONTROLS={shift:"shift",bench:"bench",sound:"voice",tempo:"tempo",last:"last",q:"qlength",strum:"strum"},TICKS={chords:"chords",octave:"fold",drone:"drone"};
 const NOTE_CODES=Object.fromEntries([...Array.from({length:17},(_,i)=>[i,String.fromCharCode(97+i)]),[-1,"W"],[-2,"X"],[-3,"Y"],[-4,"Z"],[HOLD,"H"],[SILENT,"S"]]);
 const NOTE_OF=Object.fromEntries(Object.entries(NOTE_CODES).map(([v,c])=>[c,isNaN(v)?v:+v]));
+// a link names page, key and tempo, and else only what differs from the usual setting: claude.ai may drop a long one
+const usual=id=>id==="shift"?String(M().shift||0):id==="tempo"?$(id).defaultValue:([...$(id).options].find(o=>o.defaultSelected)||$(id).options[0]).value;
 function configuration(){
-  const parts={page:$("page").value,key:mode};
-  for(const[name,id]of Object.entries(CONTROLS))parts[name]=$(id).value.replace(".","p")||"none";
-  for(const[name,id]of Object.entries(TICKS))parts[name]=$(id).checked?"on":"off";
-  parts.signs=SIGNS.map(s=>NOTE_CODES[key[s]]).join("");
+  const parts={page:$("page").value,key:mode,tempo:$("tempo").value};
+  for(const[name,id]of Object.entries(CONTROLS))if($(id).value!==usual(id))parts[name]=$(id).value.replace(".","p")||"none";
+  for(const[name,id]of Object.entries(TICKS))if($(id).checked!==$(id).defaultChecked)parts[name]=$(id).checked?"on":"off";
+  if(SIGNS.some(s=>key[s]!==M().key[s]))parts.signs=SIGNS.map(s=>NOTE_CODES[key[s]]).join("");
   const word=cue||startedAt;if(word)parts.from=`${word.li+1}-${word.wi+1}`;
   return Object.entries(parts).map(p=>p.join("-")).join("_")}
 function configure(hash){
@@ -223,8 +233,9 @@ function configure(hash){
   stop();if(parts.page)choose("page","page",parts.page);
   if(parts.key)choose("key","mode",parts.key);
   setMode($("mode").value);
-  for(const[name,id]of Object.entries(CONTROLS))if(parts[name])choose(name,id,parts[name]==="none"?"":parts[name].replace("p","."));
-  for(const[name,id]of Object.entries(TICKS))if(parts[name])$(id).checked=parts[name]==="on";
+  for(const[name,id]of Object.entries(CONTROLS))choose(name,id,!parts[name]?usual(id):parts[name]==="none"?"":parts[name].replace(/(\d)p(\d)/,"$1.$2"));
+  for(const[name,id]of Object.entries(TICKS))$(id).checked=parts[name]?parts[name]==="on":$(id).defaultChecked;
+  key={...M().key};
   if(parts.signs){const v=[...parts.signs].map(c=>NOTE_OF[c]);if(v.length===SIGNS.length&&!v.includes(undefined))SIGNS.forEach((s,i)=>key[s]=v[i]);else problems.push(`signs “${parts.signs}”`)}
   rows();draw();
   const at=parts.from?.match(/^(\d+)-(\d+)$/);startedAt=null;cue=at?{li:at[1]-1,wi:at[2]-1}:null;
@@ -233,6 +244,7 @@ function configure(hash){
 const remember=()=>{try{history.replaceState(null,"","#"+configuration())}catch{}}; // a frame may refuse; "Copy link" works anyway
 $("link").onclick=e=>copy(e.currentTarget,PLAYER_LINK+"#"+configuration());
 for(const event of ["change","click"])document.addEventListener(event,remember);
+$("paste").oninput=e=>{const hash=e.target.value.split("#")[1];if(hash?.includes("page-")){configure(hash.trim());e.target.value="";e.target.placeholder="Setting loaded"}else e.target.placeholder="No setting in that link"};
 addEventListener("hashchange",()=>configure(location.hash.slice(1)));
 const PITCH="C C♯ D D♯ E F F♯ G G♯ A A♯ B".split(" ");
 const pitchName=c=>{const midi=Math.round(69+12*Math.log2(hz(c)/440));return PITCH[midi%12]+(Math.floor(midi/12)-1)};
