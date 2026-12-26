@@ -1,0 +1,61 @@
+## Our text
+  s      as s   2.9%   alone 0.7%  first 0.1%  middle 0.0%  last 2.0%
+  ch/sh  as ts  2.3%   alone 0.1%  first 2.1%  middle 0.1%  last 0.0%
+  l      as l   4.1%   alone 0.4%  first 2.5%  middle 1.2%  last 0.0%
+  y      as ŋ   0.6%   alone 0.6%  first 0.0%  middle 0.0%  last 0.0%
+
+## Tables: 1881, usable 1386, left out: too few characters 495
+
+## Named varieties
+  Min (Taiwan)                                 s  0.0%  ts  0.0%  l  0.0%  ŋ  0.5%   619 syllables without tone   黃ŋ 毋m 怏ŋ
+  Wu (Shanghai)                                s  0.0%  ts  0.0%  l  0.0%  ŋ  0.0%   397 syllables without tone   拇m
+  Hakka (Meixian, 1900s)                       s  0.7%  ts  1.3%  l  0.0%  ŋ  0.7%   566 syllables without tone   食sɿ 數sɿ 使sɿ | 刺tsʰɿ 此tsʰɿ 子tsɿ | 五ŋ 魚ŋ 午ŋ
+  Cantonese                                    s  0.0%  ts  0.0%  l  0.0%  ŋ  0.7%   517 syllables without tone   五ŋ 午ŋ 吳ŋ
+  Tang                                         s  0.6%  ts  0.0%  l  0.0%  ŋ  0.0%  1174 syllables without tone   所ʂɨ 暑ɕɨ 疏ʂɨ | 初tʂʰɨ 助dʐɨ 阻tʂɨ
+  Late Tang                                    s  0.6%  ts  0.0%  l  0.0%  ŋ  0.0%  1067 syllables without tone   所ʂɨ 暑ɕɨ 疏ʂɨ | 初tʂʰɨ 助dʐɨ 阻tʂɨ
+  Old Mandarin 1324                            s  2.1%  ts  5.6%  l  0.0%  ŋ  0.0%   484 syllables without tone   四sɨ 死sɨ 時ʂɨ | 之tʂɨ 刺tsʰɨ 至tʂɨ
+  Wu (Shanghai) 1853                           s  2.8%  ts  6.9%  l  0.0%  ŋ  0.2%   586 syllables without tone   水sɿ 四sɿ 如zʮ | 之tsɿ 治dzɿ 刺tsʰɿ | 安øŋ 按øŋ 魚ŋ
+  Min (Manila) 1604                            s  0.0%  ts  0.0%  l  0.0%  ŋ  0.0%   549 syllables without tone   
+
+## All tables: share lowest, quarter, middle, three quarters, highest; how many reach ours
+  s   0.0%  0.0%  1.9%  3.2%  11.3%   ours 2.9%, reached by 474
+  ts  0.0%  0.0%  6.3%  6.8%  24.8%   ours 2.3%, reached by 901
+  l   0.0%  0.0%  0.0%  2.0%  8.6%   ours 4.1%, reached by 4
+  ŋ   0.0%  0.0%  0.0%  0.7%  9.8%   ours 0.6%, reached by 368
+
+## Nearest in all four shares (sum of the differences)
+  贵州纳雍(勺窝镇)老派穿青话同音字汇                           s  2.8%  ts  2.3%  l  2.7%  ŋ  0.7%   291 syllables without tone   四sɿ 十sɿ 死sɿ | 刺tshɿ 知tsɿ 子tsɿ | 而ɚ 二ɚ 耳ɚ | 令n 難n 亂n
+  太谷方言字表                                       s  2.7%  ts  2.7%  l  2.0%  ŋ  0.0%   359 syllables without tone   生sɿ 四sɿ 死sɿ | 刺tsʰɿ 至tsɿ 此tsʰɿ | 而ɐr 二ɐr 耳ɐr
+  江西湖口武山-20241208                              s  1.9%  ts  2.1%  l  2.2%  ŋ  0.0%   418 syllables without tone   四sɿ 死sɿ 時ʂʅ | 治dʐʰʅ 刺dzʰɿ 此dzʰɿ | 而l 二l 耳l | 爾n
+  興平                                           s  3.4%  ts  3.9%  l  3.2%  ŋ  0.0%   328 syllables without tone   四sɿ 如zʮ 十ʂʅ | 主tsʮ 刺tsʰɿ 出tsʰʮ | 而ɚ 二ɚ 日ɚ
+  汧陽                                           s  2.9%  ts  3.2%  l  2.0%  ŋ  0.0%   324 syllables without tone   日ʐʅ 四sɿ 十ʂʅ | 治tʂʅ 刺tsʰɿ 至tsɿ | 而ɚ 二ɚ 且ɚ
+  延安                                           s  2.2%  ts  3.0%  l  2.3%  ŋ  0.0%   348 syllables without tone   四sɿ 死sɿ 時sɿ | 治tʂʅ 刺tsʰɿ 至tsɿ | 而øɚ 二øɚ 耳øɚ
+  山阴                                           s  3.0%  ts  3.4%  l  2.1%  ŋ  0.0%   358 syllables without tone   日ʐʅ 四sɿ 死sɿ | 治tʂʅ 刺ʦɿ 至ʦɿ | 而øɚ 二øɚ 耳øɚ
+  大同东南                                         s  2.7%  ts  3.3%  l  2.1%  ŋ  0.0%   365 syllables without tone   日ʐʅ 四sɿ 死sɿ | 治tʂʅ 刺tsɿ 至tsɿ | 而ər 二ər 耳ər
+  稷山稷峰                                         s  3.5%  ts  3.1%  l  2.2%  ŋ  0.0%   316 syllables without tone   日zɿ 四sɿ 十sɿ | 刺ʦʰɿ 至ʦɿ 此ʦʰɿ | 而øɚ 二øɚ 耳øɚ
+  潞城微子                                         s  1.7%  ts  2.3%  l  2.0%  ŋ  0.0%   350 syllables without tone   四sɿ 死sɿ 時sɿ | 刺ʦʰɿ 至ʦɿ 此ʦʰɿ | 而l 二l 耳l
+  平順玉峽關                                        s  2.1%  ts  2.8%  l  2.0%  ŋ  0.0%   373 syllables without tone   日ʐʅ 四ʂʅ 死ʂʅ | 刺tʂhʅ 至tʂʅ 此tʂhʅ | 而øɚ 二øɚ 耳øɚ
+  平順東寺頭                                        s  1.7%  ts  2.5%  l  2.0%  ŋ  0.0%   370 syllables without tone   四sɿ 死sɿ 時sɿ | 刺ʦhɿ 至ʦɿ 此ʦhɿ | 而øɚ 二øɚ 耳øɚ
+  临县车赶字表20220310                               s  2.6%  ts  3.6%  l  2.2%  ŋ  0.0%   357 syllables without tone   四sɿ 如zʮ 死sɿ | 主tsʮ 刺tsʰɿ 至tsɿ | 而ər 二ər 耳ər
+  内黄                                           s  3.8%  ts  3.2%  l  2.3%  ŋ  0.0%   327 syllables without tone   日zɿ 四sɿ 十sɿ | 治ʦɿ 刺ʦʰɿ 此ʦʰɿ | 而øɚ 二øɚ 耳øɚ
+  高淳古柏同音字表20250112                             s  2.9%  ts  2.6%  l  0.6%  ŋ  1.2%   321 syllables without tone   治zɿ 四sɿ 死sɿ | 刺tsʰɿ 至tsɿ 知tsɿ | 利l 理l 裏l | 二n 宜n 耳n
+  平利方言调查研究                                     s  1.8%  ts  3.0%  l  2.0%  ŋ  0.0%   322 syllables without tone   日ʐʅ 虛ʂʯ 四sɿ | 主tʂʯ 刺ʦʰɿ 出tʂʰʯ | 而ɚ 二ɚ 耳ɚ
+  内江老6.18                                      s  3.4%  ts  3.7%  l  2.1%  ŋ  0.0%   346 syllables without tone   日ʐʅ 四sɿ 十ʂʅ | 治tʂʅ 刺tsʰɿ 至tʂʅ | 而ɚ 二ɚ 耳ɚ
+  霸州                                           s  3.4%  ts  3.7%  l  2.1%  ŋ  0.0%   362 syllables without tone   日ʐʅ 四sɿ 十ʂʅ | 治tʂʅ 刺ʦʰɿ 至tʂʅ | 而øɚ 二øɚ 耳øɚ
+  夏县                                           s  2.1%  ts  3.6%  l  2.1%  ŋ  0.0%   323 syllables without tone   四sɿ 十ʂʅ 死sɿ | 治tʂʅ 刺tsʰɿ 此tsʰɿ | 而ər 二ər 耳ər
+  内江新6.18                                      s  3.4%  ts  3.8%  l  2.1%  ŋ  0.0%   323 syllables without tone   日ʐʅ 四sɿ 十ʂʅ | 治tʂʅ 刺tsʰɿ 至tʂʅ | 而ɚ 二ɚ 耳ɚ
+  稷山西社                                         s  3.4%  ts  3.8%  l  2.1%  ŋ  0.0%   340 syllables without tone   日ʐʅ 四sɿ 十ʂʅ | 治tʂʅ 刺tsʰɿ 至tʂʅ | 而ɚ 二ɚ 耳ɚ
+  土默特左旗                                        s  1.8%  ts  3.5%  l  2.1%  ŋ  0.0%   336 syllables without tone   四sɿ 死sɿ 時sɿ | 治tsɿ 刺tsʰɿ 至tsɿ | 而ər 二ər 耳ər
+  灌陽勒塘                                         s  2.8%  ts  2.3%  l  0.0%  ŋ  0.0%   354 syllables without tone   四sɿ 十sɿ 死sɿ | 治dzɿ 至tsɿ 此tsʰɿ
+  烏魯木齊回民                                       s  3.0%  ts  6.3%  l  4.2%  ŋ  0.0%   303 syllables without tone   日ʐʅ 四sɿ 十ʂʅ | 之tsɿ 治tʂʅ 刺tsʰɿ | 不ɚ 而ɚ 二ɚ
+  新喻                                           s  2.1%  ts  2.4%  l  0.0%  ŋ  0.7%   293 syllables without tone   所sɿ 四sɿ 死sɿ | 主tsɿ 刺tsʰɿ 此tsʰɿ | 五ŋ 吳ŋ 誤ŋ
+
+## Most bare l
+  揚州1883華英字典v2                                 s  0.0%  ts  0.0%  l  8.6%  ŋ  0.0%    49 syllables without tone   之ɹ 治ɹ 刺ɹ | 牡m 拇m
+  繁昌繁阳20250112                                 s  0.0%  ts  0.0%  l  5.9%  ŋ  0.0%   445 syllables without tone   也ɹ 而ɚ 以ɹ
+  平南平田福建话 26.12.20                             s  0.0%  ts  0.0%  l  4.6%  ŋ  9.2%    17 syllables without tone   熱l 人l 六l | 陰m 下m 五ŋ
+  烏魯木齊回民                                       s  3.0%  ts  6.3%  l  4.2%  ŋ  0.0%   303 syllables without tone   日ʐʅ 四sɿ 十ʂʅ | 之tsɿ 治tʂʅ 刺tsʰɿ | 不ɚ 而ɚ 二ɚ
+  南安(溪美镇)                                      s  0.0%  ts  0.0%  l  3.7%  ŋ  0.2%   452 syllables without tone   熱l 如l 六l | 毛m 麻m 鳥n
+  长阳                                           s  2.8%  ts  6.8%  l  3.2%  ŋ  0.0%   291 syllables without tone   四sɿ 十sɿ 死sɿ | 之ʦɿ 治ʦɿ 刺ʦʰɿ | 而øɚ 熱øɚ 二øɚ
+  临县三交同音字表20220310                             s  8.4%  ts 24.8%  l  3.2%  ŋ  0.0%   357 syllables without tone   氣sɿ 出sɿ 日zʮ | 之tsɿ 不tsɿ 其tsɿ | 一ər 人ər 二ər
+  临县前柏塔同音字表2022.5.19                           s  8.4%  ts 24.7%  l  3.2%  ŋ  0.0%   362 syllables without tone   氣sɿ 出sɿ 日zʮ | 之tsɿ 不tsɿ 其tsɿ | 一ər 人ər 二ər
