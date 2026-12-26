@@ -600,7 +600,16 @@ Why it fails: a turn of the whole ring puts signs where they never stand in a wo
 **Small wheels** keep the fixed places (`probes/small_wheels.py` + .out): tall signs turn only among tall signs, endings among endings, and so on. 15 wheels, all orders, the same five causes. The best saving is 0.002 bits a word, and the words dealt at random reach the same. Latin and Bavarian with vowels really turned by the ending before: 0.45 and 0.55 bits.  
 
 Weakened: a letter shift that changes from word to word, along the ring or in small wheels, set by any of these five causes. A sign seems to stay the same sign whatever stands around it.  
-Not tested: a shift that stays the same for a page or a hand (it would leave no trace here), a cause made of two signs together, or a shift combined with several signs for one letter.  
+Not tested: a shift that stays the same for a hand (tested next section, weakened), a cause made of two signs together, or a shift combined with several signs for one letter.  
+
+## Currier B is Currier A with its signs moved (2026-12-26, night shift)  
+Idea: a shift that never changes inside one hand would leave no trace in turn_back.py. Then B would be A after a turn of the ring.  
+Test: `probes/a_to_b.py` (+ .out). A words are rewritten to make as many as possible B words; rules found on half of the pages, measured on the others.  
+- Ring turned by 1 to 16 places: the running words in common fall from 35 % to 2 % at best (herbal pages 26 % to 2.5 %).  
+- Swapping any two signs: never helps.  
+- Pieces of words rewritten: ten rules give 35 → 48 % (herbal 26 → 38 %; two halves of A as they are: 53 %). They are no system: cho → a, ey → edy at the end, cth → ch at the start. Three rules put into Latin on purpose are found again (65 → 81 %, where 80 % is the most possible without rules).  
+- The user's view fits: the words are largely the same. The main difference is not q- 󿐝 but -edy 󿐆󿐉󿐗: leaving out q- closes 1 point of the gap, reading -edy as -y closes 4 (herbal 6).  
+Weakened: one fixed shift or sign swap between the two hands. A and B write with the same signs in the same roles.  
 
 ## One Voynich word = one shortened word, one sign a letter (2026-12-26, night shift)  
 Idea: follow-up of the part-of-the-word test. The scribe shortens every word by a fluent rule (first letters + ending, first + last syllable, consonants + ending, last three or four letters …), with or without a shift or mark carried over from the word before.  

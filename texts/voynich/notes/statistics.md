@@ -25,6 +25,7 @@ How much a word tells about the next one (above chance inside the page, `probes/
 ## Word and glyph statistics verified on our transcription (probes/voynich_corpus.py)  
 - totals: daiin 848, ol 559, chedy 508, aiin 500, or 396, qokeedy 307, qokedy 276, qokaiin 266, dain 216, otedy 163, okedy 119, ain 118  
 - daiin thins out from A to B: herbal A 1 word in 21, pharma A 1 in 27, herbal B 1 in 47, bio B 1 in 85, stars B 1 in 91 (Zandbergen)  
+- A against B, running words in common (probes/a_to_b.py, all pages / herbal pages; two halves of A 62.0 %): as written 37.5 / 30.8 %, without q- 38.4 / 31.7 %, without qo- o- y- 40.4 / 34.4 %, -edy read as -y 41.9 / 37.0 %, all without e and q- and with -edy = -y 46.2 / 42.8 % (A-A 69.7 %)  
 - B marker words: chedy 498× in B, 1× in A; okedy 114× in B, 0× in A; bigram ed 40.4 vs 0.57 per 1000 glyphs (~70×); lk 8.2 vs 0.7 (~12×)  
 - qo- starts 14% of words overall but only 1.2% on the zodiac pages (Pelling)  
 - gallows frequency k > t > p > f (11093, 6998, 1675, 501 incl. bench forms); bench forms ckh 902, cth 921, cph 213, cfh 73  

@@ -1,0 +1,73 @@
+
+## A → B, herbal pages only
+  as written: 26.2% of the running words in common (pages not used for the search)
+  ring turned 1-16 places: best 2.5% at 14
+  signs swapped: no swap helps
+  pieces rewritten: cho → a 29.7%, chy → chdy 31.5%, ey$ → edy 32.0%, cha → a 32.8%, ^cth → ch 33.9%, tch → ke 35.3%, ko → ka 35.6%, ad →  36.5%, sho$ → or 38.4%, ^ckh → qok 38.4%
+  neighbours known in the other text: 1.6% (dealt 1.0%), after rewriting 4.1% (dealt 2.9%)
+
+## A → B, all pages
+  as written: 35.2% of the running words in common (pages not used for the search)
+  ring turned 1-16 places: best 1.9% at 3
+  signs swapped: no swap helps
+  pieces rewritten: ol$ → edy 38.8%, chor → ol 41.2%, chy → ar 42.8%, ^cth → qok 43.9%, o$ → ol 44.8%, cha → a 45.3%, ^e → she 46.2%, ^ckh → ote 46.7%, ko →  47.2%, eor$ → dy 47.7%
+  neighbours known in the other text: 6.4% (dealt 4.6%), after rewriting 13.0% (dealt 10.1%)
+
+## herbal B → other B (same hand, other subject)
+  as written: 41.7% of the running words in common (pages not used for the search)
+  ring turned 1-16 places: best 1.7% at 3
+  signs swapped: no swap helps
+  pieces rewritten: ek → e 42.1%, ^y → qo 43.1%, od →  43.1%, ^dy → ol 44.0%, e$ → edy 44.3%, m$ → in 44.6%, s$ → dy 45.1%, chy → y 45.3%, qo$ → l 45.7%, d$ → y 45.7%
+  neighbours known in the other text: 12.9% (dealt 7.4%), after rewriting 17.2% (dealt 11.6%)
+
+## A → A, every other page
+  as written: 53.2% of the running words in common (pages not used for the search)
+  ring turned 1-16 places: best 2.2% at 3
+  signs swapped: no swap helps
+  pieces rewritten: os → ol 53.4%
+  neighbours known in the other text: 6.5% (dealt 4.2%), after rewriting 6.7% (dealt 4.4%)
+
+## Latin → Latin with three rules put in
+  as written: 65.4% of the running words in common (pages not used for the search)
+  ring turned 1-16 places: best 50.0% at 1
+  signs swapped: no swap helps
+  pieces rewritten: E$ → IM 75.1%, Ush$ → O 78.7%, ^QU → chU 80.7%
+  neighbours known in the other text: 30.3% (dealt 6.9%), after rewriting 45.4% (dealt 10.4%)
+
+## Latin → Latin
+  as written: 80.3% of the running words in common (pages not used for the search)
+  ring turned 1-16 places: best 60.6% at 1
+  signs swapped: no swap helps
+  pieces rewritten: none helps
+  neighbours known in the other text: 44.8% (dealt 9.7%), after rewriting 44.8% (dealt 9.7%)
+
+## What makes the difference? Words in common, A with B beside A with A (every other page)
+  as written                           A-B all 37.5%   A-B herbal 30.8%   A-A 62.0%
+  without q-                           A-B all 38.4%   A-B herbal 31.7%   A-A 63.4%
+  without qo-, o-, y-                  A-B all 40.4%   A-B herbal 34.4%   A-A 67.6%
+  without e                            A-B all 42.3%   A-B herbal 35.1%   A-A 67.9%
+  -edy = -y                            A-B all 41.9%   A-B herbal 37.0%   A-A 62.8%
+  without q- and with -edy = -y        A-B all 42.8%   A-B herbal 37.7%   A-A 64.2%
+  without q-, e, and with -edy = -y    A-B all 46.2%   A-B herbal 42.8%   A-A 69.7%
+  far more in A: daiin 4.5%/1.3%, chol 2.5%/0.4%, chor 1.6%/0.1%, s 1.8%/0.4%, sho 0.9%/0.1%, chy 1.0%/0.2%, cthy 0.8%/0.0%, shol 1.0%/0.2%, dy 1.1%/0.5%, shor 0.6%/0.1%, cthol 0.5%/0.0%, cho 0.5%/0.1%, shy 0.6%/0.1%, dain 0.9%/0.5%, qotchy 0.4%/0.1%, dol 0.6%/0.2%, cthor 0.4%/0.0%, cheor 0.4%/0.1%, dor 0.4%/0.1%, chaiin 0.3%/0.0%
+  far more in B: chedy 0.0%/2.1%, shedy 0.0%/1.8%, qokeedy 0.0%/1.3%, qokedy 0.0%/1.2%, qokain 0.0%/1.2%, ol 0.9%/1.8%, qokaiin 0.2%/1.1%, aiin 0.8%/1.6%, qokeey 0.4%/1.1%, ar 0.5%/1.1%, otedy 0.0%/0.6%, qokal 0.1%/0.7%, al 0.2%/0.8%, qol 0.1%/0.6%, lchedy 0.0%/0.5%, okain 0.1%/0.6%, chdy 0.1%/0.6%, okedy 0.0%/0.5%, qokar 0.1%/0.6%, okeedy 0.0%/0.4%
+
+## By eye: A lines rewritten with the herbal rules
+  f2r.1   kydainy ypchol daiin otchal ypchaiin ckholsy
+         kydainy ypal daiin otal ypaiin qokolsy
+  f2r.2   dorchory chkar s shor cthy cto
+         dorary chkar s shor chy cto
+  f2r.3   qotaiin cthey y chor chy ydy chaiin
+         qotaiin chedy y ar chdy ydy aiin
+  f2r.4   coaiidy chtod dy cphy dals chokaiin d
+         coaiidy chtod dy cphy dals akaiin d
+  f2r.5   otochor al shodaiin chol dan ytchaiin dan
+         otoar al shodaiin al dan ytaiin dan
+  f2r.6   saiin dain d dkol sor ytoldy dchol dchy cthy
+         saiin dain d dkal sor ytoldy dal dchdy chy
+  f2r.7   shor ckhy daiiny chol dan
+         shor qoky daiiny al dan
+  f2r.8   kydain shaiin qoy s shol fodan yksh olsheey daiildy
+         kydain shaiin qoy s shol fodan yksh olsheedy daiildy
+  f2r.9   dls sho kol sheey qokey ykody so chol yky dain daiisol
+         dls or kal sheedy qokedy yky so al yky dain daiisol
