@@ -449,4 +449,6 @@ Strokes on the sign after them, a shift left at a word's end carried into the ne
 - **One letter back:** the endings turn Latin-looking, -dy = AS, -aiin = AL/AM, so f78r.5 reads "TFAS TES BOA TAS OFAS OFAM OAFAS" and f103r.2 "BAM NE TTIBS … OMTS NAA". But the words are the Voynich repeats (qokedy qokedy = OFAS OFAS), the openings stay consonant clumps (OF-, TF-, SN-), and no line makes sense.  
 - Read backwards, every -dy word starts SB-.  
 
+- Gallows as shifts too (k t p f = 1 2 3 4 letters back, carried on), word-initial o silent: the OF- clumps go, but f3r reads "STNC TOC BAG ORAG TAG", f78r "OUS OUS BAA OUS OUS". Gallows as shifts kill the letters they stood for and help nothing.  
+
 Weakened, not ruled out: only the endings come close, and the one-back shift alone does that. Next near misses: the shift may count along the ring signs instead of the Latin alphabet, or the gallows may need their own shift.  

@@ -75,12 +75,15 @@ def bodies():
 ISIDORE_LATIN = "ABCDEFGILMNOPRSTU"
 RING_LETTERS = dict(zip(["l", "d", "r", "v", "x", "k", "m", "f", "t", "s", "@170;", "@171;", "y", "c", "@172;"],
                         "ABCDEFGIMNOPSTU")) | {"p": "I"}
-STROKE_KEYS = {"strokes e and i shift the letter before; o = O, a = A, n = N, h and q silent": ("ei", 1, False),
-               "only e shifts; i = I": ("e", 1, False),
-               "e and i shift one letter back": ("ei", -1, False),
-               "e and i shift the next letter, carried over word ends": ("ei", 1, True),
-               "e shifts the next letter, carried over; i = I": ("e", 1, True),
-               "e and i shift the next letter back, carried over": ("ei", -1, True)}
+STROKES_ON, STROKES_BACK, E_ON = {"e": 1, "i": 1}, {"e": -1, "i": -1}, {"e": 1}
+GALLOWS_BACK = STROKES_BACK | {"k": -1, "t": -2, "p": -3, "f": -4}
+STROKE_KEYS = {"strokes e and i shift the letter before; o = O, a = A, n = N, h and q silent": (STROKES_ON, False),
+               "only e shifts; i = I": (E_ON, False),
+               "e and i shift one letter back": (STROKES_BACK, False),
+               "e and i shift the next letter, carried over word ends": (STROKES_ON, True),
+               "e shifts the next letter, carried over; i = I": (E_ON, True),
+               "e and i shift the next letter back, carried over": (STROKES_BACK, True),
+               "same, gallows k t p f are shifts back by 1 2 3 4 too, word-initial o silent": (GALLOWS_BACK, True, "o")}
 STROKE_SIGNS = {"o": "O", "a": "A", "n": "N", "i": "I", "h": "", "q": ""}
 GLYPH = re.compile(r"@\d+;|.")
 
@@ -91,7 +94,7 @@ def shifted(letter, steps):
     return ISIDORE_LATIN[(ISIDORE_LATIN.index(letter) + steps) % len(ISIDORE_LATIN)]
 
 
-def stroke_line(words, shifters, step, forward):
+def stroke_line(words, shifters, forward):
     """Strokes shift the letter before them, or (forward) the next letter, a shift left at a word's end carrying over
     into the next word, as a scribe would hold it in mind while writing on."""
     read, pending = [], 0
@@ -100,9 +103,9 @@ def stroke_line(words, shifters, step, forward):
         for sign in GLYPH.findall(word):
             if sign in shifters:
                 if forward:
-                    pending += step
+                    pending += shifters[sign]
                 elif letters:
-                    letters[-1] = shifted(letters[-1], step)
+                    letters[-1] = shifted(letters[-1], shifters[sign])
             elif letter := RING_LETTERS.get(sign, STROKE_SIGNS.get(sign, "?")):
                 letters.append(shifted(letter, pending) if forward else letter)
                 pending = 0 if forward and letter in ISIDORE_LATIN else pending
@@ -116,12 +119,13 @@ def strokes():
     for t in tokens():
         if t.locus == "P":
             lines.setdefault((t.folio, t.line), []).append(t.word)
-    for name, (shifters, step, forward) in STROKE_KEYS.items():
+    for name, (shifters, forward, *front) in STROKE_KEYS.items():
+        silent_front = front[0] if front else ""
         for direction, turn in (("forwards", lambda w: w), ("each word backwards", lambda w: w[::-1])):
             print(f"\n### {name}, {direction}")
             for folio, _ in SAMPLES:
                 for (page, number), line in [(k, v) for k, v in lines.items() if k[0] == folio][:BODY_LINES]:
-                    read = stroke_line([turn(w) for w in line], shifters, step, forward)
+                    read = stroke_line([turn(w).removeprefix(silent_front) for w in line], shifters, forward)
                     print(f"  {page}.{number:<3} {' '.join(read)}\n  {'':8}{''.join(read).lower()}")
 
 

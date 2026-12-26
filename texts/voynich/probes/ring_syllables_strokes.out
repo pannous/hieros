@@ -598,3 +598,103 @@
           aacatoicabeosbmsioseocafasflcoaafosbmmscafcamosbfo
   f103r.6   SRO NUB FM SBDO SEO SBM SBAAEO SMTN SBLO OMO AMO NAN GA
           sronubfmsbdoseosbmsbaaeosmtnsbloomoamonanga
+
+### same, gallows k t p f are shifts back by 1 2 3 4 too, word-initial o silent, forwards
+  f1r.1   RTSN SUA AC ATL NOA NOCS TAM S NC NOABS
+          rtsnsuaacatlnoanocstamsncnoabs
+  f1r.2   NOCS TUC C S UB TTL NAC AN STC TTC BAN
+          nocstuccsubttlnacanstcttcban
+  f1r.3   NSAA NP C SUL NOB TMACS TI BACAL NS
+          nsaanpcsulnobtmacstibacalns
+  f1r.4   NOL N LN COAOP TSC BAL UL C UN
+          nolnlncoaoptscbalulcun
+  f1r.5   NAB S TUC TTL TSC TRL
+          nabstucttltsctrl
+  f1r.6   SBACAMS
+          sbacams
+  f3r.1   LNN OSA TOA TMA BAF?
+          lnnosatoatmabaf?
+  f3r.2   STNC TOC BAG ORAG TAG
+          stnctocbagoragtag
+  f3r.3   TOC OTNC TOA BAL TP
+          tocotnctoabaltp
+  f3r.4   NTR TOC TAA TA? TAG TO
+          ntrtoctaata?tagto
+  f3r.5   ONA TOAOAS N TAG TMA
+          onatoaoasntagtma
+  f3r.6   STTL TOC TMG TABAG
+          sttltoctmgtabag
+  f78r.3   LAOC NAS OPAS OUS BS ONA R
+          laocnasopasousbsonar
+  f78r.4   OTS OUS NAS RAS TC AUS BAG
+          otsousnasrastcausbag
+  f78r.5   TUS TP BOA TAS OUS OUM AUS
+          tustpboatasousoumaus
+  f78r.6   SSS OTA BOA NAS OUAC TTO MC BOC C
+          sssotaboanasouacttomcbocc
+  f78r.7   OUA TS OUS OUS BAA OUS OUS N ?AG
+          ouatsousousbaaousousn?ag
+  f78r.8   BNAS OUS UC OUS NAS SUS NAS OR
+          bnasousucousnassusnasor
+  f103r.1   PAAA NBS SPSPS O ANR ON OTA NAS SNBAA BAM UA BAABS
+          paaanbsspspsoanronotanassnbaabamuabaabs
+  f103r.2   BAM N RTTS BAAOR PAS GOA T RC RS NAA AO NAC AM  SAS
+          bamnrttsbaaorpasgoatrcrsnaaaonacamsas
+  f103r.3   SNBAM N PNP MUA TAS TTR C COA UL TA  SC TC TAA
+          snbamnpnpmuatasttrccoaultasctctaa
+  f103r.4   STAS OUS US OO P TBAC A AOP TAACAAS
+          stasoususooptbacaaoptaacaas
+  f103r.5   LTACAA UAC NAS N OP AUC NO UAOC NAS S AUC T AS
+          ltacaauacnasnopaucnouaocnassauctas
+  f103r.6   TP BAM N RS P NAS OTABS NTP OTS OM T NAN AG
+          tpbamnrspnasotabsntpotsomtnanag
+
+### same, gallows k t p f are shifts back by 1 2 3 4 too, word-initial o silent, each word backwards
+  f1r.1   NSTA RAR CA NTT AON SCON NBR S CO RBAON
+          nstararcanttaonsconnbrscorbaon
+  f1r.2   SCON CAS CO S CU MTR CAN MA CAR CAR NAB
+          sconcascoscumtrcanmacarcarnab
+  f1r.3   CTSN SL CO NTR BON SCAOR NP NTCAB SN
+          ctsnslcontrbonscaornpntcabsn
+  f1r.4   NMN SI NOL SMAOC CAP NTB NTN CO NAN
+          nmnsinolsmaoccapntbntnconan
+  f1r.5   CUN S CAS NTR CAP NTO
+          cunscasntrcapnto
+  f1r.6   SNUCABS
+          snucabs
+  f3r.1   NOM TAL AOT AOR ?GUB
+          nomtalaotaor?gub
+  f3r.2   COSS COT GAB GATM GAT
+          cosscotgabgatmgat
+  f3r.3   COTO COSO AOT NTB SR
+          cotocosoaotntbsr
+  f3r.4   SSN COT AAT ?AT GAT T
+          ssncotaat?atgatt
+  f3r.5   AON SAOAOT N GAT AOR
+          aonsaoaotngataor
+  f3r.6   NTRS COT GOR GABAAM
+          ntrscotgorgabaam
+  f78r.3   COBM PBM SBSL SBM SB AON SN
+          cobmpbmsbslsbmsbaonsn
+  f78r.4   SBL SBM SBM SBS AAM SBTO GAB
+          sblsbmsbmsbsaamsbtogab
+  f78r.5   SBR SR AOB SBS SBM NUN SBTO
+          sbrsraobsbssbmnunsbto
+  f78r.6   SBN AAM AOB SBM CABM SPT COM COB CO
+          sbnaamaobsbmcabmsptcomcobco
+  f78r.7   AAN SBL SBM SBM AAB SBM SBM N GA?????
+          aansblsbmsbmaabsbmsbmnga?????
+  f78r.8   SBMB SBM CAN SBM SBM SBP SBM SN
+          sbmbsbmcansbmsbmsbpsbmsn
+  f103r.1   AABS OBN STOTO SL SMA SI AAM SBM AABNS NUB AAN SBAAB
+          aabsobnstotoslsmasiaamsbmaabnsnubaansbaab
+  f103r.2   NUB L SBPT SNAAB SBSL AON I CA STM AAN SS CAN NU N SBS
+          nublsbptsnaabsbslaonicastmaansscannunsbs
+  f103r.3   NUBNS I SMS AAN PBS SST CO AOCO NTN AA I CA BAM AAT
+          nubnsismsaanpbssstcoaocontnaaicabamaat
+  f103r.4   SBSS SBM SBM SL SM CABT AO SMA SAACABS
+          sbsssbmsbmslsmcabtaosmasaacabs
+  f103r.5   AACATO UABM SBM SI SM CAU SI COAAN SBM P CAB AM SBN
+          aacatouabmsbmsismcausicoaansbmpcabamsbn
+  f103r.6   SRO NUB L SBL SM SBM SBAAM SRN SBL M AM NAN GA
+          sronublsblsmsbmsbaamsrnsblmamnanga
