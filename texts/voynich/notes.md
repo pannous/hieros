@@ -39,6 +39,12 @@ Details and counts: notes/theories/ping_pong.md, "Melodies written in letters" (
 - Mixed-up rings do as well as the real one, so this says nothing about the ring. Counts: probes/melody_harmony.out.  
 - Idea of the user: the bench is a sharp. There is no separate flat sign, but there are two benches, 󿐌󿐏 (ch) and 󿐊󿐏 (sh) with a plume; the plumed one could be the flat. Both can be heard in the player. Not tested.  
 
+## daldy, heard as the end of a song (user, 2026-12-26)  
+- 󿐉󿐐󿐚󿐉󿐗 (daldy) in the Byzantine key: same, same, one up, back, a third down (sol sol la sol mi). The first notes of "Silent Night" are sol la sol mi.  
+- Where the tune gets too low, the player lifts the last note by an octave: sol sol la sol, then up a sixth (f38v, f68v2, f112v). That is close to "Happy Birthday".  
+- 18 times in the manuscript, 9 of them the last word of a line (f13r, f38v, f48r, f68v2, f75r, f81v, f89v1, f103r, f112v). Never in the last line of a page; in the line before it on f38v, f79v, f112v.  
+- The steps are guesses, so the tune is ours; the place at the end of the line is the manuscript's.  
+
 ## Sources  
 - al-Urmawi: https://muslimheritage.com/safi-al-din-urmawi-theory-music/ , manuscript https://www.qdl.qa/en/archive/81055/vdc_100108803339.0x00007a , 17 and 18 https://toc.ui.ac.ir/article_29736_0be7167d32c941d14be0a1ef041a046b.pdf  
 - Prosdocimus: https://chmtl.indiana.edu/tml/15th/PROPAR_TEXT.html , Ugolino: https://www.academia.edu/291975/Pythagorean_intonation_and_the_rise_of_the_triad  
