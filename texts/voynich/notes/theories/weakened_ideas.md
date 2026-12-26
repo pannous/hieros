@@ -770,3 +770,11 @@ Counted again with all spaces removed (Bavarian = Megenberg, joined too), what f
 - a = e shares the commonest followers (-er -el -en -em), but e too is far freer than a. So e is nearer than t, not right. No single letter is so narrow: the entropy problem again.  
 - Still open: a = t only in the group s a = st, or a as part of a group (aiin, ar, al, am as whole units), joined to the word before.  
 - **The cut is real:** s and a stand apart 208 times and joined 302 times in Currier B (A: 66 and 111), often as a lone s: s aiin 35, saiin 85. So the scribe does part this pair, whatever it sounds like (see statistics.md, unreliable space before a-).  
+
+## The first sign of a word is only a joint, without a message of its own (2026-12-26, night shift)  
+- Idea: the scribe picks the first sign to fit the ending before; a reader may drop it. It would explain the link over the word space.  
+- Test without a key (`probes/joint_only.py`, out: `probes/joint_only.out`): if the ending before and the rest of the word are known, a mere joint tells nothing more, not even which page this is. A planted joint in Latin and Bavarian syllables gives 0.001–0.003 bits, as it should.  
+- Voynich: first sign of the body 0.029 bits (A) and 0.059 (B); inside one section and hand 0.028 and 0.039. The front mark (qo-, o-, y-) 0.025 and 0.053, inside one section and hand 0.023 and 0.033. The rest of the body tells no more than that: 0.019 and 0.038.  
+- Example, f27r: ·y begins with ch 7, sh 4, d 4 there, on f14v with d 6, cth 2, t 2. In the star pages -kaiin with l in front stands seven times each on f107r and f107v.  
+- So neither the first sign nor qo-/o-/y- can simply be dropped. The ending tells the page most of all (0.095 in B).  
+- Not excluded: a joint sign chosen by a habit that changes from page to page inside one hand. It would look the same. Also open: a sign that is joint and message at once, such as a letter shifted by the ending before.  

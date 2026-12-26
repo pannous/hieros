@@ -1,0 +1,60 @@
+
+## Voynich, Currier A: 11168 words, 3149 different
+  front mark           inside one section and hand 0.0227 bits (z   4.7) =   2.3% of its free bits
+  front mark           tells the page 0.0248 bits (z   5.4) =   2.5% of its 1.01 free bits; compared 43% of words | dropped: 2518 different, 9.03 bits a word
+  first sign of body   inside one section and hand 0.0279 bits (z   6.7) =   1.7% of its free bits
+  first sign of body   tells the page 0.0285 bits (z   6.5) =   1.7% of its 1.70 free bits; compared 72% of words | dropped: 1864 different, 8.05 bits a word
+  rest of body         inside one section and hand 0.0130 bits (z   3.6) =   0.8% of its free bits
+  rest of body         tells the page 0.0186 bits (z   5.6) =   1.1% of its 1.76 free bits; compared 75% of words | dropped: 822 different, 7.80 bits a word
+  ending               inside one section and hand 0.0316 bits (z   6.8) =   1.5% of its free bits
+  ending               tells the page 0.0375 bits (z   8.6) =   1.6% of its 2.28 free bits; compared 77% of words | dropped: 1660 different, 7.50 bits a word
+  words whose first sign of the body changes most from page to page:
+    ·y         H/1: all d106 ch101 cth89 sh58 | f27r ch7 sh4 d4 l1, f8r sh3 d3 ch3 s1, f14v d6 cth2 t2 ch1, f10r d4 cth2 ch2 ckh1, f15r cth5 sh2 ch2 d1, f45v d4 cth2 ch1 k1
+    ·          H/1: all s147 y74 o48 r39 | f93r s12 r2 l1, f6v s7 y3 m1, f42v d3 y2 o2 r1, f54r s6 o2 y1 sh1, f13v y4 o2 l1 s1, f21r o4 y2 l1 sh1
+    ·ey        H/1: all ch60 sh35 cth26 ckh12 | f30r ch6 sh3 ckh2, f27r ch4 cth2 sh1, f42v ch2 sh2 k1, f4v ch1 cth1 sh1 k1, f38v k2 sh1 t1, f47r ch2 ckh1 cth1
+    ·ey        P/1: all ch23 sh20 ckh11 cth10 | f101r sh6 ch2 cth1, f102r2 sh4 ckh2 cfh1 ch1, f89v2 ch4 ckh1 sh1 cth1, f102v1 sh3 ch2 ckh2, f89r2 ch4 sh1 cth1, f99r ckh4 ch2
+    ·ain       H/1: all d81 ch11 sh4 s4 | f10v d3 s1, f22r d3 sh1, f23r d4, f25r ch2 cth2, f32v d4, f38v d4
+    ·aiin      P/1: all d96 s9 r2 t1 | f89r2 d18 s3, f101r d12, f89r1 d8 s1 t1, f89v1 d9 s1, f89v2 d9, f99r d8
+    ·odaiin    H/1: all ch23 sh14 t3 s2 | f93r sh3 ch2, f53v sh3 t1, f51v sh1 t1 ch1, f8r ch2, f21v ch1 t1, f30r ch2
+    o·ey       P/1: all k12 ckh4 cth1 t1 | f102v2 k7, f89r2 k2 ckh1, f99r ckh1 cth1, f99v ckh1 t1, f102r2 k2, f100v r1
+
+## Voynich, Currier B: 23047 words, 4732 different
+  front mark           inside one section and hand 0.0327 bits (z   7.7) =   3.2% of its free bits
+  front mark           tells the page 0.0529 bits (z  14.0) =   5.2% of its 1.02 free bits; compared 57% of words | dropped: 3746 different, 8.95 bits a word
+  first sign of body   inside one section and hand 0.0385 bits (z  10.4) =   2.9% of its free bits
+  first sign of body   tells the page 0.0591 bits (z  17.0) =   4.0% of its 1.49 free bits; compared 77% of words | dropped: 2897 different, 8.35 bits a word
+  rest of body         inside one section and hand 0.0331 bits (z  10.3) =   2.3% of its free bits
+  rest of body         tells the page 0.0379 bits (z  12.6) =   2.4% of its 1.61 free bits; compared 81% of words | dropped: 971 different, 8.07 bits a word
+  ending               inside one section and hand 0.0744 bits (z  21.4) =   3.2% of its free bits
+  ending               tells the page 0.0949 bits (z  24.5) =   3.7% of its 2.58 free bits; compared 86% of words | dropped: 2290 different, 7.27 bits a word
+  words whose first sign of the body changes most from page to page:
+    qo·ain     S/3: all k96 t32 d4 r2 | f111v k24 t4, f116r k18 t2 r1, f103r k6 t2 r1, f103v k6 t3, f107v k9, f106r k8
+    qo·eey     S/3: all k158 t22 e3 ckh2 | f103r k27 t2, f111r k21 t1, f108v k21, f103v k12 t1, f107v k11 t1, f112r k11 t1
+    ·eol       S/3: all ch50 sh23 k6 t4 | f108v ch9 sh2 k2, f104v sh4 ch3, f103r sh4 ch2, f106r ch3 sh2, f108r ch2 k2 sh1, f111v ch4 sh1
+    o·edy      S/3: all t59 k32 e4 ckh3 | f108r k16 t13 ckh1, f108v t6 k2, f112r t5 k3, f116r t5 k2, f103v t4 sh1 k1, f103r t3 k2
+    ·kaiin     S/3: all l39 ch6 sh3 s2 | f107r l7 ch1, f107v l7, f113r l4 ch2 sh1, f113v l5, f104r l4, f103r l2 sh1
+    ·dy        S/3: all ch36 sh12 l6 cth1 | f108r ch7, f106v ch4 sh1, f114r ch5, f103v sh2 ch2, f106r ch3 sh1, f114v ch3 l1
+    qo·ey      S/3: all k40 t11 e9 ch4 | f108v k6 t2 e1, f103r k5 t2 ch1, f108r k6 t1 ckh1, f116r k5 t2, f112v k3 e2, f103v k3 t1
+    ·eol       B/2: all ch29 sh25 t5 k1 | f83v ch5 sh5, f79r sh5 ch2 t1, f80r ch3 sh3 t2, f77v sh4 ch1, f82r ch3 sh1, f83r ch3 sh1
+
+## Latin syllables, pages as in B: 23047 words, 1264 different
+  first letter         tells the page 0.0689 bits (z  20.8) =   3.4% of its 2.02 free bits; compared 88% of words | dropped: 422 different, 5.87 bits a word
+  middle               tells the page 0.0486 bits (z  17.7) =   4.4% of its 1.09 free bits; compared 71% of words | dropped: 311 different, 7.10 bits a word
+  last letter          tells the page 0.0651 bits (z  19.1) =   4.0% of its 1.65 free bits; compared 87% of words | dropped: 496 different, 6.43 bits a word
+
+## Latin syllables behind a planted joint: 23047 words, 2971 different
+  planted joint        tells the page 0.0025 bits (z   0.9) =   0.2% of its 1.01 free bits; compared 79% of words | dropped: 1264 different, 8.33 bits a word
+  first letter         tells the page 0.0492 bits (z  16.3) =   2.5% of its 1.95 free bits; compared 82% of words | dropped: 1037 different, 7.63 bits a word
+  middle               tells the page 0.0363 bits (z  13.0) =   3.3% of its 1.09 free bits; compared 59% of words | dropped: 1042 different, 8.85 bits a word
+  last letter          tells the page 0.0474 bits (z  15.6) =   3.0% of its 1.57 free bits; compared 81% of words | dropped: 1209 different, 8.17 bits a word
+
+## Bavarian syllables, pages as in B: 23047 words, 2552 different
+  first letter         tells the page 0.1172 bits (z  33.3) =   7.6% of its 1.55 free bits; compared 70% of words | dropped: 1308 different, 6.98 bits a word
+  middle               tells the page 0.0980 bits (z  29.8) =   8.0% of its 1.22 free bits; compared 74% of words | dropped: 408 different, 7.07 bits a word
+  last letter          tells the page 0.1054 bits (z  29.4) =   8.0% of its 1.31 free bits; compared 70% of words | dropped: 1395 different, 7.33 bits a word
+
+## Bavarian syllables behind a planted joint: 23047 words, 4599 different
+  planted joint        tells the page 0.0010 bits (z   0.3) =   0.1% of its 1.03 free bits; compared 70% of words | dropped: 2552 different, 8.66 bits a word
+  first letter         tells the page 0.0904 bits (z  26.7) =   6.0% of its 1.51 free bits; compared 62% of words | dropped: 2500 different, 8.70 bits a word
+  middle               tells the page 0.0805 bits (z  26.4) =   6.7% of its 1.20 free bits; compared 62% of words | dropped: 1329 different, 8.87 bits a word
+  last letter          tells the page 0.0861 bits (z  26.6) =   6.7% of its 1.29 free bits; compared 62% of words | dropped: 2709 different, 9.01 bits a word

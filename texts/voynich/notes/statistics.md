@@ -75,6 +75,16 @@ The prefixes are o- 󿐔 and qo- 󿐝󿐔, counted on words longer than two sign
 
 Labels take o- more than running text does, and almost never take qo-.  
 
+## What each part of a word tells about its page (2026-12-26, probes/joint_only.py + .out)  
+Bits beyond the ending before and the rest of the word, less chance; in brackets inside one section and hand.  
+| | front mark | first sign of body | rest of body | ending |  
+|---|---|---|---|---|  
+| Currier A | 0.025 (0.023) | 0.029 (0.028) | 0.019 (0.013) | 0.038 (0.032) |  
+| Currier B | 0.053 (0.033) | 0.059 (0.039) | 0.038 (0.033) | 0.095 (0.074) |  
+
+- Latin syllables 0.05–0.07 a part, Bavarian 0.10–0.12; a planted joint sign 0.001–0.003.  
+- No part of the word is idle.  
+
 ## The link over the word space: which side gives way? (2026-12-26, probes/link_direction.py + .out)  
 Word = front mark (qo, o, y, none) + body + ending. Bits beyond chance (words dealt inside their page):  
 | | ending – next front mark | ending – next body | ending – first sign of the next body | front mark – body before |  
