@@ -1093,3 +1093,8 @@ Test: `probes/margin_rule.py` (+ .out). Bits a part of the line above tells abou
 - The first sign of the second word above adds a little (A 2 of 200 deals as high): open, perhaps only the habits of a page (chance was dealt over the whole hand); not tested further.  
 
 Weakened: a shift carried down the margin from the first word above (or from the end of the line above).  
+
+## The few word runs that come back are set formulas, fragments of real speech (user's choice, 2026-12-27, night shift)  
+
+probes/far_phrases.py lists them: 126 runs of three different words come back where words dealt inside the line give 27; one run of four (ol shedy qokedy qokeedy, f75v.47, f84r.22). Most are common words (ol shedy qokedy on 5 pages, ol s aiin on 5); a few rare ones stand far apart: okeol ockhey chol (f99r.48 A, f104v.3 B), chaiin chcthy ctho (f10r.4, f44v.12), dar shey cthar (f1r.23, f8v.7).  
+Near or far (far_phrases.py distance, today's leaf numbers): the excess is the same at every distance. Two words: 2.3–2.6× chance on the same page, within 2 leaves and farther alike. Three words: B 6.7×, 6.1×, 7.0×; all 6.1×, 8.1×, 5.5×. Neither copying from close by nor formulas kept for far places: the words simply prefer certain neighbours everywhere, and two such links in a row give about 2.4² ≈ 6× for three words, which is what is found. Nothing beyond the word-pair links is left for formulas. Not tested: a shuffle that keeps the word pairs.  
