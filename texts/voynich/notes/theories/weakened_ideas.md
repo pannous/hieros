@@ -1019,3 +1019,21 @@ Weakened: one ring setting per page (and with it per quire or per section, which
 
   - Under a shift that moves from word to word, repeats come back turned far more often than equal (German and Bavarian alike). In the Voynich the equal repeats win 3 to 1, as in a text without a shift; the turned pairs are nearly all one-sign words (o l, s y) and the ending choice ar / al / am, air / ain.  
 Not covered: a turn that changes from word to word by a rule (tested before under carried and progressive shifts).  
+
+## A shift that moves on from sign to sign inside the word, tested without a key (2026-12-27, night shift)  
+Idea: the key moves one step (or 2, or 5) with every letter of a word and starts again with the next word. Tested before only by reading Latin through the ring (progressive key inside each word, 2026-12-25); now without any key.  
+Test: `probes/page_turn.py inside` (+ page_turn_inside.out). With such a key the ring signs at the 3rd place of a word are spread like those at the 2nd, turned by the step. For neighbouring places (among the ring signs, from the start and from the end): the turn that makes the two spreads most alike.  
+
+| best turn from place 3 to 4 / 4 to 5 (likeness unturned → turned) | |  
+|---|---|  
+| Latin, step 1 | 22 / 22 (0.41 → 0.79, 0.45 → 0.93) |  
+| Latin, step 5 | 18 / 18 (0.41 → 0.79, 0.36 → 0.93) |  
+| Latin, German, Bavarian as written | 0 / 0 |  
+| Voynich A | 0 / 0 (0.88, 0.95 unturned) |  
+| Voynich B | 0 / 0 (0.84, 0.93 unturned) |  
+
+- The controls show the step clearly from the start of the word; the Voynich shows none. Its places inside the word are spread alike as written.  
+- The turns at the edges of the Voynich word (last sign against the one before: 10 in A, 8 in B) come from the endings being other signs than the body. Bavarian and German as written show the same at their last letter (8).  
+
+Weakened: a key that moves with every sign inside the word, any step, read forwards or backwards.  
+Not covered: a key that moves only at some signs (only at ring signs after e, only at gallows …).  

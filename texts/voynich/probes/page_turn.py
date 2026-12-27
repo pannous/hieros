@@ -11,7 +11,11 @@ all other pages of the hand (log share, rare words smoothed); counted how often 
 against the rest left as written. PYTHONPATH=. python3 page_turn.py lines > page_turn_lines.out
 "words": a shift that moves from word to word would write a word said twice in one line as two turned forms. Counted for each turn: pairs of words up to
 NEAR apart in one line where the second is the first turned by that many places, against the same for words of two different lines of the page.
-PYTHONPATH=. python3 page_turn.py words > page_turn_words.out"""
+PYTHONPATH=. python3 page_turn.py words > page_turn_words.out
+"inside": a shift that moves on from sign to sign inside the word (progressive key) writes the same letters at the 2nd place of a word turned by one
+step against the 1st, at the 3rd by two … Then the ring signs at place n+1 are spread like those at place n turned by the step. For every pair of
+neighbouring places (counted among the ring signs of the word, from the start and from the end): likeness of the two spreads for each turn.
+Beside it Latin, German and Bavarian as written and with a step of 1, 2 and 5 a letter. PYTHONPATH=. python3 page_turn.py inside > page_turn_inside.out"""
 import random
 from collections import Counter
 from itertools import combinations
@@ -159,5 +163,44 @@ def by_word():
             turned_pairs(f"{language}, shift = place in the line", counted, len(FULL))
 
 
+PLACES = 5
+
+
+def spreads(words, size):
+    """place in the word → counts of the ring places, from the start and from the end"""
+    out = {}
+    for w in words:
+        ring = [x for x, _ in w if isinstance(x, int)]
+        for p in range(min(PLACES, len(ring))):
+            out.setdefault(("start", p), Counter())[ring[p]] += 1
+            out.setdefault(("end", p), Counter())[ring[-1 - p]] += 1
+    return out
+
+
+def inside_report(name, words, size):
+    held, best = spreads(words, size), []
+    for side in ("start", "end"):
+        for p in range(PLACES - 1):
+            a, b = held.get((side, p)), held.get((side, p + 1))
+            if not a or not b:
+                continue
+            scores = [likeness(a, Counter({(x + k) % size: n for x, n in b.items()})) for k in range(size)]
+            k = max(range(size), key=scores.__getitem__)
+            best.append(f"{side[0]}{p + 1}>{p + 2}: {k:2} ({scores[0]:.2f}→{scores[k]:.2f})")
+    print(f"{name:34} " + "  ".join(best))
+
+
+def by_inside():
+    from free_spellings import LANGUAGES, spelled
+    from own_or_next import FULL
+    print("best turn between neighbouring places (likeness unturned → turned); s = counted from the start, e = from the end")
+    for hand in "AB":
+        inside_report(f"Voynich {hand}", [signs(w) for (folio, _), words in LINES.items() if LANGUAGE.get(folio) == hand for w in words], len(RING))
+    for language, plain_words in LANGUAGES.items():
+        plain = [spelled([w], FULL) for w in plain_words]
+        for step in (0, 1, 2, 5):
+            inside_report(f"{language}, step {step}", [tuple(((FULL.index(x) + step * i) % len(FULL), False) for i, x in enumerate(w)) for w in plain], len(FULL))
+
+
 if __name__ == "__main__":
-    by_word() if "words" in sys.argv else by_line() if "lines" in sys.argv else by_page()
+    by_inside() if "inside" in sys.argv else by_word() if "words" in sys.argv else by_line() if "lines" in sys.argv else by_page()
