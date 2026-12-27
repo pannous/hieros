@@ -1,0 +1,33 @@
+
+## Voynich A (pair: after, before): 55 units cover 95 %; best half of the matched pairs: after 0.97, before 0.59
+   eod/eeod 0.99 0.68   op/of 0.99 0.79   ey/eey 0.99 0.81   ot/yt 0.99 0.42   h/oT 0.98 0.12   eol/eeol 0.98 0.80   k/t 0.98 0.96   ol/ain 0.98 0.33   p/f 0.97 0.76   or/ar 0.96 0.62   ok/yk 0.95 0.36   K/oK 0.95 0.33   eor/oiin 0.94 0.70   y/aiin 0.94 0.60   d/yd 0.94 0.49   T/oC 0.94 0.36   C/S 0.93 0.93   ear/oy 0.92 0.87   l/an 0.90 0.35   os/r 0.89 0.20
+
+## Voynich B (pair: after, before): 45 units cover 95 %; best half of the matched pairs: after 0.98, before 0.61
+   ed/eed 1.00 0.56   eod/eeod 1.00 0.70   K/eK 0.99 0.96   op/f 0.99 0.38   ey/eey 0.99 0.66   aiin/ain 0.99 0.92   T/h 0.99 0.16   ol/l 0.98 0.58   C/S 0.97 0.95   d/od 0.96 0.71   ok/k 0.96 0.07   o/eo 0.96 0.70   ar/air 0.95 0.92   yk/yt 0.95 0.99   y/eeey 0.94 0.11   s/r 0.93 0.93   or/eor 0.86 0.48   p/am 0.86 0.17   ot/t 0.85 0.46   al/eol 0.83 0.32
+
+## Bavarian as written: 16 units cover 95 %; best half of the matched pairs: after 0.90, before 0.59
+   D/G 0.95 0.85   L/Z 0.92 0.84   I/O 0.89 0.31   R/T 0.84 0.35   H/M 0.84 0.20   E/A 0.69 0.88   U/S 0.48 0.85   N/C 0.07 0.63
+
+## Bavarian, two spellings, chosen by the letter before: 32 units cover 95 %; best half of the matched pairs: after 0.95, before 0.36
+   G/D' 0.99 0.00   C'/C 0.99 0.00   T/N 0.98 0.52   D/L 0.97 0.45   R/M 0.94 0.38   I'/O' 0.92 0.23   I/O 0.91 0.69   Z'/T' 0.90 0.61   Z/G' 0.90 0.00   H/K 0.86 0.64   E/E' 0.85 0.00   R'/L' 0.78 0.83   S/S' 0.70 0.00   A/U' 0.66 0.00   M'/P 0.49 0.00   N'/U 0.00 0.00
+
+## Bavarian, two spellings, free: 32 units cover 95 %; best half of the matched pairs: after 1.00, before 0.99
+   D/D' 1.00 1.00   E'/E 1.00 1.00   N'/N 1.00 1.00   G'/G 1.00 0.98   C'/C 1.00 0.99   O'/O 1.00 1.00   S/S' 1.00 0.99   T/T' 1.00 0.99   U/U' 0.99 0.99   H/H' 0.99 0.99   I'/I 0.99 0.99   A/A' 0.99 0.99   R/R' 0.99 1.00   Z/Z' 0.98 0.99   L/L' 0.98 0.99   M'/M 0.98 0.99
+
+## German recipes as written: 17 units cover 95 %; best half of the matched pairs: after 0.91, before 0.61
+   D/H 0.95 0.11   U/I 0.92 0.69   E/A 0.89 0.85   R/L 0.88 0.79   T/Z 0.87 0.48   M/G 0.61 0.79   N/S 0.54 0.77   O/Y 0.41 0.50
+
+## German recipes, two spellings, chosen by the letter before: 32 units cover 95 %; best half of the matched pairs: after 0.92, before 0.29
+   G/G' 0.98 0.00   D/M' 0.95 0.00   T/Z 0.94 0.40   C/C' 0.92 0.00   R/L 0.92 0.37   D'/B' 0.91 0.69   U/I' 0.88 0.00   E/A 0.87 0.86   H/F 0.87 0.04   R'/L' 0.78 0.85   S/N 0.76 0.76   I/U' 0.76 0.00   E'/O 0.76 0.00   S'/T' 0.61 0.61   M/P 0.52 0.62   N'/Y 0.40 0.00
+
+## German recipes, two spellings, free: 34 units cover 95 %; best half of the matched pairs: after 1.00, before 0.99
+   C'/C 1.00 0.99   I'/I 1.00 0.99   N'/N 1.00 1.00   U/U' 1.00 0.99   E'/E 1.00 0.99   G'/G 0.99 0.98   M'/M 0.99 0.98   H/H' 0.99 1.00   A'/A 0.99 0.99   T'/T 0.99 0.99   L'/L 0.99 0.99   Z'/Z 0.99 0.98   D'/D 0.99 1.00   S'/S 0.99 0.99   O/O' 0.98 0.98   R/R' 0.97 0.99   Y'/Y 0.97 0.97
+
+## Latin as written: 15 units cover 95 %; best half of the matched pairs: after 0.94, before 0.73
+   T/R 0.96 0.75   C/L 0.93 0.73   M/D 0.92 0.71   S/N 0.90 0.85   I/A 0.83 0.92   U/O 0.72 0.73   P/B 0.59 0.53
+
+## Latin, two spellings, chosen by the letter before: 29 units cover 95 %; best half of the matched pairs: after 0.95, before 0.16
+   R/L 0.98 0.42   E/E' 0.97 0.00   C/N 0.97 0.67   D'/D 0.95 0.00   R'/T 0.95 0.00   S/C' 0.93 0.00   M'/M 0.91 0.00   L'/B' 0.90 0.67   O/O' 0.90 0.00   U/U' 0.89 0.00   N'/S' 0.89 0.87   I/I' 0.87 0.00   A/A' 0.85 0.00   P/P' 0.83 0.00
+
+## Latin, two spellings, free: 30 units cover 95 %; best half of the matched pairs: after 1.00, before 0.99
+   E'/E 1.00 1.00   O/O' 1.00 0.98   T/T' 1.00 1.00   S/S' 0.99 0.99   I/I' 0.99 0.99   U/U' 0.99 0.99   L'/L 0.99 0.99   R/R' 0.99 1.00   M/M' 0.99 0.99   C'/C 0.99 0.99   N'/N 0.99 0.99   A/A' 0.99 0.99   B/B' 0.99 0.98   P'/P 0.98 0.96   D'/D 0.98 0.99

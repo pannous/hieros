@@ -1055,3 +1055,22 @@ Test: `probes/ending_turn.py` (+ .out). Bodies with words of both families (A 15
 
 Weakened: the a family as the e family turned sign by sign along the ring; the neighbourhood of n and y is luck or has another cause.  
 Not covered: the whole a + i-run read as one sign (a turned y) without the closing sign counting.  
+
+## Two spellings for every letter, the unit before choosing which: couples of units (user's choice, 2026-12-27, night shift)  
+Idea: cut into units (o, a, y or an e-run before one other sign: ok, ol, ed, eed, aiin, ar, ch), the Voynich has about twice as many common units as Latin has letters. Perhaps each letter has two spellings, chosen by the unit before (the shift that carries over).  
+Test: `probes/couples.py` (+ .out). Two spellings of one letter are followed by the same things; if the unit before chooses, they stand after different things. For every pair of common units: likeness of what follows (after) and of what stands before (before); pairs matched greedily, best after first.  
+
+| best half of the matched pairs | after | before |  
+|---|---|---|  
+| Voynich A (55 units) / B (45 units) | 0.97 / 0.98 | 0.59 / 0.61 |  
+| Latin, German, Bavarian as written (15-17 letters) | 0.90-0.94 | 0.59-0.73 |  
+| the same, two spellings chosen by the letter before | 0.92-0.95 | 0.16-0.36 |  
+| the same, two spellings chosen freely | 1.00 | 0.99 |  
+
+- The Voynich has couples, but of two kinds, and neither is a letter written two ways by the unit before:  
+  - free variants, with the same things before and after: k/t 0.98/0.96, ch/sh 0.93/0.93 (A), aiin/ain 0.99/0.92, ar/air 0.95/0.92, yk/yt 0.95/0.99 (B). With them e/ee (ed/eed, ey/eey, eod/eeod) and p/f, whose before stays at 0.56-0.81.  
+  - the front mark or not, chosen by what stands before: ok/k 0.96/0.07, y/eeey 0.94/0.11 (B), ot/yt 0.99/0.42, ol/ain 0.98/0.33 (A). This is the known link from the ending to the next front mark (qo after -y).  
+- The free variants say what was known already: k/t, ch/sh, e/ee and the length of the i-run are free choices that carry nothing of their own.  
+
+Weakened: two spellings of the body signs chosen by the unit before. The only unit that the one before chooses is the front mark.  
+Not covered: couples that are not neighbours in shape (a letter written ok after one ending and ch after another).  
