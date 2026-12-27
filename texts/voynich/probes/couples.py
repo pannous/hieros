@@ -8,7 +8,10 @@ before (vowel or not) or freely, and as written.
 usage: PYTHONPATH=. python3 couples.py > couples.out
 "groups": three or more spellings for one letter. The common units are joined into groups while every pair inside a group is at least LIKE alike
 in what follows (complete linkage); printed: how many groups, and the groups. Beside it texts with 1, 2 or 3 spellings for every letter, chosen
-freely or by the letter before. PYTHONPATH=. python3 couples.py groups > couples_groups.out"""
+freely or by the letter before. PYTHONPATH=. python3 couples.py groups > couples_groups.out
+"phrases": every group written as one letter, lines joined across the spaces: do phrases come back? Counted as in phrases_across_spaces.py (equal
+stretches, words dealt inside the line as chance). Controls: Latin, Bavarian, German with 2 or 3 free spellings, grouped the same way from the data.
+PYTHONPATH=. python3 couples.py phrases > couples_phrases.out"""
 import math
 import random
 import re
@@ -16,6 +19,7 @@ import sys
 from collections import Counter
 
 from free_spellings import one_sign
+from phrases_across_spaces import measured
 from letter_per_word import LANGUAGE
 from own_or_next import FULL, LANGUAGES, spelled
 from spell_key_without_x import LINES
@@ -94,6 +98,37 @@ def groups(name, lines):
         clusters[i] += clusters.pop(j)
     shown = sorted(clusters, key=len, reverse=True)
     print(f"{name:52} {len(common):3} units → {len(clusters):3} groups: " + "  ".join("/".join(c) for c in shown if len(c) > 1))
+    return clusters
+
+
+def as_groups(word_lines, clusters):
+    """every unit written as one letter for its group; rare units keep a letter of their own"""
+    letter = {u: chr(0x100 + i) for i, c in enumerate(clusters) for u in c}
+    own = lambda u: letter.setdefault(u, chr(0x100 + len(letter)))
+    return [["".join(own(u) for u in w) for w in line] for line in word_lines]
+
+
+def main_phrases():
+    """missing phrases once every group of units is one letter: words are kept, dealt inside their line as chance"""
+    rng, jobs = random.Random(SEED), []
+    for hand in "AB":
+        chosen = [(folio, [units(w) for w in line]) for (folio, _), line in LINES.items() if LANGUAGE.get(folio) == hand]
+        word_lines = [line for _, line in chosen]
+        clusters = groups(f"Voynich {hand}", [[u for w in line for u in w] for line in word_lines])
+        jobs.append((f"Voynich {hand}, groups", as_groups(word_lines, clusters), [f for f, _ in chosen]))
+        jobs.append((f"Voynich {hand}, units", as_groups(word_lines, [[u] for line in word_lines for w in line for u in w]), [f for f, _ in chosen]))
+    for language, words in LANGUAGES.items():
+        text = spelled(words, FULL)[:60000]
+        for kinds in (2, 3):
+            written = [spellings(text[i:i + 30], rng, kinds, False) for i in range(0, len(text), 30)]
+            word_lines = [[line[k:k + 4] for k in range(0, len(line), 4)] for line in written]
+            clusters = groups(f"{language}, {kinds} free spellings", written)
+            pages = [i // 20 for i in range(len(word_lines))]
+            jobs.append((f"{language}, {kinds} free spellings, groups", as_groups(word_lines, clusters), pages))
+            jobs.append((f"{language}, {kinds} free spellings, as written", as_groups(word_lines, [[u] for line in written for u in line]), pages))
+    print()
+    for name, rows in map(measured, jobs):
+        print(f"{name:42} " + "   ".join(f"{n:2} signs: {found:6} pairs, dealt {dealt:6.1f}, joints {joints:6.1f}" for n, found, dealt, joints in rows))
 
 
 def spellings(text, rng, kinds, chosen):
@@ -131,4 +166,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main_groups() if "groups" in sys.argv else main()
+    main_phrases() if "phrases" in sys.argv else main_groups() if "groups" in sys.argv else main()
