@@ -1037,4 +1037,21 @@ Test: `probes/page_turn.py inside` (+ page_turn_inside.out). With such a key the
 
 Weakened: a key that moves with every sign inside the word, any step, read forwards or backwards.  
 Not covered: a key that moves only at some signs (only at ring signs after e, only at gallows …).  
-- Only at some signs (`probes/page_turn.py markers` → page_turn_markers.out): the ring signs after a sign against the same places in words without it. Controls with a step of 3 after E or after S find it every time (3, likeness 0.29-0.57 → 0.79-0.96). In the Voynich no turn after gallows (t k, with bench T K P), benches (ch sh), l r k t: weakened for these. After i, a and (B) e a turn shows; it is the ending n after i against y elsewhere, which stand next to each other on the ring: open, waiting for the user's say, not tested further.  
+- Only at some signs (`probes/page_turn.py markers` → page_turn_markers.out): the ring signs after a sign against the same places in words without it. Controls with a step of 3 after E or after S find it every time (3, likeness 0.29-0.57 → 0.79-0.96). In the Voynich no turn after gallows (t k, with bench T K P), benches (ch sh), l r k t: weakened for these. After i, a and (B) e a turn shows; it is the ending n after i against y elsewhere, which stand next to each other on the ring: tested in the next section (user's choice).  
+
+## -aiin as -y turned one step on the ring, -al as -edy (user's choice, 2026-12-27, night shift)  
+Idea: the a family (-aiin, -ar, -al, -am) is the e family (-y, -edy, -eo) turned back one ring place: y → n (15 → 14), d → l (3 → 2). Then a body that takes -aiin would take -(e)y as its other form, and a body with -al would take -(e)dy.  
+Test: `probes/ending_turn.py` (+ .out). Bodies with words of both families (A 154, B 253); each a word shared out over the e closings of its body, against the shares on those bodies.  
+
+| found / expected | -ed(y) | -eo | -(e)y |  
+|---|---|---|---|  
+| A, -al | 0.54 | 0.60 | 1.14 |  
+| A, -aiin/-ain | 0.55 | 0.72 | 1.11 |  
+| B, -al | 0.74 | 1.10 | 1.29 |  
+| B, -aiin/-ain | 0.72 | 1.26 | 1.30 |  
+
+- All four a closings behave the same: each goes with -(e)y a little more and with -edy less, -al no more with -edy than -aiin is. So the family as a whole leans to -y, but sign does not answer to sign.  
+- Common bodies: d takes an 625, ar 153, ey 129, al 81 (A); qok takes ed 590, an 527, ey 488, al 171 (B).  
+
+Weakened: the a family as the e family turned sign by sign along the ring; the neighbourhood of n and y is luck or has another cause.  
+Not covered: the whole a + i-run read as one sign (a turned y) without the closing sign counting.  
