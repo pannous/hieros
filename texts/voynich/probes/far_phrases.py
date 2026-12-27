@@ -6,7 +6,11 @@ the places are (other pages first) and how rare their words are. Beside each run
 usage: PYTHONPATH=. python3 far_phrases.py > far_phrases.out
 "distance" (user's choice): are the extra runs copies from close by or formulas from far away? Every pair of places of a run that comes back, by
 distance: same page, leaves within NEAR_LEAVES, farther; beside the same for words dealt inside their line. Today's leaf numbers, not the order of
-writing. PYTHONPATH=. python3 far_phrases.py distance > far_phrases_distance.out"""
+writing. PYTHONPATH=. python3 far_phrases.py distance > far_phrases_distance.out
+"chain": are there more runs of three than the word pairs alone make? Each hand written anew as a chain of words, every word drawn after the word
+before as often as that pair stands in the hand (line start and end count as words), lines as long as the real ones; runs of 3 and 4 that come back
+counted beside the real text, for all runs and for runs of common words only (a chain draws a rare word's one neighbour again and again).
+PYTHONPATH=. python3 far_phrases.py chain > far_phrases_chain.out"""
 import random
 import re
 import sys
@@ -17,15 +21,16 @@ from spell_key_without_x import LINES
 
 LENGTH, SEED, DEALS, SHOWN = 3, 1, 20, 60
 NEAR_LEAVES = 2
+COMMON = (1, 20, 50)  # chain: only runs whose words are seen at least this often in the hand
 LEAF_OF = {"fRos": 86}  # the rosette foldout, f85–f86
 
 
-def runs(lines, length):
+def runs(lines, length, allowed=None):
     found = defaultdict(list)
     for place, line in lines.items():
         for i in range(len(line) - length + 1):
             words = tuple(line[i:i + length])
-            if len(set(words)) == length:
+            if len(set(words)) == length and (allowed is None or allowed.issuperset(words)):
                 found[words].append(place)
     return {w: p for w, p in found.items() if len(p) > 1}
 
@@ -73,5 +78,38 @@ def distance():
             print(f"{length} words, {hand or 'all':3}  " + "   ".join(f"{n}: {found[n]:5} pairs, dealt {chance[n] / DEALS:7.1f} ({found[n] / max(chance[n] / DEALS, .1):4.1f}x)" for n in names))
 
 
+def chained(lines, rng):
+    """lines drawn from the hand's own word pairs; a line runs until it draws a line end, kept if as long as a real line"""
+    after = defaultdict(list)
+    for line in lines.values():
+        for a, b in zip([None] + line, line + [None]):
+            after[a].append(b)
+    out = {}
+    for place, line in lines.items():
+        while True:
+            drawn, word = [], rng.choice(after[None])
+            while word is not None:
+                drawn.append(word)
+                word = rng.choice(after[word])
+            if len(drawn) == len(line):
+                break
+        out[place] = drawn
+    return out
+
+
+def chain():
+    rng = random.Random(SEED)
+    for hand in ("A", "B"):
+        lines = {k: v for k, v in LINES.items() if LANGUAGE.get(k[0]) == hand}
+        seen = Counter(w for line in lines.values() for w in line)
+        chains = [chained(lines, rng) for _ in range(DEALS)]
+        for least in COMMON:
+            allowed = {w for w, n in seen.items() if n >= least}
+            for length in (3, 4):
+                found = len(runs(lines, length, allowed))
+                drawn = [len(runs(c, length, allowed)) for c in chains]
+                print(f"{hand}, words seen {least:2}+ times, runs of {length} that come back: {found:4}   word-pair chain {sum(drawn) / DEALS:6.1f} (from {min(drawn)} to {max(drawn)})")
+
+
 if __name__ == "__main__":
-    distance() if "distance" in sys.argv else main()
+    chain() if "chain" in sys.argv else distance() if "distance" in sys.argv else main()
