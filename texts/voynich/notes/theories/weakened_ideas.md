@@ -1074,3 +1074,20 @@ Test: `probes/couples.py` (+ .out). Two spellings of one letter are followed by 
 
 Weakened: two spellings of the body signs chosen by the unit before. The only unit that the one before chooses is the front mark.  
 Not covered: three or more spellings for one letter; a choice made by something farther back than the unit before.  
+
+## The first sign of a line set by a rule carried down from the word above (user's choice, 2026-12-27, night shift)  
+Idea: the first sign of a line depends on the first sign of the line above (notes/statistics.md, line is a unit). Either the look of the margin (only the sign above counts) or a shift carried down from the first word above (then more of that word counts).  
+Test: `probes/margin_rule.py` (+ .out). Bits a part of the line above tells about the first sign below beyond the first sign above; chance = the part dealt again among lines with the same first sign above (200 deals). Lines inside a paragraph, A 1322 pairs, B 1999.  
+
+| beyond the first sign above, bits (deals as high of 200) | A | B |  
+|---|---|---|  
+| ending of the first word above | +0.011 (53) | -0.004 (128) |  
+| second sign of the first word | +0.009 (45) | +0.001 (85) |  
+| first word, whole | -0.003 (119) | -0.010 (158) |  
+| last sign of the line above (read just before) | -0.005 (127) | +0.002 (84) |  
+| first sign of the second word above | +0.034 (2) | +0.018 (13) |  
+
+- Only the sign standing directly above counts; the rest of the word above adds nothing. That fits the look of the margin, not a rule carried in the word.  
+- The first sign of the second word above adds a little (A 2 of 200 deals as high): open, perhaps only the habits of a page (chance was dealt over the whole hand); not tested further.  
+
+Weakened: a shift carried down the margin from the first word above (or from the end of the line above).  

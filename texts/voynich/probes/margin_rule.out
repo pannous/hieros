@@ -1,0 +1,18 @@
+
+## A: 1322 pairs of lines; first sign above tells 0.181 bits beyond chance about the first sign below
+  ending of the first word         beyond the first sign above: +0.011 bits (found 0.560, dealt 0.549, 53 of 200 deals as high)
+  second sign of the first word    beyond the first sign above: +0.009 bits (found 0.296, dealt 0.287, 45 of 200 deals as high)
+  front mark of the first word     beyond the first sign above: +0.003 bits (found 0.020, dealt 0.017, 28 of 200 deals as high)
+  first word, whole                beyond the first sign above: -0.003 bits (found 1.803, dealt 1.806, 119 of 200 deals as high)
+  first sign of the second word    beyond the first sign above: +0.034 bits (found 0.564, dealt 0.530, 2 of 200 deals as high)
+  last sign of the line            beyond the first sign above: -0.005 bits (found 0.351, dealt 0.356, 127 of 200 deals as high)
+  ending of the last word          beyond the first sign above: -0.008 bits (found 0.637, dealt 0.645, 137 of 200 deals as high)
+
+## B: 1999 pairs of lines; first sign above tells 0.127 bits beyond chance about the first sign below
+  ending of the first word         beyond the first sign above: -0.004 bits (found 0.460, dealt 0.464, 128 of 200 deals as high)
+  second sign of the first word    beyond the first sign above: +0.001 bits (found 0.238, dealt 0.237, 85 of 200 deals as high)
+  front mark of the first word     beyond the first sign above: -0.003 bits (found 0.010, dealt 0.013, 170 of 200 deals as high)
+  first word, whole                beyond the first sign above: -0.010 bits (found 1.687, dealt 1.697, 158 of 200 deals as high)
+  first sign of the second word    beyond the first sign above: +0.018 bits (found 0.431, dealt 0.414, 13 of 200 deals as high)
+  last sign of the line            beyond the first sign above: +0.002 bits (found 0.274, dealt 0.272, 84 of 200 deals as high)
+  ending of the last word          beyond the first sign above: -0.011 bits (found 0.497, dealt 0.508, 160 of 200 deals as high)
