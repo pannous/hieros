@@ -1073,4 +1073,4 @@ Test: `probes/couples.py` (+ .out). Two spellings of one letter are followed by 
 - The free variants say what was known already: k/t, ch/sh, e/ee and the length of the i-run are free choices that carry nothing of their own.  
 
 Weakened: two spellings of the body signs chosen by the unit before. The only unit that the one before chooses is the front mark.  
-Not covered: couples that are not neighbours in shape (a letter written ok after one ending and ch after another).  
+Not covered: three or more spellings for one letter; a choice made by something farther back than the unit before.  
