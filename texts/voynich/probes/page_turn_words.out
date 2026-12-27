@@ -1,30 +1,24 @@
 
-## A: turn, pairs in one line / in two lines of the page (scaled to the same number of tries), examples
-   0:   256 /   283.5   daiin daiin, chol chol, shol shol, s s, chor chor, dy dy
-   1:    10 /     3.9   o l, qo ol
-   2:    16 /     8.1   s y, al ar, ar am, ees eey, o d, l r
-   3:    10 /     7.8   o r, shy cho, y o, shey cheo
-   4:     1 /     0.2   o k
-   5:     8 /     8.8   r s, s o
-   6:     6 /     3.2   d s, y r, air ain
-   7:     4 /     5.1   l s, s d, o t
-   8:     9 /     5.1   o s, d y, s r, t d
-   9:     3 /     2.5   k o, t r, l y
-  10:     9 /     5.1   cho shy, o y, ctho ckhy, y t, cheo shey, r o
-  11:    10 /    10.8   y s, ar al, d o, r l
-  12:     4 /     1.7   l o, r d
+## A: pairs up to 3 apart in one line / in two lines of the page (scaled to the same number of tries); examples
+Voynich                                  same word   256 /   176.4   turned    90 /    38.9   o l, s y, o r, o k, r s, d s, l s, o s, k o, cho shy, y s, l o
+Bavarian as written                      same word   625 /   752.2   turned    10 /     6.9   R X, MET UND, E O, S F, AH NU, O E, S L, UMB OFT, ER AN, FL CH
+Bavarian, shift = last letter before     same word   244 /   251.5   turned   391 /   507.6   YON YON, UON UON, DAZ DAZ, UON UON, UON UON, UON UON, UON UON, UON UON, UON UON, UON UON, UON UON, DEM DEM, UON UON, UON UON, UON UON, UON UON, UON UON, UON UON, UON UON, UON UON, UON UON, UON UON
+Bavarian, shift = place in the line      same word     0 /     0.3   turned   635 /   758.8   DAZ DAZ, DAZ DAZ, UON UON, R X, MET UND, E O, S F, O E, S L, UMB OFT, FL CH
+German recipes as written                same word   210 /   481.9   turned    23 /    26.7   TU AB, TUE DEN, IN SY, SY IN, D U, S O, Z U
+German recipes, shift = last letter before same word    35 /    80.8   turned   198 /   427.7   UND UND, UND UND, MIT MIT, UND UND, UND UND, UND UND, UND UND, SY IN, MIT MIT, UND UND, DIE DIE, UND UND, DAS DAS, UMB UMB, UND UND, UND UND, UND UND, UND UND, UND UND, DAZ DAZ, UND UND, UND UND
+German recipes, shift = place in the line same word     0 /     0.0   turned   233 /   508.6   IN IN, UND UND, UND UND, TU AB, TUE DEN, TUE DEN, IN SY, SY IN, SY IN, SY IN, S O, Z U
+Latin as written                         same word   260 /   376.0   turned     9 /     9.5   EI IN, IN OS, EX ME, SI ET, ET SI, ME EX
+Latin, shift = last letter before        same word    71 /    66.3   turned   198 /   319.2   ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, IN IN, ET ET, ET ET, ET ET, QUONIAM QUONIAM, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET
+Latin, shift = place in the line         same word     0 /     0.0   turned   269 /   385.5   SANCTUS SANCTUS, ET ET, ET ET, EI IN, EX ME, SI ET, ET SI, ET SI, ME EX
 
-## B: turn, pairs in one line / in two lines of the page (scaled to the same number of tries), examples
-   0:   570 /   605.8   qokedy qokedy, qokeedy qokeedy, shedy shedy, chedy chedy, qokeey qokeey, ol ol
-   1:    15 /     6.9   o l, ol ld
-   2:    27 /    16.0   al ar, ar am, l r, o d
-   3:     9 /     5.4   o r, y o, shey cheo
-   4:     3 /     5.6   y l
-   5:     2 /     3.2   r s
-   6:     6 /     6.8   air ain, y r, s l, as al
-   7:    11 /     6.4   l s, sain dair, aiin aiir, ain air
-   8:     4 /     2.9   y m, d y, s r, as ar
-   9:     5 /     4.0   l y, chl cthy
-  10:     4 /     4.5   o y, r o, cheo shey
-  11:    25 /    13.7   ar al, y s, r l, s p
-  12:     4 /     3.8   r d, dl lo, l o, ol qo
+## B: pairs up to 3 apart in one line / in two lines of the page (scaled to the same number of tries); examples
+Voynich                                  same word   570 /   394.3   turned   115 /    51.5   o l, al ar, o r, y l, r s, air ain, l s, y m, l y, o y, ar al, r d
+Bavarian as written                      same word   992 /   931.0   turned    20 /    13.2   AN ER, S C, E O, S F, AH NU, O E, S L, UMB OFT, E Z, ER AN, FL CH
+Bavarian, shift = last letter before     same word   336 /   251.1   turned   676 /   693.1   UON UON, UON UON, UON UON, UON UON, UON UON, DAZ DAZ, UON UON, UON UON, UON UON, UON UON, YON YON, DEM DEM, UON UON, UON UON, DAZ DAZ, UON UON, UON UON, UON UON, UON UON, YON YON, UON UON, UON UON
+Bavarian, shift = place in the line      same word     0 /     0.0   turned  1012 /   944.2   DAZ DAZ, DAZ DAZ, UON UON, AN ER, S C, E O, S F, O E, S L, E Z, ER AN, ER AN, ER AN
+German recipes as written                same word   466 /   968.9   turned    81 /    75.9   GUTT LAZZ, TU AB, TUE DEN, IN SY, D O, SY IN, DEN TUE, D U, LA ES, AB TU, S O, Z U
+German recipes, shift = last letter before same word    78 /   161.4   turned   469 /   883.3   UND UND, UND UND, UND UND, UND UND, UND UND, UND UND, UND UND, SY IN, SY IN, UND UND, UND UND, UND UND, UND UND, UON UON, UND UND, UND UND, UND UND, UND UND, UND UND, UON UON, UND UND, UND UND
+German recipes, shift = place in the line same word     0 /     0.1   turned   547 /  1044.6   IN IN, UND UND, UND UND, I N, GUTT LAZZ, TUE DEN, TUE DEN, TUE DEN, IN SY, SY IN, SY IN, D U, LA ES, S O, Z U
+Latin as written                         same word   493 /   756.0   turned    16 /    27.3   AB DE, EI IN, TU AB, SI ET, ET SI, ME EX, DE AB
+Latin, shift = last letter before        same word   159 /   130.3   turned   350 /   653.1   ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, SI ET, ET ET, ET ET, ET ET, ET ET, EIUS EIUS, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET, ET ET
+Latin, shift = place in the line         same word     1 /     0.3   turned   508 /   783.0   SANCTUS SANCTUS, ET ET, ET ET, EI IN, AB DE, EI IN, TU AB, SI ET, SI ET, ET SI, ME EX, ME EX

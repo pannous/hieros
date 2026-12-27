@@ -1008,5 +1008,14 @@ Test: `probes/page_turn.py` (+ .out). Only the 13 ring places that are used (o l
 
 Weakened: one ring setting per page (and with it per quire or per section, which would show the same way).  
 - Inside the page as well (`probes/page_turn.py lines` → page_turn_lines.out): each line turned 13 ways and scored by how well its words fit the rest of the hand. No turn fits best in 1551 of 1556 lines (A) and 2477 of 2478 (B); with every line turned at random first the test finds the true turn in every line. The one long line that prefers a turn, f93r.1, only gains the common words y and dam (s → y, oar → dam) and reads pdky'dr dndry'eedy … in turned signs: nothing readable.  
-- Word by word (`probes/page_turn.py words` → page_turn_words.out): a word said twice in one line would come back turned. Pairs up to 3 words apart where one is a ring turn of the other, one line against two lines of a page: A 90 against 62, B 115 against 79 (all turns but none). Nearly all of them are one-sign words (o l, s y) and the ending choice ar / al / am, air / ain; long turned pairs are single cases (shey cheo, ctho ckhy). Nothing readable; without a control text this part is weak.  
+- Word by word (`probes/page_turn.py words` → page_turn_words.out): a word said twice in one line would come back turned. Pairs up to 3 words apart in one line (against two lines of the page, scaled):  
+
+| | same word | turned by the ring |  
+|---|---|---|  
+| Voynich A / B | 256 / 570 | 90 / 115 |  
+| Latin as written, A / B | 260 / 493 | 9 / 16 |  
+| Latin, shift = last letter of the word before, A / B | 71 / 159 | 198 / 350 |  
+| Latin, shift = place in the line, A / B | 0 / 1 | 269 / 508 |  
+
+  - Under a shift that moves from word to word, repeats come back turned far more often than equal (German and Bavarian alike). In the Voynich the equal repeats win 3 to 1, as in a text without a shift; the turned pairs are nearly all one-sign words (o l, s y) and the ending choice ar / al / am, air / ain.  
 Not covered: a turn that changes from word to word by a rule (tested before under carried and progressive shifts).  

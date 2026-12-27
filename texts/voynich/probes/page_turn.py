@@ -108,37 +108,55 @@ def by_page():
         report("control: every page turned", {p: Counter({turned(w, truth[p]): n for w, n in c.items()}) for p, c in pages.items()}, truth)
 
 
-def turn_between(a, b):
+def turn_between(a, b, size=len(RING)):
     """the turn that makes word a into word b, or None"""
     if len(a) != len(b) or any(isinstance(x, int) != isinstance(y, int) or m != n or (not isinstance(x, int) and x != y) for (x, m), (y, n) in zip(a, b)):
         return None
-    steps = {(y - x) % len(RING) for (x, _), (y, _) in zip(a, b) if isinstance(x, int)}
+    steps = {(y - x) % size for (x, _), (y, _) in zip(a, b) if isinstance(x, int)}
     return steps.pop() if len(steps) == 1 else None
 
 
+def turned_pairs(name, pages, size):
+    """pages of lines of (shown word, signs): pairs up to NEAR apart in one line that are turns of each other, against two lines of the page"""
+    near, far, examples = Counter(), Counter(), {}
+    for lines in pages:
+        for i, line in enumerate(lines):
+            for p, (word, a) in enumerate(line):
+                for word2, b in line[p + 1:p + 1 + NEAR]:
+                    if (k := turn_between(a, b, size)) is not None:
+                        near[k] += 1
+                        examples.setdefault(k, []).append(f"{word} {word2}")
+                for other in lines[i + 1:]:
+                    for _, b in other[p + 1:p + 1 + NEAR]:
+                        if (k := turn_between(a, b, size)) is not None:
+                            far[k] += 1
+    tries_near = sum(min(NEAR, len(line) - p - 1) for lines in pages for line in lines for p in range(len(line)))
+    tries_far = sum(min(NEAR, len(other) - p - 1) for lines in pages for i, line in enumerate(lines) for p in range(len(line)) for other in lines[i + 1:] if len(other) > p + 1)
+    scale = tries_near / tries_far
+    turns = sum(near[k] for k in range(1, size)), sum(far[k] for k in range(1, size)) * scale
+    print(f"{name:40} same word {near[0]:5} / {far[0] * scale:7.1f}   turned {turns[0]:5} / {turns[1]:7.1f}   "
+          + ", ".join(e for k in range(1, size) for e, _ in Counter(examples.get(k, [])).most_common(1)))
+
+
 def by_word():
+    from free_spellings import LANGUAGES, spelled
+    from own_or_next import FULL
     for hand in "AB":
-        near, far, examples = Counter(), Counter(), {}
         pages = {}
         for place, words in LINES.items():
             if LANGUAGE.get(place[0]) == hand:
-                pages.setdefault(place[0], []).append([(w, signs(w)) for w in words])
-        for lines in pages.values():
-            for i, line in enumerate(lines):
-                for p, (word, a) in enumerate(line):
-                    for word2, b in line[p + 1:p + 1 + NEAR]:
-                        if (k := turn_between(a, b)) is not None:
-                            near[k] += 1
-                            examples.setdefault(k, []).append(f"{word} {word2}")
-                    for other in lines[i + 1:]:
-                        for word2, b in other[p + 1:p + 1 + NEAR]:
-                            if (k := turn_between(a, b)) is not None:
-                                far[k] += 1
-        pairs_near = sum(len(line) for lines in pages.values() for line in lines)
-        print(f"\n## {hand}: turn, pairs in one line / in two lines of the page (scaled to the same number of tries), examples")
-        scale = sum(near.values()) / max(sum(far.values()), 1)
-        for k in range(len(RING)):
-            print(f"  {k:2}: {near[k]:5} / {far[k] * scale:7.1f}   " + ", ".join(Counter(examples.get(k, [])).most_common() and [e for e, _ in Counter(examples.get(k, [])).most_common(6)]))
+                pages.setdefault(place[0], []).append(words)
+        print(f"\n## {hand}: pairs up to {NEAR} apart in one line / in two lines of the page (scaled to the same number of tries); examples")
+        turned_pairs("Voynich", [[[(w, signs(w)) for w in line] for line in lines] for lines in pages.values()], len(RING))
+        for language, plain_words in LANGUAGES.items():
+            source = iter(spelled([w], FULL) for w in plain_words)
+            plain = [[[next(source) for _ in line] for line in lines] for lines in pages.values()]
+            as_signs = lambda w, k=0: tuple(((FULL.index(x) + k) % len(FULL), False) for x in w)
+            turned_pairs(f"{language} as written", [[[(w, as_signs(w)) for w in line] for line in lines] for lines in plain], len(FULL))
+            moved = [[[(w, as_signs(w, FULL.index(line[j - 1][-1]) if j else 0)) for j, w in enumerate(line)] for line in lines] for lines in plain]
+            turned_pairs(f"{language}, shift = last letter before", moved, len(FULL))
+            counted = [[[(w, as_signs(w, j)) for j, w in enumerate(line)] for line in lines] for lines in plain]
+            turned_pairs(f"{language}, shift = place in the line", counted, len(FULL))
 
 
 if __name__ == "__main__":
