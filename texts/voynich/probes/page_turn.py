@@ -8,7 +8,10 @@ must find those turns again.
 usage: PYTHONPATH=. python3 page_turn.py > page_turn.out
 "lines": the setting changes with every line (or every paragraph). Each line is turned 13 ways and scored by how well its words fit the words of
 all other pages of the hand (log share, rare words smoothed); counted how often no turn fits best. Control: every line turned at random first, scored
-against the rest left as written. PYTHONPATH=. python3 page_turn.py lines > page_turn_lines.out"""
+against the rest left as written. PYTHONPATH=. python3 page_turn.py lines > page_turn_lines.out
+"words": a shift that moves from word to word would write a word said twice in one line as two turned forms. Counted for each turn: pairs of words up to
+NEAR apart in one line where the second is the first turned by that many places, against the same for words of two different lines of the page.
+PYTHONPATH=. python3 page_turn.py words > page_turn_words.out"""
 import random
 from collections import Counter
 from itertools import combinations
@@ -21,6 +24,7 @@ from spell_key_without_x import LINES
 
 RING = "oldrkmptsnycq"
 BASE = {"f": "p", "C": "c", "S": "s", "T": "t", "K": "k", "P": "p", "F": "p"}
+NEAR = 3
 SEED, FEWEST_WORDS, EXAMPLES = 1, 60, 8
 
 
@@ -104,5 +108,38 @@ def by_page():
         report("control: every page turned", {p: Counter({turned(w, truth[p]): n for w, n in c.items()}) for p, c in pages.items()}, truth)
 
 
+def turn_between(a, b):
+    """the turn that makes word a into word b, or None"""
+    if len(a) != len(b) or any(isinstance(x, int) != isinstance(y, int) or m != n or (not isinstance(x, int) and x != y) for (x, m), (y, n) in zip(a, b)):
+        return None
+    steps = {(y - x) % len(RING) for (x, _), (y, _) in zip(a, b) if isinstance(x, int)}
+    return steps.pop() if len(steps) == 1 else None
+
+
+def by_word():
+    for hand in "AB":
+        near, far, examples = Counter(), Counter(), {}
+        pages = {}
+        for place, words in LINES.items():
+            if LANGUAGE.get(place[0]) == hand:
+                pages.setdefault(place[0], []).append([(w, signs(w)) for w in words])
+        for lines in pages.values():
+            for i, line in enumerate(lines):
+                for p, (word, a) in enumerate(line):
+                    for word2, b in line[p + 1:p + 1 + NEAR]:
+                        if (k := turn_between(a, b)) is not None:
+                            near[k] += 1
+                            examples.setdefault(k, []).append(f"{word} {word2}")
+                    for other in lines[i + 1:]:
+                        for word2, b in other[p + 1:p + 1 + NEAR]:
+                            if (k := turn_between(a, b)) is not None:
+                                far[k] += 1
+        pairs_near = sum(len(line) for lines in pages.values() for line in lines)
+        print(f"\n## {hand}: turn, pairs in one line / in two lines of the page (scaled to the same number of tries), examples")
+        scale = sum(near.values()) / max(sum(far.values()), 1)
+        for k in range(len(RING)):
+            print(f"  {k:2}: {near[k]:5} / {far[k] * scale:7.1f}   " + ", ".join(Counter(examples.get(k, [])).most_common() and [e for e, _ in Counter(examples.get(k, [])).most_common(6)]))
+
+
 if __name__ == "__main__":
-    by_line() if "lines" in sys.argv else by_page()
+    by_word() if "words" in sys.argv else by_line() if "lines" in sys.argv else by_page()
