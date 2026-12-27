@@ -1,0 +1,37 @@
+
+## A
+Voynich as written                 103 pages, 5253 pairs: no turn best in 5244 (100%), mean likeness unturned 0.282, best 0.282
+    f13v / f93r: turn 2: 0.176 → 0.249
+    f17r / f93r: turn 2: 0.094 → 0.142
+    f17r / f90v2: turn 2: 0.067 → 0.112
+    f13v / f90v2: turn 2: 0.158 → 0.197
+    f44r / f93r: turn 2: 0.113 → 0.146
+    f44r / f87v: turn 2: 0.064 → 0.085
+    f27v / f90v2: turn 5: 0.047 → 0.059
+    f27v / f87v: turn 5: 0.035 → 0.046
+control: every page turned         103 pages, 5253 pairs: no turn best in 395 (8%), mean likeness unturned 0.028, best 0.282, true difference found in 100%
+    f32v / f37v: turn 4: 0.000 → 0.743
+    f47r / f56v: turn 4: 0.000 → 0.669
+    f19v / f37v: turn 6: 0.000 → 0.657
+    f22r / f37v: turn 10: 0.010 → 0.658
+    f32v / f49v: turn 9: 0.000 → 0.647
+    f37r / f37v: turn 7: 0.000 → 0.638
+    f30v / f32v: turn 5: 0.006 → 0.642
+    f37v / f89r2: turn 7: 0.000 → 0.633
+
+## B
+Voynich as written                 81 pages, 3240 pairs: no turn best in 3235 (100%), mean likeness unturned 0.353, best 0.353
+    f50r / f66v: turn 2: 0.143 → 0.192
+    f57r / f95v2: turn 11: 0.057 → 0.080
+    f50r / f57r: turn 2: 0.087 → 0.094
+    f48v / f57r: turn 2: 0.100 → 0.107
+    f26r / f48v: turn 11: 0.167 → 0.172
+control: every page turned         81 pages, 3240 pairs: no turn best in 286 (9%), mean likeness unturned 0.039, best 0.353, true difference found in 100%
+    f78v / f81r: turn 9: 0.002 → 0.795
+    f103r / f103v: turn 8: 0.000 → 0.784
+    f77v / f83v: turn 7: 0.001 → 0.773
+    f80r / f80v: turn 2: 0.003 → 0.771
+    f108v / f111r: turn 3: 0.007 → 0.769
+    f77r / f82r: turn 8: 0.007 → 0.756
+    f84r / f84v: turn 9: 0.004 → 0.748
+    f78v / f81v: turn 7: 0.003 → 0.745

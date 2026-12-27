@@ -993,3 +993,18 @@ Test without knowing the text: `probes/key_word.py prayer` (+ key_word_prayer.ou
 
 Weakened: any key text with one step for each word or each line that begins anew with the page, the paragraph or the line.  
 Not covered: a key text that simply runs on from page to page; a key that steps with every letter while the letters are written with pieces of different length.  
+
+## Every page its own setting of the ring (2026-12-27, night shift)  
+Idea: the scribe turns the ring once for each page, so the same words look different from page to page. Pages would then share many words only after one of them is turned back.  
+Test: `probes/page_turn.py` (+ .out). Only the 13 ring places that are used (o l d r k m p t s n y c q; f = p; benches and gallows keep their mark), since a turn over all 17 places would scatter the unused signs over the text. For every pair of pages of one hand: likeness of their words for each of the 13 turns.  
+
+| pairs of pages where no turn is best | A | B |  
+|---|---|---|  
+| Voynich as written | 5244 of 5253 | 3235 of 3240 |  
+| control: the same pages, each turned at random first | 395 of 5253, true difference found in all | 286 of 3240, true difference found in all |  
+
+- The few exceptions are made by single short words: a lone s turned into y (f13v / f93r), dal into kar (f50r / f66v).  
+- So the pages are written with one and the same setting; any turn would have shown at once.  
+
+Weakened: one ring setting per page (and with it per quire or per section, which would show the same way).  
+Not covered: a turn that changes inside the page.  
