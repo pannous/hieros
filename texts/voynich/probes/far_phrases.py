@@ -10,7 +10,9 @@ writing. PYTHONPATH=. python3 far_phrases.py distance > far_phrases_distance.out
 "chain": are there more runs of three than the word pairs alone make? Each hand written anew as a chain of words, every word drawn after the word
 before as often as that pair stands in the hand (line start and end count as words), lines as long as the real ones; runs of 3 and 4 that come back
 counted beside the real text, for all runs and for runs of common words only (a chain draws a rare word's one neighbour again and again).
-PYTHONPATH=. python3 far_phrases.py chain > far_phrases_chain.out"""
+PYTHONPATH=. python3 far_phrases.py chain > far_phrases_chain.out
+"missing" (user's choice): which runs of three common words does the pair chain write often and the Voynich seldom, and the other way round?
+PYTHONPATH=. python3 far_phrases.py missing > far_phrases_missing.out"""
 import random
 import re
 import sys
@@ -111,5 +113,27 @@ def chain():
                 print(f"{hand}, words seen {least:2}+ times, runs of {length} that come back: {found:4}   word-pair chain {sum(drawn) / DEALS:6.1f} (from {min(drawn)} to {max(drawn)})")
 
 
+def triples(lines, allowed):
+    return Counter(t for line in lines.values() for t in zip(line, line[1:], line[2:]) if allowed.issuperset(t))
+
+
+def missing():
+    rng = random.Random(SEED)
+    least = COMMON[1]
+    for hand in ("A", "B"):
+        lines = {k: v for k, v in LINES.items() if LANGUAGE.get(k[0]) == hand}
+        seen = Counter(w for line in lines.values() for w in line)
+        allowed = {w for w, n in seen.items() if n >= least}
+        real, drawn = triples(lines, allowed), Counter()
+        for _ in range(DEALS):
+            drawn.update(triples(chained(lines, rng), allowed))
+        gap = sorted(set(real) | set(drawn), key=lambda t: real[t] - drawn[t] / DEALS)
+        show = lambda t: f"{' '.join(t):30} real {real[t]:3}  chain {drawn[t] / DEALS:5.1f}"
+        print(f"\n## {hand}, words seen {least}+ times: runs of three the chain writes more often than the Voynich")
+        print("\n".join(show(t) for t in gap[:SHOWN // 2]))
+        print(f"\n## {hand}: runs of three the Voynich writes more often than the chain")
+        print("\n".join(show(t) for t in gap[::-1][:SHOWN // 3]))
+
+
 if __name__ == "__main__":
-    chain() if "chain" in sys.argv else distance() if "distance" in sys.argv else main()
+    missing() if "missing" in sys.argv else chain() if "chain" in sys.argv else distance() if "distance" in sys.argv else main()
