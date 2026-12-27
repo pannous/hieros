@@ -5,11 +5,15 @@ hardly used, a turn over all 17 places would scatter those signs over the text, 
 f = p, benches and gallows keep their mark). For every pair of pages of one hand: likeness of their words (cosine of the word counts) for each of
 the 13 turns; printed how often no turn is best and how much the best turn gains. Control: the same pages, each turned at random first; the test
 must find those turns again.
-usage: PYTHONPATH=. python3 page_turn.py > page_turn.out"""
+usage: PYTHONPATH=. python3 page_turn.py > page_turn.out
+"lines": the setting changes with every line (or every paragraph). Each line is turned 13 ways and scored by how well its words fit the words of
+all other pages of the hand (log share, rare words smoothed); counted how often no turn fits best. Control: every line turned at random first, scored
+against the rest left as written. PYTHONPATH=. python3 page_turn.py lines > page_turn_lines.out"""
 import random
 from collections import Counter
 from itertools import combinations
 import math
+import sys
 
 from free_spellings import one_sign
 from letter_per_word import LANGUAGE
@@ -54,14 +58,51 @@ def report(name, pages, truth=None):
         print(f"    {p} / {q}: turn {best}: {unturned:.3f} → {score:.3f}")
 
 
-rng = random.Random(SEED)
-for hand in "AB":
-    pages = {}
-    for (folio, _), words in LINES.items():
-        if LANGUAGE.get(folio) == hand:
-            pages.setdefault(folio, Counter()).update(signs(w) for w in words)
-    pages = {p: c for p, c in pages.items() if c.total() >= FEWEST_WORDS}
-    print(f"\n## {hand}")
-    report("Voynich as written", pages)
-    truth = {p: rng.randrange(len(RING)) for p in pages}
-    report("control: every page turned", {p: Counter({turned(w, truth[p]): n for w, n in c.items()}) for p, c in pages.items()}, truth)
+def fit(words, known, total):
+    return sum(math.log((known[w] + .1) / total) for w in words)
+
+
+def line_turns(name, lines, known, total, truth=None):
+    best = []
+    for i, line in enumerate(lines):
+        others = known - Counter(line)
+        scores = [fit([turned(w, s) for w in line], others, total) for s in range(len(RING))]
+        best.append(max(range(len(RING)), key=scores.__getitem__))
+    zero = best.count(0)
+    text = f"{name:44} {len(lines)} pieces: no turn best in {zero} ({zero / len(lines):.0%})"
+    if truth:
+        text += f", true turn found in {sum(b == (-t) % len(RING) for b, t in zip(best, truth)) / len(lines):.0%}"
+    print(text + "   other turns: " + " ".join(f"{s}:{n}" for s, n in sorted(Counter(b for b in best if b).items())))
+    return best
+
+
+def by_line():
+    rng = random.Random(SEED)
+    for hand in "AB":
+        lines = {place: [signs(w) for w in words] for place, words in LINES.items() if LANGUAGE.get(place[0]) == hand}
+        known = Counter(w for line in lines.values() for w in line)
+        print(f"\n## {hand}")
+        best = line_turns("Voynich lines as written", list(lines.values()), known, known.total())
+        for (place, words), b in zip(lines.items(), best):
+            if b and len(words) > 6:
+                print(f"    {place[0]}.{place[1]} turn {b}: " + " ".join(LINES[place]))
+        truth = [rng.randrange(len(RING)) for _ in lines]
+        line_turns("control: every line turned", [[turned(w, t) for w in line] for line, t in zip(lines.values(), truth)], known, known.total(), truth)
+
+
+def by_page():
+    rng = random.Random(SEED)
+    for hand in "AB":
+        pages = {}
+        for (folio, _), words in LINES.items():
+            if LANGUAGE.get(folio) == hand:
+                pages.setdefault(folio, Counter()).update(signs(w) for w in words)
+        pages = {p: c for p, c in pages.items() if c.total() >= FEWEST_WORDS}
+        print(f"\n## {hand}")
+        report("Voynich as written", pages)
+        truth = {p: rng.randrange(len(RING)) for p in pages}
+        report("control: every page turned", {p: Counter({turned(w, truth[p]): n for w, n in c.items()}) for p, c in pages.items()}, truth)
+
+
+if __name__ == "__main__":
+    by_line() if "lines" in sys.argv else by_page()

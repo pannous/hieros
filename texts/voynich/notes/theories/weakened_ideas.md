@@ -1007,4 +1007,5 @@ Test: `probes/page_turn.py` (+ .out). Only the 13 ring places that are used (o l
 - So the pages are written with one and the same setting; any turn would have shown at once.  
 
 Weakened: one ring setting per page (and with it per quire or per section, which would show the same way).  
-Not covered: a turn that changes inside the page.  
+- Inside the page as well (`probes/page_turn.py lines` → page_turn_lines.out): each line turned 13 ways and scored by how well its words fit the rest of the hand. No turn fits best in 1551 of 1556 lines (A) and 2477 of 2478 (B); with every line turned at random first the test finds the true turn in every line. The one long line that prefers a turn, f93r.1, only gains the common words y and dam (s → y, oar → dam) and reads pdky'dr dndry'eedy … in turned signs: nothing readable.  
+Not covered: a turn that changes inside the line, word by word (tested before under carried and progressive shifts).  
