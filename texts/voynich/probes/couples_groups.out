@@ -1,0 +1,18 @@
+groups of units, every pair inside at least 0.9 alike in what follows
+Voynich A                                             55 units →  29 groups: p/f/op/of/r  aiin/eol/eeol/am  or/ar/eor/oiin  ot/yt/k/t  eod/eeod/h/oT  y/ey/eey  ol/ain/an  C/S  d/yd  ok/yk  T/oC  K/oK  ear/oy
+Voynich B                                             45 units →  19 groups: ed/eed/eod/eeod/ek/K/eK/h/T  ok/k/ot/yk/yt  y/ey/eey/eeey  aiin/ain/am  p/op/f  o/eo/eeo  C/S  d/od  ol/l  ar/air  s/r
+Bavarian, 1 spellings                                 16 units →  14 groups: D/G  L/Z
+Bavarian, 2 spellings                                 32 units →  14 groups: D'/D/G'/G  T/T'/Z'/Z  E/E'  N'/N  I'/I  A/A'  U/U'  R/R'  S/S'  L/L'  H'/H  M/M'  O/O'  C/C'
+Bavarian, 2 spellings, chosen by the letter before    30 units →  25 groups: D/B  U/U'  T/T'  L/Z  C/C'
+Bavarian, 3 spellings                                 48 units →  15 groups: D/D''/D'/G/G''/G'  E/E'/E''  N''/N/N'  I/I'/I''  A'/A/A''  U''/U/U'  R'/R''/R  T''/T/T'  S'/S/S''  H''/H'/H  L/L'/L''  M''/M/M'  Z/Z''/Z'  O/O'/O''  C''/C'/C
+Bavarian, 3 spellings, chosen by the letter before    47 units →  33 groups: D/D'/D''  U/U'/U''  T'/T/T''  E'/E''  I'/I''  A'/A''  N''/N  L'/Z'  C''/C'  G/G'  H'/H
+German recipes, 1 spellings                           17 units →  15 groups: U/I  D/H
+German recipes, 2 spellings                           34 units →  15 groups: U/U'/I/I'  D/D'/H/H'  E'/E  N/N'  S/S'  A/A'  R/R'  T/T'  L/L'  C/C'  M'/M  O'/O  Z/Z'  G/G'  Y/Y'
+German recipes, 2 spellings, chosen by the letter before  33 units →  27 groups: N/R  E/E'  D/D'  T/T'  C/C'  Z/Z'
+German recipes, 3 spellings                           51 units →  16 groups: D''/D/D'/H''/H'/H  E''/E'/E  N'/N''/N  U'/U''/U  S'/S/S''  I/I''/I'  A'/A''/A  R''/R'/R  T''/T/T'  L/L'/L''  C''/C'/C  M''/M'/M  O''/O'/O  Z/Z'/Z''  G''/G'/G  Y''/Y/Y'
+German recipes, 3 spellings, chosen by the letter before  50 units →  35 groups: E/E'/E''  N'/N  U/U'  N''/T''  S'/S  H''/L'  D'/D''  T'/T  C/C''  Z''/Z  M/M''  G/G'  R''/H  B'/B
+Latin, 1 spellings                                    15 units →  12 groups: T/R/M  C/L
+Latin, 2 spellings                                    30 units →  12 groups: T'/T/R/R'/M'/M  C/C'/L/L'  E/E'  I'/I  U'/U  A/A'  S/S'  N'/N  O'/O  D/D'  P'/P  B'/B
+Latin, 2 spellings, chosen by the letter before       29 units →  19 groups: T/T'/R/R'  E/E'  A/A'  N/N'  M'/D  S'/M  C/L'  P'/P
+Latin, 3 spellings                                    44 units →  13 groups: T'/T/T''/R''/R/R'/M''/M'/M  E'/E''/E  I''/I/I'  U'/U''/U  A/A''/A'  S'/S''/S  N/N''/N'  O/O''/O'  C'/C/C''  D''/D/D'  L''/L/L'  P/P'/P''  B'/B''
+Latin, 3 spellings, chosen by the letter before       44 units →  31 groups: T'/T''/T  C''/M/M''  E/E'  R'/R  A'/A  U'/O  S''/S  L'/L  D/D'  C'/C  B/B'

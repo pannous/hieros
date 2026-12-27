@@ -1073,7 +1073,8 @@ Test: `probes/couples.py` (+ .out). Two spellings of one letter are followed by 
 - The free variants say what was known already: k/t, ch/sh, e/ee and the length of the i-run are free choices that carry nothing of their own.  
 
 Weakened: two spellings of the body signs chosen by the unit before. The only unit that the one before chooses is the front mark.  
-Not covered: three or more spellings for one letter; a choice made by something farther back than the unit before.  
+- Three or more spellings (`probes/couples.py groups` → couples_groups.out): units joined while every pair inside is at least 0.9 alike in what follows. Free spellings fold back to about the number of letters (Latin 2 or 3 free spellings → 12-13 groups, German 15-16); spellings chosen by the letter before stay apart (19-35 groups). Voynich A 55 units → 29 groups, B 45 → 19: in between. B's groups are the known free choices: e-runs with ed/eod/ek, k/t with or without o/y (ok k ot yk yt), y with any e-run, aiin/ain/am, p/f/op, o/eo/eeo, ch/sh, ar/air, ol/l, s/r. Nothing new, nothing readable.  
+Not covered: a choice made by something farther back than the unit before.  
 
 ## The first sign of a line set by a rule carried down from the word above (user's choice, 2026-12-27, night shift)  
 Idea: the first sign of a line depends on the first sign of the line above (notes/statistics.md, line is a unit). Either the look of the margin (only the sign above counts) or a shift carried down from the first word above (then more of that word counts).  
