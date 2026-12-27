@@ -1037,3 +1037,4 @@ Test: `probes/page_turn.py inside` (+ page_turn_inside.out). With such a key the
 
 Weakened: a key that moves with every sign inside the word, any step, read forwards or backwards.  
 Not covered: a key that moves only at some signs (only at ring signs after e, only at gallows …).  
+- Only at some signs (`probes/page_turn.py markers` → page_turn_markers.out): the ring signs after a sign against the same places in words without it. Controls with a step of 3 after E or after S find it every time (3, likeness 0.29-0.57 → 0.79-0.96). In the Voynich no turn after gallows (t k, with bench T K P), benches (ch sh), l r k t: weakened for these. After i, a and (B) e a turn shows; it is the ending n after i against y elsewhere, which stand next to each other on the ring: open, waiting for the user's say, not tested further.  

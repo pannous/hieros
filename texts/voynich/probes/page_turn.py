@@ -15,7 +15,10 @@ PYTHONPATH=. python3 page_turn.py words > page_turn_words.out
 "inside": a shift that moves on from sign to sign inside the word (progressive key) writes the same letters at the 2nd place of a word turned by one
 step against the 1st, at the 3rd by two … Then the ring signs at place n+1 are spread like those at place n turned by the step. For every pair of
 neighbouring places (counted among the ring signs of the word, from the start and from the end): likeness of the two spreads for each turn.
-Beside it Latin, German and Bavarian as written and with a step of 1, 2 and 5 a letter. PYTHONPATH=. python3 page_turn.py inside > page_turn_inside.out"""
+Beside it Latin, German and Bavarian as written and with a step of 1, 2 and 5 a letter. PYTHONPATH=. python3 page_turn.py inside > page_turn_inside.out
+"markers": the key moves only at certain signs (an e, an i, a gallows, a bench …). Then the ring signs after such a sign are spread like the ring signs
+at the same places of words without it, turned by the step. For every sign: the turn that makes the two spreads most alike. Beside it Latin and
+German where the letters after E (or after S) are moved on by 3. PYTHONPATH=. python3 page_turn.py markers > page_turn_markers.out"""
 import random
 from collections import Counter
 from itertools import combinations
@@ -202,5 +205,59 @@ def by_inside():
             inside_report(f"{language}, step {step}", [tuple(((FULL.index(x) + step * i) % len(FULL), False) for i, x in enumerate(w)) for w in plain], len(FULL))
 
 
+def after_marker(words, is_marker, size):
+    """(ring places after the first marker, the same places in words without one) as counts"""
+    after, places, plain = Counter(), Counter(), {}
+    for w in words:
+        j = next((i for i, x in enumerate(w) if is_marker(x)), None)
+        if j is None:
+            for i, (x, _) in enumerate(w):
+                if isinstance(x, int):
+                    plain.setdefault(i, Counter())[x] += 1
+        else:
+            places[j] += 1
+            after.update(x for x, _ in w[j + 1:] if isinstance(x, int))
+    without = Counter()
+    for j, n in places.items():
+        for i, counts in plain.items():
+            if i > j:
+                without.update({x: c * n for x, c in counts.items()})
+    return after, without
+
+
+def marker_report(name, words, markers, size):
+    out = []
+    for label, is_marker in markers.items():
+        after, without = after_marker(words, is_marker, size)
+        if after.total() < 200 or not without:
+            continue
+        scores = [likeness(without, Counter({(x - k) % size: n for x, n in after.items()})) for k in range(size)]
+        k = max(range(size), key=scores.__getitem__)
+        out.append(f"{label}: {k:2} ({scores[0]:.2f}→{scores[k]:.2f})")
+    print(f"{name:30} " + "  ".join(out))
+
+
+def by_markers():
+    from free_spellings import LANGUAGES, spelled
+    from own_or_next import FULL
+    print("best turn of the ring signs after the sign (likeness unturned → turned), against the same places in words without it")
+    voynich = {x: (lambda s, x=x: s == (x, False) or (isinstance(s[0], int) and RING[s[0]] == x.lower() and s[1] == x.isupper()))
+               for x in ("e", "i", "a", "h", "o", "y", "d", "l", "r", "k", "t", "K", "T", "P", "F", "C", "S")}
+    for hand in "AB":
+        marker_report(f"Voynich {hand}", [signs(w) for (folio, _), words in LINES.items() if LANGUAGE.get(folio) == hand for w in words], voynich, len(RING))
+    for language, plain_words in LANGUAGES.items():
+        plain = [spelled([w], FULL) for w in plain_words]
+        latin = {x: (lambda s, x=x: s == (FULL.index(x), False)) for x in "AEIOSTRN"}
+        marker_report(f"{language} as written", [tuple((FULL.index(x), False) for x in w) for w in plain], latin, len(FULL))
+        for moving in "ES":
+            def moved(w):
+                out, step = [], 0
+                for x in w:
+                    out.append(((FULL.index(x) + step) % len(FULL), False))
+                    step += 3 * (x == moving)
+                return tuple(out)
+            marker_report(f"{language}, after {moving} +3", [moved(w) for w in plain], {moving: lambda s, m=moving: s == (FULL.index(m), False)}, len(FULL))
+
+
 if __name__ == "__main__":
-    by_inside() if "inside" in sys.argv else by_word() if "words" in sys.argv else by_line() if "lines" in sys.argv else by_page()
+    by_markers() if "markers" in sys.argv else by_inside() if "inside" in sys.argv else by_word() if "words" in sys.argv else by_line() if "lines" in sys.argv else by_page()
