@@ -16,7 +16,10 @@ gallows as their ring sign); each is turned back by step × its place among the 
 left, for every step. A spell planted into a line, written with step 3, is found as a check.
 PYTHONPATH=. python3 spell_isomorphs.py turning > spell_isomorphs_turning.out
 "turning words": the same, but the shift moves on once per Voynich word (the ending hands the shift to the next word), not per sign.
-PYTHONPATH=. python3 spell_isomorphs.py turning words > spell_isomorphs_turning_words.out"""
+PYTHONPATH=. python3 spell_isomorphs.py turning words > spell_isomorphs_turning_words.out
+"prayers": instead of the spells, every stretch of FRAGMENT letters (starting at a word) of the common Latin prayers a book of charms carries
+(Pater noster, Ave Maria, Gloria Patri, Credo, Sanctus, Agnus Dei, the start of John); combines with units / turning / words.
+PYTHONPATH=. python3 spell_isomorphs.py prayers > spell_isomorphs_prayers.out (… prayers turning [words] > spell_isomorphs_prayers_turning[_words].out)"""
 import csv
 import sys
 import random
@@ -33,17 +36,49 @@ from page_turn import RING, signs
 SPELLS = Path(__file__).parent / "data/spells/charms.tsv"
 SEED, DEALS, MIN_REPEATS, SHOWN = 1, 5, 4, 6
 SPACE = 0
+FRAGMENT = 24
+PRAYERS = {
+    "Pater noster": "pater noster qui es in celis sanctificetur nomen tuum adveniat regnum tuum fiat voluntas tua sicut in celo et in terra panem "
+                    "nostrum cotidianum da nobis hodie et dimitte nobis debita nostra sicut et nos dimittimus debitoribus nostris et ne nos inducas "
+                    "in temptationem sed libera nos a malo amen",
+    "Ave Maria": "ave maria gratia plena dominus tecum benedicta tu in mulieribus et benedictus fructus ventris tui iesus christus amen",
+    "Gloria Patri": "gloria patri et filio et spiritui sancto sicut erat in principio et nunc et semper et in secula seculorum amen",
+    "Credo": "credo in deum patrem omnipotentem creatorem celi et terre et in iesum christum filium eius unicum dominum nostrum qui conceptus est "
+             "de spiritu sancto natus ex maria virgine passus sub pontio pilato crucifixus mortuus et sepultus descendit ad inferos tertia die "
+             "resurrexit a mortuis",
+    "Sanctus": "sanctus sanctus sanctus dominus deus sabaoth pleni sunt celi et terra gloria tua osanna in excelsis benedictus qui venit in "
+               "nomine domini osanna in excelsis",
+    "Agnus Dei": "agnus dei qui tollis peccata mundi miserere nobis agnus dei qui tollis peccata mundi dona nobis pacem",
+    "In principio": "in principio erat verbum et verbum erat apud deum et deus erat verbum hoc erat in principio apud deum omnia per ipsum "
+                    "facta sunt et sine ipso factum est nihil quod factum est",
+}
 PIECES = units if "units" in sys.argv else one_sign  # what one letter of the spell is written as
 BY_WORD = "words" in sys.argv  # turning: the shift moves on per word, not per sign
 
 
 def spells():
+    if "prayers" in sys.argv:
+        yield from fragments()
+        return
     with SPELLS.open(encoding="utf-8") as f:
         for row in csv.reader(f, delimiter="\t"):
             if len(row) >= 2 and row[0] != "name":
                 words = re.sub(r"[^a-zäöüß ]", " ", row[1].lower()).split()
                 if words:
                     yield row[0], " ".join(words)
+
+
+def fragments():
+    """every stretch of the prayers that starts at a word and holds FRAGMENT letters, cut at the word it ends in"""
+    for name, text in PRAYERS.items():
+        words = text.split()
+        for i in range(len(words)):
+            taken = []
+            for w in words[i:]:
+                taken.append(w)
+                if len("".join(taken)) >= FRAGMENT:
+                    yield f"{name} {i + 1}", " ".join(taken)
+                    break
 
 
 def shape(text):

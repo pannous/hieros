@@ -1,0 +1,355 @@
+175 spells repeat a letter at least 4 times
+
+## Voynich A
+Pater noster 1               pater noster qui es in celis sanctificetur   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 2               noster qui es in celis sanctificetur         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 3               qui es in celis sanctificetur                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 4               es in celis sanctificetur nomen              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 5               in celis sanctificetur nomen                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 6               celis sanctificetur nomen tuum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 7               sanctificetur nomen tuum adveniat            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 8               nomen tuum adveniat regnum tuum              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 9               tuum adveniat regnum tuum fiat               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 10              adveniat regnum tuum fiat voluntas           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 11              regnum tuum fiat voluntas tua                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 12              tuum fiat voluntas tua sicut                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 13              fiat voluntas tua sicut in celo              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 14              voluntas tua sicut in celo et                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 15              tua sicut in celo et in terra panem          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 16              sicut in celo et in terra panem              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 17              in celo et in terra panem nostrum            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 18              celo et in terra panem nostrum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 19              et in terra panem nostrum cotidianum         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 20              in terra panem nostrum cotidianum            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 21              terra panem nostrum cotidianum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 22              panem nostrum cotidianum da                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 23              nostrum cotidianum da nobis                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 24              cotidianum da nobis hodie et                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 25              da nobis hodie et dimitte nobis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 26              nobis hodie et dimitte nobis                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 27              hodie et dimitte nobis debita                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 28              et dimitte nobis debita nostra               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 29              dimitte nobis debita nostra                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 30              nobis debita nostra sicut et                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 31              debita nostra sicut et nos dimittimus        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 32              nostra sicut et nos dimittimus               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 33              sicut et nos dimittimus debitoribus          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 34              et nos dimittimus debitoribus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 35              nos dimittimus debitoribus                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 36              dimittimus debitoribus nostris               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 37              debitoribus nostris et ne nos                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 38              nostris et ne nos inducas in temptationem    spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 39              et ne nos inducas in temptationem            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 40              ne nos inducas in temptationem               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 41              nos inducas in temptationem                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 42              inducas in temptationem sed                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 43              in temptationem sed libera nos               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 44              temptationem sed libera nos                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 1                  ave maria gratia plena dominus               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 2                  maria gratia plena dominus tecum             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 3                  gratia plena dominus tecum benedicta         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 4                  plena dominus tecum benedicta                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 5                  dominus tecum benedicta tu in                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 6                  tecum benedicta tu in mulieribus             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 7                  benedicta tu in mulieribus et                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 8                  tu in mulieribus et benedictus               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 9                  in mulieribus et benedictus                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 10                 mulieribus et benedictus fructus             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 11                 et benedictus fructus ventris                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 12                 benedictus fructus ventris                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 13                 fructus ventris tui iesus christus           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 14                 ventris tui iesus christus amen              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 1               gloria patri et filio et spiritui            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 2               patri et filio et spiritui sancto            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 3               et filio et spiritui sancto sicut            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 4               filio et spiritui sancto sicut               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 5               et spiritui sancto sicut erat                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 6               spiritui sancto sicut erat in                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 7               sancto sicut erat in principio               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 8               sicut erat in principio et nunc              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 9               erat in principio et nunc et semper          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 10              in principio et nunc et semper               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 11              principio et nunc et semper et               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 12              et nunc et semper et in secula               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 13              nunc et semper et in secula seculorum        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 14              et semper et in secula seculorum             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 15              semper et in secula seculorum                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 1                      credo in deum patrem omnipotentem            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 2                      in deum patrem omnipotentem                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 3                      deum patrem omnipotentem creatorem           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 4                      patrem omnipotentem creatorem                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 5                      omnipotentem creatorem celi                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 6                      creatorem celi et terre et in                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 7                      celi et terre et in iesum christum           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 8                      et terre et in iesum christum                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 9                      terre et in iesum christum filium            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 10                     et in iesum christum filium eius             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 11                     in iesum christum filium eius                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 12                     iesum christum filium eius unicum            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 13                     christum filium eius unicum                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 14                     filium eius unicum dominum nostrum           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 15                     eius unicum dominum nostrum                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 16                     unicum dominum nostrum qui conceptus         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 17                     dominum nostrum qui conceptus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 18                     nostrum qui conceptus est de                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 19                     qui conceptus est de spiritu                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 20                     conceptus est de spiritu sancto              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 21                     est de spiritu sancto natus ex               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 22                     de spiritu sancto natus ex maria             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 23                     spiritu sancto natus ex maria                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 24                     sancto natus ex maria virgine                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 25                     natus ex maria virgine passus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 26                     ex maria virgine passus sub pontio           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 27                     maria virgine passus sub pontio              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 28                     virgine passus sub pontio pilato             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 29                     passus sub pontio pilato crucifixus          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 30                     sub pontio pilato crucifixus                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 31                     pontio pilato crucifixus mortuus             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 32                     pilato crucifixus mortuus et                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 33                     crucifixus mortuus et sepultus               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 34                     mortuus et sepultus descendit                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 35                     et sepultus descendit ad inferos             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 36                     sepultus descendit ad inferos                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 37                     descendit ad inferos tertia                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 38                     ad inferos tertia die resurrexit             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 39                     inferos tertia die resurrexit                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 40                     tertia die resurrexit a mortuis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 1                    sanctus sanctus sanctus dominus              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 2                    sanctus sanctus dominus deus                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 3                    sanctus dominus deus sabaoth                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 4                    dominus deus sabaoth pleni sunt              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 5                    deus sabaoth pleni sunt celi                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 6                    sabaoth pleni sunt celi et terra             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 7                    pleni sunt celi et terra gloria              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 8                    sunt celi et terra gloria tua                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 9                    celi et terra gloria tua osanna              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 10                   et terra gloria tua osanna in                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 11                   terra gloria tua osanna in excelsis          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 12                   gloria tua osanna in excelsis                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 13                   tua osanna in excelsis benedictus            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 14                   osanna in excelsis benedictus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 15                   in excelsis benedictus qui venit             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 16                   excelsis benedictus qui venit                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 17                   benedictus qui venit in nomine               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 18                   qui venit in nomine domini osanna            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 19                   venit in nomine domini osanna                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 20                   in nomine domini osanna in excelsis          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 21                   nomine domini osanna in excelsis             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 1                  agnus dei qui tollis peccata                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 2                  dei qui tollis peccata mundi                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 3                  qui tollis peccata mundi miserere            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 4                  tollis peccata mundi miserere                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 5                  peccata mundi miserere nobis                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 6                  mundi miserere nobis agnus dei               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 7                  miserere nobis agnus dei qui                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 8                  nobis agnus dei qui tollis peccata           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 9                  agnus dei qui tollis peccata                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 10                 dei qui tollis peccata mundi                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 11                 qui tollis peccata mundi dona                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 12                 tollis peccata mundi dona nobis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 13                 peccata mundi dona nobis pacem               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 1               in principio erat verbum et verbum           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 2               principio erat verbum et verbum              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 3               erat verbum et verbum erat apud              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 4               verbum et verbum erat apud deum              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 5               et verbum erat apud deum et deus             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 6               verbum erat apud deum et deus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 7               erat apud deum et deus erat verbum           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 8               apud deum et deus erat verbum                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 9               deum et deus erat verbum hoc erat            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 10              et deus erat verbum hoc erat in              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 11              deus erat verbum hoc erat in principio       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 12              erat verbum hoc erat in principio            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 13              verbum hoc erat in principio                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 14              hoc erat in principio apud deum              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 15              erat in principio apud deum omnia            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 16              in principio apud deum omnia                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 17              principio apud deum omnia per                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 18              apud deum omnia per ipsum facta              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 19              deum omnia per ipsum facta sunt              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 20              omnia per ipsum facta sunt et                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 21              per ipsum facta sunt et sine ipso            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 22              ipsum facta sunt et sine ipso                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 23              facta sunt et sine ipso factum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 24              sunt et sine ipso factum est nihil           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 25              et sine ipso factum est nihil                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 26              sine ipso factum est nihil quod              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 27              ipso factum est nihil quod factum            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 28              factum est nihil quod factum                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+
+## Voynich B
+Pater noster 1               pater noster qui es in celis sanctificetur   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 2               noster qui es in celis sanctificetur         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 3               qui es in celis sanctificetur                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 4               es in celis sanctificetur nomen              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 5               in celis sanctificetur nomen                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 6               celis sanctificetur nomen tuum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 7               sanctificetur nomen tuum adveniat            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 8               nomen tuum adveniat regnum tuum              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 9               tuum adveniat regnum tuum fiat               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 10              adveniat regnum tuum fiat voluntas           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 11              regnum tuum fiat voluntas tua                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 12              tuum fiat voluntas tua sicut                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 13              fiat voluntas tua sicut in celo              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 14              voluntas tua sicut in celo et                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 15              tua sicut in celo et in terra panem          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 16              sicut in celo et in terra panem              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 17              in celo et in terra panem nostrum            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 18              celo et in terra panem nostrum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 19              et in terra panem nostrum cotidianum         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 20              in terra panem nostrum cotidianum            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 21              terra panem nostrum cotidianum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 22              panem nostrum cotidianum da                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 23              nostrum cotidianum da nobis                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 24              cotidianum da nobis hodie et                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 25              da nobis hodie et dimitte nobis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 26              nobis hodie et dimitte nobis                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 27              hodie et dimitte nobis debita                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 28              et dimitte nobis debita nostra               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 29              dimitte nobis debita nostra                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 30              nobis debita nostra sicut et                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 31              debita nostra sicut et nos dimittimus        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 32              nostra sicut et nos dimittimus               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 33              sicut et nos dimittimus debitoribus          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 34              et nos dimittimus debitoribus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 35              nos dimittimus debitoribus                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 36              dimittimus debitoribus nostris               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 37              debitoribus nostris et ne nos                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 38              nostris et ne nos inducas in temptationem    spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 39              et ne nos inducas in temptationem            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 40              ne nos inducas in temptationem               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 41              nos inducas in temptationem                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 42              inducas in temptationem sed                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 43              in temptationem sed libera nos               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 44              temptationem sed libera nos                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 1                  ave maria gratia plena dominus               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 2                  maria gratia plena dominus tecum             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 3                  gratia plena dominus tecum benedicta         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 4                  plena dominus tecum benedicta                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 5                  dominus tecum benedicta tu in                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 6                  tecum benedicta tu in mulieribus             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 7                  benedicta tu in mulieribus et                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 8                  tu in mulieribus et benedictus               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 9                  in mulieribus et benedictus                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 10                 mulieribus et benedictus fructus             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 11                 et benedictus fructus ventris                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 12                 benedictus fructus ventris                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 13                 fructus ventris tui iesus christus           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 14                 ventris tui iesus christus amen              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 1               gloria patri et filio et spiritui            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 2               patri et filio et spiritui sancto            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 3               et filio et spiritui sancto sicut            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 4               filio et spiritui sancto sicut               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 5               et spiritui sancto sicut erat                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 6               spiritui sancto sicut erat in                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 7               sancto sicut erat in principio               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 8               sicut erat in principio et nunc              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 9               erat in principio et nunc et semper          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 10              in principio et nunc et semper               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 11              principio et nunc et semper et               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 12              et nunc et semper et in secula               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 13              nunc et semper et in secula seculorum        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 14              et semper et in secula seculorum             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 15              semper et in secula seculorum                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 1                      credo in deum patrem omnipotentem            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 2                      in deum patrem omnipotentem                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 3                      deum patrem omnipotentem creatorem           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 4                      patrem omnipotentem creatorem                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 5                      omnipotentem creatorem celi                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 6                      creatorem celi et terre et in                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 7                      celi et terre et in iesum christum           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 8                      et terre et in iesum christum                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 9                      terre et in iesum christum filium            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 10                     et in iesum christum filium eius             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 11                     in iesum christum filium eius                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 12                     iesum christum filium eius unicum            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 13                     christum filium eius unicum                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 14                     filium eius unicum dominum nostrum           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 15                     eius unicum dominum nostrum                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 16                     unicum dominum nostrum qui conceptus         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 17                     dominum nostrum qui conceptus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 18                     nostrum qui conceptus est de                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 19                     qui conceptus est de spiritu                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 20                     conceptus est de spiritu sancto              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 21                     est de spiritu sancto natus ex               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 22                     de spiritu sancto natus ex maria             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 23                     spiritu sancto natus ex maria                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 24                     sancto natus ex maria virgine                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 25                     natus ex maria virgine passus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 26                     ex maria virgine passus sub pontio           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 27                     maria virgine passus sub pontio              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 28                     virgine passus sub pontio pilato             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 29                     passus sub pontio pilato crucifixus          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 30                     sub pontio pilato crucifixus                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 31                     pontio pilato crucifixus mortuus             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 32                     pilato crucifixus mortuus et                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 33                     crucifixus mortuus et sepultus               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 34                     mortuus et sepultus descendit                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 35                     et sepultus descendit ad inferos             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 36                     sepultus descendit ad inferos                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 37                     descendit ad inferos tertia                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 38                     ad inferos tertia die resurrexit             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 39                     inferos tertia die resurrexit                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 40                     tertia die resurrexit a mortuis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 1                    sanctus sanctus sanctus dominus              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 2                    sanctus sanctus dominus deus                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 3                    sanctus dominus deus sabaoth                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 4                    dominus deus sabaoth pleni sunt              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 5                    deus sabaoth pleni sunt celi                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 6                    sabaoth pleni sunt celi et terra             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 7                    pleni sunt celi et terra gloria              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 8                    sunt celi et terra gloria tua                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 9                    celi et terra gloria tua osanna              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 10                   et terra gloria tua osanna in                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 11                   terra gloria tua osanna in excelsis          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 12                   gloria tua osanna in excelsis                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 13                   tua osanna in excelsis benedictus            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 14                   osanna in excelsis benedictus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 15                   in excelsis benedictus qui venit             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 16                   excelsis benedictus qui venit                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 17                   benedictus qui venit in nomine               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 18                   qui venit in nomine domini osanna            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 19                   venit in nomine domini osanna                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 20                   in nomine domini osanna in excelsis          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 21                   nomine domini osanna in excelsis             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 1                  agnus dei qui tollis peccata                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 2                  dei qui tollis peccata mundi                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 3                  qui tollis peccata mundi miserere            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 4                  tollis peccata mundi miserere                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 5                  peccata mundi miserere nobis                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 6                  mundi miserere nobis agnus dei               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 7                  miserere nobis agnus dei qui                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 8                  nobis agnus dei qui tollis peccata           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 9                  agnus dei qui tollis peccata                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 10                 dei qui tollis peccata mundi                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 11                 qui tollis peccata mundi dona                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 12                 tollis peccata mundi dona nobis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 13                 peccata mundi dona nobis pacem               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 1               in principio erat verbum et verbum           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 2               principio erat verbum et verbum              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 3               erat verbum et verbum erat apud              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 4               verbum et verbum erat apud deum              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 5               et verbum erat apud deum et deus             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 6               verbum erat apud deum et deus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 7               erat apud deum et deus erat verbum           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 8               apud deum et deus erat verbum                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 9               deum et deus erat verbum hoc erat            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 10              et deus erat verbum hoc erat in              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 11              deus erat verbum hoc erat in principio       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 12              erat verbum hoc erat in principio            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 13              verbum hoc erat in principio                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 14              hoc erat in principio apud deum              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 15              erat in principio apud deum omnia            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 16              in principio apud deum omnia                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 17              principio apud deum omnia per                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 18              apud deum omnia per ipsum facta              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 19              deum omnia per ipsum facta sunt              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 20              omnia per ipsum facta sunt et                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 21              per ipsum facta sunt et sine ipso            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 22              ipsum facta sunt et sine ipso                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 23              facta sunt et sine ipso factum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 24              sunt et sine ipso factum est nihil           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 25              et sine ipso factum est nihil                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 26              sine ipso factum est nihil quod              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 27              ipso factum est nihil quod factum            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 28              factum est nihil quod factum                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.2
