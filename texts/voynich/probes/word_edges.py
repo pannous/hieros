@@ -23,6 +23,8 @@ front piece (qo-, o-, y-, other) drawn from what the Voynich puts after that end
 ending: a word shaped from both sides (2026-12-28).
 "starts": which pairs of first signs (word i, word i+1) come above or below chance, as counted and with the ending of word i held
 (excess = observed - expected, summed over the endings).
+"chinese sticky": the soft front piece (30 % by the table), and in STICKS of the words the front piece of the word before again
+(user's choice, 2026-12-28: a choice that sticks from word to word).
 "ring": do the joints of the Voynich follow the f57v ring? For ending and next first sign that are both ring signs, the excess over chance by
 their distance on the ring (next minus last, 13 places), and how much one distance stands out, against rings dealt again (RINGS).
 usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted|marks]|ring] > word_edges[_mode].out"""
@@ -41,6 +43,7 @@ CHINESE_BOOK = "西遊記"
 MARKS = ("Q", "O", "Y", "")  # front pieces like qo-, o-, y- and none
 RINGS = 1000
 SHARES = (0.1, 0.2, 0.3, 0.5)
+STICKS = (0.1, 0.2, 0.4)
 FRONTS = (("qo", "Q"), ("o", "O"), ("y", "Y"))
 EDGES = {"first": lambda w: w[0], "last": lambda w: w[-1]}
 PAIRS = [("last", "first"), ("first", "last"), ("first", "first"), ("last", "last")]
@@ -183,11 +186,21 @@ def planted(rng):
     table(with_shifts("Latin", cut(LANGUAGES["Latin"])), rng)
 
 
-def marked(lines, rng, share=1.0):
+def marked(lines, rng, share=1.0, stick=0.0):
     letters = sorted({x for line in lines for w in line for x in w})
     choice = {x: rng.choice(MARKS) for x in letters}
-    pick = lambda before: choice[before] if rng.random() < share else rng.choice(MARKS)
-    return [[w if k == 0 else pick(line[k - 1][-1]) + w for k, w in enumerate(line)] for line in lines]
+    out = []
+    for line in lines:
+        new, last = [line[0]], None
+        for before, word in zip(line, line[1:]):
+            if stick and last is not None and rng.random() < stick:
+                mark = last
+            else:
+                mark = choice[before[-1]] if rng.random() < share else rng.choice(MARKS)
+            new.append(mark + word)
+            last = mark
+        out.append(new)
+    return out
 
 
 def front(word):
@@ -269,7 +282,9 @@ def chinese(rng):
     for name, source in CORE.items():
         known = readings(source)
         lines = cut([known[c] for c in text if c in known])
-        if "soft" in sys.argv:
+        if "sticky" in sys.argv:
+            texts |= {f"{name}, front piece 30 % by the table, {stick:.0%} the one before": marked(lines, rng, 0.3, stick) for stick in STICKS}
+        elif "soft" in sys.argv:
             texts |= {f"{name}, front piece {share:.0%} by the table": marked(lines, rng, share) for share in SHARES}
         elif "both" in sys.argv:
             texts |= {name: lines, f"{name}, lean from both sides": fitted(lines, rng, both=True)}
@@ -280,7 +295,7 @@ def chinese(rng):
                       f"{name}, front piece + shift": marked(enciphered(lines, "plain letter before"), rng)}
         else:
             texts |= with_shifts(name, lines) if "shifted" in sys.argv else {f"{name} ({CHINESE_BOOK})": lines}
-    if not {"shifted", "marks", "soft", "fitted", "both"} & set(sys.argv):
+    if not {"shifted", "marks", "soft", "fitted", "both", "sticky"} & set(sys.argv):
         texts["Tibetan syllables"] = cut("".join(tibetan()).split())
     table(texts, rng)
 

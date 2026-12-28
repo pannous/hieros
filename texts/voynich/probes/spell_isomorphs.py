@@ -19,6 +19,7 @@ PYTHONPATH=. python3 spell_isomorphs.py turning > spell_isomorphs_turning.out
 PYTHONPATH=. python3 spell_isomorphs.py turning words > spell_isomorphs_turning_words.out
 "merged": the free variants of the Voynich (k/t, ch/sh, p/f, e-runs, i-runs) counted as one sign, so that a letter may be written either way.
 PYTHONPATH=. python3 spell_isomorphs.py merged > spell_isomorphs_merged.out (and with prayers > spell_isomorphs_prayers_merged.out)
+"ch_sh_apart" (with merged): ch and sh stay two signs (choice_memory.py).
 "backwards": every spell (or prayer) written backwards, word by word and as a whole; combines with all the others.
 PYTHONPATH=. python3 spell_isomorphs.py [prayers] backwards [turning] > spell_isomorphs[_prayers]_backwards[_turning].out
 "prayers": instead of the spells, every stretch of FRAGMENT letters (starting at a word) of the common Latin prayers a book of charms carries

@@ -1145,3 +1145,15 @@ Test: `probes/page_reading.py marks_off` (+ `page_reading_marks_off.out`): every
 Result: no page beats luck. Medical models: best real page 3.5 spreads (f76v Hakka) against 5.1 for the best dealt key; all texts: 5.8 (f90v1 Lanzhou) against 5.6. With the marks on it was 3.7 / 5.0 and 4.7 / 5.0. By eye only two-character words the bigram path itself puts together (f76v 葫蘆, 柳枝, 地面, 十里), in lines without sense: 些柳枝□□地面□去□皮的□地□也□.  
 Weakened: the present key on the bodies alone. Taking the marks off neither helps nor hurts.  
 
+## A choice that sticks from word to word (user's choice, 2026-12-28, night shift)  
+Idea: neighbouring words seemed to like the same start again (o- o-, ch- ch-, sh- sh-, word_edges.py starts), as if the scribe kept the last choice of front mark or ch/sh for a while.  
+Test 1: `probes/sticky_choice.py` (+ .out): the same again at distance 1–5 against the words dealt inside their own line. Front mark A 1.02 / B 1.00 at distance 1, body onset 1.01 / 1.01, coda 1.09 / 1.08. The same start again was the line's own habit (the counts in word_edges_starts.out are against the whole hand), not a pull from the word before.  
+Test 2: `probes/word_edges.py chinese sticky` (+ `word_edges_chinese_sticky.out`): Chinese syllables with the soft front piece (30 % by the ending's table) and in 10 / 20 / 40 % of the words the front piece of the word before again. At 10–20 % all four word edges sit at the Voynich level (joint 91–148, start→next end 1–6, start→next start 18–73, ending→ending 4–15), but the same front piece again then comes 1.20 / 1.36 times as often as with the line dealt (Hakka), against 1.00–1.02 in the Voynich.  
+Weakened: a choice that sticks from one word to the next. The start→next start tie of the Voynich is not sameness; it is the turns between kinds (sh- then q-, q- then ch-/sh-, word_edges_starts.out).  
+
+## ch and sh as two signs in the free-variant tests (user's choice, 2026-12-28, night shift)  
+Idea: in Currier A sh- calls a q- word after it and ch- does not, so merging ch = sh may have hidden something.  
+Test: `probes/choice_memory.py ch_sh_apart` and `probes/spell_isomorphs.py [prayers] merged ch_sh_apart` (+ .out).  
+Result: the same as merged. Unit two back with the page held: A +0.0000 bits (103/200), B −0.0017 (147/200); spells only the short rhymes again (pax max fax A 19 strict against 7.4), prayers no hit at all.  
+Weakened: nothing hidden by the ch = sh merge in these two tests.  
+

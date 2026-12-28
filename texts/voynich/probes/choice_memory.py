@@ -4,10 +4,13 @@
 two back. For every unit with a free variant: bits that the unit two back tells about which variant is written, beyond what the unit before (and the
 page) already tell. The triples do not overlap (every unit in one triple only), else the dealing is not fair. Chance: the units two back dealt among the places with the same unit before, the same page and the same kind of unit (DEALS deals).
 Beside it Latin and Bavarian with two spellings for every letter, chosen freely, by the letter before, or by the letter two back.
-usage: PYTHONPATH=. python3 choice_memory.py > choice_memory.out"""
+"ch_sh_apart": ch and sh counted as two signs, not as free variants of one (user's choice, 2026-12-28: in Currier A sh- calls a q- word
+after it and ch- does not); also read by spell_isomorphs.py merged.
+usage: PYTHONPATH=. python3 choice_memory.py [ch_sh_apart] > choice_memory[_ch_sh_apart].out"""
 import math
 import random
 import re
+import sys
 from collections import Counter, defaultdict
 
 from couples import spellings, units
@@ -17,6 +20,8 @@ from spell_key_without_x import LINES
 
 SEED, DEALS, LINE_LENGTH, LINES_A_PAGE, TEXT_LENGTH = 1, 200, 30, 20, 60000
 VOYNICH_SAME = [("k", "t"), ("K", "T"), ("S", "C"), ("f", "p"), ("F", "P"), ("e+", "e"), ("i+", "i")]
+if "ch_sh_apart" in sys.argv:
+    VOYNICH_SAME.remove(("S", "C"))
 MARKED_SAME = [("'+", "")]  # the controls' second spelling
 
 
