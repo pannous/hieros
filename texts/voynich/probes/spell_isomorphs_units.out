@@ -1,0 +1,311 @@
+137 spells repeat a letter at least 4 times
+
+## Voynich A
+Abracadabra                  abracadabra                                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.4 loose    0/   0.4
+Abra cadabra (Scot)          abra cadabra                                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.4 loose    0/   0.4
+Sator square (SATOR form)    sator arepo tenet opera rotas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rotas square (Pompeii form)  rotas opera tenet arepo sator                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator shepherds              sator arepon teneton                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator nails of Christ        sador alador danet adera rodas               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator magi                   ator sator peratoras                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata             askion kataskion lix tetrax damnameneus aisi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata (Phalasarna aski kataski aasian endasian                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ananizapta verse             ananizapta ferit mortem dum l dere qu rit es spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Glasgow Registrum)   thebal guth guthani                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Spandau)        thebal gut guttani                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Glamorgan)      dhebal gut guttanni                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Theophilus MS)       ou thebal gut guthani eri gerari             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Rockingham Fore guttv gutta madros adros vdros udros thebal  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (King 1864)           guttu guttu thebal ebal adros madros         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Sloane 2584)         thebal ech guth et guthanay                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Arderne)             thebel gut guttany                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ydros formula                theos ydros adros                            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ring O                       yryrragvgvgvberalteramialplaizerae           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Waterton brooch              ezera ezera eraveragan gvgvgvralterani alpha spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hax pax max (Wier)           hax pax max deus adimax                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hoc po mo (Wier's explanatio hoc po mo deus adiuvet                       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max prax mad dog charm       o rex glori jesu christe veni cum pace in no spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Habay habar hebar            habay habar hebar                            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Irioni khiriora              irioni khiriora esser khuder feres           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Galbes galbat                galbes galbat galdes galdat                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arato hoc partiko            arato hoc partiko hoc maratarykin            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Drochs myroch                drochs myroch esenaroth betu baroch ass maar spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Eson elion emaris            eson elion emaris ales age                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax max fax                  pax max fax                                  spaces strict    0/   0.6 loose    0/   1.0   no spaces strict    1/   2.0 loose    6/   3.2
+      f58v.5: faiir ofas ar qotaiin sholy qotaiin yqokaly okal qokaly okaly
+Pater pax Adonai             pater pax adonai filius vita sabbaoth spirit spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fecana cageti                f cana cag ti daphnes geb re ged co g bali s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Chimrat chara                in nomine patris filii spiritus sancti chimr spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sepa sepaga sepagoga         sepa sepaga sepagoga sta sanguis in nomine p spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanguis mane in te           sanguis mane in te sicut fecit christus in s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gaspar fert myrrham          gaspar fert myrrham thus melchior balthasar  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Holy names list (Scot)       jesus christus messias soter emmanuel sabbao spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Jesus autem transiens        jesus autem transiens per medium illorum iba spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iesus autem transiens (Zagre iesus autem transiens per medium illorum iba spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iexus autem transiens Eloi   iexus autem transiens per medium illorum iba spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hocus pocus tontus talontus  hocus pocus tontus talontus vade celeriter j spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax nax vax (Prague amulet)  in monte celion requiescunt septem dormiente spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres prares res              fres prares res pax vax nax                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres pres res                fres pres res rereres reprehex               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax vax hero boro            pax vax vax hero boro iuva tartar gegimata   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Res fres pres tres gres      res fres pres tres gres                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max piax riax                max p ax r ax                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    1/   2.0 loose    6/   3.2
+      f58v.5: faiir ofas ar qotaiin sholy qotaiin yqokaly okal qokaly okaly
+Rex pax nax (Lacnunga)       rex pax nax in cristo filio amen pater noste spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rex pax nax (Gaddesden)      rex pax nax in cristo filio suo              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax max vax (Norwegian)      pax max vax                                  spaces strict    0/   0.6 loose    0/   1.0   no spaces strict    1/   2.0 loose    6/   3.2
+      f58v.5: faiir ofas ar qotaiin sholy qotaiin yqokaly okal qokaly okaly
+Dex pex Prague               dex pex nova mxzatx vahx prax zvax zisx pyx  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ira bira lira pira           ira bira lira pira                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Barata daries                barata daries                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.4 loose    3/   3.0
+Galhes galdis                galhes galdis                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.4 loose    0/   1.4
+Max max pax                  max max pax pater noster                     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Erex arex rymex              in nomine patris lazarus et filij veni foras spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arex artifex                 arex artifex filia                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bhuron bhurinum              bhuron bhurinum bhitaono bhitano             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Names of Christ (Sloane 2584 messias sother emanuel sabaoth adonay otheos spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Super mare toothache         dominus noster iesus christus noster omnipot spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Petrus sedebat super petram  petrus sedebat super petram et maria uirgo d spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ante portas Ierusalem (fever ante portas ierusalem petrus iacebat et supe spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ardeo algeo fugio sentio     ad febres ardeo algeo fugio sentio in nomine spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On on on                     on on on on on otheos accanatos hyskyros     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On aries on ovis             on pater on filius on ihs on aries on ovis o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hel Heloy ya                 hel heloy ya                                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.2 loose    0/   0.2
+Three wafers e eles sabaoth  e eles sabaoth adonay alpha and oo messias p spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater est vita wafers        pater est vita in o filius est virtus nazare spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agios o theos (Thornton)     agios o theos atanatos yskiros ymas eleson e spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven sister fevers          coniuro vos febres qui estis septem sorores  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Saron Saronn Sararionn       saron and saronn and sararionn               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Veronix                      veronix for a woman veronixa                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven Sleepers (Lacnunga)    maximianus malchus iohannes martinianus dion spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gonomil orgomil              gonomil orgomil marbumil marbsai marbsai tof spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ecce dolgula                 ecce dolgula medit dudum be egunda bre egund spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Acre arcre arnem             acre arcre arnem nona rnem beo or rnem nidre spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Tigað tigað                  tiga tiga tiga calicet aclu cluel reder adel spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Caio laio                    caio laio quaque uoaque ofer s loficia sleah spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ranmigan adonai              ranmigan adonai eltheos mur ineffabile omigi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cristus natus aauis          cristus natus uis sanctus a xps passus uis a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Crux Christi ab oriente      crux xpi ab oriente reducat crux xpi ab occi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið færstice refrain         ut lytel spere gif her inne sie              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Æcerbot                      erce erce erce eor an modor                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið wennum                   wenne wenne wenchichenne her ne scealt u tim spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið ymbe                     sitte ge sigewif siga to eor an              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Junius 85)         longinus miles lancea ponxit dominum et rest spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus standard            longinus miles latus domini nostri jesu chri spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Trinity R.14.30)   longinus miles punxit dominum et dixit sta s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longius (Ferguson 147)       longius miles lancea latus domini perforauit spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Flum Jordan (Trinity O.1.13) stabat ihesus contra flummen jordanis et pos spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm I            eiris sazun idisi sazun hera duoder suma hap spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm II           sose benrenki sose bluotrenki sose lidirenki spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Lorscher Bienensegen         kirst imbi ist hucze nu fliuc du vihu minaz  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pro Nessia                   gang uz nesso mit niun nessinchilinon uz fon spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra vermes                gang t nesso mit nigun nessikl non t fana th spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Genza genzan unde jordan keiken sament sozzon to v spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Vro   vro unde lazakere keiken molt petritto       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Tumbo tumbo saz in berke mit tumbemo kinde enarme  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bamberger Blutsegen          crist unte iudas sp liten mit sp eza do wart spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad catarrum dic              crist uuarth giuund th uuarth h h l gi k gis spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Zürcher Hausbesegnung        uuola uuiht taz tu uueist taz tu uuiht heizi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra caducum morbum        donerdutigo dietewigo                        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Spurihalz (Trier)            visc fl t aft r themo uuatare verbrustun s n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wiener Hundesegen            christ uuart gaboren er uuolf ode diob do uu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad equum errehet             man gieng after wege zoh sin ros in handon d spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Canterbury charm             kuril sar uara far u nu funtin is tu ur uigi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ribe healing stick           jor bi ak war ok uphim n sol ok sant maria o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Anthionadabas                ut numquam captivaris vel in carcere detiner spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Matteuccia flight formula    unguento unguento mandame a la noce de beniv spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation             motas uaeta daries dardares astataries dissu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation variant     motas vaeta daries dardaries asiadarides una spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato huat haut               huat haut haut istasis tarsis ardannabou dan spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Marcellus Iacob Sabaoth      nomine domini iacob in nomine domini sabaoth spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Scemath     hely scemath amazaz hemel sathusteon hheli t spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely semat (glos hely semat azaran hemel samic theon          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Theos Megale     theos megale patyr ymas heth heldya hebeath  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Lameth           lameth leynach semach belmai                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria gloss azzailemat azzailemat geseg lothamasim ozetogomaglial z spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Ancor Anacor     ancor anacor anylos zohorna theodonos helyot spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Achacham         achacham yhel chelychem agzyraztor yegor     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Azomathon        segomasay azomathon helomathon gerochor heja spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Schemat Aza hely schemat azatan honiel sichut tam imel i spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Semoth         semoth gehel helymoht hemeb sabahel zerothay spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus 100 names      agla monhon tetragramaton ely deus ocleiste  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus tetragrammaton joth he vau daleth agla eloy yayin theos deu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Legemoth       legemoth gonathaym maloth yhoston hemonege a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Agla lux       agla lux veritas vita via iudex misericors m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus rethala        tetragramaton quod in fronte tulit aaron quo spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 3 (Adam)          adonay sabaoth cadas adonay amara aly adoy s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 4                 lagumen iava firin iavagellayn lavaquiri lav spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 5                 lyacham lyalgema lyafaran lialfarab lebara l spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 6                 letamnin letaglogo letasynin lebaganaritin l spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 7                 eliaon yoena adonay cadas ebreel eloy ela ag spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras seven mighty name comiteijon sede aij throtomos sasmagata bij  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix Saturn spirits      toz corez deytyz deriuz talyz daruz tahaytuc spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix prayer of Saturn    quermiex tos herus quemis dius tamines tahyt spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+
+## Voynich B
+Abracadabra                  abracadabra                                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Abra cadabra (Scot)          abra cadabra                                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator square (SATOR form)    sator arepo tenet opera rotas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rotas square (Pompeii form)  rotas opera tenet arepo sator                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator shepherds              sator arepon teneton                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator nails of Christ        sador alador danet adera rodas               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator magi                   ator sator peratoras                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata             askion kataskion lix tetrax damnameneus aisi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata (Phalasarna aski kataski aasian endasian                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ananizapta verse             ananizapta ferit mortem dum l dere qu rit es spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Glasgow Registrum)   thebal guth guthani                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Spandau)        thebal gut guttani                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Glamorgan)      dhebal gut guttanni                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Theophilus MS)       ou thebal gut guthani eri gerari             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Rockingham Fore guttv gutta madros adros vdros udros thebal  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (King 1864)           guttu guttu thebal ebal adros madros         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Sloane 2584)         thebal ech guth et guthanay                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Arderne)             thebel gut guttany                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ydros formula                theos ydros adros                            spaces strict    0/   0.0 loose    1/   0.6   no spaces strict    0/   0.4 loose    4/   1.2
+      loose f115r.43: dcheo dain sheol qotchedy qokchedy qokchedy chotar orar oiin olchdy
+Ring O                       yryrragvgvgvberalteramialplaizerae           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Waterton brooch              ezera ezera eraveragan gvgvgvralterani alpha spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hax pax max (Wier)           hax pax max deus adimax                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hoc po mo (Wier's explanatio hoc po mo deus adiuvet                       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max prax mad dog charm       o rex glori jesu christe veni cum pace in no spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Habay habar hebar            habay habar hebar                            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Irioni khiriora              irioni khiriora esser khuder feres           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Galbes galbat                galbes galbat galdes galdat                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arato hoc partiko            arato hoc partiko hoc maratarykin            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Drochs myroch                drochs myroch esenaroth betu baroch ass maar spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Eson elion emaris            eson elion emaris ales age                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax max fax                  pax max fax                                  spaces strict   11/   4.8 loose   24/  16.6   no spaces strict   24/  20.4 loose   50/  40.4
+      f31r.13: olsheor qoekedy otedy ykedy dals
+      f39r.13: ytor chdar shey qokaiin chor kar sheolkedy otedy tedy s aiin
+      f39v.13: dain ockhedy otedy okedy lchdy okaiin daiiin y
+      f43v.13: dshedy tedy ckhedy chekcheey dy keody otedy cheetam okedar amam
+      f75v.13: ocheain cheedy qokal dain sheeky qoky sshedy tedy otedy tedy taral
+      f76v.5: s otain okain chcthedy qoteed y kedy okedy chedy otedy
+      f43v.11: ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy
+      f46v.7: dchedy cheeky dam ched lchedy chedy
+Pater pax Adonai             pater pax adonai filius vita sabbaoth spirit spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fecana cageti                f cana cag ti daphnes geb re ged co g bali s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Chimrat chara                in nomine patris filii spiritus sancti chimr spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sepa sepaga sepagoga         sepa sepaga sepagoga sta sanguis in nomine p spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanguis mane in te           sanguis mane in te sicut fecit christus in s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gaspar fert myrrham          gaspar fert myrrham thus melchior balthasar  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Holy names list (Scot)       jesus christus messias soter emmanuel sabbao spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Jesus autem transiens        jesus autem transiens per medium illorum iba spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iesus autem transiens (Zagre iesus autem transiens per medium illorum iba spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iexus autem transiens Eloi   iexus autem transiens per medium illorum iba spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hocus pocus tontus talontus  hocus pocus tontus talontus vade celeriter j spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax nax vax (Prague amulet)  in monte celion requiescunt septem dormiente spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres prares res              fres prares res pax vax nax                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres pres res                fres pres res rereres reprehex               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax vax hero boro            pax vax vax hero boro iuva tartar gegimata   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Res fres pres tres gres      res fres pres tres gres                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.4
+      loose f75r.13: pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy
+Max piax riax                max p ax r ax                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict   24/  20.4 loose   50/  40.4
+      f31r.13: olsheor qoekedy otedy ykedy dals
+      f39r.13: ytor chdar shey qokaiin chor kar sheolkedy otedy tedy s aiin
+      f39v.13: dain ockhedy otedy okedy lchdy okaiin daiiin y
+      f43v.11: ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy
+      f43v.13: dshedy tedy ckhedy chekcheey dy keody otedy cheetam okedar amam
+      f46v.7: dchedy cheeky dam ched lchedy chedy
+Rex pax nax (Lacnunga)       rex pax nax in cristo filio amen pater noste spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rex pax nax (Gaddesden)      rex pax nax in cristo filio suo              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax max vax (Norwegian)      pax max vax                                  spaces strict   11/   4.8 loose   24/  16.6   no spaces strict   24/  20.4 loose   50/  40.4
+      f31r.13: olsheor qoekedy otedy ykedy dals
+      f39r.13: ytor chdar shey qokaiin chor kar sheolkedy otedy tedy s aiin
+      f39v.13: dain ockhedy otedy okedy lchdy okaiin daiiin y
+      f43v.13: dshedy tedy ckhedy chekcheey dy keody otedy cheetam okedar amam
+      f75v.13: ocheain cheedy qokal dain sheeky qoky sshedy tedy otedy tedy taral
+      f76v.5: s otain okain chcthedy qoteed y kedy okedy chedy otedy
+      f43v.11: ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy
+      f46v.7: dchedy cheeky dam ched lchedy chedy
+Dex pex Prague               dex pex nova mxzatx vahx prax zvax zisx pyx  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ira bira lira pira           ira bira lira pira                           spaces strict    0/   0.0 loose    1/   0.2   no spaces strict    0/   0.0 loose    6/   1.6
+      loose f75r.13: pchedy keedy qokedy qokedy qokedy qokedy qokain olshedy
+Barata daries                barata daries                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.2 loose    3/   1.2
+Galhes galdis                galhes galdis                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    4/   0.8 loose   18/   8.2
+      f75r.33: qokeey l shedy qo l chedy qokain chcthedy ltedy darom
+      f77r.15: qokeedy shedy qotol shedy qokaiin sheety qokeed y lchedy lol
+      f80r.45: okain shedy qokan chedy qotain cheky lteey lolom
+      f111v.20: shain qokal shar qoteal qotain chedy qotain shcthy qokshedy qotain ar
+Max max pax                  max max pax pater noster                     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Erex arex rymex              in nomine patris lazarus et filij veni foras spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arex artifex                 arex artifex filia                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bhuron bhurinum              bhuron bhurinum bhitaono bhitano             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Names of Christ (Sloane 2584 messias sother emanuel sabaoth adonay otheos spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Super mare toothache         dominus noster iesus christus noster omnipot spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Petrus sedebat super petram  petrus sedebat super petram et maria uirgo d spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ante portas Ierusalem (fever ante portas ierusalem petrus iacebat et supe spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ardeo algeo fugio sentio     ad febres ardeo algeo fugio sentio in nomine spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On on on                     on on on on on otheos accanatos hyskyros     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On aries on ovis             on pater on filius on ihs on aries on ovis o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hel Heloy ya                 hel heloy ya                                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.4 loose    0/   1.6
+Three wafers e eles sabaoth  e eles sabaoth adonay alpha and oo messias p spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater est vita wafers        pater est vita in o filius est virtus nazare spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agios o theos (Thornton)     agios o theos atanatos yskiros ymas eleson e spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven sister fevers          coniuro vos febres qui estis septem sorores  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Saron Saronn Sararionn       saron and saronn and sararionn               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Veronix                      veronix for a woman veronixa                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven Sleepers (Lacnunga)    maximianus malchus iohannes martinianus dion spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gonomil orgomil              gonomil orgomil marbumil marbsai marbsai tof spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ecce dolgula                 ecce dolgula medit dudum be egunda bre egund spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Acre arcre arnem             acre arcre arnem nona rnem beo or rnem nidre spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Tigað tigað                  tiga tiga tiga calicet aclu cluel reder adel spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Caio laio                    caio laio quaque uoaque ofer s loficia sleah spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ranmigan adonai              ranmigan adonai eltheos mur ineffabile omigi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cristus natus aauis          cristus natus uis sanctus a xps passus uis a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Crux Christi ab oriente      crux xpi ab oriente reducat crux xpi ab occi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið færstice refrain         ut lytel spere gif her inne sie              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Æcerbot                      erce erce erce eor an modor                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið wennum                   wenne wenne wenchichenne her ne scealt u tim spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið ymbe                     sitte ge sigewif siga to eor an              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Junius 85)         longinus miles lancea ponxit dominum et rest spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus standard            longinus miles latus domini nostri jesu chri spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Trinity R.14.30)   longinus miles punxit dominum et dixit sta s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longius (Ferguson 147)       longius miles lancea latus domini perforauit spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Flum Jordan (Trinity O.1.13) stabat ihesus contra flummen jordanis et pos spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm I            eiris sazun idisi sazun hera duoder suma hap spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm II           sose benrenki sose bluotrenki sose lidirenki spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Lorscher Bienensegen         kirst imbi ist hucze nu fliuc du vihu minaz  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pro Nessia                   gang uz nesso mit niun nessinchilinon uz fon spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra vermes                gang t nesso mit nigun nessikl non t fana th spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Genza genzan unde jordan keiken sament sozzon to v spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Vro   vro unde lazakere keiken molt petritto       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Tumbo tumbo saz in berke mit tumbemo kinde enarme  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bamberger Blutsegen          crist unte iudas sp liten mit sp eza do wart spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad catarrum dic              crist uuarth giuund th uuarth h h l gi k gis spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Zürcher Hausbesegnung        uuola uuiht taz tu uueist taz tu uuiht heizi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra caducum morbum        donerdutigo dietewigo                        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Spurihalz (Trier)            visc fl t aft r themo uuatare verbrustun s n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wiener Hundesegen            christ uuart gaboren er uuolf ode diob do uu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad equum errehet             man gieng after wege zoh sin ros in handon d spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Canterbury charm             kuril sar uara far u nu funtin is tu ur uigi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ribe healing stick           jor bi ak war ok uphim n sol ok sant maria o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Anthionadabas                ut numquam captivaris vel in carcere detiner spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Matteuccia flight formula    unguento unguento mandame a la noce de beniv spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation             motas uaeta daries dardares astataries dissu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation variant     motas vaeta daries dardaries asiadarides una spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato huat haut               huat haut haut istasis tarsis ardannabou dan spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Marcellus Iacob Sabaoth      nomine domini iacob in nomine domini sabaoth spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Scemath     hely scemath amazaz hemel sathusteon hheli t spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely semat (glos hely semat azaran hemel samic theon          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Theos Megale     theos megale patyr ymas heth heldya hebeath  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Lameth           lameth leynach semach belmai                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria gloss azzailemat azzailemat geseg lothamasim ozetogomaglial z spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Ancor Anacor     ancor anacor anylos zohorna theodonos helyot spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Achacham         achacham yhel chelychem agzyraztor yegor     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Azomathon        segomasay azomathon helomathon gerochor heja spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Schemat Aza hely schemat azatan honiel sichut tam imel i spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Semoth         semoth gehel helymoht hemeb sabahel zerothay spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus 100 names      agla monhon tetragramaton ely deus ocleiste  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus tetragrammaton joth he vau daleth agla eloy yayin theos deu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Legemoth       legemoth gonathaym maloth yhoston hemonege a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Agla lux       agla lux veritas vita via iudex misericors m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus rethala        tetragramaton quod in fronte tulit aaron quo spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 3 (Adam)          adonay sabaoth cadas adonay amara aly adoy s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 4                 lagumen iava firin iavagellayn lavaquiri lav spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 5                 lyacham lyalgema lyafaran lialfarab lebara l spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 6                 letamnin letaglogo letasynin lebaganaritin l spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 7                 eliaon yoena adonay cadas ebreel eloy ela ag spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras seven mighty name comiteijon sede aij throtomos sasmagata bij  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix Saturn spirits      toz corez deytyz deriuz talyz daruz tahaytuc spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix prayer of Saturn    quermiex tos herus quemis dius tamines tahyt spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0

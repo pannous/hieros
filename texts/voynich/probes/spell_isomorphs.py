@@ -7,8 +7,11 @@ and without them (Voynich spaces are not reliable), benches and gallows as one s
 words dealt inside their line (chance). Spells: probes/data/spells/charms.tsv (name, formula, language, date, purpose, source); only spells that
 repeat a letter at least MIN_REPEATS times, so that the shape says something. Shown: the lines of strict hits, and of loose hits where chance
 gives less than one.
-usage: PYTHONPATH=. python3 spell_isomorphs.py > spell_isomorphs.out"""
+usage: PYTHONPATH=. python3 spell_isomorphs.py > spell_isomorphs.out
+"units": a wordy cipher, every letter of the spell written as one unit (couples.py: an o/a/y/e-run held with the next sign, ok, ol, ed, aiin, ch …)
+instead of one sign. PYTHONPATH=. python3 spell_isomorphs.py units > spell_isomorphs_units.out"""
 import csv
+import sys
 import random
 import re
 from pathlib import Path
@@ -16,11 +19,13 @@ from pathlib import Path
 import numpy as np
 
 from far_phrases import hands
+from couples import units
 from free_spellings import one_sign
 
 SPELLS = Path(__file__).parent / "data/spells/charms.tsv"
 SEED, DEALS, MIN_REPEATS, SHOWN = 1, 5, 4, 6
 SPACE = 0
+PIECES = units if "units" in sys.argv else one_sign  # what one letter of the spell is written as
 
 
 def spells():
@@ -45,7 +50,7 @@ def stream(lines, spaces):
     """all lines as one row of sign numbers; a line number for every place"""
     codes, signs, line_of, where = {" ": SPACE}, [], [], []
     for n, (place, words) in enumerate(lines.items()):
-        text = (" " if spaces else "").join(one_sign(w) for w in words)
+        text = [x for k, w in enumerate(words) for x in [" "] * (spaces and k > 0) + list(PIECES(w))]
         for k, x in enumerate(text):
             signs.append(codes.setdefault(x, len(codes)))
             line_of.append(n)
