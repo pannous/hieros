@@ -777,7 +777,7 @@ Counted again with all spaces removed (Bavarian = Megenberg, joined too), what f
 - Voynich: first sign of the body 0.029 bits (A) and 0.059 (B); inside one section and hand 0.028 and 0.039. The front mark (qo-, o-, y-) 0.025 and 0.053, inside one section and hand 0.023 and 0.033. The rest of the body tells no more than that: 0.019 and 0.038.  
 - Example, f27r: ·y begins with ch 7, sh 4, d 4 there, on f14v with d 6, cth 2, t 2. In the star pages -kaiin with l in front stands seven times each on f107r and f107v.  
 - So neither the first sign nor qo-/o-/y- can simply be dropped. The ending tells the page most of all (0.095 in B).  
-- Not excluded: a joint sign chosen by a habit that changes from page to page inside one hand. It would look the same. Also open: a sign that is joint and message at once, such as a letter shifted by the ending before.  
+- Not excluded: a joint sign chosen by a habit that changes from page to page inside one hand. It would look the same (since tested and weakened: "The joint rule changes from page to page" below). Also open: a sign that is joint and message at once, such as a letter shifted by the ending before.  
 
 ## Rune cipher: one letter = group sign + place sign (2026-12-26, night shift)  
 - Idea: the rune row was cut into three groups; a letter is written as two numbers, group and place. Two sets of signs then take turns. The two halves of a letter may lie on both sides of a word space.  
