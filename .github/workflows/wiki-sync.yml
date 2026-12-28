@@ -16,8 +16,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          submodules: true
           fetch-depth: 0
+      # dicts/strongs is pinned to a commit its GitHub repository does not hold; the page needs only docs
+      - name: Fetch docs
+        run: |
+          git config --global url."https://github.com/".insteadOf "git@github.com:"
+          git submodule update --init --depth=1 docs
 
       - name: Update docs submodule to latest wiki commit
         id: sync

@@ -31,8 +31,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          submodules: true
+      # dicts/strongs is pinned to a commit its GitHub repository does not hold; the page needs only docs
+      - name: Fetch docs
+        run: |
+          git config --global url."https://github.com/".insteadOf "git@github.com:"
+          git submodule update --init --depth=1 docs
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Setup Ruby
