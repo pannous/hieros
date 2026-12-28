@@ -21,6 +21,8 @@ table) put before each syllable, alone and together with the shift by the plain 
 front piece (qo-, o-, y-, other) drawn from what the Voynich puts after that ending (user's choice).
 "chinese both": as "fitted", but the front piece drawn from what the Voynich puts between that ending before and the word's own
 ending: a word shaped from both sides (2026-12-28).
+"starts": which pairs of first signs (word i, word i+1) come above or below chance, as counted and with the ending of word i held
+(excess = observed - expected, summed over the endings).
 "ring": do the joints of the Voynich follow the f57v ring? For ending and next first sign that are both ring signs, the excess over chance by
 their distance on the ring (next minus last, 13 places), and how much one distance stands out, against rings dealt again (RINGS).
 usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted|marks]|ring] > word_edges[_mode].out"""
@@ -105,6 +107,36 @@ def examples():
                 words = Counter((x, y) for line in lines for x, y in zip(line, line[1:]) if x[-1] == a and y[0] == b).most_common(3)
                 shown = ", ".join(f"{eva(x)} {eva(y)} {glyphs(eva(x))} {glyphs(eva(y))}" for (x, y), _ in words)
                 print(f"  -{eva(a):3} {glyphs(eva(a))} | {eva(b):3}- {glyphs(eva(b))}  {ratio[(a, b)]:4.2f}x  {pairs[(a, b)]:5}   {shown}")
+
+
+def start_excess(lines, held):
+    strata = {}
+    for line in lines:
+        for a, b in zip(line, line[1:]):
+            strata.setdefault(held(a), Counter())[(a[0], b[0])] += 1
+    excess, seen = Counter(), Counter()
+    for pairs in strata.values():
+        n, firsts, nexts = sum(pairs.values()), Counter(), Counter()
+        for (a, b), c in pairs.items():
+            firsts[a] += c
+            nexts[b] += c
+        for pair, c in pairs.items():
+            excess[pair] += c - firsts[pair[0]] * nexts[pair[1]] / n
+            seen[pair] += c
+    return excess, seen
+
+
+def starts():
+    from free_spellings import eva
+    from homonyms import glyphs
+    for name, lines in voynich().items():
+        for label, held in (("as counted", lambda w: ""), ("ending of word i held", lambda w: w[-1])):
+            excess, seen = start_excess(lines, held)
+            print(f"\n## {name}, first sign of word i -> first sign of word i+1, {label}: observed, excess over chance")
+            for title, order in (("above", True), ("below", False)):
+                cells = [f"{eva(a)}- {glyphs(eva(a))} {eva(b)}- {glyphs(eva(b))} {seen[(a, b)]} {excess[(a, b)]:+.0f}"
+                         for a, b in sorted(excess, key=excess.get, reverse=order)[:SHOWN]]
+                print(f"  {title}: " + " | ".join(cells))
 
 
 def second(rng):
@@ -261,6 +293,8 @@ def main():
         return second(rng)
     if "planted" in sys.argv:
         return planted(rng)
+    if "starts" in sys.argv:
+        return starts()
     if "ring" in sys.argv:
         return ring(rng)
     if "chinese" in sys.argv:

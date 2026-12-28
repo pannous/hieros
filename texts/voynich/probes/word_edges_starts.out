@@ -1,0 +1,16 @@
+
+## Currier A, first sign of word i -> first sign of word i+1, as counted: observed, excess over chance
+  above: o- 󿐔 o- 󿐔 341 +73 | sh- 󿐊󿐏 q- 󿐝 158 +72 | ch- 󿐌󿐏 ch- 󿐌󿐏 462 +54 | d- 󿐉 d- 󿐉 236 +51 | q- 󿐝 q- 󿐝 139 +42 | s- 󿐊 a- 󿐐 52 +40 | sh- 󿐊󿐏 sh- 󿐊󿐏 117 +32 | d- 󿐉 cth- 󿐌󿐣󿐏 81 +29 | ch- 󿐌󿐏 d- 󿐉 310 +28 | q- 󿐝 ch- 󿐌󿐏 248 +25 | sh- 󿐊󿐏 k- 󿐢 64 +25 | ch- 󿐌󿐏 s- 󿐊 104 +25
+  below: sh- 󿐊󿐏 ch- 󿐌󿐏 137 -61 | ch- 󿐌󿐏 sh- 󿐊󿐏 131 -45 | sh- 󿐊󿐏 d- 󿐉 92 -44 | ch- 󿐌󿐏 o- 󿐔 272 -43 | ch- 󿐌󿐏 q- 󿐝 146 -31 | d- 󿐉 k- 󿐢 22 -31 | ch- 󿐌󿐏 a- 󿐐 25 -30 | ch- 󿐌󿐏 y- 󿐗 67 -26 | o- 󿐔 q- 󿐝 126 -25 | s- 󿐊 d- 󿐉 38 -23 | d- 󿐉 o- 󿐔 186 -21 | s- 󿐊 q- 󿐝 18 -20
+
+## Currier A, first sign of word i -> first sign of word i+1, ending of word i held: observed, excess over chance
+  above: o- 󿐔 o- 󿐔 341 +74 | sh- 󿐊󿐏 q- 󿐝 158 +72 | d- 󿐉 d- 󿐉 236 +55 | ch- 󿐌󿐏 ch- 󿐌󿐏 462 +54 | sh- 󿐊󿐏 sh- 󿐊󿐏 117 +39 | q- 󿐝 q- 󿐝 139 +37 | q- 󿐝 ch- 󿐌󿐏 248 +28 | k- 󿐢 ch- 󿐌󿐏 112 +25 | ch- 󿐌󿐏 s- 󿐊 104 +24 | a- 󿐐 a- 󿐐 30 +24 | ch- 󿐌󿐏 d- 󿐉 310 +23 | ch- 󿐌󿐏 cth- 󿐌󿐣󿐏 96 +23
+  below: sh- 󿐊󿐏 ch- 󿐌󿐏 137 -48 | sh- 󿐊󿐏 d- 󿐉 92 -44 | ch- 󿐌󿐏 sh- 󿐊󿐏 131 -41 | ch- 󿐌󿐏 q- 󿐝 146 -36 | ch- 󿐌󿐏 o- 󿐔 272 -35 | d- 󿐉 o- 󿐔 186 -30 | ch- 󿐌󿐏 y- 󿐗 67 -20 | o- 󿐔 q- 󿐝 126 -19 | o- 󿐔 d- 󿐉 225 -19 | ch- 󿐌󿐏 a- 󿐐 25 -18 | o- 󿐔 ch- 󿐌󿐏 333 -18 | y- 󿐗 q- 󿐝 48 -16
+
+## Currier B, first sign of word i -> first sign of word i+1, as counted: observed, excess over chance
+  above: sh- 󿐊󿐏 q- 󿐝 728 +372 | o- 󿐔 o- 󿐔 1237 +157 | a- 󿐐 a- 󿐐 195 +110 | q- 󿐝 q- 󿐝 834 +107 | q- 󿐝 ch- 󿐌󿐏 726 +99 | a- 󿐐 o- 󿐔 383 +96 | s- 󿐊 a- 󿐐 133 +92 | ch- 󿐌󿐏 q- 󿐝 656 +82 | ch- 󿐌󿐏 l- 󿐚 266 +79 | l- 󿐚 l- 󿐚 138 +72 | o- 󿐔 a- 󿐐 389 +69 | d- 󿐉 sh- 󿐊󿐏 185 +66
+  below: a- 󿐐 q- 󿐝 56 -168 | q- 󿐝 a- 󿐐 118 -157 | sh- 󿐊󿐏 ch- 󿐌󿐏 172 -136 | o- 󿐔 q- 󿐝 721 -124 | ch- 󿐌󿐏 sh- 󿐊󿐏 161 -124 | sh- 󿐊󿐏 o- 󿐔 361 -94 | sh- 󿐊󿐏 a- 󿐐 43 -92 | ch- 󿐌󿐏 o- 󿐔 663 -71 | d- 󿐉 q- 󿐝 169 -70 | q- 󿐝 k- 󿐢 65 -63 | s- 󿐊 q- 󿐝 47 -62 | ch- 󿐌󿐏 a- 󿐐 164 -53
+
+## Currier B, first sign of word i -> first sign of word i+1, ending of word i held: observed, excess over chance
+  above: sh- 󿐊󿐏 q- 󿐝 728 +263 | o- 󿐔 o- 󿐔 1237 +150 | q- 󿐝 ch- 󿐌󿐏 726 +100 | l- 󿐚 l- 󿐚 138 +66 | a- 󿐐 a- 󿐐 195 +63 | q- 󿐝 sh- 󿐊󿐏 403 +56 | o- 󿐔 a- 󿐐 389 +51 | s- 󿐊 a- 󿐐 133 +48 | q- 󿐝 q- 󿐝 834 +48 | ch- 󿐌󿐏 l- 󿐚 266 +47 | d- 󿐉 sh- 󿐊󿐏 185 +44 | d- 󿐉 d- 󿐉 103 +42
+  below: q- 󿐝 a- 󿐐 118 -89 | ch- 󿐌󿐏 sh- 󿐊󿐏 161 -82 | sh- 󿐊󿐏 ch- 󿐌󿐏 172 -81 | o- 󿐔 sh- 󿐊󿐏 370 -69 | d- 󿐉 o- 󿐔 281 -61 | o- 󿐔 q- 󿐝 721 -57 | sh- 󿐊󿐏 l- 󿐚 88 -54 | y- 󿐗 q- 󿐝 141 -54 | q- 󿐝 k- 󿐢 65 -53 | a- 󿐐 q- 󿐝 56 -46 | a- 󿐐 ch- 󿐌󿐏 209 -44 | sh- 󿐊󿐏 o- 󿐔 361 -43
