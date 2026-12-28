@@ -14,7 +14,9 @@ instead of one sign. PYTHONPATH=. python3 spell_isomorphs.py units > spell_isomo
 step 1; backwards writing = the other direction, steps up to 12). Only the ring signs of a line are kept (o l d r k m p t s n y c q, benches and
 gallows as their ring sign); each is turned back by step × its place among the line's ring signs, and the spell's shape is looked for in what is
 left, for every step. A spell planted into a line, written with step 3, is found as a check.
-PYTHONPATH=. python3 spell_isomorphs.py turning > spell_isomorphs_turning.out"""
+PYTHONPATH=. python3 spell_isomorphs.py turning > spell_isomorphs_turning.out
+"turning words": the same, but the shift moves on once per Voynich word (the ending hands the shift to the next word), not per sign.
+PYTHONPATH=. python3 spell_isomorphs.py turning words > spell_isomorphs_turning_words.out"""
 import csv
 import sys
 import random
@@ -32,6 +34,7 @@ SPELLS = Path(__file__).parent / "data/spells/charms.tsv"
 SEED, DEALS, MIN_REPEATS, SHOWN = 1, 5, 4, 6
 SPACE = 0
 PIECES = units if "units" in sys.argv else one_sign  # what one letter of the spell is written as
+BY_WORD = "words" in sys.argv  # turning: the shift moves on per word, not per sign
 
 
 def spells():
@@ -119,8 +122,8 @@ def ring_rows(lines, step):
     """ring places of the ring signs, each turned back by step × its place in the line; 1 … 13 so that 0 stays free"""
     row, line_of = [], []
     for n, words in enumerate(lines.values()):
-        places = [x for w in words for x, _ in signs(w) if isinstance(x, int)]
-        row += [(x - step * k) % len(RING) + 1 for k, x in enumerate(places)]
+        places = [(x, k) for k, w in enumerate(words) for x, _ in signs(w) if isinstance(x, int)]
+        row += [(x - step * (k if BY_WORD else i)) % len(RING) + 1 for i, (x, k) in enumerate(places)]
         line_of += [n] * len(places)
     return np.array(row), np.array(line_of)
 
@@ -129,7 +132,8 @@ def planted(lines, text, step):
     """the spell written into the first line with the ring and the turning shift: letter i → ring place (key[letter] + step × i)"""
     key = {x: i for i, x in enumerate(dict.fromkeys(text))}
     first = next(iter(lines))
-    words = ["".join(RING[(key[x] + step * i) % len(RING)] for i, x in enumerate(text))]
+    words = [RING[(key[x] + step * i) % len(RING)] for i, x in enumerate(text)] if BY_WORD else \
+        ["".join(RING[(key[x] + step * i) % len(RING)] for i, x in enumerate(text))]
     return {**lines, first: words}
 
 
