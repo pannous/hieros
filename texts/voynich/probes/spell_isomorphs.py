@@ -9,7 +9,12 @@ repeat a letter at least MIN_REPEATS times, so that the shape says something. Sh
 gives less than one.
 usage: PYTHONPATH=. python3 spell_isomorphs.py > spell_isomorphs.out
 "units": a wordy cipher, every letter of the spell written as one unit (couples.py: an o/a/y/e-run held with the next sign, ok, ol, ed, aiin, ch …)
-instead of one sign. PYTHONPATH=. python3 spell_isomorphs.py units > spell_isomorphs_units.out"""
+instead of one sign. PYTHONPATH=. python3 spell_isomorphs.py units > spell_isomorphs_units.out
+"turning": the f57v ring with a shift that moves on by STEP places with every ring sign written, carried over the spaces (Isidore's next letter,
+step 1; backwards writing = the other direction, steps up to 12). Only the ring signs of a line are kept (o l d r k m p t s n y c q, benches and
+gallows as their ring sign); each is turned back by step × its place among the line's ring signs, and the spell's shape is looked for in what is
+left, for every step. A spell planted into a line, written with step 3, is found as a check.
+PYTHONPATH=. python3 spell_isomorphs.py turning > spell_isomorphs_turning.out"""
 import csv
 import sys
 import random
@@ -21,6 +26,7 @@ import numpy as np
 from far_phrases import hands
 from couples import units
 from free_spellings import one_sign
+from page_turn import RING, signs
 
 SPELLS = Path(__file__).parent / "data/spells/charms.tsv"
 SEED, DEALS, MIN_REPEATS, SHOWN = 1, 5, 4, 6
@@ -109,5 +115,44 @@ def main():
                 print(f"      {h}")
 
 
+def ring_rows(lines, step):
+    """ring places of the ring signs, each turned back by step × its place in the line; 1 … 13 so that 0 stays free"""
+    row, line_of = [], []
+    for n, words in enumerate(lines.values()):
+        places = [x for w in words for x, _ in signs(w) if isinstance(x, int)]
+        row += [(x - step * k) % len(RING) + 1 for k, x in enumerate(places)]
+        line_of += [n] * len(places)
+    return np.array(row), np.array(line_of)
+
+
+def planted(lines, text, step):
+    """the spell written into the first line with the ring and the turning shift: letter i → ring place (key[letter] + step × i)"""
+    key = {x: i for i, x in enumerate(dict.fromkeys(text))}
+    first = next(iter(lines))
+    words = ["".join(RING[(key[x] + step * i) % len(RING)] for i, x in enumerate(text))]
+    return {**lines, first: words}
+
+
+def turning():
+    rng = random.Random(SEED)
+    chosen = [(name, text.replace(" ", "")) for name, text in spells()]
+    chosen = [(n, t) for n, t in chosen if sum(b > 0 for b in shape(t)) >= MIN_REPEATS and len(set(t)) <= len(RING)]
+    print(f"{len(chosen)} spells repeat a letter at least {MIN_REPEATS} times and have at most {len(RING)} different letters")
+    for hand, lines in hands().items():
+        check = planted(lines, "abracadabra", 3)
+        print(f"\n## Voynich {hand}   check, abracadabra planted with step 3, found: {len(matches(*ring_rows(check, 3), 'abracadabra', False, True))}")
+        chance = [dealt(lines, rng) for _ in range(DEALS)]
+        for step in range(1, len(RING)):
+            row, line_of = ring_rows(lines, step)
+            dealt_rows = [ring_rows(c, step) for c in chance]
+            for name, text in chosen:
+                found = matches(row, line_of, text, False, True)
+                base = sum(len(matches(r, l, text, False, True)) for r, l in dealt_rows) / DEALS
+                if found:
+                    places = sorted({line_of[f] for f in found})
+                    shown_lines = [f"{k[0]}.{k[1]}: {' '.join(v)}" for i, (k, v) in enumerate(lines.items()) if i in places][:SHOWN]
+                    print(f"step {step:2}  {name[:28]:28} {text[:30]:30} {len(found):3} against {base:5.1f}   " + " | ".join(shown_lines))
+
+
 if __name__ == "__main__":
-    main()
+    turning() if "turning" in sys.argv else main()

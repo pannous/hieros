@@ -1,0 +1,33 @@
+55 spells repeat a letter at least 4 times and have at most 13 different letters
+
+## Voynich A   check, abracadabra planted with step 3, found: 1
+step  1  Hel Heloy ya                 helheloyya                       1 against   0.0   f44v.6: tol dair ytaiin dol y kchain oty keey otchol ytaiin dy
+step  8  Pax max fax                  paxmaxfax                        2 against   1.2   f1r.14: dain oiin chol odaiin chodain chdy okain dn cthy kod | f53r.8: qotchol dar qoty chtor oltsho cto ykeeod o y toyd
+step  8  Max piax riax                maxpaxrax                        2 against   1.2   f1r.14: dain oiin chol odaiin chodain chdy okain dn cthy kod | f53r.8: qotchol dar qoty chtor oltsho cto ykeeod o y toyd
+step  8  Pax max vax (Norwegian)      paxmaxvax                        2 against   1.2   f1r.14: dain oiin chol odaiin chodain chdy okain dn cthy kod | f53r.8: qotchol dar qoty chtor oltsho cto ykeeod o y toyd
+step  8  Hel Heloy ya                 helheloyya                       1 against   0.2   f88v.15: kosholdy qotody opykey oldaiin qoteody yfolaiin oraiin
+step  9  Pax max fax                  paxmaxfax                        2 against   0.6   f89r2.12: porachol yody qoteol oldaiin otol sheor shor oldaiin otchol cheol otolpchy dar cho lkeopol oeeor or | f89v1.5: koldal sfal cfhey ofcheol opolsy daiin qopol oldaiin octhody
+step  9  Max piax riax                maxpaxrax                        2 against   0.6   f89r2.12: porachol yody qoteol oldaiin otol sheor shor oldaiin otchol cheol otolpchy dar cho lkeopol oeeor or | f89v1.5: koldal sfal cfhey ofcheol opolsy daiin qopol oldaiin octhody
+step  9  Pax max vax (Norwegian)      paxmaxvax                        2 against   0.6   f89r2.12: porachol yody qoteol oldaiin otol sheor shor oldaiin otchol cheol otolpchy dar cho lkeopol oeeor or | f89v1.5: koldal sfal cfhey ofcheol opolsy daiin qopol oldaiin octhody
+step  9  Hel Heloy ya                 helheloyya                       1 against   0.0   f47v.4: qotol sheey kol sho keechy qoty cthy
+step 11  Pax max fax                  paxmaxfax                        1 against   0.6   f90v1.11: deeocthey keeeol sheol ctsheol daiin
+step 11  Max piax riax                maxpaxrax                        1 against   0.6   f90v1.11: deeocthey keeeol sheol ctsheol daiin
+step 11  Pax max vax (Norwegian)      paxmaxvax                        1 against   0.6   f90v1.11: deeocthey keeeol sheol ctsheol daiin
+
+## Voynich B   check, abracadabra planted with step 3, found: 1
+step  3  Hel Heloy ya                 helheloyya                       1 against   0.4   f85r1.2: yoiin cheey qocthdy otedy dol ar aiin okshd okchedy otedy chckhdy otam
+step  6  Pax max fax                  paxmaxfax                        1 against   0.2   f108r.11: teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
+step  6  Max piax riax                maxpaxrax                        1 against   0.2   f108r.11: teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
+step  6  Pax max vax (Norwegian)      paxmaxvax                        1 against   0.2   f108r.11: teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
+step  8  Pax max fax                  paxmaxfax                        1 against   1.4   f82v.11: pcheol dar qokeey cheeky qokal dal shedy pchdy rol qotedy rol
+step  8  Max piax riax                maxpaxrax                        1 against   1.4   f82v.11: pcheol dar qokeey cheeky qokal dal shedy pchdy rol qotedy rol
+step  8  Pax max vax (Norwegian)      paxmaxvax                        1 against   1.4   f82v.11: pcheol dar qokeey cheeky qokal dal shedy pchdy rol qotedy rol
+step  8  Hel Heloy ya                 helheloyya                       1 against   0.8   f34v.4: tchdaiin chekal shedy qokedar chdaiin oldar qoldar chedy daiin otam
+step  9  Pax max fax                  paxmaxfax                        2 against   0.2   f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey | f111v.7: qokeechey qokaiin oteaiin fcheeo l kain okeey l lcheedy otal kain chedain al
+step  9  Max piax riax                maxpaxrax                        2 against   0.2   f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey | f111v.7: qokeechey qokaiin oteaiin fcheeo l kain okeey l lcheedy otal kain chedain al
+step  9  Pax max vax (Norwegian)      paxmaxvax                        2 against   0.2   f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey | f111v.7: qokeechey qokaiin oteaiin fcheeo l kain okeey l lcheedy otal kain chedain al
+step  9  Hel Heloy ya                 helheloyya                       1 against   0.6   f80v.23: polteshol opy shey qopshedy qoteedy qotol shy kolshd qoky
+step 11  Hel Heloy ya                 helheloyya                       1 against   0.2   f76v.11: cheor sheedy daiin oekeedy qokeey qokedy oteedy shedy qokedy shedam
+step 12  Pax max fax                  paxmaxfax                        1 against   0.6   f104v.35: psheodar sheedy qotchedar oteedy qotaiin okaifhhy sheody qokedy topaiin am
+step 12  Max piax riax                maxpaxrax                        1 against   0.6   f104v.35: psheodar sheedy qotchedar oteedy qotaiin okaifhhy sheody qokedy topaiin am
+step 12  Pax max vax (Norwegian)      paxmaxvax                        1 against   0.6   f104v.35: psheodar sheedy qotchedar oteedy qotaiin okaifhhy sheody qokedy topaiin am
