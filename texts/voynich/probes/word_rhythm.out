@@ -1,0 +1,17 @@
+## page: A x A and A A per 1,000 places, real against the pair chain of the whole hand and of each page
+Voynich A    A x A  10.8  hand chain   7.7  page chain  13.3     A A  11.8  hand  11.8  page  11.2
+Voynich B    A x A  12.1  hand chain   6.4  page chain  13.0     A A  10.5  hand  10.3  page  10.2
+
+## streams: bits word i tells about word i+1 and i+2, above the words dealt inside their line
+Voynich A                          next word -0.154   two on -0.135   ratio  0.88
+Voynich B                          next word -0.152   two on -0.244   ratio  1.61
+Bavarian                           next word +0.526   two on +0.125   ratio  0.24
+Bavarian, two halves woven         next word +0.009   two on +0.570   ratio 63.00
+German recipes                     next word +0.674   two on +0.399   ratio  0.59
+German recipes, two halves woven   next word +0.040   two on +0.633   ratio 15.81
+Latin                              next word +0.258   two on +0.116   ratio  0.45
+Latin, two halves woven            next word +0.015   two on +0.256   ratio 17.03
+
+## swing: pairs of words that are ring turns of each other (turn 1-12), real against dealt inside the line
+Voynich A    1 on:    49 against    25.8   2 on:    23 against    20.9
+Voynich B    1 on:    61 against    29.7   2 on:    25 against    27.3
