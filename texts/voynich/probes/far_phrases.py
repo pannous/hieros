@@ -12,17 +12,22 @@ before as often as that pair stands in the hand (line start and end count as wor
 counted beside the real text, for all runs and for runs of common words only (a chain draws a rare word's one neighbour again and again).
 PYTHONPATH=. python3 far_phrases.py chain > far_phrases_chain.out
 "missing" (user's choice): which runs of three common words does the pair chain write often and the Voynich seldom, and the other way round?
-PYTHONPATH=. python3 far_phrases.py missing > far_phrases_missing.out"""
+PYTHONPATH=. python3 far_phrases.py missing > far_phrases_missing.out
+"again" (user's choice): the same word back one place later (A x A) or twice in a row (A A), in the text and in its pair chain; beside it Latin,
+Bavarian and German recipes in lines as long as hand B's. "joined" (user's choice): every word of at most SHORT signs joined to the word after it
+(or aiin → oraiin, s aiin → saiin), then the chain test again. PYTHONPATH=. python3 far_phrases.py again joined > far_phrases_again.out"""
 import random
 import re
 import sys
 from collections import Counter, defaultdict
 
 from letter_per_word import LANGUAGE
+from own_or_next import LANGUAGES
 from spell_key_without_x import LINES
 
 LENGTH, SEED, DEALS, SHOWN = 3, 1, 20, 60
 NEAR_LEAVES = 2
+SHORT = 2
 COMMON = (1, 20, 50)  # chain: only runs whose words are seen at least this often in the hand
 LEAF_OF = {"fRos": 86}  # the rosette foldout, f85–f86
 
@@ -135,5 +140,60 @@ def missing():
         print("\n".join(show(t) for t in gap[::-1][:SHOWN // 3]))
 
 
+def hands():
+    return {hand: {k: v for k, v in LINES.items() if LANGUAGE.get(k[0]) == hand} for hand in "AB"}
+
+
+def in_lines(words, shape):
+    source = iter(words)
+    return {place: [next(source) for _ in line] for place, line in shape.items()}
+
+
+def returns(lines):
+    """per 1,000 places: the same word one place later (A x A), the same word twice (A A)"""
+    places = sum(max(len(line) - 2, 0) for line in lines.values())
+    skip = sum(a == c for line in lines.values() for a, c in zip(line, line[2:]))
+    twice = sum(a == b for line in lines.values() for a, b in zip(line, line[1:]))
+    return 1000 * skip / places, 1000 * twice / places
+
+
+def again():
+    rng = random.Random(SEED)
+    texts = hands()
+    for language, words in LANGUAGES.items():
+        texts[language] = in_lines(words, texts["B"])
+    print("per 1,000 places            A x A real  chain      A A real  chain")
+    for name, lines in texts.items():
+        real, drawn = returns(lines), [returns(chained(lines, rng)) for _ in range(DEALS // 4)]
+        mean = [sum(d[i] for d in drawn) / len(drawn) for i in (0, 1)]
+        print(f"{name:26} {real[0]:9.1f} {mean[0]:6.1f} {real[0] / mean[0]:4.2f}x {real[1]:9.1f} {mean[1]:6.1f} {real[1] / mean[1]:4.2f}x")
+
+
+def joined():
+    rng = random.Random(SEED)
+    print(f"\nwords of at most {SHORT} signs joined to the next word; runs of three common words that come back, real against the pair chain")
+    for hand, lines in hands().items():
+        for name, text in (("as written", lines), ("joined", {k: join_short(v) for k, v in lines.items()})):
+            seen = Counter(w for line in text.values() for w in line)
+            allowed = {w for w, n in seen.items() if n >= COMMON[1]}
+            drawn = [len(runs(chained(text, rng), 3, allowed)) for _ in range(DEALS // 2)]
+            print(f"{hand}, {name:11} {sum(seen.values()):6} words, runs of 3: {len(runs(text, 3, allowed)):4}   chain {sum(drawn) / len(drawn):6.1f} (from {min(drawn)} to {max(drawn)})")
+
+
+def join_short(line):
+    out, held = [], ""
+    for w in line:
+        if len(w) <= SHORT:
+            held += w
+        else:
+            out.append(held + w)
+            held = ""
+    return out + [held] * bool(held)
+
+
 if __name__ == "__main__":
-    missing() if "missing" in sys.argv else chain() if "chain" in sys.argv else distance() if "distance" in sys.argv else main()
+    if "again" in sys.argv or "joined" in sys.argv:
+        "again" in sys.argv and again()
+        "joined" in sys.argv and joined()
+    else:
+        missing() if "missing" in sys.argv else chain() if "chain" in sys.argv else distance() if "distance" in sys.argv else main()

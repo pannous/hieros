@@ -1,0 +1,12 @@
+per 1,000 places            A x A real  chain      A A real  chain
+A                               10.8    7.9 1.37x      11.8   11.8 1.00x
+B                               12.1    6.3 1.93x      10.5   10.1 1.04x
+Bavarian                         8.8    9.7 0.91x       1.9    2.0 0.97x
+German recipes                   7.9   11.2 0.71x       2.3    2.3 1.00x
+Latin                           10.7   13.5 0.79x       1.2    1.2 1.00x
+
+words of at most 2 signs joined to the next word; runs of three common words that come back, real against the pair chain
+A, as written   11174 words, runs of 3:   15   chain   31.1 (from 23 to 37)
+A, joined       10243 words, runs of 3:    7   chain   15.6 (from 7 to 24)
+B, as written   23062 words, runs of 3:   86   chain  146.5 (from 115 to 156)
+B, joined       21209 words, runs of 3:   40   chain   73.6 (from 59 to 90)
