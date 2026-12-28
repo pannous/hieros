@@ -1178,3 +1178,13 @@ Test: `probes/page_turn.py alberti` → page_turn_alberti.out. For every indicat
 
 Weakened: o as an index whose next sign resets the ring, with a step by ring place or by any table (every indicator would need its own turn).  
 
+## The fixed word pairs as Chinese two-character terms (2026-12-28, night shift)  
+Idea (open point of theories/expected_pairs.md): the Voynich's own fixed neighbour pairs are two-character terms of medicine, so read through a dialect they should land on real compounds.  
+Test: `probes/page_reading.py pairs` → page_reading_pairs.out. Neighbouring words of one syllable each, seen 6+ times and 5+ times above chance. For each variety, the character pairs of 黃帝內經 + 傷寒論 + 本草 that its key writes that way, commonest first. Beside them, as luck, pairs of the same kind that stand at chance.  
+Eyeballed, core varieties only:  
+- Fixed pairs: shedy qokedy 󿐊󿐏󿐆󿐉󿐗 󿐝󿐔󿐢󿐆󿐉󿐗 → Wu 身中 (4); qokedy qokedy → Wu/Tang 蒸蒸 (3); shey qokain 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 → Tang 守關 (2); qokar shedy 󿐝󿐔󿐢󿐐󿐃 󿐊󿐏󿐆󿐉󿐗 → Min 皆酸 2, 蛇床 1 (the herb 蛇床子); s aiin / or aiin → Cantonese 使人 於人, Hakka 濈然 以然; ol kaiin → Min 一言.  
+- Luck pairs read just as well or better: ol or 󿐔󿐚 󿐔󿐃 → Tang 藥食 31, 欲食 18; Min 熱而 46, 入於 104; shedy ol → Wu 三一; Hakka 亦有, 若有.  
+- Most fixed pairs are split words (s aiin, or aiin) or a word said twice (qokedy qokedy, chol chol), and most land on no character pair at all.  
+
+Weakened: the fixed pairs as medical compounds under any of the core keys; they find no more sense than pairs at chance. The one herb, 蛇床 (Min, once), is luck until it recurs.  
+

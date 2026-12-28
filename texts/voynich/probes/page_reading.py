@@ -4,7 +4,10 @@ a Chinese reading") Every page is scored alone with one key fixed for the whole 
 under a model of real Chinese texts written with that key (sequence_fit.py). Luck: the same readings dealt to the characters at
 random, which also may keep their best page and best dialect. The best pages are then written out in characters, to be read by eye.
 "marks_off": the front marks qo-, o-, y- taken off every word first, as joint marks set by the word before (user's choice, 2026-12-28).
-usage: PYTHONPATH=. python3 page_reading.py [marks_off] > page_reading[_marks_off].out"""
+"pairs": the Voynich's own fixed word pairs read as two-character terms (night shift 2026-12-28, open point of theories/expected_pairs.md).
+For neighbouring words of one syllable each seen PAIR_LEAST times and PAIR_ABOVE times above chance, the character pairs of the medical texts
+that each variety's key would write that way, commonest first. Beside them pairs of the same kind that stand at chance, as luck.
+usage: PYTHONPATH=. python3 page_reading.py [marks_off|pairs] > page_reading[_marks_off|_pairs].out"""
 import math
 import random
 import re
@@ -21,6 +24,8 @@ GENRES = ("medical", "all")
 MIN_PAIRS, DEALS, SEED = 40, 30, 1
 SHOWN_PAGES, SHOWN_LINES = 3, 8
 FRONT_MARK = re.compile(r"^(qo|o|y)(?=[a-z])")
+MEDICAL_ONLY = ("黃帝內經", "傷寒論", "本草")  # the "medical" genre of sequence_fit also holds 西遊記
+PAIR_LEAST, PAIR_ABOVE, PAIR_CHANCE, PAIRS_SHOWN, TERMS_SHOWN = 6, 5.0, (0.8, 1.25), 14, 4
 
 
 def page_lines(vocabulary):
@@ -101,5 +106,58 @@ def main():
                 break
 
 
+def one_syllable(word, vocabulary):
+    syllables = [s.strip("·") for _, s in syllable_split(word) if s != O_SOUND and not s.startswith("(") and ours(s)]
+    return syllables[0] if re.fullmatch("[a-z]+", word) and not is_foreign(word) and len(syllables) == 1 and syllables[0] in vocabulary else None
+
+
+def word_pairs(vocabulary):
+    """(word, word) → (seen, seen / chance) for neighbours inside a line that are one syllable each"""
+    lines, count = defaultdict(list), Counter()
+    for t in tokens():
+        if t.locus == "P":
+            lines[t.folio, t.line].append(t.word)
+            count[t.word] += 1
+    seen = Counter(p for line in lines.values() for p in zip(line, line[1:]))
+    n = sum(seen.values())
+    return {(a, b): (c, c * n / (count[a] * count[b])) for (a, b), c in seen.items()
+            if c >= PAIR_LEAST and one_syllable(a, vocabulary) and one_syllable(b, vocabulary)}
+
+
+def terms(a, b, vocabulary, choices, pairs):
+    sa, sb = one_syllable(a, vocabulary), one_syllable(b, vocabulary)
+    found = Counter({x + y: pairs[x, y] for x in choices[sa] for y in choices[sb] if pairs[x, y]})
+    return found.total(), " ".join(f"{t}{n}" for t, n in found.most_common(TERMS_SHOWN))
+
+
+def read_pairs():
+    from bath_homophones import TEXTS
+    from entropy_languages import body
+    from homonyms import glyphs
+    from sequence_fit import HAN
+    _, sounds, *_ = setup()
+    counts = voynich_classes()
+    vocabulary = {s for s, n in counts.items() if n >= MIN_CLASS_COUNT}
+    ordered = sorted(vocabulary, key=lambda s: -counts[s])
+    runs = HAN.findall("\n".join(body(TEXTS[name]) for name in MEDICAL_ONLY))
+    known = {c for r in runs for c in r} & set(sounds)
+    pairs = Counter(q for r in runs for q in zip(r, r[1:]))
+    found = word_pairs(vocabulary)
+    groups = {"fixed pairs": sorted((p for p, (c, r) in found.items() if r >= PAIR_ABOVE), key=lambda p: -found[p][0])[:PAIRS_SHOWN],
+              "luck: pairs at chance": sorted((p for p, (c, r) in found.items() if PAIR_CHANCE[0] <= r <= PAIR_CHANCE[1]), key=lambda p: -found[p][0])[:PAIRS_SHOWN]}
+    print(f"{' + '.join(MEDICAL_ONLY)}; per variety: how often the texts have any character pair written that way, then the commonest ({TERMS_SHOWN})")
+    for v in OLD_VARIETIES:
+        choices = defaultdict(list)
+        for c, s in character_classes(v, sounds, known, ordered).items():
+            choices[s].append(c)
+        print(f"\n## {TESTED_NAMES[v]}")
+        for label, chosen in groups.items():
+            print(f"  {label}")
+            for a, b in chosen:
+                total, shown = terms(a, b, vocabulary, choices, pairs)
+                c, r = found[a, b]
+                print(f"    {a} {b} {glyphs(a)} {glyphs(b)}  {c}x, {r:.1f}x chance  [{one_syllable(a, vocabulary)} {one_syllable(b, vocabulary)}]  {total:5}  {shown}")
+
+
 if __name__ == "__main__":
-    main()
+    read_pairs() if "pairs" in sys.argv else main()
