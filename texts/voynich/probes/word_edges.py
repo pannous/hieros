@@ -12,8 +12,9 @@ Follow-ups (user's choice, 2026-12-28):
 last i -> last i+1 with the first sign of word i+1 held).
 "planted": Latin enciphered with shifts that carry on: by the plain letter before (over the space too), by the cipher letter before
 (autokey), and only over the space (the first letter of a word moved by the last plain letter of the word before).
-"chinese": Chinese syllables (Journey to the West) in Min, Wu, Hakka, Cantonese and Tang readings, and Tibetan syllables, as words.
-usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese] > word_edges[_mode].out"""
+"chinese": Chinese syllables (Journey to the West) in Min, Wu, Hakka, Cantonese and Tang readings, and Tibetan syllables, as words;
+with "shifted" too, the Chinese readings enciphered with the same three carried shifts as "planted" (user's choice).
+usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted]] > word_edges[_mode].out"""
 import random
 import sys
 from collections import Counter
@@ -125,10 +126,16 @@ def enciphered(lines, rule):
     return out
 
 
+RULES = {"plain letter before": "shift by the plain letter before", "cipher letter before": "shift by the cipher letter before",
+         "only over the space": "shift only over the space"}
+
+
+def with_shifts(name, lines):
+    return {name: lines} | {f"{name}, {label}": enciphered(lines, rule) for rule, label in RULES.items()}
+
+
 def planted(rng):
-    latin = cut(LANGUAGES["Latin"])
-    table({"Latin": latin} | {f"Latin, shift by the {rule}" if rule != "only over the space" else f"Latin, shift {rule}": enciphered(latin, rule)
-                             for rule in ("plain letter before", "cipher letter before", "only over the space")}, rng)
+    table(with_shifts("Latin", cut(LANGUAGES["Latin"])), rng)
 
 
 def chinese(rng):
@@ -138,8 +145,10 @@ def chinese(rng):
     texts = {}
     for name, source in CORE.items():
         known = readings(source)
-        texts[f"{name} ({CHINESE_BOOK})"] = cut([known[c] for c in text if c in known])
-    texts["Tibetan syllables"] = cut("".join(tibetan()).split())
+        lines = cut([known[c] for c in text if c in known])
+        texts |= with_shifts(name, lines) if "shifted" in sys.argv else {f"{name} ({CHINESE_BOOK})": lines}
+    if "shifted" not in sys.argv:
+        texts["Tibetan syllables"] = cut("".join(tibetan()).split())
     table(texts, rng)
 
 
