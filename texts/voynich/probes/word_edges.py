@@ -16,6 +16,9 @@ last i -> last i+1 with the first sign of word i+1 held).
 with "shifted" too, the Chinese readings enciphered with the same three carried shifts as "planted" (user's choice).
 "chinese marks": the Chinese readings with a front piece (one of MARKS, chosen by the last letter of the word before through a fixed dealt
 table) put before each syllable, alone and together with the shift by the plain letter before (user's choice).
+"chinese soft": the front piece follows the table only in a share of the words (SHARES), else it is free (user's choice).
+"chinese fitted": the Voynich's own lean planted: the Chinese final letters matched to the Voynich endings by rank of frequency, and each
+front piece (qo-, o-, y-, other) drawn from what the Voynich puts after that ending (user's choice).
 "ring": do the joints of the Voynich follow the f57v ring? For ending and next first sign that are both ring signs, the excess over chance by
 their distance on the ring (next minus last, 13 places), and how much one distance stands out, against rings dealt again (RINGS).
 usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted|marks]|ring] > word_edges[_mode].out"""
@@ -33,6 +36,8 @@ SHOWN, COMMON = 12, 30  # examples: how many pairs, and how often a pair must oc
 CHINESE_BOOK = "西遊記"
 MARKS = ("Q", "O", "Y", "")  # front pieces like qo-, o-, y- and none
 RINGS = 1000
+SHARES = (0.1, 0.2, 0.3, 0.5)
+FRONTS = (("qo", "Q"), ("o", "O"), ("y", "Y"))
 EDGES = {"first": lambda w: w[0], "last": lambda w: w[-1]}
 PAIRS = [("last", "first"), ("first", "last"), ("first", "first"), ("last", "last")]
 WRITINGS = {"as written": lambda line: line, "each word backwards": lambda line: [w[::-1] for w in line], "line backwards": lambda line: line[::-1]}
@@ -144,10 +149,33 @@ def planted(rng):
     table(with_shifts("Latin", cut(LANGUAGES["Latin"])), rng)
 
 
-def marked(lines, rng):
+def marked(lines, rng, share=1.0):
     letters = sorted({x for line in lines for w in line for x in w})
     choice = {x: rng.choice(MARKS) for x in letters}
-    return [[w if k == 0 else choice[line[k - 1][-1]] + w for k, w in enumerate(line)] for line in lines]
+    pick = lambda before: choice[before] if rng.random() < share else rng.choice(MARKS)
+    return [[w if k == 0 else pick(line[k - 1][-1]) + w for k, w in enumerate(line)] for line in lines]
+
+
+def front(word):
+    return next((mark for eva_mark, mark in FRONTS if word.startswith(eva_mark) and len(word) > len(eva_mark)), "")
+
+
+def voynich_lean():
+    """ending (last sign) -> Counter of the front piece of the next word, and the endings by frequency"""
+    lean, endings = {}, Counter()
+    for line in (l for lines in hands().values() for l in lines.values()):
+        for a, b in zip(line, line[1:]):
+            lean.setdefault(one_sign(a)[-1], Counter())[front(b)] += 1
+            endings[one_sign(a)[-1]] += 1
+    return lean, [e for e, _ in endings.most_common()]
+
+
+def fitted(lines, rng):
+    lean, endings = voynich_lean()
+    finals = [x for x, _ in Counter(w[-1] for line in lines for w in line).most_common()]
+    matched = {x: endings[min(i, len(endings) - 1)] for i, x in enumerate(finals)}
+    draw = lambda before: rng.choices(list(lean[matched[before]]), weights=list(lean[matched[before]].values()))[0]
+    return [[w if k == 0 else draw(line[k - 1][-1]) + w for k, w in enumerate(line)] for line in lines]
 
 
 def ring_joints():
@@ -202,12 +230,16 @@ def chinese(rng):
     for name, source in CORE.items():
         known = readings(source)
         lines = cut([known[c] for c in text if c in known])
-        if "marks" in sys.argv:
+        if "soft" in sys.argv:
+            texts |= {f"{name}, front piece {share:.0%} by the table": marked(lines, rng, share) for share in SHARES}
+        elif "fitted" in sys.argv:
+            texts |= {name: lines, f"{name}, the Voynich's own lean": fitted(lines, rng)}
+        elif "marks" in sys.argv:
             texts |= {name: lines, f"{name}, front piece": marked(lines, rng),
                       f"{name}, front piece + shift": marked(enciphered(lines, "plain letter before"), rng)}
         else:
             texts |= with_shifts(name, lines) if "shifted" in sys.argv else {f"{name} ({CHINESE_BOOK})": lines}
-    if "shifted" not in sys.argv and "marks" not in sys.argv:
+    if not {"shifted", "marks", "soft", "fitted"} & set(sys.argv):
         texts["Tibetan syllables"] = cut("".join(tibetan()).split())
     table(texts, rng)
 

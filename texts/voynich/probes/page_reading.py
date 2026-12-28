@@ -3,10 +3,12 @@
 a Chinese reading") Every page is scored alone with one key fixed for the whole book: bits per syllable the syllable before saves
 under a model of real Chinese texts written with that key (sequence_fit.py). Luck: the same readings dealt to the characters at
 random, which also may keep their best page and best dialect. The best pages are then written out in characters, to be read by eye.
-usage: PYTHONPATH=. python3 page_reading.py > page_reading.out"""
+"marks_off": the front marks qo-, o-, y- taken off every word first, as joint marks set by the word before (user's choice, 2026-12-28).
+usage: PYTHONPATH=. python3 page_reading.py [marks_off] > page_reading[_marks_off].out"""
 import math
 import random
 import re
+import sys
 from collections import Counter, defaultdict
 
 from freq_candidates import TESTED_NAMES, character_classes, setup, voynich_classes
@@ -18,6 +20,7 @@ from voynich_corpus import tokens
 GENRES = ("medical", "all")
 MIN_PAIRS, DEALS, SEED = 40, 30, 1
 SHOWN_PAGES, SHOWN_LINES = 3, 8
+FRONT_MARK = re.compile(r"^(qo|o|y)(?=[a-z])")
 
 
 def page_lines(vocabulary):
@@ -26,8 +29,9 @@ def page_lines(vocabulary):
     for t in tokens():
         if t.locus != "P":
             continue
-        readable = re.fullmatch("[a-z]+", t.word) and not is_foreign(t.word)
-        syllables = [s.strip("·") for _, s in syllable_split(t.word) if s != O_SOUND and not s.startswith("(") and ours(s)] if readable else []
+        word = FRONT_MARK.sub("", t.word) if "marks_off" in sys.argv else t.word
+        readable = re.fullmatch("[a-z]+", word) and not is_foreign(word)
+        syllables = [s.strip("·") for _, s in syllable_split(word) if s != O_SOUND and not s.startswith("(") and ours(s)] if readable else []
         if (t.folio, t.line) != last or not syllables or any(s not in vocabulary for s in syllables):
             pages[t.folio].append([])
         if all(s in vocabulary for s in syllables):

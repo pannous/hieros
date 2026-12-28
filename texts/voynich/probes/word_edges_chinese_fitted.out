@@ -1,0 +1,31 @@
+millibits above the same words dealt inside the line; columns: last i -> first i+1  first i -> last i+1  first i -> first i+1  last i -> last i+1
+Min (Taiwan), as written                      10.2     14.7     18.8      8.3
+Min (Taiwan), each word backwards             14.6     10.2      8.3     19.0
+Min (Taiwan), line backwards                  14.7     10.0     18.8      8.2
+Min (Taiwan), the Voynich's own lean, as written    77.0      9.2     13.5      8.1
+Min (Taiwan), the Voynich's own lean, each word backwards     9.6     76.7      8.1     13.6
+Min (Taiwan), the Voynich's own lean, line backwards     9.7     76.6     13.5      8.1
+Wu (Shanghai), as written                      9.1     13.4     34.6      4.3
+Wu (Shanghai), each word backwards            13.3      9.2      4.2     34.7
+Wu (Shanghai), line backwards                 13.4      8.9     34.3      4.3
+Wu (Shanghai), the Voynich's own lean, as written    76.5      7.6     17.1      4.4
+Wu (Shanghai), the Voynich's own lean, each word backwards     7.8     76.7      4.3     17.3
+Wu (Shanghai), the Voynich's own lean, line backwards     7.9     76.7     17.1      4.2
+Hakka (Meixian, 1900s), as written             8.6      9.4     11.9     10.0
+Hakka (Meixian, 1900s), each word backwards     9.3      8.4     10.0     11.9
+Hakka (Meixian, 1900s), line backwards         9.1      8.8     12.0      9.8
+Hakka (Meixian, 1900s), the Voynich's own lean, as written    72.9      5.3      7.7      9.9
+Hakka (Meixian, 1900s), the Voynich's own lean, each word backwards     5.4     72.8     10.1      7.8
+Hakka (Meixian, 1900s), the Voynich's own lean, line backwards     5.3     72.8      7.6      9.9
+Cantonese, as written                          9.3     14.5     23.6      8.5
+Cantonese, each word backwards                14.5      9.4      8.8     23.4
+Cantonese, line backwards                     14.3      9.4     23.4      8.6
+Cantonese, the Voynich's own lean, as written    67.5      8.6     12.6      8.6
+Cantonese, the Voynich's own lean, each word backwards     8.4     67.5      8.5     12.5
+Cantonese, the Voynich's own lean, line backwards     8.3     67.6     12.6      8.5
+Tang, as written                              21.6     25.4     43.2     14.8
+Tang, each word backwards                     25.1     21.3     14.6     43.2
+Tang, line backwards                          25.1     21.3     43.1     14.7
+Tang, the Voynich's own lean, as written      80.8     17.0     24.1     14.6
+Tang, the Voynich's own lean, each word backwards    16.8     80.8     14.7     23.9
+Tang, the Voynich's own lean, line backwards    16.7     81.0     23.9     14.7
