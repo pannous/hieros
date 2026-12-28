@@ -1,0 +1,661 @@
+274 spells repeat a letter at least 4 times
+
+## Voynich A
+Abracadabra, each word backw arbadacarba                                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   1.4 loose    0/   2.8
+Abracadabra, all backwards   arbadacarba                                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   1.4 loose    0/   2.8
+Abra cadabra (Scot), each wo arba arbadac                                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.2
+      loose f90v1.5: dcheey keey keeey cthey yty okeeody sy olcheey sh qokeys
+Abra cadabra (Scot), all bac arbadac arba                                 spaces strict    0/   0.6 loose    0/   0.6   no spaces strict    0/   1.4 loose    0/   2.8
+Sator square (SATOR form), e rotas opera tenet arepo sator                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator square (SATOR form), a sator arepo tenet opera rotas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rotas square (Pompeii form), sator arepo tenet opera rotas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rotas square (Pompeii form), rotas opera tenet arepo sator                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator shepherds, each word b rotas nopera notenet                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator shepherds, all backwar notenet nopera rotas                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator nails of Christ, each  rodas rodala tenad areda sador               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator nails of Christ, all b sador areda tenad rodala rodas               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator magi, each word backwa rota rotas sarotarep                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator magi, all backwards    sarotarep rotas rota                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata, each word  noiksa noiksatak xil xartet suenemanmad nois spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata, all backwa noisia suenemanmad xartet xil noiksatak noik spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata (Phalasarna iksa iksatak naisaa naisadne                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata (Phalasarna naisadne naisaa iksatak iksa                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ananizapta verse, each word  atpazinana tiref metrom mud l ered uq tir ts spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ananizapta verse, all backwa iem ereresim cnun ied atpazinana atpazinana  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Glasgow Registrum),  labeht htug inahtug                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Glasgow Registrum),  inahtug htug labeht                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    2/   0.0
+      loose f90v2.7: shey s sheeyl sheol sheody tol sheocty oteey chodar
+      loose f90v1.5: dcheey keey keeey cthey yty okeeody sy olcheey sh qokeys
+Thebal ring (Spandau), each  labeht tug inattug                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.2
+Thebal ring (Spandau), all b inattug tug labeht                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Glamorgan), eac labehd tug innattug                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Glamorgan), all innattug tug labehd                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Theophilus MS), each uo labeht tug inahtug ire irareg             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Theophilus MS), all  irareg ire inahtug tug labeht uo             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Rockingham Fore vttug attug sordam sorda sordv sordu labeht  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Rockingham Fore labeht sordu sordv sorda sordam attug vttug  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (King 1864), each wor uttug uttug labeht labe sorda sordam         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (King 1864), all back sordam sorda labe labeht uttug uttug         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Sloane 2584), each w labeht hce htug te yanahtug                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Sloane 2584), all ba yanahtug te htug hce labeht                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Arderne), each word  lebeht tug ynattug                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.2
+      loose f4r.2: dchor shol shol cthol shtchy chaiin choraiin chom
+Thebal (Arderne), all backwa ynattug tug lebeht                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ydros formula, each word bac soeht sordy sorda                            spaces strict    0/   0.0 loose    3/   0.8   no spaces strict    0/   0.0 loose   16/  10.2
+      loose f89r2.8: tol daiin daiin daiinody qokeey cheoldy qody cheor sain daiin oky cheody cheoky
+      loose f99v.38: ol cheey qokeol okeol okeol shokol ykey
+      loose f102v2.18: ocheos chyokeor okeol okeol shy y
+Ydros formula, all backwards sorda sordy soeht                            spaces strict    0/   0.0 loose    4/   1.6   no spaces strict    0/   0.0 loose   24/  18.2
+Ring O, each word backwards  earezialplaimaretlarebvgvgvgarryry           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ring O, all backwards        earezialplaimaretlarebvgvgvgarryry           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Waterton brooch, each word b areze areze nagarevare inaretlarvgvgvg ahpla spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Waterton brooch, all backwar te ahpla inaretlarvgvgvg nagarevare areze ar spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hax pax max (Wier), each wor xah xap xam sued xamida                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hax pax max (Wier), all back xamida sued xam xap xah                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hoc po mo (Wier's explanatio coh op om sued tevuida                       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.6
+Hoc po mo (Wier's explanatio tevuida sued om op coh                       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.8
+      loose f88r.27: qokol chol qokol qokol chol cheey or aiin oldal
+Max prax mad dog charm, each o xer irolg usej etsirhc inev muc ecap ni en spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max prax mad dog charm, all  xam i sued xam xarp rasahtlab roihclem repsa spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Habay habar hebar, each word yabah rabah rabeh                            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.2 loose    0/   0.2
+Habay habar hebar, all backw rabeh rabah yabah                            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Irioni khiriora, each word b inoiri aroirihk resse reduhk seref           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Irioni khiriora, all backwar seref reduhk resse aroirihk inoiri           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Galbes galbat, each word bac seblag tablag sedlag tadlag                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Galbes galbat, all backwards tadlag sedlag tablag seblag                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arato hoc partiko, each word otara coh okitrap coh nikyrataram            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arato hoc partiko, all backw nikyrataram coh okitrap coh otara            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Drochs myroch, each word bac shcord hcorym htoranese uteb hcorab ssa htor spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Drochs myroch, all backwards htoraam ssa hcorab uteb htoranese hcorym shc spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Eson elion emaris, each word nose noile sirame sela ega                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Eson elion emaris, all backw ega sela sirame noile nose                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax max fax, each word backw xap xam xaf                                  spaces strict    2/   2.0 loose   22/   7.8   no spaces strict   31/  11.8 loose  101/  40.8
+      f1r.27: eo chol chok choty chotey
+      f56r.8: schol choy choky cheeckhody
+      f1v.9: shor okol chol dol ky dar shol dchor o tcho dar shody
+      f2r.12: okol chy chor cthor yor an chan saiin chety chyky sal
+      f8r.11: shol cheodaiin daiin do y tchody chot choty otariin
+      f8v.4: dshol shol dol chean cthar shealy daiin chary
+      f9v.1: fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin
+Pax max fax, all backwards   xaf xam xap                                  spaces strict    2/   2.0 loose   22/   7.8   no spaces strict   31/  11.8 loose  101/  40.8
+      f1r.27: eo chol chok choty chotey
+      f56r.8: schol choy choky cheeckhody
+      f1v.9: shor okol chol dol ky dar shol dchor o tcho dar shody
+      f2r.12: okol chy chor cthor yor an chan saiin chety chyky sal
+      f8r.11: shol cheodaiin daiin do y tchody chot choty otariin
+      f8v.4: dshol shol dol chean cthar shealy daiin chary
+      f9v.1: fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin
+Pater pax Adonai, each word  retap xap ianoda suilif ativ htoabbas sutiri spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater pax Adonai, all backwa notammargartet sutcnas sutirips htoabbas ati spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fecana cageti, each word bac f anac gac it senhpad beg er deg oc g ilab t spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fecana cageti, all backwards sadeh saceh sabehp tnats non des tnats ilab  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Chimrat chara, each word bac ni enimon sirtap iilif sutirips itcnas tarmi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Chimrat chara, all backwards etilahomi anosnoc amrifnoc etiras arahc tarm spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sepa sepaga sepagoga, each w apes agapes agogapes ats siugnas ni enimon s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sepa sepaga sepagoga, all ba nema mucet xap acirodnap itcnas sutirips are spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanguis mane in te, each wor siugnas enam ni et tucis ticef sutsirhc ni e spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanguis mane in te, all back suxificurc tiuf odnauq sutsirhc tucis suxif  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gaspar fert myrrham, each wo rapsag tref mahrrym suht roihclem rasahtlab  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gaspar fert myrrham, all bac ocudac etateip itsirhc obrom rutivlos muger  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Holy names list (Scot), each susej sutsirhc saissem retos leunamme htoabb spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Holy names list (Scot), all  sennahoj sacul sucram su httam rasahtlab roi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Jesus autem transiens, each  susej metua sneisnart rep muidem murolli tab spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Jesus autem transiens, all b tabi murolli muidem rep sneisnart metua suse spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iesus autem transiens (Zagre susei metua sneisnart rep muidem murolli tab spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iesus autem transiens (Zagre nemadema tabi murolli muidem rep sneisnart m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iexus autem transiens Eloi,  suxei metua sneisnart rep muidem murolli tna spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iexus autem transiens Eloi,  iole tnabi murolli muidem rep sneisnart metu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hocus pocus tontus talontus, sucoh sucop sutnot sutnolat edav retirelec o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hocus pocus tontus talontus, oebuj retirelec edav sutnolat sutnot sucop s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax nax vax (Prague amulet), ni etnom noilec tnucseiuqer metpes setneimro spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax nax vax (Prague amulet), nema muidemer ied elumaf ciuh tis xav xan xa spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres prares res, each word b serf serarp ser xap xav xan                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres prares res, all backwar xan xav xap ser serarp serf                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres pres res, each word bac serf serp ser sererer xeherper               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres pres res, all backwards xeherper sererer ser serp serf               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax vax hero boro, each word xap xav xav oreh orob avui ratrat atamigeg   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax vax hero boro, all backw atamigeg ratrat avui orob oreh xav xav xap   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Res fres pres tres gres, eac ser serf serp sert serg                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Res fres pres tres gres, all serg sert serp serf ser                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max piax riax, each word bac xam p xa r xa                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict   18/  12.8 loose   30/  25.8
+      f3v.2: daiidy qoteeol okeeor okor olytol dol dar
+      f3v.6: or cheor kor chodaly chom
+      f8r.11: shol cheodaiin daiin do y tchody chot choty otariin
+      f27r.6: chy t chols chor cholohaiin shy kchal dy
+      f29r.6: chokshy shocthy shor shor daiin qokaiiin
+      f30r.2: ychody chey chkeey ksho keeor cheor shey she keeodol sy
+Max piax riax, all backwards xa r xa p xam                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict   31/  11.8 loose  101/  40.8
+      f1r.27: eo chol chok choty chotey
+      f1v.9: shor okol chol dol ky dar shol dchor o tcho dar shody
+      f2r.12: okol chy chor cthor yor an chan saiin chety chyky sal
+      f8r.11: shol cheodaiin daiin do y tchody chot choty otariin
+      f8v.4: dshol shol dol chean cthar shealy daiin chary
+      f9v.1: fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin
+Rex pax nax (Lacnunga), each xer xap xan ni otsirc oilif nema retap retso spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rex pax nax (Lacnunga), all  retson retap nema oilif otsirc ni xan xap xe spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rex pax nax (Gaddesden), eac xer xap xan ni otsirc oilif ous              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rex pax nax (Gaddesden), all ous oilif otsirc ni xan xap xer              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax max vax (Norwegian), eac xap xam xav                                  spaces strict    2/   2.0 loose   22/   7.8   no spaces strict   31/  11.8 loose  101/  40.8
+      f1r.27: eo chol chok choty chotey
+      f56r.8: schol choy choky cheeckhody
+      f1v.9: shor okol chol dol ky dar shol dchor o tcho dar shody
+      f2r.12: okol chy chor cthor yor an chan saiin chety chyky sal
+      f8r.11: shol cheodaiin daiin do y tchody chot choty otariin
+      f8v.4: dshol shol dol chean cthar shealy daiin chary
+      f9v.1: fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin
+Pax max vax (Norwegian), all xav xam xap                                  spaces strict    2/   2.0 loose   22/   7.8   no spaces strict   31/  11.8 loose  101/  40.8
+      f1r.27: eo chol chok choty chotey
+      f56r.8: schol choy choky cheeckhody
+      f1v.9: shor okol chol dol ky dar shol dchor o tcho dar shody
+      f2r.12: okol chy chor cthor yor an chan saiin chety chyky sal
+      f8r.11: shol cheodaiin daiin do y tchody chot choty otariin
+      f8v.4: dshol shol dol chean cthar shealy daiin chary
+      f9v.1: fochor oporody opy shor daiin qopchypcho qofol shol cfhol daiin
+Dex pex Prague, each word ba xed xep avon xtazxm xhav xarp xavz xsiz xyp  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Dex pex Prague, all backward xina xaxnovi xyp xsiz xavz xarp xhav xtazxm  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ira bira lira pira, each wor ari arib aril arip                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ira bira lira pira, all back arip aril arib ari                           spaces strict    0/   0.4 loose    0/   0.6   no spaces strict    0/   0.0 loose    0/   0.0
+Barata daries, each word bac atarab seirad                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    7/   4.8
+Barata daries, all backwards seirad atarab                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   5.2
+Galhes galdis, each word bac sehlag sidlag                                spaces strict    0/   0.0 loose   14/  10.8   no spaces strict    0/   1.0 loose   75/  44.2
+Galhes galdis, all backwards sidlag sehlag                                spaces strict    0/   0.0 loose   14/  10.8   no spaces strict    0/   1.0 loose   75/  44.2
+Max max pax, each word backw xam xam xap retap retson                     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max max pax, all backwards   retson retap xap xam xam                     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Erex arex rymex, each word b ni enimon sirtap surazal te jilif inev sarof spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Erex arex rymex, all backwar eeeeeeeee nozyele itsirhc xemyr xera xere ta spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arex artifex, each word back xera xefitra ailif                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arex artifex, all backwards  ailif xefitra xera                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bhuron bhurinum, each word b noruhb muniruhb onoatihb onatihb             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bhuron bhurinum, all backwar onatihb onoatihb muniruhb noruhb             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Names of Christ (Sloane 2584 saissem rehtos leuname htoabas yanoda soehto spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Names of Christ (Sloane 2584 vat htol oel htoabas solf yanohda nema satin spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Super mare toothache, each w sunimod retson susei sutsirhc retson snetopi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Super mare toothache, all ba emmug senmo ediuqil xarot eebur xarot etimal spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Petrus sedebat super petram, surtep tabedes repus martep te airam ogriu m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Petrus sedebat super petram, tixid surtep snednopser sebah maicitsirt mel spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ante portas Ierusalem (fever etna satrop melasurei surtep tabecai te snei spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ante portas Ierusalem (fever alam erbef ed oecai surtep ie tidnopser erte spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ardeo algeo fugio sentio, ea da serbef oedra oegla oiguf oitnes ni enimon spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ardeo algeo fugio sentio, al tarepmi sutsirhc tanger sutsirhc ticniu suts spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On on on, each word backward no no no no no soehto sotanacca soryksyh     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On on on, all backwards      soryksyh sotanacca soehto no no no no no     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On aries on ovis, each word  no retap no suilif no shi no seira no sivo n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On aries on ovis, all backwa simrev no sulutiv no oel no sunga no sivo no spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hel Heloy ya, each word back leh yoleh ay                                 spaces strict    3/   0.8 loose   11/   7.2   no spaces strict    3/   3.4 loose   40/  35.2
+      f15v.5: otchor chor chor ytchor cthy s
+      f25v.1: poeeaiin qo ky shy daiin qopchey otchey qofchor sos
+      f54r.2: ytodaiin otchey otchey qockhodal sockhody sar
+Hel Heloy ya, all backwards  ay yoleh leh                                 spaces strict    0/   0.2 loose    0/   0.2   no spaces strict   12/   5.0 loose   18/   9.4
+      f1v.7: qo ol choees cheol dol cthey ykol dol dolo ykol do lchiody
+      f14r.13: sodaiin chy kchy kchy ykeody
+      f20r.13: ochaiin chor chor cheey tchey
+      f22r.3: qokol dykaiin o kchy daiin cthol ctholo dar shain
+      f44v.4: yokalod shaiin shor shorody shky sho y tchy opchod opy
+      f45r.2: shor cthy qoky qokol qokaiin chol chol ykaiin dar om
+Three wafers e eles sabaoth, e sele htoabas yanoda ahpla dna oo saissem r spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Three wafers e eles sabaoth, snof sunga rotsap saissem oo dna ahpla yanod spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater est vita wafers, each  retap tse ativ ni o suilif tse sutriv sunera spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater est vita wafers, all b muroedui xer muidemer tse sutcnas sutirips o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agios o theos (Thornton), ea soiga o soeht sotanata soriksy samy nosele o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agios o theos (Thornton), al tarepmi sutsirhc tanger sutsirhc ticniv suts spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven sister fevers, each wo oruinoc sov serbef iuq sitse metpes seroros  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven sister fevers, all bac aryme amitpes ayened atxes ayenes atniuq ail spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Saron Saronn Sararionn, each noras dna nnoras dna nnoiraras               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Saron Saronn Sararionn, all  nnoiraras dna nnoras dna noras               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Veronix, each word backwards xinorev rof a namow axinorev                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Veronix, all backwards       axinorev namow a rof xinorev                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven Sleepers (Lacnunga), e sunaimixam suhclam sennahoi sunainitram suis spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven Sleepers (Lacnunga), a noifares sunitnatsnoc suisinoid sunainitram  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gonomil orgomil, each word b limonog limogro limubram iasbram iasbram ogn spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gonomil orgomil, all backwar mumarisbram lliud biuc thiucs olliuc thiucf  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ecce dolgula, each word back ecce aluglod tidem mudud eb adnuge erb adnug spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ecce dolgula, all backwards  haiulella cihu erord eglod erret seueon seua spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Acre arcre arnem, each word  erca ercra menra anon menr oeb ro menr nerdi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Acre arcre arnem, all backwa enidif nassarah ele anuc nucra nerdin menr r spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Tigað tigað, each word backw agit agit agit tecilac ulca leulc reder selc spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Tigað tigað, all backwards   alucnuart alucnuart atra atra atra nelfu lag spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Caio laio, each word backwar oiac oial euqauq euqaou refo s aicifol haels spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Caio laio, all backwards     mryw annam haels aicifol s refo euqaou euqau spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ranmigan adonai, each word b nagimnar ianoda soehtle rum elibaffeni nanig spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ranmigan adonai, all backwar iem ereresim rehtos rehtos pp aluccas otlum  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cristus natus aauis, each wo sutsirc sutan siu sutcnas a spx sussap siu a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cristus natus aauis, all bac siretop eratpus sutcnas siu siutrom a tixerr spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Crux Christi ab oriente, eac xurc ipx ba etneiro tacuder xurc ipx ba etne spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Crux Christi ab oriente, all tse atneuni te tse atidnocsba ipx xurc tacud spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið færstice refrain, each w tu letyl ereps fig reh enni eis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið færstice refrain, all ba eis enni reh fig ereps letyl tu              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Æcerbot, each word backwards ecre ecre ecre roe na rodom                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Æcerbot, all backwards       rodom na roe ecre ecre ecre                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið wennum, each word backwa ennew ennew ennehcihcnew reh en tlaecs u nei spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið wennum, all backwards    nebbah nut ennen en neirbmit u tlaecs en reh spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið ymbe, each word backward ettis eg fiwegis agis ot roe na              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið ymbe, all backwards      na roe ot agis fiwegis eg ettis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Junius 85), each w sunignol selim aecnal tixnop munimod te titi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Junius 85), all ba rolod tissecer te siugnas tititser te munimo spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus standard, each word sunignol selim sutal inimod irtson usej itsi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus standard, all backw martson menoitpmeder ni auqa te siugnas tivi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Trinity R.14.30),  sunignol selim tixnup munimod te tixid ats s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Trinity R.14.30),  otsi enimoh ed siugnas tets te siugnas ats t spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longius (Ferguson 147), each suignol selim aecnal sutal inimod tiuarofrep spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longius (Ferguson 147), all  sirgnas tetser jilif enimon ni siugnas tetse spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Flum Jordan (Trinity O.1.13) tabats susehi artnoc nemmulf sinadroj te tiu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Flum Jordan (Trinity O.1.13) oruinoc et mued rep auqa atcnas tixid te muu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm I, each word sirie nuzas isidi nuzas areh redoud amus tpa spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm I, all backw nudnagiu rauni nudnabtpah cnirpsni idiuuoino spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm II, each wor esos iknerneb esos iknertoulb esos ikneridil spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm II, all back nis adimileg esos nedileg iz dil adoulb iz t spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Lorscher Bienensegen, each w tsrik ibmi tsi ezcuh un cuilf ud uhiv zanim  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Lorscher Bienensegen, all ba ennomoc iz mieh tnusig sedog tnum ni onorf u spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pro Nessia, each word backwa gnag zu ossen tim nuin nonilihcnissen zu ann spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pro Nessia, all backwards    illut zid ni ellev omed annof lef zad ni eks spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra vermes, each word bac gnag t ossen tim nugin lkissen non t anaf om spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra vermes, all backwards os ehtreuu nithord al rts aseht na d h areht spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Genza nazneg ednu nadroj nekiek tnemas nozzos ot z spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Genza otsaf tolp tnats tolp dnats tolp zit ednatsr spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Vro,  orv ednu erekazal nekiek tlom ottirtep       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Vro,  ottirtep tlom nekiek erekazal ednu orv       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Tumbo obmut zas ni ekreb tim omebmut ednik emrane  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Tumbo adnuu asvit enegesreu obmut ogelieh ret tnik spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bamberger Blutsegen, each wo tsirc etnu sadui ps netil tim ps aze od traw spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bamberger Blutsegen, all bac not s enis ni dnw tsirx ogilieh red traw od  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad catarrum dic, each word b tsirc htrauu dnuuig ht htrauu h h l ig k dnu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad catarrum dic, all backwar doulb ht oud s dnoutsrof doulb taht dnusig k spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Zürcher Hausbesegnung, each  alouu thiuu zat ut tsieuu zat ut thiuu tsizi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Zürcher Hausbesegnung, all b icnipsonhc nedehc tsnahcen hcon tsieuuen ut  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra caducum morbum, each  ogitudrenod ogiweteid                        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra caducum morbum, all b ogiweteid ogitudrenod                        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Spurihalz (Trier), each word csiv lf t tfa r omeht eratauu nutsurbrev s a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Spurihalz (Trier), all backw nithurd es ani adil hig ht nurehtev an s nut spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wiener Hundesegen, each word tsirhc trauu nerobag re flouu edo boid od sa spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wiener Hundesegen, all backw itrih satsirhc itram etcnas sauu od boid edo spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad equum errehet, each word  nam gneig retfa egew hoz nis sor ni nodnah o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad equum errehet, all backwa ethirgnra orenis tim nithort nim omi adnegag spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Canterbury charm, each word  liruk ras arau raf u un nitnuf si ut ru igiu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Canterbury charm, all backwa irau ar a r iu arau ras lirui niturt asro ki spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ribe healing stick, each wor roj ib ka raw ko mihpu n los ko tnas airam k spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ribe healing stick, all back n ttorddug n fla is ko airam tnas ko los n m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Anthionadabas, each word bac tu mauqmun siravitpac lev ni erecrac sirenit spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Anthionadabas, all backwards rutaborp esse sutcivni rutatrop ouq te satro spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Matteuccia flight formula, e otneugnu otneugnu emadnam a al econ ed otnev spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Matteuccia flight formula, a opmetlam enmo arpus te otnev arpus te auqa a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation, each word  satom ateau seirad seradrad seiratatsa retip spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation, all backwa retipanussid seiratatsa seradrad seirad atea spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation variant, ea satom ateav seirad seiradrad sediradaisa anu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation variant, al setep anu sediradaisa seiradrad seirad ateav spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato huat haut, each word ba tauh tuah tuah sisatsi sisrat uobannadra art spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato huat haut, all backward artsuannad uobannadra sisrat sisatsi tuah tu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Marcellus Iacob Sabaoth, eac enimon inimod bocai ni enimon inimod htoabas spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Marcellus Iacob Sabaoth, all htoabas inimod enimon ni bocai inimod enimon spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Scemath, ea yleh htamecs zazama lemeh noetsuhtas ilehh m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Scemath, al mazamat ilehh noetsuhtas lemeh zazama htamec spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely semat (glos yleh tames naraza lemeh cimas noeht          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely semat (glos noeht cimas lemeh naraza tames yleh          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Theos Megale, ea soeht elagem rytap samy hteh aydleh htaebeh  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Theos Megale, al nema solyah etah noyso rytap etlas nomis snn spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Lameth, each wor htemal hcanyel hcames iamleb                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Lameth, all back iamleb hcames hcanyel htemal                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria gloss azzailemat tameliazza geseg misamahtol lailgamogotezo r spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria gloss azzailemat muna muna muna sotel noogerg ihposolihp cuna spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Ancor Anacor, ea rocna rocana solyna anrohoz sonodoeht setoyl spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Ancor Anacor, al arogahp eponot esleh easona otihciroc enazir spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Achacham, each w mahcahca lehy mehcylehc rotzaryzga rogey     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Achacham, all ba rogey rotzaryzga mehcylehc lehy mahcahca     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Azomathon, each  yasamoges nohtamoza nohtamoleh rohcoreg yaza spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Azomathon, all b nema sanna hcsoniua sohtaibar aymas yamahtoc spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Schemat Aza yleh tamehcs nataza leinoh tuhcis mat lemi a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Schemat Aza temaza zinaza nairasah rasev reahcum namasor spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Semoth, each w htomes leheg thomyleh bemeh lehabas yahtorez spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Semoth, all ba atargamah nogehemeh yamozei nognehezeh zehez spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus 100 names, eac alga nohnom notamargartet yle sued etsielco  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus 100 names, all echces tholam yadas ertseuy anoyre yhtena no spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus tetragrammaton htoj eh uav htelad alga yole niyay soeht sue spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus tetragrammaton ey ey ay ay egge yanoda htoabas leunamme reh spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Legemoth, each htomegel myahtanog htolam notsohy egenomeh n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Legemoth, all  alga noehtahc siereht noehtut soehto rbots n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Agla lux, each alga xul satirev ativ aiv xedui srociresim a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Agla lux, all  em avui te avresnoc aitneicap odutitrof aidr spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus rethala, each  notamargartet douq ni etnorf tilut noraa dou spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus rethala, all b rubar amyhcra oluhrud eelahtpac mabar alahte spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 3 (Adam), each wo yanoda htoabas sadac yanoda arama yla yoda h spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 3 (Adam), all bac arama htoabas yoda yla arama yanoda sadac ht spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 4, each word back nemugal avai nirif nyallegavai iriuqaval alo spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 4, all backwards  narafayl nifalaifyal nirosotaval alogaval ir spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 5, each word back mahcayl ameglayl narafayl baraflail arabel n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 5, all backwards  sulararayal nisorabel arabel baraflail naraf spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 6, each word back ninmatel ogolgatel ninysatel nitiranagabel n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 6, all backwards  nisolafatol nigolegatel ninimratel nitiranag spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 7, each word back noaile aneoy yanoda sadac leerbe yole ale le spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 7, all backwards  aihpma hpalaj htoj leuname sy noirenap erace spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras seven mighty name nojietimoc edes jia somotorht atagamsas jib  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras seven mighty name socji lv jib atagamsas somotorht jia edes no spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix Saturn spirits, eac zot zeroc zytyed zuired zylat zurad cutyahat spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix Saturn spirits, all cutyahat zurad zylat zuired zytyed zeroc zot spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix prayer of Saturn, e xeimreuq sot sureh simeuq suid senimat sotyh spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix prayer of Saturn, a neniheuq redacam sotyhat senimat suid simeuq spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+
+## Voynich B
+Abracadabra, each word backw arbadacarba                                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.0
+      loose f31v.10: dar choar al kar oeeeos cheos aiin o ckhey okeo kor okeol ain
+Abracadabra, all backwards   arbadacarba                                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.0
+      loose f31v.10: dar choar al kar oeeeos cheos aiin o ckhey okeo kor okeol ain
+Abra cadabra (Scot), each wo arba arbadac                                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.4
+Abra cadabra (Scot), all bac arbadac arba                                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.0
+      loose f31v.10: dar choar al kar oeeeos cheos aiin o ckhey okeo kor okeol ain
+Sator square (SATOR form), e rotas opera tenet arepo sator                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator square (SATOR form), a sator arepo tenet opera rotas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rotas square (Pompeii form), sator arepo tenet opera rotas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rotas square (Pompeii form), rotas opera tenet arepo sator                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator shepherds, each word b rotas nopera notenet                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator shepherds, all backwar notenet nopera rotas                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator nails of Christ, each  rodas rodala tenad areda sador               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator nails of Christ, all b sador areda tenad rodala rodas               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator magi, each word backwa rota rotas sarotarep                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sator magi, all backwards    sarotarep rotas rota                         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata, each word  noiksa noiksatak xil xartet suenemanmad nois spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata, all backwa noisia suenemanmad xartet xil noiksatak noik spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata (Phalasarna iksa iksatak naisaa naisadne                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ephesia grammata (Phalasarna naisadne naisaa iksatak iksa                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ananizapta verse, each word  atpazinana tiref metrom mud l ered uq tir ts spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ananizapta verse, all backwa iem ereresim cnun ied atpazinana atpazinana  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Glasgow Registrum),  labeht htug inahtug                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Glasgow Registrum),  inahtug htug labeht                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Spandau), each  labeht tug inattug                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    2/   1.8
+Thebal ring (Spandau), all b inattug tug labeht                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.2
+Thebal ring (Glamorgan), eac labehd tug innattug                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Glamorgan), all innattug tug labehd                          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Theophilus MS), each uo labeht tug inahtug ire irareg             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Theophilus MS), all  irareg ire inahtug tug labeht uo             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Rockingham Fore vttug attug sordam sorda sordv sordu labeht  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal ring (Rockingham Fore labeht sordu sordv sorda sordam attug vttug  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (King 1864), each wor uttug uttug labeht labe sorda sordam         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (King 1864), all back sordam sorda labe labeht uttug uttug         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Sloane 2584), each w labeht hce htug te yanahtug                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Sloane 2584), all ba yanahtug te htug hce labeht                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Thebal (Arderne), each word  lebeht tug ynattug                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.8
+      loose f82v.18: ykeedy qokeedy chedy qokar okeey lkedy qokal olkeedy qokeedy oky
+Thebal (Arderne), all backwa ynattug tug lebeht                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ydros formula, each word bac soeht sordy sorda                            spaces strict    0/   0.0 loose    5/   4.4   no spaces strict    0/   0.2 loose   32/  18.0
+Ydros formula, all backwards sorda sordy soeht                            spaces strict    0/   0.2 loose    6/   5.4   no spaces strict    1/   0.4 loose   40/  27.0
+      f108r.3: cheodchy qotecir okedy oteal lkedal okedy otedy okedal chckhedy chokedal
+Ring O, each word backwards  earezialplaimaretlarebvgvgvgarryry           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ring O, all backwards        earezialplaimaretlarebvgvgvgarryry           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Waterton brooch, each word b areze areze nagarevare inaretlarvgvgvg ahpla spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Waterton brooch, all backwar te ahpla inaretlarvgvgvg nagarevare areze ar spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hax pax max (Wier), each wor xah xap xam sued xamida                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hax pax max (Wier), all back xamida sued xam xap xah                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hoc po mo (Wier's explanatio coh op om sued tevuida                       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.6
+Hoc po mo (Wier's explanatio tevuida sued om op coh                       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    1/   0.2
+      loose f86v4.5: pcheodar oedy qokeol qoeol oqokeol dar ol olair am
+Max prax mad dog charm, each o xer irolg usej etsirhc inev muc ecap ni en spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max prax mad dog charm, all  xam i sued xam xarp rasahtlab roihclem repsa spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Habay habar hebar, each word yabah rabah rabeh                            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Habay habar hebar, all backw rabeh rabah yabah                            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Irioni khiriora, each word b inoiri aroirihk resse reduhk seref           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Irioni khiriora, all backwar seref reduhk resse aroirihk inoiri           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Galbes galbat, each word bac seblag tablag sedlag tadlag                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Galbes galbat, all backwards tadlag sedlag tablag seblag                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arato hoc partiko, each word otara coh okitrap coh nikyrataram            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arato hoc partiko, all backw nikyrataram coh okitrap coh otara            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Drochs myroch, each word bac shcord hcorym htoranese uteb hcorab ssa htor spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Drochs myroch, all backwards htoraam ssa hcorab uteb htoranese hcorym shc spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Eson elion emaris, each word nose noile sirame sela ega                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Eson elion emaris, all backw ega sela sirame noile nose                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax max fax, each word backw xap xam xaf                                  spaces strict    0/   0.6 loose    3/   5.0   no spaces strict    3/   5.6 loose   15/  21.4
+      f43v.11: ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy
+      f82v.26: saiin shey qokol chol qol sheedy qokal shedy qokaiin
+      f84r.17: pchol cphol sol teol tedy qotedy qokeedy qokeey ol keedy teyqokedy qopor oly
+Pax max fax, all backwards   xaf xam xap                                  spaces strict    0/   0.6 loose    3/   5.0   no spaces strict    3/   5.6 loose   15/  21.4
+      f43v.11: ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy
+      f82v.26: saiin shey qokol chol qol sheedy qokal shedy qokaiin
+      f84r.17: pchol cphol sol teol tedy qotedy qokeedy qokeey ol keedy teyqokedy qopor oly
+Pater pax Adonai, each word  retap xap ianoda suilif ativ htoabbas sutiri spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater pax Adonai, all backwa notammargartet sutcnas sutirips htoabbas ati spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fecana cageti, each word bac f anac gac it senhpad beg er deg oc g ilab t spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fecana cageti, all backwards sadeh saceh sabehp tnats non des tnats ilab  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Chimrat chara, each word bac ni enimon sirtap iilif sutirips itcnas tarmi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Chimrat chara, all backwards etilahomi anosnoc amrifnoc etiras arahc tarm spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sepa sepaga sepagoga, each w apes agapes agogapes ats siugnas ni enimon s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sepa sepaga sepagoga, all ba nema mucet xap acirodnap itcnas sutirips are spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanguis mane in te, each wor siugnas enam ni et tucis ticef sutsirhc ni e spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanguis mane in te, all back suxificurc tiuf odnauq sutsirhc tucis suxif  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gaspar fert myrrham, each wo rapsag tref mahrrym suht roihclem rasahtlab  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gaspar fert myrrham, all bac ocudac etateip itsirhc obrom rutivlos muger  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Holy names list (Scot), each susej sutsirhc saissem retos leunamme htoabb spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Holy names list (Scot), all  sennahoj sacul sucram su httam rasahtlab roi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Jesus autem transiens, each  susej metua sneisnart rep muidem murolli tab spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Jesus autem transiens, all b tabi murolli muidem rep sneisnart metua suse spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iesus autem transiens (Zagre susei metua sneisnart rep muidem murolli tab spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iesus autem transiens (Zagre nemadema tabi murolli muidem rep sneisnart m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iexus autem transiens Eloi,  suxei metua sneisnart rep muidem murolli tna spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Iexus autem transiens Eloi,  iole tnabi murolli muidem rep sneisnart metu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hocus pocus tontus talontus, sucoh sucop sutnot sutnolat edav retirelec o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hocus pocus tontus talontus, oebuj retirelec edav sutnolat sutnot sucop s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax nax vax (Prague amulet), ni etnom noilec tnucseiuqer metpes setneimro spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax nax vax (Prague amulet), nema muidemer ied elumaf ciuh tis xav xan xa spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres prares res, each word b serf serarp ser xap xav xan                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres prares res, all backwar xan xav xap ser serarp serf                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres pres res, each word bac serf serp ser sererer xeherper               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Fres pres res, all backwards xeherper sererer ser serp serf               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax vax hero boro, each word xap xav xav oreh orob avui ratrat atamigeg   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax vax hero boro, all backw atamigeg ratrat avui orob oreh xav xav xap   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Res fres pres tres gres, eac ser serf serp sert serg                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Res fres pres tres gres, all serg sert serp serf ser                      spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max piax riax, each word bac xam p xa r xa                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict   13/  14.8 loose   21/  32.4
+      f26v.3: pchdar opar dar cheeol ofchdy otedy odar chedy ytedy okchdy
+      f31r.7: ykeedar saiin checkhey sheol qokedy ykeedy chedy ldy
+      f33v.2: kchdy dam dy oky otal dain chdy ytam otam cham
+      f40r.4: or aiin chekody dar qokol okaiin okar oky okoldy ol
+      f41v.2: pcheody qofcheepy ofchdy cfhekchdy ypchedy chepchefy shdchdy qotal dar
+      f50v.11: lchey kar ykchy kchdy
+Max piax riax, all backwards xa r xa p xam                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    3/   5.6 loose   15/  21.4
+      f43v.11: ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy
+      f82v.26: saiin shey qokol chol qol sheedy qokal shedy qokaiin
+      f84r.17: pchol cphol sol teol tedy qotedy qokeedy qokeey ol keedy teyqokedy qopor oly
+Rex pax nax (Lacnunga), each xer xap xan ni otsirc oilif nema retap retso spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rex pax nax (Lacnunga), all  retson retap nema oilif otsirc ni xan xap xe spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rex pax nax (Gaddesden), eac xer xap xan ni otsirc oilif ous              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Rex pax nax (Gaddesden), all ous oilif otsirc ni xan xap xer              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pax max vax (Norwegian), eac xap xam xav                                  spaces strict    0/   0.6 loose    3/   5.0   no spaces strict    3/   5.6 loose   15/  21.4
+      f43v.11: ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy
+      f82v.26: saiin shey qokol chol qol sheedy qokal shedy qokaiin
+      f84r.17: pchol cphol sol teol tedy qotedy qokeedy qokeey ol keedy teyqokedy qopor oly
+Pax max vax (Norwegian), all xav xam xap                                  spaces strict    0/   0.6 loose    3/   5.0   no spaces strict    3/   5.6 loose   15/  21.4
+      f43v.11: ysheey or air yteey cheody ar sheo qody chckhy chdy choty shecthy
+      f82v.26: saiin shey qokol chol qol sheedy qokal shedy qokaiin
+      f84r.17: pchol cphol sol teol tedy qotedy qokeedy qokeey ol keedy teyqokedy qopor oly
+Dex pex Prague, each word ba xed xep avon xtazxm xhav xarp xavz xsiz xyp  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Dex pex Prague, all backward xina xaxnovi xyp xsiz xavz xarp xhav xtazxm  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ira bira lira pira, each wor ari arib aril arip                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ira bira lira pira, all back arip aril arib ari                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.2
+Barata daries, each word bac atarab seirad                                spaces strict    0/   0.4 loose    0/   0.8   no spaces strict    0/   0.0 loose   10/   3.4
+Barata daries, all backwards seirad atarab                                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.2 loose    5/   2.8
+Galhes galdis, each word bac sehlag sidlag                                spaces strict    1/   1.0 loose  111/  92.2   no spaces strict   10/   8.2 loose  557/ 334.8
+      f83r.13: salcheol tar shedy s altedy sair qokedy qcphhedy lchcphedy ldar
+      f77v.27: tshedy qokain chedal fchedy cheky sain chedy qokain ol
+      f79v.12: pshdy ofchdy qokedy qoteedy qokedy qoltedy qotedy oky
+      f82r.11: kolchdy qokedy qopol qotedor chopchedy qotal chedy kam
+      f103v.5: pcheor olkeey cheky qokshdy qokaiin okechdy qopchdy qotedy qokaiin oly
+      f103v.34: daiin sheey ol chey qok shey qokaiin checkhy otedy lshey lchdy
+Galhes galdis, all backwards sidlag sehlag                                spaces strict    1/   1.0 loose  111/  92.2   no spaces strict   10/   8.2 loose  557/ 334.8
+      f83r.13: salcheol tar shedy s altedy sair qokedy qcphhedy lchcphedy ldar
+      f77v.27: tshedy qokain chedal fchedy cheky sain chedy qokain ol
+      f79v.12: pshdy ofchdy qokedy qoteedy qokedy qoltedy qotedy oky
+      f82r.11: kolchdy qokedy qopol qotedor chopchedy qotal chedy kam
+      f103v.5: pcheor olkeey cheky qokshdy qokaiin okechdy qopchdy qotedy qokaiin oly
+      f103v.34: daiin sheey ol chey qok shey qokaiin checkhy otedy lshey lchdy
+Max max pax, each word backw xam xam xap retap retson                     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Max max pax, all backwards   retson retap xap xam xam                     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Erex arex rymex, each word b ni enimon sirtap surazal te jilif inev sarof spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Erex arex rymex, all backwar eeeeeeeee nozyele itsirhc xemyr xera xere ta spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arex artifex, each word back xera xefitra ailif                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Arex artifex, all backwards  ailif xefitra xera                           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bhuron bhurinum, each word b noruhb muniruhb onoatihb onatihb             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bhuron bhurinum, all backwar onatihb onoatihb muniruhb noruhb             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Names of Christ (Sloane 2584 saissem rehtos leuname htoabas yanoda soehto spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Names of Christ (Sloane 2584 vat htol oel htoabas solf yanohda nema satin spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Super mare toothache, each w sunimod retson susei sutsirhc retson snetopi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Super mare toothache, all ba emmug senmo ediuqil xarot eebur xarot etimal spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Petrus sedebat super petram, surtep tabedes repus martep te airam ogriu m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Petrus sedebat super petram, tixid surtep snednopser sebah maicitsirt mel spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ante portas Ierusalem (fever etna satrop melasurei surtep tabecai te snei spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ante portas Ierusalem (fever alam erbef ed oecai surtep ie tidnopser erte spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ardeo algeo fugio sentio, ea da serbef oedra oegla oiguf oitnes ni enimon spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ardeo algeo fugio sentio, al tarepmi sutsirhc tanger sutsirhc ticniu suts spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On on on, each word backward no no no no no soehto sotanacca soryksyh     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On on on, all backwards      soryksyh sotanacca soehto no no no no no     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On aries on ovis, each word  no retap no suilif no shi no seira no sivo n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+On aries on ovis, all backwa simrev no sulutiv no oel no sunga no sivo no spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Hel Heloy ya, each word back leh yoleh ay                                 spaces strict   36/  25.4 loose   49/  36.8   no spaces strict   53/  37.6 loose  159/ 124.8
+      f31r.10: tol shso okedy okedy qokedy qokeedy dar shedshey
+      f75v.10: qokeed chedy ky okedy lchedy dar ody dchedy dar olchedy otedy qoky
+      f76r.2: dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey
+      f76r.3: yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+      f76v.7: doteey qo okaiin oteedy otedy cheolchdy okeedy otedy qokedy okedar da
+      f76v.8: qokeedy ochedy roiin sheedy qokeedy okeedy olor okeedy qolkchey r ol
+      f75r.4: dackhy lkamo ykeey lshey kal dy shey ok shey qokeedy
+      f75r.46: qokey qokedy sheol qokedy dain shedy otol chedy olor
+      f75v.41: sal shedy qokain shey qoin ol shey ol shey qoky qol cheey chl or sheolo
+Hel Heloy ya, all backwards  ay yoleh leh                                 spaces strict    0/   0.0 loose    0/   0.4   no spaces strict    3/   2.8 loose    3/  10.0
+      f34r.8: chotchy qoky olk checkhy ys air air chodar tam
+      f86v3.11: tcheod oteey yteeody chdy chedos shedy cheos ols aiir sheey yteecheey oteeodam
+      f104v.42: oteedchey qoeeda lchal cheedy qoteey sheey teeeo dar cheed qotain chedy
+Three wafers e eles sabaoth, e sele htoabas yanoda ahpla dna oo saissem r spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Three wafers e eles sabaoth, snof sunga rotsap saissem oo dna ahpla yanod spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater est vita wafers, each  retap tse ativ ni o suilif tse sutriv sunera spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater est vita wafers, all b muroedui xer muidemer tse sutcnas sutirips o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agios o theos (Thornton), ea soiga o soeht sotanata soriksy samy nosele o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agios o theos (Thornton), al tarepmi sutsirhc tanger sutsirhc ticniv suts spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven sister fevers, each wo oruinoc sov serbef iuq sitse metpes seroros  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven sister fevers, all bac aryme amitpes ayened atxes ayenes atniuq ail spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Saron Saronn Sararionn, each noras dna nnoras dna nnoiraras               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Saron Saronn Sararionn, all  nnoiraras dna nnoras dna noras               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Veronix, each word backwards xinorev rof a namow axinorev                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Veronix, all backwards       axinorev namow a rof xinorev                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven Sleepers (Lacnunga), e sunaimixam suhclam sennahoi sunainitram suis spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Seven Sleepers (Lacnunga), a noifares sunitnatsnoc suisinoid sunainitram  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gonomil orgomil, each word b limonog limogro limubram iasbram iasbram ogn spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gonomil orgomil, all backwar mumarisbram lliud biuc thiucs olliuc thiucf  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ecce dolgula, each word back ecce aluglod tidem mudud eb adnuge erb adnug spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ecce dolgula, all backwards  haiulella cihu erord eglod erret seueon seua spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Acre arcre arnem, each word  erca ercra menra anon menr oeb ro menr nerdi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Acre arcre arnem, all backwa enidif nassarah ele anuc nucra nerdin menr r spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Tigað tigað, each word backw agit agit agit tecilac ulca leulc reder selc spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Tigað tigað, all backwards   alucnuart alucnuart atra atra atra nelfu lag spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Caio laio, each word backwar oiac oial euqauq euqaou refo s aicifol haels spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Caio laio, all backwards     mryw annam haels aicifol s refo euqaou euqau spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ranmigan adonai, each word b nagimnar ianoda soehtle rum elibaffeni nanig spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ranmigan adonai, all backwar iem ereresim rehtos rehtos pp aluccas otlum  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cristus natus aauis, each wo sutsirc sutan siu sutcnas a spx sussap siu a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cristus natus aauis, all bac siretop eratpus sutcnas siu siutrom a tixerr spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Crux Christi ab oriente, eac xurc ipx ba etneiro tacuder xurc ipx ba etne spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Crux Christi ab oriente, all tse atneuni te tse atidnocsba ipx xurc tacud spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið færstice refrain, each w tu letyl ereps fig reh enni eis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið færstice refrain, all ba eis enni reh fig ereps letyl tu              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Æcerbot, each word backwards ecre ecre ecre roe na rodom                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Æcerbot, all backwards       rodom na roe ecre ecre ecre                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið wennum, each word backwa ennew ennew ennehcihcnew reh en tlaecs u nei spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið wennum, all backwards    nebbah nut ennen en neirbmit u tlaecs en reh spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið ymbe, each word backward ettis eg fiwegis agis ot roe na              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wið ymbe, all backwards      na roe ot agis fiwegis eg ettis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Junius 85), each w sunignol selim aecnal tixnop munimod te titi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Junius 85), all ba rolod tissecer te siugnas tititser te munimo spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus standard, each word sunignol selim sutal inimod irtson usej itsi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus standard, all backw martson menoitpmeder ni auqa te siugnas tivi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Trinity R.14.30),  sunignol selim tixnup munimod te tixid ats s spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longinus (Trinity R.14.30),  otsi enimoh ed siugnas tets te siugnas ats t spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longius (Ferguson 147), each suignol selim aecnal sutal inimod tiuarofrep spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Longius (Ferguson 147), all  sirgnas tetser jilif enimon ni siugnas tetse spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Flum Jordan (Trinity O.1.13) tabats susehi artnoc nemmulf sinadroj te tiu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Flum Jordan (Trinity O.1.13) oruinoc et mued rep auqa atcnas tixid te muu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm I, each word sirie nuzas isidi nuzas areh redoud amus tpa spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm I, all backw nudnagiu rauni nudnabtpah cnirpsni idiuuoino spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm II, each wor esos iknerneb esos iknertoulb esos ikneridil spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Merseburg charm II, all back nis adimileg esos nedileg iz dil adoulb iz t spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Lorscher Bienensegen, each w tsrik ibmi tsi ezcuh un cuilf ud uhiv zanim  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Lorscher Bienensegen, all ba ennomoc iz mieh tnusig sedog tnum ni onorf u spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pro Nessia, each word backwa gnag zu ossen tim nuin nonilihcnissen zu ann spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pro Nessia, all backwards    illut zid ni ellev omed annof lef zad ni eks spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra vermes, each word bac gnag t ossen tim nugin lkissen non t anaf om spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra vermes, all backwards os ehtreuu nithord al rts aseht na d h areht spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Genza nazneg ednu nadroj nekiek tnemas nozzos ot z spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Genza otsaf tolp tnats tolp dnats tolp zit ednatsr spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Vro,  orv ednu erekazal nekiek tlom ottirtep       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Vro,  ottirtep tlom nekiek erekazal ednu orv       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Tumbo obmut zas ni ekreb tim omebmut ednik emrane  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Strassburger Blutsegen Tumbo adnuu asvit enegesreu obmut ogelieh ret tnik spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bamberger Blutsegen, each wo tsirc etnu sadui ps netil tim ps aze od traw spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Bamberger Blutsegen, all bac not s enis ni dnw tsirx ogilieh red traw od  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad catarrum dic, each word b tsirc htrauu dnuuig ht htrauu h h l ig k dnu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad catarrum dic, all backwar doulb ht oud s dnoutsrof doulb taht dnusig k spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Zürcher Hausbesegnung, each  alouu thiuu zat ut tsieuu zat ut thiuu tsizi spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Zürcher Hausbesegnung, all b icnipsonhc nedehc tsnahcen hcon tsieuuen ut  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra caducum morbum, each  ogitudrenod ogiweteid                        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Contra caducum morbum, all b ogiweteid ogitudrenod                        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Spurihalz (Trier), each word csiv lf t tfa r omeht eratauu nutsurbrev s a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Spurihalz (Trier), all backw nithurd es ani adil hig ht nurehtev an s nut spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wiener Hundesegen, each word tsirhc trauu nerobag re flouu edo boid od sa spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Wiener Hundesegen, all backw itrih satsirhc itram etcnas sauu od boid edo spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad equum errehet, each word  nam gneig retfa egew hoz nis sor ni nodnah o spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ad equum errehet, all backwa ethirgnra orenis tim nithort nim omi adnegag spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Canterbury charm, each word  liruk ras arau raf u un nitnuf si ut ru igiu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Canterbury charm, all backwa irau ar a r iu arau ras lirui niturt asro ki spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ribe healing stick, each wor roj ib ka raw ko mihpu n los ko tnas airam k spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ribe healing stick, all back n ttorddug n fla is ko airam tnas ko los n m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Anthionadabas, each word bac tu mauqmun siravitpac lev ni erecrac sirenit spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Anthionadabas, all backwards rutaborp esse sutcivni rutatrop ouq te satro spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Matteuccia flight formula, e otneugnu otneugnu emadnam a al econ ed otnev spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Matteuccia flight formula, a opmetlam enmo arpus te otnev arpus te auqa a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation, each word  satom ateau seirad seradrad seiratatsa retip spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation, all backwa retipanussid seiratatsa seradrad seirad atea spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation variant, ea satom ateav seirad seiradrad sediradaisa anu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato dislocation variant, al setep anu sediradaisa seiradrad seirad ateav spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato huat haut, each word ba tauh tuah tuah sisatsi sisrat uobannadra art spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Cato huat haut, all backward artsuannad uobannadra sisrat sisatsi tuah tu spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Marcellus Iacob Sabaoth, eac enimon inimod bocai ni enimon inimod htoabas spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Marcellus Iacob Sabaoth, all htoabas inimod enimon ni bocai inimod enimon spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Scemath, ea yleh htamecs zazama lemeh noetsuhtas ilehh m spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Scemath, al mazamat ilehh noetsuhtas lemeh zazama htamec spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely semat (glos yleh tames naraza lemeh cimas noeht          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely semat (glos noeht cimas lemeh naraza tames yleh          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Theos Megale, ea soeht elagem rytap samy hteh aydleh htaebeh  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Theos Megale, al nema solyah etah noyso rytap etlas nomis snn spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Lameth, each wor htemal hcanyel hcames iamleb                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Lameth, all back iamleb hcames hcanyel htemal                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria gloss azzailemat tameliazza geseg misamahtol lailgamogotezo r spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria gloss azzailemat muna muna muna sotel noogerg ihposolihp cuna spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Ancor Anacor, ea rocna rocana solyna anrohoz sonodoeht setoyl spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Ancor Anacor, al arogahp eponot esleh easona otihciroc enazir spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Achacham, each w mahcahca lehy mehcylehc rotzaryzga rogey     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Achacham, all ba rogey rotzaryzga mehcylehc lehy mahcahca     spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Azomathon, each  yasamoges nohtamoza nohtamoleh rohcoreg yaza spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Azomathon, all b nema sanna hcsoniua sohtaibar aymas yamahtoc spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Schemat Aza yleh tamehcs nataza leinoh tuhcis mat lemi a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ars Notoria Hely Schemat Aza temaza zinaza nairasah rasev reahcum namasor spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Semoth, each w htomes leheg thomyleh bemeh lehabas yahtorez spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Semoth, all ba atargamah nogehemeh yamozei nognehezeh zehez spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus 100 names, eac alga nohnom notamargartet yle sued etsielco  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus 100 names, all echces tholam yadas ertseuy anoyre yhtena no spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus tetragrammaton htoj eh uav htelad alga yole niyay soeht sue spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus tetragrammaton ey ey ay ay egge yanoda htoabas leunamme reh spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Legemoth, each htomegel myahtanog htolam notsohy egenomeh n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Legemoth, all  alga noehtahc siereht noehtut soehto rbots n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Agla lux, each alga xul satirev ativ aiv xedui srociresim a spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus Agla lux, all  em avui te avresnoc aitneicap odutitrof aidr spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus rethala, each  notamargartet douq ni etnorf tilut noraa dou spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Liber Juratus rethala, all b rubar amyhcra oluhrud eelahtpac mabar alahte spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 3 (Adam), each wo yanoda htoabas sadac yanoda arama yla yoda h spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 3 (Adam), all bac arama htoabas yoda yla arama yanoda sadac ht spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 4, each word back nemugal avai nirif nyallegavai iriuqaval alo spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 4, all backwards  narafayl nifalaifyal nirosotaval alogaval ir spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 5, each word back mahcayl ameglayl narafayl baraflail arabel n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 5, all backwards  sulararayal nisorabel arabel baraflail naraf spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 6, each word back ninmatel ogolgatel ninysatel nitiranagabel n spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 6, all backwards  nisolafatol nigolegatel ninimratel nitiranag spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 7, each word back noaile aneoy yanoda sadac leerbe yole ale le spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras 7, all backwards  aihpma hpalaj htoj leuname sy noirenap erace spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras seven mighty name nojietimoc edes jia somotorht atagamsas jib  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Semiphoras seven mighty name socji lv jib atagamsas somotorht jia edes no spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix Saturn spirits, eac zot zeroc zytyed zuired zylat zurad cutyahat spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix Saturn spirits, all cutyahat zurad zylat zuired zytyed zeroc zot spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix prayer of Saturn, e xeimreuq sot sureh simeuq suid senimat sotyh spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Picatrix prayer of Saturn, a neniheuq redacam sotyhat senimat suid simeuq spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0

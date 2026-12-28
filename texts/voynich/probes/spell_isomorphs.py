@@ -19,6 +19,8 @@ PYTHONPATH=. python3 spell_isomorphs.py turning > spell_isomorphs_turning.out
 PYTHONPATH=. python3 spell_isomorphs.py turning words > spell_isomorphs_turning_words.out
 "merged": the free variants of the Voynich (k/t, ch/sh, p/f, e-runs, i-runs) counted as one sign, so that a letter may be written either way.
 PYTHONPATH=. python3 spell_isomorphs.py merged > spell_isomorphs_merged.out (and with prayers > spell_isomorphs_prayers_merged.out)
+"backwards": every spell (or prayer) written backwards, word by word and as a whole; combines with all the others.
+PYTHONPATH=. python3 spell_isomorphs.py [prayers] backwards [turning] > spell_isomorphs[_prayers]_backwards[_turning].out
 "prayers": instead of the spells, every stretch of FRAGMENT letters (starting at a word) of the common Latin prayers a book of charms carries
 (Pater noster, Ave Maria, Gloria Patri, Credo, Sanctus, Agnus Dei, the start of John); combines with units / turning / words.
 PYTHONPATH=. python3 spell_isomorphs.py prayers > spell_isomorphs_prayers.out (… prayers turning [words] > spell_isomorphs_prayers_turning[_words].out)"""
@@ -65,6 +67,15 @@ BY_WORD = "words" in sys.argv  # turning: the shift moves on per word, not per s
 
 
 def spells():
+    for name, text in forwards():
+        if "backwards" in sys.argv:
+            yield f"{name}, each word backwards", " ".join(w[::-1] for w in text.split())
+            yield f"{name}, all backwards", text[::-1]
+        else:
+            yield name, text
+
+
+def forwards():
     if "prayers" in sys.argv:
         yield from fragments()
         return

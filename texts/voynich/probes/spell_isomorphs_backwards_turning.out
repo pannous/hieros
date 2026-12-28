@@ -1,0 +1,62 @@
+110 spells repeat a letter at least 4 times and have at most 13 different letters
+
+## Voynich A   check, abracadabra planted with step 3, found: 1
+step  2  Hel Heloy ya, each word back lehyolehay                       1 against   0.0   f45v.3: qokchy l or cheol qotol qotol chy ky cthod ykar yd
+step  3  Max piax riax, each word bac xampxarxa                        1 against   0.4   f21v.1: toldshy chofchy qofshey shckhol odaiin shey ckholy
+step  5  Hel Heloy ya, all backwards  ayyolehleh                       1 against   0.0   f90r2.5: ychor ckhor qoeeor okaiin dom olcheo rodaiin
+step  6  Max piax riax, each word bac xampxarxa                        1 against   0.2   f23r.8: qokshy char daiir qokaiin olol qoaiin ykchy s dal okchy
+step  8  Pax max fax, each word backw xapxamxaf                        2 against   0.6   f1r.14: dain oiin chol odaiin chodain chdy okain dn cthy kod | f53r.8: qotchol dar qoty chtor oltsho cto ykeeod o y toyd
+step  8  Pax max fax, all backwards   xafxamxap                        2 against   0.6   f1r.14: dain oiin chol odaiin chodain chdy okain dn cthy kod | f53r.8: qotchol dar qoty chtor oltsho cto ykeeod o y toyd
+step  8  Max piax riax, all backwards xarxapxam                        2 against   0.6   f1r.14: dain oiin chol odaiin chodain chdy okain dn cthy kod | f53r.8: qotchol dar qoty chtor oltsho cto ykeeod o y toyd
+step  8  Pax max vax (Norwegian), eac xapxamxav                        2 against   0.6   f1r.14: dain oiin chol odaiin chodain chdy okain dn cthy kod | f53r.8: qotchol dar qoty chtor oltsho cto ykeeod o y toyd
+step  8  Pax max vax (Norwegian), all xavxamxap                        2 against   0.6   f1r.14: dain oiin chol odaiin chodain chdy okain dn cthy kod | f53r.8: qotchol dar qoty chtor oltsho cto ykeeod o y toyd
+step  9  Pax max fax, each word backw xapxamxaf                        1 against   1.0   f89v1.5: koldal sfal cfhey ofcheol opolsy daiin qopol oldaiin octhody
+step  9  Pax max fax, all backwards   xafxamxap                        1 against   1.0   f89v1.5: koldal sfal cfhey ofcheol opolsy daiin qopol oldaiin octhody
+step  9  Max piax riax, all backwards xarxapxam                        1 against   1.0   f89v1.5: koldal sfal cfhey ofcheol opolsy daiin qopol oldaiin octhody
+step  9  Pax max vax (Norwegian), eac xapxamxav                        1 against   1.0   f89v1.5: koldal sfal cfhey ofcheol opolsy daiin qopol oldaiin octhody
+step  9  Pax max vax (Norwegian), all xavxamxap                        1 against   1.0   f89v1.5: koldal sfal cfhey ofcheol opolsy daiin qopol oldaiin octhody
+step 11  Pax max fax, each word backw xapxamxaf                        1 against   0.2   f90v1.11: deeocthey keeeol sheol ctsheol daiin
+step 11  Pax max fax, all backwards   xafxamxap                        1 against   0.2   f90v1.11: deeocthey keeeol sheol ctsheol daiin
+step 11  Max piax riax, all backwards xarxapxam                        1 against   0.2   f90v1.11: deeocthey keeeol sheol ctsheol daiin
+step 11  Pax max vax (Norwegian), eac xapxamxav                        1 against   0.2   f90v1.11: deeocthey keeeol sheol ctsheol daiin
+step 11  Pax max vax (Norwegian), all xavxamxap                        1 against   0.2   f90v1.11: deeocthey keeeol sheol ctsheol daiin
+step 12  Hel Heloy ya, each word back lehyolehay                       1 against   0.0   f8r.3: chodar shy sy chodaiin shokchy chor dy
+
+## Voynich B   check, abracadabra planted with step 3, found: 1
+step  2  Hel Heloy ya, each word back lehyolehay                       1 against   1.0   f106v.26: tar air kshdain okal chdy lchedy kshar chopchy otches aral opchdy
+step  3  Barata daries, all backwards seiradatarab                     1 against   0.0   f75r.15: sain qokain qolkeeoly saiin chedy sol or shedy okchdy qoky
+step  4  Hel Heloy ya, all backwards  ayyolehleh                       3 against   0.8   f86v6.35: sar aiin otar cheody qotaiin qokaiin ol tey qokaiin okar ol | f106r.10: pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky | f115r.2: dcheeos shedy qokeeo qoky qokeeor cheody qokeeo qokeo rorol kcheody qokchy
+step  5  Pax max fax, each word backw xapxamxaf                        1 against   1.8   f46v.2: ytair aiin otchdy okaly daiin qokedy otar ar oldy otedy saim okey tody daiin
+step  5  Pax max fax, all backwards   xafxamxap                        1 against   1.8   f46v.2: ytair aiin otchdy okaly daiin qokedy otar ar oldy otedy saim okey tody daiin
+step  5  Max piax riax, all backwards xarxapxam                        1 against   1.8   f46v.2: ytair aiin otchdy okaly daiin qokedy otar ar oldy otedy saim okey tody daiin
+step  5  Pax max vax (Norwegian), eac xapxamxav                        1 against   1.8   f46v.2: ytair aiin otchdy okaly daiin qokedy otar ar oldy otedy saim okey tody daiin
+step  5  Pax max vax (Norwegian), all xavxamxap                        1 against   1.8   f46v.2: ytair aiin otchdy okaly daiin qokedy otar ar oldy otedy saim okey tody daiin
+step  5  Hel Heloy ya, each word back lehyolehay                       1 against   0.4   f108r.34: ycheol chckhy qokedy okain
+step  6  Pax max fax, each word backw xapxamxaf                        1 against   0.2   f108r.11: teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
+step  6  Pax max fax, all backwards   xafxamxap                        1 against   0.2   f108r.11: teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
+step  6  Max piax riax, each word bac xampxarxa                        1 against   2.6   f84v.33: shedy qokey qokedy chey dar okey okeshy olchy
+step  6  Max piax riax, all backwards xarxapxam                        1 against   0.2   f108r.11: teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
+step  6  Pax max vax (Norwegian), eac xapxamxav                        1 against   0.2   f108r.11: teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
+step  6  Pax max vax (Norwegian), all xavxamxap                        1 against   0.2   f108r.11: teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
+step  6  Hel Heloy ya, each word back lehyolehay                       1 against   0.0   f107v.27: dal okain okchey qokshy okol lkshedy taraiin sho qokor cheey qokam
+step  7  Hel Heloy ya, each word back lehyolehay                       1 against   0.6   f39r.1: tedo chshd cphhofy chdain shey fshy dy orain cheepaiin ofy shey kaly dy
+step  7  Hel Heloy ya, all backwards  ayyolehleh                       1 against   0.2   f85r1.1: pdsheody shdol shey otchdy dshedy soeeedy dchefoey sair shedy sodair shey
+step  8  Pax max fax, each word backw xapxamxaf                        2 against   0.8   f82v.11: pcheol dar qokeey cheeky qokal dal shedy pchdy rol qotedy rol | f104v.23: tchey qokchey qochey qodeey qodaiin chodaiin chckhdy dairar otar l
+step  8  Pax max fax, all backwards   xafxamxap                        2 against   0.8   f82v.11: pcheol dar qokeey cheeky qokal dal shedy pchdy rol qotedy rol | f104v.23: tchey qokchey qochey qodeey qodaiin chodaiin chckhdy dairar otar l
+step  8  Max piax riax, all backwards xarxapxam                        2 against   0.8   f82v.11: pcheol dar qokeey cheeky qokal dal shedy pchdy rol qotedy rol | f104v.23: tchey qokchey qochey qodeey qodaiin chodaiin chckhdy dairar otar l
+step  8  Pax max vax (Norwegian), eac xapxamxav                        2 against   0.8   f82v.11: pcheol dar qokeey cheeky qokal dal shedy pchdy rol qotedy rol | f104v.23: tchey qokchey qochey qodeey qodaiin chodaiin chckhdy dairar otar l
+step  8  Pax max vax (Norwegian), all xavxamxap                        2 against   0.8   f82v.11: pcheol dar qokeey cheeky qokal dal shedy pchdy rol qotedy rol | f104v.23: tchey qokchey qochey qodeey qodaiin chodaiin chckhdy dairar otar l
+step  9  Pax max fax, each word backw xapxamxaf                        2 against   0.4   f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey | f111v.7: qokeechey qokaiin oteaiin fcheeo l kain okeey l lcheedy otal kain chedain al
+step  9  Pax max fax, all backwards   xafxamxap                        2 against   0.4   f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey | f111v.7: qokeechey qokaiin oteaiin fcheeo l kain okeey l lcheedy otal kain chedain al
+step  9  Max piax riax, all backwards xarxapxam                        2 against   0.4   f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey | f111v.7: qokeechey qokaiin oteaiin fcheeo l kain okeey l lcheedy otal kain chedain al
+step  9  Pax max vax (Norwegian), eac xapxamxav                        2 against   0.4   f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey | f111v.7: qokeechey qokaiin oteaiin fcheeo l kain okeey l lcheedy otal kain chedain al
+step  9  Pax max vax (Norwegian), all xavxamxap                        2 against   0.4   f34r.1: pcheoepchy olar yl yfody okedody shod ololdy dar ytey | f111v.7: qokeechey qokaiin oteaiin fcheeo l kain okeey l lcheedy otal kain chedain al
+step 10  Pax max fax, each word backw xapxamxaf                        1 against   0.6   f80v.1: pchedy dolfchedy qokeedy qotedy qotolfchedy roly
+step 10  Pax max fax, all backwards   xafxamxap                        1 against   0.6   f80v.1: pchedy dolfchedy qokeedy qotedy qotolfchedy roly
+step 10  Max piax riax, each word bac xampxarxa                        1 against   0.4   f106r.23: ychedy qckhedy dair al qokedy shecphy qokchy otedy dar aror
+step 10  Max piax riax, all backwards xarxapxam                        1 against   0.6   f80v.1: pchedy dolfchedy qokeedy qotedy qotolfchedy roly
+step 10  Pax max vax (Norwegian), eac xapxamxav                        1 against   0.6   f80v.1: pchedy dolfchedy qokeedy qotedy qotolfchedy roly
+step 10  Pax max vax (Norwegian), all xavxamxap                        1 against   0.6   f80v.1: pchedy dolfchedy qokeedy qotedy qotolfchedy roly
+step 11  Max piax riax, each word bac xampxarxa                        3 against   0.0   f107r.22: yksheol okaiiin shoikhy daiin qotalal lshedy qokal r aiiin okair lldy | f114v.11: tchedy qotaiin chdy qotedy tedaiin chepched otol shedain pol otam | f116r.39: qokain chey olr ain shey qokain o l keey keeey lkeal or al lom
+step 11  Hel Heloy ya, each word back lehyolehay                       1 against   0.8   f111r.4: saiin oteedy qokeey daiin okedal chedy qokedy l shedy chctchy okeey lor ar am
+step 12  Hel Heloy ya, all backwards  ayyolehleh                       1 against   0.4   f103r.47: ssheey okeeo l lchey qokaly lcheedy oloraiin

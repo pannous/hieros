@@ -1,0 +1,705 @@
+350 spells repeat a letter at least 4 times
+
+## Voynich A
+Pater noster 1, each word ba retap retson iuq se ni silec rutecifitcnas   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 1, all backward rutecifitcnas silec ni se iuq retson retap   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 2, each word ba retson iuq se ni silec rutecifitcnas         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 2, all backward rutecifitcnas silec ni se iuq retson         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 3, each word ba iuq se ni silec rutecifitcnas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 3, all backward rutecifitcnas silec ni se iuq                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 4, each word ba se ni silec rutecifitcnas nemon              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 4, all backward nemon rutecifitcnas silec ni se              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 5, each word ba ni silec rutecifitcnas nemon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 5, all backward nemon rutecifitcnas silec ni                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 6, each word ba silec rutecifitcnas nemon muut               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 6, all backward muut nemon rutecifitcnas silec               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 7, each word ba rutecifitcnas nemon muut tainevda            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 7, all backward tainevda muut nemon rutecifitcnas            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 8, each word ba nemon muut tainevda munger muut              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 8, all backward muut munger tainevda muut nemon              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 9, each word ba muut tainevda munger muut taif               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 9, all backward taif muut munger tainevda muut               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 10, each word b tainevda munger muut taif satnulov           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 10, all backwar satnulov taif muut munger tainevda           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 11, each word b munger muut taif satnulov aut                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 11, all backwar aut satnulov taif muut munger                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 12, each word b muut taif satnulov aut tucis                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 12, all backwar tucis aut satnulov taif muut                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 13, each word b taif satnulov aut tucis ni olec              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 13, all backwar olec ni tucis aut satnulov taif              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 14, each word b satnulov aut tucis ni olec te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 14, all backwar te olec ni tucis aut satnulov                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 15, each word b aut tucis ni olec te ni arret menap          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 15, all backwar menap arret ni te olec ni tucis aut          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 16, each word b tucis ni olec te ni arret menap              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 16, all backwar menap arret ni te olec ni tucis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 17, each word b ni olec te ni arret menap murtson            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 17, all backwar murtson menap arret ni te olec ni            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 18, each word b olec te ni arret menap murtson               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 18, all backwar murtson menap arret ni te olec               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 19, each word b te ni arret menap murtson munaiditoc         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 19, all backwar munaiditoc murtson menap arret ni te         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 20, each word b ni arret menap murtson munaiditoc            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 20, all backwar munaiditoc murtson menap arret ni            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 21, each word b arret menap murtson munaiditoc               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 21, all backwar munaiditoc murtson menap arret               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 22, each word b menap murtson munaiditoc ad                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 22, all backwar ad munaiditoc murtson menap                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 23, each word b murtson munaiditoc ad sibon                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 23, all backwar sibon ad munaiditoc murtson                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 24, each word b munaiditoc ad sibon eidoh te                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 24, all backwar te eidoh sibon ad munaiditoc                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 25, each word b ad sibon eidoh te ettimid sibon              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 25, all backwar sibon ettimid te eidoh sibon ad              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 26, each word b sibon eidoh te ettimid sibon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 26, all backwar sibon ettimid te eidoh sibon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 27, each word b eidoh te ettimid sibon atibed                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 27, all backwar atibed sibon ettimid te eidoh                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 28, each word b te ettimid sibon atibed artson               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 28, all backwar artson atibed sibon ettimid te               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 29, each word b ettimid sibon atibed artson                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 29, all backwar artson atibed sibon ettimid                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 30, each word b sibon atibed artson tucis te                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 30, all backwar te tucis artson atibed sibon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 31, each word b atibed artson tucis te son sumittimid        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 31, all backwar sumittimid son te tucis artson atibed        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 32, each word b artson tucis te son sumittimid               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 32, all backwar sumittimid son te tucis artson               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 33, each word b tucis te son sumittimid subirotibed          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 33, all backwar subirotibed sumittimid son te tucis          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 34, each word b te son sumittimid subirotibed                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 34, all backwar subirotibed sumittimid son te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 35, each word b son sumittimid subirotibed                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 35, all backwar subirotibed sumittimid son                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 36, each word b sumittimid subirotibed sirtson               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 36, all backwar sirtson subirotibed sumittimid               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 37, each word b subirotibed sirtson te en son                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 37, all backwar son en te sirtson subirotibed                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 38, each word b sirtson te en son sacudni ni menoitatpmet    spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 38, all backwar menoitatpmet ni sacudni son en te sirtson    spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 39, each word b te en son sacudni ni menoitatpmet            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 39, all backwar menoitatpmet ni sacudni son en te            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 40, each word b en son sacudni ni menoitatpmet               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 40, all backwar menoitatpmet ni sacudni son en               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 41, each word b son sacudni ni menoitatpmet                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 41, all backwar menoitatpmet ni sacudni son                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 42, each word b sacudni ni menoitatpmet des                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 42, all backwar des menoitatpmet ni sacudni                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 43, each word b ni menoitatpmet des arebil son               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 43, all backwar son arebil des menoitatpmet ni               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 44, each word b menoitatpmet des arebil son                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 44, all backwar son arebil des menoitatpmet                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 1, each word backw eva airam aitarg anelp sunimod               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 1, all backwards   sunimod anelp aitarg airam eva               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 2, each word backw airam aitarg anelp sunimod mucet             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 2, all backwards   mucet sunimod anelp aitarg airam             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 3, each word backw aitarg anelp sunimod mucet atcideneb         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 3, all backwards   atcideneb mucet sunimod anelp aitarg         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 4, each word backw anelp sunimod mucet atcideneb                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 4, all backwards   atcideneb mucet sunimod anelp                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 5, each word backw sunimod mucet atcideneb ut ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 5, all backwards   ni ut atcideneb mucet sunimod                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 6, each word backw mucet atcideneb ut ni subireilum             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 6, all backwards   subireilum ni ut atcideneb mucet             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 7, each word backw atcideneb ut ni subireilum te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 7, all backwards   te subireilum ni ut atcideneb                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 8, each word backw ut ni subireilum te sutcideneb               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 8, all backwards   sutcideneb te subireilum ni ut               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 9, each word backw ni subireilum te sutcideneb                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 9, all backwards   sutcideneb te subireilum ni                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 10, each word back subireilum te sutcideneb sutcurf             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 10, all backwards  sutcurf sutcideneb te subireilum             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 11, each word back te sutcideneb sutcurf sirtnev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 11, all backwards  sirtnev sutcurf sutcideneb te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 12, each word back sutcideneb sutcurf sirtnev                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 12, all backwards  sirtnev sutcurf sutcideneb                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 13, each word back sutcurf sirtnev iut susei sutsirhc           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 13, all backwards  sutsirhc susei iut sirtnev sutcurf           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 14, each word back sirtnev iut susei sutsirhc nema              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 14, all backwards  nema sutsirhc susei iut sirtnev              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 1, each word ba airolg irtap te oilif te iutirips            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 1, all backward iutirips te oilif te irtap airolg            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 2, each word ba irtap te oilif te iutirips otcnas            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 2, all backward otcnas iutirips te oilif te irtap            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 3, each word ba te oilif te iutirips otcnas tucis            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 3, all backward tucis otcnas iutirips te oilif te            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 4, each word ba oilif te iutirips otcnas tucis               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 4, all backward tucis otcnas iutirips te oilif               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 5, each word ba te iutirips otcnas tucis tare                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 5, all backward tare tucis otcnas iutirips te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 6, each word ba iutirips otcnas tucis tare ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 6, all backward ni tare tucis otcnas iutirips                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 7, each word ba otcnas tucis tare ni oipicnirp               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 7, all backward oipicnirp ni tare tucis otcnas               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 8, each word ba tucis tare ni oipicnirp te cnun              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 8, all backward cnun te oipicnirp ni tare tucis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 9, each word ba tare ni oipicnirp te cnun te repmes          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 9, all backward repmes te cnun te oipicnirp ni tare          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 10, each word b ni oipicnirp te cnun te repmes               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 10, all backwar repmes te cnun te oipicnirp ni               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 11, each word b oipicnirp te cnun te repmes te               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 11, all backwar te repmes te cnun te oipicnirp               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 12, each word b te cnun te repmes te ni aluces               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 12, all backwar aluces ni te repmes te cnun te               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 13, each word b cnun te repmes te ni aluces muroluces        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 13, all backwar muroluces aluces ni te repmes te cnun        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 14, each word b te repmes te ni aluces muroluces             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 14, all backwar muroluces aluces ni te repmes te             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 15, each word b repmes te ni aluces muroluces                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 15, all backwar muroluces aluces ni te repmes                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 1, each word backwards oderc ni mued mertap metnetopinmo            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 1, all backwards       metnetopinmo mertap mued ni oderc            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 2, each word backwards ni mued mertap metnetopinmo                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 2, all backwards       metnetopinmo mertap mued ni                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 3, each word backwards mued mertap metnetopinmo merotaerc           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 3, all backwards       merotaerc metnetopinmo mertap mued           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 4, each word backwards mertap metnetopinmo merotaerc                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 4, all backwards       merotaerc metnetopinmo mertap                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 5, each word backwards metnetopinmo merotaerc ilec                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 5, all backwards       ilec merotaerc metnetopinmo                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 6, each word backwards merotaerc ilec te erret te ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 6, all backwards       ni te erret te ilec merotaerc                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 7, each word backwards ilec te erret te ni musei mutsirhc           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 7, all backwards       mutsirhc musei ni te erret te ilec           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 8, each word backwards te erret te ni musei mutsirhc                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 8, all backwards       mutsirhc musei ni te erret te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 9, each word backwards erret te ni musei mutsirhc muilif            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 9, all backwards       muilif mutsirhc musei ni te erret            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 10, each word backward te ni musei mutsirhc muilif suie             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 10, all backwards      suie muilif mutsirhc musei ni te             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 11, each word backward ni musei mutsirhc muilif suie                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 11, all backwards      suie muilif mutsirhc musei ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 12, each word backward musei mutsirhc muilif suie mucinu            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 12, all backwards      mucinu suie muilif mutsirhc musei            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 13, each word backward mutsirhc muilif suie mucinu                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 13, all backwards      mucinu suie muilif mutsirhc                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 14, each word backward muilif suie mucinu munimod murtson           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 14, all backwards      murtson munimod mucinu suie muilif           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 15, each word backward suie mucinu munimod murtson                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 15, all backwards      murtson munimod mucinu suie                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 16, each word backward mucinu munimod murtson iuq sutpecnoc         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 16, all backwards      sutpecnoc iuq murtson munimod mucinu         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 17, each word backward munimod murtson iuq sutpecnoc                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 17, all backwards      sutpecnoc iuq murtson munimod                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 18, each word backward murtson iuq sutpecnoc tse ed                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 18, all backwards      ed tse sutpecnoc iuq murtson                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 19, each word backward iuq sutpecnoc tse ed utirips                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 19, all backwards      utirips ed tse sutpecnoc iuq                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 20, each word backward sutpecnoc tse ed utirips otcnas              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 20, all backwards      otcnas utirips ed tse sutpecnoc              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 21, each word backward tse ed utirips otcnas sutan xe               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 21, all backwards      xe sutan otcnas utirips ed tse               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 22, each word backward ed utirips otcnas sutan xe airam             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 22, all backwards      airam xe sutan otcnas utirips ed             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 23, each word backward utirips otcnas sutan xe airam                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 23, all backwards      airam xe sutan otcnas utirips                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 24, each word backward otcnas sutan xe airam enigriv                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 24, all backwards      enigriv airam xe sutan otcnas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 25, each word backward sutan xe airam enigriv sussap                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 25, all backwards      sussap enigriv airam xe sutan                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 26, each word backward xe airam enigriv sussap bus oitnop           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 26, all backwards      oitnop bus sussap enigriv airam xe           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 27, each word backward airam enigriv sussap bus oitnop              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 27, all backwards      oitnop bus sussap enigriv airam              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 28, each word backward enigriv sussap bus oitnop otalip             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 28, all backwards      otalip oitnop bus sussap enigriv             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 29, each word backward sussap bus oitnop otalip suxificurc          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 29, all backwards      suxificurc otalip oitnop bus sussap          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 30, each word backward bus oitnop otalip suxificurc                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 30, all backwards      suxificurc otalip oitnop bus                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 31, each word backward oitnop otalip suxificurc suutrom             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 31, all backwards      suutrom suxificurc otalip oitnop             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 32, each word backward otalip suxificurc suutrom te                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 32, all backwards      te suutrom suxificurc otalip                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 33, each word backward suxificurc suutrom te sutlupes               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 33, all backwards      sutlupes te suutrom suxificurc               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 34, each word backward suutrom te sutlupes tidnecsed                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 34, all backwards      tidnecsed sutlupes te suutrom                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 35, each word backward te sutlupes tidnecsed da sorefni             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 35, all backwards      sorefni da tidnecsed sutlupes te             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 36, each word backward sutlupes tidnecsed da sorefni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 36, all backwards      sorefni da tidnecsed sutlupes                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 37, each word backward tidnecsed da sorefni aitret                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 37, all backwards      aitret sorefni da tidnecsed                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 38, each word backward da sorefni aitret eid tixerruser             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 38, all backwards      tixerruser eid aitret sorefni da             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 39, each word backward sorefni aitret eid tixerruser                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 39, all backwards      tixerruser eid aitret sorefni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 40, each word backward aitret eid tixerruser a siutrom              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 40, all backwards      siutrom a tixerruser eid aitret              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 1, each word backwar sutcnas sutcnas sutcnas sunimod              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 1, all backwards     sunimod sutcnas sutcnas sutcnas              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 2, each word backwar sutcnas sutcnas sunimod sued                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 2, all backwards     sued sunimod sutcnas sutcnas                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 3, each word backwar sutcnas sunimod sued htoabas                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 3, all backwards     htoabas sued sunimod sutcnas                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 4, each word backwar sunimod sued htoabas inelp tnus              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 4, all backwards     tnus inelp htoabas sued sunimod              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 5, each word backwar sued htoabas inelp tnus ilec                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 5, all backwards     ilec tnus inelp htoabas sued                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 6, each word backwar htoabas inelp tnus ilec te arret             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 6, all backwards     arret te ilec tnus inelp htoabas             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 7, each word backwar inelp tnus ilec te arret airolg              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 7, all backwards     airolg arret te ilec tnus inelp              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 8, each word backwar tnus ilec te arret airolg aut                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 8, all backwards     aut airolg arret te ilec tnus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 9, each word backwar ilec te arret airolg aut annaso              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 9, all backwards     annaso aut airolg arret te ilec              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 10, each word backwa te arret airolg aut annaso ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 10, all backwards    ni annaso aut airolg arret te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 11, each word backwa arret airolg aut annaso ni sislecxe          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 11, all backwards    sislecxe ni annaso aut airolg arret          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 12, each word backwa airolg aut annaso ni sislecxe                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 12, all backwards    sislecxe ni annaso aut airolg                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 13, each word backwa aut annaso ni sislecxe sutcideneb            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 13, all backwards    sutcideneb sislecxe ni annaso aut            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 14, each word backwa annaso ni sislecxe sutcideneb                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 14, all backwards    sutcideneb sislecxe ni annaso                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 15, each word backwa ni sislecxe sutcideneb iuq tinev             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 15, all backwards    tinev iuq sutcideneb sislecxe ni             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 16, each word backwa sislecxe sutcideneb iuq tinev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 16, all backwards    tinev iuq sutcideneb sislecxe                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 17, each word backwa sutcideneb iuq tinev ni enimon               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 17, all backwards    enimon ni tinev iuq sutcideneb               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 18, each word backwa iuq tinev ni enimon inimod annaso            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 18, all backwards    annaso inimod enimon ni tinev iuq            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 19, each word backwa tinev ni enimon inimod annaso                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 19, all backwards    annaso inimod enimon ni tinev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 20, each word backwa ni enimon inimod annaso ni sislecxe          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 20, all backwards    sislecxe ni annaso inimod enimon ni          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 21, each word backwa enimon inimod annaso ni sislecxe             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 21, all backwards    sislecxe ni annaso inimod enimon             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 1, each word backw sunga ied iuq sillot ataccep                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 1, all backwards   ataccep sillot iuq ied sunga                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 2, each word backw ied iuq sillot ataccep idnum                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 2, all backwards   idnum ataccep sillot iuq ied                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 3, each word backw iuq sillot ataccep idnum ereresim            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 3, all backwards   ereresim idnum ataccep sillot iuq            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 4, each word backw sillot ataccep idnum ereresim                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 4, all backwards   ereresim idnum ataccep sillot                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 5, each word backw ataccep idnum ereresim sibon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 5, all backwards   sibon ereresim idnum ataccep                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 6, each word backw idnum ereresim sibon sunga ied               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 6, all backwards   ied sunga sibon ereresim idnum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 7, each word backw ereresim sibon sunga ied iuq                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 7, all backwards   iuq ied sunga sibon ereresim                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 8, each word backw sibon sunga ied iuq sillot ataccep           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 8, all backwards   ataccep sillot iuq ied sunga sibon           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 9, each word backw sunga ied iuq sillot ataccep                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 9, all backwards   ataccep sillot iuq ied sunga                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 10, each word back ied iuq sillot ataccep idnum                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 10, all backwards  idnum ataccep sillot iuq ied                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 11, each word back iuq sillot ataccep idnum anod                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 11, all backwards  anod idnum ataccep sillot iuq                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 12, each word back sillot ataccep idnum anod sibon              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 12, all backwards  sibon anod idnum ataccep sillot              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 13, each word back ataccep idnum anod sibon mecap               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 13, all backwards  mecap sibon anod idnum ataccep               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 1, each word ba ni oipicnirp tare mubrev te mubrev           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 1, all backward mubrev te mubrev tare oipicnirp ni           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 2, each word ba oipicnirp tare mubrev te mubrev              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 2, all backward mubrev te mubrev tare oipicnirp              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 3, each word ba tare mubrev te mubrev tare dupa              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 3, all backward dupa tare mubrev te mubrev tare              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 4, each word ba mubrev te mubrev tare dupa mued              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 4, all backward mued dupa tare mubrev te mubrev              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 5, each word ba te mubrev tare dupa mued te sued             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 5, all backward sued te mued dupa tare mubrev te             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 6, each word ba mubrev tare dupa mued te sued                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 6, all backward sued te mued dupa tare mubrev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 7, each word ba tare dupa mued te sued tare mubrev           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 7, all backward mubrev tare sued te mued dupa tare           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 8, each word ba dupa mued te sued tare mubrev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 8, all backward mubrev tare sued te mued dupa                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 9, each word ba mued te sued tare mubrev coh tare            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 9, all backward tare coh mubrev tare sued te mued            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 10, each word b te sued tare mubrev coh tare ni              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 10, all backwar ni tare coh mubrev tare sued te              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 11, each word b sued tare mubrev coh tare ni oipicnirp       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 11, all backwar oipicnirp ni tare coh mubrev tare sued       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 12, each word b tare mubrev coh tare ni oipicnirp            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 12, all backwar oipicnirp ni tare coh mubrev tare            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 13, each word b mubrev coh tare ni oipicnirp                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 13, all backwar oipicnirp ni tare coh mubrev                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 14, each word b coh tare ni oipicnirp dupa mued              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 14, all backwar mued dupa oipicnirp ni tare coh              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 15, each word b tare ni oipicnirp dupa mued ainmo            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 15, all backwar ainmo mued dupa oipicnirp ni tare            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 16, each word b ni oipicnirp dupa mued ainmo                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 16, all backwar ainmo mued dupa oipicnirp ni                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 17, each word b oipicnirp dupa mued ainmo rep                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 17, all backwar rep ainmo mued dupa oipicnirp                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 18, each word b dupa mued ainmo rep muspi atcaf              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 18, all backwar atcaf muspi rep ainmo mued dupa              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 19, each word b mued ainmo rep muspi atcaf tnus              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 19, all backwar tnus atcaf muspi rep ainmo mued              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 20, each word b ainmo rep muspi atcaf tnus te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 20, all backwar te tnus atcaf muspi rep ainmo                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 21, each word b rep muspi atcaf tnus te enis ospi            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 21, all backwar ospi enis te tnus atcaf muspi rep            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 22, each word b muspi atcaf tnus te enis ospi                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 22, all backwar ospi enis te tnus atcaf muspi                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 23, each word b atcaf tnus te enis ospi mutcaf               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 23, all backwar mutcaf ospi enis te tnus atcaf               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 24, each word b tnus te enis ospi mutcaf tse lihin           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 24, all backwar lihin tse mutcaf ospi enis te tnus           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 25, each word b te enis ospi mutcaf tse lihin                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 25, all backwar lihin tse mutcaf ospi enis te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 26, each word b enis ospi mutcaf tse lihin douq              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 26, all backwar douq lihin tse mutcaf ospi enis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 27, each word b ospi mutcaf tse lihin douq mutcaf            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 27, all backwar mutcaf douq lihin tse mutcaf ospi            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 28, each word b mutcaf tse lihin douq mutcaf                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 28, all backwar mutcaf douq lihin tse mutcaf                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+
+## Voynich B
+Pater noster 1, each word ba retap retson iuq se ni silec rutecifitcnas   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 1, all backward rutecifitcnas silec ni se iuq retson retap   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 2, each word ba retson iuq se ni silec rutecifitcnas         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 2, all backward rutecifitcnas silec ni se iuq retson         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 3, each word ba iuq se ni silec rutecifitcnas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 3, all backward rutecifitcnas silec ni se iuq                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 4, each word ba se ni silec rutecifitcnas nemon              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 4, all backward nemon rutecifitcnas silec ni se              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 5, each word ba ni silec rutecifitcnas nemon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 5, all backward nemon rutecifitcnas silec ni                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 6, each word ba silec rutecifitcnas nemon muut               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 6, all backward muut nemon rutecifitcnas silec               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 7, each word ba rutecifitcnas nemon muut tainevda            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 7, all backward tainevda muut nemon rutecifitcnas            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 8, each word ba nemon muut tainevda munger muut              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 8, all backward muut munger tainevda muut nemon              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 9, each word ba muut tainevda munger muut taif               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 9, all backward taif muut munger tainevda muut               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 10, each word b tainevda munger muut taif satnulov           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 10, all backwar satnulov taif muut munger tainevda           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 11, each word b munger muut taif satnulov aut                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 11, all backwar aut satnulov taif muut munger                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 12, each word b muut taif satnulov aut tucis                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 12, all backwar tucis aut satnulov taif muut                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 13, each word b taif satnulov aut tucis ni olec              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 13, all backwar olec ni tucis aut satnulov taif              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 14, each word b satnulov aut tucis ni olec te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 14, all backwar te olec ni tucis aut satnulov                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 15, each word b aut tucis ni olec te ni arret menap          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 15, all backwar menap arret ni te olec ni tucis aut          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 16, each word b tucis ni olec te ni arret menap              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 16, all backwar menap arret ni te olec ni tucis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 17, each word b ni olec te ni arret menap murtson            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 17, all backwar murtson menap arret ni te olec ni            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 18, each word b olec te ni arret menap murtson               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 18, all backwar murtson menap arret ni te olec               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 19, each word b te ni arret menap murtson munaiditoc         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 19, all backwar munaiditoc murtson menap arret ni te         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 20, each word b ni arret menap murtson munaiditoc            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 20, all backwar munaiditoc murtson menap arret ni            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 21, each word b arret menap murtson munaiditoc               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 21, all backwar munaiditoc murtson menap arret               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 22, each word b menap murtson munaiditoc ad                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 22, all backwar ad munaiditoc murtson menap                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 23, each word b murtson munaiditoc ad sibon                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 23, all backwar sibon ad munaiditoc murtson                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 24, each word b munaiditoc ad sibon eidoh te                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 24, all backwar te eidoh sibon ad munaiditoc                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 25, each word b ad sibon eidoh te ettimid sibon              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 25, all backwar sibon ettimid te eidoh sibon ad              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 26, each word b sibon eidoh te ettimid sibon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 26, all backwar sibon ettimid te eidoh sibon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 27, each word b eidoh te ettimid sibon atibed                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 27, all backwar atibed sibon ettimid te eidoh                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 28, each word b te ettimid sibon atibed artson               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 28, all backwar artson atibed sibon ettimid te               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 29, each word b ettimid sibon atibed artson                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 29, all backwar artson atibed sibon ettimid                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 30, each word b sibon atibed artson tucis te                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 30, all backwar te tucis artson atibed sibon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 31, each word b atibed artson tucis te son sumittimid        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 31, all backwar sumittimid son te tucis artson atibed        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 32, each word b artson tucis te son sumittimid               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 32, all backwar sumittimid son te tucis artson               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 33, each word b tucis te son sumittimid subirotibed          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 33, all backwar subirotibed sumittimid son te tucis          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 34, each word b te son sumittimid subirotibed                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 34, all backwar subirotibed sumittimid son te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 35, each word b son sumittimid subirotibed                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 35, all backwar subirotibed sumittimid son                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 36, each word b sumittimid subirotibed sirtson               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 36, all backwar sirtson subirotibed sumittimid               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 37, each word b subirotibed sirtson te en son                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 37, all backwar son en te sirtson subirotibed                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 38, each word b sirtson te en son sacudni ni menoitatpmet    spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 38, all backwar menoitatpmet ni sacudni son en te sirtson    spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 39, each word b te en son sacudni ni menoitatpmet            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 39, all backwar menoitatpmet ni sacudni son en te            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 40, each word b en son sacudni ni menoitatpmet               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 40, all backwar menoitatpmet ni sacudni son en               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 41, each word b son sacudni ni menoitatpmet                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 41, all backwar menoitatpmet ni sacudni son                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 42, each word b sacudni ni menoitatpmet des                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 42, all backwar des menoitatpmet ni sacudni                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 43, each word b ni menoitatpmet des arebil son               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 43, all backwar son arebil des menoitatpmet ni               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 44, each word b menoitatpmet des arebil son                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Pater noster 44, all backwar son arebil des menoitatpmet                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 1, each word backw eva airam aitarg anelp sunimod               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 1, all backwards   sunimod anelp aitarg airam eva               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 2, each word backw airam aitarg anelp sunimod mucet             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 2, all backwards   mucet sunimod anelp aitarg airam             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 3, each word backw aitarg anelp sunimod mucet atcideneb         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 3, all backwards   atcideneb mucet sunimod anelp aitarg         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 4, each word backw anelp sunimod mucet atcideneb                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 4, all backwards   atcideneb mucet sunimod anelp                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 5, each word backw sunimod mucet atcideneb ut ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 5, all backwards   ni ut atcideneb mucet sunimod                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 6, each word backw mucet atcideneb ut ni subireilum             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 6, all backwards   subireilum ni ut atcideneb mucet             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 7, each word backw atcideneb ut ni subireilum te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 7, all backwards   te subireilum ni ut atcideneb                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 8, each word backw ut ni subireilum te sutcideneb               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 8, all backwards   sutcideneb te subireilum ni ut               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 9, each word backw ni subireilum te sutcideneb                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 9, all backwards   sutcideneb te subireilum ni                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 10, each word back subireilum te sutcideneb sutcurf             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 10, all backwards  sutcurf sutcideneb te subireilum             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 11, each word back te sutcideneb sutcurf sirtnev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 11, all backwards  sirtnev sutcurf sutcideneb te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 12, each word back sutcideneb sutcurf sirtnev                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 12, all backwards  sirtnev sutcurf sutcideneb                   spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 13, each word back sutcurf sirtnev iut susei sutsirhc           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 13, all backwards  sutsirhc susei iut sirtnev sutcurf           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 14, each word back sirtnev iut susei sutsirhc nema              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Ave Maria 14, all backwards  nema sutsirhc susei iut sirtnev              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 1, each word ba airolg irtap te oilif te iutirips            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 1, all backward iutirips te oilif te irtap airolg            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 2, each word ba irtap te oilif te iutirips otcnas            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 2, all backward otcnas iutirips te oilif te irtap            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 3, each word ba te oilif te iutirips otcnas tucis            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 3, all backward tucis otcnas iutirips te oilif te            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 4, each word ba oilif te iutirips otcnas tucis               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 4, all backward tucis otcnas iutirips te oilif               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 5, each word ba te iutirips otcnas tucis tare                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 5, all backward tare tucis otcnas iutirips te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 6, each word ba iutirips otcnas tucis tare ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 6, all backward ni tare tucis otcnas iutirips                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 7, each word ba otcnas tucis tare ni oipicnirp               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 7, all backward oipicnirp ni tare tucis otcnas               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 8, each word ba tucis tare ni oipicnirp te cnun              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 8, all backward cnun te oipicnirp ni tare tucis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 9, each word ba tare ni oipicnirp te cnun te repmes          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 9, all backward repmes te cnun te oipicnirp ni tare          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 10, each word b ni oipicnirp te cnun te repmes               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 10, all backwar repmes te cnun te oipicnirp ni               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 11, each word b oipicnirp te cnun te repmes te               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 11, all backwar te repmes te cnun te oipicnirp               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 12, each word b te cnun te repmes te ni aluces               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 12, all backwar aluces ni te repmes te cnun te               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 13, each word b cnun te repmes te ni aluces muroluces        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 13, all backwar muroluces aluces ni te repmes te cnun        spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 14, each word b te repmes te ni aluces muroluces             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 14, all backwar muroluces aluces ni te repmes te             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 15, each word b repmes te ni aluces muroluces                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Gloria Patri 15, all backwar muroluces aluces ni te repmes                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 1, each word backwards oderc ni mued mertap metnetopinmo            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 1, all backwards       metnetopinmo mertap mued ni oderc            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 2, each word backwards ni mued mertap metnetopinmo                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 2, all backwards       metnetopinmo mertap mued ni                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 3, each word backwards mued mertap metnetopinmo merotaerc           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 3, all backwards       merotaerc metnetopinmo mertap mued           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 4, each word backwards mertap metnetopinmo merotaerc                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 4, all backwards       merotaerc metnetopinmo mertap                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 5, each word backwards metnetopinmo merotaerc ilec                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 5, all backwards       ilec merotaerc metnetopinmo                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 6, each word backwards merotaerc ilec te erret te ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 6, all backwards       ni te erret te ilec merotaerc                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 7, each word backwards ilec te erret te ni musei mutsirhc           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 7, all backwards       mutsirhc musei ni te erret te ilec           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 8, each word backwards te erret te ni musei mutsirhc                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 8, all backwards       mutsirhc musei ni te erret te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 9, each word backwards erret te ni musei mutsirhc muilif            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 9, all backwards       muilif mutsirhc musei ni te erret            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 10, each word backward te ni musei mutsirhc muilif suie             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 10, all backwards      suie muilif mutsirhc musei ni te             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 11, each word backward ni musei mutsirhc muilif suie                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 11, all backwards      suie muilif mutsirhc musei ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 12, each word backward musei mutsirhc muilif suie mucinu            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 12, all backwards      mucinu suie muilif mutsirhc musei            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 13, each word backward mutsirhc muilif suie mucinu                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 13, all backwards      mucinu suie muilif mutsirhc                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 14, each word backward muilif suie mucinu munimod murtson           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 14, all backwards      murtson munimod mucinu suie muilif           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 15, each word backward suie mucinu munimod murtson                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 15, all backwards      murtson munimod mucinu suie                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 16, each word backward mucinu munimod murtson iuq sutpecnoc         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 16, all backwards      sutpecnoc iuq murtson munimod mucinu         spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 17, each word backward munimod murtson iuq sutpecnoc                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 17, all backwards      sutpecnoc iuq murtson munimod                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 18, each word backward murtson iuq sutpecnoc tse ed                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 18, all backwards      ed tse sutpecnoc iuq murtson                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 19, each word backward iuq sutpecnoc tse ed utirips                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 19, all backwards      utirips ed tse sutpecnoc iuq                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 20, each word backward sutpecnoc tse ed utirips otcnas              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 20, all backwards      otcnas utirips ed tse sutpecnoc              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 21, each word backward tse ed utirips otcnas sutan xe               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 21, all backwards      xe sutan otcnas utirips ed tse               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 22, each word backward ed utirips otcnas sutan xe airam             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 22, all backwards      airam xe sutan otcnas utirips ed             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 23, each word backward utirips otcnas sutan xe airam                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 23, all backwards      airam xe sutan otcnas utirips                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 24, each word backward otcnas sutan xe airam enigriv                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 24, all backwards      enigriv airam xe sutan otcnas                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 25, each word backward sutan xe airam enigriv sussap                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 25, all backwards      sussap enigriv airam xe sutan                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 26, each word backward xe airam enigriv sussap bus oitnop           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 26, all backwards      oitnop bus sussap enigriv airam xe           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 27, each word backward airam enigriv sussap bus oitnop              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 27, all backwards      oitnop bus sussap enigriv airam              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 28, each word backward enigriv sussap bus oitnop otalip             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 28, all backwards      otalip oitnop bus sussap enigriv             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 29, each word backward sussap bus oitnop otalip suxificurc          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 29, all backwards      suxificurc otalip oitnop bus sussap          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 30, each word backward bus oitnop otalip suxificurc                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 30, all backwards      suxificurc otalip oitnop bus                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 31, each word backward oitnop otalip suxificurc suutrom             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 31, all backwards      suutrom suxificurc otalip oitnop             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 32, each word backward otalip suxificurc suutrom te                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 32, all backwards      te suutrom suxificurc otalip                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 33, each word backward suxificurc suutrom te sutlupes               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 33, all backwards      sutlupes te suutrom suxificurc               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 34, each word backward suutrom te sutlupes tidnecsed                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 34, all backwards      tidnecsed sutlupes te suutrom                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 35, each word backward te sutlupes tidnecsed da sorefni             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 35, all backwards      sorefni da tidnecsed sutlupes te             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 36, each word backward sutlupes tidnecsed da sorefni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 36, all backwards      sorefni da tidnecsed sutlupes                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 37, each word backward tidnecsed da sorefni aitret                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 37, all backwards      aitret sorefni da tidnecsed                  spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 38, each word backward da sorefni aitret eid tixerruser             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 38, all backwards      tixerruser eid aitret sorefni da             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 39, each word backward sorefni aitret eid tixerruser                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 39, all backwards      tixerruser eid aitret sorefni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 40, each word backward aitret eid tixerruser a siutrom              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Credo 40, all backwards      siutrom a tixerruser eid aitret              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 1, each word backwar sutcnas sutcnas sutcnas sunimod              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 1, all backwards     sunimod sutcnas sutcnas sutcnas              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 2, each word backwar sutcnas sutcnas sunimod sued                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 2, all backwards     sued sunimod sutcnas sutcnas                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 3, each word backwar sutcnas sunimod sued htoabas                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 3, all backwards     htoabas sued sunimod sutcnas                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 4, each word backwar sunimod sued htoabas inelp tnus              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 4, all backwards     tnus inelp htoabas sued sunimod              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 5, each word backwar sued htoabas inelp tnus ilec                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 5, all backwards     ilec tnus inelp htoabas sued                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 6, each word backwar htoabas inelp tnus ilec te arret             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 6, all backwards     arret te ilec tnus inelp htoabas             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 7, each word backwar inelp tnus ilec te arret airolg              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 7, all backwards     airolg arret te ilec tnus inelp              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 8, each word backwar tnus ilec te arret airolg aut                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 8, all backwards     aut airolg arret te ilec tnus                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 9, each word backwar ilec te arret airolg aut annaso              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 9, all backwards     annaso aut airolg arret te ilec              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 10, each word backwa te arret airolg aut annaso ni                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 10, all backwards    ni annaso aut airolg arret te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 11, each word backwa arret airolg aut annaso ni sislecxe          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 11, all backwards    sislecxe ni annaso aut airolg arret          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 12, each word backwa airolg aut annaso ni sislecxe                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 12, all backwards    sislecxe ni annaso aut airolg                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 13, each word backwa aut annaso ni sislecxe sutcideneb            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 13, all backwards    sutcideneb sislecxe ni annaso aut            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 14, each word backwa annaso ni sislecxe sutcideneb                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 14, all backwards    sutcideneb sislecxe ni annaso                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 15, each word backwa ni sislecxe sutcideneb iuq tinev             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 15, all backwards    tinev iuq sutcideneb sislecxe ni             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 16, each word backwa sislecxe sutcideneb iuq tinev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 16, all backwards    tinev iuq sutcideneb sislecxe                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 17, each word backwa sutcideneb iuq tinev ni enimon               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 17, all backwards    enimon ni tinev iuq sutcideneb               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 18, each word backwa iuq tinev ni enimon inimod annaso            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 18, all backwards    annaso inimod enimon ni tinev iuq            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 19, each word backwa tinev ni enimon inimod annaso                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 19, all backwards    annaso inimod enimon ni tinev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 20, each word backwa ni enimon inimod annaso ni sislecxe          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 20, all backwards    sislecxe ni annaso inimod enimon ni          spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 21, each word backwa enimon inimod annaso ni sislecxe             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Sanctus 21, all backwards    sislecxe ni annaso inimod enimon             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 1, each word backw sunga ied iuq sillot ataccep                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 1, all backwards   ataccep sillot iuq ied sunga                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 2, each word backw ied iuq sillot ataccep idnum                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 2, all backwards   idnum ataccep sillot iuq ied                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 3, each word backw iuq sillot ataccep idnum ereresim            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 3, all backwards   ereresim idnum ataccep sillot iuq            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 4, each word backw sillot ataccep idnum ereresim                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 4, all backwards   ereresim idnum ataccep sillot                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 5, each word backw ataccep idnum ereresim sibon                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 5, all backwards   sibon ereresim idnum ataccep                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 6, each word backw idnum ereresim sibon sunga ied               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 6, all backwards   ied sunga sibon ereresim idnum               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 7, each word backw ereresim sibon sunga ied iuq                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 7, all backwards   iuq ied sunga sibon ereresim                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 8, each word backw sibon sunga ied iuq sillot ataccep           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 8, all backwards   ataccep sillot iuq ied sunga sibon           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 9, each word backw sunga ied iuq sillot ataccep                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 9, all backwards   ataccep sillot iuq ied sunga                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 10, each word back ied iuq sillot ataccep idnum                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 10, all backwards  idnum ataccep sillot iuq ied                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 11, each word back iuq sillot ataccep idnum anod                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 11, all backwards  anod idnum ataccep sillot iuq                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 12, each word back sillot ataccep idnum anod sibon              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 12, all backwards  sibon anod idnum ataccep sillot              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 13, each word back ataccep idnum anod sibon mecap               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+Agnus Dei 13, all backwards  mecap sibon anod idnum ataccep               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 1, each word ba ni oipicnirp tare mubrev te mubrev           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 1, all backward mubrev te mubrev tare oipicnirp ni           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 2, each word ba oipicnirp tare mubrev te mubrev              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 2, all backward mubrev te mubrev tare oipicnirp              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 3, each word ba tare mubrev te mubrev tare dupa              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 3, all backward dupa tare mubrev te mubrev tare              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 4, each word ba mubrev te mubrev tare dupa mued              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 4, all backward mued dupa tare mubrev te mubrev              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 5, each word ba te mubrev tare dupa mued te sued             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 5, all backward sued te mued dupa tare mubrev te             spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 6, each word ba mubrev tare dupa mued te sued                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 6, all backward sued te mued dupa tare mubrev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 7, each word ba tare dupa mued te sued tare mubrev           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 7, all backward mubrev tare sued te mued dupa tare           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 8, each word ba dupa mued te sued tare mubrev                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 8, all backward mubrev tare sued te mued dupa                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 9, each word ba mued te sued tare mubrev coh tare            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 9, all backward tare coh mubrev tare sued te mued            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 10, each word b te sued tare mubrev coh tare ni              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 10, all backwar ni tare coh mubrev tare sued te              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 11, each word b sued tare mubrev coh tare ni oipicnirp       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 11, all backwar oipicnirp ni tare coh mubrev tare sued       spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 12, each word b tare mubrev coh tare ni oipicnirp            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 12, all backwar oipicnirp ni tare coh mubrev tare            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 13, each word b mubrev coh tare ni oipicnirp                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 13, all backwar oipicnirp ni tare coh mubrev                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 14, each word b coh tare ni oipicnirp dupa mued              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 14, all backwar mued dupa oipicnirp ni tare coh              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 15, each word b tare ni oipicnirp dupa mued ainmo            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 15, all backwar ainmo mued dupa oipicnirp ni tare            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 16, each word b ni oipicnirp dupa mued ainmo                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 16, all backwar ainmo mued dupa oipicnirp ni                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 17, each word b oipicnirp dupa mued ainmo rep                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 17, all backwar rep ainmo mued dupa oipicnirp                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 18, each word b dupa mued ainmo rep muspi atcaf              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 18, all backwar atcaf muspi rep ainmo mued dupa              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 19, each word b mued ainmo rep muspi atcaf tnus              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 19, all backwar tnus atcaf muspi rep ainmo mued              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 20, each word b ainmo rep muspi atcaf tnus te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 20, all backwar te tnus atcaf muspi rep ainmo                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 21, each word b rep muspi atcaf tnus te enis ospi            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 21, all backwar ospi enis te tnus atcaf muspi rep            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 22, each word b muspi atcaf tnus te enis ospi                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 22, all backwar ospi enis te tnus atcaf muspi                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 23, each word b atcaf tnus te enis ospi mutcaf               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 23, all backwar mutcaf ospi enis te tnus atcaf               spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 24, each word b tnus te enis ospi mutcaf tse lihin           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 24, all backwar lihin tse mutcaf ospi enis te tnus           spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 25, each word b te enis ospi mutcaf tse lihin                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 25, all backwar lihin tse mutcaf ospi enis te                spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 26, each word b enis ospi mutcaf tse lihin douq              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 26, all backwar douq lihin tse mutcaf ospi enis              spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 27, each word b ospi mutcaf tse lihin douq mutcaf            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 27, all backwar mutcaf douq lihin tse mutcaf ospi            spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.0
+In principio 28, each word b mutcaf tse lihin douq mutcaf                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.2
+In principio 28, all backwar mutcaf douq lihin tse mutcaf                 spaces strict    0/   0.0 loose    0/   0.0   no spaces strict    0/   0.0 loose    0/   0.2
