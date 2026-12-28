@@ -17,6 +17,8 @@ left, for every step. A spell planted into a line, written with step 3, is found
 PYTHONPATH=. python3 spell_isomorphs.py turning > spell_isomorphs_turning.out
 "turning words": the same, but the shift moves on once per Voynich word (the ending hands the shift to the next word), not per sign.
 PYTHONPATH=. python3 spell_isomorphs.py turning words > spell_isomorphs_turning_words.out
+"merged": the free variants of the Voynich (k/t, ch/sh, p/f, e-runs, i-runs) counted as one sign, so that a letter may be written either way.
+PYTHONPATH=. python3 spell_isomorphs.py merged > spell_isomorphs_merged.out (and with prayers > spell_isomorphs_prayers_merged.out)
 "prayers": instead of the spells, every stretch of FRAGMENT letters (starting at a word) of the common Latin prayers a book of charms carries
 (Pater noster, Ave Maria, Gloria Patri, Credo, Sanctus, Agnus Dei, the start of John); combines with units / turning / words.
 PYTHONPATH=. python3 spell_isomorphs.py prayers > spell_isomorphs_prayers.out (… prayers turning [words] > spell_isomorphs_prayers_turning[_words].out)"""
@@ -31,6 +33,7 @@ import numpy as np
 from far_phrases import hands
 from couples import units
 from free_spellings import one_sign
+from choice_memory import VOYNICH_SAME, kind
 from page_turn import RING, signs
 
 SPELLS = Path(__file__).parent / "data/spells/charms.tsv"
@@ -52,7 +55,12 @@ PRAYERS = {
     "In principio": "in principio erat verbum et verbum erat apud deum et deus erat verbum hoc erat in principio apud deum omnia per ipsum "
                     "facta sunt et sine ipso factum est nihil quod factum est",
 }
-PIECES = units if "units" in sys.argv else one_sign  # what one letter of the spell is written as
+def merged(word):
+    """the free variants written alike (k = t, sh = ch, p = f, e-runs and i-runs one sign): a letter may take any of its spellings"""
+    return kind(one_sign(word), VOYNICH_SAME)
+
+
+PIECES = units if "units" in sys.argv else merged if "merged" in sys.argv else one_sign  # what one letter of the spell is written as
 BY_WORD = "words" in sys.argv  # turning: the shift moves on per word, not per sign
 
 
