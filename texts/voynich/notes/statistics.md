@@ -251,6 +251,7 @@ ar and or seldom end a line, as a connective would. They do not join look-alike 
 
 ## Word boundaries and language fits, in short (details in chinese_facts.md)  
 - The last sign of a word predicts the first sign of the next by +0.178 bits above shuffled order; Tibetan syllables +0.123, Latin words +0.037, Chinese read in Hakka +0.011. Within the line only.  
+- All four edge pairs of two neighbouring words (probes/word_edges.py, millibits above the words dealt inside the line; last→first / first→last / first→first / last→last): Currier A 130 / 2 / 40 / 6, B 239 / 2 / 57 / 9; Latin 23 / 33 / 23 / 50, Bavarian 44 / 51 / 41 / 62, German recipes 111 / 90 / 109 / 101 (lines of 10 words). The languages tie every edge, most of all ending to ending (agreement); the Voynich ties only across the space, and the start of a word knows nothing about the end of the next. With each word reversed the Voynich tie would sit at first→last.  
 - A one-unit-one-letter key fitted on odd pages and judged on even pages (probes/key_fit.py) identifies every disguised calibration text, but for the Voynich no language wins: Latin, Arabic, Hebrew and five Chinese readings lie within 0.25 bits, and the best leaves 1.26 bits unexplained. Simple substitution into any tested language does not fit; the row's profile looks like the alphabetic texts, not like Chinese.  
 - Under the Chinese key no two-word Chinese term occurs (主治, 北斗, 太陽 … 0-5 times).  
 
