@@ -18,7 +18,10 @@ neighbouring places (counted among the ring signs of the word, from the start an
 Beside it Latin, German and Bavarian as written and with a step of 1, 2 and 5 a letter. PYTHONPATH=. python3 page_turn.py inside > page_turn_inside.out
 "markers": the key moves only at certain signs (an e, an i, a gallows, a bench …). Then the ring signs after such a sign are spread like the ring signs
 at the same places of words without it, turned by the step. For every sign: the turn that makes the two spreads most alike. Beside it Latin and
-German where the letters after E (or after S) are moved on by 3. PYTHONPATH=. python3 page_turn.py markers > page_turn_markers.out"""
+German where the letters after E (or after S) are moved on by 3. PYTHONPATH=. python3 page_turn.py markers > page_turn_markers.out
+"alberti": o as Alberti's index (night shift 2026-12-28): the sign after a word's first o sets the ring anew for the rest of the word. For every
+indicator: the turn that makes the ring signs after o + indicator most like the same places in words without o. Check: the same words with the
+signs after o + indicator really turned by the indicator's ring place. PYTHONPATH=. python3 page_turn.py alberti > page_turn_alberti.out"""
 import random
 from collections import Counter
 from itertools import combinations
@@ -33,6 +36,7 @@ RING = "oldrkmptsnycq"
 BASE = {"f": "p", "C": "c", "S": "s", "T": "t", "K": "k", "P": "p", "F": "p"}
 NEAR = 3
 SEED, FEWEST_WORDS, EXAMPLES = 1, 60, 8
+SKIP = -1  # after_marker: leave the word out
 
 
 def signs(word):
@@ -205,11 +209,17 @@ def by_inside():
             inside_report(f"{language}, step {step}", [tuple(((FULL.index(x) + step * i) % len(FULL), False) for i, x in enumerate(w)) for w in plain], len(FULL))
 
 
-def after_marker(words, is_marker, size):
-    """(ring places after the first marker, the same places in words without one) as counts"""
+def first_marker(is_marker):
+    return lambda w: next((i for i, x in enumerate(w) if is_marker(x)), None)
+
+
+def after_marker(words, find, size):
+    """(ring places after the place find(w) gives, the same places in words where it gives None) as counts; SKIP leaves a word out"""
     after, places, plain = Counter(), Counter(), {}
     for w in words:
-        j = next((i for i, x in enumerate(w) if is_marker(x)), None)
+        j = find(w)
+        if j == SKIP:
+            continue
         if j is None:
             for i, (x, _) in enumerate(w):
                 if isinstance(x, int):
@@ -225,10 +235,10 @@ def after_marker(words, is_marker, size):
     return after, without
 
 
-def marker_report(name, words, markers, size):
+def marker_report(name, words, markers, size, finder=first_marker):
     out = []
     for label, is_marker in markers.items():
-        after, without = after_marker(words, is_marker, size)
+        after, without = after_marker(words, finder(is_marker), size)
         if after.total() < 200 or not without:
             continue
         scores = [likeness(without, Counter({(x - k) % size: n for x, n in after.items()})) for k in range(size)]
@@ -259,5 +269,32 @@ def by_markers():
             marker_report(f"{language}, after {moving} +3", [moved(w) for w in plain], {moving: lambda s, m=moving: s == (FULL.index(m), False)}, len(FULL))
 
 
+def alberti_indicator(is_indicator):
+    """the place of the sign after the word's first o, if is_indicator(that sign); None for words without o; SKIP for other indicators"""
+    def find(w):
+        j = next((i for i, x in enumerate(w) if x == (0, False)), None)
+        if j is None:
+            return None
+        return j + 1 if j + 1 < len(w) and is_indicator(w[j + 1]) else SKIP
+    return find
+
+
+def alberti_enciphered(w):
+    """the ring signs after o + indicator turned by the indicator's ring place"""
+    j = next((i for i, x in enumerate(w) if x == (0, False)), None)
+    if j is None or j + 1 >= len(w) or not isinstance(w[j + 1][0], int):
+        return w
+    return w[:j + 2] + turned(w[j + 2:], w[j + 1][0])
+
+
+def by_alberti():
+    print("best turn of the ring signs after o + indicator (likeness unturned → turned), against the same places in words without o")
+    indicators = {RING[p] + ("'" if mark else ""): (lambda s, p=p, mark=mark: s == (p, mark)) for p in range(1, len(RING)) for mark in (False, True)}
+    for hand in "AB":
+        words = [signs(w) for (folio, _), ws in LINES.items() if LANGUAGE.get(folio) == hand for w in ws]
+        marker_report(f"Voynich {hand}", words, indicators, len(RING), alberti_indicator)
+        marker_report(f"check: {hand} turned by the indicator", [alberti_enciphered(w) for w in words], indicators, len(RING), alberti_indicator)
+
+
 if __name__ == "__main__":
-    by_markers() if "markers" in sys.argv else by_inside() if "inside" in sys.argv else by_word() if "words" in sys.argv else by_line() if "lines" in sys.argv else by_page()
+    by_alberti() if "alberti" in sys.argv else by_markers() if "markers" in sys.argv else by_inside() if "inside" in sys.argv else by_word() if "words" in sys.argv else by_line() if "lines" in sys.argv else by_page()

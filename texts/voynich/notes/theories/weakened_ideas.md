@@ -1169,3 +1169,12 @@ Test: `probes/page_joint.py` (+ .out). Bits the ending tells about the next firs
 Result: Currier A 663 against 723 dealt (all 50 deals as high), B 461 against 465 (44 of 50). Below chance: the page habits spread by the dealing, nothing of a rule of its own.  
 Weakened: a joint rule or key that changes from page to page. The same table of ending → next start holds on every page; only how often each ending and start are used changes (the page lean).  
 
+## o as Alberti's index: the sign after o sets the ring anew (2026-12-28, night shift)  
+Idea (open since "one gap = one letter"): as on Alberti's disk, o 󿐔 is a signal and the sign right after it gives the new setting of the ring for the rest of the word (ol 󿐔󿐚, ok 󿐔󿐢, ot 󿐔󿐣 …).  
+Test: `probes/page_turn.py alberti` → page_turn_alberti.out. For every indicator, the turn that makes the ring signs after o + indicator most like the same places in words without o.  
+- Check: the same words with the rest really turned by the indicator's ring place. The test finds each planted turn (B: l 1, d 2, k 4, t 7; r and p one place off; A the same plus its own offset).  
+- Voynich B: no turn after l, d, k, t; r −1 and p +1 with small gains (0.71→0.75, 0.76→0.82).  
+- Voynich A: one and the same small turn (+1) after l, r, p and t, k +4. A turn of +1 for every indicator is no key: the words after o end in -y 󿐗 more often than words without o end in -n 󿐁, and n → y is one place on the ring.  
+
+Weakened: o as an index whose next sign resets the ring, with a step by ring place or by any table (every indicator would need its own turn).  
+
