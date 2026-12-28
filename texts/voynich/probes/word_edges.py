@@ -14,7 +14,11 @@ last i -> last i+1 with the first sign of word i+1 held).
 (autokey), and only over the space (the first letter of a word moved by the last plain letter of the word before).
 "chinese": Chinese syllables (Journey to the West) in Min, Wu, Hakka, Cantonese and Tang readings, and Tibetan syllables, as words;
 with "shifted" too, the Chinese readings enciphered with the same three carried shifts as "planted" (user's choice).
-usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted]] > word_edges[_mode].out"""
+"chinese marks": the Chinese readings with a front piece (one of MARKS, chosen by the last letter of the word before through a fixed dealt
+table) put before each syllable, alone and together with the shift by the plain letter before (user's choice).
+"ring": do the joints of the Voynich follow the f57v ring? For ending and next first sign that are both ring signs, the excess over chance by
+their distance on the ring (next minus last, 13 places), and how much one distance stands out, against rings dealt again (RINGS).
+usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted|marks]|ring] > word_edges[_mode].out"""
 import random
 import sys
 from collections import Counter
@@ -27,6 +31,8 @@ from place_tables import bits
 SEED, DEALS, LINE = 1, 10, 10
 SHOWN, COMMON = 12, 30  # examples: how many pairs, and how often a pair must occur
 CHINESE_BOOK = "西遊記"
+MARKS = ("Q", "O", "Y", "")  # front pieces like qo-, o-, y- and none
+RINGS = 1000
 EDGES = {"first": lambda w: w[0], "last": lambda w: w[-1]}
 PAIRS = [("last", "first"), ("first", "last"), ("first", "first"), ("last", "last")]
 WRITINGS = {"as written": lambda line: line, "each word backwards": lambda line: [w[::-1] for w in line], "line backwards": lambda line: line[::-1]}
@@ -138,6 +144,56 @@ def planted(rng):
     table(with_shifts("Latin", cut(LANGUAGES["Latin"])), rng)
 
 
+def marked(lines, rng):
+    letters = sorted({x for line in lines for w in line for x in w})
+    choice = {x: rng.choice(MARKS) for x in letters}
+    return [[w if k == 0 else choice[line[k - 1][-1]] + w for k, w in enumerate(line)] for line in lines]
+
+
+def ring_joints():
+    from page_turn import RING, signs
+    out = Counter()
+    for lines in hands().values():
+        for line in lines.values():
+            ends = [signs(w) for w in line if one_sign(w)]
+            for a, b in zip(ends, ends[1:]):
+                if a and b and isinstance(a[-1][0], int) and isinstance(b[0][0], int):
+                    out[(RING[a[-1][0]], RING[b[0][0]])] += 1
+    return out, len(RING)
+
+
+def standing_out(pairs, place, size):
+    """excess over chance by ring distance; share of the positive excess held by the best distance"""
+    n = sum(pairs.values())
+    lasts, firsts = Counter(), Counter()
+    for (a, b), c in pairs.items():
+        lasts[a] += c
+        firsts[b] += c
+    excess = Counter()
+    for a in lasts:
+        for b in firsts:
+            excess[(place[b] - place[a]) % size] += pairs[(a, b)] - lasts[a] * firsts[b] / n
+    positive = sum(v for v in excess.values() if v > 0)
+    return excess, max(excess.values()) / positive
+
+
+def ring(rng):
+    from page_turn import RING
+    pairs, size = ring_joints()
+    excess, share = standing_out(pairs, {x: i for i, x in enumerate(RING)}, size)
+    print(f"joints between two ring signs (both hands): {sum(pairs.values())}; excess over chance by distance on the ring (next - last):")
+    print("  ".join(f"{d}: {excess[d]:+.0f}" for d in range(size)))
+    dealt = []
+    for _ in range(RINGS):
+        order = rng.sample(RING, len(RING))
+        dealt.append(standing_out(pairs, {x: i for i, x in enumerate(order)}, size)[1])
+    print(f"best distance holds {share:.2f} of the positive excess; dealt rings as high or higher: {sum(d >= share for d in dealt)} of {RINGS}"
+          f" (median {sorted(dealt)[RINGS // 2]:.2f})")
+    for d in sorted(excess, key=excess.get, reverse=True)[:3]:
+        top = sorted(((pairs[(a, b)], a, b) for a, b in pairs if (RING.index(b) - RING.index(a)) % size == d), reverse=True)[:6]
+        print(f"distance {d}: " + ", ".join(f"-{a}|{b}- {c}" for c, a, b in top))
+
+
 def chinese(rng):
     from chinese_varieties import CORE, readings
     from entropy_languages import CHINESE, han, tibetan
@@ -146,8 +202,12 @@ def chinese(rng):
     for name, source in CORE.items():
         known = readings(source)
         lines = cut([known[c] for c in text if c in known])
-        texts |= with_shifts(name, lines) if "shifted" in sys.argv else {f"{name} ({CHINESE_BOOK})": lines}
-    if "shifted" not in sys.argv:
+        if "marks" in sys.argv:
+            texts |= {name: lines, f"{name}, front piece": marked(lines, rng),
+                      f"{name}, front piece + shift": marked(enciphered(lines, "plain letter before"), rng)}
+        else:
+            texts |= with_shifts(name, lines) if "shifted" in sys.argv else {f"{name} ({CHINESE_BOOK})": lines}
+    if "shifted" not in sys.argv and "marks" not in sys.argv:
         texts["Tibetan syllables"] = cut("".join(tibetan()).split())
     table(texts, rng)
 
@@ -160,6 +220,8 @@ def main():
         return second(rng)
     if "planted" in sys.argv:
         return planted(rng)
+    if "ring" in sys.argv:
+        return ring(rng)
     if "chinese" in sys.argv:
         return chinese(rng)
     table(voynich() | {name: cut(words) for name, words in LANGUAGES.items()}, rng)

@@ -1126,3 +1126,10 @@ Idea: each letter becomes a word from a table, and the table moves on by one wit
 Test: `probes/place_tables.py` (+ .out). Bits that (place mod N, N = 2 to 8) tell about first sign, last sign and word of the inner words (first and last word left out), counted from the line's start and from its end, above the same words dealt inside their line. Check: the same lines with each inner word turned on the ring by place mod 3 give 700 to 1,100 millibits at N = 3 and 6 (z up to 2,700), little elsewhere.  
 Result: no N stands out in A or B. The first sign from the start gains a few millibits that grow steadily with N (A 1.7 at N = 2 to 16.8 at N = 8, B 2.4 to 10.1): the known drift of the first sign along the line, not a cycle. Last sign and whole word near zero; counted from the end nothing.  
 Weakened: a table or shift that turns once per word and comes back after 2 to 8 words.  
+
+## The joint between two words is a step along the f57v ring (user's choice, 2026-12-28, night shift)  
+Idea: the ending of a word and the first sign of the next stand a fixed number of ring places apart, a shift carried over the space.  
+Test: `probes/word_edges.py ring` (+ `word_edges_ring.out`). The 28,225 joints where both signs are on the 13-place ring, excess over chance by distance (next − last), and how much of the excess the best distance holds, against 1,000 rings dealt again.  
+Result: distance 2 holds most (+1,789: -y 󿐗 | q- 󿐝 3,454 times, -n 󿐁 | ch- 󿐌󿐏 1,288), then 4 and 10 (+573 each), but the best distance holds 0.54 of the excess and 428 of 1,000 dealt rings hold as much (median 0.52). The two big pairs happen to be two places apart; the rest of the joints do not follow the ring.  
+Weakened: the joint as a ring step. What stays: the joint is real and strong (notes/statistics.md, word edges), only not along this ring.  
+

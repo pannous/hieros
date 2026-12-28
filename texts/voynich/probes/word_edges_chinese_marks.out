@@ -1,0 +1,46 @@
+millibits above the same words dealt inside the line; columns: last i -> first i+1  first i -> last i+1  first i -> first i+1  last i -> last i+1
+Min (Taiwan), as written                      10.1     14.8     18.9      8.2
+Min (Taiwan), each word backwards             14.8     10.2      8.0     19.0
+Min (Taiwan), line backwards                  14.6     10.1     19.0      8.3
+Min (Taiwan), front piece, as written       1628.3    -11.2    126.8      8.4
+Min (Taiwan), front piece, each word backwards   -10.7   1628.4      8.2    126.8
+Min (Taiwan), front piece, line backwards    -11.0   1628.4    126.7      8.2
+Min (Taiwan), front piece + shift, as written  1785.8    -19.7     11.2     21.7
+Min (Taiwan), front piece + shift, each word backwards   -19.9   1785.9     21.7     11.2
+Min (Taiwan), front piece + shift, line backwards   -20.0   1786.3     11.6     21.7
+Wu (Shanghai), as written                      9.1     13.5     34.5      4.2
+Wu (Shanghai), each word backwards            13.3      8.9      4.2     34.4
+Wu (Shanghai), line backwards                 13.4      9.0     34.2      4.2
+Wu (Shanghai), front piece, as written      1633.6    -13.8    112.4      4.3
+Wu (Shanghai), front piece, each word backwards   -14.1   1633.1      4.2    112.4
+Wu (Shanghai), front piece, line backwards   -13.8   1632.9    112.4      4.3
+Wu (Shanghai), front piece + shift, as written  1922.3    -19.5     27.7     31.8
+Wu (Shanghai), front piece + shift, each word backwards   -20.5   1922.1     31.7     27.9
+Wu (Shanghai), front piece + shift, line backwards   -19.6   1922.0     27.7     31.6
+Hakka (Meixian, 1900s), as written             8.7      9.1     11.8     10.1
+Hakka (Meixian, 1900s), each word backwards     9.2      8.7      9.8     11.7
+Hakka (Meixian, 1900s), line backwards         9.2      8.7     11.9      9.8
+Hakka (Meixian, 1900s), front piece, as written  1490.4     -9.5     19.7     10.0
+Hakka (Meixian, 1900s), front piece, each word backwards    -9.5   1490.0     10.0     20.0
+Hakka (Meixian, 1900s), front piece, line backwards    -9.6   1490.1     19.8      9.9
+Hakka (Meixian, 1900s), front piece + shift, as written  1754.6    -19.1      5.9     20.9
+Hakka (Meixian, 1900s), front piece + shift, each word backwards   -19.4   1755.0     21.3      6.3
+Hakka (Meixian, 1900s), front piece + shift, line backwards   -19.5   1754.5      5.9     21.4
+Cantonese, as written                          9.6     14.5     23.6      8.6
+Cantonese, each word backwards                14.4      9.4      8.5     23.8
+Cantonese, line backwards                     14.5      9.4     23.5      8.4
+Cantonese, front piece, as written          1732.9    -15.9     19.3      8.4
+Cantonese, front piece, each word backwards   -15.4   1732.3      8.5     19.6
+Cantonese, front piece, line backwards       -16.5   1732.9     19.7      8.5
+Cantonese, front piece + shift, as written  1983.3    -18.9     18.3     23.4
+Cantonese, front piece + shift, each word backwards   -18.6   1982.8     23.7     18.2
+Cantonese, front piece + shift, line backwards   -18.7   1984.1     18.4     23.9
+Tang, as written                              21.0     25.4     43.0     14.7
+Tang, each word backwards                     25.4     21.1     14.6     43.0
+Tang, line backwards                          25.1     21.0     43.2     14.6
+Tang, front piece, as written               1968.0    -11.5     76.7     14.8
+Tang, front piece, each word backwards       -10.5   1966.8     14.8     76.2
+Tang, front piece, line backwards            -10.1   1967.1     76.5     14.7
+Tang, front piece + shift, as written       1871.2    -12.9     18.0     69.5
+Tang, front piece + shift, each word backwards   -11.7   1870.1     69.5     18.7
+Tang, front piece + shift, line backwards    -12.2   1870.5     18.5     69.6
