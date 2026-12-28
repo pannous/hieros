@@ -1,0 +1,13 @@
+millibits above the same words dealt inside the line; columns: last i -> first i+1  first i -> last i+1  first i -> first i+1  last i -> last i+1
+Latin, as written                             23.3     33.3     22.2     49.8
+Latin, each word backwards                    33.3     23.3     49.8     22.3
+Latin, line backwards                         33.3     23.4     22.5     49.6
+Latin, shift by the plain letter before, as written   234.7      6.2     13.8     57.8
+Latin, shift by the plain letter before, each word backwards     6.2    234.7     58.0     13.7
+Latin, shift by the plain letter before, line backwards     6.2    234.6     13.7     57.8
+Latin, shift by the cipher letter before, as written   649.2     -4.8      6.5    111.1
+Latin, shift by the cipher letter before, each word backwards    -5.0    648.8    111.1      6.3
+Latin, shift by the cipher letter before, line backwards    -5.1    649.0      6.3    111.0
+Latin, shift only over the space, as written   595.7      1.8     13.8     51.8
+Latin, shift only over the space, each word backwards     1.7    595.8     52.2     13.9
+Latin, shift only over the space, line backwards     1.7    595.6     13.8     51.9
