@@ -19,6 +19,8 @@ table) put before each syllable, alone and together with the shift by the plain 
 "chinese soft": the front piece follows the table only in a share of the words (SHARES), else it is free (user's choice).
 "chinese fitted": the Voynich's own lean planted: the Chinese final letters matched to the Voynich endings by rank of frequency, and each
 front piece (qo-, o-, y-, other) drawn from what the Voynich puts after that ending (user's choice).
+"chinese both": as "fitted", but the front piece drawn from what the Voynich puts between that ending before and the word's own
+ending: a word shaped from both sides (2026-12-28).
 "ring": do the joints of the Voynich follow the f57v ring? For ending and next first sign that are both ring signs, the excess over chance by
 their distance on the ring (next minus last, 13 places), and how much one distance stands out, against rings dealt again (RINGS).
 usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted|marks]|ring] > word_edges[_mode].out"""
@@ -160,22 +162,27 @@ def front(word):
     return next((mark for eva_mark, mark in FRONTS if word.startswith(eva_mark) and len(word) > len(eva_mark)), "")
 
 
-def voynich_lean():
-    """ending (last sign) -> Counter of the front piece of the next word, and the endings by frequency"""
+def voynich_lean(both):
+    """(ending before[, own ending]) -> Counter of the front piece, and the endings by frequency"""
     lean, endings = {}, Counter()
     for line in (l for lines in hands().values() for l in lines.values()):
         for a, b in zip(line, line[1:]):
-            lean.setdefault(one_sign(a)[-1], Counter())[front(b)] += 1
+            key = (one_sign(a)[-1], one_sign(b)[-1]) if both else (one_sign(a)[-1],)
+            lean.setdefault(key, Counter())[front(b)] += 1
             endings[one_sign(a)[-1]] += 1
     return lean, [e for e, _ in endings.most_common()]
 
 
-def fitted(lines, rng):
-    lean, endings = voynich_lean()
+def fitted(lines, rng, both=False):
+    lean, endings = voynich_lean(both)
     finals = [x for x, _ in Counter(w[-1] for line in lines for w in line).most_common()]
     matched = {x: endings[min(i, len(endings) - 1)] for i, x in enumerate(finals)}
-    draw = lambda before: rng.choices(list(lean[matched[before]]), weights=list(lean[matched[before]].values()))[0]
-    return [[w if k == 0 else draw(line[k - 1][-1]) + w for k, w in enumerate(line)] for line in lines]
+
+    def draw(before, word):
+        key = (matched[before], matched[word[-1]]) if both else (matched[before],)
+        options = lean.get(key) or Counter({"": 1})  # a pair of endings the Voynich never shows: no front piece
+        return rng.choices(list(options), weights=list(options.values()))[0]
+    return [[w if k == 0 else draw(line[k - 1][-1], w) + w for k, w in enumerate(line)] for line in lines]
 
 
 def ring_joints():
@@ -232,6 +239,8 @@ def chinese(rng):
         lines = cut([known[c] for c in text if c in known])
         if "soft" in sys.argv:
             texts |= {f"{name}, front piece {share:.0%} by the table": marked(lines, rng, share) for share in SHARES}
+        elif "both" in sys.argv:
+            texts |= {name: lines, f"{name}, lean from both sides": fitted(lines, rng, both=True)}
         elif "fitted" in sys.argv:
             texts |= {name: lines, f"{name}, the Voynich's own lean": fitted(lines, rng)}
         elif "marks" in sys.argv:
@@ -239,7 +248,7 @@ def chinese(rng):
                       f"{name}, front piece + shift": marked(enciphered(lines, "plain letter before"), rng)}
         else:
             texts |= with_shifts(name, lines) if "shifted" in sys.argv else {f"{name} ({CHINESE_BOOK})": lines}
-    if not {"shifted", "marks", "soft", "fitted"} & set(sys.argv):
+    if not {"shifted", "marks", "soft", "fitted", "both"} & set(sys.argv):
         texts["Tibetan syllables"] = cut("".join(tibetan()).split())
     table(texts, rng)
 

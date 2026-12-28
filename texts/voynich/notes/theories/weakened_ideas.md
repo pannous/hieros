@@ -1133,3 +1133,9 @@ Test: `probes/word_edges.py ring` (+ `word_edges_ring.out`). The 28,225 joints w
 Result: distance 2 holds most (+1,789: -y 󿐗 | q- 󿐝 3,454 times, -n 󿐁 | ch- 󿐌󿐏 1,288), then 4 and 10 (+573 each), but the best distance holds 0.54 of the excess and 428 of 1,000 dealt rings hold as much (median 0.52). The two big pairs happen to be two places apart; the rest of the joints do not follow the ring.  
 Weakened: the joint as a ring step. What stays: the joint is real and strong (notes/statistics.md, word edges), only not along this ring.  
 
+## The front mark answers both the word before and its own ending (2026-12-28, night shift)  
+Idea: start→next start in the Voynich (40 / 57 millibits, A / B) runs mostly through the joint, so a word's start would be tied to its own ending as well: the front mark qo-/o-/y- chosen from both sides.  
+Test: `probes/word_edges.py chinese both` (+ `word_edges_chinese_both.out`): Chinese syllables with a front piece drawn from what the Voynich puts between that ending before and the word's own ending (finals matched to Voynich endings by rank).  
+Result: no better than the front piece chosen by the word before alone: joint 66–76, start→next end 6–18, start→next start 6–27, ending→ending 4–15. Start→start does not rise.  
+Weakened: the front mark as the carrier of that tie. The rest of the joint and of start→start sits in the first sign of the body (ch, k, a …), which a front piece on a plain syllable does not imitate.  
+

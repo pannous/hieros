@@ -1,0 +1,31 @@
+millibits above the same words dealt inside the line; columns: last i -> first i+1  first i -> last i+1  first i -> first i+1  last i -> last i+1
+Min (Taiwan), as written                      10.2     14.7     18.8      8.3
+Min (Taiwan), each word backwards             14.6     10.2      8.3     19.0
+Min (Taiwan), line backwards                  14.7     10.0     18.8      8.2
+Min (Taiwan), lean from both sides, as written    69.7     10.9     14.5      8.1
+Min (Taiwan), lean from both sides, each word backwards    11.0     69.4      8.1     14.4
+Min (Taiwan), lean from both sides, line backwards    11.1     69.1     14.5      8.1
+Wu (Shanghai), as written                      9.1     13.4     34.6      4.3
+Wu (Shanghai), each word backwards            13.3      9.2      4.2     34.7
+Wu (Shanghai), line backwards                 13.4      8.9     34.3      4.3
+Wu (Shanghai), lean from both sides, as written    69.3      8.0     18.8      4.4
+Wu (Shanghai), lean from both sides, each word backwards     8.2     69.3      4.3     18.8
+Wu (Shanghai), lean from both sides, line backwards     8.1     69.3     18.8      4.2
+Hakka (Meixian, 1900s), as written             8.6      9.4     11.9     10.0
+Hakka (Meixian, 1900s), each word backwards     9.3      8.4     10.0     11.9
+Hakka (Meixian, 1900s), line backwards         9.1      8.8     12.0      9.8
+Hakka (Meixian, 1900s), lean from both sides, as written    66.5      5.7      6.3      9.9
+Hakka (Meixian, 1900s), lean from both sides, each word backwards     5.8     66.1     10.1      6.6
+Hakka (Meixian, 1900s), lean from both sides, line backwards     5.8     66.3      6.3      9.9
+Cantonese, as written                          9.3     14.5     23.6      8.5
+Cantonese, each word backwards                14.5      9.4      8.8     23.4
+Cantonese, line backwards                     14.3      9.4     23.4      8.6
+Cantonese, lean from both sides, as written    66.1      9.6     14.5      8.6
+Cantonese, lean from both sides, each word backwards     9.3     66.1      8.5     14.4
+Cantonese, lean from both sides, line backwards     9.1     66.1     14.5      8.5
+Tang, as written                              21.6     25.4     43.2     14.8
+Tang, each word backwards                     25.1     21.3     14.6     43.2
+Tang, line backwards                          25.1     21.3     43.1     14.7
+Tang, lean from both sides, as written        76.1     18.2     27.1     14.6
+Tang, lean from both sides, each word backwards    18.2     76.1     14.7     27.0
+Tang, lean from both sides, line backwards    18.0     76.4     27.0     14.7
