@@ -1163,3 +1163,9 @@ Test: `probes/word_edges.py pairs` (+ `word_edges_pairs.out`): the four word edg
 Result: no difference. A joint 130 / 128 from the start, 133 / 127 from the end; B 239 / 240 and 225 / 256; the other edges alike too (start→next start A 40 / 46, B 56 / 61).  
 Weakened: pairs of words that start at the line's edge. Pairs with a free phase in every line are two kinds of word taking turns, which `probes/word_rhythm.py` streams already tested (woven controls: a word tells much more about the word two on than about its neighbour; the Voynich not). A test by the strength of the joint alone cannot see them: inside and between pairs the joints differ in kind, not in strength (tried and dropped, its Hakka check failed). Not covered: pairs across unreliable spaces.  
 
+## The joint rule changes from page to page: a page key or habit (2026-12-28, night shift)  
+Idea (left open under "The first sign of a word is only a joint"): each page has its own setting (a ring turned anew, a page key), so the table "ending → first sign of the next word" differs between pages.  
+Test: `probes/page_joint.py` (+ .out). Bits the ending tells about the next first sign inside each page, weighted by its joints, against the same joints kept whole and dealt among the pages of the hand (page sizes kept). Checks in Latin pages of 300 words, first letter shifted by the last plain letter before: one key for the book 1,015 against 887 dealt (the topics change from page to page), a new key on every page 1,176 against 743; Latin as written 588 against 569.  
+Result: Currier A 663 against 723 dealt (all 50 deals as high), B 461 against 465 (44 of 50). Below chance: the page habits spread by the dealing, nothing of a rule of its own.  
+Weakened: a joint rule or key that changes from page to page. The same table of ending → next start holds on every page; only how often each ending and start are used changes (the page lean).  
+
