@@ -1157,3 +1157,9 @@ Test: `probes/choice_memory.py ch_sh_apart` and `probes/spell_isomorphs.py [pray
 Result: the same as merged. Unit two back with the page held: A +0.0000 bits (103/200), B −0.0017 (147/200); spells only the short rhymes again (pax max fax A 19 strict against 7.4), prayers no hit at all.  
 Weakened: nothing hidden by the ch = sh merge in these two tests.  
 
+## Two words for one syllable or letter, pairs counted from the line's edge (2026-12-28, night shift)  
+Idea: a wordy cipher writes each plain unit as two words (an initial word and a rime word, or a row and a column), as the turns sh- → q- → ch- might suggest. Then the joint inside a pair and the joint between pairs differ and take turns along the line.  
+Test: `probes/word_edges.py pairs` (+ `word_edges_pairs.out`): the four word edges at the odd joints (1|2, 3|4 …) and the even ones (2|3, 4|5 …), from the line's start and from its end, against the words dealt inside their line. Check: Hakka syllables written as two words each, initial + rime: odd joints 244–342 millibits, even joints −16 to −1.  
+Result: no difference. A joint 130 / 128 from the start, 133 / 127 from the end; B 239 / 240 and 225 / 256; the other edges alike too (start→next start A 40 / 46, B 56 / 61).  
+Weakened: pairs of words that start at the line's edge. Not covered: pairs that start anywhere (a pair mark inside the line), or pairs across unreliable spaces.  
+

@@ -25,6 +25,10 @@ ending: a word shaped from both sides (2026-12-28).
 (excess = observed - expected, summed over the endings).
 "chinese sticky": the soft front piece (30 % by the table), and in STICKS of the words the front piece of the word before again
 (user's choice, 2026-12-28: a choice that sticks from word to word).
+"pairs": two words for one syllable or letter (night shift, 2026-12-28)? Then the joint inside a pair and the joint between pairs differ, and
+they take turns along the line. Bits of the four edges at the odd joints (word 1|2, 3|4 …) and at the even ones (2|3, 4|5 …), counted from
+the line's start and from its end, against the words dealt inside their line. Check: Chinese syllables written as two words each,
+initial and rime (Hakka).
 "ring": do the joints of the Voynich follow the f57v ring? For ending and next first sign that are both ring signs, the excess over chance by
 their distance on the ring (next minus last, 13 places), and how much one distance stands out, against rings dealt again (RINGS).
 usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted|marks]|ring] > word_edges[_mode].out"""
@@ -140,6 +144,47 @@ def starts():
                 cells = [f"{eva(a)}- {glyphs(eva(a))} {eva(b)}- {glyphs(eva(b))} {seen[(a, b)]} {excess[(a, b)]:+.0f}"
                          for a, b in sorted(excess, key=excess.get, reverse=order)[:SHOWN]]
                 print(f"  {title}: " + " | ".join(cells))
+
+
+def at_joints(lines, parity, from_end):
+    out = []
+    for line in lines:
+        line = line[::-1] if from_end else line
+        pairs = [(a, b) for k, (a, b) in enumerate(zip(line, line[1:])) if k % 2 == parity]
+        out.append(pairs)
+    return out
+
+
+def joint_bits(lines, parity, from_end, left, right):
+    joints = [p for line in at_joints(lines, parity, from_end) for p in line]
+    if from_end:
+        joints = [(b, a) for a, b in joints]
+    return bits([(EDGES[left](a), EDGES[right](b)) for a, b in joints])
+
+
+def pair_report(name, lines, rng):
+    print(f"\n## {name}: millibits above dealt at odd joints (1|2, 3|4 ...) / even joints (2|3, 4|5 ...); columns as in the main table")
+    for from_end in (False, True):
+        cells = []
+        for left, right in PAIRS:
+            row = []
+            for parity in (0, 1):
+                dealt = [joint_bits([rng.sample(l, len(l)) for l in lines], parity, from_end, left, right) for _ in range(DEALS)]
+                row.append(1000 * (joint_bits(lines, parity, from_end, left, right) - sum(dealt) / DEALS))
+            cells.append(f"{row[0]:6.1f} / {row[1]:6.1f}")
+        print(f"  {'from the end' if from_end else 'from the start':15} " + "   ".join(cells))
+
+
+def word_pairs(rng):
+    from chinese_varieties import CORE, readings
+    from entropy_languages import CHINESE, han
+    from sticky_choice import split_syllable
+    for name, lines in voynich().items():
+        pair_report(name, [l for l in lines if len(l) >= 3], rng)
+    known = readings(CORE["Hakka (Meixian, 1900s)"])
+    syllables = [known[c] for c in han(CHINESE[CHINESE_BOOK]) if c in known]
+    halves = [half for s in syllables for half in (split_syllable(s)["onset"], split_syllable(s)["coda"])]
+    pair_report("check: Hakka syllables as two words, initial + rime", cut(halves), rng)
 
 
 def second(rng):
@@ -308,6 +353,8 @@ def main():
         return second(rng)
     if "planted" in sys.argv:
         return planted(rng)
+    if "pairs" in sys.argv:
+        return word_pairs(rng)
     if "starts" in sys.argv:
         return starts()
     if "ring" in sys.argv:
