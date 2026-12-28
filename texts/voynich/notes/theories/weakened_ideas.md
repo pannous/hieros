@@ -1139,3 +1139,9 @@ Test: `probes/word_edges.py chinese both` (+ `word_edges_chinese_both.out`): Chi
 Result: no better than the front piece chosen by the word before alone: joint 66–76, start→next end 6–18, start→next start 6–27, ending→ending 4–15. Start→start does not rise.  
 Weakened: the front mark as the carrier of that tie. The rest of the joint and of start→start sits in the first sign of the body (ch, k, a …), which a front piece on a plain syllable does not imitate.  
 
+## The Chinese reading with the front marks taken off as joint marks (user's choice, 2026-12-28, night shift)  
+Idea: qo-/o-/y- are set by the word before (the joint), so they carry no sound; only the bodies are read with the present Chinese key.  
+Test: `probes/page_reading.py marks_off` (+ `page_reading_marks_off.out`): every page scored alone against real Chinese texts, against the same readings dealt at random.  
+Result: no page beats luck. Medical models: best real page 3.5 spreads (f76v Hakka) against 5.1 for the best dealt key; all texts: 5.8 (f90v1 Lanzhou) against 5.6. With the marks on it was 3.7 / 5.0 and 4.7 / 5.0. By eye only two-character words the bigram path itself puts together (f76v 葫蘆, 柳枝, 地面, 十里), in lines without sense: 些柳枝□□地面□去□皮的□地□也□.  
+Weakened: the present key on the bodies alone. Taking the marks off neither helps nor hurts.  
+
