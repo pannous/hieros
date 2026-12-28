@@ -677,7 +677,7 @@ By eye, no language given (`gap_letters_plain.out`, all 17 first letters): most 
 Against Latin (3.3 to 3.5 bits a letter): the plain alphabet needs at least 4.6, the best free key 3.7. For the gaps, dealt rings do as well or better almost everywhere. Only adding up, backwards, beats nearly all dealt rings in B, still at 3.7 to 5.0 bits and unreadable.  
 Small gaps (user: "we would get AAB, AAA"; `gap_letters_sizes.out`): partly so. In A 39 % of the gaps are at most 2 places either way (dealt rings 26 %, as many in 1 to 4 %), in B 28 to 31 % (nothing special). The commonest gap is +1 (15 %), mostly from qo and ol/al. So small gaps are favoured in A, but three in five are bigger.  
 Why it cannot be this alone: with the words apart the same word always gives the same letters, so it stays as repetitive as the Voynich itself.  
-Weakened: one gap = one letter. Not tested: two small steps for one letter, the distance between two equal signs, o as a signal that sets the ring anew with the next sign (Alberti). Background: `notes/gap_ciphers.md`.  
+Weakened: one gap = one letter. Not tested: two small steps for one letter, the distance between two equal signs, o as a signal that sets the ring anew with the next sign (Alberti; since tested and weakened, see "o as Alberti's index" below). Background: `notes/gap_ciphers.md`.  
 
 ## o as a signal that sets the ring anew; two steps for one letter (2026-12-26, night shift)  
 Idea 1 (Alberti's signal): o 󿐔 has no letter, the sign after it is the new start of the ring, the following signs are counted from there until the next o.  
