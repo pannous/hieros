@@ -1,0 +1,26 @@
+per 1,000 words           echo pairs  dealt     echo + same ending  dealt
+Voynich A                    10.56   8.42             2.06      1.31
+Voynich B                     4.03   4.41             0.78      0.68
+Bavarian                      0.61   1.40             0.09      0.09
+German recipes                1.47   1.27             0.00      0.05
+Latin                         0.61   0.42             0.04      0.04
+
+## Voynich A: commonest echo pairs
+   Col Sol 7   Col Tol 6   Col dol 6   Tol Col 4   Sol Col 4   Cor Tor 3   Caiin Saiin 3   kol Col 2   sol Sol 2   Sor Cor 2   ykeey okeey 2   dol Sol 2   kaiin daiin 2   Sey key 2   Cey Key 2   Car Far 1   saiin eaiin 1   San dan 1   Tor yor 1   Com Som 1   Sol Tol 1   Saiin daiin 1   Sar Car 1   Tey Cey 1   Tol dol 1
+   full shapes (echo, same ending, long word that repeats its parts): 0
+
+## Voynich B: commonest echo pairs
+   Sedy Cedy 8   Cedy kedy 2   Cedy Sedy 2   ykeey okeey 2   okeey lkeey 2   otar ytar 2   otaiin ytaiin 2   okeedy lkeedy 2   Sedy eedy 1   ytam otam 1   Sek Cek 1   lokar qokar 1   okedy Ckedy 1   yty oty 1   oty yty 1   Cky oky 1   Cedy tedy 1   tedy Kedy 1   kCdy pCdy 1   dar kar 1   Cedy Tedy 1   Cey Key 1   dal Sal 1   Car sar 1   tCedy pCedy 1
+   full shapes (echo, same ending, long word that repeats its parts): 0
+
+## Bavarian: commonest echo pairs
+   aen den 2   hin ein 2   wan man 1   der mer 1   var dar 1   der ler 1   sin ain 1   den ken 1   gen den 1   niht siht 1   wer mer 1   rst ist 1
+   full shapes (echo, same ending, long word that repeats its parts): 0
+
+## German recipes: commonest echo pairs
+   hin ein 17   hin ain 6   isz usz 3   vnde snde 2   von pon 2   wan man 1   gar dar 1   har dar 1   pon von 1
+   full shapes (echo, same ending, long word that repeats its parts): 0
+
+## Latin: commonest echo pairs
+   deo meo 4   deus meus 3   tui qui 2   eum dum 2   sum cum 1   sui qui 1   nomini domini 1
+   full shapes (echo, same ending, long word that repeats its parts): 0
