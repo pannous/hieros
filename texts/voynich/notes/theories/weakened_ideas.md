@@ -498,6 +498,7 @@ Weakened: these keys. The rule that vowels stay put is worth keeping: it is what
 Idea: even if the whole does not read, one page might.  
 Test: `probes/page_reading.py`, 202 pages, 12 varieties, medical, Buddhist and verse texts as models; the same readings dealt at random as control.  
 Result: no page beats the best page of a nonsense key; by eye only single words (f103v 鍼刺, 病).  
+- Rerun 2026-12-29 with the three medical texts only (the "medical" set had 西遊記 in it): best page 3.7 (f36r Tang, f1r Wu) against 5.3 for the best nonsense key. By eye: f1v in today's Jiuquan reading has 理中, 麻黃, 清涕, 相逆 (a dialect outside the core list, and no better than luck).  
 Weakened: this key, not Chinese as such (theories/chinese_sino_tibetan.md).  
 
 ## The message is the change from word to word (2026-12-26, night shift)  

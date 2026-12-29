@@ -69,7 +69,7 @@ def main():
     page_pairs = {p: pairs for p, pairs in page_pairs.items() if len(pairs) >= MIN_PAIRS}
     rng = random.Random(SEED)
     for genre in GENRES:
-        runs = [r for half in text_runs(genre) for r in half]
+        runs = medical_runs() if genre == "medical" else [r for half in text_runs(genre) for r in half]
         known = {c for r in runs for c in r} & set(sounds)
         maps = {v: character_classes(v, sounds, known, ordered) for v in OLD_VARIETIES}
 
@@ -106,6 +106,12 @@ def main():
                 break
 
 
+def medical_runs():
+    from bath_homophones import TEXTS
+    from entropy_languages import HAN, body
+    return HAN.findall("\n".join(body(TEXTS[name]) for name in MEDICAL_ONLY))
+
+
 def one_syllable(word, vocabulary):
     syllables = [s.strip("·") for _, s in syllable_split(word) if s != O_SOUND and not s.startswith("(") and ours(s)]
     return syllables[0] if re.fullmatch("[a-z]+", word) and not is_foreign(word) and len(syllables) == 1 and syllables[0] in vocabulary else None
@@ -131,15 +137,12 @@ def terms(a, b, vocabulary, choices, pairs):
 
 
 def read_pairs():
-    from bath_homophones import TEXTS
-    from entropy_languages import body
     from homonyms import glyphs
-    from sequence_fit import HAN
     _, sounds, *_ = setup()
     counts = voynich_classes()
     vocabulary = {s for s, n in counts.items() if n >= MIN_CLASS_COUNT}
     ordered = sorted(vocabulary, key=lambda s: -counts[s])
-    runs = HAN.findall("\n".join(body(TEXTS[name]) for name in MEDICAL_ONLY))
+    runs = medical_runs()
     known = {c for r in runs for c in r} & set(sounds)
     pairs = Counter(q for r in runs for q in zip(r, r[1:]))
     found = word_pairs(vocabulary)
