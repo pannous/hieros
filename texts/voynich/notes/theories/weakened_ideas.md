@@ -1218,4 +1218,8 @@ Test: probes/uyghur_sutra_page.py eye → uyghur_sutra_page_eye.out. Each Voynic
   - f89v1.7 qokey daiin cheey ctho … → 遠義 檀 持於 當 □ 遠無 是遠 世 無 種  
 - The Voynich's repeated short words (ar, al, or, ol) all become the same syllable 'w / ww, so a line turns into one syllable over and over.  
 
-Weakened: final -l/-r as the Uyghur vowel ending, with this sign key. Not covered: other sign keys, a fitted key (next: key fit on the sutras).  
+Weakened: final -l/-r as the Uyghur vowel ending, with this sign key.  
+Other sign keys, same pages, by eye (user's choice "Other sign keys by eye"): o 󿐔 = aleph and a 󿐐 = w swapped (qo- = q'), d 󿐉 = n, and both together. Words that split into attested syllables: 83 as written, 90, 88, 92 of 236. No phrase in any of them, for example:  
+- f1r.2 with o/a swapped: 三遺 月 □ □ □ 持倫 說 □ □ □ 倫  
+- f89v1.7 with o/a swapped and d = n: 化義 奴 持於 大 □ □ 是發 世 □ □ □  
+The fitted key also leaves Uyghur letters in the middle of the pack (theories/uyghur.md). Weakened: a simple sign-to-letter key into Uyghur letters.  

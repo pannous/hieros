@@ -31,6 +31,9 @@ SIGN_TO_LETTER = {"^qo": "'w", "dy$": "nk", "iin": "n", "in": "n", "ckh": "k", "
                   "sh": "s", "o": "w", "a": "'", "y": "y", "e": "y", "i": "y", "d": "t", "k": "k", "t": "t", "p": "p", "f": "p",
                   "m": "m", "s": "s", "n": "n", "q": "q", "r": "r", "l": "l", "g": "q", "x": "s"}
 FINAL_VOWEL = {"l$": "w", "r$": "w"}
+# other sign keys tried by eye (user's choice 2026-12-29): each changes a few entries of SIGN_TO_LETTER
+KEY_CHANGES = {"as written": {}, "final -l/-r = w": FINAL_VOWEL, "o = ', a = w": {"o": "'", "a": "w", "^qo": "q'"},
+               "d = n": {"d": "n"}, "o = ', a = w, d = n": {"o": "'", "a": "w", "^qo": "q'", "d": "n"}}
 UYGHUR_LETTERS = {"ALEPH": "'", "BETH": "v", "GIMEL-HETH": "q", "WAW": "w", "ZAYIN": "z", "FINAL HETH": "q", "YODH": "y",
                   "KAPH": "k", "LAMEDH": "l", "MEM": "m", "NUN": "n", "SAMEKH": "s", "PE": "p", "SADHE": "c", "RESH": "r",
                   "SHIN": "s", "TAW": "t", "LESH": "t"}
@@ -132,11 +135,8 @@ def split(letters, table):
 def eye():
     table = syllable_spellings()
     order = lambda rules: sorted(rules.items(), key=lambda kv: (-len(kv[0].strip("^$")), -len(kv[0])))
-    variants = {"final -l/-r = w": order(FINAL_VOWEL | SIGN_TO_LETTER), "as written": order(SIGN_TO_LETTER)}
-    lines = Counter()
-    for t in tokens():
-        if t.folio in EYE_PAGES and t.locus == "P":
-            lines[t.folio, t.line] += 0
+    variants = {name: order(SIGN_TO_LETTER | change) for name, change in KEY_CHANGES.items()}
+    shown = {name: [0, 0] for name in variants}
     words = [(t.folio, t.line, t.word) for t in tokens() if t.folio in EYE_PAGES and t.locus == "P" and re.fullmatch("[a-z]+", t.word)]
     for page in EYE_PAGES:
         numbers = sorted({n for f, n, _ in words if f == page})[:EYE_LINES]
@@ -149,7 +149,10 @@ def eye():
                 for letters in spelt:
                     pieces = split(letters, table)
                     read.append("".join("/".join(table[p][:CHOICES_SHOWN]) + "·" for p in pieces).rstrip("·") if pieces else "□")
-                print(f"  {name:16} " + " ".join(spelt) + "\n  " + " " * 17 + "  ".join(read))
+                shown[name][0] += sum(r != "□" for r in read)
+                shown[name][1] += len(read)
+                print(f"  {name:20} " + " ".join(spelt) + "\n  " + " " * 21 + "  ".join(read))
+    print("\nwords spelt in attested syllables: " + ", ".join(f"{name} {n} of {total}" for name, (n, total) in shown.items()))
 
 
 if __name__ == "__main__":
