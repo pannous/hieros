@@ -35,7 +35,8 @@ User: Uyghur has a 17–18 letter alphabet, and so has the f57v ring, even if it
 
 ## Next  
 - DONE: typed off the Kyoto paper into probes/uyghur_sutras.txt (444 whole words of texts A–E, G, H; B, D, E are copies of one sutra) and reran the counts  
-- key fit against this running text instead of the mixed word list  
+- DONE: key fit against the running sutras (silk_road_scripts.py sutras, every model text cut to its 2,660 units): 3.66 bits, better than the mixed Uyghur word list (3.77) but in the middle of the pack, behind Cantonese 3.50–3.57, Hakka, Wu, Min, Arabic and Latin (3.61–3.65). No sign that the key is Uyghur letters  
+- DONE, weakened: final -l/-r read as the Uyghur final vowel, by eye (weakened_ideas.md)  
 
 ## Data in probes/data/foreign_spellings/uyghur/  
 | file | what |  

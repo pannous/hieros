@@ -5,11 +5,14 @@ The two tables keep the original letters, so this compares the writing itself, n
   codas       how every old Chinese final (Tang table) was written
   statistics  one medical text, only the characters all spellings know, in each spelling, against Voynich syllables
   keys        letter key from Voynich signs to each spelling, as in key_fit_repeat.py (held-out bits, lower = better)
-usage: PYTHONPATH=. python3 silk_road_scripts.py [WORKERS]"""
+"sutras": the keys again with the running sutras in Uyghur letters (uyghur_sutras.txt, the scribe's word breaks) as one more
+model text, and every model text cut to its length (user's choice 2026-12-29, open point of theories/uyghur.md).
+usage: PYTHONPATH=. python3 silk_road_scripts.py [WORKERS] [sutras]"""
 import random
 import re
 import sys
 import unicodedata
+from pathlib import Path
 from collections import Counter, defaultdict
 from multiprocessing import Pool
 
@@ -20,7 +23,8 @@ from chinese_varieties import CORE, FOLDER, HAN, european_ear, readings
 from dialect_statistics import CUTS, MEASURES, MEDICAL, fingerprint, voynich_words
 from entropy_languages import han
 
-UYGHUR, TIBETAN = "Uyghur letters", "Tibetan letters"
+UYGHUR, TIBETAN, RUNNING = "Uyghur letters", "Tibetan letters", "Uyghur sutras, running"
+SUTRAS = Path(__file__).with_name("uyghur_sutras.txt")  # typed off the Kyoto edition
 FILES = {UYGHUR: "突厥-回鶻文唐宋西北方音.tsv", TIBETAN: "藏文唐宋西北方音.tsv"}
 LETTERS = {UYGHUR: r"[\U00010F70-\U00010FAF]+", TIBETAN: r"[\u0F40-\u0FBC]+"}
 NO_DOTS = "Uyghur, dots left out"
@@ -62,6 +66,11 @@ def codas(script):
         print(f"  old -{final} {len(forms):4} forms: {', '.join(names)}")
 
 
+def sutra_tokens():
+    """spelling, characters, spelling, characters … of the typed sutras"""
+    return [t for line in SUTRAS.read_text().splitlines() if not line.startswith("#") for t in line.split()]
+
+
 def written(text, table, rng):
     return [list(rng.choice(table[c])) for c in text]
 
@@ -79,7 +88,7 @@ def fit(task):
 
 
 def main():
-    workers = int(sys.argv[1]) if len(sys.argv) > 1 else 6
+    workers = next((int(a) for a in sys.argv[1:] if a.isdigit()), 6)
     tables = spellings()
     for script in FILES:
         table = attested(script)
@@ -102,6 +111,10 @@ def main():
         streams[name] = stream(syllables)
     for language in ("Latin", "Arabic"):
         streams[language] = k.alphabetic_stream(language, "letters")[:len(streams[UYGHUR])]
+    if "sutras" in sys.argv:
+        streams[RUNNING] = stream(sutra_tokens()[::2])
+        streams = {name: s[:len(streams[RUNNING])] for name, s in streams.items()}
+        print(f"\nevery model text cut to the {len(streams[RUNNING])} units of the running sutras")
     units = min(len(set(k.pooled(s)[0])) for s in streams.values())
     voynich = k.voynich_halves("letters")
     found = defaultdict(list)

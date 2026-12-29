@@ -11,7 +11,6 @@ import random
 import re
 import sys
 import unicodedata
-from pathlib import Path
 from collections import Counter
 
 import numpy as np
@@ -21,10 +20,9 @@ from dialect_statistics import CUTS, MEDICAL, WHOLE, fingerprint, voynich_words
 from entropy_languages import han
 from key_fit import UNITS
 from homonyms import glyphs
-from silk_road_scripts import NO_DOTS, spellings
+from silk_road_scripts import NO_DOTS, spellings, sutra_tokens
 from voynich_corpus import tokens
 
-SUTRAS = Path(__file__).with_name("uyghur_sutras.txt")  # typed off the Kyoto edition
 NAMES = ["kinds", "used once", "top-10 share", "length", "length spread", "h1-h2", "h2", None, "same twice", "near-same neighbour"]
 WINDOWS = 400
 EYE_PAGES, EYE_LINES, CHOICES_SHOWN = ("f1r", "f58r", "f103r", "f89v1"), 6, 2
@@ -88,9 +86,6 @@ def main():
     for name, r in sorted(rows.items(), key=lambda item: distance(item[1])):
         row(name, r.mean(axis=0), f"{distance(r):8.2f}")
 
-
-def sutra_tokens():
-    return [t for line in SUTRAS.read_text().splitlines() if not line.startswith("#") for t in line.split()]
 
 
 def latin(spelling):
