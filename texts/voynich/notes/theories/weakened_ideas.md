@@ -1189,3 +1189,22 @@ Eyeballed, core varieties only:
 
 Weakened: the fixed pairs as medical compounds under any of the core keys; they find no more sense than pairs at chance. The one herb, 蛇床 (Min, once), is luck until it recurs.  
 
+## The Voynich as a Turkic harmony language such as Old Uyghur (2026-12-29, night shift, user's choice)  
+Idea: the text is the Turkic language of the Uyghur clerks, not Chinese. Suffixes stacked on a root would give the fixed endings; vowel harmony would choose the front mark (qo-, o-, y-) by the vowels of the body.  
+Test: `probes/table_coordinates.py turkic` → table_coordinates_turkic.out. Modern Turkish stands in for Old Uyghur (no Old Uyghur text downloaded yet).  
+
+| different word ends that cover 95 % of the running words | last unit | last 2 | last 3 |  
+|---|---|---|---|  
+| Voynich (aiin, ch … one unit) | 9 | 55 | 430 |  
+| Latin | 10 | 60 | 300 |  
+| Japanese romaji | 6 | 59 | 324 |  
+| Basque | 10 | 85 | 568 |  
+| Finnish (harmony) | 9 | 98 | 579 |  
+| Turkish (harmony) | 18 | 190 | 1056 |  
+
+- The Voynich has as few word ends as Latin or Japanese, and three to four times fewer than Turkish. Stacked suffixes (-lar, -nda, -dan, -nin …) make many more ends.  
+- Front mark against the first vowel sign of the body (observed / expected): qo- a 1.03, e 1.23, o 0.52; o- a 1.04, e 0.95, o 0.57; y- a 0.81, e 1.32, o 1.02. qo- and o- go with the same vowels and both shun o (no o o in a row). Only y- leans a little to e. Harmony would split the marks into a back-vowel and a front-vowel set.  
+- Known before: a harmony language ties a word's start to its end more than any other text, and the Voynich ties them least (theories/table_coordinates.md).  
+
+Weakened: the Voynich as a plain spelling of a Turkic harmony language. Not covered: Old Uyghur itself rather than Turkish; a Turkic text written by syllables with a Chinese-like code.  
+

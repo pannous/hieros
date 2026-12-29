@@ -1,0 +1,25 @@
+different word ends (last k units) that cover 95% of the running words; the commonest
+Voynich                        k=1      9   y dy l r iin in s m o d eo n
+Voynich                        k=2     55   aiin edy ar ey ol al eey ain or eedy chy ky
+Voynich                        k=3    430   keey chedy kaiin kain keedy daiin chey kedy kar kal dar air
+Latin                          k=1     10   s m e t i o a r n d c x
+Latin                          k=2     60   um us is nt ue em es re am it ur os
+Latin                          k=3    300   que bus tur rum unt tis tum ant ere ius ium ent
+Basque (no harmony)            k=1     10   n a o k e i u z r t s l
+Basque (no harmony)            k=2     85   en ko an ta ak ra tu ia ri ik in na
+Basque (no harmony)            k=3    568   ren ako eko zen uen ean ten tan era atu ari tik
+Japanese romaji (no harmony)   k=1      6   u i a o n e m r c p t d
+Japanese romaji (no harmony)   k=2     59   ou ai ku ru hi en su ta an ki ha no
+Japanese romaji (no harmony)   k=3    324   tsu aku oku shi chi you ita iru ono ite aru kou
+Turkish (harmony)              k=1     18   n e a r i ı k u l m t s
+Turkish (harmony)              k=2    190   an ir in en da er ar de ak le ın ki
+Turkish (harmony)              k=3   1056   nda lar ler nde eri arı rak dan ine ini nin den
+Finnish (harmony)              k=1      9   n a i ä t e s o u r y m
+Finnish (harmony)              k=2     98   en in an ta sa si än tä la ti at aa
+Finnish (harmony)              k=3    579   ssa aan sta nen een iin lla ksi den sen vat lle
+
+front mark against the first vowel sign of the body (paragraph text), observed / expected; '' = none
+  qo  a:  1553 (1.03)  e:  2243 (1.23)  o:   495 (0.52)  none:   862 (0.99)
+  o   a:  2149 (1.04)  e:  2385 (0.95)  o:   740 (0.57)  none:  1778 (1.50)
+  y   a:   353 (0.81)  e:   697 (1.32)  o:   279 (1.02)  none:   157 (0.63)
+  -   a:  6250 (0.99)  e:  7096 (0.94)  o:  4922 (1.25)  none:  3111 (0.86)

@@ -15,10 +15,15 @@ characters and as pinyin; a real table cipher
 (Trithemius' Polygraphia III); optional files in probes/data (a missing one is reported, not skipped silently): languages with and without vowel harmony, magic-name lists; a free table drawn from the Voynich margins
 (should score 0 and 1).
 
-usage: PYTHONPATH=. python3 table_coordinates.py"""
+usage: PYTHONPATH=. python3 table_coordinates.py
+"turkic": is the Voynich an agglutinative harmony language such as Old Uyghur (user's choice 2026-12-29)? (1) how many different word
+ends (last 1, 2, 3 units) cover COVERED of the running words, Voynich against Turkish, Finnish, Basque, Japanese and Latin; (2) the
+front mark (qo, o, y, none) against the first vowel sign of the body, observed over expected: harmony would split the marks by vowel.
+PYTHONPATH=. python3 table_coordinates.py turkic > table_coordinates_turkic.out"""
 import math
 import random
 import re
+import sys
 from collections import Counter
 
 from entropy_languages import CHINESE, DATA, LATIN, body, han, unihan
@@ -32,6 +37,8 @@ DISTINCT_WORDS = 2_500  # sample of distinct words per text: name lists hardly r
 SPLITS = (1, 2)  # units in the start and in the end
 SHUFFLES = 5
 GRID = 15  # most frequent starts and ends in the fill measure
+COVERED, END_UNITS, SHOWN_ENDS = 0.95, (1, 2, 3), 12
+FRONT_MARKS, BODY_VOWELS = ("qo", "o", "y", ""), ("a", "e", "o", "")
 UNIHAN_READINGS = "Unihan_Readings.txt"
 # optional comparison files in probes/data: running text, or one name per line ("#" lines are comments)
 FILE_TEXTS = {"Basque (no harmony)": "basque.txt", "Japanese romaji (no harmony)": "japanese_romaji.txt", "Turkish (harmony)": "turkish.txt",
@@ -166,5 +173,39 @@ def main():
                 print(f"{name} | {k} | {n} | {dependence:.3f} | {fill:.2f}")
 
 
+def ends_needed(words, k):
+    ends = Counter("".join(w[-k:]) for w in words if len(w) > k)
+    running, needed = 0, 0
+    for needed, (_, n) in enumerate(ends.most_common(), 1):
+        running += n
+        if running >= COVERED * ends.total():
+            break
+    return needed, " ".join(e for e, _ in ends.most_common(SHOWN_ENDS))
+
+
+def front_and_vowel(word):
+    mark = next((m for m in FRONT_MARKS if m and word.startswith(m) and len(word) > len(m)), "")
+    vowel = re.search("[aeo]", word[len(mark):])
+    return mark, vowel.group() if vowel else ""
+
+
+def turkic():
+    texts = {"Voynich": voynich_words(), "Latin": alphabetic_words("Latin")}
+    texts.update({label: words for label, name in FILE_TEXTS.items() if (words := file_words(name))})
+    print(f"different word ends (last k units) that cover {COVERED:.0%} of the running words; the commonest")
+    for name, words in texts.items():
+        for k in END_UNITS:
+            needed, common = ends_needed(words, k)
+            print(f"{name:30} k={k}  {needed:5}   {common}")
+    pairs = Counter(front_and_vowel(t.word) for t in tokens() if t.locus == "P")
+    marks, vowels = Counter(), Counter()
+    for (m, v), n in pairs.items():
+        marks[m] += n
+        vowels[v] += n
+    print("\nfront mark against the first vowel sign of the body (paragraph text), observed / expected; '' = none")
+    for m in FRONT_MARKS:
+        print(f"  {m or '-':3} " + "  ".join(f"{v or 'none'}: {pairs[m, v]:5} ({pairs[m, v] * pairs.total() / (marks[m] * vowels[v]):.2f})" for v in BODY_VOWELS))
+
+
 if __name__ == "__main__":
-    main()
+    turkic() if "turkic" in sys.argv else main()
