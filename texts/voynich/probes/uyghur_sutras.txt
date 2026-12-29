@@ -1,0 +1,204 @@
+# Chinese sutras in Uyghur letters (Yuan period), typed off Shōgaito, "Chinese Buddhist texts transcribed in Uighur script",
+# Kyoto University repository 2433/87993 (probes/data/foreign_spellings/uyghur/kyoto_87993_Chinese_sutras_in_Uyghur_script.pdf).
+# One line per line of the edition; each word as "spelling characters"; word breaks are the scribe's.
+# Only words read in full: everything inside the editor's <...> (lost and restored) and every word touched by it is left out,
+# as are words marked * (restored from elsewhere), Sanskrit names and the Uyghur (Turkic) words of the colophons.
+# Letters as in probes/uyghur_sutra_page.py: ' = aleph, w = o/u, y = i/e or y, q/k = back/front k and g, c = ch;
+# the dots on q, s and n are left out (š → s, q̈ → q, ṅ → n). "## page" lines give the PDF page.
+## 7 text A (Kr IV 271)
+pywkyrsw 妙吉祥 cynsyrmy 眞實名 kyly 敬禮
+kyrsw 吉祥 cykymqw 持金剛
+ywnkm' 勇猛 cywcwr 超出 s'mq'ycwnk 三界中
+## 8
+sys'y 自在 kymqw 金剛 pyrcwnk 密中
+p'qlyn 白蓮 pywd'ncy 妙端正
+cypcy 執持 synkkymqw 勝金剛
+sysy 時時 kwsw 仰上 s'qp'wcyk 作抛擲
+dykyn 第現 pyndynksw 忿等像
+yykyw 亦有 'wpyn 無邊
+ywnkm' 勇猛 dywvwq 調伏 d'ndywc' 難調者
+kw'w 具威
+qwsym 剛尖 cwrsynkqw 出勝光
+sysyw 自手 kwsw 向上
+yywd'y 有大 sypy 慈悲 kypcykw 及智慧
+vwpyn 方便
+kyl'q 喜樂
+'wqy 於行 qycwnkswn 行中尊
+cwnkq'y 衆皆
+## 25 text G (Kr IV 285)
+cwd'y 諸大 tyksy 德是 syrpyr 七滅 cyp'p 諍法 p'nkwr 半月 p'nkwr 半月
+syk'ynk 即應 cwpyr 除滅 'ynkyw 應與 kynsyn 現前 pyny 毘尼 twyw 當與 kynsyn 現前
+'ynkyw 應與 vwcy 不癡 pyny 毘尼 twyw 當與 vwcy 不癡 pyny 毘尼
+t'synkw 多人語 twyw 當與 t'synkw 多人語 'ynkyw 應與 sws'w 如草 pwdy 覆地
+cwd'y 諸大 tyk 德 sycwnk 是中 sy'sy 清淨 vw 不 cwd'ytyk 諸大德
+cy 持
+## 9
+kwpy 向彼 swl'y 如來 p'k'v'n 末遏鑁
+k'wky 究竟 cyqwq 正覺
+'wsyn 於前 kwnkky 恭敬 synq'pcw 伸合掌
+cydym 正念
+pyncw 遍主 ywq' 與我 s'qsyvyyk 作饒益
+yykq' 益我 sypy 慈悲
+swq'n 如幻 'wcwnk 網中 synkkywky 成究竟
+kwnq' 願我
+yywcw 有諸 v'nd'w 煩惱 l'nkysym 亂其心
+vwq'y 不解 tycwnk 泥中
+'yrsy 一切 yywsylwy 有情類
+lyq'q 令獲 'wsw 無上
+kywky 究竟 cyqwq 正覺 cwryw 出有 q'y 壞
+vykd'y 亦大 t'rcynsy 達眞性
+lywcy 了知 qynsym 根心
+## 10
+pywkyrsw 妙吉祥
+cypyrcyw 持密呪
+cwvyrcyk 諸佛勅
+kwnsw 願成
+## 11
+vynly 遠離 v'nd'w 煩惱 ly'wyw 令無餘
+'wcw 於諸 pywq'y 謬解
+pyr 別 'wyysym 無異心
+vycw 爲諸
+pyrsy 密自 s'yc' 在者 cykymqw 持金剛
+kwswl'y 向如來 syn 前
+pyryy 畢已 syq'pcw 而合掌
+yysyn 以身
+s'ky 坐其
+syk' 釋迦
+kywky 究竟 cyqwq 正覺 lwswq 兩足
+mynmwn 面門
+qwcw 廣長
+s'mcwnk 三種 syq'ydwy 世界內
+dywvwq 調伏 syp' 四魔
+kw 具 s'm''qsw 三惡趣
+vykyn 爲現 sysy 清淨 vysywsw 微笑相
+'wky 於其
+## 12
+pynm'n 遍滿
+t'ylykyc' 大力者
+pyrsy 密自 s'ycw 在主
+yywd'y 有大 sypyc' 慈悲者
+swvy 汝爲 lyyyk 利益
+syn 身 pywkyrsw 妙吉祥
+sysy 清淨 cwswy 除罪 kyp 業
+'wq' 於我 sykyn 精勤
+kyrsw 吉祥 cykymqw 持金剛
+q'vy 我爲 sysyqw 此事故
+q'wpyw 巧妙
+cwryywq'y 出有壞
+## 13
+kypcwr 及出
+cycw 之主 yynkyswnk 演偈頌
+pyrcyw 密呪
+swsy 如是 cwrywq'y 出有壞
+cwky 諸境 cydwy 之內
+## 14 text B (Kr IV 266)
+ywq 欲
+'wd'y 於大 l'q 樂
+''n 安 l'q 樂 c' 者 t'yky 大喜
+syqyw 色與 qwd'y 廣大 syn 身
+t'ysyq 大色 pykyp 并及 t'ykysw 大形像
+t'ymykyp 大明及 t'y 大 qwd'y 廣大
+t'ycwnk 大中 vyc' 圍者 syqwd'y 是廣大
+cy'wqwd'y 持於廣大 cykwky 智慧器
+qyw 鉤 v'nd'w 煩惱 qyw 鉤 t'ycwnk 大中 synk 勝
+vw'wn 普聞 p'w 妙 'wn 聞 qyyqwd'y 皆廣大
+kyncwnk 顯中 syksy 即是 qwd'ykyn 廣大顯
+q'yc' 解者 cypcy 執持 q' 化
+t'yq'n 大幻 q'cwnk 化中 sylyyyk 成利益
+t'yq'n 大幻 q'dwy 化內 kycwnk 喜中 ky 喜
+## 15
+t'yq'n 大幻 q' 化 cwnk 中 syq'n 施幻 swr 術
+t'ysy 大施 swyvyswn 最爲尊
+t'ycy 大持 q'y 戒 cwnk 中 cyswsynk 持殊勝
+sykkynqw 即堅固
+cw 住 sylw 靜慮
+yyd'y 以大 cykw 智慧 lycysyn 令持身
+kwswq 具足 t'ylyk 大力
+t'ykwn 大願 synk 勝 cy 智 syd'y 是大 q'y 海
+t'ysw 大慈 swsy 自性 pyn 邊
+vyksy 亦是 t'yvy 大悲 synk 勝 cykw 智慧
+yyw 有 d'y 大 cykw 智慧 kwd'y 具大 cy 智
+t'yq'y 大解 syksy 即是 t'yvw 大方 pyn 便
+kwd'y 具大 syndwnk 神通 kyp 及 t'ylyk 大力
+t'ylyk 大力 kyp 及 yw 與 t'yswq 大速 syr 疾
+vwqd'y 復大 twnk 通 t'ymycynk 大名称
+## 16
+t'ylyk 大力 lyd' 令他 lyswyvwq 令摧伏
+s'myyw 三有 t'ys'n 大山 syr 悉 nynkq'y 能壞
+cyd'y 持大 kynqw 堅固 t'ykymqw 大金剛
+t'ykyn 大緊 t'yywnk 大雄 ywnk 勇
+'wdy 於大 vwcwnk 怖中 sy 施 vw 怖 'wy 畏
+swnc' 尊者 t'ycwnk 大種 sykswsynk 即殊勝
+swsypyrcyw 上師密呪 t'yswsynk 大殊勝
+cws'y 住在 'wpy 於彼 t'ysynk 大乘 sw 相
+sw 相 cwnk 中 swyswsynk 最殊勝
+mycw 明主
+kwd'y 具大 syk 寂 pyk 默 t'ysyk 大寂 pyk 默
+t'ypyr 大密
+yyw 有 d'y 大 pyrcyw 密呪 swsyly 自性理
+ywq 欲 dyk 得
+pyq'n 彼岸 cwnk 中
+syppy 十彼 q'n 岸 t'w 到 sysysy 是清淨
+## 16-17
+swnc' 尊者 sypdy 十地
+cws'y 住在 'wpy 於彼 sypdy 十地
+sypcwnk 十種 c' 者
+sypcwnk 十種 kysw 義相 kycwnk 義中 ky 義
+yyw 有 yw 遺
+kwyw 具有 sypcwnk 十種
+cynsyr 眞實
+## 17 text C (Kr IV 821)
+wynm'n 圓滿 s'q 若 lynq' 蓮華
+vwqsy 復次 tykyn 第現 pyndynk 忿等
+c' 者
+## 18
+kw'wm'swq 具威猛相
+sw 自 syw 手 kwsw 向上 lyp'w 令拋
+qwq 覺 qy 行 cwnk 中
+kwnk 恭 kyn 謹
+kwpy 向彼
+## 19
+sypyr 而没
+kywky 究竟
+t'w 導 sy 師
+yykd'y 亦大 kykw 記句
+tyswyn 頂旋 yynsw 言詞
+sysym 是甚 symky 深義 qwd'y 廣大
+syn 善 kyp 及 qyw 後 syn 善
+## 20
+twyyn 當演 swr 說
+kyns'y 現在 kywky 究竟
+t'yq'n 大幻 q''w 化網 pynswq 本續
+## 20 text D (Kr IV 819)
+swl'y 如來 p'k'v'n 末遏鑁
+swn 尊
+ky 敬 syn 伸 q'pcw 合掌
+sy 是 d'y 大 lyyk 利益
+## 21 text D verso (copy of text B)
+cwnk 中 sw 殊
+lyq'nky 令歡喜
+t'ykwnk 大供 syk 即 t'y 大
+kyncwnk 顯中 syksy 即是
+t'yq'nq'dwy 大幻化內
+q' 化 cwnk 中 sy 施 q'n 幻
+cwnk 中 cy 持
+'wd'y 於大 synswq 忍辱
+## 22
+yyd'y 以大 cykw 智慧 lycysyn 令持身
+swsy 自性 'wlwpyn 無量邊
+yyksy 亦是 t'ypysy 大悲勝
+syndwnk 神通 kyp 及 t'ylyk 大力
+t'ylyk 大力
+## 22 text E (Kr IV 817, copy of text B)
+cws'y 住在
+'wsypcywnk 於十種 sysyc' 清淨者
+sypcwnk 十種 kysw 義相
+## 23
+kwywsypcwnk 具有十種
+yynswr 言說 cynsyr 眞實
+pyns'y 邊際
+## 26 text H (vinaya, like text G)
+kwr 月 swr 說 q'y 戒 ky 經 cwnk 中 l'y 來 s'q 若 py 比 kyv 丘
+pw 毘 ny 尼 'ynk 應 yww 與 'yk 憶 tym 念 pw 毘 ny 尼
+yww 與 sykyncy 自言治 'ynk 應
+yww 與 sw 如 s' 草 pwty 覆地 tw 當 yww 與 sw 如
