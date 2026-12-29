@@ -3,8 +3,14 @@
 Suppl. 1, p. 158-159, and the other Kyoto texts) against stretches of Voynich of the same length.
 Undamaged words only, with the characters each word stands for (word breaks are the scribe's).
 ' = aleph, w = o/u, y = i/e or y, q/k = back/front k and g, nk = ng, c = ch; the dots on q and s are left out.
-usage: PYTHONPATH=. python3 uyghur_sutra_page.py"""
+"eye" (user's choice 2026-12-29): Voynich lines spelt in Uyghur letters by a sign-to-letter guess and split into attested
+syllable spellings, to be read by eye across neighbouring words, once with final -l/-r as the final vowel w (o/u: 23 % of the
+sutra words end so, Voynich words almost never in o) and once as written. No score: substitution output is judged only by eye.
+usage: PYTHONPATH=. python3 uyghur_sutra_page.py [eye]"""
 import random
+import re
+import sys
+import unicodedata
 from pathlib import Path
 from collections import Counter
 
@@ -14,11 +20,23 @@ import table_coordinates as tc
 from dialect_statistics import CUTS, MEDICAL, WHOLE, fingerprint, voynich_words
 from entropy_languages import han
 from key_fit import UNITS
-from silk_road_scripts import spellings
+from homonyms import glyphs
+from silk_road_scripts import NO_DOTS, spellings
+from voynich_corpus import tokens
 
-SUTRAS = Path(__file__).with_name("uyghur_sutras.txt")  # typed off the Kyoto edition; holds the page above and more
+SUTRAS = Path(__file__).with_name("uyghur_sutras.txt")  # typed off the Kyoto edition
 NAMES = ["kinds", "used once", "top-10 share", "length", "length spread", "h1-h2", "h2", None, "same twice", "near-same neighbour"]
 WINDOWS = 400
+EYE_PAGES, EYE_LINES, CHOICES_SHOWN = ("f1r", "f58r", "f103r", "f89v1"), 6, 2
+# Voynich sign groups → Uyghur letters, tried longest first; ^ only at the start of a word, $ only at its end (theories/uyghur.md 4, 6, 7)
+SIGN_TO_LETTER = {"^qo": "'w", "dy$": "nk", "iin": "n", "in": "n", "ckh": "k", "cth": "t", "cph": "p", "cfh": "p", "ch": "c",
+                  "sh": "s", "o": "w", "a": "'", "y": "y", "e": "y", "i": "y", "d": "t", "k": "k", "t": "t", "p": "p", "f": "p",
+                  "m": "m", "s": "s", "n": "n", "q": "q", "r": "r", "l": "l", "g": "q", "x": "s"}
+FINAL_VOWEL = {"l$": "w", "r$": "w"}
+UYGHUR_LETTERS = {"ALEPH": "'", "BETH": "v", "GIMEL-HETH": "q", "WAW": "w", "ZAYIN": "z", "FINAL HETH": "q", "YODH": "y",
+                  "KAPH": "k", "LAMEDH": "l", "MEM": "m", "NUN": "n", "SAMEKH": "s", "PE": "p", "SADHE": "c", "RESH": "r",
+                  "SHIN": "s", "TAW": "t", "LESH": "t"}
+SAME_LETTER = str.maketrans("dv", "tp")  # Shōgaito's d and v are taw and beth
 
 
 def summary(words):
@@ -42,7 +60,7 @@ def joined_chinese(sizes, rng):
 
 
 def main():
-    tokens = [t for line in SUTRAS.read_text().splitlines() if not line.startswith("#") for t in line.split()]
+    tokens = sutra_tokens()
     words, characters = tokens[::2], tokens[1::2]
     per_word = np.bincount([len(c) for c in characters])[1:] / len(words)
     print(f"{len(words)} words, {sum(map(len, characters))} syllables; words of 1, 2, 3 … syllables: "
@@ -71,5 +89,73 @@ def main():
         row(name, r.mean(axis=0), f"{distance(r):8.2f}")
 
 
+def sutra_tokens():
+    return [t for line in SUTRAS.read_text().splitlines() if not line.startswith("#") for t in line.split()]
+
+
+def latin(spelling):
+    return "".join(UYGHUR_LETTERS[unicodedata.name(c).split("LETTER ")[-1]] for c in spelling)
+
+
+def syllable_spellings():
+    """Uyghur-letter spelling → characters: the attested table, then the single-character words of the sutras first"""
+    table, sutra = {}, Counter()
+    words = sutra_tokens()
+    for spelling, characters in zip(words[::2], words[1::2]):
+        sutra.update(characters)
+        if len(characters) == 1:
+            table.setdefault(spelling.translate(SAME_LETTER), []).append(characters)
+    for character, forms in spellings()[NO_DOTS].items():
+        for form in forms:
+            table.setdefault(latin(form), []).append(character)
+    return {s: sorted(set(c), key=lambda c: -sutra[c]) for s, c in table.items()}
+
+
+def uyghur_letters(word, rules):
+    out, position = "", 0
+    while position < len(word):
+        for key, letters in rules:
+            sign = key.strip("^$")
+            if (key[0] != "^" or position == 0) and word.startswith(sign, position) and (key[-1] != "$" or position + len(sign) == len(word)):
+                out, position = out + letters, position + len(sign)
+                break
+        else:
+            out, position = out + "?", position + 1
+    return out
+
+
+def split(letters, table):
+    """fewest attested syllables that spell the letters, or None"""
+    best = {0: []}
+    for end in range(1, len(letters) + 1):
+        options = [best[start] + [letters[start:end]] for start in range(end) if start in best and letters[start:end] in table]
+        if options:
+            best[end] = min(options, key=len)
+    return best.get(len(letters))
+
+
+def eye():
+    table = syllable_spellings()
+    order = lambda rules: sorted(rules.items(), key=lambda kv: (-len(kv[0].strip("^$")), -len(kv[0])))
+    variants = {"final -l/-r = w": order(FINAL_VOWEL | SIGN_TO_LETTER), "as written": order(SIGN_TO_LETTER)}
+    lines = Counter()
+    for t in tokens():
+        if t.folio in EYE_PAGES and t.locus == "P":
+            lines[t.folio, t.line] += 0
+    words = [(t.folio, t.line, t.word) for t in tokens() if t.folio in EYE_PAGES and t.locus == "P" and re.fullmatch("[a-z]+", t.word)]
+    for page in EYE_PAGES:
+        numbers = sorted({n for f, n, _ in words if f == page})[:EYE_LINES]
+        for number in numbers:
+            line = [w for f, n, w in words if f == page and n == number]
+            print(f"\n{page}.{number}  " + " ".join(line) + "\n" + " " * (len(page) + len(str(number)) + 3) + " ".join(map(glyphs, line)))
+            for name, rules in variants.items():
+                spelt = [uyghur_letters(w, rules) for w in line]
+                read = []
+                for letters in spelt:
+                    pieces = split(letters, table)
+                    read.append("".join("/".join(table[p][:CHOICES_SHOWN]) + "·" for p in pieces).rstrip("·") if pieces else "□")
+                print(f"  {name:16} " + " ".join(spelt) + "\n  " + " " * 17 + "  ".join(read))
+
+
 if __name__ == "__main__":
-    main()
+    eye() if "eye" in sys.argv else main()

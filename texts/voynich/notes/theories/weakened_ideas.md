@@ -1208,3 +1208,14 @@ Test: `probes/table_coordinates.py turkic` → table_coordinates_turkic.out. Mod
 
 Weakened: the Voynich as a plain spelling of a Turkic harmony language. Not covered: Old Uyghur itself rather than Turkish; a Turkic text written by syllables with a Chinese-like code.  
 
+
+## Final -l/-r as the Uyghur final vowel (2026-12-29, user's choice "Look by eye")  
+Idea: Chinese written in Uyghur letters ends in w (o/u) in 23 % of words and never in l; the Voynich ends in -l 󿐚 / -r 󿐃 in about 30 % and almost never in o 󿐔. So -l/-r might be the final vowel.  
+Test: probes/uyghur_sutra_page.py eye → uyghur_sutra_page_eye.out. Each Voynich word is spelt in Uyghur letters (qo- = 'w, o = w, a = ', y/e/i = y, ch = c, sh = s, d = t, -dy = nk, -iin = n) and split into attested syllable spellings (859 characters + the typed sutras). Lines are from f1r, f58r, f103r and f89v1, once with -l/-r = w and once as written.  
+- More words spell into real syllables with -l/-r = w (127 of 236 against 83). That only says many Chinese syllables end in o/u.  
+- Read by eye there is no phrase anywhere, for example:  
+  - f58r.5 qor dchair am otar otar char ar al char ar 󿐝󿐔󿐃 󿐉󿐌󿐏󿐐󿐀󿐃 󿐐󿐄 󿐔󿐣󿐐󿐃 󿐔󿐣󿐐󿐃 󿐌󿐏󿐐󿐃 󿐐󿐃 󿐐󿐚 󿐌󿐏󿐐󿐃 󿐐󿐃 → 於 □ □ □ □ 草 遠 遠 草 遠  
+  - f89v1.7 qokey daiin cheey ctho … → 遠義 檀 持於 當 □ 遠無 是遠 世 無 種  
+- The Voynich's repeated short words (ar, al, or, ol) all become the same syllable 'w / ww, so a line turns into one syllable over and over.  
+
+Weakened: final -l/-r as the Uyghur vowel ending, with this sign key. Not covered: other sign keys, a fitted key (next: key fit on the sutras).  
