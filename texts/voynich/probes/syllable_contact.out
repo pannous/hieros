@@ -17,3 +17,9 @@ Syllable scripts (one unit = one syllable)
   Cantonese, jyutping                           0.010 bits    0.3% of the possible  (50000 units)
   Tang Chinese                                  0.025 bits    0.7% of the possible  (44798 units)
   Tibetan, Wylie                                0.139 bits    4.0% of the possible  (30009 units)
+Running Chinese with the scribe's word breaks, 444 words, against stretches as long
+  Uyghur-letter sutras, words                   0.048 bits    1.8% of the possible  (444 units)
+  99.7% of the words split without loss, the rest left out
+  Voynich words, every stroke, 40 stretches     0.179 bits median  (0.050 … 0.347)
+  Latin words, 40 stretches                     0.056 bits median  (-0.025 … 0.215)
+  Latin syllables, 40 stretches                 0.352 bits median  (0.186 … 1.020)
