@@ -9,19 +9,21 @@ User: Uyghur has a 17–18 letter alphabet, and so has the f57v ring, even if it
 | syllables per word | 1 | 2 | 3 | 4 |  
 |---|---|---|---|---|  
 | Uyghur page (82 words) | 33 % | 52 % | 13 % | 1 % |  
+| Uyghur sutras, 7 texts (444 words) | 27 % | 56 % | 15 % | 1 % |  
 | Voynich B, our cut | 41 % | 49 % | 9 % | 1 % |  
 | Voynich A, our cut | 53 % | 38 % | 8 % | 1 % |  
 | Voynich, plain vowel cut | 66 % | 30 % | 3 % | 0 % |  
 
 4. **ŋ is written with two letters**, n + g or n + k (49 % of the spellings of old -ŋ), like the two signs of our -dy 󿐉󿐗 = ŋ, where d is already N.  
-5. **Endings of the page:** y (i) 34 %, n 18 %, w (o/u) 16 %, nk (ŋ) 13 %. Voynich: -y 󿐗 22.5 %, -dy 󿐉󿐗 18.1 %, -iin 󿐀󿐀󿐁/-in 󿐀󿐁 16.0 %. The commonest ending is an i-sound in both if final y is iᵝ.  
+5. **Endings of the page:** y (i) 34 %, n 18 %, w (o/u) 16 %, nk (ŋ) 13 %; of all 444 typed words: y 31 %, w 23 %, nk 11 %, n 11 %, ' 6 %, q 5 %, k 5 %, r 4 %, l 0 %. Voynich: -y 󿐗 22.5 %, -dy 󿐉󿐗 18.1 %, -iin 󿐀󿐀󿐁/-in 󿐀󿐁 16.0 %. The commonest ending is an i-sound in both if final y is iᵝ.  
 6. **Teeth.** Uyghur a (aleph) and n are the same small stroke inside a word, and only the end of the word tells them apart: compare -ain 󿐐󿐀󿐁, -aiin 󿐐󿐀󿐀󿐁, where strokes are counted before a tailed end sign.  
 7. **A silent letter at the start.** Words beginning with o/u are written aleph + w. That is a sign which stands only at the start before one vowel, as q does before o in qo- 󿐝󿐔. (C) Against: only 2 of 82 words of the page (2.6 % of syllables in the word list) start so, but 9% of Voynich A and 17% of B words start with qo-  
 
 ## What does not match  
 - letter key: Uyghur spellings fit Voynich **worst** of ten models (3.81 bits; Arabic 3.52, Min 3.55, Latin 3.64). So the text is not simply Uyghur letters in disguise, at least not this mix of spellings and centuries  
 - the letter shapes differ  
-- words of the page have 4.8 letters, Voynich words 3.6  
+- words of the page have 4.8 letters, Voynich words 3.6; on all 444 typed words 5.0, with a wider length spread (1.9 against 1.3)  
+- on 444 words the sutras sit with Chinese joined into words in any spelling (distance 0.8–1.0), Voynich A and B far off (1.46, 1.47): Voynich is more predictable from sign to sign (h1−h2 1.6–1.8 against 0.9) and repeats near-same neighbours four times as often (0.05 against 0.014); probes/uyghur_sutra_page.out  
 - nothing in the page ends like -l 󿐚 and -r 󿐃 (30 % of Voynich words); -r is 1 %  
 - low letter predictability (h2 2.18 on the page, Voynich 1.9–2.0) is shared by Chinese in every spelling (2.16–2.51), other languages 2.6–3.0: it supports Chinese, not Uyghur  
 - point 3 depends on our cut (o- as a syllable), on one page, ± 5 points, damaged words left out  
@@ -32,7 +34,7 @@ User: Uyghur has a 17–18 letter alphabet, and so has the f57v ring, even if it
 - this could explain why the Voynich text has no clear sign for m- (C)  
 
 ## Next  
-- type off the 15 leaves of the Kyoto paper (its text layer is too noisy to use) and repeat the word and ending counts on ~10 × more text  
+- DONE: typed off the Kyoto paper into probes/uyghur_sutras.txt (444 whole words of texts A–E, G, H; B, D, E are copies of one sutra) and reran the counts  
 - key fit against this running text instead of the mixed word list  
 
 ## Data in probes/data/foreign_spellings/uyghur/  
