@@ -38,6 +38,8 @@ User: Uyghur has a 17–18 letter alphabet, and so has the f57v ring, even if it
 - DONE: key fit against the running sutras (silk_road_scripts.py sutras, every model text cut to its 2,660 units): 3.66 bits, better than the mixed Uyghur word list (3.77) but in the middle of the pack, behind Cantonese 3.50–3.57, Hakka, Wu, Min, Arabic and Latin (3.61–3.65). No sign that the key is Uyghur letters  
 - DONE, weakened: final -l/-r read as the Uyghur final vowel, by eye (weakened_ideas.md)  
 
+- more running text: the full Berlin booklet U 5335 is edited only in a paid book (Shōgaito et al. 2015, Berliner Turfantexte 34, Brepols, ISBN 978-2-503-56541-5). Yakup 2023 (Acta Orientalia Hung. 76, saved as aorient2023_U5335_qianziwen.pdf) is Chinese in characters read the Uyghur way, not Chinese in Uyghur letters, so it adds nothing to type  
+
 ## Data in probes/data/foreign_spellings/uyghur/  
 | file | what |  
 |---|---|  
