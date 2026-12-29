@@ -6,7 +6,7 @@ model trained on that stream (half A of the text runs) scores the Voynich syllab
 previous syllable (unigram cross-entropy − bigram cross-entropy). Negative control: readings shuffled across characters.
 Positive control: half B of the old texts written as Hakka, with 0/30/60/90 % of the syllables replaced by random Voynich
 syllables, scored the same way and cut to the length of the Voynich stream.
---genre=medical|buddhist|dharani|verse|all picks the training texts (user 2026-12-23: the grammar looks formulaic and parallel,
+--genre=medical|medical_novel|buddhist|dharani|verse|all picks the training texts (user 2026-12-23: the grammar looks formulaic and parallel,
 Dunhuang and Uyghur Chinese was mostly Buddhist); other genres write sequence_fit.<genre>.out
 usage: PYTHONPATH=. python3 sequence_fit.py [--genre=buddhist]   (writes sequence_fit.out)"""
 import math
@@ -18,7 +18,7 @@ from pathlib import Path
 
 from bath_homophones import TEXTS
 from entropy_languages import HAN, body
-from freq_candidates import OLD_TEXTS, TESTED_NAMES, character_classes, setup, voynich_classes
+from freq_candidates import MEDICAL_TEXTS, OLD_TEXTS, TESTED_NAMES, character_classes, setup, voynich_classes
 from read_aloud import O_SOUND, is_foreign, syllable_split
 from sound_similarity import ours
 from voynich_corpus import tokens
@@ -34,6 +34,7 @@ SHOWN_PAIRS = 10
 OUT = Path(__file__).with_suffix(".out")
 GENRE_FLAG = "--genre="
 DEFAULT_GENRE = "medical"
+LOCAL_GENRES = {DEFAULT_GENRE: MEDICAL_TEXTS, "medical_novel": OLD_TEXTS}  # "medical" held the novel 西遊記 too until 2026-12-29
 DOWNLOADED = Path(__file__).parent / "data" / "buddhist"  # zh.wikisource raw pages, fetched by data/buddhist/fetch.py
 GENRES = {"buddhist": ["heart", "diamond", "amitabha"], "dharani": ["dabei", "lengyan", "wangsheng", "zhunti", "xiaozai"],
           "verse": ["qianziwen", "shijing", "lisao", "jiuge"]}
@@ -77,8 +78,8 @@ def voynich_streams(vocabulary):
 
 
 def genre_text(genre):
-    if genre == DEFAULT_GENRE:
-        return "\n".join(body(TEXTS[name]) for name in OLD_TEXTS)
+    if genre in LOCAL_GENRES:
+        return "\n".join(body(TEXTS[name]) for name in LOCAL_GENRES[genre])
     pages = []
     for name in GENRES[genre]:
         text = (DOWNLOADED / f"{name}.raw").read_text()
@@ -175,7 +176,7 @@ def main():
         spread = (sum((c - mean) ** 2 for c in control) / len(control)) ** .5 or 1e-9
         return f"{real:+.3f} {mean:+.3f} {(real - mean) / spread:+6.1f}"
 
-    lines = [__doc__.split("\n")[0], f"training genre: {genre} ({', '.join(GENRES.get(genre, OLD_TEXTS))})", f"vocabulary {len(vocabulary)} syllables; Voynich bigrams: {len(inside)} inside words, {len(running)} along lines; "
+    lines = [__doc__.split("\n")[0], f"training genre: {genre} ({', '.join(LOCAL_GENRES.get(genre) or GENRES[genre])})", f"vocabulary {len(vocabulary)} syllables; Voynich bigrams: {len(inside)} inside words, {len(running)} along lines; "
              f"models trained on {sum(len(r) for r in half_a)} characters (half A)",
              "cells: gain under the variety's model, mean gain under its shuffled readings, z of the difference (bits per syllable)", "",
              f"{'variety':26} | {'Voynich inside words':^22} | {'Voynich along lines':^22} | " + " | ".join(f"{f'Hakka text, noise {n:.0%}':^22}" for n in NOISE)]

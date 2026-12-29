@@ -74,3 +74,6 @@ Each Chinese line's first character is replaced by the initial consonant of its 
 
 ## Verdict  
 The genre matters for the patterns, not for the key. Formulaic religious and verse text shares the Voynich's X a X b frames. A Buddhist, dharani or verse model gives no variety a significant fit, although the test detects a true key at 30 % noise with z ≥ 9 in every genre. Old Uyghur and Dunhuang Tibetan letter readings drift slightly upward under verse, but stay inside the noise.  
+
+## Rerun without the novel (2026-12-29)  
+The "medical" column above was trained on the three medical texts **and** the novel 西遊記. In `sequence_fit.py` "medical" is now 黃帝內經, 傷寒論 and 本草 only; the old mix is `--genre=medical_novel`. z on the medical texts alone (inside words / along lines): Tang +2.2 / +1.0, Min 1604 +0.7 / −1.1, Min today −1.1 / −1.5, Wu −0.4 / −1.3, Cantonese −2.1 / −2.4, Hakka −2.6 / −3.3, Dunhuang +0.4 / −0.4, Old Uyghur −1.9 / −1.1, the four northwest dialects of today −0.8 to +1.1. Still no variety near the +18 of a true key with 30 % errors.  

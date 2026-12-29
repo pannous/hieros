@@ -38,7 +38,8 @@ OLD_COLUMN_PREFIX = "by sound"  # earlier header names of these columns; now jus
 MODERN = "modern"  # the user's column: modern Mandarin pinyin, for recognition only; cells the user typed stay (user 2026-12-23)
 # old frequency: the medical classics plus 西遊記 (c. 1590), the vernacular Ming text nearest to speech around 1400;
 # writing was Classical or northern vernacular, so there is no separate frequency list per dialect: one old ranking, read in each dialect
-OLD_TEXTS = ["黃帝內經", "傷寒論", "本草", "西遊記"]
+MEDICAL_TEXTS = ["黃帝內經", "傷寒論", "本草"]
+OLD_TEXTS = [*MEDICAL_TEXTS, "西遊記"]
 # each column in the spelling its source uses (user 2026-12-23: pinyin only for Mandarin), toneless
 VARIETY_NAMES = {"O": "Old Mandarin 1324 (IPA)", "N": "Min 1604 (IPA)", "W": "Wu 1853 (IPA)", "T": "Tang (IPA)", "C": "Cantonese (jyutping)",
                  "K": "Hakka (IPA)", "n": "Min today (Tâi-lô)", "D": "Dunhuang, Tibetan letters", "U": "NW, Old Uyghur letters"}

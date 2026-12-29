@@ -14,7 +14,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 
-from freq_candidates import TESTED_NAMES, character_classes, setup, voynich_classes
+from freq_candidates import MEDICAL_TEXTS, TESTED_NAMES, character_classes, setup, voynich_classes
 from sequence_fit import MIN_CLASS_COUNT, OLD_VARIETIES, Model, encoded, shuffled, text_runs
 from read_aloud import O_SOUND, is_foreign, syllable_split
 from sound_similarity import ours
@@ -24,7 +24,6 @@ GENRES = ("medical", "all")
 MIN_PAIRS, DEALS, SEED = 40, 30, 1
 SHOWN_PAGES, SHOWN_LINES = 3, 8
 FRONT_MARK = re.compile(r"^(qo|o|y)(?=[a-z])")
-MEDICAL_ONLY = ("黃帝內經", "傷寒論", "本草")  # the "medical" genre of sequence_fit also holds 西遊記
 PAIR_LEAST, PAIR_ABOVE, PAIR_CHANCE, PAIRS_SHOWN, TERMS_SHOWN = 6, 5.0, (0.8, 1.25), 14, 4
 
 
@@ -69,7 +68,7 @@ def main():
     page_pairs = {p: pairs for p, pairs in page_pairs.items() if len(pairs) >= MIN_PAIRS}
     rng = random.Random(SEED)
     for genre in GENRES:
-        runs = medical_runs() if genre == "medical" else [r for half in text_runs(genre) for r in half]
+        runs = genre_runs(genre)
         known = {c for r in runs for c in r} & set(sounds)
         maps = {v: character_classes(v, sounds, known, ordered) for v in OLD_VARIETIES}
 
@@ -106,10 +105,8 @@ def main():
                 break
 
 
-def medical_runs():
-    from bath_homophones import TEXTS
-    from entropy_languages import HAN, body
-    return HAN.findall("\n".join(body(TEXTS[name]) for name in MEDICAL_ONLY))
+def genre_runs(genre):
+    return [run for half in text_runs(genre) for run in half]
 
 
 def one_syllable(word, vocabulary):
@@ -142,13 +139,13 @@ def read_pairs():
     counts = voynich_classes()
     vocabulary = {s for s, n in counts.items() if n >= MIN_CLASS_COUNT}
     ordered = sorted(vocabulary, key=lambda s: -counts[s])
-    runs = medical_runs()
+    runs = genre_runs("medical")
     known = {c for r in runs for c in r} & set(sounds)
     pairs = Counter(q for r in runs for q in zip(r, r[1:]))
     found = word_pairs(vocabulary)
     groups = {"fixed pairs": sorted((p for p, (c, r) in found.items() if r >= PAIR_ABOVE), key=lambda p: -found[p][0])[:PAIRS_SHOWN],
               "luck: pairs at chance": sorted((p for p, (c, r) in found.items() if PAIR_CHANCE[0] <= r <= PAIR_CHANCE[1]), key=lambda p: -found[p][0])[:PAIRS_SHOWN]}
-    print(f"{' + '.join(MEDICAL_ONLY)}; per variety: how often the texts have any character pair written that way, then the commonest ({TERMS_SHOWN})")
+    print(f"{' + '.join(MEDICAL_TEXTS)}; per variety: how often the texts have any character pair written that way, then the commonest ({TERMS_SHOWN})")
     for v in OLD_VARIETIES:
         choices = defaultdict(list)
         for c, s in character_classes(v, sounds, known, ordered).items():

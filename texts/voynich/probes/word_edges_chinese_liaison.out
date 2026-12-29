@@ -1,0 +1,28 @@
+millibits above the same words dealt inside the line; columns: last i -> first i+1  first i -> last i+1  first i -> first i+1  last i -> last i+1
+Fuzhou, dictionary readings, as written       13.7     13.5     22.5     10.4
+Fuzhou, dictionary readings, each word backwards    13.6     13.7     10.4     23.0
+Fuzhou, dictionary readings, line backwards    13.2     13.7     22.5     10.4
+Fuzhou, first sounds changed in phrases of 2, as written   258.8      6.0    198.0     10.5
+Fuzhou, first sounds changed in phrases of 2, each word backwards     6.0    259.0     10.3    198.5
+Fuzhou, first sounds changed in phrases of 2, line backwards     6.0    259.1    198.3     10.3
+Fuzhou, first sounds changed in phrases of 1/2/3, as written   229.6      6.2     36.9     10.4
+Fuzhou, first sounds changed in phrases of 1/2/3, each word backwards     5.8    229.3     10.4     37.3
+Fuzhou, first sounds changed in phrases of 1/2/3, line backwards     5.8    229.1     36.9     10.4
+Fuzhou, first sounds changed in phrases of 1/2/3/4, as written   306.5      5.6     30.2     10.2
+Fuzhou, first sounds changed in phrases of 1/2/3/4, each word backwards     5.1    306.9     10.3     29.5
+Fuzhou, first sounds changed in phrases of 1/2/3/4, line backwards     5.5    306.8     29.7     10.5
+Fuzhou, first sounds changed in phrases of 10, as written   798.5     -0.4     36.8     10.4
+Fuzhou, first sounds changed in phrases of 10, each word backwards    -0.8    798.9     10.4     36.5
+Fuzhou, first sounds changed in phrases of 10, line backwards    -0.2    798.8     36.7     10.6
+Fuzhou, first sounds changed in phrases of 2, + the Voynich's lean, as written   226.9      3.8     79.8     10.4
+Fuzhou, first sounds changed in phrases of 2, + the Voynich's lean, each word backwards     3.9    226.5     10.2     79.7
+Fuzhou, first sounds changed in phrases of 2, + the Voynich's lean, line backwards     3.8    226.8     79.6     10.4
+Fuzhou, first sounds changed in phrases of 1/2/3, + the Voynich's lean, as written   210.1      2.8     17.6     10.4
+Fuzhou, first sounds changed in phrases of 1/2/3, + the Voynich's lean, each word backwards     3.0    210.3     10.5     17.7
+Fuzhou, first sounds changed in phrases of 1/2/3, + the Voynich's lean, line backwards     3.0    210.1     17.5     10.5
+Fuzhou, first sounds changed in phrases of 1/2/3/4, + the Voynich's lean, as written   258.5      3.5     14.6     10.5
+Fuzhou, first sounds changed in phrases of 1/2/3/4, + the Voynich's lean, each word backwards     3.1    258.4     10.5     14.6
+Fuzhou, first sounds changed in phrases of 1/2/3/4, + the Voynich's lean, line backwards     3.1    259.0     14.6     10.5
+Fuzhou, first sounds changed in phrases of 10, + the Voynich's lean, as written   553.4     -0.6     17.2     10.3
+Fuzhou, first sounds changed in phrases of 10, + the Voynich's lean, each word backwards    -0.3    553.1     10.6     17.9
+Fuzhou, first sounds changed in phrases of 10, + the Voynich's lean, line backwards    -0.2    553.1     17.0     10.3

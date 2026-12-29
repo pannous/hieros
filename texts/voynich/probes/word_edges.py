@@ -21,6 +21,11 @@ table) put before each syllable, alone and together with the shift by the plain 
 front piece (qo-, o-, y-, other) drawn from what the Voynich puts after that ending (user's choice).
 "chinese both": as "fitted", but the front piece drawn from what the Voynich puts between that ending before and the word's own
 ending: a word shaped from both sides (2026-12-28).
+"chinese liaison": Fuzhou Min as it is spoken: inside a phrase the end of a syllable changes the first sound of the next (after a vowel p > β,
+t s > l, k h > nothing, ts > ʒ; after ŋ p > m, t s l > n, k h nothing > ŋ, ts > ʒ; after ʔ no change; rules from general knowledge of
+the dialect). Phrases of FEET syllables (LINE = the whole line), and the same with the Voynich's lean on top (2026-12-29).
+"stems": the same stem bare and with a sign in front, at the line start and after each kind of ending: does the front sign look like
+a first sound that is kept after a pause and lost inside a phrase (2026-12-29)?
 "starts": which pairs of first signs (word i, word i+1) come above or below chance, as counted and with the ending of word i held
 (excess = observed - expected, summed over the endings).
 "chinese sticky": the soft front piece (30 % by the table), and in STICKS of the words the front piece of the word before again
@@ -31,7 +36,7 @@ the line's start and from its end, against the words dealt inside their line. Ch
 initial and rime (Hakka).
 "ring": do the joints of the Voynich follow the f57v ring? For ending and next first sign that are both ring signs, the excess over chance by
 their distance on the ring (next minus last, 13 places), and how much one distance stands out, against rings dealt again (RINGS).
-usage: PYTHONPATH=. python3 word_edges.py [examples|second|planted|chinese [shifted|marks]|ring] > word_edges[_mode].out"""
+usage: PYTHONPATH=. python3 word_edges.py [examples|stems|second|planted|chinese [shifted|marks|soft|fitted|both|sticky|liaison]|ring] > word_edges[_mode].out"""
 import random
 import sys
 from collections import Counter
@@ -48,6 +53,13 @@ MARKS = ("Q", "O", "Y", "")  # front pieces like qo-, o-, y- and none
 RINGS = 1000
 SHARES = (0.1, 0.2, 0.3, 0.5)
 STICKS = (0.1, 0.2, 0.4)
+STEMS = ("aiin", "ain", "ar", "al", "ol", "or", "chedy", "chey", "chol", "shedy", "kaiin", "keedy")
+FEET = ((2,), (1, 2, 3), (1, 2, 3, 4), (LINE,))  # phrase lengths, dealt evenly along the text
+FUZHOU_VOWELS = set("aeiouyɛɔøœ")
+FUZHOU = "福州话同音字表2025-5-21.tsv"
+INITIALS = {"tsʰ": "C", "ts": "Z", "pʰ": "P", "tʰ": "T", "kʰ": "K"}  # one letter each, so that the first letter is the whole first sound
+AFTER_VOWEL = {"p": "β", "P": "β", "t": "l", "T": "l", "s": "l", "k": "", "K": "", "h": "", "Z": "ʒ", "C": "ʒ"}
+AFTER_NASAL = {"p": "m", "P": "m", "t": "n", "T": "n", "s": "n", "l": "n", "k": "ŋ", "K": "ŋ", "h": "ŋ", "Z": "ʒ", "C": "ʒ"}
 FRONTS = (("qo", "Q"), ("o", "O"), ("y", "Y"))
 EDGES = {"first": lambda w: w[0], "last": lambda w: w[-1]}
 PAIRS = [("last", "first"), ("first", "last"), ("first", "first"), ("last", "last")]
@@ -114,6 +126,24 @@ def examples():
                 words = Counter((x, y) for line in lines for x, y in zip(line, line[1:]) if x[-1] == a and y[0] == b).most_common(3)
                 shown = ", ".join(f"{eva(x)} {eva(y)} {glyphs(eva(x))} {glyphs(eva(y))}" for (x, y), _ in words)
                 print(f"  -{eva(a):3} {glyphs(eva(a))} | {eva(b):3}- {glyphs(eva(b))}  {ratio[(a, b)]:4.2f}x  {pairs[(a, b)]:5}   {shown}")
+
+
+def stems():
+    from homonyms import glyphs
+    for hand, lines in hands().items():
+        print(f"\n## Currier {hand}: share of each form of the stem, by what stands before it")
+        for stem in STEMS:
+            places = {}
+            for line in lines.values():
+                for before, word in zip([None, *line], line):
+                    if word.endswith(stem) and len(word) <= len(stem) + 2:
+                        place = "line start" if before is None else "after -" + before[-1]
+                        places.setdefault(place, Counter())[word[:-len(stem)] or "bare"] += 1
+            print(f"{stem} {glyphs(stem)}")
+            for place in ("line start", "after -y", "after -n", "after -r", "after -l", "after -s", "after -o"):
+                forms = places.get(place, Counter())
+                n = sum(forms.values())
+                print(f"  {place:10} {n:5}  " + "  ".join(f"{front} {c / n:.0%}" for front, c in forms.most_common(7)))
 
 
 def start_excess(lines, held):
@@ -319,10 +349,41 @@ def ring(rng):
         print(f"distance {d}: " + ", ".join(f"-{a}|{b}- {c}" for c, a, b in top))
 
 
+def one_letter_initial(syllable):
+    return next((letter + syllable[len(sound):] for sound, letter in INITIALS.items() if syllable.startswith(sound)), syllable)
+
+
+def liaison(lines, feet, rng):
+    def joined(before, word):
+        if before[-1] == "ŋ":
+            return "ŋ" + word if word[0] in FUZHOU_VOWELS else AFTER_NASAL.get(word[0], word[0]) + word[1:]
+        if before[-1] in FUZHOU_VOWELS and word[1:]:
+            return AFTER_VOWEL.get(word[0], word[0]) + word[1:]
+        return word
+    out = []
+    for line in lines:
+        new, left = [], 0
+        for k, word in enumerate(line):
+            new.append(joined(line[k - 1], word) if left else word)
+            left = (left or rng.choice(feet)) - 1
+        out.append(new)
+    return out
+
+
+def fuzhou(text, rng):
+    from chinese_varieties import readings
+    known = readings(FUZHOU)
+    lines = cut([one_letter_initial(known[c]) for c in text if c in known])
+    spoken = {f"Fuzhou, first sounds changed in phrases of {'/'.join(map(str, feet))}": liaison(lines, feet, rng) for feet in FEET}
+    return {"Fuzhou, dictionary readings": lines} | spoken | {f"{name}, + the Voynich's lean": fitted(l, rng) for name, l in spoken.items()}
+
+
 def chinese(rng):
     from chinese_varieties import CORE, readings
     from entropy_languages import CHINESE, han, tibetan
     text = han(CHINESE[CHINESE_BOOK])
+    if "liaison" in sys.argv:
+        return table(fuzhou(text, rng), rng)
     texts = {}
     for name, source in CORE.items():
         known = readings(source)
@@ -355,6 +416,8 @@ def main():
         return planted(rng)
     if "pairs" in sys.argv:
         return word_pairs(rng)
+    if "stems" in sys.argv:
+        return stems()
     if "starts" in sys.argv:
         return starts()
     if "ring" in sys.argv:
