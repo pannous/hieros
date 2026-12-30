@@ -1246,3 +1246,7 @@ Counted as alike: the k/t + e + (d)y words whatever stands in front (qokedy, oke
 - Real doubling comes in twos: 翕翕 5, 蒸蒸 3, 漐漐 3 (傷寒論), 冥冥 11, 洒洒 7 (黃帝內經). The same word three times is an outcry in the novel (好好好) or a row of numbers (三三三).  
 So runs of four and five fit no Chinese medical prose in any of the five dialects, and one word family alone gives as many runs of three as all syllables of Chinese together. Best place for the idea: pairs, as in 蒸蒸發熱 "steaming, fever breaks out".  
 Weakened: qokedy as a word of its own meaning in plain prose. A spell or a table of forms would still allow it.  
+
+## ol 󿐔󿐚 as the number 一 "one", and qokar shy qokar shor 󿐝󿐔󿐢󿐐󿐃 󿐊󿐏󿐗 󿐝󿐔󿐢󿐐󿐃 󿐊󿐏󿐔󿐃 as 乍數乍疏 (2026-12-30, user's choice)  
+一: no other numbers stand before the same words, the neighbours are not those of 一升 or 一名, and before kaiin ol takes the place of a front mark (o, y, l). 乍數乍疏: one place, no 脈 "pulse" or 死 near it.  
+Weakened; theories/parallel_frames.md. ol = 一 revives if its following words also turn up after a small set of other words (二 三 五).  

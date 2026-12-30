@@ -14,3 +14,22 @@ Candidates to read by eye, not readings.
 - **qokar shy qokar shor 󿐝󿐔󿐢󿐐󿐃 󿐊󿐏󿐗 󿐝󿐔󿐢󿐐󿐃 󿐊󿐏󿐔󿐃 = 乍數乍疏** "now fast, now slow", said of the pulse (f86v5.2; Hakka tsa sɿ tsa so, 0.82). The books have it 7 times in both orders (乍數乍疏, 乍疏乍數).  
   - f102v2.23 okey shey okey oiees fits the same phrase at 0.72, the second half badly.  
   - Against: qokar frames two words only twice in the whole text. The other is qokar okar qokar odaly (f95r2.6).  
+
+## Both lines read in their surroundings (2026-12-30, user's choice "一…一… lines", "乍數乍疏 line")  
+**ol 󿐔󿐚 = 一: weakened.**  
+- In the medical books 一 stands before 名 (300, "also called"), 升 (104), 兩 (77), 日 (58), 寸, 枚, 尺: names and measures. The commonest words after ol are shedy 󿐊󿐏󿐆󿐉󿐗 (24, 3.8 times chance), chedy 󿐌󿐏󿐆󿐉󿐗 (22), aiin 󿐐󿐀󿐀󿐁 (14), sheey, cheey (11 each), kaiin 󿐢󿐐󿐀󿐀󿐁 (10, 8.8 times chance).  
+- ol shedy would be 一升 "one measure" (Tang ʔʲit ɕɨŋ; both fit fully). But 一升 follows 溫服 "take warm" (49) or 煮取 "boil down to" (26) and mostly ends the phrase, while ol shedy has a different word before it nearly every time and seldom ends the line. A measure also needs other numbers before it, and shedy has none (theories/shedy_water.md).  
+- kaiin without a front mark follows ol 10, y 5, o 4, l 4: the same marks as in olkaiin, ykaiin, okaiin, lkaiin. So ol before kaiin looks like a front mark written apart, not a number.  
+
+**qokar shy qokar shor = 乍數乍疏: weakened, one good place only.** In the books 脈 "pulse" or 死 "dies" stands beside the phrase. In f86v5.1–6 nothing repeats that could be 脈. The nearest echo is line 10, shedy shor qokar chor 󿐊󿐏󿐆󿐉󿐗 󿐊󿐏󿐔󿐃 󿐝󿐔󿐢󿐐󿐃 󿐌󿐏󿐔󿐃.  
+
+## ★ New: three lines in a row with the same frame, f81v.17–19 (bath page), not tested  
+| line | before | | then | | |  
+|---|---|---|---|---|---|  
+| 17 | sshkchdy chedy | **ol shedy** 󿐔󿐚 󿐊󿐏󿐆󿐉󿐗 | qolchedy **qokain** 󿐝󿐔󿐢󿐐󿐀󿐁 | **chckhy** 󿐌󿐏󿐌󿐢󿐏󿐗 | dl ral |  
+| 18 | qokchdy chey ol cheky | **ol shedy** 󿐔󿐚 󿐊󿐏󿐆󿐉󿐗 | **qokedy qokedy** 󿐝󿐔󿐢󿐆󿐉󿐗 󿐝󿐔󿐢󿐆󿐉󿐗 | **chckhy** 󿐌󿐏󿐌󿐢󿐏󿐗 | qoky |  
+| 19 | solkeey | **ol shedy** 󿐔󿐚 󿐊󿐏󿐆󿐉󿐗 | **qokar** 󿐝󿐔󿐢󿐐󿐃 | **shckhy** 󿐊󿐏󿐌󿐢󿐏󿐗 | dchedy qokar qokal dol chy |  
+
+- Frame: … ol shedy + a qok- word + chckhy/shckhy. Our reading: ᴵˡ Šeng · Kuan / Keng Keng / Kaʳ · H·kʰiⁿ / Š·kʰiⁿ.  
+- It is close to the open candidate shey qokain chckhy (shey_qokain_decoct.md): 水 + 煎 or 灌 / 蒸 蒸 + 去 "with water … decoct (pour) / steam, steam / … remove". (U)  
+- Only the qok- word in the middle changes, as a verb would in parallel instructions.  
