@@ -71,7 +71,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [d = m?](theories/d_as_m.md): m alone unlikely (dam, shares, Dunhuang 'b); d = all nasals m n ɲ fits the 10.4 % share; m gives herbal words 味 名 無 目  
 - [kaiin = qian?](theories/kaiin_qian.md): k = plain affricate, so kaiin = 錢 (recipe weight), 煎 (decoct), 前, 根, 斤; the kaiin family leans to recipes; 千 = chaiin  
 - [shey qokain chckhy](theories/shey_qokain_decoct.md): 水煎/先煎 + 去 "decoct, remove (the dregs)", eight places; the lines read: no fixed word for dregs, the pair qokain chckhy is half ordinary word link; weak; 千 = cheey weak  
-- [page f75r](theories/f75r_page.md): written out with glyphs; shey qokain = 水灌 "pour water" three times, qokedy four times in one line; no line reads through  
+- [page f75r](theories/f75r_page.md): written out with glyphs; shey qokain = 水灌 "pour water" three times, qokedy four times in one line; no line reads through; 水灌 on all 42 bath lines: no fixed neighbour, weakened  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
 ## Structure  

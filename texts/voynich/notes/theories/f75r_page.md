@@ -85,3 +85,11 @@ Chosen by the user because qokain 󿐝󿐔󿐢󿐐󿐀󿐁 + chckhy / chcthy typ
 - Baths as a whole: a 水 word before a qokain/okain word 40 times, 20 expected; but chedy/chey/chol words do the same, 33 against 17.5. Words in -y like qo- words after them, whatever they mean. In the star recipes it is 27 against 10.2 and 26 against 18.4, so there the 水 words lead a little.  
 - 水灌 and 灌水 are rare in Chinese: 以水灌之 comes once, 水灌 twice in 傷寒論, never in 黃帝內經 or 本草.  
 - No line reads through from start to end.  
+
+## 水灌 in all baths, read by eye (2026-12-30, user's choice)  
+shey / shedy / sheey / sheedy + qokain / okain / kaiin stands 42 times on 42 different lines of the 745 in the baths. Whole lines were read.  
+- **Before the pair** nearly always a different word: qokain 󿐝󿐔󿐢󿐐󿐀󿐁 4, dar 󿐉󿐐󿐃, qol 󿐝󿐔󿐚, kain 󿐢󿐐󿐀󿐁, olkar 󿐔󿐚󿐢󿐐󿐃, qokar 󿐝󿐔󿐢󿐐󿐃 2 each, the rest once. No word for "with" (以), "cold" or "hot" that comes back.  
+- **After it:** shey 󿐊󿐏󿐆󿐗 4, chedy 󿐌󿐏󿐆󿐉󿐗 3, shcthy 󿐊󿐏󿐌󿐣󿐏󿐗 2, ol 󿐔󿐚 2, line end 2, the rest once. No word for "body", "head" or "him" (之).  
+- The nicest lines, water and pour in turn: f80r.30 `qokain shedy okaiin shey` 󿐝󿐔󿐢󿐐󿐀󿐁 󿐊󿐏󿐆󿐉󿐗 󿐔󿐢󿐐󿐀󿐀󿐁 󿐊󿐏󿐆󿐗 "pour water, pour water"; f80r.35 `shedy qokain shey qoty qokain` 󿐊󿐏󿐆󿐉󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 󿐊󿐏󿐆󿐗 󿐝󿐔󿐣󿐗 󿐝󿐔󿐢󿐐󿐀󿐁; f82v.22 `shey qokain ol checkhy` 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 󿐔󿐚 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 "pour water, bathe, remove".  
+- But a water word follows the pair 5 times of 42, about as often as it follows any qokain word in the baths.  
+Weakened: 水灌 as a bath phrase. It has the right sound and the right pages, but no bath word comes back around it.  

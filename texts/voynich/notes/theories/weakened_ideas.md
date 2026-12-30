@@ -1230,3 +1230,7 @@ Idea: the ending of a syllable changes the next first sound inside a phrase and 
 Test: `probes/word_edges.py chinese liaison`, `probes/liaison_classes.py`. The strength fits (230 millibits against 239 in B), but with the line start as the plain form three kinds of ending hold only 56 % (A) and 72 % (B) of the link, about luck, against 90 % in Fuzhou itself.  
 With the line-start marks d, s, t, y taken off it is 49 % and 65 %, no better than luck.  
 Weakened; details and what stays: theories/fuzhou_first_sounds.md.  
+
+## shey qokain 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 = 水灌 "pour water" in the baths (2026-12-30, user's choice "in all baths")  
+Read by eye on all 42 lines: nothing fixed before or after it, no word for body, head, cold, hot or wash that comes back; chedy-type words attract qokain about as much (33 against 17.5 expected, water words 40 against 20.3).  
+Weakened; the lines are in theories/f75r_page.md.  
