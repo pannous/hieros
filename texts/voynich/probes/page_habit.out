@@ -245,12 +245,86 @@ real texts cut into pages of 300 words, their own choices of the same kind
   西遊記 in Min 1604         k/t -0.27 (51)  -n/-ŋ +0.09 (51)  ian/uan -  l/s first +0.03 (51)  i/a +0.08 (50)
   紅樓夢 in Min 1604         k/t +0.14 (50)  -n/-ŋ -0.04 (50)  ian/uan -  l/s first -0.05 (50)  i/a +0.02 (49)
 
+cookery manuscripts of the 14th to 17th century with free spelling, pages of 300 words
+  manuscript                          i/y    u/v first       -n/-nn        -s/-z         k/ck        ai/ei    b/p first         f/ff         t/tt         z/cz     ae/e end
+  b4   Mitte 15. Jh. mid 15    +0.10 (39)            -   +0.18 (30)   +0.01 (40)            -            -            -            -   -0.12 (36)            -   +0.12 (62)
+  bs1  1460                             -            -   +0.03 (45)            -            -   +0.21 (21)            -            -            -            -   -0.02 (76)
+  er2  15. Jh. 15th c.         +0.34 (51)            -   +0.45 (54)   +0.92 (24)            -            -            -            -   +0.16 (11)            -   -0.03 (53)
+  gr1  2. Hälfte 15. Jh. 2n    +0.10 (76)            -   -0.01 (78)            -            -            -            -            -   +0.32 (13)            -   +0.19 (77)
+  k1   2. Hälfte 15. Jh. (M    +0.40 (47)            -   +0.30 (40)            -            -            -            -            -            -            -   +0.14 (50)
+  so1  Frühestens um 1487 n    -0.06 (37)            -   +0.21 (49)            -            -            -            -            -   +0.33 (21)            -   +0.24 (50)
+  w1   Teil I (Kochrezeptsa    +0.25 (48)            -   +0.14 (30)   +0.49 (42)            -            -            -            -            -            -   +0.24 (59)
+  wo1  16./17. Jh. 16th to     +0.47 (30)            -   +0.43 (44)   -0.32 (23)            -            -            -            -            -            -   +0.05 (41)
+  wo3  15. Jh. 15th c.         +0.44 (37)            -   +0.03 (21)   +0.37 (32)            -   +0.65 (16)            -            -            -            -   +0.23 (47)
+  wo7  16. Jh. 16th c.                  -            -   +0.01 (80)            -            -   +0.47 (27)            -            -   +0.68 (25)            -   +0.11 (73)
+  wo8  erste Hälfte 17. Jh.             -            -   +0.03 (80)            -            -            -            -            -   +0.18 (61)            -   +0.12 (80)
+  wo9  1608 1608                        -            -   +0.41 (75)            -            -            -            -            -   +0.04 (38)            -   +0.34 (80)
+
 does the neighbour decide the strokes? bits told, less chance inside the same page and first part (z)
-  word before first sign -0.0043  z -3.4   (4866 places)
-  word before ending     +0.0073  z +3.4   (4866 places)
-  word before length     -0.0007  z -0.8   (4866 places)
-  word before strokes    +0.0028  z +3.3   (4866 places)
-  word after  first sign +0.0043  z +3.0   (5056 places)
-  word after  ending     +0.0030  z +1.6   (5056 places)
-  word after  length     +0.0023  z +3.3   (5056 places)
-  word after  strokes    +0.0002  z +0.2   (5056 places)
+  word before first sign -0.0043  z -3.3   (4866 places)
+  word before ending     +0.0067  z +3.4   (4866 places)
+  word before length     -0.0008  z -0.9   (4866 places)
+  word before strokes    +0.0027  z +3.0   (4866 places)
+  word after  first sign +0.0044  z +2.9   (5056 places)
+  word after  ending     +0.0028  z +1.5   (5056 places)
+  word after  length     +0.0023  z +3.2   (5056 places)
+  word after  strokes    +0.0002  z +0.3   (5056 places)
+
+where does the habit change? likeness of the choices of two different words (percent of a full match) by their distance
+  same line                     baths:  +5.8 (  13184 pairs)   stars: +10.3 (  23174 pairs)   
+  next line, same paragraph     baths:  +6.2 (  27598 pairs)   stars: +10.0 (  40498 pairs)   
+  next line, other paragraph    baths:  +5.8 (   1796 pairs)   stars:  +6.2 (   7383 pairs)   
+  2-3 lines, same paragraph     baths:  +6.8 (  42414 pairs)   stars:  +6.6 (  38569 pairs)   
+  2-3 lines, other paragraph    baths:  +4.9 (  12159 pairs)   stars:  +8.6 (  52861 pairs)   
+  4-8 lines, same paragraph     baths:  +5.2 (  53577 pairs)   stars:  +7.7 (  35025 pairs)   
+  4-8 lines, other paragraph    baths:  +3.2 (  66930 pairs)   stars:  +6.0 ( 169983 pairs)   
+  9+ lines, same paragraph      baths:  +6.1 (  25270 pairs)   stars:  +3.1 (  37432 pairs)   
+  9+ lines, other paragraph     baths:  +2.8 ( 299801 pairs)   stars:  +4.5 ( 740536 pairs)   
+  front and back of a leaf      baths:  +2.0 ( 493878 pairs)   stars:  +3.5 (1060178 pairs)   
+  facing pages                  baths:  +0.0 ( 485112 pairs)   stars:  +1.2 ( 998430 pairs)   
+  two leaves of a sheet         baths:  +1.7 ( 938020 pairs)   stars:  +3.1 (1898116 pairs)   
+  other pages                   baths:  -0.6 (7490359 pairs)   stars:  -0.9 (19192482 pairs)   
+
+two leaves of one sheet: mean product of their leans over all choices (each choice scaled to spread 1), against every other pairing
+  baths: +0.40, all pairings -0.11, as high or higher 0.004 of 945   (10 choices; 75/84 +0.50, 76/83 +0.17, 77/82 +0.52, 78/81 +0.18, 79/80 +0.62)
+  stars: +0.49, all pairings -0.09, as high or higher 0.000 of 10395   (13 choices; 103/116 +1.01, 104/115 +0.90, 105/114 +0.34, 106/113 +0.11, 107/112 +0.06, 108/111 +0.53)
+
+who decides a choice, the word (its other signs) or the page? bits above chance, of the bits of the choice (Currier B)
+  choice                              bits    word    page
+  ain / aiin                          0.95   0.039   0.150   (3205 words)
+  air / aiir                          0.66   0.014  -0.029   (266 words)
+  in / ir (aiin/aiir, ain/air)        0.41   0.080   0.039   (3444 words)
+  e / ee before y, dy                 0.95   0.209   0.038   (5727 words)
+  ee / eee before y                   0.45   0.018   0.005   (1120 words)
+  ey / edy                            0.96   0.058   0.051   (5946 words)
+  l / r at the end                    1.00   0.070   0.055   (4734 words)
+  al, ar / ol, or                     0.99   0.247   0.033   (4703 words)
+  r / s at the end                    0.52   0.233   0.032   (2744 words)
+  k / t                               0.92   0.077   0.036   (8560 words)
+  ch / sh                             0.92   0.059   0.049   (6326 words)
+  qo / o in front                     0.99   0.065   0.075   (5826 words)
+  d / nothing before aiin             0.99   0.016   0.064   (930 words)
+  ed / e.o (chedy/cheody)             0.38   0.011   0.088   (3847 words)
+
+what is left of the words, 23140 of Currier B              kinds     bits first 400 once only
+  as written                                         4809     9.80       70%       68%
+  + ain = aiin                                       4628     9.64       71%       68%
+  + e = ee = eee                                     4203     9.35       74%       67%
+  + qo- = o-                                         3955     9.04       77%       67%
+  + k = t, p = f                                     3536     8.67       80%       66%
+  + ch = sh                                          3183     8.41       82%       64%
+  + l = r                                            2855     8.12       85%       64%
+  + al = ol                                          2619     7.90       86%       63%
+  + ey = edy = eody                                  2482     7.56       88%       63%
+  medical books, Min 1604 (IPA)                       411     7.22      100%       11%
+  medical books, Min 1604 (IPA) with tones            684     7.88       97%       15%
+  medical books, Wu 1853 (IPA)                        437     7.33      100%       11%
+  medical books, Wu 1853 (IPA) with tones             613     7.68       98%       16%
+  medical books, Tang (IPA)                           599     7.72       98%       13%
+  medical books, Tang (IPA) with tones                850     8.07       95%       19%
+  medical books, Cantonese (jyutping)                 320     7.01      100%        8%
+  medical books, Cantonese (jyutping) with tones      680     7.85       97%       16%
+  medical books, Hakka (IPA)                          394     7.21      100%       10%
+  medical books, Hakka (IPA) with tones               694     7.88       97%       14%
+  medical books, Min today (Tâi-lô)                   423     7.30      100%       10%
+  medical books, Min today (Tâi-lô) with tones        761     7.96       96%       18%

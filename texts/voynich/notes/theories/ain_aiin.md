@@ -31,7 +31,7 @@ Each word is measured against its own habit; then the words of a page are split 
 - (C) The lean is wide. In the star pages k/t goes from 36 % k (f114v) to 77 % (f108r), ch/sh from 49 % ch (f103r) to 92 % (f114r), qo-/o- from 21 % qo (f105v) to 79 % (f115r).  
 - (C) The choices are not all one switch: in the baths ain/aiin has nothing to do with k/t (+0.02), but pages with much -ain have much -r (−0.55) and much sh (−0.59).  
 - **Correction:** the lean of the page therefore does not set -ain / -aiin apart. Either all these differences are partly spelling habits of the page, or the page pulls the choice of words in a way none of our real texts does.  
-- (U) This is a burden for every reading by sound, our own too: k and t, ch and sh, l and r can hardly all be plain fixed sounds of the word if the page moves them all.  
+- (U) How far this burdens a reading by sound: see page_habit.md. The lean is sure but small, so k/t, ch/sh and l/r may still be sounds.  
 
 ## Tone change by the next word  
 - (C) Inside one page the word after tells almost nothing about the strokes: its first sign 0.004 bits, its ending 0.003, its strokes 0.000. The word before: ending 0.007, strokes 0.003. The page tells 0.142. Tone change before the next word, as in Min: weakened.  

@@ -173,7 +173,7 @@ def page_lean(pages, frames, rng):
         half = set(rng.sample(frames, len(frames) // 2))
         sides = [[[v for f, v in row if (f in half) == side] for side in (True, False)] for row in pages.values()]
         means = [tuple(map(statistics.mean, pair)) for pair in sides if min(map(len, pair)) >= PAGE_LEAST]
-        if len(means) > 8:
+        if len(means) > 8 and all(len(set(side)) > 1 for side in zip(*means)):  # a half that never varies has no correlation; cells with too few splits show -
             found.append((correlation(means), len(means)))
     return (statistics.mean(c for c, _ in found), round(statistics.mean(n for _, n in found))) if len(found) > SPLITS // 2 else None
 
@@ -281,6 +281,40 @@ def habit_lines():
     for name in ("same line", *(f"{far}, {side} paragraph" for far in ("next line", "2-3 lines", "4-8 lines", "9+ lines") for side in ("same", "other")),
                  "front and back of a leaf", "facing pages", "two leaves of a sheet", "other pages"):
         lines.append(f"  {name:30}" + "".join(f"{g}: {t[name][0]:+5.1f} ({t[name][1]:7} pairs)   " for g, t in table.items() if name in t))
+    return lines
+
+
+def pairings(leaves):
+    """every way to join the leaves two by two"""
+    if not leaves:
+        yield []
+        return
+    for other in leaves[1:]:
+        yield from ([(leaves[0], other), *rest] for rest in pairings([leaf for leaf in leaves[1:] if leaf != other]))
+
+
+def sheet_lines():
+    """do the two leaves of a sheet lean alike more than leaves joined two by two in any other way?"""
+    lines = ["", "two leaves of one sheet: mean product of their leans over all choices (each choice scaled to spread 1), against every other pairing"]
+    for group, wanted, sheet in (("baths", lambda t: t.I == "B", 159), ("stars", lambda t: t.I == "S" and t.L == "B", 219)):
+        words = [(t.word, int(re.match(r"f(\d+)", t.folio)[1])) for t in tokens() if wanted(t) and t.locus_type[0] == "P"]
+        leaves = sorted({leaf for _, leaf in words if sheet - leaf in {other for _, other in words}})
+        likeness = Counter()
+        for choice in CHOICES.values():
+            rows = choice_pages(words, *choice)[0]
+            if any(len(rows.get(leaf, [])) < 2 * PAGE_LEAST for leaf in leaves):
+                continue
+            lean = {leaf: statistics.mean(v for _, v in rows[leaf]) for leaf in leaves}
+            middle, spread = statistics.mean(lean.values()), statistics.pstdev(lean.values())
+            for a, b in combinations(leaves, 2):
+                likeness[a, b] += (lean[a] - middle) * (lean[b] - middle) / spread ** 2
+            likeness["choices"] += 1
+        def score(pairs):
+            return sum(likeness[pair] for pair in pairs) / len(pairs) / likeness["choices"]
+        real = [(a, sheet - a) for a in leaves if a < sheet - a]
+        every = [score(pairs) for pairs in pairings(leaves)]
+        lines.append(f"  {group}: {score(real):+.2f}, all pairings {statistics.mean(every):+.2f}, as high or higher {sum(v >= score(real) - 1e-9 for v in every) / len(every):.3f} of {len(every)}"
+                     f"   ({likeness['choices']} choices; " + ", ".join(f"{a}/{b} {score([(a, b)]):+.2f}" for a, b in real) + ")")
     return lines
 
 
@@ -392,7 +426,7 @@ def main():
                     counts[initial][rime] += n
         lines.append(VARIETY_NAMES[v])
         lines += [f"   {i:6}" + "".join(f"{r} {counts[i][r] / counts[i].total():4.0%}  " for r in RIMES) + f"({counts[i].total()})" for i in INITIALS if counts[i]]
-    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + german_lines(rng) + neighbour_lines(rng) + habit_lines() + remaining_lines(rng, sounds)
+    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + german_lines(rng) + neighbour_lines(rng) + habit_lines() + sheet_lines() + remaining_lines(rng, sounds)
     OUT.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 

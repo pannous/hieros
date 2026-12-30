@@ -278,3 +278,6 @@ ar and or seldom end a line, as a connective would. They do not join look-alike 
 
 ## Every sign choice leans by page (2026-12-30, probes/page_habit.py + .out)  
 Two random halves of a page's words, each word against its own habit, Currier B: ain/aiin +0.74, qo/o +0.71, k/t +0.71, edy/eody +0.72, l/r +0.60, e/ee +0.59, ey/edy +0.58, ch/sh +0.55, a/o before l, r +0.43. Pages dealt again −0.13 to +0.14; Chinese and Latin pages −0.27 to +0.26. Currier A weaker (0.17 to 0.55). Table: theories/ain_aiin.md.  
+
+## The leaves of a sheet lean alike (2026-12-30, probes/page_habit.py + .out)  
+All sign choices together, real sheets against every other pairing of the leaves: stars +0.49 (all pairings −0.09, fewer than 1 in 1,000 of 10,395 as good), baths +0.40 (−0.11, 0.004 of 945). Page against word as the source of each choice, joined spellings and German free-spelling manuscripts: theories/page_habit.md.  
