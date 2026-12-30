@@ -362,6 +362,117 @@ def order_lines(rng):
     return lines
 
 
+DRIFT_WORDS = 250   # words a group of pages needs for the line through the whole book
+DRIFT_ROUNDS = 200
+
+
+def drift_group(token):
+    """sheet of the baths and stars, all other pages by picture, Currier language and hand"""
+    leaf = re.match(r"f(\d+)", token.folio)
+    for section, name, total in (("B", "baths", 159), ("S", "stars", 219)):
+        if token.I == section and token.L == "B":
+            low = min(int(leaf[1]), total - int(leaf[1]))
+            return f"{name} {low}/{total - low}"
+    name = {"H": "herbal", "P": "pharma"}.get(token.I)
+    return name and f"{name} {token.L}"
+
+
+def group_distances(words):
+    """{(group, group): distance of their leans}, every choice scaled to spread 1"""
+    leans = defaultdict(dict)
+    for name, (pattern, first, second) in CHOICES.items():
+        frames, rows = defaultdict(list), []
+        for word, group in words:
+            if (m := re.fullmatch(pattern, word)) and m[1] in (first, second):
+                rows.append((word[:m.start(1)] + "_" + word[m.end(1):], m[1] == first, group))
+                frames[rows[-1][0]].append(rows[-1][1])
+        mean = {f: statistics.mean(v) for f, v in frames.items() if len(v) >= FRAME_LEAST and len(set(v)) == 2}
+        marks = defaultdict(list)
+        for frame, mark, group in rows:
+            if frame in mean:
+                marks[group].append(mark - mean[frame])
+        found = {g: statistics.mean(v) for g, v in marks.items() if len(v) >= 2 * PAGE_LEAST}
+        spread = statistics.pstdev(found.values())
+        for g, v in found.items():
+            leans[g][name] = v / spread
+    return {(a, b): math.sqrt(statistics.mean((leans[a][n] - leans[b][n]) ** 2 for n in leans[a].keys() & leans[b].keys())) for a in leans for b in leans if a != b}
+
+
+def shortest_line(groups, far):
+    """the shortest way through all groups, start and end free"""
+    ways = {(frozenset([g]), g): (0, (g,)) for g in groups}
+    for _ in groups[1:]:
+        longer = {}
+        for (seen, last), (length, way) in ways.items():
+            for g in groups:
+                if g not in seen:
+                    key, new = (seen | {g}, g), length + far[last, g]
+                    if key not in longer or new < longer[key][0]:
+                        longer[key] = (new, (*way, g))
+        ways = longer
+    return min(ways.values())[1]
+
+
+def drift_lines(rng):
+    """one line through the sheets of the baths and stars and the herbal pages: where do the parts of the book meet?"""
+    words = [(t.word, g) for t in tokens() if t.locus_type[0] == "P" and t.word.isalpha() and (g := drift_group(t))]
+    size = Counter(g for _, g in words)
+    words = [(w, g) for w, g in words if size[g] >= DRIFT_WORDS]
+    groups = sorted({g for _, g in words})
+    far = group_distances(words)
+    line = shortest_line(groups, far)
+    line = line if line.index("herbal A") < len(line) / 2 else line[::-1]
+    lines = ["", "one line through all sheets of baths and stars and the herbal and pharma pages, by the leans (shortest way, free ends)", "  " + " - ".join(line),
+             "  distance of the baths sheets from the star sheets: " + "; ".join(f"{a}: " + ", ".join(f"{b.split()[1]} {far[a, b]:.2f}" for b in groups if b.startswith("stars")) for a in groups if a.startswith("baths")),
+             "  distance from herbal A / herbal B: " + ", ".join(f"{g} {far[g, 'herbal A']:.2f} / {far[g, 'herbal B']:.2f}" for g in line if g[0] in "bs")]
+    by_group = defaultdict(list)
+    for w, g in words:
+        by_group[g].append(w)
+    joints, whole = Counter(), 0
+    for _ in range(DRIFT_ROUNDS):
+        drawn = [(w, g) for g, ws in by_group.items() for w in rng.choices(ws, k=len(ws))]
+        way = shortest_line(groups, group_distances(drawn))
+        joints.update(tuple(sorted(pair)) for pair in zip(way, way[1:]))
+        kinds = [g.split()[0] for g in way if g[0] in "bs"]
+        whole += sum(a != b for a, b in zip(kinds, kinds[1:])) == 1
+    lines.append(f"  {DRIFT_ROUNDS} times with the words drawn again: baths and stars stay two unbroken stretches {whole / DRIFT_ROUNDS:.0%}; neighbours: "
+                 + ", ".join(f"{a} ~ {b} {n / DRIFT_ROUNDS:.0%}" for (a, b), n in joints.most_common(16)))
+    return lines
+
+
+def twin_lines():
+    """words that differ in one sign choice: does one take the place of the other from sheet to sheet, so that only their sum keeps still?"""
+    words = [(t.word, g) for t in tokens() if t.locus_type[0] == "P" and t.word.isalpha() and (g := drift_group(t)) and g[0] in "bs"]
+    size, seen = Counter(g for _, g in words), defaultdict(Counter)
+    for w, g in words:
+        seen[w][g] += 1
+    common = [w for w, c in seen.items() if c.total() >= 40]
+
+    def unrest(counts):
+        total = counts.total()
+        return sum((counts[g] - total * n / len(words)) ** 2 / (total * n / len(words)) for g, n in size.items()) / (len(size) - 1)
+
+    def exchange(a, b):
+        """under 1: the sum is calmer than two unrelated words would make it"""
+        alone = (unrest(seen[a]) * seen[a].total() + unrest(seen[b]) * seen[b].total()) / (seen[a].total() + seen[b].total())
+        return unrest(seen[a] + seen[b]) / alone
+    lines = ["", "words that differ in one sign choice, over the sheets of baths and stars: unrest of each word, of their sum, and sum against parts (low = one takes the other's place)"]
+    twins = {}
+    for name, (pattern, first, second) in CHOICES.items():
+        for a in common:
+            if (m := re.fullmatch(pattern, a)) and m[1] == first and (b := a[:m.start(1)] + second + a[m.end(1):]) in common:
+                twins[a, b] = name
+    others = [exchange(a, b) for a, b in combinations(common, 2) if (a, b) not in twins and (b, a) not in twins]
+    kinds = defaultdict(list)
+    for (a, b), name in twins.items():
+        kinds[name].append(exchange(a, b))
+    lines.append(f"  any two common words: middle {statistics.median(others):.2f}")
+    lines += [f"  {name:32} {statistics.median(v):.2f} ({len(v)} pairs)" for name, v in kinds.items()]
+    lines.append("  lowest pairs: " + "; ".join(f"{a} {glyphs(a)} {unrest(seen[a]):.1f} + {b} {glyphs(b)} {unrest(seen[b]):.1f} = {unrest(seen[a] + seen[b]):.1f} ({exchange(a, b):.2f}, lower than {sum(v > exchange(a, b) for v in others) / len(others):.0%} of other pairs)"
+                                               for a, b in sorted(twins, key=lambda p: exchange(*p))[:14]))
+    return lines
+
+
 def shared_word_lines():
     """do the two leaves of a sheet also share their words, once the spellings are joined?"""
     lines = ["", "words shared by the two leaves of a sheet, spellings joined (0 = as many as by the size of the leaves), against every other pairing"]
@@ -501,7 +612,7 @@ def main():
                     counts[initial][rime] += n
         lines.append(VARIETY_NAMES[v])
         lines += [f"   {i:6}" + "".join(f"{r} {counts[i][r] / counts[i].total():4.0%}  " for r in RIMES) + f"({counts[i].total()})" for i in INITIALS if counts[i]]
-    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + german_lines(rng) + neighbour_lines(rng) + habit_lines() + sheet_lines() + shared_word_lines() + order_lines(rng) + remaining_lines(rng, sounds)
+    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + german_lines(rng) + neighbour_lines(rng) + habit_lines() + sheet_lines() + shared_word_lines() + order_lines(rng) + drift_lines(rng) + twin_lines() + remaining_lines(rng, sounds)
     OUT.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
