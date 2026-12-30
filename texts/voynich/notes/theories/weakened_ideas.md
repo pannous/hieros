@@ -1263,5 +1263,5 @@ Weakened, both. Details: returning_word.md.
 
 ## ol, or, ar, al, aiin as a list word before each item (2026-12-30)  
 Idea: the small word that returns before a new word is a list word, as in 以享以祀.  
-- Read by eye, 41 places: no fixed partner, and the words between are often small pieces themselves (ar al ar s, or aiin or o).  
+- Read by eye, 43 places: no fixed partner, and the words between are often small pieces themselves (ar al ar s, or aiin or o).  
 Weakened. Lines and exceptions: returning_word.md.  
