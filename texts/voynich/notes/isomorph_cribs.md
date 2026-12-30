@@ -116,3 +116,16 @@ Convergence loop (syllable units, paragraph queries, all corpora joined)
 ## Verdict (fuzzy)  
 Fuzzy sound matching does not find a known text either. The search is sensitive enough to recover a planted paragraph with 30–60 % misreadings, but no Voynich paragraph aligns with these corpora better than shuffled text. The key does not converge: learned changes help the half they were trained on and not the other half.  
 - What it does not exclude: cribs shorter than about 15 syllables, a text outside these corpora, a key wrong by more than the similarity tables allow, or units other than our syllables.  
+
+## Rerun without the novel (2026-12-30)  
+Medical corpus = the three medical books only. The verdicts above do not change.  
+
+| medical, exact patterns | real | words shuffled | lines shuffled | Chinese shuffled |  
+|---|---|---|---|---|  
+| windows of 8 or more | 456 | 322 (z +4.3) | 409 (z +1.6) | 122 (z +10.0) |  
+| windows of 16 or more | 201 | 134 (z +3.2) | 183 (z +0.9) | 64 (z +6.8) |  
+
+- Shuffled lines match almost as often as the real order, so this is repetition inside lines, not a shared text.  
+- A word keeps its character in 0.341 of the cases, shuffled 0.368 (z −1.3).  
+- Fuzzy: no medical line or paragraph beats every null query. The one verse line does again (39.8 against 37.5; before 40.7 against 38.7).  
+- Convergence loop: in the last round the held-out half reaches mean z +10.1, max +3.3 against shuffled words (before +0.3 / −1.6). Not counted as a find: the rounds before jump between +1.8 and +4.2, no paragraph beats every null query, and the boosted sound pairs have no direction (a~∅, ŋ~b, tʰ~z, l~d). (U) Another random start would show whether the rise is luck.  

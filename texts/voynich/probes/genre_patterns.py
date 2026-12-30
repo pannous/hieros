@@ -14,7 +14,6 @@ from sequence_fit import HAN, DEFAULT_GENRE, GENRES, genre_text
 from sound_similarity import theirs
 
 SHUFFLES = 100
-MEDICAL_LINES = 60000  # the medical corpus is 100x the others: a random sample of phrases keeps the run short
 OUT = Path(__file__).with_suffix(".out")
 random.seed(1)
 
@@ -62,8 +61,8 @@ def initials(variety):
 
 
 def genre_lines(genre):
-    lines = [run for run in HAN.findall(genre_text(genre)) if len(run) > 1]
-    return random.sample(lines, MEDICAL_LINES) if len(lines) > MEDICAL_LINES else lines
+    """phrases in text order: the opening measures compare neighbouring lines, so never sample at random"""
+    return [run for run in HAN.findall(genre_text(genre)) if len(run) > 1]
 
 
 def main():

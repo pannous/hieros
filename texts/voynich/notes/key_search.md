@@ -121,3 +121,17 @@ The free fit above was trained on the medical books and the novel 西遊記; now
 
 - The control works better than before: the search repairs the wrong key almost completely.  
 - The large z of Dunhuang and Tang is gone, so it came from the texts, not from the Voynich. No variety reaches a positive gain. Verdict unchanged, now on firmer ground.  
+
+## Lost dialect (v3) rerun with the clean medical texts (2026-12-30)  
+
+| stream | test Δ before | test Δ now | raw gain now, before → after the search |  
+|---|---|---|---|  
+| Voynich | +0.26 | +0.91 | −2.32 → −0.62 |  
+| shuffled within lines (12 runs) | +0.30 ± 0.11 | +1.00 ± 0.14 (max +1.17) | about −2.3 → −0.7 to −1.0 |  
+| calibration: Hakka | +0.94 | +0.98 | −1.61 → −0.86 |  
+
+- The Voynich is again in the middle of its shuffled controls: z −0.6, rank 10 of 13 (before z −0.4, rank 7 of 13). No lost dialect.  
+- The raw gain of the Voynich after the search (−0.62) is the best of the 13, but still below zero, and the score that counts is the one against shuffled readings.  
+- Weaker than before: shuffled lines now gain as much as real Hakka does, so Δ alone no longer separates a true text from noise.  
+- The planted wrong dialect: 3 of 6 rules recovered (before 1 of 6).  
+- `key_search.out` now holds the free fit and v3; the v2 output is in git before this commit.  
