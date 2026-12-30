@@ -1,0 +1,48 @@
+
+## Currier A: 4120 joints learnt, 4635 judged
+free table 80 millibits, three kinds 66 = 83% of it; luck 57% … median 63% … 75%, as good or better 0 of 20
+  keep       after l 󿐚 n 󿐁
+  change one after r 󿐃 s 󿐊 m 󿐄 d 󿐉   in 30% of the joints: d 󿐉 > sh 󿐊󿐏, sh 󿐊󿐏 > a 󿐐, q 󿐝 > y 󿐗, cth 󿐌󿐣󿐏 > o 󿐔, y 󿐗 > sh 󿐊󿐏, s 󿐊 > ch 󿐌󿐏, k 󿐢 > s 󿐊, ckh 󿐌󿐢󿐏 > y 󿐗, rest > o 󿐔, cph 󿐌󿐡󿐏 > e 󿐆, t 󿐣 > ckh 󿐌󿐢󿐏, a 󿐐 > o 󿐔, e 󿐆 > sh 󿐊󿐏, l 󿐚 > o 󿐔, r 󿐃 > o 󿐔
+  change two after y 󿐗 o 󿐔   in 30% of the joints: ch 󿐌󿐏 > k 󿐢, o 󿐔 > t 󿐣, d 󿐉 > q 󿐝, sh 󿐊󿐏 > d 󿐉, cth 󿐌󿐣󿐏 > l 󿐚, y 󿐗 > r 󿐃, k 󿐢 > cth 󿐌󿐣󿐏, cph 󿐌󿐡󿐏 > d 󿐉, t 󿐣 > o 󿐔, a 󿐐 > cth 󿐌󿐣󿐏, e 󿐆 > rest, l 󿐚 > d 󿐉, r 󿐃 > ch 󿐌󿐏
+
+## check: Fuzhou with its sound changes, as many joints as A: 4623 joints learnt, 4604 judged
+free table 209 millibits, three kinds 188 = 90% of it; luck 52% … median 59% … 65%, as good or better 0 of 20
+  keep       after i u a o ɔ y
+  change one after ŋ   in 80% of the joints: l > n, ʒ > ŋ, u > ʒ, i > ŋ, ŋ > m, n > ŋ, β > ŋ, a > ŋ, o > n, y > o, ɔ > i, ɛ > y, P > t, rest > P
+  change two after ʔ   in 70% of the joints: l > Z, ʒ > k, u > t, i > h, Z > p, t > s, k > C, ŋ > t, β > i, a > ŋ, h > m, p > k, C > h, ɔ > K, rest > u
+
+## Currier A, with pauses: 4862 joints learnt, 5449 judged
+free table 133 millibits, three kinds 74 = 56% of it; luck 44% … median 53% … 61%, as good or better 7 of 20
+  keep       after o 󿐔 pause
+  change one after l 󿐚 r 󿐃 n 󿐁 s 󿐊 m 󿐄 d 󿐉   in 70% of the joints: d 󿐉 > ch 󿐌󿐏, q 󿐝 > d 󿐉, y 󿐗 > cth 󿐌󿐣󿐏, t 󿐣 > sh 󿐊󿐏, k 󿐢 > q 󿐝, rest > ch 󿐌󿐏, l 󿐚 > ckh 󿐌󿐢󿐏, r 󿐃 > a 󿐐, cth 󿐌󿐣󿐏 > y 󿐗, a 󿐐 > cph 󿐌󿐡󿐏, ckh 󿐌󿐢󿐏 > a 󿐐
+  change two after y 󿐗   in 70% of the joints: y 󿐗 > ch 󿐌󿐏, ch 󿐌󿐏 > cth 󿐌󿐣󿐏, t 󿐣 > ch 󿐌󿐏, s 󿐊 > t 󿐣, rest > s 󿐊, l 󿐚 > ckh 󿐌󿐢󿐏, r 󿐃 > k 󿐢, cth 󿐌󿐣󿐏 > d 󿐉, a 󿐐 > cph 󿐌󿐡󿐏
+
+## check: Fuzhou with its sound changes, as many joints as A, with pauses: 5145 joints learnt, 5127 judged
+free table 222 millibits, three kinds 196 = 89% of it; luck 49% … median 53% … 61%, as good or better 0 of 20
+  keep       after ʔ pause
+  change one after i u a o ɔ y   in 60% of the joints: Z > ʒ, s > β, t > l, k > l, h > u, p > s, C > ɔ, m > a, T > m, u > i, a > ŋ, P > rest
+  change two after ŋ   in 60% of the joints: Z > ʒ, s > ŋ, t > n, k > ŋ, h > n, l > m, p > n, C > ŋ, n > l, m > n, K > t, i > m, T > s, u > ʒ, y > i, o > n, a > K, ɛ > o
+
+## Currier B: 9426 joints learnt, 9254 judged
+free table 187 millibits, three kinds 159 = 85% of it; luck 61% … median 73% … 80%, as good or better 0 of 20
+  keep       after l 󿐚 d 󿐉
+  change one after y 󿐗 o 󿐔   in 50% of the joints: o 󿐔 > q 󿐝, ch 󿐌󿐏 > o 󿐔, sh 󿐊󿐏 > q 󿐝, k 󿐢 > ch 󿐌󿐏, a 󿐐 > d 󿐉
+  change two after n 󿐁 r 󿐃 s 󿐊   in 80% of the joints: q 󿐝 > a 󿐐, l 󿐚 > ch 󿐌󿐏, d 󿐉 > q 󿐝, k 󿐢 > o 󿐔, a 󿐐 > d 󿐉, t 󿐣 > y 󿐗, r 󿐃 > o 󿐔, s 󿐊 > sh 󿐊󿐏, p 󿐡 > s 󿐊
+
+## check: Fuzhou with its sound changes, as many joints as B: 9565 joints learnt, 9559 judged
+free table 224 millibits, three kinds 203 = 90% of it; luck 51% … median 58% … 63%, as good or better 0 of 20
+  keep       after i u a o ɔ y e
+  change one after ʔ   in 70% of the joints: l > t, ʒ > Z, u > h, Z > k, i > s, t > p, β > T, a > i, h > Z, p > K, K > C, T > p, ɔ > m, rest > u
+  change two after ŋ   in 80% of the joints: l > n, ʒ > ŋ, u > ʒ, i > ŋ, n > m, β > ŋ, a > ŋ, o > i, y > n, ɔ > n, ɛ > y, rest > h
+
+## Currier B, with pauses: 10682 joints learnt, 10476 judged
+free table 284 millibits, three kinds 205 = 72% of it; luck 54% … median 67% … 73%, as good or better 1 of 20
+  keep       after pause
+  change one after y 󿐗 l 󿐚 o 󿐔 d 󿐉   in 80% of the joints: d 󿐉 > ch 󿐌󿐏, y 󿐗 > q 󿐝, q 󿐝 > l 󿐚, p 󿐡 > q 󿐝, s 󿐊 > o 󿐔, t 󿐣 > sh 󿐊󿐏, sh 󿐊󿐏 > r 󿐃, l 󿐚 > d 󿐉, ch 󿐌󿐏 > a 󿐐, r 󿐃 > k 󿐢, a 󿐐 > k 󿐢
+  change two after n 󿐁 r 󿐃 s 󿐊   in 80% of the joints: d 󿐉 > ch 󿐌󿐏, y 󿐗 > a 󿐐, q 󿐝 > o 󿐔, p 󿐡 > sh 󿐊󿐏, s 󿐊 > o 󿐔, t 󿐣 > ch 󿐌󿐏, sh 󿐊󿐏 > q 󿐝, ch 󿐌󿐏 > sh 󿐊󿐏, k 󿐢 > y 󿐗, r 󿐃 > k 󿐢, a 󿐐 > r 󿐃
+
+## check: Fuzhou with its sound changes, as many joints as B, with pauses: 10637 joints learnt, 10631 judged
+free table 238 millibits, three kinds 217 = 91% of it; luck 48% … median 53% … 59%, as good or better 0 of 20
+  keep       after ʔ pause
+  change one after ŋ   in 50% of the joints: t > ʒ, s > ŋ, Z > n, k > n, h > ŋ, l > ŋ, p > n, C > m, K > ʒ, T > n, i > ŋ, u > n, y > ŋ, o > i, rest > ʒ, a > m, ɛ > l
+  change two after i u a o ɔ y e   in 50% of the joints: t > ʒ, s > β, Z > l, k > l, h > u, l > ɔ, p > a, C > l, m > l, K > i, T > l, i > m, u > ʒ, rest > o, a > rest
