@@ -12,6 +12,30 @@ Source: probes/ain_aiin.py → probes/ain_aiin.out.
 - Not settled: whether the two leaves of a sheet agree. In the star quire the partners look alike (103/116 54 and 78 %, 106/113 25 and 20 %, 107/112 30 and 35 %), about 1 in 15 by chance; in the baths 1 in 6.  
 - Not tested: tone marks of another kind, for instance a mark that depends on the neighbouring word (tone change in Min). Neighbours in a line with different first parts do share the stroke count a little, but the page explains that too.  
 
+## Every sign choice does this, not only -ain / -aiin (second run, same day)  
+Each word is measured against its own habit; then the words of a page are split at random into two halves. Do both halves lean the same way? 0 = no.  
+| choice | Currier B | baths | stars | Currier A |  
+|---|---|---|---|---|  
+| ain 󿐐󿐀󿐁 / aiin 󿐐󿐀󿐀󿐁 | +0.74 | +0.64 | +0.79 | +0.17 |  
+| k 󿐢 / t 󿐣 | +0.71 | +0.68 | +0.64 | +0.42 |  
+| qo- 󿐝󿐔 / o- 󿐔 | +0.71 | +0.77 | +0.78 | +0.41 |  
+| -edy 󿐆󿐉󿐗 / -eody 󿐆󿐔󿐉󿐗 | +0.72 | – | +0.65 | – |  
+| -l 󿐚 / -r 󿐃 | +0.60 | +0.57 | +0.55 | +0.36 |  
+| e 󿐆 / ee 󿐆󿐆 | +0.59 | +0.66 | +0.60 | +0.20 |  
+| -ey 󿐆󿐗 / -edy 󿐆󿐉󿐗 | +0.58 | +0.71 | +0.67 | – |  
+| ch 󿐌󿐏 / sh 󿐊󿐏 | +0.55 | +0.39 | +0.74 | +0.32 |  
+| al, ar / ol, or | +0.43 | +0.27 | +0.60 | +0.55 |  
+| ee 󿐆󿐆 / eee 󿐆󿐆󿐆 | +0.14 | – | +0.07 | – |  
+
+- (C) Controls: the same words with the pages dealt again −0.13 to +0.14. Five Chinese texts spelled in Min 1604 (k/t, n/ŋ, l/s, i/a) −0.27 to +0.26, Latin −0.09 and +0.11.  
+- (C) The lean is wide. In the star pages k/t goes from 36 % k (f114v) to 77 % (f108r), ch/sh from 49 % ch (f103r) to 92 % (f114r), qo-/o- from 21 % qo (f105v) to 79 % (f115r).  
+- (C) The choices are not all one switch: in the baths ain/aiin has nothing to do with k/t (+0.02), but pages with much -ain have much -r (−0.55) and much sh (−0.59).  
+- **Correction:** the lean of the page therefore does not set -ain / -aiin apart. Either all these differences are partly spelling habits of the page, or the page pulls the choice of words in a way none of our real texts does.  
+- (U) This is a burden for every reading by sound, our own too: k and t, ch and sh, l and r can hardly all be plain fixed sounds of the word if the page moves them all.  
+
+## Tone change by the next word  
+- (C) Inside one page the word after tells almost nothing about the strokes: its first sign 0.004 bits, its ending 0.003, its strokes 0.000. The word before: ending 0.007, strokes 0.003. The page tells 0.142. Tone change before the next word, as in Min: weakened.  
+
 ## What this changes  
 - (U) If -ain = -aiin, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 and qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 are one word. 灌 "pour" (kuan) and 煎 "boil down" (tsian) can't be told apart by the strokes.  
 - (C) The lead "qokaiin only where water is led" is mostly this page habit: the pool pages write one stroke everywhere (k/t words 77 %, other words 44 %), the led-water pages less (60 % and 27 %).  

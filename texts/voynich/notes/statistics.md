@@ -275,3 +275,6 @@ ar and or seldom end a line, as a connective would. They do not join look-alike 
 - f/p swap: p→f 14 % vs k→f 7 %, f→p 36 % vs k→p 12 % existing words (probes/gallows_swap.py); on paragraph-first lines the p→f lead vanishes. Long j for i is the medieval model of one letter in two shapes, but i/j depends on position and the sign after, f/p on the sign before.  
 - Period ciphers (Alberti, Simonetta, Lavinde) used nulls, syllable and word signs and key-change capitals, none chosen by the previous word's ending (cipher_facts.md).  
 
+
+## Every sign choice leans by page (2026-12-30, probes/ain_aiin.py + .out)  
+Two random halves of a page's words, each word against its own habit, Currier B: ain/aiin +0.74, qo/o +0.71, k/t +0.71, edy/eody +0.72, l/r +0.60, e/ee +0.59, ey/edy +0.58, ch/sh +0.55, a/o before l, r +0.43. Pages dealt again −0.13 to +0.14; Chinese and Latin pages −0.27 to +0.26. Currier A weaker (0.17 to 0.55). Table: theories/ain_aiin.md.  

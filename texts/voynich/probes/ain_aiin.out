@@ -191,3 +191,66 @@ does a page lean as a whole? correlation of the one-stroke share in k/t words wi
   f115r       56% ( 16)   28% (43)
   f115v       57% ( 23)   49% (39)
   f116r       87% ( 47)   71% (63)
+
+which sign choices does a whole page make? correlation between two random halves of the words of a page, each word against its own habit (pages)
+  choice                                 Currier B         baths         stars     Currier A  B, dealt again
+  ain / aiin                            +0.74 (56)    +0.64 (18)    +0.79 (23)    +0.17 (15)      -0.13 (60)
+  air / aiir                                     -             -             -             -               -
+  in / ir (aiin/aiir, ain/air)          +0.62 (59)    -0.06 (12)    +0.77 (23)             -      -0.06 (63)
+  e / ee before y, dy                   +0.59 (67)    +0.66 (19)    +0.60 (23)    +0.20 (12)      +0.03 (67)
+  ee / eee before y                     +0.14 (23)             -    +0.07 (17)             -      -0.09 (25)
+  ey / edy                              +0.58 (69)    +0.71 (19)    +0.67 (23)             -      +0.04 (69)
+  l / r at the end                      +0.60 (74)    +0.57 (19)    +0.55 (23)    +0.36 (83)      -0.06 (75)
+  al, ar / ol, or                       +0.43 (73)    +0.27 (19)    +0.60 (23)    +0.55 (76)      -0.07 (73)
+  r / s at the end                      +0.30 (56)             -    +0.40 (20)    +0.34 (30)      +0.06 (52)
+  k / t                                 +0.71 (83)    +0.68 (19)    +0.64 (23)    +0.42 (99)      +0.14 (83)
+  ch / sh                               +0.55 (78)    +0.39 (19)    +0.74 (23)    +0.32 (99)      +0.02 (78)
+  qo / o in front                       +0.71 (77)    +0.77 (19)    +0.78 (23)    +0.41 (31)      +0.00 (79)
+  d / nothing before aiin               -0.28 (10)             -             -             -               -
+  ed / e.o (chedy/cheody)               +0.72 (62)             -    +0.65 (23)             -      +0.12 (62)
+
+the same choices against each other: correlation of the page means
+  baths
+                                       ain / aiin      in / ir       e / ee     ey / edy        l / ral, ar / ol, or        k / t      ch / sh       qo / o
+  ain / aiin                                +1.00        +0.29        +0.27        +0.50        -0.55        -0.37        +0.02        -0.59        -0.29
+  in / ir (aiin/aiir, ain/air)              +0.29        +1.00        -0.09        +0.18        +0.09        +0.10        +0.12        -0.19        +0.12
+  e / ee before y, dy                       +0.27        -0.09        +1.00        -0.33        -0.07        -0.43        +0.49        -0.16        -0.35
+  ey / edy                                  +0.50        +0.18        -0.33        +1.00        -0.02        +0.10        -0.22        -0.49        -0.06
+  l / r at the end                          -0.55        +0.09        -0.07        -0.02        +1.00        +0.48        +0.07        +0.34        +0.34
+  al, ar / ol, or                           -0.37        +0.10        -0.43        +0.10        +0.48        +1.00        -0.04        +0.18        +0.61
+  k / t                                     +0.02        +0.12        +0.49        -0.22        +0.07        -0.04        +1.00        -0.17        -0.45
+  ch / sh                                   -0.59        -0.19        -0.16        -0.49        +0.34        +0.18        -0.17        +1.00        +0.24
+  qo / o in front                           -0.29        +0.12        -0.35        -0.06        +0.34        +0.61        -0.45        +0.24        +1.00
+  stars
+                                       ain / aiin      in / ir       e / ee     ee / eee     ey / edy        l / ral, ar / ol, or        r / s        k / t      ch / sh       qo / o  d / nothing     ed / e.o
+  ain / aiin                                +1.00        +0.82        +0.44        +0.40        +0.43        +0.03        +0.53        +0.19        +0.18        -0.52        +0.24        +0.12        +0.58
+  in / ir (aiin/aiir, ain/air)              +0.82        +1.00        +0.46        +0.38        +0.44        +0.21        +0.56        +0.37        +0.29        -0.46        +0.16        +0.10        +0.45
+  e / ee before y, dy                       +0.44        +0.46        +1.00        +0.76        +0.23        +0.41        +0.38        +0.39        +0.45        -0.35        -0.31        +0.23        +0.55
+  ee / eee before y                         +0.40        +0.38        +0.76        +1.00        +0.18        +0.19        +0.27        +0.52        +0.35        -0.34        -0.31        +0.31        +0.39
+  ey / edy                                  +0.43        +0.44        +0.23        +0.18        +1.00        +0.30        +0.37        +0.47        +0.12        -0.51        -0.11        -0.04        +0.04
+  l / r at the end                          +0.03        +0.21        +0.41        +0.19        +0.30        +1.00        +0.36        +0.35        +0.20        -0.13        -0.27        +0.12        +0.38
+  al, ar / ol, or                           +0.53        +0.56        +0.38        +0.27        +0.37        +0.36        +1.00        +0.41        +0.51        -0.37        -0.24        -0.04        +0.35
+  r / s at the end                          +0.19        +0.37        +0.39        +0.52        +0.47        +0.35        +0.41        +1.00        +0.48        -0.13        -0.42        -0.08        +0.33
+  k / t                                     +0.18        +0.29        +0.45        +0.35        +0.12        +0.20        +0.51        +0.48        +1.00        -0.07        -0.43        -0.13        +0.16
+  ch / sh                                   -0.52        -0.46        -0.35        -0.34        -0.51        -0.13        -0.37        -0.13        -0.07        +1.00        +0.05        +0.06        -0.24
+  qo / o in front                           +0.24        +0.16        -0.31        -0.31        -0.11        -0.27        -0.24        -0.42        -0.43        +0.05        +1.00        +0.28        -0.09
+  d / nothing before aiin                   +0.12        +0.10        +0.23        +0.31        -0.04        +0.12        -0.04        -0.08        -0.13        +0.06        +0.28        +1.00        +0.21
+  ed / e.o (chedy/cheody)                   +0.58        +0.45        +0.55        +0.39        +0.04        +0.38        +0.35        +0.33        +0.16        -0.24        -0.09        +0.21        +1.00
+
+real texts cut into pages of 300 words, their own choices of the same kind
+  Latin                   -s/-m +0.11 (52)  -a-/-u- m -  -t/-nt -  p/t first -  -i/-o -0.09 (17)
+  黃帝內經 in Min 1604        k/t -0.04 (47)  -n/-ŋ +0.03 (45)  ian/uan -  l/s first +0.20 (45)  i/a -0.00 (46)
+  傷寒論 in Min 1604         k/t +0.01 (49)  -n/-ŋ +0.14 (48)  ian/uan -  l/s first -0.08 (42)  i/a -0.12 (49)
+  本草 in Min 1604          k/t +0.23 (39)  -n/-ŋ +0.26 (38)  ian/uan -  l/s first +0.06 (35)  i/a +0.06 (40)
+  西遊記 in Min 1604         k/t -0.27 (51)  -n/-ŋ +0.09 (51)  ian/uan -  l/s first +0.03 (51)  i/a +0.08 (50)
+  紅樓夢 in Min 1604         k/t +0.14 (50)  -n/-ŋ -0.04 (50)  ian/uan -  l/s first -0.05 (50)  i/a +0.02 (49)
+
+does the neighbour decide the strokes? bits told, less chance inside the same page and first part (z)
+  word before first sign -0.0043  z -3.4   (4866 places)
+  word before ending     +0.0073  z +3.4   (4866 places)
+  word before length     -0.0007  z -0.8   (4866 places)
+  word before strokes    +0.0028  z +3.3   (4866 places)
+  word after  first sign +0.0043  z +3.0   (5056 places)
+  word after  ending     +0.0030  z +1.6   (5056 places)
+  word after  length     +0.0023  z +3.3   (5056 places)
+  word after  strokes    +0.0002  z +0.2   (5056 places)

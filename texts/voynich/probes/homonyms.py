@@ -133,6 +133,8 @@ WORDS = {
     "堅": (["kaiin", "okaiin", "qokaiin"], "hard; Cantonese gin", "chaiin = xian/qian"),
     "煎": (["kaiin", "okaiin", "qokaiin"], "boil down (a decoction); Cantonese zin, Min tsian", "chaiin = xian/qian"),
     "管": (["qokain", "okain", "kain"], "pipe, tube; pipes stand on f77r, f77v, f78r, f83v", "same sound as 灌 pour, theories/ain_aiin.md"),
+    "突": (["otol", "qotol"], "burst out, gush", "open, label at the pipe mouths of f77v, theories/pipe_labels.md"),
+    "瀆": (["otol", "qotol"], "ditch, drain", "open, label at the pipe mouths of f77v, theories/pipe_labels.md"),
     "泉": (["qokaiin", "okaiin"], "spring, source", "weak, theories/ain_aiin.md"),
     "漸": (["qokaiin", "okaiin"], "soak; gradually", "weak, theories/ain_aiin.md"),
     "淺": (["qokaiin", "okaiin"], "shallow", "weak, theories/ain_aiin.md"),

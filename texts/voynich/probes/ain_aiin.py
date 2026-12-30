@@ -14,6 +14,7 @@ from chinese_varieties import tones
 from freq_candidates import VARIETIES, VARIETY_NAMES, setup
 from genre_patterns import HAN, body
 from homonyms import glyphs
+from ring_syllables import LATIN_WORDS
 from sound_similarity import plain_ipa
 from tone_endings import OLD_VARIETIES
 from voynich_corpus import tokens
@@ -27,6 +28,19 @@ RIMES = {"ian": "i[aeɛæə]+[nŋ]", "yuan": "(y|iu|iw|ju)[aeɛæəoɔ]+[nŋ]", 
 TALL = ("k", "t")   # sign before a: pages are compared between these words and all others
 PAGE_LEAST = 6     # -n words of either kind a page needs
 LEVEL_TONES = {"N": "12", "W": "12", "T": "1", "C": "14", "K": "12", "n": "15"}  # 平: each table numbers the tones its own way
+# sign choices: name → (pattern with the choice as its only group, the two spellings)
+CHOICES = {"ain / aiin": (r".*a(i|ii)n", "i", "ii"), "air / aiir": (r".*a(i|ii)r", "i", "ii"), "in / ir (aiin/aiir, ain/air)": (r".*ai+([nr])", "n", "r"),
+           "e / ee before y, dy": (r"[^e]*(?:e+[^e]+)*?(e|ee)d?y", "e", "ee"), "ee / eee before y": (r".*?[^e](ee|eee)y", "ee", "eee"),
+           "ey / edy": (r".*e(d?)y", "", "d"), "l / r at the end": (r".*[ao]([lr])", "l", "r"), "al, ar / ol, or": (r".*([ao])[lr]", "a", "o"),
+           "r / s at the end": (r".*([rs])", "r", "s"), "k / t": (r"[^kt]*([kt])[^kt]*", "k", "t"), "ch / sh": (r"(?:.*[^cs])?([cs])h.*", "c", "s"),
+           "qo / o in front": (r"(q?)o[ktpf].*", "q", ""), "d / nothing before aiin": (r"(d?)ai+n", "d", ""), "ed / e.o (chedy/cheody)": (r".*e(o?)dy", "", "o")}
+LATIN_CHOICES = {"-s/-m": (r".*([sm])", "s", "m"), "-a-/-u- m": (r".*([au])m", "a", "u"), "-t/-nt": (r".*[aeiu](n?)t", "", "n"),
+                 "p/t first": (r"([pt]).*", "p", "t"), "-i/-o": (r".*([io])", "i", "o")}
+SYLLABLE_CHOICES = {"k/t": (r"([kt]).*", "k", "t"), "-n/-ŋ": (r".*([nŋ])", "n", "ŋ"), "ian/uan": (r".*([iu])an", "i", "u"),
+                    "l/s first": (r"([ls]).*", "l", "s"), "i/a": (r"[^aeiou]*([ia])", "i", "a")}
+CONTROL_PAGE = 300 # words
+SPLITS = 40        # random halves of the words for one correlation
+FRAME_LEAST = 5    # a word frame counts when both spellings occur and it has this many places
 OUT = Path(__file__).with_suffix(".out")
 
 
@@ -122,6 +136,106 @@ def page_lines(nasal, sounds):
     return lines
 
 
+def choice_pages(words, pattern, first, second, rng=None):
+    """page → [(word frame, 1 for the first spelling less that frame's own share)]; words: [(word, page)]; rng: pages dealt again"""
+    places = [(w[:m.start(1)] + "_" + w[m.end(1):], m[1] == first, page) for w, page in words
+              if (m := re.fullmatch(pattern, w)) and m[1] in (first, second)]
+    if rng:
+        dealt = [page for *_, page in places]
+        rng.shuffle(dealt)
+        places = [(frame, mark, page) for (frame, mark, _), page in zip(places, dealt)]
+    seen = defaultdict(list)
+    for frame, mark, _ in places:
+        seen[frame].append(mark)
+    own = {frame: statistics.mean(marks) for frame, marks in seen.items() if len(marks) >= FRAME_LEAST and len(set(marks)) == 2}
+    pages = defaultdict(list)
+    for frame, mark, page in places:
+        if frame in own:
+            pages[page].append((frame, mark - own[frame]))
+    return pages, own
+
+
+def page_lean(pages, frames, rng):
+    """mean correlation over random halves of the word frames: does one half of a page's words lean as the other half does?"""
+    found = []
+    frames = sorted(frames)
+    for _ in range(SPLITS):
+        half = set(rng.sample(frames, len(frames) // 2))
+        sides = [[[v for f, v in row if (f in half) == side] for side in (True, False)] for row in pages.values()]
+        means = [tuple(map(statistics.mean, pair)) for pair in sides if min(map(len, pair)) >= PAGE_LEAST]
+        if len(means) > 8:
+            found.append((correlation(means), len(means)))
+    return (statistics.mean(c for c, _ in found), round(statistics.mean(n for _, n in found))) if len(found) > SPLITS // 2 else None
+
+
+def lean_cell(words, choice, rng, shuffled=False):
+    lean = page_lean(*choice_pages(words, *choice, rng if shuffled else None), rng)
+    return f"{lean[0]:+.2f} ({lean[1]:2})" if lean else "-"
+
+
+def choice_lines(rng, sounds):
+    groups = {"Currier B": lambda t: t.L == "B", "baths": lambda t: t.I == "B", "stars": lambda t: t.I == "S" and t.L == "B", "Currier A": lambda t: t.L == "A"}
+    words = {name: [(t.word, t.folio) for t in tokens() if wanted(t)] for name, wanted in groups.items()}
+    lines = ["", "which sign choices does a whole page make? correlation between two random halves of the words of a page, each word against its own habit (pages)",
+             f"  {'choice':34}" + "".join(f"{g:>14}" for g in groups) + f"{'B, dealt again':>16}"]
+    for name, choice in CHOICES.items():
+        lines.append(f"  {name:34}" + "".join(f"{lean_cell(w, choice, rng):>14}" for w in words.values()) + f"{lean_cell(words['Currier B'], choice, rng, True):>16}")
+    lines += ["", "the same choices against each other: correlation of the page means"]
+    for group in ("baths", "stars"):
+        means = {name: {p: statistics.mean(v for _, v in row) for p, row in choice_pages(words[group], *choice)[0].items() if len(row) >= 2 * PAGE_LEAST}
+                 for name, choice in CHOICES.items()}
+        means = {name: m for name, m in means.items() if len(m) > 12}
+        lines += [f"  {group}", f"  {'':34}" + "".join(f"{n.split(' (')[0].split(' at')[0].split(' bef')[0].split(' in f')[0]:>13}" for n in means)]
+        for one, m in means.items():
+            shared = [[p for p in m if p in other] for other in means.values()]
+            lines.append(f"  {one:34}" + "".join(f"{correlation([(m[p], other[p]) for p in pages]):+13.2f}" for pages, other in zip(shared, means.values())))
+    lines += ["", "real texts cut into pages of 300 words, their own choices of the same kind"]
+    latin = [w.lower() for w in LATIN_WORDS]
+    controls = {"Latin": (latin, LATIN_CHOICES)}
+    for text in TEXTS:
+        characters = "".join(HAN.findall(body(TEXTS[text])))[:CONTROL_PAGE * 60]
+        controls[f"{text} in Min 1604"] = ([plain_ipa(sounds[c]["N"][0]) for c in characters if "N" in sounds.get(c, {})], SYLLABLE_CHOICES)
+    for text, (written, choices) in controls.items():
+        paged = [(w, i // CONTROL_PAGE) for i, w in enumerate(written[:CONTROL_PAGE * 60])]
+        lines.append(f"  {text:24}" + "  ".join(f"{name} {lean_cell(paged, choice, rng)}" for name, choice in choices.items()))
+    return lines
+
+
+def neighbour_lines(rng):
+    """does the word before or after decide the stroke count inside one page? shuffled among the same first part of the same page"""
+    rows = defaultdict(list)
+    for t in tokens():
+        rows[t.folio, t.line, t.locus].append(t)
+    places = []
+    for row in rows.values():
+        for i, t in enumerate(row):
+            if (m := STROKES.fullmatch(t.word)) and m[3] == "n":
+                places.append(((t.folio, m[1]), len(m[2]) == 1, row[i - 1].word if i else "", row[i + 1].word if i + 1 < len(row) else ""))
+    signs = {"first sign": lambda w: re.match("qo|[cs]h|.|", w)[0], "ending": lambda w: re.search("(ai+n|ai+r|e?dy|[eo]*y|[ao][lr]|.|)$", w)[0],
+             "length": len, "strokes": lambda w: len(m[2]) if (m := STROKES.fullmatch(w)) else 0}
+    lines = ["", "does the neighbour decide the strokes? bits told, less chance inside the same page and first part (z)"]
+    cells = defaultdict(list)
+    for i, (cell, *_) in enumerate(places):
+        cells[cell].append(i)
+    marks = [mark for _, mark, _, _ in places]
+    dealt = []
+    for _ in range(ROUNDS):
+        new = marks[:]
+        for members in cells.values():
+            values = [marks[i] for i in members]
+            rng.shuffle(values)
+            for i, value in zip(members, values):
+                new[i] = value
+        dealt.append(new)
+    for side, at in (("word before", 2), ("word after", 3)):
+        for name, sign in signs.items():
+            keys = [(sign(p[at]), i) for i, p in enumerate(places) if p[at]]
+            real = information([(k, marks[i]) for k, i in keys])
+            chance = [information([(k, new[i]) for k, i in keys]) for new in dealt]
+            lines.append(f"  {side:12}{name:11}{real - statistics.mean(chance):+.4f}  z {(real - statistics.mean(chance)) / statistics.stdev(chance):+.1f}   ({len(keys)} places)")
+    return lines
+
+
 def main():
     rng = random.Random(SEED)
     words = found()
@@ -161,7 +275,7 @@ def main():
                     counts[initial][rime] += n
         lines.append(VARIETY_NAMES[v])
         lines += [f"   {i:6}" + "".join(f"{r} {counts[i][r] / counts[i].total():4.0%}  " for r in RIMES) + f"({counts[i].total()})" for i in INITIALS if counts[i]]
-    lines += page_lines(nasal, sounds)
+    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + neighbour_lines(rng)
     OUT.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
