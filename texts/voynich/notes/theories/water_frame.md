@@ -1,6 +1,6 @@
 # Water word + qok- word + chckhy: a fixed frame (2026-12-30)  
 User's choice "all" after the three lines f81v.17–19. List with glyphs: `notes/water_frame.md` (probes/genre_patterns.py --frame). Page: f81v_page.md.  
-**Standing: the frame is real; the reading 水 … 煎/煮 … 去 is an open candidate.**  
+**Standing: the frame is real; the reading as the recipe formula 水 … 煎/煮 … 去滓 is weakened (what follows chckhy does not fit 去 in recipes, fixed_frames.md).**  
 
 - (C) 20 lines have shedy 󿐊󿐏󿐆󿐉󿐗 / shey 󿐊󿐏󿐆󿐗, then one to three qok- words, then chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 / shckhy 󿐊󿐏󿐌󿐢󿐏󿐗. With the words of each line stirred 3.5 ± 1.8, at most 11 in 1000 rounds. Backwards only 5. Baths 11, star pages 8, herbal 1.  
 - (C) It is partly general word order and partly special to these words. Baths and star pages, real count against stirred lines:  

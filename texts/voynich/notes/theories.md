@@ -69,7 +69,8 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [negations and rain](theories/small_negations.md): 無 = dor (herbal and pharma, like 無毒 in drug books), 未 = dy, 雨 = oy; 不 has no p-word of its size  
 - [commonest characters](theories/frequent_words.md): 一 = or (Dunhuang ʔir) or ol, 人 = daiin, 上 = shdy, 也/下 = ar by size; 不 missing  
 - [parallel frames](theories/parallel_frames.md): X a X b beside 或緩或急 of the medical books; no better than luck, 一…一… and 乍數乍疏 weakened  
-- [water frame](theories/water_frame.md): shedy/shey + qok- word + chckhy, 20 lines against 3.5 by chance; beside 以水…煮取…去滓, open  
+- [water frame](theories/water_frame.md): shedy/shey + qok- word + chckhy, 20 lines against 3.5 by chance; real, but as 水…煮…去滓 weakened  
+- [fixed frames](theories/fixed_frames.md): few fixed runs beside 傷寒論, mostly one family coming back after one word; chckhy = shckhy in baths and star pages; qoteedy qokaiin shedy on f77r  
 - [d = m?](theories/d_as_m.md): m alone unlikely (dam, shares, Dunhuang 'b); d = all nasals m n ɲ fits the 10.4 % share; m gives herbal words 味 名 無 目  
 - [kaiin = qian?](theories/kaiin_qian.md): k = plain affricate, so kaiin = 錢 (recipe weight), 煎 (decoct), 前, 根, 斤; the kaiin family leans to recipes; 千 = chaiin  
 - [shey qokain chckhy](theories/shey_qokain_decoct.md): 水煎/先煎 + 去 "decoct, remove (the dregs)", eight places; the lines read: no fixed word for dregs, the pair qokain chckhy is half ordinary word link; weak; 千 = cheey weak  

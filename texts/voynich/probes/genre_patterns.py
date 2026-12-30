@@ -4,8 +4,10 @@ Measures, each as a z against shuffles: X X repeats, X _ X frames, X a X b frame
 and same line opening at distance 1 and 2 (line order shuffled). Voynich: z −6.2 / +7.9 openings, +4.4 X_X, +6.1 XaXb.
 --parallel: every Voynich X a X b beside the parallel phrases of the medical books (或緩或急), ranked by sound in one dialect.
 --frame: every line with the frame of f81v.17-19, water word + qok- word + chckhy / shckhy, against lines with stirred words.
-usage: PYTHONPATH=. python3 genre_patterns.py [--parallel | --frame]   (writes genre_patterns.out; --parallel notes/parallel_lines.md;
---frame notes/water_frame.md)"""
+--frames: every run of three word families (front mark, vowel length and -d- ignored) that comes far more often than its two
+halves explain, beside the same count for the characters of 傷寒論.
+usage: PYTHONPATH=. python3 genre_patterns.py [--parallel | --frame | --frames]   (writes genre_patterns.out; --parallel notes/parallel_lines.md;
+--frame notes/water_frame.md; --frames notes/fixed_frames.md)"""
 import random
 import re
 import statistics
@@ -15,7 +17,9 @@ from functools import cache
 from pathlib import Path
 
 import grammar as g
+from bath_homophones import TEXTS
 from chinese_varieties import readings
+from entropy_languages import body
 from freq_candidates import VARIETIES, plain
 from homonyms import glyphs
 from isomorph_cribs import FUZZY_VARIETIES, units
@@ -35,6 +39,13 @@ FRAME_NOTE = PARALLEL_NOTE.with_name("water_frame.md")
 WATER = re.compile("(ol|qol|o)?she+d?y")  # shedy, shey and their long forms, also written together with ol
 MIDDLE = re.compile("(qo|o|ol|l|y)?k(a|e|o).*|qol(k|ch)e*d?y")
 REMOVE = re.compile("[cs]h?ckh(e*)y|[cs]he*ckhe*y")
+FRAMES_NOTE = PARALLEL_NOTE.with_name("fixed_frames.md")
+FRONT_MARK = re.compile("^(qol|qo|ol|o|y|l)(?=[ktpfcs])")
+FAMILY_MERGES = (("e+", "e"), ("i+", "i"), ("(?<=[ehktpfo])d(?=y$)", ""))
+FRAMES_MIN = 6
+FRAMES_SHOWN = 30
+FRAME_EXAMPLES = 4
+RECIPE_BOOK = "傷寒論"
 FRAME_REACH = 3  # at most this many words between the water word and the last one
 FRAME_SHUFFLES = 1000
 random.seed(1)
@@ -188,6 +199,58 @@ def frame_list():
     print("\n".join(out))
 
 
+def family(word):
+    """the word without front mark, vowel length and the -d- of -dy: qokeedy, okey, lkeey → key"""
+    word = FRONT_MARK.sub("", word)
+    for pattern, short in FAMILY_MERGES:
+        word = re.sub(pattern, short, word)
+    return word
+
+
+def triples(lines):
+    return Counter(three for line in lines for three in zip(line, line[1:], line[2:]))
+
+
+def ranked_frames(lines):
+    """[(triple, count, expected from its two pairs, mean of stirred lines, most in stirred lines)] and the share of lines with one of them.
+    Expected = pair(a, b) x pair(b, c) / b in the middle: what word order between neighbours alone gives"""
+    real, first, second = triples(lines), Counter(), Counter()
+    middle = Counter(b for (_, b, _), n in real.items() for _ in range(n))
+    for (a, b, c), n in real.items():
+        first[a, b] += n
+        second[b, c] += n
+    stirred = [triples(g.shuffled(lines)) for _ in range(SHUFFLES)]
+    rows = [(three, n, first[three[:2]] * second[three[1:]] / middle[three[1]], statistics.mean(s[three] for s in stirred), max(s[three] for s in stirred))
+            for three, n in real.items() if n >= FRAMES_MIN]
+    kept = sorted((row for row in rows if row[1] > row[4]), key=lambda row: -(row[1] - row[2]) / row[2] ** .5)
+    names = {row[0] for row in kept}
+    chance = statistics.mean(sum(n for three, n in s.items() if n >= FRAMES_MIN) for s in stirred)
+    return kept, sum(any(three in names for three in triples([line])) for line in lines) / len(lines), sum(n for n in real.values() if n >= FRAMES_MIN), chance
+
+
+def fixed_frames():
+    places = defaultdict(list)
+    for t in tokens():
+        if t.word.isalpha() and t.word.isascii():
+            places[t.folio, t.line].append(t.word)
+    families = {k: [family(w) for w in line] for k, line in places.items()}
+    kept, share, inside, chance = ranked_frames(list(families.values()))
+    book = next(name for name in TEXTS if RECIPE_BOOK in str(name) or RECIPE_BOOK in str(TEXTS[name]))
+    chinese = [list(run) for run in HAN.findall(body(TEXTS[book]))]
+    theirs_kept, their_share, their_inside, their_chance = ranked_frames(chinese)
+    out = ["# Runs of three word families that come more often than chance  ", "Made by `probes/genre_patterns.py --frames`. Front marks, vowel length and the -d- of -dy ignored.  ", "",
+           "| text | lines | frames above every stirred version | lines with one | places in repeated runs | stirred |  ", "|---|---|---|---|---|---|  ",
+           f"| Voynich | {len(families)} | {len(kept)} | {share:.0%} | {inside} | {chance:.0f} |  ",
+           f"| {book}, characters | {len(chinese)} | {len(theirs_kept)} | {their_share:.0%} | {their_inside} | {their_chance:.0f} |  ", "",
+           "neighbours = what the two pairs explain without a fixed frame.  ", "", "| frame | count | neighbours | stirred | most | examples |  ", "|---|---|---|---|---|---|  "]
+    for three, n, expected, mean, most in kept[:FRAMES_SHOWN]:
+        hits = [f"{k[0]}.{k[1]} {' '.join(places[k][i:i + 3])}" for k, line in families.items() for i in range(len(line) - 2) if tuple(line[i:i + 3]) == three]
+        out.append(f"| **{' '.join(three)}** {' '.join(map(glyphs, three))} | {n} | {expected:.1f} | {mean:.1f} | {most} | {'; '.join(hits[:FRAME_EXAMPLES])} |  ")
+    out += ["", f"{book}: " + ", ".join(f"{''.join(three)} {n} ({expected:.0f})" for three, n, expected, *_ in sorted(theirs_kept, key=lambda row: -row[1])[:FRAMES_SHOWN]) + "  "]
+    FRAMES_NOTE.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+
+
 def main():
     voynich = g.voynich()[1]
     by_letter = [[g.first_letter(line[0]), *line[1:]] for line in voynich]  # grammar.md compares opening letters
@@ -207,4 +270,4 @@ def main():
 
 
 if __name__ == "__main__":
-    parallel() if "--parallel" in sys.argv else frame_list() if "--frame" in sys.argv else main()
+    parallel() if "--parallel" in sys.argv else fixed_frames() if "--frames" in sys.argv else frame_list() if "--frame" in sys.argv else main()

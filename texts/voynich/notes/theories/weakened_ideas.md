@@ -1250,3 +1250,7 @@ Weakened: qokedy as a word of its own meaning in plain prose. A spell or a table
 ## ol 󿐔󿐚 as the number 一 "one", and qokar shy qokar shor 󿐝󿐔󿐢󿐐󿐃 󿐊󿐏󿐗 󿐝󿐔󿐢󿐐󿐃 󿐊󿐏󿐔󿐃 as 乍數乍疏 (2026-12-30, user's choice)  
 一: no other numbers stand before the same words, the neighbours are not those of 一升 or 一名, and before kaiin ol takes the place of a front mark (o, y, l). 乍數乍疏: one place, no 脈 "pulse" or 死 near it.  
 Weakened; theories/parallel_frames.md. ol = 一 revives if its following words also turn up after a small set of other words (二 三 五).  
+
+## Water frame shedy/shey + qok- + chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 as the recipe formula 水 … 煮 … 去滓 (2026-12-30, user's choice)  
+The frame itself is real (20 lines, chance 3.5). As a recipe formula it fails: 去 in 傷寒論 is followed by 滓 or 皮 in two thirds of all cases, chckhy by no family in more than 6 %. The Voynich as a whole has few fixed runs (×2.2 over chance, 傷寒論 ×9).  
+Weakened; theories/water_frame.md, theories/fixed_frames.md. Revives if chckhy has another meaning in third place, or with the varied 去 of 本草 (去三蟲, 去惡, 去邪).  
