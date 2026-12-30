@@ -281,3 +281,6 @@ Two random halves of a page's words, each word against its own habit, Currier B:
 
 ## The leaves of a sheet lean alike (2026-12-30, probes/page_habit.py + .out)  
 All sign choices together, real sheets against every other pairing of the leaves: stars +0.49 (all pairings −0.09, fewer than 1 in 1,000 of 10,395 as good), baths +0.40 (−0.11, 0.004 of 945). Page against word as the source of each choice, joined spellings and German free-spelling manuscripts: theories/page_habit.md.  
+
+## Rare words that cut into two common ones (2026-12-30, probes/joined_syllables.py + .out)  
+Currier B, spellings joined: 745 of 1,870 rare words (40 %; made-up words 25 %; Chinese with one pair in ten words 74 to 95 %). Share of all words that are such pairs: last of a line 9.4 %, first 6.2 %, inside 2.8 %. A common word with one sign in front: 25 % of the rest (made-up 13 %). theories/joined_syllables.md.  

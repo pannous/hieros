@@ -1,0 +1,237 @@
+Voynich B, spellings joined: 2482 different words, 1870 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 745 = 40%; made-up words of the same lengths and sign order: 25%
+  by number of signs (rare words, cut in two, made-up): 2: 33, 0%, 0%; 3: 97, 0%, 0%; 4: 267, 24%, 12%; 5: 399, 34%, 20%; 6: 489, 44%, 30%; 7: 351, 58%, 35%; 8: 164, 61%, 38%; 9: 49, 43%, 33%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (917)               1121     1057          1173     1063
+  parts of made-up words only (11484)          4697     4753          4913     4756
+
+
+commonest first parts:  ol 󿐔󿐚 55, ot 󿐔󿐣 52, shee 󿐊󿐏󿐆󿐆 51, qop 󿐝󿐔󿐡 25, yk 󿐗󿐢 25, qokal 󿐝󿐔󿐢󿐐󿐚 23, kar 󿐢󿐐󿐃 23, dar 󿐉󿐐󿐃 23, pol 󿐡󿐔󿐚 21, cho 󿐌󿐏󿐔 18, ota 󿐔󿐣󿐐 18, da 󿐉󿐐 18, cheo 󿐌󿐏󿐆󿐔 16, chol 󿐌󿐏󿐔󿐚 16, sar 󿐊󿐐󿐃 16, lo 󿐚󿐔 15, shd 󿐊󿐏󿐉 15, cheol 󿐌󿐏󿐆󿐔󿐚 14, shed 󿐊󿐏󿐆󿐉 13, lol 󿐚󿐔󿐚 13
+commonest second parts: ol 󿐔󿐚 45, dy 󿐉󿐗 43, chedy 󿐌󿐏󿐆󿐉󿐗 29, aiin 󿐐󿐀󿐀󿐁 29, chy 󿐌󿐏󿐗 27, keedy 󿐢󿐆󿐆󿐉󿐗 22, am 󿐐󿐄 22, kaiin 󿐢󿐐󿐀󿐀󿐁 20, ky 󿐢󿐗 19, kar 󿐢󿐐󿐃 18, oly 󿐔󿐚󿐗 16, dar 󿐉󿐐󿐃 16, air 󿐐󿐀󿐃 16, ody 󿐔󿐉󿐗 15, os 󿐔󿐊 14, dam 󿐉󿐐󿐄 13, daiin 󿐉󿐐󿐀󿐀󿐁 11, eeedy 󿐆󿐆󿐆󿐉󿐗 11, tchedy 󿐣󿐌󿐏󿐆󿐉󿐗 10, chol 󿐌󿐏󿐔󿐚 10
+
+rare words whose parts stand side by side most often (as written | parts in their commonest spelling | places side by side)
+  chedyor 󿐌󿐏󿐆󿐉󿐗󿐔󿐃                          chedy 󿐌󿐏󿐆󿐉󿐗 + ol 󿐔󿐚   87
+  qotainol 󿐝󿐔󿐣󿐐󿐀󿐁󿐔󿐚                        qokain 󿐝󿐔󿐢󿐐󿐀󿐁 + ol 󿐔󿐚   82
+  oteeylshedy 󿐔󿐣󿐆󿐆󿐗󿐚󿐊󿐏󿐆󿐉󿐗                  qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 + lchedy 󿐚󿐌󿐏󿐆󿐉󿐗   70
+  dainchey 󿐉󿐐󿐀󿐁󿐌󿐏󿐆󿐗                        daiin 󿐉󿐐󿐀󿐀󿐁 + chedy 󿐌󿐏󿐆󿐉󿐗   69
+  otedyar 󿐔󿐣󿐆󿐉󿐗󿐐󿐃                          qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 + ol 󿐔󿐚   60
+  cheolchey 󿐌󿐏󿐆󿐔󿐚󿐌󿐏󿐆󿐗                      cheol 󿐌󿐏󿐆󿐔󿐚 + chedy 󿐌󿐏󿐆󿐉󿐗   31
+  dainol 󿐉󿐐󿐀󿐁󿐔󿐚                            daiin 󿐉󿐐󿐀󿐀󿐁 + ol 󿐔󿐚   26
+  qotyshey 󿐝󿐔󿐣󿐗󿐊󿐏󿐆󿐗                        qoky 󿐝󿐔󿐢󿐗 + chedy 󿐌󿐏󿐆󿐉󿐗   20
+  olokar 󿐔󿐚󿐔󿐢󿐐󿐃                            ol 󿐔󿐚 + qokal 󿐝󿐔󿐢󿐐󿐚   19
+  otoloty 󿐔󿐣󿐔󿐚󿐔󿐣󿐗                          qokal 󿐝󿐔󿐢󿐐󿐚 + qoky 󿐝󿐔󿐢󿐗   16
+  darotedy 󿐉󿐐󿐃󿐔󿐣󿐆󿐉󿐗                        dar 󿐉󿐐󿐃 + qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗   13
+  okeolor 󿐔󿐢󿐆󿐔󿐚󿐔󿐃                          okeol 󿐔󿐢󿐆󿐔󿐚 + ol 󿐔󿐚   12
+  ololchey 󿐔󿐚󿐔󿐚󿐌󿐏󿐆󿐗                        olor 󿐔󿐚󿐔󿐃 + chedy 󿐌󿐏󿐆󿐉󿐗   12
+  ykolor 󿐗󿐢󿐔󿐚󿐔󿐃                            ykar 󿐗󿐢󿐐󿐃 + ol 󿐔󿐚   11
+  okeeydy 󿐔󿐢󿐆󿐆󿐗󿐉󿐗                          qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 + dy 󿐉󿐗   11
+  otoldaiin 󿐔󿐣󿐔󿐚󿐉󿐐󿐀󿐀󿐁                      qokal 󿐝󿐔󿐢󿐐󿐚 + daiin 󿐉󿐐󿐀󿐀󿐁   11
+  chorchor 󿐌󿐏󿐔󿐃󿐌󿐏󿐔󿐃                        chol 󿐌󿐏󿐔󿐚 + chol 󿐌󿐏󿐔󿐚   10
+  araiinol 󿐐󿐃󿐐󿐀󿐀󿐁󿐔󿐚                        olaiin 󿐔󿐚󿐐󿐀󿐀󿐁 + ol 󿐔󿐚   9
+  olcheky 󿐔󿐚󿐌󿐏󿐆󿐢󿐗                          ol 󿐔󿐚 + cheky 󿐌󿐏󿐆󿐢󿐗   9
+  cheoraiin 󿐌󿐏󿐆󿐔󿐃󿐐󿐀󿐀󿐁                      cheol 󿐌󿐏󿐆󿐔󿐚 + aiin 󿐐󿐀󿐀󿐁   9
+  qokeeylkain 󿐝󿐔󿐢󿐆󿐆󿐗󿐚󿐢󿐐󿐀󿐁                  qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 + lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁   8
+  qokolkain 󿐝󿐔󿐢󿐔󿐚󿐢󿐐󿐀󿐁                      qokal 󿐝󿐔󿐢󿐐󿐚 + kaiin 󿐢󿐐󿐀󿐀󿐁   8
+  daldar 󿐉󿐐󿐚󿐉󿐐󿐃                            dar 󿐉󿐐󿐃 + dar 󿐉󿐐󿐃   8
+  oloraiin 󿐔󿐚󿐔󿐃󿐐󿐀󿐀󿐁                        ol 󿐔󿐚 + olaiin 󿐔󿐚󿐐󿐀󿐀󿐁   8
+  orsheckhy 󿐔󿐃󿐊󿐏󿐆󿐌󿐢󿐏󿐗                      ol 󿐔󿐚 + checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗   8
+  chedydy 󿐌󿐏󿐆󿐉󿐗󿐉󿐗                          chedy 󿐌󿐏󿐆󿐉󿐗 + dy 󿐉󿐗   8
+  cheychear 󿐌󿐏󿐆󿐗󿐌󿐏󿐆󿐐󿐃                      chedy 󿐌󿐏󿐆󿐉󿐗 + cheol 󿐌󿐏󿐆󿐔󿐚   8
+  cheolchear 󿐌󿐏󿐆󿐔󿐚󿐌󿐏󿐆󿐐󿐃                    cheol 󿐌󿐏󿐆󿐔󿐚 + cheol 󿐌󿐏󿐆󿐔󿐚   8
+  otalair 󿐔󿐣󿐐󿐚󿐐󿐀󿐃                          qokal 󿐝󿐔󿐢󿐐󿐚 + air 󿐐󿐀󿐃   7
+  dalchckhy 󿐉󿐐󿐚󿐌󿐏󿐌󿐢󿐏󿐗                      dar 󿐉󿐐󿐃 + chckhy 󿐌󿐏󿐌󿐢󿐏󿐗   7
+  dsheyteey 󿐉󿐊󿐏󿐆󿐗󿐣󿐆󿐆󿐗                      dshedy 󿐉󿐊󿐏󿐆󿐉󿐗 + keedy 󿐢󿐆󿐆󿐉󿐗   7
+  ollaiin 󿐔󿐚󿐚󿐐󿐀󿐀󿐁                          ol 󿐔󿐚 + raiin 󿐃󿐐󿐀󿐀󿐁   7
+  chetydar 󿐌󿐏󿐆󿐣󿐗󿐉󿐐󿐃                        cheky 󿐌󿐏󿐆󿐢󿐗 + dar 󿐉󿐐󿐃   7
+  chcthydain 󿐌󿐏󿐌󿐣󿐏󿐗󿐉󿐐󿐀󿐁                    chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 + daiin 󿐉󿐐󿐀󿐀󿐁   7
+  okeeeosaiin 󿐔󿐢󿐆󿐆󿐆󿐔󿐊󿐐󿐀󿐀󿐁                  okeos 󿐔󿐢󿐆󿐔󿐊 + aiin 󿐐󿐀󿐀󿐁   6
+  okedalor 󿐔󿐢󿐆󿐉󿐐󿐚󿐔󿐃                        otedar 󿐔󿐣󿐆󿐉󿐐󿐃 + ol 󿐔󿐚   6
+  otairar 󿐔󿐣󿐐󿐀󿐃󿐐󿐃                          otair 󿐔󿐣󿐐󿐀󿐃 + ol 󿐔󿐚   6
+  dalshal 󿐉󿐐󿐚󿐊󿐏󿐐󿐚                          dar 󿐉󿐐󿐃 + chol 󿐌󿐏󿐔󿐚   6
+  tedyol 󿐣󿐆󿐉󿐗󿐔󿐚                            keedy 󿐢󿐆󿐆󿐉󿐗 + ol 󿐔󿐚   6
+  qotainaly 󿐝󿐔󿐣󿐐󿐀󿐁󿐐󿐚󿐗                      qokain 󿐝󿐔󿐢󿐐󿐀󿐁 + oly 󿐔󿐚󿐗   5
+  qotolcheo 󿐝󿐔󿐣󿐔󿐚󿐌󿐏󿐆󿐔                      qokal 󿐝󿐔󿐢󿐐󿐚 + cheo 󿐌󿐏󿐆󿐔   5
+  qoklcheey 󿐝󿐔󿐢󿐚󿐌󿐏󿐆󿐆󿐗                      qokl 󿐝󿐔󿐢󿐚 + chedy 󿐌󿐏󿐆󿐉󿐗   5
+  dalalshedy 󿐉󿐐󿐚󿐐󿐚󿐊󿐏󿐆󿐉󿐗                    dar 󿐉󿐐󿐃 + olchedy 󿐔󿐚󿐌󿐏󿐆󿐉󿐗   5
+  dolsheol 󿐉󿐔󿐚󿐊󿐏󿐆󿐔󿐚                        dar 󿐉󿐐󿐃 + cheol 󿐌󿐏󿐆󿐔󿐚   5
+  aindar 󿐐󿐀󿐁󿐉󿐐󿐃                            aiin 󿐐󿐀󿐀󿐁 + dar 󿐉󿐐󿐃   5
+  olkolshedy 󿐔󿐚󿐢󿐔󿐚󿐊󿐏󿐆󿐉󿐗                    olkar 󿐔󿐚󿐢󿐐󿐃 + chedy 󿐌󿐏󿐆󿐉󿐗   5
+  olchedaiin 󿐔󿐚󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁                    ol 󿐔󿐚 + chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁   5
+  ltalor 󿐚󿐣󿐐󿐚󿐔󿐃                            lkar 󿐚󿐢󿐐󿐃 + ol 󿐔󿐚   5
+  cheolchal 󿐌󿐏󿐆󿐔󿐚󿐌󿐏󿐐󿐚                      cheol 󿐌󿐏󿐆󿐔󿐚 + chol 󿐌󿐏󿐔󿐚   5
+  shekydy 󿐊󿐏󿐆󿐢󿐗󿐉󿐗                          cheky 󿐌󿐏󿐆󿐢󿐗 + dy 󿐉󿐗   5
+  chdalor 󿐌󿐏󿐉󿐐󿐚󿐔󿐃                          chdal 󿐌󿐏󿐉󿐐󿐚 + ol 󿐔󿐚   5
+  qokychdy 󿐝󿐔󿐢󿐗󿐌󿐏󿐉󿐗                        qoky 󿐝󿐔󿐢󿐗 + chdy 󿐌󿐏󿐉󿐗   4
+  okeolkey 󿐔󿐢󿐆󿐔󿐚󿐢󿐆󿐗                        okeol 󿐔󿐢󿐆󿐔󿐚 + keedy 󿐢󿐆󿐆󿐉󿐗   4
+  otolches 󿐔󿐣󿐔󿐚󿐌󿐏󿐆󿐊                        qokal 󿐝󿐔󿐢󿐐󿐚 + ches 󿐌󿐏󿐆󿐊   4
+  qotolchd 󿐝󿐔󿐣󿐔󿐚󿐌󿐏󿐉                        qokal 󿐝󿐔󿐢󿐐󿐚 + shd 󿐊󿐏󿐉   4
+  daiindy 󿐉󿐐󿐀󿐀󿐁󿐉󿐗                          daiin 󿐉󿐐󿐀󿐀󿐁 + dy 󿐉󿐗   4
+  oralody 󿐔󿐃󿐐󿐚󿐔󿐉󿐗                          ol 󿐔󿐚 + arody 󿐐󿐃󿐔󿐉󿐗   4
+  arolkeedy 󿐐󿐃󿐔󿐚󿐢󿐆󿐆󿐉󿐗                      ol 󿐔󿐚 + olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗   4
+  orolkain 󿐔󿐃󿐔󿐚󿐢󿐐󿐀󿐁                        ol 󿐔󿐚 + olkain 󿐔󿐚󿐢󿐐󿐀󿐁   4
+  olked 󿐔󿐚󿐢󿐆󿐉                              ol 󿐔󿐚 + keed 󿐢󿐆󿐆󿐉   4
+
+rare words that do not cut into two common ones (994), 60 drawn by lot: qkain 󿐝󿐢󿐐󿐀󿐁, podshedy 󿐡󿐔󿐉󿐊󿐏󿐆󿐉󿐗, pody 󿐡󿐔󿐉󿐗, lcheod 󿐚󿐌󿐏󿐆󿐔󿐉, yotedy 󿐗󿐔󿐣󿐆󿐉󿐗, cheyqytaiin 󿐌󿐏󿐆󿐗󿐝󿐗󿐣󿐐󿐀󿐀󿐁, chpchs 󿐌󿐏󿐡󿐌󿐏󿐊, salxar 󿐊󿐐󿐚󿐜󿐐󿐃, aiiny 󿐐󿐀󿐀󿐁󿐗, peshol 󿐡󿐆󿐊󿐏󿐔󿐚, rchsy 󿐃󿐌󿐏󿐊󿐗, qocheo 󿐝󿐔󿐌󿐏󿐆󿐔, qckhsy 󿐝󿐌󿐢󿐏󿐊󿐗, cheoet 󿐌󿐏󿐆󿐔󿐆󿐣, shchey 󿐊󿐏󿐌󿐏󿐆󿐗, olkaim 󿐔󿐚󿐢󿐐󿐀󿐄, tshes 󿐣󿐊󿐏󿐆󿐊, oihox 󿐔󿐀󿐏󿐔󿐜, dchedshey 󿐉󿐌󿐏󿐆󿐉󿐊󿐏󿐆󿐗, solkes 󿐊󿐔󿐚󿐢󿐆󿐊, shoiin 󿐊󿐏󿐔󿐀󿐀󿐁, qolkeeoly 󿐝󿐔󿐚󿐢󿐆󿐆󿐔󿐚󿐗, sokcheey 󿐊󿐔󿐢󿐌󿐏󿐆󿐆󿐗, cphody 󿐌󿐡󿐏󿐔󿐉󿐗, chctahy 󿐌󿐏󿐌󿐣󿐐󿐏󿐗, poro 󿐡󿐔󿐃󿐔, dkair 󿐉󿐢󿐐󿐀󿐃, yshos 󿐗󿐊󿐏󿐔󿐊, dpchedy 󿐉󿐡󿐌󿐏󿐆󿐉󿐗, opdaildo 󿐔󿐡󿐉󿐐󿐀󿐚󿐉󿐔, etaiin 󿐆󿐣󿐐󿐀󿐀󿐁, cther 󿐌󿐣󿐏󿐆󿐃, aman 󿐐󿐄󿐐󿐁, dold 󿐉󿐔󿐚󿐉, famam 󿐠󿐐󿐄󿐐󿐄, spaiin 󿐊󿐡󿐐󿐀󿐀󿐁, chykaidy 󿐌󿐏󿐗󿐢󿐐󿐀󿐉󿐗, okaldg 󿐔󿐢󿐐󿐚󿐉󿐋, oeeeodr 󿐔󿐆󿐆󿐆󿐔󿐉󿐃, doir 󿐉󿐔󿐀󿐃, cpheesy 󿐌󿐡󿐏󿐆󿐆󿐊󿐗, chalr 󿐌󿐏󿐐󿐚󿐃, otshsaiin 󿐔󿐣󿐊󿐏󿐊󿐐󿐀󿐀󿐁, fcham 󿐠󿐌󿐏󿐐󿐄, deedar 󿐉󿐆󿐆󿐉󿐐󿐃, ohepaiin 󿐔󿐏󿐆󿐡󿐐󿐀󿐀󿐁, lcham 󿐚󿐌󿐏󿐐󿐄, ytechypchy 󿐗󿐣󿐆󿐌󿐏󿐗󿐡󿐌󿐏󿐗, chfaiin 󿐌󿐏󿐠󿐐󿐀󿐀󿐁, lkodol 󿐚󿐢󿐔󿐉󿐔󿐚, alshdr 󿐐󿐚󿐊󿐏󿐉󿐃, sheoeed 󿐊󿐏󿐆󿐔󿐆󿐆󿐉, qocth 󿐝󿐔󿐌󿐣󿐏, chady 󿐌󿐏󿐐󿐉󿐗, chcpham 󿐌󿐏󿐌󿐡󿐏󿐐󿐄, qockhed 󿐝󿐔󿐌󿐢󿐏󿐆󿐉, salo 󿐊󿐐󿐚󿐔, shedaitain 󿐊󿐏󿐆󿐉󿐐󿐀󿐣󿐐󿐀󿐁, dara 󿐉󿐐󿐃󿐐, oqockhy 󿐔󿐝󿐔󿐌󿐢󿐏󿐗
+
+rare words that do not cut in two (994): a common word with
+  other                  50%   made-up 67%
+  one sign in front      25%   made-up 13%
+  one sign inside        17%   made-up 11%
+  one sign behind         8%   made-up 9%
+
+where the rare words stand (share of all words there)
+                                      words  cut in two  do not cut
+  first word of a line                 2455        6.2%       11.4%
+  inside                              18220        2.8%        4.1%
+  last word of a line                  2450        9.4%       10.2%
+  last word of a paragraph              475        9.5%        7.6%
+  last word, paragraph goes on         1975        9.4%       10.8%
+
+Chinese medical books with a share of the syllables written in pairs, 23140 written words          kinds     bits first 400 once only
+  Voynich B, spellings joined                                                2482     7.56       88%       63%
+  Min 1604 (IPA), 0% of the words pairs                                       360     6.95      100%        9%
+  Min 1604 (IPA), 5% of the words pairs                                      1314     7.39       96%       65%
+  Min 1604 (IPA), 10% of the words pairs                                     2067     7.79       92%       68%
+  Min 1604 (IPA), 20% of the words pairs                                     3312     8.52       83%       66%
+  Min 1604 (IPA), 30% of the words pairs                                     4317     9.22       75%       65%
+  Min 1604 (IPA) with tones, 0% of the words pairs                            684     7.88       97%       15%
+  Min 1604 (IPA) with tones, 5% of the words pairs                           1709     8.27       92%       62%
+  Min 1604 (IPA) with tones, 10% of the words pairs                          2634     8.66       87%       69%
+  Min 1604 (IPA) with tones, 20% of the words pairs                          4136     9.34       78%       72%
+  Min 1604 (IPA) with tones, 30% of the words pairs                          5388     9.94       70%       72%
+  Wu 1853 (IPA), 0% of the words pairs                                        410     7.29      100%       10%
+  Wu 1853 (IPA), 5% of the words pairs                                       1386     7.71       95%       64%
+  Wu 1853 (IPA), 10% of the words pairs                                      2200     8.10       91%       69%
+  Wu 1853 (IPA), 20% of the words pairs                                      3591     8.85       82%       70%
+  Wu 1853 (IPA), 30% of the words pairs                                      4625     9.49       74%       67%
+  Wu 1853 (IPA) with tones, 0% of the words pairs                             613     7.68       98%       16%
+  Wu 1853 (IPA) with tones, 5% of the words pairs                            1618     8.07       93%       63%
+  Wu 1853 (IPA) with tones, 10% of the words pairs                           2499     8.47       88%       69%
+  Wu 1853 (IPA) with tones, 20% of the words pairs                           3899     9.18       79%       70%
+  Wu 1853 (IPA) with tones, 30% of the words pairs                           5110     9.81       70%       69%
+  Tang (IPA), 0% of the words pairs                                           534     7.54       99%       12%
+  Tang (IPA), 5% of the words pairs                                          1584     7.97       94%       63%
+  Tang (IPA), 10% of the words pairs                                         2374     8.34       90%       70%
+  Tang (IPA), 20% of the words pairs                                         3780     9.06       80%       69%
+  Tang (IPA), 30% of the words pairs                                         4935     9.70       72%       69%
+  Tang (IPA) with tones, 0% of the words pairs                                850     8.07       95%       19%
+  Tang (IPA) with tones, 5% of the words pairs                               1865     8.46       90%       58%
+  Tang (IPA) with tones, 10% of the words pairs                              2710     8.82       85%       66%
+  Tang (IPA) with tones, 20% of the words pairs                              4159     9.47       77%       69%
+  Tang (IPA) with tones, 30% of the words pairs                              5503    10.10       68%       70%
+  Cantonese (jyutping), 0% of the words pairs                                 292     6.78      100%        7%
+  Cantonese (jyutping), 5% of the words pairs                                1226     7.22       96%       66%
+  Cantonese (jyutping), 10% of the words pairs                               1917     7.63       92%       67%
+  Cantonese (jyutping), 20% of the words pairs                               3090     8.33       85%       67%
+  Cantonese (jyutping), 30% of the words pairs                               4093     9.05       76%       64%
+  Cantonese (jyutping) with tones, 0% of the words pairs                      659     7.75       98%       16%
+  Cantonese (jyutping) with tones, 5% of the words pairs                     1640     8.14       93%       60%
+  Cantonese (jyutping) with tones, 10% of the words pairs                    2527     8.54       88%       67%
+  Cantonese (jyutping) with tones, 20% of the words pairs                    3892     9.22       79%       70%
+  Cantonese (jyutping) with tones, 30% of the words pairs                    5280     9.89       70%       71%
+  Hakka (IPA), 0% of the words pairs                                          340     6.99      100%        9%
+  Hakka (IPA), 5% of the words pairs                                         1262     7.41       96%       64%
+  Hakka (IPA), 10% of the words pairs                                        1990     7.80       92%       68%
+  Hakka (IPA), 20% of the words pairs                                        3180     8.51       84%       67%
+  Hakka (IPA), 30% of the words pairs                                        4264     9.22       76%       66%
+  Hakka (IPA) with tones, 0% of the words pairs                               694     7.88       97%       14%
+  Hakka (IPA) with tones, 5% of the words pairs                              1714     8.27       92%       60%
+  Hakka (IPA) with tones, 10% of the words pairs                             2525     8.64       87%       67%
+  Hakka (IPA) with tones, 20% of the words pairs                             4008     9.32       78%       70%
+  Hakka (IPA) with tones, 30% of the words pairs                             5278     9.95       70%       70%
+  Min today (Tâi-lô), 0% of the words pairs                                   363     7.01      100%       10%
+  Min today (Tâi-lô), 5% of the words pairs                                  1353     7.46       96%       66%
+  Min today (Tâi-lô), 10% of the words pairs                                 2079     7.83       92%       69%
+  Min today (Tâi-lô), 20% of the words pairs                                 3280     8.58       83%       67%
+  Min today (Tâi-lô), 30% of the words pairs                                 4240     9.23       76%       66%
+  Min today (Tâi-lô) with tones, 0% of the words pairs                        761     7.96       96%       18%
+  Min today (Tâi-lô) with tones, 5% of the words pairs                       1742     8.35       91%       58%
+  Min today (Tâi-lô) with tones, 10% of the words pairs                      2592     8.71       87%       66%
+  Min today (Tâi-lô) with tones, 20% of the words pairs                      4128     9.39       77%       71%
+  Min today (Tâi-lô) with tones, 30% of the words pairs                      5377    10.04       69%       70%
+
+the cutting test on this Chinese
+Min 1604 (IPA), 10% pairs: 2067 different words, 1655 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1562 = 94%; made-up words of the same lengths and sign order: 67%
+  by number of signs (rare words, cut in two, made-up): 3: 24, 0%, 0%; 4: 103, 75%, 77%; 5: 330, 96%, 85%; 6: 494, 99%, 77%; 7: 419, 99%, 63%; 8: 211, 95%, 46%; 9: 54, 94%, 26%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1562)              4682     3318          3268     3317
+  parts of made-up words only (17507)          6379     7792          7891     7789
+
+Min 1604 (IPA) with tones, 10% pairs: 2634 different words, 2056 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1717 = 84%; made-up words of the same lengths and sign order: 29%
+  by number of signs (rare words, cut in two, made-up): 3: 26, 0%, 0%; 4: 75, 0%, 0%; 5: 58, 0%, 0%; 6: 128, 77%, 70%; 7: 387, 93%, 46%; 8: 599, 93%, 30%; 9: 492, 89%, 22%; 10: 227, 90%, 16%; 11: 55, 89%, 9%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1717)              3494     1935          1814     1934
+  parts of made-up words only (10533)          3100     4016          4209     4027
+
+Wu 1853 (IPA), 10% pairs: 2200 different words, 1773 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1594 = 90%; made-up words of the same lengths and sign order: 66%
+  by number of signs (rare words, cut in two, made-up): 3: 66, 0%, 0%; 4: 324, 86%, 74%; 5: 569, 95%, 81%; 6: 467, 98%, 69%; 7: 233, 97%, 49%; 8: 78, 97%, 28%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1595)              4229     2633          2542     2638
+  parts of made-up words only (17630)          4810     6290          6366     6294
+
+Wu 1853 (IPA) with tones, 10% pairs: 2499 different words, 1962 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1683 = 86%; made-up words of the same lengths and sign order: 33%
+  by number of signs (rare words, cut in two, made-up): 3: 52, 0%, 0%; 4: 62, 0%, 1%; 5: 74, 39%, 28%; 6: 331, 93%, 63%; 7: 593, 95%, 39%; 8: 485, 93%, 26%; 9: 267, 90%, 15%; 10: 83, 94%, 8%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1683)              3921     2064          1759     2052
+  parts of made-up words only (10261)          3397     4631          4806     4644
+
+Tang (IPA), 10% pairs: 2374 different words, 1864 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1601 = 86%; made-up words of the same lengths and sign order: 59%
+  by number of signs (rare words, cut in two, made-up): 3: 78, 0%, 0%; 4: 216, 68%, 57%; 5: 497, 92%, 77%; 6: 572, 95%, 69%; 7: 318, 93%, 49%; 8: 129, 94%, 27%; 9: 33, 88%, 10%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1615)              3767     2143          2010     2133
+  parts of made-up words only (18288)          4550     5936          6132     5935
+
+Tang (IPA) with tones, 10% pairs: 2710 different words, 2057 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1496 = 73%; made-up words of the same lengths and sign order: 35%
+  by number of signs (rare words, cut in two, made-up): 3: 53, 0%, 0%; 4: 136, 1%, 1%; 5: 86, 24%, 25%; 6: 194, 84%, 64%; 7: 487, 85%, 50%; 8: 577, 84%, 36%; 9: 342, 79%, 26%; 10: 134, 85%, 16%; 11: 38, 68%, 5%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1496)              3290     1448          1348     1454
+  parts of made-up words only (13359)          3138     4604          4657     4599
+
+Cantonese (jyutping), 10% pairs: 1917 different words, 1517 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1438 = 95%; made-up words of the same lengths and sign order: 76%
+  by number of signs (rare words, cut in two, made-up): 3: 32, 0%, 0%; 4: 132, 85%, 67%; 5: 436, 98%, 88%; 6: 553, 99%, 84%; 7: 241, 99%, 69%; 8: 96, 99%, 45%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1448)              4498     3302          3065     3298
+  parts of made-up words only (18648)          6758     8571          8824     8575
+
+Cantonese (jyutping) with tones, 10% pairs: 2527 different words, 1952 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1636 = 84%; made-up words of the same lengths and sign order: 37%
+  by number of signs (rare words, cut in two, made-up): 3: 20, 0%, 0%; 4: 96, 1%, 0%; 5: 42, 10%, 20%; 6: 175, 91%, 79%; 7: 574, 94%, 48%; 8: 652, 90%, 31%; 9: 275, 89%, 24%; 10: 92, 88%, 18%; 11: 21, 90%, 5%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1636)              3552     1742          1420     1743
+  parts of made-up words only (12291)          3494     4997          5411     4988
+
+Hakka (IPA), 10% pairs: 1990 different words, 1590 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1433 = 90%; made-up words of the same lengths and sign order: 67%
+  by number of signs (rare words, cut in two, made-up): 3: 43, 0%, 0%; 4: 225, 72%, 71%; 5: 415, 93%, 84%; 6: 486, 97%, 73%; 7: 253, 98%, 55%; 8: 125, 98%, 39%; 9: 36, 100%, 23%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1469)              4092     2580          2518     2581
+  parts of made-up words only (17757)          5231     6912          7193     6912
+
+Hakka (IPA) with tones, 10% pairs: 2525 different words, 1921 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1583 = 82%; made-up words of the same lengths and sign order: 34%
+  by number of signs (rare words, cut in two, made-up): 3: 31, 0%, 0%; 4: 73, 8%, 6%; 5: 123, 49%, 49%; 6: 279, 87%, 57%; 7: 500, 92%, 42%; 8: 471, 89%, 29%; 9: 288, 89%, 21%; 10: 116, 88%, 14%; 11: 31, 87%, 7%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1583)              3611     1667          1464     1669
+  parts of made-up words only (11299)          2902     4097          4295     4097
+
+Min today (Tâi-lô), 10% pairs: 2079 different words, 1679 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1439 = 86%; made-up words of the same lengths and sign order: 63%
+  by number of signs (rare words, cut in two, made-up): 3: 86, 0%, 0%; 4: 287, 78%, 72%; 5: 433, 90%, 82%; 6: 413, 95%, 69%; 7: 253, 95%, 57%; 8: 137, 99%, 43%; 9: 50, 98%, 29%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1446)              4007     2647          2671     2648
+  parts of made-up words only (18480)          5540     7173          7287     7184
+
+Min today (Tâi-lô) with tones, 10% pairs: 2592 different words, 1982 of them rare (at most 2 times)
+  rare words that cut into two of the 400 commonest: 1565 = 79%; made-up words of the same lengths and sign order: 31%
+  by number of signs (rare words, cut in two, made-up): 3: 54, 0%, 0%; 4: 73, 1%, 7%; 5: 126, 57%, 44%; 6: 364, 86%, 59%; 7: 457, 90%, 36%; 8: 435, 86%, 26%; 9: 267, 84%, 16%; 10: 143, 88%, 10%; 11: 47, 85%, 5%
+  the two parts side by side as words    this order  stirred  turned round  stirred
+  parts of real rare words (1565)              3528     1545          1341     1545
+  parts of made-up words only (10669)          2524     3705          3811     3709
+

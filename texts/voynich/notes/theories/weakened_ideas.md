@@ -1281,3 +1281,6 @@ Weakened, all three. Details: pour_word_pages.md.
 ## -ain and -aiin as two rimes or as tone marks (2026-12-30)  
 User's idea ian / yan / yuan or tone markers. The whole page leans to one of the two, in different words at once (correlation +0.72 over 62 pages of Currier B). Chinese texts cut into such pages give about 0, highest +0.32, for ian against uan and for tones alike. Weakened, both; but k/t, ch/sh, qo/o, l/r and e/ee lean by page just as much, so this does not single out the strokes. Tone change by the neighbouring word: 0.004 bits against 0.142 for the page, weakened too.  
 With it falls the lead "qokaiin only where water is led", though qokain and qokaiin together are still 5.8 % there against 3.6 % on pool pages. Details: ain_aiin.md.  
+
+## Rare words as two syllables written together (2026-12-30)  
+Fits by the word counts, but 40 % cut in two against 74 to 95 % in Chinese written so, and the parts have no fixed order. Weakened as the whole explanation. Details: joined_syllables.md.  
