@@ -76,6 +76,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [pour word and pictures](theories/pour_word_pages.md): page and line pull k/t only a little; short words like ol fill the line where the text goes on; qokaiin, not qokain, is common where water is led (five sheets only); f111v written out  
 - [-ain and -aiin](theories/ain_aiin.md): the whole page chooses between -ain and -aiin, unlike rimes or tones in Chinese texts, but so do k/t, ch/sh, qo/o, l/r, e/ee: every sign choice leans by page; all qokaiin lines of the baths written out; 管 pipe beside 灌 for qokain  
 - [pipe labels](theories/pipe_labels.md): okain and okaiin stand on the pipes of f77v and f83v (管 pipe), otol at the mouths (突 burst out, 瀆 drain); by eye, open  
+- [bath labels](theories/bath_labels.md): all 110 by what they stand on; d-, above all dar-, at falling water, otol- where water comes out, ok- beside women; by eye, open  
 - [d = m?](theories/d_as_m.md): m alone unlikely (dam, shares, Dunhuang 'b); d = all nasals m n ɲ fits the 10.4 % share; m gives herbal words 味 名 無 目  
 - [kaiin = qian?](theories/kaiin_qian.md): k = plain affricate, so kaiin = 錢 (recipe weight), 煎 (decoct), 前, 根, 斤; the kaiin family leans to recipes; 千 = chaiin  
 - [shey qokain chckhy](theories/shey_qokain_decoct.md): 水煎/先煎 + 去 "decoct, remove (the dregs)", eight places; the lines read: no fixed word for dregs, the pair qokain chckhy is half ordinary word link; weak; 千 = cheey weak  
