@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collection for the sky words 天 東 宮 度 星 土 木 月 (user 2026-12-22: "just collect words and then we see how we can maybe identify them"); nothing is tested here.
+"""Collection for the sky words 天 東 宮 度 星 土 木 月 and the possible 先 "first", 千 "thousand" (user 2026-12-22: "just collect words and then we see how we can maybe identify them"); nothing is tested here.
 Compounds made only of these parts, words with one part and an unknown rest, neighbours used more than once, and every occurrence with its context.
 Writes notes/sky_concordance.md.
 usage: PYTHONPATH=. python3 sky_phrases.py"""
@@ -11,7 +11,7 @@ from homonyms import glyphs
 from voynich_corpus import tokens
 
 NOTE = DATA.parent.parent / "notes" / "sky_concordance.md"
-WORDS = {"天": "q?o?te?ey|q?otaii?n", "東": "[qoy]*te?eody", "宮": "[qoy]*ke?eody", "度": "q?ote?eo", "土": "q?oto", "木": "dol", "月": "q?okar", "星": "che?edy"}
+WORDS = {"天": "q?o?te?ey|q?otaii?n", "東": "[qoy]*te?eody", "宮": "[qoy]*ke?eody", "度": "q?ote?eo", "土": "q?oto", "木": "dol", "月": "q?okar", "星": "che?edy", "先": "she?ey", "千": "cheey"}
 PARTS = {"天": "te?ey|taii?n", "東": "te?eody", "宮": "ke?eody", "度": "te?eo", "土": "to", "木": "dol", "月": "kar", "星": "che?edy"}
 SECTIONS = {"H": "herbal", "P": "pharma", "S": "stars recipes", "B": "baths", "T": "text", "C": "cosmological", "A": "sun, moon, stars", "Z": "zodiac"}
 CONTEXT, LISTED = 3, 14

@@ -45,6 +45,8 @@ Written by probes/sky_phrases.py; do not edit here. Three words on each side. �
 | 木 | chol 󿐌󿐏󿐔󿐚 6, daiin 󿐉󿐐󿐀󿐀󿐁 4, ol 󿐔󿐚 3, qokal 󿐝󿐔󿐢󿐐󿐚 3, dy 󿐉󿐗 2, qokchy 󿐝󿐔󿐢󿐌󿐏󿐗 2, dal 󿐉󿐐󿐚 2, qotol 󿐝󿐔󿐣󿐔󿐚 2, shey 󿐊󿐏󿐆󿐗 2, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 2 | ol 󿐔󿐚 5, shedy 󿐊󿐏󿐆󿐉󿐗 4, or 󿐔󿐃 3, y 󿐗 3, dar 󿐉󿐐󿐃 2, daiin 󿐉󿐐󿐀󿐀󿐁 2, dair 󿐉󿐐󿐀󿐃 2, shol 󿐊󿐏󿐔󿐚 2, dain 󿐉󿐐󿐀󿐁 2, oty 󿐔󿐣󿐗 2, sheey 󿐊󿐏󿐆󿐆󿐗 2, checthy 󿐌󿐏󿐆󿐌󿐣󿐏󿐗 2, cheol 󿐌󿐏󿐆󿐔󿐚 2, shey 󿐊󿐏󿐆󿐗 2 |  
 | 月 | chedy 󿐌󿐏󿐆󿐉󿐗 14, shedy 󿐊󿐏󿐆󿐉󿐗 7, qokar 󿐝󿐔󿐢󿐐󿐃 6, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 6, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 6, daiin 󿐉󿐐󿐀󿐀󿐁 6, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 5, chdy 󿐌󿐏󿐉󿐗 5, shey 󿐊󿐏󿐆󿐗 5, chey 󿐌󿐏󿐆󿐗 4, dal 󿐉󿐐󿐚 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 3, shy 󿐊󿐏󿐗 3, qokaly 󿐝󿐔󿐢󿐐󿐚󿐗 3 | ar 󿐐󿐃 15, shedy 󿐊󿐏󿐆󿐉󿐗 15, ol 󿐔󿐚 11, okar 󿐔󿐢󿐐󿐃 7, otar 󿐔󿐣󿐐󿐃 7, chdy 󿐌󿐏󿐉󿐗 6, y 󿐗 5, shey 󿐊󿐏󿐆󿐗 5, chedy 󿐌󿐏󿐆󿐉󿐗 5, al 󿐐󿐚 5, okedy 󿐔󿐢󿐆󿐉󿐗 4, chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 4, or 󿐔󿐃 4, am 󿐐󿐄 3 |  
 | 星 | ol 󿐔󿐚 28, qol 󿐝󿐔󿐚 19, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 17, daiin 󿐉󿐐󿐀󿐀󿐁 12, l 󿐚 11, qokal 󿐝󿐔󿐢󿐐󿐚 11, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 11, chedy 󿐌󿐏󿐆󿐉󿐗 11, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 10, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 9, dar 󿐉󿐐󿐃 8, qokol 󿐝󿐔󿐢󿐔󿐚 8, shedy 󿐊󿐏󿐆󿐉󿐗 8, lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 7 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 20, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 19, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 14, qol 󿐝󿐔󿐚 14, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 14, qokar 󿐝󿐔󿐢󿐐󿐃 12, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 11, chedy 󿐌󿐏󿐆󿐉󿐗 11, daiin 󿐉󿐐󿐀󿐀󿐁 10, qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 9, qokal 󿐝󿐔󿐢󿐐󿐚 8, qokey 󿐝󿐔󿐢󿐆󿐗 7, lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 7, qotain 󿐝󿐔󿐣󿐐󿐀󿐁 6 |  
+| 先 | ol 󿐔󿐚 18, daiin 󿐉󿐐󿐀󿐀󿐁 11, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 10, dar 󿐉󿐐󿐃 8, l 󿐚 7, aiin 󿐐󿐀󿐀󿐁 6, qol 󿐝󿐔󿐚 6, dor 󿐉󿐔󿐃 5, ar 󿐐󿐃 5, shedy 󿐊󿐏󿐆󿐉󿐗 5, sol 󿐊󿐔󿐚 5, y 󿐗 4, cheor 󿐌󿐏󿐆󿐔󿐃 4, dain 󿐉󿐐󿐀󿐁 4 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 23, qokey 󿐝󿐔󿐢󿐆󿐗 12, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 12, daiin 󿐉󿐐󿐀󿐀󿐁 8, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 8, ol 󿐔󿐚 6, qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 6, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 5, qokar 󿐝󿐔󿐢󿐐󿐃 5, qol 󿐝󿐔󿐚 5, chol 󿐌󿐏󿐔󿐚 4, dar 󿐉󿐐󿐃 4, cthy 󿐌󿐣󿐏󿐗 4, kar 󿐢󿐐󿐃 4 |  
+| 千 | ol 󿐔󿐚 11, or 󿐔󿐃 9, y 󿐗 7, daiin 󿐉󿐐󿐀󿐀󿐁 5, ar 󿐐󿐃 4, s 󿐊 4, qol 󿐝󿐔󿐚 4, aiin 󿐐󿐀󿐀󿐁 4, r 󿐃 3, cheor 󿐌󿐏󿐆󿐔󿐃 3, okeeor 󿐔󿐢󿐆󿐆󿐔󿐃 3, qokain 󿐝󿐔󿐢󿐐󿐀󿐁 3, okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 3, oiin 󿐔󿐀󿐀󿐁 3 | daiin 󿐉󿐐󿐀󿐀󿐁 8, qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 5, raiin 󿐃󿐐󿐀󿐀󿐁 4, or 󿐔󿐃 4, s 󿐊 3, okeey 󿐔󿐢󿐆󿐆󿐗 3, dal 󿐉󿐐󿐚 3, qol 󿐝󿐔󿐚 3, qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 3, chey 󿐌󿐏󿐆󿐗 3, qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 3, lkeedy 󿐚󿐢󿐆󿐆󿐉󿐗 3, dair 󿐉󿐐󿐀󿐃 2, otal 󿐔󿐣󿐐󿐚 2 |  
 
 ## 天: otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 155, oteey 󿐔󿐣󿐆󿐆󿐗 145, otain 󿐔󿐣󿐐󿐀󿐁 96, qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 79, otey 󿐔󿐣󿐆󿐗 60, qotain 󿐝󿐔󿐣󿐐󿐀󿐁 60, qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 42, qotey 󿐝󿐔󿐣󿐆󿐗 23, teey 󿐣󿐆󿐆󿐗 21, tey 󿐣󿐆󿐗 14  
 695 uses: stars recipes 337, baths 117, herbal 94, zodiac 53, text 39, cosmological 34, pharma 11, sun, moon, stars 10  
@@ -1539,3 +1541,625 @@ Written by probes/sky_phrases.py; do not edit here. Three words on each side. �
 | f86v3.13 | olkar 󿐔󿐚󿐢󿐐󿐃 chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 y 󿐗 | **chedy** 󿐌󿐏󿐆󿐉󿐗 | qokady 󿐝󿐔󿐢󿐐󿐉󿐗 cholkain 󿐌󿐏󿐔󿐚󿐢󿐐󿐀󿐁 |  
 | f86v3.32 | oees 󿐔󿐆󿐆󿐊 aiiin 󿐐󿐀󿐀󿐀󿐁 yteeedy 󿐗󿐣󿐆󿐆󿐆󿐉󿐗 | **chedy** 󿐌󿐏󿐆󿐉󿐗 | qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 |  
 | f86v3.34 | yteeo 󿐗󿐣󿐆󿐆󿐔 dy 󿐉󿐗 | **chedy** 󿐌󿐏󿐆󿐉󿐗 | qokal 󿐝󿐔󿐢󿐐󿐚 yteey 󿐗󿐣󿐆󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 |  
+
+## 先: shey 󿐊󿐏󿐆󿐗 278, sheey 󿐊󿐏󿐆󿐆󿐗 149  
+427 uses: stars recipes 138, baths 114, herbal 69, text 38, pharma 38, cosmological 15, zodiac 8, sun, moon, stars 7  
+| Place | Before | Word | After |  
+|---|---|---|---|  
+| f1r.15 | ckeo 󿐌󿐢󿐆󿐔 r 󿐃 char 󿐌󿐏󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | kol 󿐢󿐔󿐚 chol 󿐌󿐏󿐔󿐚 chol 󿐌󿐏󿐔󿐚 |  
+| f1r.22 | shokcheey 󿐊󿐏󿐔󿐢󿐌󿐏󿐆󿐆󿐗 chol 󿐌󿐏󿐔󿐚 tshodeesy 󿐣󿐊󿐏󿐔󿐉󿐆󿐆󿐊󿐗 | **shey** 󿐊󿐏󿐆󿐗 | pydeey 󿐡󿐗󿐉󿐆󿐆󿐗 cha 󿐌󿐏󿐐 ro 󿐃󿐔 |  
+| f1r.23 | shear 󿐊󿐏󿐆󿐐󿐃 kaiin 󿐢󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | cthar 󿐌󿐣󿐏󿐐󿐃 |  
+| f2r.9 | dls 󿐉󿐚󿐊 sho 󿐊󿐏󿐔 kol 󿐢󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 ykody 󿐗󿐢󿐔󿐉󿐗 so 󿐊󿐔 |  
+| f2r.11 | shan 󿐊󿐏󿐐󿐁 dan 󿐉󿐐󿐁 olsaiin 󿐔󿐚󿐊󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ckhor 󿐌󿐢󿐏󿐔󿐃 |  
+| f2v.5 | daiiin 󿐉󿐐󿐀󿐀󿐀󿐁 chckom 󿐌󿐏󿐌󿐢󿐔󿐄 s 󿐊 | **shey** 󿐊󿐏󿐆󿐗 | dor 󿐉󿐔󿐃 chol 󿐌󿐏󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f3r.11 | shol 󿐊󿐏󿐔󿐚 sols 󿐊󿐔󿐚󿐊 sheol 󿐊󿐏󿐆󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f3r.13 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qot 󿐝󿐔󿐣 | **shey** 󿐊󿐏󿐆󿐗 | qokody 󿐝󿐔󿐢󿐔󿐉󿐗 qokshey 󿐝󿐔󿐢󿐊󿐏󿐆󿐗 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 |  
+| f4r.1 | chpady 󿐌󿐏󿐡󿐐󿐉󿐗 sheol 󿐊󿐏󿐆󿐔󿐚 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qotey 󿐝󿐔󿐣󿐆󿐗 doiin 󿐉󿐔󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 |  
+| f4v.5 | shor 󿐊󿐏󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | cto 󿐌󿐣󿐔 otoiin 󿐔󿐣󿐔󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 |  
+| f4v.5 | sheey 󿐊󿐏󿐆󿐆󿐗 cto 󿐌󿐣󿐔 otoiin 󿐔󿐣󿐔󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qotchoiin 󿐝󿐔󿐣󿐌󿐏󿐔󿐀󿐀󿐁 chodain 󿐌󿐏󿐔󿐉󿐐󿐀󿐁 |  
+| f7r.1 | fchodaiin 󿐠󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 shopchey 󿐊󿐏󿐔󿐡󿐌󿐏󿐆󿐗 qko 󿐝󿐢󿐔 | **shey** 󿐊󿐏󿐆󿐗 | qoos 󿐝󿐔󿐔󿐊 sheey 󿐊󿐏󿐆󿐆󿐗 charochy 󿐌󿐏󿐐󿐃󿐔󿐌󿐏󿐗 |  
+| f7r.1 | qko 󿐝󿐢󿐔 shey 󿐊󿐏󿐆󿐗 qoos 󿐝󿐔󿐔󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | charochy 󿐌󿐏󿐐󿐃󿐔󿐌󿐏󿐗 |  
+| f7r.3 | oeeees 󿐔󿐆󿐆󿐆󿐆󿐊 cheodaiin 󿐌󿐏󿐆󿐔󿐉󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ytcheey 󿐗󿐣󿐌󿐏󿐆󿐆󿐗 qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 chald 󿐌󿐏󿐐󿐚󿐉 |  
+| f7v.1 | polyshy 󿐡󿐔󿐚󿐗󿐊󿐏󿐗 | **shey** 󿐊󿐏󿐆󿐗 | tchody 󿐣󿐌󿐏󿐔󿐉󿐗 qopchy 󿐝󿐔󿐡󿐌󿐏󿐗 otshol 󿐔󿐣󿐊󿐏󿐔󿐚 |  
+| f8r.4 | qotor 󿐝󿐔󿐣󿐔󿐃 chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | dchol 󿐉󿐌󿐏󿐔󿐚 shesed 󿐊󿐏󿐆󿐊󿐆󿐉 chof 󿐌󿐏󿐔󿐠 |  
+| f8r.20 | or 󿐔󿐃 cho 󿐌󿐏󿐔 kesey 󿐢󿐆󿐊󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | o 󿐔 kal 󿐢󿐐󿐚 chal 󿐌󿐏󿐐󿐚 |  
+| f8v.7 | sho 󿐊󿐏󿐔 kchol 󿐢󿐌󿐏󿐔󿐚 dar 󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | cthar 󿐌󿐣󿐏󿐐󿐃 chotain 󿐌󿐏󿐔󿐣󿐐󿐀󿐁 ry 󿐃󿐗 |  
+| f11r.1 | cfhy 󿐌󿐠󿐏󿐗 shfydaiin 󿐊󿐏󿐠󿐗󿐉󿐐󿐀󿐀󿐁 cphy 󿐌󿐡󿐏󿐗 | **shey** 󿐊󿐏󿐆󿐗 | tchody 󿐣󿐌󿐏󿐔󿐉󿐗 shoyty 󿐊󿐏󿐔󿐗󿐣󿐗 |  
+| f13r.9 | oldy 󿐔󿐚󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | chol 󿐌󿐏󿐔󿐚 doiin 󿐉󿐔󿐀󿐀󿐁 ykoly 󿐗󿐢󿐔󿐚󿐗 |  
+| f14r.11 | dchokchy 󿐉󿐌󿐏󿐔󿐢󿐌󿐏󿐗 schol 󿐊󿐌󿐏󿐔󿐚 dy 󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | dar 󿐉󿐐󿐃 qoty 󿐝󿐔󿐣󿐗 ykeeyky 󿐗󿐢󿐆󿐆󿐗󿐢󿐗 |  
+| f15r.1 | tshor 󿐣󿐊󿐏󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | tchaly 󿐣󿐌󿐏󿐐󿐚󿐗 shy 󿐊󿐏󿐗 chtols 󿐌󿐏󿐣󿐔󿐚󿐊 |  
+| f15r.1 | tchaly 󿐣󿐌󿐏󿐐󿐚󿐗 shy 󿐊󿐏󿐗 chtols 󿐌󿐏󿐣󿐔󿐚󿐊 | **shey** 󿐊󿐏󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f15r.13 | ykshol 󿐗󿐢󿐊󿐏󿐔󿐚 dor 󿐉󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | cthy 󿐌󿐣󿐏󿐗 dain 󿐉󿐐󿐀󿐁 sky 󿐊󿐢󿐗 |  
+| f16r.13 | qokohor 󿐝󿐔󿐢󿐔󿐏󿐔󿐃 dl 󿐉󿐚 dy 󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f21r.2 | sheaiin 󿐊󿐏󿐆󿐐󿐀󿐀󿐁 qotchol 󿐝󿐔󿐣󿐌󿐏󿐔󿐚 oteos 󿐔󿐣󿐆󿐔󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | cthy 󿐌󿐣󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f21r.11 | tchol 󿐣󿐌󿐏󿐔󿐚 chcthy 󿐌󿐏󿐌󿐣󿐏󿐗 otyky 󿐔󿐣󿐗󿐢󿐗 | **shey** 󿐊󿐏󿐆󿐗 | yteol 󿐗󿐣󿐆󿐔󿐚 shody 󿐊󿐏󿐔󿐉󿐗 |  
+| f21r.12 | ykeey 󿐗󿐢󿐆󿐆󿐗 chor 󿐌󿐏󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ysheol 󿐗󿐊󿐏󿐆󿐔󿐚 chor 󿐌󿐏󿐔󿐃 chol 󿐌󿐏󿐔󿐚 |  
+| f21v.1 | qofshey 󿐝󿐔󿐠󿐊󿐏󿐆󿐗 shckhol 󿐊󿐏󿐌󿐢󿐏󿐔󿐚 odaiin 󿐔󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | ckholy 󿐌󿐢󿐏󿐔󿐚󿐗 |  
+| f26r.3 | olchedy 󿐔󿐚󿐌󿐏󿐆󿐉󿐗 dal 󿐉󿐐󿐚 y 󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | s 󿐊 aiin 󿐐󿐀󿐀󿐁 s 󿐊 |  
+| f26v.7 | odaiiin 󿐔󿐉󿐐󿐀󿐀󿐀󿐁 chkeeey 󿐌󿐏󿐢󿐆󿐆󿐆󿐗 ykey 󿐗󿐢󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 |  |  
+| f27r.1 | ksor 󿐢󿐊󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | shoteo 󿐊󿐏󿐔󿐣󿐆󿐔 chforaiin 󿐌󿐏󿐠󿐔󿐃󿐐󿐀󿐀󿐁 shy 󿐊󿐏󿐗 |  
+| f29r.5 | kcheol 󿐢󿐌󿐏󿐆󿐔󿐚 cheor 󿐌󿐏󿐆󿐔󿐃 sheos 󿐊󿐏󿐆󿐔󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | teey 󿐣󿐆󿐆󿐗 da 󿐉󿐐 shos 󿐊󿐏󿐔󿐊 |  
+| f29v.3 | chol 󿐌󿐏󿐔󿐚 chol 󿐌󿐏󿐔󿐚 kor 󿐢󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | odaiin 󿐔󿐉󿐐󿐀󿐀󿐁 qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 taiin 󿐣󿐐󿐀󿐀󿐁 |  
+| f30r.1 | chey 󿐌󿐏󿐆󿐗 shorchey 󿐊󿐏󿐔󿐃󿐌󿐏󿐆󿐗 fcheody 󿐠󿐌󿐏󿐆󿐔󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | tchy 󿐣󿐌󿐏󿐗 ches 󿐌󿐏󿐆󿐊 d 󿐉 |  
+| f30r.1 | ches 󿐌󿐏󿐆󿐊 d 󿐉 o 󿐔 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f30r.2 | ksho 󿐢󿐊󿐏󿐔 keeor 󿐢󿐆󿐆󿐔󿐃 cheor 󿐌󿐏󿐆󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | she 󿐊󿐏󿐆 keeodol 󿐢󿐆󿐆󿐔󿐉󿐔󿐚 sy 󿐊󿐗 |  
+| f30v.9 | qotchor 󿐝󿐔󿐣󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | cheolsos 󿐌󿐏󿐆󿐔󿐚󿐊󿐔󿐊 |  
+| f31r.12 | qoaiin 󿐝󿐔󿐐󿐀󿐀󿐁 yches 󿐗󿐌󿐏󿐆󿐊 okedy 󿐔󿐢󿐆󿐉󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 |  
+| f32r.14 | schey 󿐊󿐌󿐏󿐆󿐗 qot 󿐝󿐔󿐣 | **shey** 󿐊󿐏󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 cths 󿐌󿐣󿐏󿐊 |  
+| f33v.8 | dar 󿐉󿐐󿐃 ar 󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | keedy 󿐢󿐆󿐆󿐉󿐗 okchy 󿐔󿐢󿐌󿐏󿐗 okar 󿐔󿐢󿐐󿐃 |  
+| f38v.2 | choiin 󿐌󿐏󿐔󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | key 󿐢󿐆󿐗 sho 󿐊󿐏󿐔 oiin 󿐔󿐀󿐀󿐁 |  
+| f39r.1 | chshd 󿐌󿐏󿐊󿐏󿐉 cphhofy 󿐌󿐡󿐏󿐏󿐔󿐠󿐗 chdain 󿐌󿐏󿐉󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | fshy 󿐠󿐊󿐏󿐗 dy 󿐉󿐗 orain 󿐔󿐃󿐐󿐀󿐁 |  
+| f39r.1 | orain 󿐔󿐃󿐐󿐀󿐁 cheepaiin 󿐌󿐏󿐆󿐆󿐡󿐐󿐀󿐀󿐁 ofy 󿐔󿐠󿐗 | **shey** 󿐊󿐏󿐆󿐗 | kaly 󿐢󿐐󿐚󿐗 dy 󿐉󿐗 |  
+| f39r.13 | ytor 󿐗󿐣󿐔󿐃 chdar 󿐌󿐏󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 kar 󿐢󿐐󿐃 |  
+| f42v.1 | cto 󿐌󿐣󿐔 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qocho 󿐝󿐔󿐌󿐏󿐔 taiin 󿐣󿐐󿐀󿐀󿐁 shols 󿐊󿐏󿐔󿐚󿐊 |  
+| f42v.11 | o 󿐔 t 󿐣 eold 󿐆󿐔󿐚󿐉 | **shey** 󿐊󿐏󿐆󿐗 | teaiin 󿐣󿐆󿐐󿐀󿐀󿐁 d 󿐉 |  
+| f42v.13 | sho 󿐊󿐏󿐔 chey 󿐌󿐏󿐆󿐗 teor 󿐣󿐆󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | checthhy 󿐌󿐏󿐆󿐌󿐣󿐏󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 chokeey 󿐌󿐏󿐔󿐢󿐆󿐆󿐗 |  
+| f44r.5 | qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 char 󿐌󿐏󿐐󿐃 cheeky 󿐌󿐏󿐆󿐆󿐢󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ytey 󿐗󿐣󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f44v.8 | cthaiin 󿐌󿐣󿐏󿐐󿐀󿐀󿐁 odaiin 󿐔󿐉󿐐󿐀󿐀󿐁 shol 󿐊󿐏󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | cthy 󿐌󿐣󿐏󿐗 ykoda 󿐗󿐢󿐔󿐉󿐐 ol 󿐔󿐚 |  
+| f45r.1 | pykydal 󿐡󿐗󿐢󿐗󿐉󿐐󿐚 shaikhy 󿐊󿐏󿐐󿐀󿐢󿐏󿐗 oty 󿐔󿐣󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qop 󿐝󿐔󿐡 char 󿐌󿐏󿐐󿐃 opchal 󿐔󿐡󿐌󿐏󿐐󿐚 |  
+| f46r.12 | r 󿐃 aiin 󿐐󿐀󿐀󿐁 ches 󿐌󿐏󿐆󿐊 | **shey** 󿐊󿐏󿐆󿐗 | kar 󿐢󿐐󿐃 sheckhy 󿐊󿐏󿐆󿐌󿐢󿐏󿐗 chdy 󿐌󿐏󿐉󿐗 |  
+| f47v.4 | qotol 󿐝󿐔󿐣󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | kol 󿐢󿐔󿐚 sho 󿐊󿐏󿐔 keechy 󿐢󿐆󿐆󿐌󿐏󿐗 |  
+| f48v.1 | los 󿐚󿐔󿐊 aiin 󿐐󿐀󿐀󿐁 ykeeedy 󿐗󿐢󿐆󿐆󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | ypchedy 󿐗󿐡󿐌󿐏󿐆󿐉󿐗 teedy 󿐣󿐆󿐆󿐉󿐗 chdy 󿐌󿐏󿐉󿐗 |  
+| f51r.10 | ykchol 󿐗󿐢󿐌󿐏󿐔󿐚 dor 󿐉󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 kchey 󿐢󿐌󿐏󿐆󿐗 shol 󿐊󿐏󿐔󿐚 |  
+| f51v.11 | ycheoky 󿐗󿐌󿐏󿐆󿐔󿐢󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ykeey 󿐗󿐢󿐆󿐆󿐗 chey 󿐌󿐏󿐆󿐗 |  
+| f52r.8 | or 󿐔󿐃 cheey 󿐌󿐏󿐆󿐆󿐗 dor 󿐉󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | kom 󿐢󿐔󿐄 s 󿐊 cheey 󿐌󿐏󿐆󿐆󿐗 |  
+| f53v.1 | tshor 󿐣󿐊󿐏󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qodckhy 󿐝󿐔󿐉󿐌󿐢󿐏󿐗 epho 󿐆󿐡󿐏󿐔 oltshey 󿐔󿐚󿐣󿐊󿐏󿐆󿐗 |  
+| f53v.8 |  | **sheey** 󿐊󿐏󿐆󿐆󿐗 | kshody 󿐢󿐊󿐏󿐔󿐉󿐗 tsheody 󿐣󿐊󿐏󿐆󿐔󿐉󿐗 sheody 󿐊󿐏󿐆󿐔󿐉󿐗 |  
+| f54r.7 | dor 󿐉󿐔󿐃 s 󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ksheody 󿐢󿐊󿐏󿐆󿐔󿐉󿐗 sho 󿐊󿐏󿐔 or 󿐔󿐃 |  
+| f57r.2 | kchey 󿐢󿐌󿐏󿐆󿐗 s 󿐊 odaiin 󿐔󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f57r.3 | qokeeody 󿐝󿐔󿐢󿐆󿐆󿐔󿐉󿐗 cheooky 󿐌󿐏󿐆󿐔󿐔󿐢󿐗 qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | okeody 󿐔󿐢󿐆󿐔󿐉󿐗 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 cheeody 󿐌󿐏󿐆󿐆󿐔󿐉󿐗 |  
+| f58r.9 | qoar 󿐝󿐔󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 arary 󿐐󿐃󿐐󿐃󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 e 󿐆 alam 󿐐󿐚󿐐󿐄 |  
+| f58v.10 | ykair 󿐗󿐢󿐐󿐀󿐃 | **shey** 󿐊󿐏󿐆󿐗 | key 󿐢󿐆󿐗 ctholy 󿐌󿐣󿐏󿐔󿐚󿐗 qotalom 󿐝󿐔󿐣󿐐󿐚󿐔󿐄 |  
+| f58v.22 | okar 󿐔󿐢󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | shekealy 󿐊󿐏󿐆󿐢󿐆󿐐󿐚󿐗 |  
+| f58v.25 | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 okeor 󿐔󿐢󿐆󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 okeoly 󿐔󿐢󿐆󿐔󿐚󿐗 qokaly 󿐝󿐔󿐢󿐐󿐚󿐗 |  
+| f58v.28 | otaly 󿐔󿐣󿐐󿐚󿐗 okaldy 󿐔󿐢󿐐󿐚󿐉󿐗 okeor 󿐔󿐢󿐆󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 |  |  
+| f66r.73 | qotol 󿐝󿐔󿐣󿐔󿐚 qoky 󿐝󿐔󿐢󿐗 chckhedy 󿐌󿐏󿐌󿐢󿐏󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | dcheol 󿐉󿐌󿐏󿐆󿐔󿐚 cheky 󿐌󿐏󿐆󿐢󿐗 cheo 󿐌󿐏󿐆󿐔 |  
+| f66r.80 | daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qoteoly 󿐝󿐔󿐣󿐆󿐔󿐚󿐗 raiin 󿐃󿐐󿐀󿐀󿐁 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 |  
+| f66v.9 | pody 󿐡󿐔󿐉󿐗 sheody 󿐊󿐏󿐆󿐔󿐉󿐗 chpadar 󿐌󿐏󿐡󿐐󿐉󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | fchdly 󿐠󿐌󿐏󿐉󿐚󿐗 cheoseesey 󿐌󿐏󿐆󿐔󿐊󿐆󿐆󿐊󿐆󿐗 kchy 󿐢󿐌󿐏󿐗 |  
+| f66v.13 | ydees 󿐗󿐉󿐆󿐆󿐊 | **shey** 󿐊󿐏󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 dalkal 󿐉󿐐󿐚󿐢󿐐󿐚 ykedaiin 󿐗󿐢󿐆󿐉󿐐󿐀󿐀󿐁 |  
+| f67r1.1 | teeodaiin 󿐣󿐆󿐆󿐔󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | epairody 󿐆󿐡󿐐󿐀󿐃󿐔󿐉󿐗 osaiin 󿐔󿐊󿐐󿐀󿐀󿐁 yteeoey 󿐗󿐣󿐆󿐆󿐔󿐆󿐗 |  
+| f67r1.1 | epairody 󿐆󿐡󿐐󿐀󿐃󿐔󿐉󿐗 osaiin 󿐔󿐊󿐐󿐀󿐀󿐁 yteeoey 󿐗󿐣󿐆󿐆󿐔󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | epaiin 󿐆󿐡󿐐󿐀󿐀󿐁 o 󿐔 aiin 󿐐󿐀󿐀󿐁 |  
+| f67v1.25 | okar 󿐔󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokcheor 󿐝󿐔󿐢󿐌󿐏󿐆󿐔󿐃 daiiin 󿐉󿐐󿐀󿐀󿐀󿐁 |  
+| f68r1.3 | ykor 󿐗󿐢󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qocheey 󿐝󿐔󿐌󿐏󿐆󿐆󿐗 chokal 󿐌󿐏󿐔󿐢󿐐󿐚 okeey 󿐔󿐢󿐆󿐆󿐗 |  
+| f68r2.29 label |  | **sheey** 󿐊󿐏󿐆󿐆󿐗 |  |  
+| f68v3.2 | sshey 󿐊󿐊󿐏󿐆󿐗 kcheol 󿐢󿐌󿐏󿐆󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qety 󿐝󿐆󿐣󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 otchol 󿐔󿐣󿐌󿐏󿐔󿐚 |  
+| f68v3.2 | kcheol 󿐢󿐌󿐏󿐆󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 qety 󿐝󿐆󿐣󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | otchol 󿐔󿐣󿐌󿐏󿐔󿐚 chal 󿐌󿐏󿐐󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 |  
+| f68v3.2 | sheey 󿐊󿐏󿐆󿐆󿐗 otchol 󿐔󿐣󿐌󿐏󿐔󿐚 chal 󿐌󿐏󿐐󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 sheody 󿐊󿐏󿐆󿐔󿐉󿐗 qokol 󿐝󿐔󿐢󿐔󿐚 |  
+| f68v2.2 | dchaiin 󿐉󿐌󿐏󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | dcheedy 󿐉󿐌󿐏󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 shckeey 󿐊󿐏󿐌󿐢󿐆󿐆󿐗 |  
+| f68v2.4 | keol 󿐢󿐆󿐔󿐚 ycheety 󿐗󿐌󿐏󿐆󿐆󿐣󿐗 okeody 󿐔󿐢󿐆󿐔󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 chol 󿐌󿐏󿐔󿐚 chekody 󿐌󿐏󿐆󿐢󿐔󿐉󿐗 |  
+| f69r.1 | tcheeos 󿐣󿐌󿐏󿐆󿐆󿐔󿐊 | **shey** 󿐊󿐏󿐆󿐗 | opaiin 󿐔󿐡󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 shey 󿐊󿐏󿐆󿐗 |  
+| f69r.1 | shey 󿐊󿐏󿐆󿐗 opaiin 󿐔󿐡󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokeeyshdy 󿐝󿐔󿐢󿐆󿐆󿐗󿐊󿐏󿐉󿐗 ol 󿐔󿐚 ot 󿐔󿐣 |  
+| f69r.2 | daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 shkechy 󿐊󿐏󿐢󿐆󿐌󿐏󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 |  
+| f69r.2 | shey 󿐊󿐏󿐆󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 shkechy 󿐊󿐏󿐢󿐆󿐌󿐏󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | tey 󿐣󿐆󿐗 chy 󿐌󿐏󿐗 cthy 󿐌󿐣󿐏󿐗 |  
+| f69v.2 | cheo 󿐌󿐏󿐆󿐔 oaram 󿐔󿐐󿐃󿐐󿐄 ockhy 󿐔󿐌󿐢󿐏󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | aiin 󿐐󿐀󿐀󿐁 y 󿐗 daiial 󿐉󿐐󿐀󿐀󿐐󿐚 |  
+| f70r2.3 | y 󿐗 s 󿐊 ald 󿐐󿐚󿐉 | **shey** 󿐊󿐏󿐆󿐗 | cthy 󿐌󿐣󿐏󿐗 shekey 󿐊󿐏󿐆󿐢󿐆󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 |  
+| f70r2.17 | ykaldy 󿐗󿐢󿐐󿐚󿐉󿐗 oteeos 󿐔󿐣󿐆󿐆󿐔󿐊 aiin 󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | shee 󿐊󿐏󿐆󿐆 farar 󿐠󿐐󿐃󿐐󿐃 aim 󿐐󿐀󿐄 |  
+| f70v2.1 | tchy 󿐣󿐌󿐏󿐗 otsheo 󿐔󿐣󿐊󿐏󿐆󿐔 oteotey 󿐔󿐣󿐆󿐔󿐣󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | shecth 󿐊󿐏󿐆󿐌󿐣󿐏 opcheoldair 󿐔󿐡󿐌󿐏󿐆󿐔󿐚󿐉󿐐󿐀󿐃 dateey 󿐉󿐐󿐣󿐆󿐆󿐗 |  
+| f70v2.21 | sheeteey 󿐊󿐏󿐆󿐆󿐣󿐆󿐆󿐗 okeeol 󿐔󿐢󿐆󿐆󿐔󿐚 ykeeos 󿐗󿐢󿐆󿐆󿐔󿐊 | **shey** 󿐊󿐏󿐆󿐗 | ykair 󿐗󿐢󿐐󿐀󿐃 arar 󿐐󿐃󿐐󿐃 alos 󿐐󿐚󿐔󿐊 |  
+| f71r.12 | lsheotey 󿐚󿐊󿐏󿐆󿐔󿐣󿐆󿐗 okalody 󿐔󿐢󿐐󿐚󿐔󿐉󿐗 shs 󿐊󿐏󿐊 | **shey** 󿐊󿐏󿐆󿐗 | oteey 󿐔󿐣󿐆󿐆󿐗 otechar 󿐔󿐣󿐆󿐌󿐏󿐐󿐃 chekal 󿐌󿐏󿐆󿐢󿐐󿐚 |  
+| f72r2.22 | dalchdy 󿐉󿐐󿐚󿐌󿐏󿐉󿐗 cheteeey 󿐌󿐏󿐆󿐣󿐆󿐆󿐆󿐗 okal 󿐔󿐢󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qoteeody 󿐝󿐔󿐣󿐆󿐆󿐔󿐉󿐗 sheycthy 󿐊󿐏󿐆󿐗󿐌󿐣󿐏󿐗 chotal 󿐌󿐏󿐔󿐣󿐐󿐚 |  
+| f72r3.1 | choteey 󿐌󿐏󿐔󿐣󿐆󿐆󿐗 sheoly 󿐊󿐏󿐆󿐔󿐚󿐗 oheol 󿐔󿐏󿐆󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | chorain 󿐌󿐏󿐔󿐃󿐐󿐀󿐁 |  
+| f72r3.14 | cheeg 󿐌󿐏󿐆󿐆󿐋 okeody 󿐔󿐢󿐆󿐔󿐉󿐗 cheol 󿐌󿐏󿐆󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | sheysy 󿐊󿐏󿐆󿐗󿐊󿐗 shoteey 󿐊󿐏󿐔󿐣󿐆󿐆󿐗 cheor 󿐌󿐏󿐆󿐔󿐃 |  
+| f72v2.1 | otychal 󿐔󿐣󿐗󿐌󿐏󿐐󿐚 ctheo 󿐌󿐣󿐏󿐆󿐔 l 󿐚 | **shey** 󿐊󿐏󿐆󿐗 | tchol 󿐣󿐌󿐏󿐔󿐚 s 󿐊 choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 |  
+| f72v2.20 | okeees 󿐔󿐢󿐆󿐆󿐆󿐊 air 󿐐󿐀󿐃 am 󿐐󿐄 | **shey** 󿐊󿐏󿐆󿐗 | qokeodal 󿐝󿐔󿐢󿐆󿐔󿐉󿐐󿐚 oteotey 󿐔󿐣󿐆󿐔󿐣󿐆󿐗 oteoldy 󿐔󿐣󿐆󿐔󿐚󿐉󿐗 |  
+| f75r.2 | dain 󿐉󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | ly 󿐚󿐗 ssheol 󿐊󿐊󿐏󿐆󿐔󿐚 qolchhdy 󿐝󿐔󿐚󿐌󿐏󿐏󿐉󿐗 |  
+| f75r.4 | lshey 󿐚󿐊󿐏󿐆󿐗 kal 󿐢󿐐󿐚 dy 󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | ok 󿐔󿐢 shey 󿐊󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 |  
+| f75r.4 | dy 󿐉󿐗 shey 󿐊󿐏󿐆󿐗 ok 󿐔󿐢 | **shey** 󿐊󿐏󿐆󿐗 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 |  
+| f75r.5 |  | **shey** 󿐊󿐏󿐆󿐗 | kar 󿐢󿐐󿐃 chey 󿐌󿐏󿐆󿐗 ckhey 󿐌󿐢󿐏󿐆󿐗 |  
+| f75r.10 | dshor 󿐉󿐊󿐏󿐔󿐃 qotar 󿐝󿐔󿐣󿐐󿐃 chdy 󿐌󿐏󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 dy 󿐉󿐗 |  
+| f75r.12 | ssheckhy 󿐊󿐊󿐏󿐆󿐌󿐢󿐏󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 oly 󿐔󿐚󿐗 | **shey** 󿐊󿐏󿐆󿐗 | r 󿐃 ol 󿐔󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 |  
+| f75r.12 | r 󿐃 ol 󿐔󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | dy 󿐉󿐗 olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 |  
+| f75r.19 | qokshedy 󿐝󿐔󿐢󿐊󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qoky 󿐝󿐔󿐢󿐗 shey 󿐊󿐏󿐆󿐗 ithey 󿐀󿐣󿐏󿐆󿐗 |  
+| f75r.19 | qol 󿐝󿐔󿐚 shey 󿐊󿐏󿐆󿐗 qoky 󿐝󿐔󿐢󿐗 | **shey** 󿐊󿐏󿐆󿐗 | ithey 󿐀󿐣󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 ar 󿐐󿐃 |  
+| f75r.20 | ry 󿐃󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qor 󿐝󿐔󿐃 chey 󿐌󿐏󿐆󿐗 lchey 󿐚󿐌󿐏󿐆󿐗 |  
+| f75r.20 | lchey 󿐚󿐌󿐏󿐆󿐗 lo 󿐚󿐔 ydain 󿐗󿐉󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 |  
+| f75r.22 | odar 󿐔󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 or 󿐔󿐃 |  
+| f75r.22 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 or 󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | kar 󿐢󿐐󿐃 chedy 󿐌󿐏󿐆󿐉󿐗 sar 󿐊󿐐󿐃 |  
+| f75v.40 | cheey 󿐌󿐏󿐆󿐆󿐗 dol 󿐉󿐔󿐚 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 olol 󿐔󿐚󿐔󿐚 |  
+| f75v.41 | sal 󿐊󿐐󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qoin 󿐝󿐔󿐀󿐁 ol 󿐔󿐚 shey 󿐊󿐏󿐆󿐗 |  
+| f75v.41 | shey 󿐊󿐏󿐆󿐗 qoin 󿐝󿐔󿐀󿐁 ol 󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | ol 󿐔󿐚 shey 󿐊󿐏󿐆󿐗 qoky 󿐝󿐔󿐢󿐗 |  
+| f75v.41 | ol 󿐔󿐚 shey 󿐊󿐏󿐆󿐗 ol 󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qoky 󿐝󿐔󿐢󿐗 qol 󿐝󿐔󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 |  
+| f75v.42 | o 󿐔 l 󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qolshey 󿐝󿐔󿐚󿐊󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f75v.49 | por 󿐡󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | okain 󿐔󿐢󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 qolsheol 󿐝󿐔󿐚󿐊󿐏󿐆󿐔󿐚 |  
+| f75v.64 | qol 󿐝󿐔󿐚 dy 󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | ldy 󿐚󿐉󿐗 |  
+| f76r.6 | rol 󿐃󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | okees 󿐔󿐢󿐆󿐆󿐊 al 󿐐󿐚 al 󿐐󿐚 |  
+| f76r.17 | chey 󿐌󿐏󿐆󿐗 chckh 󿐌󿐏󿐌󿐢󿐏 | **shey** 󿐊󿐏󿐆󿐗 | qeeey 󿐝󿐆󿐆󿐆󿐗 chol 󿐌󿐏󿐔󿐚 lkain 󿐚󿐢󿐐󿐀󿐁 |  
+| f76r.26 | shedal 󿐊󿐏󿐆󿐉󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 qolchedy 󿐝󿐔󿐚󿐌󿐏󿐆󿐉󿐗 qolain 󿐝󿐔󿐚󿐐󿐀󿐁 |  
+| f76r.28 | soin 󿐊󿐔󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | chear 󿐌󿐏󿐆󿐐󿐃 ol 󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 |  
+| f76r.29 | shedy 󿐊󿐏󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dar 󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | lshcthy 󿐚󿐊󿐏󿐌󿐣󿐏󿐗 okar 󿐔󿐢󿐐󿐃 okain 󿐔󿐢󿐐󿐀󿐁 |  
+| f76r.33 | pchedy 󿐡󿐌󿐏󿐆󿐉󿐗 okchy 󿐔󿐢󿐌󿐏󿐗 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 | **shey** 󿐊󿐏󿐆󿐗 | lol 󿐚󿐔󿐚 r 󿐃 ol 󿐔󿐚 |  
+| f76r.33 | lol 󿐚󿐔󿐚 r 󿐃 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | dar 󿐉󿐐󿐃 |  
+| f76r.34 | cheor 󿐌󿐏󿐆󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qoolkal 󿐝󿐔󿐔󿐚󿐢󿐐󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 |  
+| f76r.34 | qoolkal 󿐝󿐔󿐔󿐚󿐢󿐐󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | shedy 󿐊󿐏󿐆󿐉󿐗 ollchy 󿐔󿐚󿐚󿐌󿐏󿐗 shlches 󿐊󿐏󿐚󿐌󿐏󿐆󿐊 |  
+| f76r.41 | shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qoky 󿐝󿐔󿐢󿐗 dain 󿐉󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 |  
+| f76r.43 | sor 󿐊󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 sheeoldy 󿐊󿐏󿐆󿐆󿐔󿐚󿐉󿐗 |  
+| f76r.45 | qo 󿐝󿐔 or 󿐔󿐃 okain 󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 qochy 󿐝󿐔󿐌󿐏󿐗 |  
+| f76r.45 | qochy 󿐝󿐔󿐌󿐏󿐗 as 󿐐󿐊 oin 󿐔󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 |  
+| f76r.47 | chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 or 󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qockhey 󿐝󿐔󿐌󿐢󿐏󿐆󿐗 olchdar 󿐔󿐚󿐌󿐏󿐉󿐐󿐃 sheey 󿐊󿐏󿐆󿐆󿐗 |  
+| f76r.47 | sheey 󿐊󿐏󿐆󿐆󿐗 qockhey 󿐝󿐔󿐌󿐢󿐏󿐆󿐗 olchdar 󿐔󿐚󿐌󿐏󿐉󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | otedy 󿐔󿐣󿐆󿐉󿐗 olain 󿐔󿐚󿐐󿐀󿐁 oky 󿐔󿐢󿐗 |  
+| f76r.51 | qkor 󿐝󿐢󿐔󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | keedy 󿐢󿐆󿐆󿐉󿐗 sal 󿐊󿐐󿐚 raiin 󿐃󿐐󿐀󿐀󿐁 |  
+| f76r.55 | sain 󿐊󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | or 󿐔󿐃 ar 󿐐󿐃 al 󿐐󿐚 |  
+| f76v.2 | chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 oly 󿐔󿐚󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qoyky 󿐝󿐔󿐗󿐢󿐗 |  
+| f76v.12 | solsheol 󿐊󿐔󿐚󿐊󿐏󿐆󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | lteedy 󿐚󿐣󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qotal 󿐝󿐔󿐣󿐐󿐚 |  
+| f76v.19 | or 󿐔󿐃 as 󿐐󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | otar 󿐔󿐣󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 otchedy 󿐔󿐣󿐌󿐏󿐆󿐉󿐗 |  
+| f76v.22 | sol 󿐊󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qotedy 󿐝󿐔󿐣󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 dytey 󿐉󿐗󿐣󿐆󿐗 |  
+| f76v.25 | qokshedy 󿐝󿐔󿐢󿐊󿐏󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 dor 󿐉󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | opchedy 󿐔󿐡󿐌󿐏󿐆󿐉󿐗 dal 󿐉󿐐󿐚 so 󿐊󿐔 |  
+| f76v.32 | tain 󿐣󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f76v.41 | sol 󿐊󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | chedy 󿐌󿐏󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 |  
+| f77r.10 | tolchd 󿐣󿐔󿐚󿐌󿐏󿐉 ar 󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 qotedy 󿐝󿐔󿐣󿐆󿐉󿐗 qokol 󿐝󿐔󿐢󿐔󿐚 |  
+| f77r.20 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qotedy 󿐝󿐔󿐣󿐆󿐉󿐗 dalchedy 󿐉󿐐󿐚󿐌󿐏󿐆󿐉󿐗 |  
+| f77r.44 |  | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qepchedy 󿐝󿐆󿐡󿐌󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 |  
+| f77v.15 | qol 󿐝󿐔󿐚 kaiin 󿐢󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f77v.19 | qoraiin 󿐝󿐔󿐃󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chal 󿐌󿐏󿐐󿐚 aiiin 󿐐󿐀󿐀󿐀󿐁 |  
+| f77v.21 | qokal 󿐝󿐔󿐢󿐐󿐚 salchedy 󿐊󿐐󿐚󿐌󿐏󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | fchor 󿐠󿐌󿐏󿐔󿐃 qotas 󿐝󿐔󿐣󿐐󿐊 olky 󿐔󿐚󿐢󿐗 |  
+| f77v.30 |  | **shey** 󿐊󿐏󿐆󿐗 | ol 󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 |  
+| f77v.30 | shey 󿐊󿐏󿐆󿐗 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f77v.35 | tchor 󿐣󿐌󿐏󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 sheol 󿐊󿐏󿐆󿐔󿐚 |  
+| f77v.37 | cheey 󿐌󿐏󿐆󿐆󿐗 roiin 󿐃󿐔󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f78r.26 | sol 󿐊󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | kary 󿐢󿐐󿐃󿐗 or 󿐔󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 |  
+| f78v.22 | okol 󿐔󿐢󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 okal 󿐔󿐢󿐐󿐚 |  
+| f78v.24 | ol 󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 olshdy 󿐔󿐚󿐊󿐏󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | kshdy 󿐢󿐊󿐏󿐉󿐗 shol 󿐊󿐏󿐔󿐚 kedy 󿐢󿐆󿐉󿐗 |  
+| f78v.27 | r 󿐃 ol 󿐔󿐚 ols 󿐔󿐚󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ol 󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 oltar 󿐔󿐚󿐣󿐐󿐃 |  
+| f78v.28 | olkain 󿐔󿐚󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 okar 󿐔󿐢󿐐󿐃 ol 󿐔󿐚 |  
+| f79r.2 | olshey 󿐔󿐚󿐊󿐏󿐆󿐗 olshee 󿐔󿐚󿐊󿐏󿐆󿐆 qol 󿐝󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 loly 󿐚󿐔󿐚󿐗 |  
+| f79r.7 | polchedy 󿐡󿐔󿐚󿐌󿐏󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokl 󿐝󿐔󿐢󿐚 ol 󿐔󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 |  
+| f79r.15 | qokl 󿐝󿐔󿐢󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokal 󿐝󿐔󿐢󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 okol 󿐔󿐢󿐔󿐚 |  
+| f79r.16 | qoly 󿐝󿐔󿐚󿐗 kshedy 󿐢󿐊󿐏󿐆󿐉󿐗 otal 󿐔󿐣󿐐󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 shey 󿐊󿐏󿐆󿐗 qokam 󿐝󿐔󿐢󿐐󿐄 |  
+| f79r.16 | otal 󿐔󿐣󿐐󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokam 󿐝󿐔󿐢󿐐󿐄 |  
+| f79r.19 | chol 󿐌󿐏󿐔󿐚 sain 󿐊󿐐󿐀󿐁 oral 󿐔󿐃󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 sheyky 󿐊󿐏󿐆󿐗󿐢󿐗 shoty 󿐊󿐏󿐔󿐣󿐗 |  
+| f79r.22 | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 efchedy 󿐆󿐠󿐌󿐏󿐆󿐉󿐗 otain 󿐔󿐣󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qofchey 󿐝󿐔󿐠󿐌󿐏󿐆󿐗 ol 󿐔󿐚 dorchedchey 󿐉󿐔󿐃󿐌󿐏󿐆󿐉󿐌󿐏󿐆󿐗 |  
+| f79r.25 | cholchey 󿐌󿐏󿐔󿐚󿐌󿐏󿐆󿐗 qotshy 󿐝󿐔󿐣󿐊󿐏󿐗 qol 󿐝󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokar 󿐝󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 |  
+| f79r.27 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | kas 󿐢󿐐󿐊 cheey 󿐌󿐏󿐆󿐆󿐗 olkaiin 󿐔󿐚󿐢󿐐󿐀󿐀󿐁 |  
+| f79r.32 | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 olaiin 󿐔󿐚󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 chy 󿐌󿐏󿐗 ol 󿐔󿐚 |  
+| f79r.34 | lcheol 󿐚󿐌󿐏󿐆󿐔󿐚 kchedy 󿐢󿐌󿐏󿐆󿐉󿐗 qotas 󿐝󿐔󿐣󿐐󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | teol 󿐣󿐆󿐔󿐚 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 |  
+| f79r.37 | lcheol 󿐚󿐌󿐏󿐆󿐔󿐚 ol 󿐔󿐚 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | olsheey 󿐔󿐚󿐊󿐏󿐆󿐆󿐗 sholkeey 󿐊󿐏󿐔󿐚󿐢󿐆󿐆󿐗 okchey 󿐔󿐢󿐌󿐏󿐆󿐗 |  
+| f79r.43 | y 󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 cheol 󿐌󿐏󿐆󿐔󿐚 qoky 󿐝󿐔󿐢󿐗 |  
+| f79v.2 | qoty 󿐝󿐔󿐣󿐗 lshey 󿐚󿐊󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qorchedy 󿐝󿐔󿐃󿐌󿐏󿐆󿐉󿐗 |  
+| f79v.9 | sar 󿐊󿐐󿐃 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokechey 󿐝󿐔󿐢󿐆󿐌󿐏󿐆󿐗 qol 󿐝󿐔󿐚 |  
+| f79v.16 | dol 󿐉󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qol 󿐝󿐔󿐚 olkshey 󿐔󿐚󿐢󿐊󿐏󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 |  
+| f79v.17 | qol 󿐝󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | chol 󿐌󿐏󿐔󿐚 ol 󿐔󿐚 dar 󿐉󿐐󿐃 |  
+| f79v.18 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 teey 󿐣󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 |  
+| f79v.19 | ykail 󿐗󿐢󿐐󿐀󿐚 shy 󿐊󿐏󿐗 qolar 󿐝󿐔󿐚󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 |  
+| f79v.20 | ykees 󿐗󿐢󿐆󿐆󿐊 olkey 󿐔󿐚󿐢󿐆󿐗 oty 󿐔󿐣󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qoly 󿐝󿐔󿐚󿐗 |  
+| f79v.36 | ysheey 󿐗󿐊󿐏󿐆󿐆󿐗 ol 󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | oltshsey 󿐔󿐚󿐣󿐊󿐏󿐊󿐆󿐗 sheepshey 󿐊󿐏󿐆󿐆󿐡󿐊󿐏󿐆󿐗 |  
+| f79v.39 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 ykeey 󿐗󿐢󿐆󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | or 󿐔󿐃 or 󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 |  
+| f80r.20 | otain 󿐔󿐣󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 qokair 󿐝󿐔󿐢󿐐󿐀󿐃 | **shey** 󿐊󿐏󿐆󿐗 | dalom 󿐉󿐐󿐚󿐔󿐄 |  
+| f80r.22 | shedy 󿐊󿐏󿐆󿐉󿐗 sal 󿐊󿐐󿐚 olkain 󿐔󿐚󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokl 󿐝󿐔󿐢󿐚 |  
+| f80r.23 | yshey 󿐗󿐊󿐏󿐆󿐗 l 󿐚 | **shey** 󿐊󿐏󿐆󿐗 | kaiin 󿐢󿐐󿐀󿐀󿐁 lor 󿐚󿐔󿐃 aiiin 󿐐󿐀󿐀󿐀󿐁 |  
+| f80r.29 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokal 󿐝󿐔󿐢󿐐󿐚 dar 󿐉󿐐󿐃 ary 󿐐󿐃󿐗 |  
+| f80r.30 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | dainol 󿐉󿐐󿐀󿐁󿐔󿐚 |  
+| f80r.35 | qol 󿐝󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qoty 󿐝󿐔󿐣󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 qokady 󿐝󿐔󿐢󿐐󿐉󿐗 |  
+| f80r.37 | olor 󿐔󿐚󿐔󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qotor 󿐝󿐔󿐣󿐔󿐃 alom 󿐐󿐚󿐔󿐄 |  
+| f80r.52 | sol 󿐊󿐔󿐚 tl 󿐣󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qoklcheey 󿐝󿐔󿐢󿐚󿐌󿐏󿐆󿐆󿐗 lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 |  
+| f80v.10 | sol 󿐊󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shcthy 󿐊󿐏󿐌󿐣󿐏󿐗 dolshedy 󿐉󿐔󿐚󿐊󿐏󿐆󿐉󿐗 |  
+| f80v.12 | ycheol 󿐗󿐌󿐏󿐆󿐔󿐚 kain 󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 qokol 󿐝󿐔󿐢󿐔󿐚 |  
+| f80v.20 | ol 󿐔󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f80v.23 | polteshol 󿐡󿐔󿐚󿐣󿐆󿐊󿐏󿐔󿐚 opy 󿐔󿐡󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qopshedy 󿐝󿐔󿐡󿐊󿐏󿐆󿐉󿐗 qoteedy 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 qotol 󿐝󿐔󿐣󿐔󿐚 |  
+| f80v.27 | pshol 󿐡󿐊󿐏󿐔󿐚 kain 󿐢󿐐󿐀󿐁 olkar 󿐔󿐚󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 dal 󿐉󿐐󿐚 oltaiin 󿐔󿐚󿐣󿐐󿐀󿐀󿐁 |  
+| f80v.30 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 okain 󿐔󿐢󿐐󿐀󿐁 okar 󿐔󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qolky 󿐝󿐔󿐚󿐢󿐗 |  
+| f80v.34 | dol 󿐉󿐔󿐚 sheyr 󿐊󿐏󿐆󿐗󿐃 | **shey** 󿐊󿐏󿐆󿐗 | olshey 󿐔󿐚󿐊󿐏󿐆󿐗 cthor 󿐌󿐣󿐏󿐔󿐃 ylchdy 󿐗󿐚󿐌󿐏󿐉󿐗 |  
+| f80v.35 | okiin 󿐔󿐢󿐀󿐀󿐁 ol 󿐔󿐚 kain 󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | ldy 󿐚󿐉󿐗 |  
+| f80v.36 | okain 󿐔󿐢󿐐󿐀󿐁 sheor 󿐊󿐏󿐆󿐔󿐃 ol 󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | daly 󿐉󿐐󿐚󿐗 olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 olal 󿐔󿐚󿐐󿐚 |  
+| f81r.17 | y 󿐗 checthy 󿐌󿐏󿐆󿐌󿐣󿐏󿐗 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 ol 󿐔󿐚 ochedar 󿐔󿐌󿐏󿐆󿐉󿐐󿐃 |  
+| f81v.1 | par 󿐡󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | keedy 󿐢󿐆󿐆󿐉󿐗 shekal 󿐊󿐏󿐆󿐢󿐐󿐚 dal 󿐉󿐐󿐚 |  
+| f81v.15 | qokal 󿐝󿐔󿐢󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | salshcthdy 󿐊󿐐󿐚󿐊󿐏󿐌󿐣󿐏󿐉󿐗 qofchedy 󿐝󿐔󿐠󿐌󿐏󿐆󿐉󿐗 r 󿐃 |  
+| f81v.26 | oiin 󿐔󿐀󿐀󿐁 okedy 󿐔󿐢󿐆󿐉󿐗 dal 󿐉󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | olkeol 󿐔󿐚󿐢󿐆󿐔󿐚 olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗 okeol 󿐔󿐢󿐆󿐔󿐚 |  
+| f82r.1 | okeeor 󿐔󿐢󿐆󿐆󿐔󿐃 cheey 󿐌󿐏󿐆󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f82r.22 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 cheor 󿐌󿐏󿐆󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shckhey 󿐊󿐏󿐌󿐢󿐏󿐆󿐗 qol 󿐝󿐔󿐚 |  
+| f82r.25 | qockhey 󿐝󿐔󿐌󿐢󿐏󿐆󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 lar 󿐚󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ry 󿐃󿐗 |  
+| f82r.32 | chckhey 󿐌󿐏󿐌󿐢󿐏󿐆󿐗 lchey 󿐚󿐌󿐏󿐆󿐗 lcheckhy 󿐚󿐌󿐏󿐆󿐌󿐢󿐏󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | lr 󿐚󿐃 chey 󿐌󿐏󿐆󿐗 rain 󿐃󿐐󿐀󿐁 |  
+| f82v.9 | dolshedy 󿐉󿐔󿐚󿐊󿐏󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 sheckhy 󿐊󿐏󿐆󿐌󿐢󿐏󿐗 | **shey** 󿐊󿐏󿐆󿐗 | teeol 󿐣󿐆󿐆󿐔󿐚 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 |  
+| f82v.14 | cheey 󿐌󿐏󿐆󿐆󿐗 s 󿐊 ain 󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f82v.22 | chedy 󿐌󿐏󿐆󿐉󿐗 qolkshey 󿐝󿐔󿐚󿐢󿐊󿐏󿐆󿐗 qotal 󿐝󿐔󿐣󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 ol 󿐔󿐚 checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 |  
+| f82v.26 | saiin 󿐊󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokol 󿐝󿐔󿐢󿐔󿐚 chol 󿐌󿐏󿐔󿐚 qol 󿐝󿐔󿐚 |  
+| f82v.28 | sheeky 󿐊󿐏󿐆󿐆󿐢󿐗 qolchey 󿐝󿐔󿐚󿐌󿐏󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 otshedy 󿐔󿐣󿐊󿐏󿐆󿐉󿐗 |  
+| f82v.36 | saiin 󿐊󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 sheecthey 󿐊󿐏󿐆󿐆󿐌󿐣󿐏󿐆󿐗 |  
+| f83r.2 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shol 󿐊󿐏󿐔󿐚 lchs 󿐚󿐌󿐏󿐊 | **shey** 󿐊󿐏󿐆󿐗 | qoteedy 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 rches 󿐃󿐌󿐏󿐆󿐊 ar 󿐐󿐃 |  
+| f83r.19 | qetal 󿐝󿐆󿐣󿐐󿐚 dal 󿐉󿐐󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 |  
+| f83r.28 | saiin 󿐊󿐐󿐀󿐀󿐁 cheeky 󿐌󿐏󿐆󿐆󿐢󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 oldy 󿐔󿐚󿐉󿐗 |  
+| f83r.36 | sor 󿐊󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 shy 󿐊󿐏󿐗 | **shey** 󿐊󿐏󿐆󿐗 | lshedy 󿐚󿐊󿐏󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 |  
+| f83r.39 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | kain 󿐢󿐐󿐀󿐁 chckhal 󿐌󿐏󿐌󿐢󿐏󿐐󿐚 |  
+| f83v.15 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 cheol 󿐌󿐏󿐆󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 cheol 󿐌󿐏󿐆󿐔󿐚 dal 󿐉󿐐󿐚 |  
+| f83v.25 | y 󿐗 | **shey** 󿐊󿐏󿐆󿐗 | otechd 󿐔󿐣󿐆󿐌󿐏󿐉 ar 󿐐󿐃 okol 󿐔󿐢󿐔󿐚 |  
+| f83v.26 | sal 󿐊󿐐󿐚 chear 󿐌󿐏󿐆󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokar 󿐝󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 |  
+| f83v.33 |  | **shey** 󿐊󿐏󿐆󿐗 | opchey 󿐔󿐡󿐌󿐏󿐆󿐗 cthey 󿐌󿐣󿐏󿐆󿐗 olohy 󿐔󿐚󿐔󿐏󿐗 |  
+| f84r.14 | tol 󿐣󿐔󿐚 or 󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | chckhdy 󿐌󿐏󿐌󿐢󿐏󿐉󿐗 schckhy 󿐊󿐌󿐏󿐌󿐢󿐏󿐗 dal 󿐉󿐐󿐚 |  
+| f84r.24 | shedy 󿐊󿐏󿐆󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 okal 󿐔󿐢󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokar 󿐝󿐔󿐢󿐐󿐃 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 otchey 󿐔󿐣󿐌󿐏󿐆󿐗 |  
+| f84r.33 | tchdy 󿐣󿐌󿐏󿐉󿐗 tedy 󿐣󿐆󿐉󿐗 ykain 󿐗󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | cheol 󿐌󿐏󿐆󿐔󿐚 y 󿐗 tedy 󿐣󿐆󿐉󿐗 |  
+| f84r.36 |  | **shey** 󿐊󿐏󿐆󿐗 | dar 󿐉󿐐󿐃 shey 󿐊󿐏󿐆󿐗 dain 󿐉󿐐󿐀󿐁 |  
+| f84r.36 | shey 󿐊󿐏󿐆󿐗 dar 󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | dain 󿐉󿐐󿐀󿐁 aiin 󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 |  
+| f84v.16 | chedy 󿐌󿐏󿐆󿐉󿐗 qol 󿐝󿐔󿐚 tedy 󿐣󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 dol 󿐉󿐔󿐚 |  
+| f84v.22 | oshey 󿐔󿐊󿐏󿐆󿐗 tedy 󿐣󿐆󿐉󿐗 okain 󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 kchdy 󿐢󿐌󿐏󿐉󿐗 okedy 󿐔󿐢󿐆󿐉󿐗 |  
+| f84v.32 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | kal 󿐢󿐐󿐚 okedy 󿐔󿐢󿐆󿐉󿐗 yfchedy 󿐗󿐠󿐌󿐏󿐆󿐉󿐗 |  
+| f84v.36 | kedy 󿐢󿐆󿐉󿐗 okey 󿐔󿐢󿐆󿐗 lkain 󿐚󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | shes 󿐊󿐏󿐆󿐊 ol 󿐔󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 |  
+| f84v.37 | chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | dain 󿐉󿐐󿐀󿐁 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f85r1.1 | pdsheody 󿐡󿐉󿐊󿐏󿐆󿐔󿐉󿐗 shdol 󿐊󿐏󿐉󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | otchdy 󿐔󿐣󿐌󿐏󿐉󿐗 dshedy 󿐉󿐊󿐏󿐆󿐉󿐗 soeeedy 󿐊󿐔󿐆󿐆󿐆󿐉󿐗 |  
+| f85r1.1 | sair 󿐊󿐐󿐀󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 sodair 󿐊󿐔󿐉󿐐󿐀󿐃 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f85r1.6 | roraiin 󿐃󿐔󿐃󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | pchey 󿐡󿐌󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 chor 󿐌󿐏󿐔󿐃 |  
+| f85r1.17 | polky 󿐡󿐔󿐚󿐢󿐗 | **shey** 󿐊󿐏󿐆󿐗 | olkedaiin 󿐔󿐚󿐢󿐆󿐉󿐐󿐀󿐀󿐁 shor 󿐊󿐏󿐔󿐃 cphedy 󿐌󿐡󿐏󿐆󿐉󿐗 |  
+| f85r1.33 | raraiiin 󿐃󿐐󿐃󿐐󿐀󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | osaiin 󿐔󿐊󿐐󿐀󿐀󿐁 otar 󿐔󿐣󿐐󿐃 ytar 󿐗󿐣󿐐󿐃 |  
+| f86v4.1 | chedy 󿐌󿐏󿐆󿐉󿐗 sarshed 󿐊󿐐󿐃󿐊󿐏󿐆󿐉 odar 󿐔󿐉󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | scheor 󿐊󿐌󿐏󿐆󿐔󿐃 al 󿐐󿐚 cheefar 󿐌󿐏󿐆󿐆󿐠󿐐󿐃 |  
+| f86v4.6 | ycheoltar 󿐗󿐌󿐏󿐆󿐔󿐚󿐣󿐐󿐃 ol 󿐔󿐚 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 or 󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 |  
+| f86v4.6 | sar 󿐊󿐐󿐃 al 󿐐󿐚 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qockheey 󿐝󿐔󿐌󿐢󿐏󿐆󿐆󿐗 |  
+| f86v6.9 | dshor 󿐉󿐊󿐏󿐔󿐃 ykaiin 󿐗󿐢󿐐󿐀󿐀󿐁 dar 󿐉󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokol 󿐝󿐔󿐢󿐔󿐚 cheol 󿐌󿐏󿐆󿐔󿐚 otar 󿐔󿐣󿐐󿐃 |  
+| f86v6.21 | tar 󿐣󿐐󿐃 otyteeodaiin 󿐔󿐣󿐗󿐣󿐆󿐆󿐔󿐉󿐐󿐀󿐀󿐁 yty 󿐗󿐣󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | tar 󿐣󿐐󿐃 ar 󿐐󿐃 am 󿐐󿐄 |  
+| f86v6.27 | shdar 󿐊󿐏󿐉󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 qody 󿐝󿐔󿐉󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qotedy 󿐝󿐔󿐣󿐆󿐉󿐗 olkeey 󿐔󿐚󿐢󿐆󿐆󿐗 qokchdy 󿐝󿐔󿐢󿐌󿐏󿐉󿐗 |  
+| f86v6.28 | lor 󿐚󿐔󿐃 qokchdy 󿐝󿐔󿐢󿐌󿐏󿐉󿐗 dar 󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | d 󿐉 y 󿐗 tshedy 󿐣󿐊󿐏󿐆󿐉󿐗 |  
+| f86v6.33 | ld 󿐚󿐉 lo 󿐚󿐔 l 󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokshey 󿐝󿐔󿐢󿐊󿐏󿐆󿐗 taiin 󿐣󿐐󿐀󿐀󿐁 g 󿐋 |  
+| f86v6.34 | soraiin 󿐊󿐔󿐃󿐐󿐀󿐀󿐁 ar 󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qoteody 󿐝󿐔󿐣󿐆󿐔󿐉󿐗 or 󿐔󿐃 aiiin 󿐐󿐀󿐀󿐀󿐁 |  
+| f86v5.8 | shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 otshey 󿐔󿐣󿐊󿐏󿐆󿐗 opor 󿐔󿐡󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | tor 󿐣󿐔󿐃 ar 󿐐󿐃 otar 󿐔󿐣󿐐󿐃 |  
+| f86v5.12 | otshs 󿐔󿐣󿐊󿐏󿐊 al 󿐐󿐚 ar 󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | tair 󿐣󿐐󿐀󿐃 sheody 󿐊󿐏󿐆󿐔󿐉󿐗 qopchesy 󿐝󿐔󿐡󿐌󿐏󿐆󿐊󿐗 |  
+| f86v5.26 | dar 󿐉󿐐󿐃 olpshy 󿐔󿐚󿐡󿐊󿐏󿐗 dam 󿐉󿐐󿐄 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f86v5.38 | ytchey 󿐗󿐣󿐌󿐏󿐆󿐗 lchody 󿐚󿐌󿐏󿐔󿐉󿐗 ykar 󿐗󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | ytaiin 󿐗󿐣󿐐󿐀󿐀󿐁 |  
+| f86v3.11 | cheos 󿐌󿐏󿐆󿐔󿐊 ols 󿐔󿐚󿐊 aiir 󿐐󿐀󿐀󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | yteecheey 󿐗󿐣󿐆󿐆󿐌󿐏󿐆󿐆󿐗 oteeodam 󿐔󿐣󿐆󿐆󿐔󿐉󿐐󿐄 |  
+| f86v3.26 | yteey 󿐗󿐣󿐆󿐆󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 shedaiin 󿐊󿐏󿐆󿐉󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 ytaiin 󿐗󿐣󿐐󿐀󿐀󿐁 otodar 󿐔󿐣󿐔󿐉󿐐󿐃 |  
+| f87v.6 | dcheos 󿐉󿐌󿐏󿐆󿐔󿐊 | **shey** 󿐊󿐏󿐆󿐗 | solchiyd 󿐊󿐔󿐚󿐌󿐏󿐀󿐗󿐉 oteos 󿐔󿐣󿐆󿐔󿐊 cthey 󿐌󿐣󿐏󿐆󿐗 |  
+| f89r1.6 | qokod 󿐝󿐔󿐢󿐔󿐉 chepy 󿐌󿐏󿐆󿐡󿐗 dar 󿐉󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | okor 󿐔󿐢󿐔󿐃 sheeos 󿐊󿐏󿐆󿐆󿐔󿐊 oldain 󿐔󿐚󿐉󿐐󿐀󿐁 |  
+| f89r1.16 | om 󿐔󿐄 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 l 󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f89r2.6 | cheo 󿐌󿐏󿐆󿐔 dal 󿐉󿐐󿐚 qoaiis 󿐝󿐔󿐐󿐀󿐀󿐊 | **shey** 󿐊󿐏󿐆󿐗 | cpheeedol 󿐌󿐡󿐏󿐆󿐆󿐆󿐉󿐔󿐚 deey 󿐉󿐆󿐆󿐗 qockhey 󿐝󿐔󿐌󿐢󿐏󿐆󿐗 |  
+| f89r2.22 | kolches 󿐢󿐔󿐚󿐌󿐏󿐆󿐊 sheol 󿐊󿐏󿐆󿐔󿐚 qokeoefy 󿐝󿐔󿐢󿐆󿐔󿐆󿐠󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | opcheor 󿐔󿐡󿐌󿐏󿐆󿐔󿐃 opcheol 󿐔󿐡󿐌󿐏󿐆󿐔󿐚 shody 󿐊󿐏󿐔󿐉󿐗 |  
+| f89v2.19 | toar 󿐣󿐔󿐐󿐃 qokeeody 󿐝󿐔󿐢󿐆󿐆󿐔󿐉󿐗 doef 󿐉󿐔󿐆󿐠 | **shey** 󿐊󿐏󿐆󿐗 | dair 󿐉󿐐󿐀󿐃 olsheos 󿐔󿐚󿐊󿐏󿐆󿐔󿐊 psheoepoain 󿐡󿐊󿐏󿐆󿐔󿐆󿐡󿐔󿐐󿐀󿐁 |  
+| f89v2.19 | qekor 󿐝󿐆󿐢󿐔󿐃 okeor 󿐔󿐢󿐆󿐔󿐃 otol 󿐔󿐣󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | daldaiin 󿐉󿐐󿐚󿐉󿐐󿐀󿐀󿐁 |  
+| f89v2.21 | odaiin 󿐔󿐉󿐐󿐀󿐀󿐁 ykeody 󿐗󿐢󿐆󿐔󿐉󿐗 okols 󿐔󿐢󿐔󿐚󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | keeody 󿐢󿐆󿐆󿐔󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 qokos 󿐝󿐔󿐢󿐔󿐊 |  
+| f89v1.6 | dor 󿐉󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokol 󿐝󿐔󿐢󿐔󿐚 cheol 󿐌󿐏󿐆󿐔󿐚 cthody 󿐌󿐣󿐏󿐔󿐉󿐗 |  
+| f90v2.3 | saiin 󿐊󿐐󿐀󿐀󿐁 sheom 󿐊󿐏󿐆󿐔󿐄 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | keeos 󿐢󿐆󿐆󿐔󿐊 ol 󿐔󿐚 cheeor 󿐌󿐏󿐆󿐆󿐔󿐃 |  
+| f90v2.6 | sal 󿐊󿐐󿐚 sheol 󿐊󿐏󿐆󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 |  
+| f90v2.7 |  | **shey** 󿐊󿐏󿐆󿐗 | s 󿐊 sheeyl 󿐊󿐏󿐆󿐆󿐗󿐚 sheol 󿐊󿐏󿐆󿐔󿐚 |  
+| f90v1.1 | shol 󿐊󿐏󿐔󿐚 shckheo 󿐊󿐏󿐌󿐢󿐏󿐆󿐔 otol 󿐔󿐣󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | cheo 󿐌󿐏󿐆󿐔 r 󿐃 cheokeey 󿐌󿐏󿐆󿐔󿐢󿐆󿐆󿐗 |  
+| f93r.12 | qokor 󿐝󿐔󿐢󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | okcheor 󿐔󿐢󿐌󿐏󿐆󿐔󿐃 sheodom 󿐊󿐏󿐆󿐔󿐉󿐔󿐄 |  
+| f94v.7 | toky 󿐣󿐔󿐢󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f96v.4 | dsheos 󿐉󿐊󿐏󿐆󿐔󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | teocthey 󿐣󿐆󿐔󿐌󿐣󿐏󿐆󿐗 cteeodody 󿐌󿐣󿐆󿐆󿐔󿐉󿐔󿐉󿐗 |  
+| f99r.43 | checkhey 󿐌󿐏󿐆󿐌󿐢󿐏󿐆󿐗 dor 󿐉󿐔󿐃 oldy 󿐔󿐚󿐉󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | keody 󿐢󿐆󿐔󿐉󿐗 okeeey 󿐔󿐢󿐆󿐆󿐆󿐗 s 󿐊 |  
+| f99v.21 | okor 󿐔󿐢󿐔󿐃 eosaiin 󿐆󿐔󿐊󿐐󿐀󿐀󿐁 otoraiin 󿐔󿐣󿐔󿐃󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | ols 󿐔󿐚󿐊 aiiin 󿐐󿐀󿐀󿐀󿐁 qoetal 󿐝󿐔󿐆󿐣󿐐󿐚 |  
+| f100r.12 | qocpheeckhy 󿐝󿐔󿐌󿐡󿐏󿐆󿐆󿐌󿐢󿐏󿐗 shodol 󿐊󿐏󿐔󿐉󿐔󿐚 choos 󿐌󿐏󿐔󿐔󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | chcthho 󿐌󿐏󿐌󿐣󿐏󿐏󿐔 s 󿐊 |  
+| f100r.22 | ycheol 󿐗󿐌󿐏󿐆󿐔󿐚 cphol 󿐌󿐡󿐏󿐔󿐚 qotees 󿐝󿐔󿐣󿐆󿐆󿐊 | **shey** 󿐊󿐏󿐆󿐗 | aseso 󿐐󿐊󿐆󿐊󿐔 alcfhy 󿐐󿐚󿐌󿐠󿐏󿐗 |  
+| f100r.24 | qockhody 󿐝󿐔󿐌󿐢󿐏󿐔󿐉󿐗 odeor 󿐔󿐉󿐆󿐔󿐃 yk 󿐗󿐢 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | cholsheody 󿐌󿐏󿐔󿐚󿐊󿐏󿐆󿐔󿐉󿐗 sai 󿐊󿐐󿐀 cheol 󿐌󿐏󿐆󿐔󿐚 |  
+| f101r.1 | pcheol 󿐡󿐌󿐏󿐆󿐔󿐚 sheol 󿐊󿐏󿐆󿐔󿐚 ol 󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qockhol 󿐝󿐔󿐌󿐢󿐏󿐔󿐚 shor 󿐊󿐏󿐔󿐃 yteol 󿐗󿐣󿐆󿐔󿐚 |  
+| f101r.2 | okey 󿐔󿐢󿐆󿐗 qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 kar 󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | teol 󿐣󿐆󿐔󿐚 or 󿐔󿐃 oiiin 󿐔󿐀󿐀󿐀󿐁 |  
+| f101r.3 | r 󿐃 sheol 󿐊󿐏󿐆󿐔󿐚 qokol 󿐝󿐔󿐢󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | dol 󿐉󿐔󿐚 shey 󿐊󿐏󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 |  
+| f101r.3 | qokol 󿐝󿐔󿐢󿐔󿐚 shey 󿐊󿐏󿐆󿐗 dol 󿐉󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | okeey 󿐔󿐢󿐆󿐆󿐗 ctheey 󿐌󿐣󿐏󿐆󿐆󿐗 yteeoldy 󿐗󿐣󿐆󿐆󿐔󿐚󿐉󿐗 |  
+| f101r.3 | sheor 󿐊󿐏󿐆󿐔󿐃 qotoiir 󿐝󿐔󿐣󿐔󿐀󿐀󿐃 otol 󿐔󿐣󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | s 󿐊 sheo 󿐊󿐏󿐆󿐔 tchey 󿐣󿐌󿐏󿐆󿐗 |  
+| f101r.8 | ory 󿐔󿐃󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 okol 󿐔󿐢󿐔󿐚 cheor 󿐌󿐏󿐆󿐔󿐃 |  
+| f101r.9 | s 󿐊 cheol 󿐌󿐏󿐆󿐔󿐚 okeol 󿐔󿐢󿐆󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qodar 󿐝󿐔󿐉󿐐󿐃 soiin 󿐊󿐔󿐀󿐀󿐁 choko 󿐌󿐏󿐔󿐢󿐔 |  
+| f101v.26 | cheo 󿐌󿐏󿐆󿐔 kol 󿐢󿐔󿐚 ches 󿐌󿐏󿐆󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qoor 󿐝󿐔󿐔󿐃 qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 cheor 󿐌󿐏󿐆󿐔󿐃 |  
+| f101v.26 | ody 󿐔󿐉󿐗 cheol 󿐌󿐏󿐆󿐔󿐚 oralar 󿐔󿐃󿐐󿐚󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokar 󿐝󿐔󿐢󿐐󿐃 ary 󿐐󿐃󿐗 |  
+| f102r1.11 | dcheo 󿐉󿐌󿐏󿐆󿐔 qockhy 󿐝󿐔󿐌󿐢󿐏󿐗 sol 󿐊󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | okeody 󿐔󿐢󿐆󿐔󿐉󿐗 qokeodol 󿐝󿐔󿐢󿐆󿐔󿐉󿐔󿐚 shockhey 󿐊󿐏󿐔󿐌󿐢󿐏󿐆󿐗 |  
+| f102r1.14 | keeol 󿐢󿐆󿐆󿐔󿐚 qokeo 󿐝󿐔󿐢󿐆󿐔 daor 󿐉󿐐󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qoteol 󿐝󿐔󿐣󿐆󿐔󿐚 okol 󿐔󿐢󿐔󿐚 chos 󿐌󿐏󿐔󿐊 |  
+| f102r1.15 | chol 󿐌󿐏󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 dykeor 󿐉󿐗󿐢󿐆󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 dor 󿐉󿐔󿐃 os 󿐔󿐊 |  
+| f102r2.8 | kolor 󿐢󿐔󿐚󿐔󿐃 olaiin 󿐔󿐚󿐐󿐀󿐀󿐁 opor 󿐔󿐡󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | opolkod 󿐔󿐡󿐔󿐚󿐢󿐔󿐉 odain 󿐔󿐉󿐐󿐀󿐁 sheo 󿐊󿐏󿐆󿐔 |  
+| f102r2.8 | odain 󿐔󿐉󿐐󿐀󿐁 sheo 󿐊󿐏󿐆󿐔 qoeol 󿐝󿐔󿐆󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f102r2.9 | sheoy 󿐊󿐏󿐆󿐔󿐗 qoochey 󿐝󿐔󿐔󿐌󿐏󿐆󿐗 ckheol 󿐌󿐢󿐏󿐆󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | skeekyd 󿐊󿐢󿐆󿐆󿐢󿐗󿐉 |  
+| f102r2.18 | otol 󿐔󿐣󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qockhey 󿐝󿐔󿐌󿐢󿐏󿐆󿐗 dol 󿐉󿐔󿐚 shey 󿐊󿐏󿐆󿐗 |  
+| f102r2.18 | shey 󿐊󿐏󿐆󿐗 qockhey 󿐝󿐔󿐌󿐢󿐏󿐆󿐗 dol 󿐉󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | dol 󿐉󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 qokol 󿐝󿐔󿐢󿐔󿐚 |  
+| f102r2.18 | dol 󿐉󿐔󿐚 shey 󿐊󿐏󿐆󿐗 dol 󿐉󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokol 󿐝󿐔󿐢󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 oky 󿐔󿐢󿐗 |  
+| f102v2.22 | s 󿐊 oiir 󿐔󿐀󿐀󿐃 chol 󿐌󿐏󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qockhy 󿐝󿐔󿐌󿐢󿐏󿐗 ol 󿐔󿐚 keo 󿐢󿐆󿐔 |  
+| f102v2.23 | okey 󿐔󿐢󿐆󿐗 okey 󿐔󿐢󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | okey 󿐔󿐢󿐆󿐗 oiees 󿐔󿐀󿐆󿐆󿐊 or 󿐔󿐃 |  
+| f102v2.30 | qoekeey 󿐝󿐔󿐆󿐢󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 qokeod 󿐝󿐔󿐢󿐆󿐔󿐉 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | opaiin 󿐔󿐡󿐐󿐀󿐀󿐁 deear 󿐉󿐆󿐆󿐐󿐃 |  
+| f102v1.7 | ockhey 󿐔󿐌󿐢󿐏󿐆󿐗 pchol 󿐡󿐌󿐏󿐔󿐚 doiin 󿐉󿐔󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | shockhsy 󿐊󿐏󿐔󿐌󿐢󿐏󿐊󿐗 sheocthy 󿐊󿐏󿐆󿐔󿐌󿐣󿐏󿐗 qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 |  
+| f102v1.10 | ol 󿐔󿐚 ydaiin 󿐗󿐉󿐐󿐀󿐀󿐁 choraiin 󿐌󿐏󿐔󿐃󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ykeey 󿐗󿐢󿐆󿐆󿐗 kor 󿐢󿐔󿐃 shey 󿐊󿐏󿐆󿐗 |  
+| f102v1.10 | sheey 󿐊󿐏󿐆󿐆󿐗 ykeey 󿐗󿐢󿐆󿐆󿐗 kor 󿐢󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 dy 󿐉󿐗 |  
+| f102v1.20 | soiin 󿐊󿐔󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qoeeol 󿐝󿐔󿐆󿐆󿐔󿐚 qokeody 󿐝󿐔󿐢󿐆󿐔󿐉󿐗 |  
+| f103r.9 | ar 󿐐󿐃 cheal 󿐌󿐏󿐆󿐐󿐚 okeey 󿐔󿐢󿐆󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 lkeor 󿐚󿐢󿐆󿐔󿐃 |  
+| f103r.9 | okeey 󿐔󿐢󿐆󿐆󿐗 shey 󿐊󿐏󿐆󿐗 lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | lkeor 󿐚󿐢󿐆󿐔󿐃 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 |  
+| f103r.11 | okain 󿐔󿐢󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 qorain 󿐝󿐔󿐃󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | otoy 󿐔󿐣󿐔󿐗 qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 key 󿐢󿐆󿐗 |  
+| f103r.12 | oain 󿐔󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 |  
+| f103r.14 | chedy 󿐌󿐏󿐆󿐉󿐗 qokeechy 󿐝󿐔󿐢󿐆󿐆󿐌󿐏󿐗 qoky 󿐝󿐔󿐢󿐗 | **shey** 󿐊󿐏󿐆󿐗 | lol 󿐚󿐔󿐚 s 󿐊 aiin 󿐐󿐀󿐀󿐁 |  
+| f103r.17 | sar 󿐊󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 keedy 󿐢󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 |  
+| f103r.19 | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chey 󿐌󿐏󿐆󿐗 qoy 󿐝󿐔󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 |  
+| f103r.20 | ychain 󿐗󿐌󿐏󿐐󿐀󿐁 shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 olor 󿐔󿐚󿐔󿐃 |  
+| f103r.25 | dar 󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chckhey 󿐌󿐏󿐌󿐢󿐏󿐆󿐗 chey 󿐌󿐏󿐆󿐗 |  
+| f103r.26 | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 | **shey** 󿐊󿐏󿐆󿐗 | olcheedar 󿐔󿐚󿐌󿐏󿐆󿐆󿐉󿐐󿐃 shey 󿐊󿐏󿐆󿐗 lotor 󿐚󿐔󿐣󿐔󿐃 |  
+| f103r.26 | qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 shey 󿐊󿐏󿐆󿐗 olcheedar 󿐔󿐚󿐌󿐏󿐆󿐆󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | lotor 󿐚󿐔󿐣󿐔󿐃 |  
+| f103r.27 | okeey 󿐔󿐢󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 lkeeody 󿐚󿐢󿐆󿐆󿐔󿐉󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 lkeol 󿐚󿐢󿐆󿐔󿐚 tchey 󿐣󿐌󿐏󿐆󿐗 |  
+| f103r.41 | sho 󿐊󿐏󿐔 keeo 󿐢󿐆󿐆󿐔 s 󿐊 | **shey** 󿐊󿐏󿐆󿐗 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokal 󿐝󿐔󿐢󿐐󿐚 dal 󿐉󿐐󿐚 |  
+| f103r.43 | tar 󿐣󿐐󿐃 cheal 󿐌󿐏󿐆󿐐󿐚 ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qotal 󿐝󿐔󿐣󿐐󿐚 sheal 󿐊󿐏󿐆󿐐󿐚 qokal 󿐝󿐔󿐢󿐐󿐚 |  
+| f103r.44 | odeeey 󿐔󿐉󿐆󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | sheal 󿐊󿐏󿐆󿐐󿐚 otshedy 󿐔󿐣󿐊󿐏󿐆󿐉󿐗 |  
+| f103r.50 | ssheey 󿐊󿐊󿐏󿐆󿐆󿐗 l 󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qol 󿐝󿐔󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 chey 󿐌󿐏󿐆󿐗 |  
+| f103r.51 | saiin 󿐊󿐐󿐀󿐀󿐁 cheteey 󿐌󿐏󿐆󿐣󿐆󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | cheosaiin 󿐌󿐏󿐆󿐔󿐊󿐐󿐀󿐀󿐁 |  
+| f103v.2 | daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokal 󿐝󿐔󿐢󿐐󿐚 shedy 󿐊󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 |  
+| f103v.2 | shedy 󿐊󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qoteor 󿐝󿐔󿐣󿐆󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qoty 󿐝󿐔󿐣󿐗 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 qotain 󿐝󿐔󿐣󿐐󿐀󿐁 |  
+| f103v.6 | dain 󿐉󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 cheol 󿐌󿐏󿐆󿐔󿐚 qoeeor 󿐝󿐔󿐆󿐆󿐔󿐃 |  
+| f103v.7 | daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | chol 󿐌󿐏󿐔󿐚 chey 󿐌󿐏󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 |  
+| f103v.8 | sain 󿐊󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | olsheey 󿐔󿐚󿐊󿐏󿐆󿐆󿐗 dair 󿐉󿐐󿐀󿐃 chekoal 󿐌󿐏󿐆󿐢󿐔󿐐󿐚 |  
+| f103v.15 | tchedal 󿐣󿐌󿐏󿐆󿐉󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | lcheey 󿐚󿐌󿐏󿐆󿐆󿐗 lchdy 󿐚󿐌󿐏󿐉󿐗 ch 󿐌󿐏 |  
+| f103v.34 | daiin 󿐉󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ol 󿐔󿐚 chey 󿐌󿐏󿐆󿐗 qok 󿐝󿐔󿐢 |  
+| f103v.34 | ol 󿐔󿐚 chey 󿐌󿐏󿐆󿐗 qok 󿐝󿐔󿐢 | **shey** 󿐊󿐏󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 |  
+| f103v.35 | qol 󿐝󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | ykeey 󿐗󿐢󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 lshey 󿐚󿐊󿐏󿐆󿐗 |  
+| f103v.36 | saiin 󿐊󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 oshey 󿐔󿐊󿐏󿐆󿐗 olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 |  
+| f103v.37 | olshey 󿐔󿐚󿐊󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 ol 󿐔󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokeshe 󿐝󿐔󿐢󿐆󿐊󿐏󿐆 lsheok 󿐚󿐊󿐏󿐆󿐔󿐢 shdy 󿐊󿐏󿐉󿐗 |  
+| f103v.40 | yteey 󿐗󿐣󿐆󿐆󿐗 sheal 󿐊󿐏󿐆󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qoain 󿐝󿐔󿐐󿐀󿐁 ol 󿐔󿐚 keey 󿐢󿐆󿐆󿐗 |  
+| f103v.41 | daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | l 󿐚 shey 󿐊󿐏󿐆󿐗 lshey 󿐚󿐊󿐏󿐆󿐗 |  
+| f103v.41 | daiin 󿐉󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 l 󿐚 | **shey** 󿐊󿐏󿐆󿐗 | lshey 󿐚󿐊󿐏󿐆󿐗 qoar 󿐝󿐔󿐐󿐃 shas 󿐊󿐏󿐐󿐊 |  
+| f103v.44 | qkain 󿐝󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | ar 󿐐󿐃 ar 󿐐󿐃 oky 󿐔󿐢󿐗 |  
+| f104r.26 | shar 󿐊󿐏󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | kar 󿐢󿐐󿐃 sheody 󿐊󿐏󿐆󿐔󿐉󿐗 |  
+| f104r.28 | chedar 󿐌󿐏󿐆󿐉󿐐󿐃 or 󿐔󿐃 aror 󿐐󿐃󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | olkeechy 󿐔󿐚󿐢󿐆󿐆󿐌󿐏󿐗 or 󿐔󿐃 char 󿐌󿐏󿐐󿐃 |  
+| f104v.26 | ysheor 󿐗󿐊󿐏󿐆󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qodaiin 󿐝󿐔󿐉󿐐󿐀󿐀󿐁 chodar 󿐌󿐏󿐔󿐉󿐐󿐃 chochs 󿐌󿐏󿐔󿐌󿐏󿐊 |  
+| f104v.37 | sar 󿐊󿐐󿐃 odl 󿐔󿐉󿐚 air 󿐐󿐀󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qopcheey 󿐝󿐔󿐡󿐌󿐏󿐆󿐆󿐗 sol 󿐊󿐔󿐚 ain 󿐐󿐀󿐁 |  
+| f104v.39 | char 󿐌󿐏󿐐󿐃 lkeey 󿐚󿐢󿐆󿐆󿐗 roiir 󿐃󿐔󿐀󿐀󿐃 | **shey** 󿐊󿐏󿐆󿐗 | cheey 󿐌󿐏󿐆󿐆󿐗 kar 󿐢󿐐󿐃 ar 󿐐󿐃 |  
+| f104v.42 | lchal 󿐚󿐌󿐏󿐐󿐚 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | teeeo 󿐣󿐆󿐆󿐆󿐔 dar 󿐉󿐐󿐃 cheed 󿐌󿐏󿐆󿐆󿐉 |  
+| f105r.7 | ykeeos 󿐗󿐢󿐆󿐆󿐔󿐊 or 󿐔󿐃 aiiin 󿐐󿐀󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qodaiiin 󿐝󿐔󿐉󿐐󿐀󿐀󿐀󿐁 qokeed 󿐝󿐔󿐢󿐆󿐆󿐉 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 |  
+| f105r.8 |  | **sheey** 󿐊󿐏󿐆󿐆󿐗 | oleeey 󿐔󿐚󿐆󿐆󿐆󿐗 or 󿐔󿐃 air 󿐐󿐀󿐃 |  
+| f105r.26 | pdal 󿐡󿐉󿐐󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | yqopchy 󿐗󿐝󿐔󿐡󿐌󿐏󿐗 airal 󿐐󿐀󿐃󿐐󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 |  
+| f105r.26 | sheey 󿐊󿐏󿐆󿐆󿐗 yqopchy 󿐗󿐝󿐔󿐡󿐌󿐏󿐗 airal 󿐐󿐀󿐃󿐐󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | fchdy 󿐠󿐌󿐏󿐉󿐗 qopchdy 󿐝󿐔󿐡󿐌󿐏󿐉󿐗 raiir 󿐃󿐐󿐀󿐀󿐃 |  
+| f105v.21 | ykeeo 󿐗󿐢󿐆󿐆󿐔 daiim 󿐉󿐐󿐀󿐀󿐄 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 cheot 󿐌󿐏󿐆󿐔󿐣 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f106r.40 | shaiin 󿐊󿐏󿐐󿐀󿐀󿐁 ar 󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 shedy 󿐊󿐏󿐆󿐉󿐗 |  
+| f106v.22 | okshy 󿐔󿐢󿐊󿐏󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 shedy 󿐊󿐏󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qopshedy 󿐝󿐔󿐡󿐊󿐏󿐆󿐉󿐗 shdykairylam 󿐊󿐏󿐉󿐗󿐢󿐐󿐀󿐃󿐗󿐚󿐐󿐄 |  
+| f106v.43 | okeey 󿐔󿐢󿐆󿐆󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 al 󿐐󿐚 al 󿐐󿐚 |  
+| f107r.9 | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | tcheol 󿐣󿐌󿐏󿐆󿐔󿐚 kain 󿐢󿐐󿐀󿐁 okeey 󿐔󿐢󿐆󿐆󿐗 |  
+| f107r.16 | otalar 󿐔󿐣󿐐󿐚󿐐󿐃 opcheol 󿐔󿐡󿐌󿐏󿐆󿐔󿐚 qeeoy 󿐝󿐆󿐆󿐔󿐗 | **shey** 󿐊󿐏󿐆󿐗 | kair 󿐢󿐐󿐀󿐃 otaiinam 󿐔󿐣󿐐󿐀󿐀󿐁󿐐󿐄 |  
+| f107r.18 | poalosy 󿐡󿐔󿐐󿐚󿐔󿐊󿐗 | **shey** 󿐊󿐏󿐆󿐗 | tar 󿐣󿐐󿐃 aiphy 󿐐󿐀󿐡󿐏󿐗 f 󿐠 |  
+| f107r.18 | arsheey 󿐐󿐃󿐊󿐏󿐆󿐆󿐗 fol 󿐠󿐔󿐚 rolchy 󿐃󿐔󿐚󿐌󿐏󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | opolkaiin 󿐔󿐡󿐔󿐚󿐢󿐐󿐀󿐀󿐁 ypaiinal 󿐗󿐡󿐐󿐀󿐀󿐁󿐐󿐚 |  
+| f107r.19 | oaiin 󿐔󿐐󿐀󿐀󿐁 ol 󿐔󿐚 rar 󿐃󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | ylar 󿐗󿐚󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 cholal 󿐌󿐏󿐔󿐚󿐐󿐚 |  
+| f107r.26 | ol 󿐔󿐚 cheor 󿐌󿐏󿐆󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | cheey 󿐌󿐏󿐆󿐆󿐗 olcheol 󿐔󿐚󿐌󿐏󿐆󿐔󿐚 kaiin 󿐢󿐐󿐀󿐀󿐁 |  
+| f107v.9 | saiin 󿐊󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | kedy 󿐢󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 |  
+| f107v.10 | shodaiin 󿐊󿐏󿐔󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokair 󿐝󿐔󿐢󿐐󿐀󿐃 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chokedy 󿐌󿐏󿐔󿐢󿐆󿐉󿐗 |  
+| f107v.34 | lkchy 󿐚󿐢󿐌󿐏󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 raiin 󿐃󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 |  |  
+| f108v.12 | tshedky 󿐣󿐊󿐏󿐆󿐉󿐢󿐗 sheckhy 󿐊󿐏󿐆󿐌󿐢󿐏󿐗 akey 󿐐󿐢󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | teeody 󿐣󿐆󿐆󿐔󿐉󿐗 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 |  
+| f108v.15 | pcheor 󿐡󿐌󿐏󿐆󿐔󿐃 okear 󿐔󿐢󿐆󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 ykeealkey 󿐗󿐢󿐆󿐆󿐐󿐚󿐢󿐆󿐗 rar 󿐃󿐐󿐃 |  
+| f108v.22 | daiin 󿐉󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | sheey 󿐊󿐏󿐆󿐆󿐗 dain 󿐉󿐐󿐀󿐁 alsar 󿐐󿐚󿐊󿐐󿐃 |  
+| f108v.22 | daiin 󿐉󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | dain 󿐉󿐐󿐀󿐁 alsar 󿐐󿐚󿐊󿐐󿐃 sheeo 󿐊󿐏󿐆󿐆󿐔 |  
+| f108v.22 | alsar 󿐐󿐚󿐊󿐐󿐃 sheeo 󿐊󿐏󿐆󿐆󿐔 lkain 󿐚󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | cheeegaiin 󿐌󿐏󿐆󿐆󿐆󿐋󿐐󿐀󿐀󿐁 oloeeedy 󿐔󿐚󿐔󿐆󿐆󿐆󿐉󿐗 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 |  
+| f108v.24 | r 󿐃 ain 󿐐󿐀󿐁 odar 󿐔󿐉󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 tchar 󿐣󿐌󿐏󿐐󿐃 okeedaiin 󿐔󿐢󿐆󿐆󿐉󿐐󿐀󿐀󿐁 |  
+| f108v.28 | lal 󿐚󿐐󿐚 lkeeedy 󿐚󿐢󿐆󿐆󿐆󿐉󿐗 otain 󿐔󿐣󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | chol 󿐌󿐏󿐔󿐚 tan 󿐣󿐐󿐁 al 󿐐󿐚 |  
+| f108v.37 | sain 󿐊󿐐󿐀󿐁 sheor 󿐊󿐏󿐆󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | sheckhey 󿐊󿐏󿐆󿐌󿐢󿐏󿐆󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 okey 󿐔󿐢󿐆󿐗 |  
+| f108v.37 | sheckhey 󿐊󿐏󿐆󿐌󿐢󿐏󿐆󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 okey 󿐔󿐢󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | lkain 󿐚󿐢󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 |  
+| f108v.44 | y 󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qol 󿐝󿐔󿐚 lchey 󿐚󿐌󿐏󿐆󿐗 shey 󿐊󿐏󿐆󿐗 |  
+| f108v.44 | shey 󿐊󿐏󿐆󿐗 qol 󿐝󿐔󿐚 lchey 󿐚󿐌󿐏󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokear 󿐝󿐔󿐢󿐆󿐐󿐃 shey 󿐊󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 |  
+| f108v.44 | lchey 󿐚󿐌󿐏󿐆󿐗 shey 󿐊󿐏󿐆󿐗 qokear 󿐝󿐔󿐢󿐆󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 lsheey 󿐚󿐊󿐏󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 |  
+| f108v.44 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 lsheey 󿐚󿐊󿐏󿐆󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qol 󿐝󿐔󿐚 cheekeey 󿐌󿐏󿐆󿐆󿐢󿐆󿐆󿐗 lchg 󿐚󿐌󿐏󿐋 |  
+| f108v.45 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokeal 󿐝󿐔󿐢󿐆󿐐󿐚 aral 󿐐󿐃󿐐󿐚 |  
+| f108v.48 | eeedy 󿐆󿐆󿐆󿐉󿐗 chckhey 󿐌󿐏󿐌󿐢󿐏󿐆󿐗 olchey 󿐔󿐚󿐌󿐏󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokeeey 󿐝󿐔󿐢󿐆󿐆󿐆󿐗 qokeedar 󿐝󿐔󿐢󿐆󿐆󿐉󿐐󿐃 al 󿐐󿐚 |  
+| f111r.1 | chetalshy 󿐌󿐏󿐆󿐣󿐐󿐚󿐊󿐏󿐗 sheek 󿐊󿐏󿐆󿐆󿐢 shear 󿐊󿐏󿐆󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | ror 󿐃󿐔󿐃 am 󿐐󿐄 shey 󿐊󿐏󿐆󿐗 |  
+| f111r.1 | shey 󿐊󿐏󿐆󿐗 ror 󿐃󿐔󿐃 am 󿐐󿐄 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f111r.13 | chr 󿐌󿐏󿐃 or 󿐔󿐃 dain 󿐉󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | arain 󿐐󿐃󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 teey 󿐣󿐆󿐆󿐗 |  
+| f111r.15 | sheeodar 󿐊󿐏󿐆󿐆󿐔󿐉󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | shey 󿐊󿐏󿐆󿐗 oteody 󿐔󿐣󿐆󿐔󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 |  
+| f111r.15 | sheeodar 󿐊󿐏󿐆󿐆󿐔󿐉󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 sheey 󿐊󿐏󿐆󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | oteody 󿐔󿐣󿐆󿐔󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 chey 󿐌󿐏󿐆󿐗 |  
+| f111r.21 | ox 󿐔󿐜 o 󿐔 r 󿐃 | **shey** 󿐊󿐏󿐆󿐗 | chey 󿐌󿐏󿐆󿐗 ky 󿐢󿐗 deedy 󿐉󿐆󿐆󿐉󿐗 |  
+| f111r.47 | sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qoteedy 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 qeear 󿐝󿐆󿐆󿐐󿐃 al 󿐐󿐚 |  
+| f111r.51 | polkeeo 󿐡󿐔󿐚󿐢󿐆󿐆󿐔 | **shey** 󿐊󿐏󿐆󿐗 | cheokeain 󿐌󿐏󿐆󿐔󿐢󿐆󿐐󿐀󿐁 chl 󿐌󿐏󿐚 kar 󿐢󿐐󿐃 |  
+| f111v.10 | cheo 󿐌󿐏󿐆󿐔 lol 󿐚󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chear 󿐌󿐏󿐆󿐐󿐃 qoteol 󿐝󿐔󿐣󿐆󿐔󿐚 |  
+| f111v.12 | qear 󿐝󿐆󿐐󿐃 ain 󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | okeeey 󿐔󿐢󿐆󿐆󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 |  
+| f111v.12 | checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 sho 󿐊󿐏󿐔 lchal 󿐚󿐌󿐏󿐐󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | shckhey 󿐊󿐏󿐌󿐢󿐏󿐆󿐗 kshartar 󿐢󿐊󿐏󿐐󿐃󿐣󿐐󿐃 |  
+| f111v.15 | sar 󿐊󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | l 󿐚 otain 󿐔󿐣󿐐󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f111v.17 | solkain 󿐊󿐔󿐚󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 sheey 󿐊󿐏󿐆󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 |  
+| f111v.17 | solkain 󿐊󿐔󿐚󿐢󿐐󿐀󿐁 shey 󿐊󿐏󿐆󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chkal 󿐌󿐏󿐢󿐐󿐚 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 |  
+| f111v.18 | okain 󿐔󿐢󿐐󿐀󿐁 chhey 󿐌󿐏󿐏󿐆󿐗 kaiin 󿐢󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | otain 󿐔󿐣󿐐󿐀󿐁 alkain 󿐐󿐚󿐢󿐐󿐀󿐁 o 󿐔 |  
+| f111v.19 | cheal 󿐌󿐏󿐆󿐐󿐚 tain 󿐣󿐐󿐀󿐁 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 char 󿐌󿐏󿐐󿐃 shcthey 󿐊󿐏󿐌󿐣󿐏󿐆󿐗 |  
+| f111v.27 | ol 󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | tsheey 󿐣󿐊󿐏󿐆󿐆󿐗 alkar 󿐐󿐚󿐢󿐐󿐃 sheey 󿐊󿐏󿐆󿐆󿐗 |  
+| f111v.27 | sheey 󿐊󿐏󿐆󿐆󿐗 tsheey 󿐣󿐊󿐏󿐆󿐆󿐗 alkar 󿐐󿐚󿐢󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | otain 󿐔󿐣󿐐󿐀󿐁 ches 󿐌󿐏󿐆󿐊 shy 󿐊󿐏󿐗 |  
+| f111v.39 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 lkeey 󿐚󿐢󿐆󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 lchdy 󿐚󿐌󿐏󿐉󿐗 |  
+| f111v.49 | chkain 󿐌󿐏󿐢󿐐󿐀󿐁 chal 󿐌󿐏󿐐󿐚 lor 󿐚󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 okain 󿐔󿐢󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 |  
+| f112v.3 | qokeeor 󿐝󿐔󿐢󿐆󿐆󿐔󿐃 ar 󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | or 󿐔󿐃 ar 󿐐󿐃 aiiin 󿐐󿐀󿐀󿐀󿐁 |  
+| f112v.10 | dain 󿐉󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | okchedy 󿐔󿐢󿐌󿐏󿐆󿐉󿐗 oror 󿐔󿐃󿐔󿐃 |  
+| f112v.15 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokedar 󿐝󿐔󿐢󿐆󿐉󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 am 󿐐󿐄 |  
+| f112v.16 | saiin 󿐊󿐐󿐀󿐀󿐁 okeey 󿐔󿐢󿐆󿐆󿐗 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qoteedy 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 |  
+| f112v.28 |  | **shey** 󿐊󿐏󿐆󿐗 | keedal 󿐢󿐆󿐆󿐉󿐐󿐚 aiin 󿐐󿐀󿐀󿐁 cheol 󿐌󿐏󿐆󿐔󿐚 |  
+| f112v.29 |  | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qoeekain 󿐝󿐔󿐆󿐆󿐢󿐐󿐀󿐁 ol 󿐔󿐚 kain 󿐢󿐐󿐀󿐁 |  
+| f113r.6 | ches 󿐌󿐏󿐆󿐊 aiin 󿐐󿐀󿐀󿐁 alchl 󿐐󿐚󿐌󿐏󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | kchol 󿐢󿐌󿐏󿐔󿐚 okeeo 󿐔󿐢󿐆󿐆󿐔 l 󿐚 |  
+| f113r.7 | chos 󿐌󿐏󿐔󿐊 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokchey 󿐝󿐔󿐢󿐌󿐏󿐆󿐗 sokal 󿐊󿐔󿐢󿐐󿐚 okeey 󿐔󿐢󿐆󿐆󿐗 |  
+| f113r.8 | lkchey 󿐚󿐢󿐌󿐏󿐆󿐗 qokar 󿐝󿐔󿐢󿐐󿐃 chos 󿐌󿐏󿐔󿐊 | **shey** 󿐊󿐏󿐆󿐗 | qopchy 󿐝󿐔󿐡󿐌󿐏󿐗 rchsy 󿐃󿐌󿐏󿐊󿐗 chykeor 󿐌󿐏󿐗󿐢󿐆󿐔󿐃 |  
+| f113r.41 | taiin 󿐣󿐐󿐀󿐀󿐁 lkeechey 󿐚󿐢󿐆󿐆󿐌󿐏󿐆󿐗 okain 󿐔󿐢󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qoees 󿐝󿐔󿐆󿐆󿐊 okeeody 󿐔󿐢󿐆󿐆󿐔󿐉󿐗 |  
+| f113r.48 | tcho 󿐣󿐌󿐏󿐔 arorshy 󿐐󿐃󿐔󿐃󿐊󿐏󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | chckhhy 󿐌󿐏󿐌󿐢󿐏󿐏󿐗 sheolkchy 󿐊󿐏󿐆󿐔󿐚󿐢󿐌󿐏󿐗 qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 |  
+| f113v.14 | dar 󿐉󿐐󿐃 al 󿐐󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 cthol 󿐌󿐣󿐏󿐔󿐚 |  
+| f113v.47 | ksheeol 󿐢󿐊󿐏󿐆󿐆󿐔󿐚 lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁 tair 󿐣󿐐󿐀󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 ar 󿐐󿐃 akal 󿐐󿐢󿐐󿐚 |  
+| f113v.47 | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 ar 󿐐󿐃 akal 󿐐󿐢󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qopchedy 󿐝󿐔󿐡󿐌󿐏󿐆󿐉󿐗 ldy 󿐚󿐉󿐗 |  
+| f114v.33 | kaiin 󿐢󿐐󿐀󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | oaiin 󿐔󿐐󿐀󿐀󿐁 sheol 󿐊󿐏󿐆󿐔󿐚 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 |  
+| f115r.7 | qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 chedar 󿐌󿐏󿐆󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | otain 󿐔󿐣󿐐󿐀󿐁 chorar 󿐌󿐏󿐔󿐃󿐐󿐃 |  
+| f115r.20 | qol 󿐝󿐔󿐚 keo 󿐢󿐆󿐔 r 󿐃 | **shey** 󿐊󿐏󿐆󿐗 |  |  
+| f115r.27 | chol 󿐌󿐏󿐔󿐚 kchedshedy 󿐢󿐌󿐏󿐆󿐉󿐊󿐏󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qoetar 󿐝󿐔󿐆󿐣󿐐󿐃 chol 󿐌󿐏󿐔󿐚 qokaram 󿐝󿐔󿐢󿐐󿐃󿐐󿐄 |  
+| f115r.36 | qoek 󿐝󿐔󿐆󿐢 chody 󿐌󿐏󿐔󿐉󿐗 qodain 󿐝󿐔󿐉󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | dar 󿐉󿐐󿐃 oranol 󿐔󿐃󿐐󿐁󿐔󿐚 |  
+| f115r.38 | qokchy 󿐝󿐔󿐢󿐌󿐏󿐗 sol 󿐊󿐔󿐚 raiin 󿐃󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | kchedy 󿐢󿐌󿐏󿐆󿐉󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 |  
+| f115v.29 | qokechy 󿐝󿐔󿐢󿐆󿐌󿐏󿐗 lraly 󿐚󿐃󿐐󿐚󿐗 l 󿐚 | **shey** 󿐊󿐏󿐆󿐗 | sheot 󿐊󿐏󿐆󿐔󿐣 shedy 󿐊󿐏󿐆󿐉󿐗 chteey 󿐌󿐏󿐣󿐆󿐆󿐗 |  
+| f115v.31 | opchedy 󿐔󿐡󿐌󿐏󿐆󿐉󿐗 qopor 󿐝󿐔󿐡󿐔󿐃 iirchal 󿐀󿐀󿐃󿐌󿐏󿐐󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 chety 󿐌󿐏󿐆󿐣󿐗 rodaiin 󿐃󿐔󿐉󿐐󿐀󿐀󿐁 |  
+| f115v.42 | yair 󿐗󿐐󿐀󿐃 al 󿐐󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | oteeol 󿐔󿐣󿐆󿐆󿐔󿐚 keody 󿐢󿐆󿐔󿐉󿐗 rcheey 󿐃󿐌󿐏󿐆󿐆󿐗 |  
+| f115v.44 | ototar 󿐔󿐣󿐔󿐣󿐐󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 qokchey 󿐝󿐔󿐢󿐌󿐏󿐆󿐗 qokchey 󿐝󿐔󿐢󿐌󿐏󿐆󿐗 |  
+| f116r.1 | kchdpy 󿐢󿐌󿐏󿐉󿐡󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 otalshdy 󿐔󿐣󿐐󿐚󿐊󿐏󿐉󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 |  
+| f116r.3 | cthy 󿐌󿐣󿐏󿐗 lshedy 󿐚󿐊󿐏󿐆󿐉󿐗 oteor 󿐔󿐣󿐆󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qo 󿐝󿐔 saly 󿐊󿐐󿐚󿐗 |  
+| f116r.4 | padar 󿐡󿐐󿐉󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | osheeky 󿐔󿐊󿐏󿐆󿐆󿐢󿐗 qol 󿐝󿐔󿐚 laiin 󿐚󿐐󿐀󿐀󿐁 |  
+| f116r.21 | sairol 󿐊󿐐󿐀󿐃󿐔󿐚 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chal 󿐌󿐏󿐐󿐚 qol 󿐝󿐔󿐚 |  
+| f116r.30 | saraiin 󿐊󿐐󿐃󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chcthy 󿐌󿐏󿐌󿐣󿐏󿐗 okar 󿐔󿐢󿐐󿐃 |  
+| f116r.32 | olkeey 󿐔󿐚󿐢󿐆󿐆󿐗 rain 󿐃󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qor 󿐝󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 |  
+| f116r.32 | shey 󿐊󿐏󿐆󿐗 qor 󿐝󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | ol 󿐔󿐚 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 rshey 󿐃󿐊󿐏󿐆󿐗 |  
+| f116r.33 | arain 󿐐󿐃󿐐󿐀󿐁 sheeky 󿐊󿐏󿐆󿐆󿐢󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **sheey** 󿐊󿐏󿐆󿐆󿐗 | qol 󿐝󿐔󿐚 cheds 󿐌󿐏󿐆󿐉󿐊 ar 󿐐󿐃 |  
+| f116r.34 | okain 󿐔󿐢󿐐󿐀󿐁 y 󿐗 r 󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qolchey 󿐝󿐔󿐚󿐌󿐏󿐆󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 |  
+| f116r.36 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 rain 󿐃󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | okeey 󿐔󿐢󿐆󿐆󿐗 lkain 󿐚󿐢󿐐󿐀󿐁 l 󿐚 |  
+| f116r.38 | lshey 󿐚󿐊󿐏󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 chkar 󿐌󿐏󿐢󿐐󿐃 | **shey** 󿐊󿐏󿐆󿐗 | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 |  
+| f116r.39 | chey 󿐌󿐏󿐆󿐗 olr 󿐔󿐚󿐃 ain 󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 o 󿐔 l 󿐚 |  
+| f116r.40 | dsheey 󿐉󿐊󿐏󿐆󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 shey 󿐊󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 |  
+| f116r.40 | dsheey 󿐉󿐊󿐏󿐆󿐆󿐗 shey 󿐊󿐏󿐆󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 chery 󿐌󿐏󿐆󿐃󿐗 |  
+| f116r.41 | ain 󿐐󿐀󿐁 sheain 󿐊󿐏󿐆󿐐󿐀󿐁 okain 󿐔󿐢󿐐󿐀󿐁 | **shey** 󿐊󿐏󿐆󿐗 | qokchy 󿐝󿐔󿐢󿐌󿐏󿐗 chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 orain 󿐔󿐃󿐐󿐀󿐁 |  
+| f116r.42 | shekain 󿐊󿐏󿐆󿐢󿐐󿐀󿐁 shkain 󿐊󿐏󿐢󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokan 󿐝󿐔󿐢󿐐󿐁 cham 󿐌󿐏󿐐󿐄 |  
+| f116r.43 | cphan 󿐌󿐡󿐏󿐐󿐁 ydar 󿐗󿐉󿐐󿐃 oty 󿐔󿐣󿐗 | **shey** 󿐊󿐏󿐆󿐗 | qokam 󿐝󿐔󿐢󿐐󿐄 |  
+| f116r.46 | oqokaiin 󿐔󿐝󿐔󿐢󿐐󿐀󿐀󿐁 al 󿐐󿐚 | **shey** 󿐊󿐏󿐆󿐗 | qokar 󿐝󿐔󿐢󿐐󿐃 okaral 󿐔󿐢󿐐󿐃󿐐󿐚 okeyshcphhy 󿐔󿐢󿐆󿐗󿐊󿐏󿐌󿐡󿐏󿐏󿐗 |  
+| f116r.49 | sysor 󿐊󿐗󿐊󿐔󿐃 | **shey** 󿐊󿐏󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 okeolan 󿐔󿐢󿐆󿐔󿐚󿐐󿐁 chey 󿐌󿐏󿐆󿐗 |  
+| f116v.1 label | oror 󿐔󿐃󿐔󿐃 | **sheey** 󿐊󿐏󿐆󿐆󿐗 |  |  
+
+## 千: cheey 󿐌󿐏󿐆󿐆󿐗 185  
+185 uses: stars recipes 82, baths 42, herbal 24, pharma 18, zodiac 6, cosmological 5, text 5, sun, moon, stars 3  
+| Place | Before | Word | After |  
+|---|---|---|---|  
+| f7v.3 | ky 󿐢󿐗 ty 󿐣󿐗 dor 󿐉󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | o 󿐔 l 󿐚 cheol 󿐌󿐏󿐆󿐔󿐚 |  
+| f7v.5 | dchodaiin 󿐉󿐌󿐏󿐔󿐉󿐐󿐀󿐀󿐁 qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | tcheey 󿐣󿐌󿐏󿐆󿐆󿐗 |  
+| f8r.10 | daiin 󿐉󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | teeodan 󿐣󿐆󿐆󿐔󿐉󿐐󿐁 dy 󿐉󿐗 cheocthy 󿐌󿐏󿐆󿐔󿐌󿐣󿐏󿐗 |  
+| f20r.1 | kdchody 󿐢󿐉󿐌󿐏󿐔󿐉󿐗 chopy 󿐌󿐏󿐔󿐡󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qotchol 󿐝󿐔󿐣󿐌󿐏󿐔󿐚 qotoeey 󿐝󿐔󿐣󿐔󿐆󿐆󿐗 dchor 󿐉󿐌󿐏󿐔󿐃 |  
+| f20r.6 | choees 󿐌󿐏󿐔󿐆󿐆󿐊 okchor 󿐔󿐢󿐌󿐏󿐔󿐃 qotol 󿐝󿐔󿐣󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 chy 󿐌󿐏󿐗 choiin 󿐌󿐏󿐔󿐀󿐀󿐁 |  
+| f20r.13 | ochaiin 󿐔󿐌󿐏󿐐󿐀󿐀󿐁 chor 󿐌󿐏󿐔󿐃 chor 󿐌󿐏󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | tchey 󿐣󿐌󿐏󿐆󿐗 |  
+| f24r.14 | qor 󿐝󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qod 󿐝󿐔󿐉 char 󿐌󿐏󿐐󿐃 cthal 󿐌󿐣󿐏󿐐󿐚 |  
+| f30r.3 | doiin 󿐉󿐔󿐀󿐀󿐁 sain 󿐊󿐐󿐀󿐁 chorain 󿐌󿐏󿐔󿐃󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | keem 󿐢󿐆󿐆󿐄 |  
+| f31r.4 | lo 󿐚󿐔 r 󿐃 ar 󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | keeol 󿐢󿐆󿐆󿐔󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 |  
+| f35r.4 | shet 󿐊󿐏󿐆󿐣 chy 󿐌󿐏󿐗 ckhol 󿐌󿐢󿐏󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 dainl 󿐉󿐐󿐀󿐁󿐚 |  
+| f39r.3 | eeedy 󿐆󿐆󿐆󿐉󿐗 dar 󿐉󿐐󿐃 ar 󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dyckhy 󿐉󿐗󿐌󿐢󿐏󿐗 |  
+| f43r.9 | dshedy 󿐉󿐊󿐏󿐆󿐉󿐗 qotedy 󿐝󿐔󿐣󿐆󿐉󿐗 dor 󿐉󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | odain 󿐔󿐉󿐐󿐀󿐁 |  
+| f49r.7 | qokeor 󿐝󿐔󿐢󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokchy 󿐝󿐔󿐢󿐌󿐏󿐗 qotody 󿐝󿐔󿐣󿐔󿐉󿐗 |  
+| f49r.16 | qocho 󿐝󿐔󿐌󿐏󿐔 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dchey 󿐉󿐌󿐏󿐆󿐗 qotchody 󿐝󿐔󿐣󿐌󿐏󿐔󿐉󿐗 |  
+| f49r.19 | dcheo 󿐉󿐌󿐏󿐆󿐔 r 󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | keolchey 󿐢󿐆󿐔󿐚󿐌󿐏󿐆󿐗 chokchol 󿐌󿐏󿐔󿐢󿐌󿐏󿐔󿐚 chokan 󿐌󿐏󿐔󿐢󿐐󿐁 |  
+| f49v.52 | ykchokeo 󿐗󿐢󿐌󿐏󿐔󿐢󿐆󿐔 r 󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f50v.2 | chdy 󿐌󿐏󿐉󿐗 oky 󿐔󿐢󿐗 keody 󿐢󿐆󿐔󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okain 󿐔󿐢󿐐󿐀󿐁 |  
+| f52r.8 | or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dor 󿐉󿐔󿐃 shey 󿐊󿐏󿐆󿐗 kom 󿐢󿐔󿐄 |  
+| f52r.8 | shey 󿐊󿐏󿐆󿐗 kom 󿐢󿐔󿐄 s 󿐊 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dchom 󿐉󿐌󿐏󿐔󿐄 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f54r.7 | ksheody 󿐢󿐊󿐏󿐆󿐔󿐉󿐗 sho 󿐊󿐏󿐔 or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chety 󿐌󿐏󿐆󿐣󿐗 sol 󿐊󿐔󿐚 desh 󿐉󿐆󿐊󿐏 |  
+| f58r.9 | sholaiin 󿐊󿐏󿐔󿐚󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | yteodaiin 󿐗󿐣󿐆󿐔󿐉󿐐󿐀󿐀󿐁 qoar 󿐝󿐔󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 |  
+| f67r1.4 | s 󿐊 o 󿐔 ar 󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dair 󿐉󿐐󿐀󿐃 cthey 󿐌󿐣󿐏󿐆󿐗 |  
+| f67v1.22 | opcheey 󿐔󿐡󿐌󿐏󿐆󿐆󿐗 chso 󿐌󿐏󿐊󿐔 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chedaly 󿐌󿐏󿐆󿐉󿐐󿐚󿐗 |  
+| f68r1.2 | tochso 󿐣󿐔󿐌󿐏󿐊󿐔 otchl 󿐔󿐣󿐌󿐏󿐚 qokeeedy 󿐝󿐔󿐢󿐆󿐆󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | cheeteey 󿐌󿐏󿐆󿐆󿐣󿐆󿐆󿐗 yteody 󿐗󿐣󿐆󿐔󿐉󿐗 chpor 󿐌󿐏󿐡󿐔󿐃 |  
+| f69v.2 | dal 󿐉󿐐󿐚 ykady 󿐗󿐢󿐐󿐉󿐗 iokeeor 󿐀󿐔󿐢󿐆󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | choly 󿐌󿐏󿐔󿐚󿐗 ykeeal 󿐗󿐢󿐆󿐆󿐐󿐚 cheo 󿐌󿐏󿐆󿐔 |  
+| f70r2.2 | dair 󿐉󿐐󿐀󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | s 󿐊 cheotey 󿐌󿐏󿐆󿐔󿐣󿐆󿐗 dshy 󿐉󿐊󿐏󿐗 |  
+| f70r2.10 | chol 󿐌󿐏󿐔󿐚 kshody 󿐢󿐊󿐏󿐔󿐉󿐗 tol 󿐣󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okal 󿐔󿐢󿐐󿐚 |  
+| f70r2.16 | ykees 󿐗󿐢󿐆󿐆󿐊 aiir 󿐐󿐀󿐀󿐃 dl 󿐉󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | skeeod 󿐊󿐢󿐆󿐆󿐔󿐉 oteeodar 󿐔󿐣󿐆󿐆󿐔󿐉󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 |  
+| f70v1.1 | s 󿐊 air 󿐐󿐀󿐃 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | oteo 󿐔󿐣󿐆󿐔 chy 󿐌󿐏󿐗 daiir 󿐉󿐐󿐀󿐀󿐃 |  
+| f71v.12 | ar 󿐐󿐃 aly 󿐐󿐚󿐗 okeo 󿐔󿐢󿐆󿐔 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | otal 󿐔󿐣󿐐󿐚 al 󿐐󿐚 shldy 󿐊󿐏󿐚󿐉󿐗 |  
+| f72r3.1 | os 󿐔󿐊 oiin 󿐔󿐀󿐀󿐁 okeeey 󿐔󿐢󿐆󿐆󿐆󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | ches 󿐌󿐏󿐆󿐊 okeody 󿐔󿐢󿐆󿐔󿐉󿐗 chealdy 󿐌󿐏󿐆󿐐󿐚󿐉󿐗 |  
+| f72v3.1 | okechedy 󿐔󿐢󿐆󿐌󿐏󿐆󿐉󿐗 otechol 󿐔󿐣󿐆󿐌󿐏󿐔󿐚 cheor 󿐌󿐏󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 oyteeedar 󿐔󿐗󿐣󿐆󿐆󿐆󿐉󿐐󿐃 shecthy 󿐊󿐏󿐆󿐌󿐣󿐏󿐗 |  
+| f72v2.1 | okedy 󿐔󿐢󿐆󿐉󿐗 sheos 󿐊󿐏󿐆󿐔󿐊 okeeor 󿐔󿐢󿐆󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okeey 󿐔󿐢󿐆󿐆󿐗 teey 󿐣󿐆󿐆󿐗 cheeey 󿐌󿐏󿐆󿐆󿐆󿐗 |  
+| f73r.22 | daiin 󿐉󿐐󿐀󿐀󿐁 qocheey 󿐝󿐔󿐌󿐏󿐆󿐆󿐗 s 󿐊 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dal 󿐉󿐐󿐚 cheesy 󿐌󿐏󿐆󿐆󿐊󿐗 |  
+| f75r.12 | shey 󿐊󿐏󿐆󿐗 r 󿐃 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | shey 󿐊󿐏󿐆󿐗 dy 󿐉󿐗 olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 |  
+| f75v.40 | qol 󿐝󿐔󿐚 ol 󿐔󿐚 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dol 󿐉󿐔󿐚 ol 󿐔󿐚 sheey 󿐊󿐏󿐆󿐆󿐗 |  
+| f75v.41 | shey 󿐊󿐏󿐆󿐗 qoky 󿐝󿐔󿐢󿐗 qol 󿐝󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chl 󿐌󿐏󿐚 or 󿐔󿐃 sheolo 󿐊󿐏󿐆󿐔󿐚󿐔 |  
+| f76v.9 | sheor 󿐊󿐏󿐆󿐔󿐃 chey 󿐌󿐏󿐆󿐗 ral 󿐃󿐐󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | r 󿐃 al 󿐐󿐚 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 |  
+| f77r.22 | oin 󿐔󿐀󿐁 chy 󿐌󿐏󿐗 chedaiin 󿐌󿐏󿐆󿐉󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okedy 󿐔󿐢󿐆󿐉󿐗 qoky 󿐝󿐔󿐢󿐗 |  
+| f77r.32 | cheol 󿐌󿐏󿐆󿐔󿐚 ol 󿐔󿐚 chealor 󿐌󿐏󿐆󿐐󿐚󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qeteiiin 󿐝󿐆󿐣󿐆󿐀󿐀󿐀󿐁 dary 󿐉󿐐󿐃󿐗 |  
+| f77r.37 | qoteedy 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 |  
+| f77r.39 | olaiin 󿐔󿐚󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | sheckhey 󿐊󿐏󿐆󿐌󿐢󿐏󿐆󿐗 lsheey 󿐚󿐊󿐏󿐆󿐆󿐗 qykaiin 󿐝󿐗󿐢󿐐󿐀󿐀󿐁 |  
+| f77r.44 | qol 󿐝󿐔󿐚 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 qokear 󿐝󿐔󿐢󿐆󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | loly 󿐚󿐔󿐚󿐗 dy 󿐉󿐗 |  
+| f77v.14 | lchey 󿐚󿐌󿐏󿐆󿐗 qedy 󿐝󿐆󿐉󿐗 or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qol 󿐝󿐔󿐚 rar 󿐃󿐐󿐃 ar 󿐐󿐃 |  
+| f77v.37 | qotar 󿐝󿐔󿐣󿐐󿐃 sarolsheedy 󿐊󿐐󿐃󿐔󿐚󿐊󿐏󿐆󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | roiin 󿐃󿐔󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 |  
+| f77v.40 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 rol 󿐃󿐔󿐚 chdor 󿐌󿐏󿐉󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 saiin 󿐊󿐐󿐀󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 |  
+| f78v.6 | ety 󿐆󿐣󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | ykeey 󿐗󿐢󿐆󿐆󿐗 lchey 󿐚󿐌󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 |  
+| f78v.15 |  | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qolchedy 󿐝󿐔󿐚󿐌󿐏󿐆󿐉󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 or 󿐔󿐃 |  
+| f79r.7 | shey 󿐊󿐏󿐆󿐗 qokl 󿐝󿐔󿐢󿐚 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 qoty 󿐝󿐔󿐣󿐗 |  
+| f79r.14 | checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 qotal 󿐝󿐔󿐣󿐐󿐚 qol 󿐝󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chey 󿐌󿐏󿐆󿐗 dain 󿐉󿐐󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 |  
+| f79r.19 | sol 󿐊󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chol 󿐌󿐏󿐔󿐚 sain 󿐊󿐐󿐀󿐁 oral 󿐔󿐃󿐐󿐚 |  
+| f79r.27 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 sheey 󿐊󿐏󿐆󿐆󿐗 kas 󿐢󿐐󿐊 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | olkaiin 󿐔󿐚󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 ory 󿐔󿐃󿐗 |  
+| f79r.36 | sol 󿐊󿐔󿐚 sheeol 󿐊󿐏󿐆󿐆󿐔󿐚 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | os 󿐔󿐊 sheky 󿐊󿐏󿐆󿐢󿐗 sheol 󿐊󿐏󿐆󿐔󿐚 |  
+| f79v.35 | qor 󿐝󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | kain 󿐢󿐐󿐀󿐁 chl 󿐌󿐏󿐚 ol 󿐔󿐚 |  
+| f80r.46 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | olkain 󿐔󿐚󿐢󿐐󿐀󿐁 shedy 󿐊󿐏󿐆󿐉󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 |  
+| f80r.47 | efaloir 󿐆󿐠󿐐󿐚󿐔󿐀󿐃 okain 󿐔󿐢󿐐󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | kaiin 󿐢󿐐󿐀󿐀󿐁 ylor 󿐗󿐚󿐔󿐃 olkeey 󿐔󿐚󿐢󿐆󿐆󿐗 |  
+| f80r.48 | sal 󿐊󿐐󿐚 shy 󿐊󿐏󿐗 loiin 󿐚󿐔󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qotl 󿐝󿐔󿐣󿐚 shety 󿐊󿐏󿐆󿐣󿐗 sheoky 󿐊󿐏󿐆󿐔󿐢󿐗 |  
+| f80r.48 | shety 󿐊󿐏󿐆󿐣󿐗 sheoky 󿐊󿐏󿐆󿐔󿐢󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | ram 󿐃󿐐󿐄 |  
+| f80v.20 | ysheeyqorar 󿐗󿐊󿐏󿐆󿐆󿐗󿐝󿐔󿐃󿐐󿐃 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f80v.25 | lshedy 󿐚󿐊󿐏󿐆󿐉󿐗 qoty 󿐝󿐔󿐣󿐗 olol 󿐔󿐚󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokain 󿐝󿐔󿐢󿐐󿐀󿐁 okalchy 󿐔󿐢󿐐󿐚󿐌󿐏󿐗 tal 󿐣󿐐󿐚 |  
+| f81r.10 | chol 󿐌󿐏󿐔󿐚 dain 󿐉󿐐󿐀󿐁 otedy 󿐔󿐣󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 ly 󿐚󿐗 |  
+| f81v.22 | qokal 󿐝󿐔󿐢󿐐󿐚 qol 󿐝󿐔󿐚 oiin 󿐔󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dal 󿐉󿐐󿐚 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 |  
+| f82r.1 | daiin 󿐉󿐐󿐀󿐀󿐁 shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 okeeor 󿐔󿐢󿐆󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 shey 󿐊󿐏󿐆󿐗 |  
+| f82r.7 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qoky 󿐝󿐔󿐢󿐗 ls 󿐚󿐊 | **cheey** 󿐌󿐏󿐆󿐆󿐗 |  |  
+| f82r.8 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 lcho 󿐚󿐌󿐏󿐔 r 󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 qotal 󿐝󿐔󿐣󿐐󿐚 chedy 󿐌󿐏󿐆󿐉󿐗 |  
+| f82r.13 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 qotedy 󿐝󿐔󿐣󿐆󿐉󿐗 chedar 󿐌󿐏󿐆󿐉󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lchey 󿐚󿐌󿐏󿐆󿐗 solarol 󿐊󿐔󿐚󿐐󿐃󿐔󿐚 |  
+| f82r.16 | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | r 󿐃 or 󿐔󿐃 ol 󿐔󿐚 |  
+| f82r.23 |  | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qcthey 󿐝󿐌󿐣󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 lcheey 󿐚󿐌󿐏󿐆󿐆󿐗 |  
+| f82r.29 | d 󿐉 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 |  
+| f82v.14 | lchey 󿐚󿐌󿐏󿐆󿐗 rol 󿐃󿐔󿐚 rol 󿐃󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | s 󿐊 ain 󿐐󿐀󿐁 shey 󿐊󿐏󿐆󿐗 |  
+| f82v.16 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 lchey 󿐚󿐌󿐏󿐆󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | raiin 󿐃󿐐󿐀󿐀󿐁 shes 󿐊󿐏󿐆󿐊 qokchey 󿐝󿐔󿐢󿐌󿐏󿐆󿐗 |  
+| f83r.2 | sol 󿐊󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shol 󿐊󿐏󿐔󿐚 lchs 󿐚󿐌󿐏󿐊 |  
+| f83r.29 | salchedy 󿐊󿐐󿐚󿐌󿐏󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qody 󿐝󿐔󿐉󿐗 kesd 󿐢󿐆󿐊󿐉 oldy 󿐔󿐚󿐉󿐗 |  
+| f83v.12 | shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 qoeeo 󿐝󿐔󿐆󿐆󿐔 lldar 󿐚󿐚󿐉󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qoal 󿐝󿐔󿐐󿐚 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 olkar 󿐔󿐚󿐢󿐐󿐃 |  
+| f84v.11 | chedy 󿐌󿐏󿐆󿐉󿐗 qoeedy 󿐝󿐔󿐆󿐆󿐉󿐗 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 chckhedy 󿐌󿐏󿐌󿐢󿐏󿐆󿐉󿐗 dain 󿐉󿐐󿐀󿐁 |  
+| f84v.24 | y 󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 olkain 󿐔󿐚󿐢󿐐󿐀󿐁 olchey 󿐔󿐚󿐌󿐏󿐆󿐗 |  
+| f85r1.2 | yoiin 󿐗󿐔󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qocthdy 󿐝󿐔󿐌󿐣󿐏󿐉󿐗 otedy 󿐔󿐣󿐆󿐉󿐗 dol 󿐉󿐔󿐚 |  
+| f85r1.16 | qokar 󿐝󿐔󿐢󿐐󿐃 okar 󿐔󿐢󿐐󿐃 y 󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 |  |  
+| f85r1.29 | keeody 󿐢󿐆󿐆󿐔󿐉󿐗 or 󿐔󿐃 s 󿐊 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokchdy 󿐝󿐔󿐢󿐌󿐏󿐉󿐗 qotol 󿐝󿐔󿐣󿐔󿐚 okar 󿐔󿐢󿐐󿐃 |  
+| f86v5.14 | ar 󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 qokeeey 󿐝󿐔󿐢󿐆󿐆󿐆󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 ykar 󿐗󿐢󿐐󿐃 acthy 󿐐󿐌󿐣󿐏󿐗 |  
+| f86v5.23 | chokar 󿐌󿐏󿐔󿐢󿐐󿐃 sheol 󿐊󿐏󿐆󿐔󿐚 qokar 󿐝󿐔󿐢󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | or 󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 ody 󿐔󿐉󿐗 |  
+| f86v3.30 | yteey 󿐗󿐣󿐆󿐆󿐗 chdal 󿐌󿐏󿐉󿐐󿐚 or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f88r.27 | qokol 󿐝󿐔󿐢󿐔󿐚 qokol 󿐝󿐔󿐢󿐔󿐚 chol 󿐌󿐏󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | or 󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 oldal 󿐔󿐚󿐉󿐐󿐚 |  
+| f89r2.23 | ykeody 󿐗󿐢󿐆󿐔󿐉󿐗 okeeey 󿐔󿐢󿐆󿐆󿐆󿐗 as 󿐐󿐊 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okeol 󿐔󿐢󿐆󿐔󿐚 cheo 󿐌󿐏󿐆󿐔 cheky 󿐌󿐏󿐆󿐢󿐗 |  
+| f89r2.24 | ky 󿐢󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 saiin 󿐊󿐐󿐀󿐀󿐁 oteos 󿐔󿐣󿐆󿐔󿐊 |  
+| f89r2.26 | sorcheey 󿐊󿐔󿐃󿐌󿐏󿐆󿐆󿐗 dol 󿐉󿐔󿐚 cheor 󿐌󿐏󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | keey 󿐢󿐆󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f89r2.27 | okeoy 󿐔󿐢󿐆󿐔󿐗 qoeey 󿐝󿐔󿐆󿐆󿐗 cheor 󿐌󿐏󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 cheal 󿐌󿐏󿐆󿐐󿐚 s 󿐊 |  
+| f89v1.7 | qokey 󿐝󿐔󿐢󿐆󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | ctho 󿐌󿐣󿐏󿐔 dy 󿐉󿐗 qoor 󿐝󿐔󿐔󿐃 |  
+| f90r2.2 | s 󿐊 ykeeody 󿐗󿐢󿐆󿐆󿐔󿐉󿐗 s 󿐊 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chos 󿐌󿐏󿐔󿐊 ckhs 󿐌󿐢󿐏󿐊 |  
+| f90v2.2 | podchey 󿐡󿐔󿐉󿐌󿐏󿐆󿐗 ctheod 󿐌󿐣󿐏󿐆󿐔󿐉 ikheeos 󿐀󿐢󿐏󿐆󿐆󿐔󿐊 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | ykeey 󿐗󿐢󿐆󿐆󿐗 s 󿐊 ois 󿐔󿐀󿐊 |  
+| f90v1.3 | sol 󿐊󿐔󿐚 yteey 󿐗󿐣󿐆󿐆󿐗 or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | tey 󿐣󿐆󿐗 |  
+| f94v.10 | ol 󿐔󿐚 air 󿐐󿐀󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okchaiin 󿐔󿐢󿐌󿐏󿐐󿐀󿐀󿐁 shy 󿐊󿐏󿐗 tararain 󿐣󿐐󿐃󿐐󿐃󿐐󿐀󿐁 |  
+| f99r.18 | qokeor 󿐝󿐔󿐢󿐆󿐔󿐃 chol 󿐌󿐏󿐔󿐚 ykol 󿐗󿐢󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chody 󿐌󿐏󿐔󿐉󿐗 ckhol 󿐌󿐢󿐏󿐔󿐚 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f99v.38 | ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 okeol 󿐔󿐢󿐆󿐔󿐚 okeol 󿐔󿐢󿐆󿐔󿐚 |  
+| f100v.15 | sor 󿐊󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dair 󿐉󿐐󿐀󿐃 ol 󿐔󿐚 cheol 󿐌󿐏󿐆󿐔󿐚 |  
+| f100v.15 | cheol 󿐌󿐏󿐆󿐔󿐚 qoolkeey 󿐝󿐔󿐔󿐚󿐢󿐆󿐆󿐗 chol 󿐌󿐏󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeol 󿐝󿐔󿐢󿐆󿐔󿐚 chotol 󿐌󿐏󿐔󿐣󿐔󿐚 s 󿐊 |  
+| f101r.1 | checkhey 󿐌󿐏󿐆󿐌󿐢󿐏󿐆󿐗 cpheocthy 󿐌󿐡󿐏󿐆󿐔󿐌󿐣󿐏󿐗 ykchy 󿐗󿐢󿐌󿐏󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chekeey 󿐌󿐏󿐆󿐢󿐆󿐆󿐗 dal 󿐉󿐐󿐚 chey 󿐌󿐏󿐆󿐗 |  
+| f101v.20 | qokol 󿐝󿐔󿐢󿐔󿐚 etol 󿐆󿐣󿐔󿐚 qoor 󿐝󿐔󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qykeod 󿐝󿐗󿐢󿐆󿐔󿐉 oeeo 󿐔󿐆󿐆󿐔 r 󿐃 |  
+| f101v.24 | ctheey 󿐌󿐣󿐏󿐆󿐆󿐗 daiindaiin 󿐉󿐐󿐀󿐀󿐁󿐉󿐐󿐀󿐀󿐁 cheeody 󿐌󿐏󿐆󿐆󿐔󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | keo 󿐢󿐆󿐔 cheol 󿐌󿐏󿐆󿐔󿐚 daiiin 󿐉󿐐󿐀󿐀󿐀󿐁 |  
+| f101v.26 | cheor 󿐌󿐏󿐆󿐔󿐃 okeo 󿐔󿐢󿐆󿐔 oiin 󿐔󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | cthey 󿐌󿐣󿐏󿐆󿐗 ory 󿐔󿐃󿐗 ctheey 󿐌󿐣󿐏󿐆󿐆󿐗 |  
+| f102r2.2 | lsais 󿐚󿐊󿐐󿐀󿐊 azg 󿐐󿐞󿐋 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | cfhey 󿐌󿐠󿐏󿐆󿐗 por 󿐡󿐔󿐃 aiin 󿐐󿐀󿐀󿐁 |  
+| f102v2.36 | okeeor 󿐔󿐢󿐆󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okeey 󿐔󿐢󿐆󿐆󿐗 sor 󿐊󿐔󿐃 eeey 󿐆󿐆󿐆󿐗 |  
+| f102v2.38 | dar 󿐉󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | ckheey 󿐌󿐢󿐏󿐆󿐆󿐗 qokeor 󿐝󿐔󿐢󿐆󿐔󿐃 okey 󿐔󿐢󿐆󿐗 |  
+| f102v1.13 | daiin 󿐉󿐐󿐀󿐀󿐁 qokar 󿐝󿐔󿐢󿐐󿐃 oaiin 󿐔󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | saiim 󿐊󿐐󿐀󿐀󿐄 |  
+| f103r.16 | dshol 󿐉󿐊󿐏󿐔󿐚 sholkar 󿐊󿐏󿐔󿐚󿐢󿐐󿐃 shdaiin 󿐊󿐏󿐉󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | rar 󿐃󿐐󿐃 okeey 󿐔󿐢󿐆󿐆󿐗 shcfhedy 󿐊󿐏󿐌󿐠󿐏󿐆󿐉󿐗 |  
+| f103r.28 | otain 󿐔󿐣󿐐󿐀󿐁 ain 󿐐󿐀󿐁 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lkeedy 󿐚󿐢󿐆󿐆󿐉󿐗 |  
+| f103r.50 | l 󿐚 shey 󿐊󿐏󿐆󿐗 qol 󿐝󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chey 󿐌󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 |  
+| f103r.50 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qotain 󿐝󿐔󿐣󿐐󿐀󿐁 |  
+| f103v.4 | y 󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 lkees 󿐚󿐢󿐆󿐆󿐊 |  
+| f103v.10 | or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeeshy 󿐝󿐔󿐢󿐆󿐆󿐊󿐏󿐗 okeey 󿐔󿐢󿐆󿐆󿐗 loiin 󿐚󿐔󿐀󿐀󿐁 |  
+| f103v.13 | dain 󿐉󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | olshy 󿐔󿐚󿐊󿐏󿐗 otey 󿐔󿐣󿐆󿐗 olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 |  
+| f103v.23 | ycheody 󿐗󿐌󿐏󿐆󿐔󿐉󿐗 l 󿐚 ar 󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | or 󿐔󿐃 aiiin 󿐐󿐀󿐀󿐀󿐁 oteey 󿐔󿐣󿐆󿐆󿐗 |  
+| f103v.45 | okey 󿐔󿐢󿐆󿐗 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lcheey 󿐚󿐌󿐏󿐆󿐆󿐗 lkain 󿐚󿐢󿐐󿐀󿐁 shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 |  
+| f104r.11 | qokair 󿐝󿐔󿐢󿐐󿐀󿐃 otoly 󿐔󿐣󿐔󿐚󿐗 shodar 󿐊󿐏󿐔󿐉󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okar 󿐔󿐢󿐐󿐃 olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗 |  
+| f104r.44 | okcheochy 󿐔󿐢󿐌󿐏󿐆󿐔󿐌󿐏󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qoeedaiin 󿐝󿐔󿐆󿐆󿐉󿐐󿐀󿐀󿐁 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 ar 󿐐󿐃 |  
+| f104v.7 | o 󿐔 scheo 󿐊󿐌󿐏󿐆󿐔 lchody 󿐚󿐌󿐏󿐔󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qocky 󿐝󿐔󿐌󿐢󿐗 cheo 󿐌󿐏󿐆󿐔 ain 󿐐󿐀󿐁 |  
+| f104v.17 | ycheechy 󿐗󿐌󿐏󿐆󿐆󿐌󿐏󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | cheos 󿐌󿐏󿐆󿐔󿐊 ais 󿐐󿐀󿐊 otkchedy 󿐔󿐣󿐢󿐌󿐏󿐆󿐉󿐗 |  
+| f104v.25 | ar 󿐐󿐃 chcthy 󿐌󿐏󿐌󿐣󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | sair 󿐊󿐐󿐀󿐃 ol 󿐔󿐚 aiin 󿐐󿐀󿐀󿐁 |  
+| f104v.31 | sheody 󿐊󿐏󿐆󿐔󿐉󿐗 qokair 󿐝󿐔󿐢󿐐󿐀󿐃 qoeey 󿐝󿐔󿐆󿐆󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lkeedy 󿐚󿐢󿐆󿐆󿐉󿐗 |  
+| f104v.33 | ykeey 󿐗󿐢󿐆󿐆󿐗 kaiin 󿐢󿐐󿐀󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | or 󿐔󿐃 ol 󿐔󿐚 ar 󿐐󿐃 |  
+| f104v.39 | lkeey 󿐚󿐢󿐆󿐆󿐗 roiir 󿐃󿐔󿐀󿐀󿐃 shey 󿐊󿐏󿐆󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | kar 󿐢󿐐󿐃 ar 󿐐󿐃 lkchs 󿐚󿐢󿐌󿐏󿐊 |  
+| f105r.2 | dshees 󿐉󿐊󿐏󿐆󿐆󿐊 yey 󿐗󿐆󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | raiin 󿐃󿐐󿐀󿐀󿐁 otchdy 󿐔󿐣󿐌󿐏󿐉󿐗 qodor 󿐝󿐔󿐉󿐔󿐃 |  
+| f105r.2 | qodor 󿐝󿐔󿐉󿐔󿐃 ches 󿐌󿐏󿐆󿐊 or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okees 󿐔󿐢󿐆󿐆󿐊 odar 󿐔󿐉󿐐󿐃 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 |  
+| f105v.16 | daiin 󿐉󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dal 󿐉󿐐󿐚 chl 󿐌󿐏󿐚 okair 󿐔󿐢󿐐󿐀󿐃 |  
+| f105v.22 | chedal 󿐌󿐏󿐆󿐉󿐐󿐚 air 󿐐󿐀󿐃 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 |  |  
+| f105v.30 | dchedy 󿐉󿐌󿐏󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokor 󿐝󿐔󿐢󿐔󿐃 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 otair 󿐔󿐣󿐐󿐀󿐃 |  
+| f106r.20 | ytaiin 󿐗󿐣󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 shaiin 󿐊󿐏󿐐󿐀󿐀󿐁 qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 |  
+| f106r.39 | cheody 󿐌󿐏󿐆󿐔󿐉󿐗 laiiin 󿐚󿐐󿐀󿐀󿐀󿐁 chekol 󿐌󿐏󿐆󿐢󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okchar 󿐔󿐢󿐌󿐏󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 aloal 󿐐󿐚󿐔󿐐󿐚 |  
+| f106v.41 | otedy 󿐔󿐣󿐆󿐉󿐗 qoar 󿐝󿐔󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | kaiin 󿐢󿐐󿐀󿐀󿐁 qokeeody 󿐝󿐔󿐢󿐆󿐆󿐔󿐉󿐗 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f107r.26 | ol 󿐔󿐚 cheor 󿐌󿐏󿐆󿐔󿐃 shey 󿐊󿐏󿐆󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | olcheol 󿐔󿐚󿐌󿐏󿐆󿐔󿐚 kaiin 󿐢󿐐󿐀󿐀󿐁 otair 󿐔󿐣󿐐󿐀󿐃 |  
+| f107r.28 | cholor 󿐌󿐏󿐔󿐚󿐔󿐃 sheees 󿐊󿐏󿐆󿐆󿐆󿐊 aiin 󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | otchy 󿐔󿐣󿐌󿐏󿐗 lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁 ykaiin 󿐗󿐢󿐐󿐀󿐀󿐁 |  
+| f107r.46 | sar 󿐊󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qodaiin 󿐝󿐔󿐉󿐐󿐀󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 ol 󿐔󿐚 |  
+| f107r.47 | okain 󿐔󿐢󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lol 󿐚󿐔󿐚 loeey 󿐚󿐔󿐆󿐆󿐗 oiinal 󿐔󿐀󿐀󿐁󿐐󿐚 |  
+| f107r.51 | ain 󿐐󿐀󿐁 chol 󿐌󿐏󿐔󿐚 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | otal 󿐔󿐣󿐐󿐚 otal 󿐔󿐣󿐐󿐚 ol 󿐔󿐚 |  
+| f107v.1 | chey 󿐌󿐏󿐆󿐗 chody 󿐌󿐏󿐔󿐉󿐗 otal 󿐔󿐣󿐐󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 |  |  
+| f107v.27 | taraiin 󿐣󿐐󿐃󿐐󿐀󿐀󿐁 sho 󿐊󿐏󿐔 qokor 󿐝󿐔󿐢󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokam 󿐝󿐔󿐢󿐐󿐄 |  
+| f107v.41 | keey 󿐢󿐆󿐆󿐗 okeeo 󿐔󿐢󿐆󿐆󿐔 l 󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokchey 󿐝󿐔󿐢󿐌󿐏󿐆󿐗 oteey 󿐔󿐣󿐆󿐆󿐗 lkeeo 󿐚󿐢󿐆󿐆󿐔 |  
+| f107v.47 | y 󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 okeoteey 󿐔󿐢󿐆󿐔󿐣󿐆󿐆󿐗 qokey 󿐝󿐔󿐢󿐆󿐗 |  
+| f107v.49 | chey 󿐌󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 y 󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | dy 󿐉󿐗 qoy 󿐝󿐔󿐗 |  
+| f108r.15 | orain 󿐔󿐃󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chey 󿐌󿐏󿐆󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 |  
+| f108r.46 | okedy 󿐔󿐢󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 cheodar 󿐌󿐏󿐆󿐔󿐉󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 al 󿐐󿐚 |  
+| f108v.10 | ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | leedaiin 󿐚󿐆󿐆󿐉󿐐󿐀󿐀󿐁 shckhaiin 󿐊󿐏󿐌󿐢󿐏󿐐󿐀󿐀󿐁 okeal 󿐔󿐢󿐆󿐐󿐚 |  
+| f108v.18 | qoeedy 󿐝󿐔󿐆󿐆󿐉󿐗 lo 󿐚󿐔 rair 󿐃󿐐󿐀󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | ol 󿐔󿐚 l 󿐚 s 󿐊 |  
+| f108v.25 | ctheo 󿐌󿐣󿐏󿐆󿐔 r 󿐃 aiin 󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 qokeeaiin 󿐝󿐔󿐢󿐆󿐆󿐐󿐀󿐀󿐁 al 󿐐󿐚 |  
+| f108v.49 | saiin 󿐊󿐐󿐀󿐀󿐁 okain 󿐔󿐢󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁 cheal 󿐌󿐏󿐆󿐐󿐚 cheol 󿐌󿐏󿐆󿐔󿐚 |  
+| f111v.21 | qol 󿐝󿐔󿐚 rar 󿐃󿐐󿐃 ain 󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lkeey 󿐚󿐢󿐆󿐆󿐗 lkain 󿐚󿐢󿐐󿐀󿐁 cheokain 󿐌󿐏󿐆󿐔󿐢󿐐󿐀󿐁 |  
+| f111v.32 | okain 󿐔󿐢󿐐󿐀󿐁 chey 󿐌󿐏󿐆󿐗 l 󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | charan 󿐌󿐏󿐐󿐃󿐐󿐁 |  
+| f111v.47 | sain 󿐊󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 cheytain 󿐌󿐏󿐆󿐗󿐣󿐐󿐀󿐁 olain 󿐔󿐚󿐐󿐀󿐁 |  
+| f111v.48 | psalar 󿐡󿐊󿐐󿐚󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qekal 󿐝󿐆󿐢󿐐󿐚 cheykaiin 󿐌󿐏󿐆󿐗󿐢󿐐󿐀󿐀󿐁 tain 󿐣󿐐󿐀󿐁 |  
+| f111v.49 | soiry 󿐊󿐔󿐀󿐃󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | chkain 󿐌󿐏󿐢󿐐󿐀󿐁 chal 󿐌󿐏󿐐󿐚 lor 󿐚󿐔󿐃 |  
+| f112r.3 | or 󿐔󿐃 chedar 󿐌󿐏󿐆󿐉󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 |  
+| f112r.17 | qoeeear 󿐝󿐔󿐆󿐆󿐆󿐐󿐃 she 󿐊󿐏󿐆 olkeear 󿐔󿐚󿐢󿐆󿐆󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qor 󿐝󿐔󿐃 cheo 󿐌󿐏󿐆󿐔 ral 󿐃󿐐󿐚 |  
+| f112r.17 | qor 󿐝󿐔󿐃 cheo 󿐌󿐏󿐆󿐔 ral 󿐃󿐐󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokey 󿐝󿐔󿐢󿐆󿐗 teey 󿐣󿐆󿐆󿐗 am 󿐐󿐄 |  
+| f112r.41 | yshesy 󿐗󿐊󿐏󿐆󿐊󿐗 alain 󿐐󿐚󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okchey 󿐔󿐢󿐌󿐏󿐆󿐗 qokchy 󿐝󿐔󿐢󿐌󿐏󿐗 okchaiin 󿐔󿐢󿐌󿐏󿐐󿐀󿐀󿐁 |  
+| f112v.25 | qokeeey 󿐝󿐔󿐢󿐆󿐆󿐆󿐗 l 󿐚 keeedy 󿐢󿐆󿐆󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lor 󿐚󿐔󿐃 eeedy 󿐆󿐆󿐆󿐉󿐗 qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 |  
+| f113r.6 | sor 󿐊󿐔󿐃 cheo 󿐌󿐏󿐆󿐔 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | oteeos 󿐔󿐣󿐆󿐆󿐔󿐊 aiin 󿐐󿐀󿐀󿐁 otain 󿐔󿐣󿐐󿐀󿐁 |  
+| f113r.40 | tarar 󿐣󿐐󿐃󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | cheokeol 󿐌󿐏󿐆󿐔󿐢󿐆󿐔󿐚 chcheey 󿐌󿐏󿐌󿐏󿐆󿐆󿐗 cthes 󿐌󿐣󿐏󿐆󿐊 |  
+| f113r.41 | dsheo 󿐉󿐊󿐏󿐆󿐔 oin 󿐔󿐀󿐁 okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | taiin 󿐣󿐐󿐀󿐀󿐁 lkeechey 󿐚󿐢󿐆󿐆󿐌󿐏󿐆󿐗 okain 󿐔󿐢󿐐󿐀󿐁 |  
+| f113v.11 | orsheor 󿐔󿐃󿐊󿐏󿐆󿐔󿐃 oteeo 󿐔󿐣󿐆󿐆󿐔 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | olkeey 󿐔󿐚󿐢󿐆󿐆󿐗 otal 󿐔󿐣󿐐󿐚 chotair 󿐌󿐏󿐔󿐣󿐐󿐀󿐃 |  
+| f113v.15 | tchdy 󿐣󿐌󿐏󿐉󿐗 pcheol 󿐡󿐌󿐏󿐆󿐔󿐚 kcheor 󿐢󿐌󿐏󿐆󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokaram 󿐝󿐔󿐢󿐐󿐃󿐐󿐄 |  
+| f113v.46 | o 󿐔 lkaiin 󿐚󿐢󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lain 󿐚󿐐󿐀󿐁 al 󿐐󿐚 cheey 󿐌󿐏󿐆󿐆󿐗 |  
+| f113v.46 | cheey 󿐌󿐏󿐆󿐆󿐗 lain 󿐚󿐐󿐀󿐁 al 󿐐󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 |  |  
+| f113v.48 | y 󿐗 cheol 󿐌󿐏󿐆󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qol 󿐝󿐔󿐚 lsheedy 󿐚󿐊󿐏󿐆󿐆󿐉󿐗 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 |  
+| f114r.25 | chedy 󿐌󿐏󿐆󿐉󿐗 qoeey 󿐝󿐔󿐆󿐆󿐗 qokodaiin 󿐝󿐔󿐢󿐔󿐉󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | kais 󿐢󿐐󿐀󿐊 aiy 󿐐󿐀󿐗 okol 󿐔󿐢󿐔󿐚 |  
+| f114r.38 | qoeedy 󿐝󿐔󿐆󿐆󿐉󿐗 qokchedy 󿐝󿐔󿐢󿐌󿐏󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | raiin 󿐃󿐐󿐀󿐀󿐁 ar 󿐐󿐃 ain 󿐐󿐀󿐁 |  
+| f114r.41 | daiin 󿐉󿐐󿐀󿐀󿐁 sheody 󿐊󿐏󿐆󿐔󿐉󿐗 qoty 󿐝󿐔󿐣󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | taiin 󿐣󿐐󿐀󿐀󿐁 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 qokeeedy 󿐝󿐔󿐢󿐆󿐆󿐆󿐉󿐗 |  
+| f114r.44 | ydaiin 󿐗󿐉󿐐󿐀󿐀󿐁 chedy 󿐌󿐏󿐆󿐉󿐗 qoal 󿐝󿐔󿐐󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qokair 󿐝󿐔󿐢󿐐󿐀󿐃 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 chotal 󿐌󿐏󿐔󿐣󿐐󿐚 |  
+| f114v.7 | ytedshedy 󿐗󿐣󿐆󿐉󿐊󿐏󿐆󿐉󿐗 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 cheedar 󿐌󿐏󿐆󿐆󿐉󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | s 󿐊 aiin 󿐐󿐀󿐀󿐁 chedky 󿐌󿐏󿐆󿐉󿐢󿐗 |  
+| f114v.30 | y 󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qooeey 󿐝󿐔󿐔󿐆󿐆󿐗 qolcheey 󿐝󿐔󿐚󿐌󿐏󿐆󿐆󿐗 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 |  
+| f115r.14 | rcheeo 󿐃󿐌󿐏󿐆󿐆󿐔 qo 󿐝󿐔 lkain 󿐚󿐢󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | saiin 󿐊󿐐󿐀󿐀󿐁 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 tcheo 󿐣󿐌󿐏󿐆󿐔 |  
+| f115r.17 | qol 󿐝󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 daiin 󿐉󿐐󿐀󿐀󿐁 daiin 󿐉󿐐󿐀󿐀󿐁 |  
+| f115r.20 | chor 󿐌󿐏󿐔󿐃 al 󿐐󿐚 alor 󿐐󿐚󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qol 󿐝󿐔󿐚 keo 󿐢󿐆󿐔 r 󿐃 |  
+| f115r.24 | or 󿐔󿐃 ar 󿐐󿐃 aiin 󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okeeeo 󿐔󿐢󿐆󿐆󿐆󿐔 or 󿐔󿐃 chl 󿐌󿐏󿐚 |  
+| f115r.25 | y 󿐗 cheodain 󿐌󿐏󿐆󿐔󿐉󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qotchedy 󿐝󿐔󿐣󿐌󿐏󿐆󿐉󿐗 qokeeody 󿐝󿐔󿐢󿐆󿐆󿐔󿐉󿐗 choar 󿐌󿐏󿐔󿐐󿐃 |  
+| f115r.25 | qotchedy 󿐝󿐔󿐣󿐌󿐏󿐆󿐉󿐗 qokeeody 󿐝󿐔󿐢󿐆󿐆󿐔󿐉󿐗 choar 󿐌󿐏󿐔󿐐󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 |  |  
+| f115r.33 | y 󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 chokeeey 󿐌󿐏󿐔󿐢󿐆󿐆󿐆󿐗 chckhey 󿐌󿐏󿐌󿐢󿐏󿐆󿐗 |  
+| f115r.33 | chckhey 󿐌󿐏󿐌󿐢󿐏󿐆󿐗 qoky 󿐝󿐔󿐢󿐗 aiin 󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lkeedy 󿐚󿐢󿐆󿐆󿐉󿐗 okohy 󿐔󿐢󿐔󿐏󿐗 chokchaiin 󿐌󿐏󿐔󿐢󿐌󿐏󿐐󿐀󿐀󿐁 |  
+| f115r.36 | daiin 󿐉󿐐󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qoek 󿐝󿐔󿐆󿐢 chody 󿐌󿐏󿐔󿐉󿐗 qodain 󿐝󿐔󿐉󿐐󿐀󿐁 |  
+| f115v.27 | olain 󿐔󿐚󿐐󿐀󿐁 cheo 󿐌󿐏󿐆󿐔 lkain 󿐚󿐢󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qot 󿐝󿐔󿐣 cheody 󿐌󿐏󿐆󿐔󿐉󿐗 lor 󿐚󿐔󿐃 |  
+| f115v.32 | lkchdy 󿐚󿐢󿐌󿐏󿐉󿐗 chddy 󿐌󿐏󿐉󿐉󿐗 chcphedy 󿐌󿐏󿐌󿐡󿐏󿐆󿐉󿐗 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | teeodaiin 󿐣󿐆󿐆󿐔󿐉󿐐󿐀󿐀󿐁 |  
+| f116r.12 | cholches 󿐌󿐏󿐔󿐚󿐌󿐏󿐆󿐊 okain 󿐔󿐢󿐐󿐀󿐁 dain 󿐉󿐐󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | okeey 󿐔󿐢󿐆󿐆󿐗 otain 󿐔󿐣󿐐󿐀󿐁 olchdy 󿐔󿐚󿐌󿐏󿐉󿐗 |  
+| f116r.20 | chol 󿐌󿐏󿐔󿐚 keedy 󿐢󿐆󿐆󿐉󿐗 ol 󿐔󿐚 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | raiin 󿐃󿐐󿐀󿐀󿐁 y 󿐗 chedy 󿐌󿐏󿐆󿐉󿐗 |  
+| f116r.29 | cthan 󿐌󿐣󿐏󿐐󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lkeeal 󿐚󿐢󿐆󿐆󿐐󿐚 lshey 󿐚󿐊󿐏󿐆󿐗 chl 󿐌󿐏󿐚 |  
+| f116r.37 | l 󿐚 y 󿐗 oiin 󿐔󿐀󿐀󿐁 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | lkeey 󿐚󿐢󿐆󿐆󿐗 olkeey 󿐔󿐚󿐢󿐆󿐆󿐗 lchey 󿐚󿐌󿐏󿐆󿐗 |  
+| f116r.49 | chey 󿐌󿐏󿐆󿐗 qol 󿐝󿐔󿐚 or 󿐔󿐃 | **cheey** 󿐌󿐏󿐆󿐆󿐗 | qor 󿐝󿐔󿐃 arom 󿐐󿐃󿐔󿐄 ol 󿐔󿐚 |  

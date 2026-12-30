@@ -70,6 +70,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [commonest characters](theories/frequent_words.md): 一 = or (Dunhuang ʔir) or ol, 人 = daiin, 上 = shdy, 也/下 = ar by size; 不 missing  
 - [d = m?](theories/d_as_m.md): m alone unlikely (dam, shares, Dunhuang 'b); d = all nasals m n ɲ fits the 10.4 % share; m gives herbal words 味 名 無 目  
 - [kaiin = qian?](theories/kaiin_qian.md): k = plain affricate, so kaiin = 錢 (recipe weight), 煎 (decoct), 前, 根, 斤; the kaiin family leans to recipes; 千 = chaiin  
+- [shey qokain chckhy](theories/shey_qokain_decoct.md): 水煎/先煎 + 去 "decoct, remove (the dregs)", eight places in baths and recipes; collected, not tested; 千 = cheey weak  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
 ## Structure  
