@@ -284,3 +284,7 @@ All sign choices together, real sheets against every other pairing of the leaves
 
 ## Rare words that cut into two common ones (2026-12-30, probes/joined_syllables.py + .out)  
 Currier B, spellings joined: 745 of 1,870 rare words (40 %; made-up words 25 %; Chinese with one pair in ten words 74 to 95 %). Share of all words that are such pairs: last of a line 9.4 %, first 6.2 %, inside 2.8 %. A common word with one sign in front: 25 % of the rest (made-up 13 %). theories/joined_syllables.md.  
+
+## Order of the sheets and starts of the bath labels (2026-12-30)  
+- Way through the leans of the sheets (probes/page_habit.py): stars 19.6 against 24.1 stirred (none of 300), baths 17.6 against 19.3 (0.02). Table along the way: theories/original_order.md.  
+- 110 bath labels (probes/bath_label_places.py): d- at water 18 of 21, 0.03 as the best of 18 starts inside the pages.  

@@ -37,6 +37,13 @@ Viewer: local clone of Voynich Viewer (github.com/writtenbyalina/voynichviewer; 
 - whether bifolios were also flipped (Pelling: f84/f78 yes; Davis: extremely unlikely)  
 - untested: parchment DNA/thickness matching, text offsets under multispectral imaging (probably invisible)  
 
+## Order of the sheets by their spelling (user's choice "Order of the sheets", 2026-12-30, probes/page_habit.py)  
+All sign choices of each sheet; the shortest way from sheet to sheet, all orders tried. The way has no direction: either end may be the first sheet.  
+- (C) **Stars: 103|116 – 108|111 – 107|112 – 106|113 – 105|114 – 104|115.** The habit drifts, it does not jump about: 19.6 long, stirred at least 24.1 on average, none of 300 as short. The order of Davis & Layfield, read backwards, is place 2 of 360; it differs only in 104 and 105. The bound book is place 56.  
+- (C) Baths: 75|84 – 78|81 – 76|83 – 77|82 – 79|80, 17.6 long, 2 in 100 stirred as short. Pelling's order (from the pictures) is place 4 of 60, Davis & Layfield 25, the bound book 36.  
+- Along the star order: -ain of all -ain/-aiin 65, 56, 33, 22, 15, 33 %; ch of all ch/sh 53, 71, 82, 73, 85, 83 %; chedy of all chedy/cheody 97, 96, 90, 81, 86, 84 %.  
+- Davis & Layfield used the words of the pages, we the choices inside the words, but it is the same text: two methods, not two witnesses. Pelling's order from the pictures is a second witness.  
+
 ## Own negative  
 - Davis & Layfield's "inner faces of a bifolio are closest" is not reproduced with tf-idf cosine (z +0.2); even recto/verso of one leaf are not closer than random same-section pages (z −1.3): single herbal pages are dominated by their plant, so page-level adjacency is invisible to vocabulary (probe §2)  
 

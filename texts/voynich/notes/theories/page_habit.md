@@ -11,7 +11,16 @@ All sign choices taken together, page by page against the usual habit of each wo
 - (C) Every sheet is on the plus side: 103/116 +1.01, 104/115 +0.90, 108/111 +0.53, 105/114 +0.34, 106/113 +0.11, 107/112 +0.06; 79/80 +0.62, 77/82 +0.52, 75/84 +0.50, 78/81 +0.18, 76/83 +0.17.  
 - (C) f103 and f116 are the first and the last leaf of the quire, yet they lean alike most of all. Facing pages of different leaves hardly do (stars +1.2, baths 0.0 percent of a full match; the two leaves of a sheet +3.1 and +1.7; front and back of a leaf +3.5 and +2.0; other pages −0.9 and −0.6).  
 - (U) So the scribe filled a whole open sheet, all four pages, and then took the next. The text of one sheet belongs together; today's page order does not follow the writing. This fits the wrongly bound sheets (facts.md).  
-- Not decided: whether the sheet has its own spelling or its own subject.  
+
+### The two leaves share words too (user's choice "Read sheet by sheet", 2026-12-30)  
+After joining the spellings (k = t, ch = sh, l = r …) the two leaves still share their common words: stars 0.003, baths 0.003 of all pairings as good; rare words in the stars 0.002, in the baths 0.151. Exception: 107/112 shares nothing.  
+Words that live on one sheet (first leaf + second leaf, of all in that quire):  
+- 103/116: shey 󿐊󿐏󿐆󿐗 29 + 17 of 84, shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 9 + 6 of 21, okey 󿐔󿐢󿐆󿐗 7 + 2 of 15, otey 󿐔󿐣󿐆󿐗 6 + 3 of 15: the sheet of sh- and short -ey  
+- 108/111: okedy 󿐔󿐢󿐆󿐉󿐗 18 + 3 of 32, lkeedy 󿐚󿐢󿐆󿐆󿐉󿐗 6 + 12 of 30, cheal 󿐌󿐏󿐆󿐐󿐚 4 + 8 of 15: the sheet of lk-  
+- 104/115: qotchedy 󿐝󿐔󿐣󿐌󿐏󿐆󿐉󿐗 3 + 8 of 17, qotchy 󿐝󿐔󿐣󿐌󿐏󿐗 1 + 5 of 7: the sheet of qotch-  
+- 79/80: olkain 󿐔󿐚󿐢󿐐󿐀󿐁 2 + 12 of 26, qoty 󿐝󿐔󿐣󿐗 3 + 11 of 27, checthy 󿐌󿐏󿐆󿐌󿐣󿐏󿐗 1 + 8 of 17  
+- 75/84: okedy 󿐔󿐢󿐆󿐉󿐗 4 + 20 of 40, dar 󿐉󿐐󿐃 14 + 16 of 58  
+(U) These are mostly families of spelling, not single topic words. So more a manner of writing than a subject; not settled.  
 
 ## Where the habit changes  
 - (C) It fades, it does not jump. Stars, likeness of two words: same line 10.3, next line 10.0, 4–8 lines 7.7, 9 and more 3 to 4.5, back of the leaf 3.5. Baths: 5.8, 6.2, 5.2, 2.8 to 6.1, 2.0.  

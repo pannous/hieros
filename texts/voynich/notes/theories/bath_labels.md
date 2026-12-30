@@ -10,7 +10,20 @@ User's choice "Read all bath labels". By eye from the pictures (page cuts in pro
 - okain and okaiin as "pipe" get no more help: the other twelve labels at pipes and mouths have other words.  
 - Against it: outside the baths dar- is a label of plants and jars (nine on the pharma pages), of the rosettes and of stars, and dar in the text is not commoner in the baths (11.5 in 1000) than in the herbal (12.6).  
 - Chinese words for darol: **落 "fall, drop"** fits best (likeness 0.52: Min lo̍h, Hakka lok, Cantonese lok, Dunhuang lag; the final -l is our old stop). It would need d = l as well as n, and darol as one syllable. 瀨 "rapids" 0.22, 流 "flow" and 瀾 "wave" don't fit. For dar alone 沫 "foam" 0.27.  
-- These patterns were picked after looking. Not tested.  
+- These patterns were picked after looking.  
+
+## Test (user's choice, 2026-12-30, probes/bath_label_places.py + .out)  
+The labels are dealt again over the places, inside their own page only, and the best of 18 starts is taken each time, because ours were picked after looking.  
+| start | at | labels | alone | best of all starts |  
+|---|---|---|---|---|  
+| **d- 󿐉** | water | 18 of 21 | 0.010 | **0.030** |  
+| dar- 󿐉󿐐󿐃 | water | 7 of 7 | 0.007 | 0.465 |  
+| otol- 󿐔󿐣󿐔󿐚 | water | 6 of 6 | 0.156 | 0.557 |  
+| ok- 󿐔󿐢 | woman | 15 of 28 | 0.284 | 0.608 |  
+- (C) **Only d- holds:** a label starting with d- stands at water. The three exceptions: dotedy f77r.8 and dolol f82r.43 beside women, daiinoty f82v.3 at the rainbow.  
+- (C) dar- is no more than a part of d-. otol- and ok- are weakened: their pages are mostly water or mostly women anyway.  
+- The places are my own judgement and half of the d- labels are on f75v.  
+- (U) So d- itself may carry the meaning, as a word or first part set before the name, and 落 for darol loses its special place.  
 
 
 ## Falling or running water (43)  

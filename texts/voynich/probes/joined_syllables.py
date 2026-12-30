@@ -6,14 +6,13 @@
 3. Chinese with a share of its syllables written in pairs: does it give the kinds, bits and once-only words of the Voynich?
 usage: PYTHONPATH=. python3 joined_syllables.py   (writes joined_syllables.out)"""
 import random
-import re
 import statistics
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from freq_candidates import setup
 from genre_patterns import HAN, genre_text, glyphs
-from page_habit import JOINED, OLD_VARIETIES, VARIETIES, VARIETY_NAMES, entropy_and_kinds, tones
+from page_habit import OLD_VARIETIES, VARIETIES, VARIETY_NAMES, entropy_and_kinds, joined, tones
 from voynich_corpus import tokens
 
 COMMON = 400        # so many of the commonest words count as possible syllables
@@ -26,12 +25,6 @@ STIRS = 100
 SHOWN = 60
 SEED = 1
 OUT = Path(__file__).with_suffix(".out")
-
-
-def core(word):
-    for _, pattern, new in JOINED:
-        word = re.sub(pattern, new, word) if pattern else word
-    return word
 
 
 def cuts(word, common):
@@ -112,7 +105,7 @@ def place_lines(places, counts, split):
     out = ["", "where the rare words stand (share of all words there)", f"  {'':34}{'words':>7}{'cut in two':>12}{'do not cut':>12}"]
     for label, chosen in (("first word of a line", lambda t: t.line_pos == "first"), ("inside", lambda t: t.line_pos == "mid"), ("last word of a line", lambda t: t.line_pos == "last"),
                           ("last word of a paragraph", lambda t: t.line_pos == "last" and t.para_end), ("last word, paragraph goes on", lambda t: t.line_pos == "last" and not t.para_end)):
-        words = [core(t.word) for t in places if chosen(t)]
+        words = [joined(t.word) for t in places if chosen(t)]
         cut = sum(w in split for w in words)
         rare = sum(counts[w] <= RARE for w in words)
         out.append(f"  {label:34}{len(words):7}{cut / len(words):12.1%}{(rare - cut) / len(words):12.1%}")
@@ -128,9 +121,9 @@ def main():
     written = defaultdict(Counter)
     lines = []
     for row in rows.values():
-        lines.append([core(w) for w in row])
+        lines.append([joined(w) for w in row])
         for w in row:
-            written[core(w)][w] += 1
+            written[joined(w)][w] += 1
     counts = Counter(w for line in lines for w in line)
     out, split, pairs = cutting_test("Voynich B, spellings joined", lines, rng)
 

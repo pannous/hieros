@@ -289,17 +289,68 @@ two leaves of one sheet: mean product of their leans over all choices (each choi
   baths: +0.40, all pairings -0.11, as high or higher 0.004 of 945   (10 choices; 75/84 +0.50, 76/83 +0.17, 77/82 +0.52, 78/81 +0.18, 79/80 +0.62)
   stars: +0.49, all pairings -0.09, as high or higher 0.000 of 10395   (13 choices; 103/116 +1.01, 104/115 +0.90, 105/114 +0.34, 106/113 +0.11, 107/112 +0.06, 108/111 +0.53)
 
+words shared by the two leaves of a sheet, spellings joined (0 = as many as by the size of the leaves), against every other pairing
+  baths, rare, 2 to 10 times   -17.5, all pairings  -23.7, as high 0.151   (75/84 -21, 76/83 -8, 77/82 -12, 78/81 -18, 79/80 -29)
+  baths, common                +19.3, all pairings  -13.5, as high 0.003   (75/84 +12, 76/83 +30, 77/82 +33, 78/81 +17, 79/80 +5)
+  stars, rare, 2 to 10 times   -13.9, all pairings  -46.8, as high 0.002   (103/116 +18, 104/115 -41, 105/114 -9, 106/113 -70, 107/112 -13, 108/111 +33)
+  stars, common                +48.7, all pairings  -24.0, as high 0.003   (103/116 +103, 104/115 +42, 105/114 +101, 106/113 +41, 107/112 -64, 108/111 +69)
+
+order of the sheets: length of the way from sheet to sheet through their leans (every choice scaled to spread 1), all orders; stirred = each choice dealt over the sheets by itself
+  baths (12 choices, 60 orders): shortest 17.62, stirred shortest 19.29, as short 0.02
+     17.62  75/84 - 78/81 - 76/83 - 77/82 - 79/80
+     18.25  75/84 - 78/81 - 79/80 - 77/82 - 76/83
+     18.38  77/82 - 76/83 - 78/81 - 75/84 - 79/80
+     18.59  76/83 - 77/82 - 79/80 - 75/84 - 78/81
+    share of the first sign of each choice along the shortest way (plain, not against the habit of the words)
+      ain / aiin                           69%   55%   28%   35%   70%
+      in / ir (aiin/aiir, ain/air)         97%   98%   94%   98%   98%
+      e / ee before y, dy                  75%   77%   68%   66%   62%
+      ee / eee before y                    98%  100%   98%   94%   96%
+      ey / edy                             29%   21%   24%   31%   50%
+      l / r at the end                     56%   68%   70%   76%   68%
+      al, ar / ol, or                      43%   35%   51%   52%   37%
+      r / s at the end                     93%   88%   75%   79%   88%
+      k / t                                74%   72%   66%   71%   64%
+      ch / sh                              52%   60%   61%   63%   53%
+      qo / o in front                      64%   56%   67%   88%   65%
+      d / nothing before aiin              86%   69%   60%   69%   53%
+      ed / e.o (chedy/cheody)             100%  100%  100%  100%  100%
+     18.59  Pelling, place 4 of 60
+     21.20  Davis & Layfield, place 25 of 60
+     22.24  bound book, place 36 of 60
+  stars (13 choices, 360 orders): shortest 19.59, stirred shortest 24.11, as short 0.00
+     19.59  103/116 - 108/111 - 107/112 - 106/113 - 105/114 - 104/115
+     20.13  103/116 - 108/111 - 107/112 - 106/113 - 104/115 - 105/114
+     20.94  104/115 - 105/114 - 106/113 - 107/112 - 103/116 - 108/111
+     21.39  103/116 - 108/111 - 107/112 - 105/114 - 106/113 - 104/115
+    share of the first sign of each choice along the shortest way (plain, not against the habit of the words)
+      ain / aiin                           65%   56%   33%   22%   15%   33%
+      in / ir (aiin/aiir, ain/air)         99%   94%   92%   89%   79%   89%
+      e / ee before y, dy                  59%   54%   50%   61%   55%   60%
+      ee / eee before y                    94%   92%   85%   86%   85%   82%
+      ey / edy                             59%   46%   51%   43%   39%   41%
+      l / r at the end                     54%   57%   57%   46%   51%   39%
+      al, ar / ol, or                      60%   72%   61%   61%   62%   52%
+      r / s at the end                     90%   92%   94%   84%   81%   82%
+      k / t                                65%   73%   69%   64%   53%   60%
+      ch / sh                              53%   71%   82%   73%   85%   83%
+      qo / o in front                      49%   51%   42%   41%   41%   66%
+      d / nothing before aiin              47%   48%   26%   20%   44%   36%
+      ed / e.o (chedy/cheody)              97%   96%   90%   81%   86%   84%
+     20.13  Davis & Layfield, place 2 of 360
+     24.13  bound book, place 56 of 360
+
 who decides a choice, the word (its other signs) or the page? bits above chance, of the bits of the choice (Currier B)
   choice                              bits    word    page
-  ain / aiin                          0.95   0.039   0.150   (3205 words)
-  air / aiir                          0.66   0.014  -0.029   (266 words)
+  ain / aiin                          0.95   0.040   0.150   (3205 words)
+  air / aiir                          0.66   0.014  -0.031   (266 words)
   in / ir (aiin/aiir, ain/air)        0.41   0.080   0.039   (3444 words)
   e / ee before y, dy                 0.95   0.209   0.038   (5727 words)
-  ee / eee before y                   0.45   0.018   0.005   (1120 words)
+  ee / eee before y                   0.45   0.019   0.005   (1120 words)
   ey / edy                            0.96   0.058   0.051   (5946 words)
-  l / r at the end                    1.00   0.070   0.055   (4734 words)
-  al, ar / ol, or                     0.99   0.247   0.033   (4703 words)
-  r / s at the end                    0.52   0.233   0.032   (2744 words)
+  l / r at the end                    1.00   0.069   0.055   (4734 words)
+  al, ar / ol, or                     0.99   0.246   0.033   (4703 words)
+  r / s at the end                    0.52   0.234   0.032   (2744 words)
   k / t                               0.92   0.077   0.036   (8560 words)
   ch / sh                             0.92   0.059   0.049   (6326 words)
   qo / o in front                     0.99   0.065   0.075   (5826 words)

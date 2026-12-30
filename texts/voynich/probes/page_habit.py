@@ -8,7 +8,7 @@ import random
 import re
 import statistics
 from collections import Counter, defaultdict
-from itertools import combinations
+from itertools import combinations, permutations
 from pathlib import Path
 
 from bath_homophones import TEXTS
@@ -318,6 +318,81 @@ def sheet_lines():
     return lines
 
 
+PROPOSED = {"baths": {"Pelling": (76, 77, 79, 75, 78), "Davis & Layfield": (77, 78, 75, 76, 79), "bound book": (75, 76, 77, 78, 79)},   # first leaf of each sheet, from outside in
+            "stars": {"Davis & Layfield": (105, 104, 106, 107, 108, 103), "bound book": (103, 104, 105, 106, 107, 108)}}
+
+
+def order_lines(rng):
+    """in what order were the sheets written? the chain of sheets in which neighbours lean most alike, and what the words themselves say"""
+    lines = ["", "order of the sheets: length of the way from sheet to sheet through their leans (every choice scaled to spread 1), all orders; stirred = each choice dealt over the sheets by itself"]
+    for group, wanted, total in (("baths", lambda t: t.I == "B", 159), ("stars", lambda t: t.I == "S" and t.L == "B", 219)):
+        words = [(t.word, min(leaf := int(re.match(r"f(\d+)", t.folio)[1]), total - leaf)) for t in tokens() if wanted(t) and t.locus_type[0] == "P"]
+        sheets = sorted({sheet for _, sheet in words})
+        columns = []
+        for choice in CHOICES.values():
+            rows = choice_pages(words, *choice)[0]
+            if all(len(rows.get(s, [])) >= 2 * PAGE_LEAST for s in sheets):
+                lean = [statistics.mean(v for _, v in rows[s]) for s in sheets]
+                middle, spread = statistics.mean(lean), statistics.pstdev(lean)
+                columns.append([(v - middle) / spread for v in lean])
+        orders = [o for o in permutations(range(len(sheets))) if o[0] < o[-1]]
+
+        def way(order, table):
+            return sum(math.dist([c[a] for c in table], [c[b] for c in table]) for a, b in zip(order, order[1:]))
+        ways = {o: way(o, columns) for o in orders}
+        ranked = sorted(orders, key=ways.get)
+        stirred = []
+        for _ in range(ROUNDS):
+            table = [rng.sample(c, len(c)) for c in columns]
+            stirred.append(min(way(o, table) for o in orders))
+        lines.append(f"  {group} ({len(columns)} choices, {len(orders)} orders): shortest {ways[ranked[0]]:.2f}, stirred shortest {statistics.mean(stirred):.2f}, as short {sum(v <= ways[ranked[0]] for v in stirred) / ROUNDS:.2f}")
+        lines += [f"    {ways[o]:6.2f}  " + " - ".join(f"{sheets[i]}/{total - sheets[i]}" for i in o) for o in ranked[:4]]
+        lines.append("    share of the first sign of each choice along the shortest way (plain, not against the habit of the words)")
+        for name, choice in CHOICES.items():
+            marks = defaultdict(list)
+            for word, sheet in words:
+                if (m := re.fullmatch(choice[0], word)) and m[1] in choice[1:]:
+                    marks[sheet].append(m[1] == choice[1])
+            if all(len(marks[s]) >= 2 * PAGE_LEAST for s in sheets):
+                lines.append(f"      {name:34}" + "".join(f"{statistics.mean(marks[sheets[i]]):6.0%}" for i in ranked[0]))
+        for name, order in PROPOSED[group].items():
+            places = tuple(sheets.index(s) for s in order)
+            places = places if places in ways else places[::-1]
+            lines.append(f"    {ways[places]:6.2f}  {name}, place {ranked.index(places) + 1} of {len(orders)}")
+    return lines
+
+
+def shared_word_lines():
+    """do the two leaves of a sheet also share their words, once the spellings are joined?"""
+    lines = ["", "words shared by the two leaves of a sheet, spellings joined (0 = as many as by the size of the leaves), against every other pairing"]
+    for group, wanted, total in (("baths", lambda t: t.I == "B", 159), ("stars", lambda t: t.I == "S" and t.L == "B", 219)):
+        leaves = defaultdict(Counter)
+        for t in tokens():
+            if wanted(t) and t.locus_type[0] == "P" and t.word.isalpha():
+                leaves[int(re.match(r"f(\d+)", t.folio)[1])][joined(t.word)] += 1
+        numbers = sorted(leaf for leaf in leaves if total - leaf in leaves)
+        every_word = sum((leaves[leaf] for leaf in numbers), Counter())
+        size = every_word.total()
+        for label, chosen in (("rare, 2 to 10 times", lambda n: 2 <= n <= 10), ("common", lambda n: n > 10)):
+            share = {w: n / size for w, n in every_word.items() if chosen(n)}
+
+            def alike(a, b):
+                x, y = leaves[a], leaves[b]
+                return sum((x[w] - x.total() * p) * (y[w] - y.total() * p) / p for w, p in share.items()) / math.sqrt(x.total() * y.total())
+            table = {pair: alike(*pair) for pair in combinations(numbers, 2)}
+            real = [(a, total - a) for a in numbers if a < total - a]
+            every = [sum(table[p] for p in pairs) / len(pairs) for pairs in pairings(numbers)]
+            score = sum(table[p] for p in real) / len(real)
+            lines.append(f"  {group}, {label:20} {score:+6.1f}, all pairings {statistics.mean(every):+6.1f}, as high {sum(v >= score - 1e-9 for v in every) / len(every):.3f}   (" + ", ".join(f"{a}/{b} {table[a, b]:+.0f}" for a, b in real) + ")")
+    return lines
+
+
+def joined(word):
+    for _, pattern, new in JOINED:
+        word = re.sub(pattern, new, word) if pattern else word
+    return word
+
+
 def entropy_and_kinds(units):
     counts = Counter(units)
     total = counts.total()
@@ -426,7 +501,7 @@ def main():
                     counts[initial][rime] += n
         lines.append(VARIETY_NAMES[v])
         lines += [f"   {i:6}" + "".join(f"{r} {counts[i][r] / counts[i].total():4.0%}  " for r in RIMES) + f"({counts[i].total()})" for i in INITIALS if counts[i]]
-    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + german_lines(rng) + neighbour_lines(rng) + habit_lines() + sheet_lines() + remaining_lines(rng, sounds)
+    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + german_lines(rng) + neighbour_lines(rng) + habit_lines() + sheet_lines() + shared_word_lines() + order_lines(rng) + remaining_lines(rng, sounds)
     OUT.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 

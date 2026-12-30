@@ -1284,3 +1284,6 @@ With it falls the lead "qokaiin only where water is led", though qokain and qoka
 
 ## Rare words as two syllables written together (2026-12-30)  
 Fits by the word counts, but 40 % cut in two against 74 to 95 % in Chinese written so, and the parts have no fixed order. Weakened as the whole explanation. Details: joined_syllables.md.  
+
+## Bath labels: otol- where water comes out, ok- beside women, darol = 落 (2026-12-30)  
+Dealt again inside their pages, such patterns come up by chance in 47 to 61 of 100 deals. d- at water stays (0.03), dar- only as part of it. Details: bath_labels.md.  
