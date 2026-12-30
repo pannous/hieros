@@ -1271,3 +1271,9 @@ Idea: chckhy is one Chinese word with kʰ: 去, 氣, 起 or 器.
 - chcthy, the same word with t for k, has the same neighbours and follows -n words just as often (41 % each, 14 % for any word). None of the four words has a t twin.  
 - chckhy closes a line once in 113 places, against 去 at the end of a phrase.  
 Weakened, all four. Details: f80r_page.md.  
+
+## k/t is no sound of the word; "qokain … ol" as a phrase; qokain follows flowing water (2026-12-30)  
+- k or t: the line and page pull by about two points in a hundred (59.6 % same sign in a line, 57.4 % dealt again). Most of the choice is free, as with two real sounds.  
+- qokain … ol at the line end: every short word stands there where the paragraph goes on (1–2 signs: 4 % at a paragraph end, 5–6 signs 22 %). ol fills the line.  
+- qokain is as common on pages with pools (2.8 %) as with led water (3.1 %).  
+Weakened, all three. Details: pour_word_pages.md.  
