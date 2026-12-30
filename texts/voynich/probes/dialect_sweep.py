@@ -8,11 +8,14 @@ of a now lost dialect"). Every table in data/mcpdict that chinese_varieties.read
   the old texts written with our key in that dialect scores the Voynich stream (gain vs shuffled readings, z). The same model
   also scores the old texts written as Hakka with 30 % noise: how far a related but different dialect still carries the signal.
 Positive control: the Hakka table scoring its own stream. Many tables are tested, so the expected maximum z under the null is shown.
-usage: PYTHONPATH=. python3 dialect_sweep.py   (writes dialect_sweep.out; uses all cores)"""
+--lean: do the northwest tables really lean above the southern ones? The tables of the sequence test again, trained on each half
+of the texts in turn, with more shuffles, and beside the Voynich with its words stirred inside each line (writes dialect_sweep_lean.out).
+usage: PYTHONPATH=. python3 dialect_sweep.py [--lean]   (writes dialect_sweep.out; uses all cores)"""
 import multiprocessing
 import random
 import re
 import statistics
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -40,6 +43,10 @@ IPA_FIELD = re.compile(r"[a-zɐ-ʯβθçŋ]")
 TONE = re.compile(r"[0-9¹²³⁴⁵⁶⁷⁸⁹⁰]+")
 SHOWN = 40
 OUT = Path(__file__).with_suffix(".out")
+LEAN_OUT = OUT.with_name("dialect_sweep_lean.out")
+LEAN_SHUFFLES = 60
+STIRRED = 10
+SEQUENCE_TABLE_ROW = re.compile(r"^([^|]+\.tsv) \| [\d.–]+ \| \S+ \| \S+ \| \S+ \| \S+$", re.M)
 
 # shared with the worker processes (fork)
 old_counts = Counter(c for name in MEDICAL_TEXTS for run in HAN.findall(body(TEXTS[name])) for c in run)
@@ -131,6 +138,46 @@ def sequence(job):
     return (table, *(z_score(model.gain(pairs), [m.gain(pairs) for m in controls]) for pairs in streams), model.gain(streams[1]))
 
 
+def is_northwest(table):
+    return bool(NORTHWEST.search(table)) and not any(x in table for x in NOT_NORTHWEST)
+
+
+def lean_job(job):
+    """(table, half, z of the Voynich, z of each stirred Voynich), all along lines"""
+    table, half, streams = job
+    sounds = {c: {GENERIC: r} for c, r in table_sounds(table).items()}
+    mapping = character_classes(GENERIC, sounds, set(old_counts), ordered)
+    runs = text_runs(DEFAULT_GENRE)[half]
+    rng = random.Random(SEED)
+    model = Model(encoded(runs, mapping), vocabulary)
+    controls = [Model(encoded(runs, shuffled(mapping, rng)), vocabulary) for _ in range(LEAN_SHUFFLES)]
+    real, *stirred = (z_score(model.gain(pairs), [m.gain(pairs) for m in controls]) for pairs in streams)
+    return table, half, real, stirred
+
+
+def lean():
+    tables = SEQUENCE_TABLE_ROW.findall(OUT.read_text())
+    streams = [voynich_streams(vocabulary)[1]] + [voynich_streams(vocabulary, random.Random(k))[1] for k in range(STIRRED)]
+    with multiprocessing.get_context("fork").Pool() as pool:
+        rows = pool.map(lean_job, [(t, half, streams) for t in tables for half in (0, 1)], chunksize=1)
+    by_table = defaultdict(dict)
+    for table, half, real, stirred in rows:
+        by_table[table][half] = real, stirred
+    out = [f"z along lines against {LEAN_SHUFFLES} shuffled readings, trained on half A or half B of the medical texts; stirred = mean of "
+           f"{STIRRED} Voynich texts with the words of each line shuffled", "",
+           "group | tables | A | A stirred | B | B stirred", "---|---|---|---|---|---"]
+    for name, wanted in (("northwest", True), ("other", False)):
+        group = [by_table[t] for t in tables if is_northwest(t) == wanted]
+        cells = [f"{statistics.mean(value(t[half]) for t in group):+.1f}" for half in (0, 1) for value in (lambda r: r[0], lambda r: statistics.mean(r[1]))]
+        out.append(f"{name} | {len(group)} | " + " | ".join(cells))
+    out += ["", "table | northwest | A | A stirred | B | B stirred", "---|---|---|---|---|---"]
+    for t in sorted(tables, key=lambda t: -by_table[t][0][0] - by_table[t][1][0]):
+        cells = [f"{x:+.1f}" for half in (0, 1) for x in (by_table[t][half][0], statistics.mean(by_table[t][half][1]))]
+        out.append(f"{t} | {'yes' if is_northwest(t) else ''} | " + " | ".join(cells))
+    LEAN_OUT.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+
+
 def expected_max_z(n, rng):
     return statistics.mean(max(rng.gauss(0, 1) for _ in range(n)) for _ in range(NULL_SIMULATIONS // max(n, 1) + 200))
 
@@ -152,7 +199,7 @@ def main():
     hakka_runs = encoded(half_b, character_classes(HAKKA, hakka_sounds, set(old_counts), ordered))
     pool_syllables, weights = list(vocabulary), [voynich[s] for s in vocabulary]
     hakka_stream = bigrams(noisy(hakka_runs, POSITIVE_NOISE, pool_syllables, weights, rng, len(running)))
-    northwest = [r[0] for r in scored if NORTHWEST.search(r[0]) and not any(x in r[0] for x in NOT_NORTHWEST)]
+    northwest = [r[0] for r in scored if is_northwest(r[0])]
     chosen = list(dict.fromkeys([r[0] for r in scored[:SEQUENCE_TOP]] + northwest + [CORE["Hakka (Meixian, 1900s)"]]))
     streams = (inside, running, hakka_stream)
     with context.Pool() as pool:
@@ -183,4 +230,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    lean() if "--lean" in sys.argv else main()

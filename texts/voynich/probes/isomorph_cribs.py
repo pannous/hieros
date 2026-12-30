@@ -7,7 +7,10 @@ Nulls: Voynich words shuffled within the paragraph, line order shuffled within t
 local alignment by sound instead of identity. Each Voynich syllable (or word) is scored against each character with the graded
 similarity (sound_similarity), best of six varieties; gaps allowed on both sides; nulls, a planted noisy Hakka passage, and a
 convergence loop that learns key changes on half the text and tests them on the other half.
-usage: PYTHONPATH=. python3 isomorph_cribs.py [--fuzzy]   (writes isomorph_cribs.out; --fuzzy replaces its fuzzy section)"""
+--loop: the convergence loop again from several random halves, with more shuffled runs per z, beside two controls that hold no
+shared text: the Voynich with its words stirred inside each line, and the Chinese text shuffled.
+usage: PYTHONPATH=. python3 isomorph_cribs.py [--fuzzy | --loop]   (writes isomorph_cribs.out; --fuzzy replaces its fuzzy section;
+--loop writes isomorph_cribs_loop.out)"""
 import math
 import random
 import statistics
@@ -32,6 +35,12 @@ SHOWN_MATCHES = 12
 SOUND_TABLES = {"Hakka": readings(CORE["Hakka (Meixian, 1900s)"]), "Min": readings(VARIETIES["N"]), "Dunhuang": readings(VARIETIES["D"])}
 OUT = Path(__file__).with_suffix(".out")
 FUZZY_FLAG = "--fuzzy"
+LOOP_FLAG = "--loop"
+LOOP_OUT = Path(__file__).with_name("isomorph_cribs_loop.out")
+LOOP_STARTS = 4
+LOOP_TEST_ROUNDS = (0, 3, 5)
+LOOP_TEST_SHUFFLES = 12
+LOOP_ARMS = ("real", "Voynich stirred", "Chinese shuffled")
 FUZZY_HEADER = "# fuzzy phonetic alignment"
 FUZZY_VARIETIES = {"K": "Hakka", "N": "Min 1604", "W": "Wu 1853", "C": "Cantonese", "T": "Tang", "D": "Dunhuang letters"}
 MODES = ("syllable", "word")  # syllable: a word may hold several characters; word: its first readable syllable stands for it
@@ -431,21 +440,25 @@ def boost_names(boosts, sounds):
     return shown_boosts(ranked_[:SHOWN_BOOSTS]), shown_boosts(ranked_[-SHOWN_BOOSTS:]), {(p, pair) for _, p, pair in ranked_[:SHOWN_BOOSTS]}
 
 
-def fuzzy():
-    rng = random.Random(7)
+def sound_setup(rng):
+    """(paragraphs, texts by genre, character → id, syllable counts, class → id, Sounds, class weights, character weights)"""
     paras = paragraphs()
-    table = eva_to_unicode()
     texts_by_genre = {genre: chinese_sample(genre, rng) for genre in [DEFAULT_GENRE, *GENRES] if genre != "all"}
-    characters = sorted(set("".join(texts_by_genre.values())))
-    char_id = {c: k for k, c in enumerate(characters)}
+    char_counts = Counter("".join(texts_by_genre.values()))
+    characters = sorted(char_counts)
     unit_counts = Counter(s for para in paras for line in para for s, _ in units(line, "syllable"))
     classes = sorted(unit_counts)
-    class_id = {s: k for k, s in enumerate(classes)}
     sounds = Sounds(classes, characters)
     print(f"matrices: {len(classes)} classes x {len(characters)} characters", file=sys.stderr)
-    class_weights = np.array([unit_counts[s] for s in classes], np.float64)
-    char_counts = Counter("".join(texts_by_genre.values()))
-    char_weights = np.array([char_counts[c] for c in characters], np.float64)
+    return (paras, texts_by_genre, {c: k for k, c in enumerate(characters)}, unit_counts, {s: k for k, s in enumerate(classes)}, sounds,
+            np.array([unit_counts[s] for s in classes], np.float64), np.array([char_counts[c] for c in characters], np.float64))
+
+
+def fuzzy():
+    rng = random.Random(7)
+    paras, texts_by_genre, char_id, unit_counts, class_id, sounds, class_weights, char_weights = sound_setup(rng)
+    classes, characters = sounds.classes, sounds.characters
+    table = eva_to_unicode()
     boosts = sounds.fresh_boosts()
     score = sounds.scores(boosts, class_weights, char_weights)
     texts = {g: np.array([char_id[c] for c in t]) for g, t in texts_by_genre.items()}
@@ -502,6 +515,61 @@ def fuzzy():
     print("\n".join(out))
 
 
+def learning_step(boosts, queries, null_queries, text, score, sounds):
+    """(boosts after one round, the queries that voted)"""
+    pairs, top = top_pairs(queries, text, score, TOP_SHARE)
+    null_pairs = [p for n in null_queries for p in top_pairs(n, text, score, TOP_SHARE)[0]]
+    per_variety = sounds.per_variety(boosts)
+    return learned(boosts, part_votes(pairs, sounds, per_variety), part_votes(null_pairs, sounds, per_variety)), top
+
+
+def loop_job(job):
+    """one whole loop: {round: (held-out mean score, held-out means of the word-shuffled runs)}, strongest boosts"""
+    start, arm = job
+    paras, text, sounds, class_id, class_weights, char_weights = (_JOB[k] for k in ("paras", "text", "sounds", "class_id", "class_weights", "char_weights"))
+    rng = random.Random(start)  # the same halves for every arm of a start
+    order = rng.sample(paras, len(paras))
+    if arm == "Voynich stirred":
+        order = [[rng.sample(line, len(line)) for line in para] for para in order]
+    if arm == "Chinese shuffled":
+        text = np.array(rng.sample(list(text), len(text)))
+    halves = order[::2], order[1::2]
+
+    def queries(half, shuffle_rng=None):
+        return query_sets(half, "syllable", "paragraph", class_id, shuffle_rng)
+
+    def mean_score(found, score):
+        return statistics.mean(align(q, text, score)[0] for q, *_ in found)
+
+    train, test = map(queries, halves)
+    test_nulls = [queries(halves[1], rng) for _ in range(LOOP_TEST_SHUFFLES)]
+    boosts, tested = sounds.fresh_boosts(), {}
+    for iteration in range(ITERATIONS + 1):
+        score = sounds.scores(boosts, class_weights, char_weights)
+        if iteration in LOOP_TEST_ROUNDS:
+            tested[iteration] = mean_score(test, score), [mean_score(n, score) for n in test_nulls]
+        if iteration < ITERATIONS:
+            boosts, _ = learning_step(boosts, train, [queries(halves[0], rng) for _ in range(LEARN_SHUFFLES)], text, score, sounds)
+    print(f"done: start {start}, {arm}", file=sys.stderr, flush=True)
+    return start, arm, tested, boost_names(boosts, sounds)[0]
+
+
+def loop():
+    paras, texts_by_genre, char_id, _, class_id, sounds, class_weights, char_weights = sound_setup(random.Random(7))
+    _JOB.update(paras=paras, text=np.array([char_id[c] for c in "".join(texts_by_genre.values())]), sounds=sounds, class_id=class_id,
+                class_weights=class_weights, char_weights=char_weights)
+    with get_context("fork").Pool() as pool:
+        rows = pool.map(loop_job, [(start, arm) for start in range(LOOP_STARTS) for arm in LOOP_ARMS], chunksize=1)
+    out = [f"convergence loop from {LOOP_STARTS} random halves: held-out half, z of the mean score against {LOOP_TEST_SHUFFLES} runs with "
+           "the words stirred inside each line; in brackets the lead in score", "",
+           "start | text | " + " | ".join(f"round {n}" for n in LOOP_TEST_ROUNDS) + " | strongest boosts", "---|---" + "|---" * (len(LOOP_TEST_ROUNDS) + 1)]
+    for start, arm, tested, boosted in sorted(rows, key=lambda row: (LOOP_ARMS.index(row[1]), row[0])):
+        cells = [f"{z(real, nulls):+.1f} ({real - statistics.mean(nulls):+.2f})" for real, nulls in tested.values()]
+        out.append(f"{start} | {arm} | " + " | ".join(cells) + f" | {boosted}")
+    LOOP_OUT.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+
+
 def convergence(paras, sounds, class_id, class_weights, char_weights, texts_by_genre, char_id, rng):
     """learn part reweightings from the best alignments of half A (against the same on word-shuffled A), test on half B
     against word-shuffled B and against B aligned with shuffled Chinese"""
@@ -526,10 +594,7 @@ def convergence(paras, sounds, class_id, class_weights, char_weights, texts_by_g
         cells = [summary(real["A"], {"": word_nulls["A"]}), summary(real["B"], {"": word_nulls["B"]}),
                  summary(real["B"], {"": results[2 + 2 * LEARN_SHUFFLES:]})]
         cells = [c.split(" | ")[1].removeprefix(": ") for c in cells]
-        pairs, top = top_pairs(queries["A"], joined, score, TOP_SHARE)
-        null_pairs = [p for n in nulls["A"] for p in top_pairs(n, joined, score, TOP_SHARE)[0]]
-        per_variety = sounds.per_variety(boosts)
-        boosts_new = learned(boosts, part_votes(pairs, sounds, per_variety), part_votes(null_pairs, sounds, per_variety))
+        boosts_new, top = learning_step(boosts, queries["A"], nulls["A"], joined, score, sounds)
         strongest, weakest, kept = boost_names(boosts, sounds)
         out.append(f"{iteration} | {' | '.join(cells)} | {len(top & previous_top)}/{len(top)} | {len(kept & previous_boosts)}/{len(kept)} | "
                    f"{strongest or '–'} | {weakest or '–'}")
@@ -539,4 +604,4 @@ def convergence(paras, sounds, class_id, class_weights, char_weights, texts_by_g
 
 
 if __name__ == "__main__":
-    fuzzy() if FUZZY_FLAG in sys.argv else main()
+    loop() if LOOP_FLAG in sys.argv else fuzzy() if FUZZY_FLAG in sys.argv else main()

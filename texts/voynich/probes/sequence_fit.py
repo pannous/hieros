@@ -61,10 +61,12 @@ def voynich_lines(vocabulary):
     return lines.values()
 
 
-def voynich_streams(vocabulary):
-    """(bigrams inside words, bigrams along the line across word breaks)"""
+def voynich_streams(vocabulary, stir=None):
+    """(bigrams inside words, bigrams along the line across word breaks); stir = a random generator that shuffles the words of each line"""
     inside, running = [], []
     for words in voynich_lines(vocabulary):
+        if stir:
+            stir.shuffle(words)
         run = []
         for syllables in words:
             if syllables is None:

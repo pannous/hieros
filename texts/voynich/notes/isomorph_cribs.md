@@ -129,5 +129,5 @@ Medical corpus = the three medical books only. The verdicts above do not change.
 - A word keeps its character in 0.341 of the cases, shuffled 0.368 (z −1.3).  
 - Fuzzy: no medical line or paragraph beats every null query. The one verse line does again (39.8 against 37.5; before 40.7 against 38.7).  
 - Convergence loop, **open**: against shuffled words the held-out half now rises over the rounds, mean z +1.8, +2.6, +3.7, +2.8, +4.2, +10.1 (before: +0.6, −1.7, +1.0, +0.1, +3.1, +0.3).  
-  - Against a find: only 6 shuffled runs, so a single z is rough; the max z does not rise steadily (0.0, 0.1, 1.3, 7.5, 1.3, 3.3); the boosted sound pairs have no direction (a~∅, ŋ~b, tʰ~z, l~d).  
+  - Against a find: each z rests on only 3 shuffled runs, so it is rough; the max z does not rise steadily (0.0, 0.1, 1.3, 7.5, 1.3, 3.3); the boosted sound pairs have no direction (a~∅, ŋ~b, tʰ~z, l~d).  
   - To decide: the same loop with other random starts and more shuffled runs.  

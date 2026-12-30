@@ -2,19 +2,32 @@
 For each genre, a phrase between punctuation is a line and a character a word; the Voynich uses its own lines and words.
 Measures, each as a z against shuffles: X X repeats, X _ X frames, X a X b frames (shuffled inside each line),
 and same line opening at distance 1 and 2 (line order shuffled). Voynich: z −6.2 / +7.9 openings, +4.4 X_X, +6.1 XaXb.
-usage: PYTHONPATH=. python3 genre_patterns.py   (writes genre_patterns.out)"""
+--parallel: every Voynich X a X b beside the parallel phrases of the medical books (或緩或急), ranked by sound in one dialect.
+usage: PYTHONPATH=. python3 genre_patterns.py [--parallel]   (writes genre_patterns.out; --parallel notes/parallel_lines.md)"""
 import random
 import statistics
+import sys
+from collections import Counter, defaultdict
+from functools import cache
 from pathlib import Path
 
 import grammar as g
 from chinese_varieties import readings
 from freq_candidates import VARIETIES, plain
+from homonyms import glyphs
+from isomorph_cribs import FUZZY_VARIETIES, units
+from read_aloud import shown
 from sequence_fit import HAN, DEFAULT_GENRE, GENRES, genre_text
-from sound_similarity import theirs
+from sound_similarity import similarity, theirs
+from voynich_corpus import tokens
 
 SHUFFLES = 100
 OUT = Path(__file__).with_suffix(".out")
+PARALLEL_NOTE = Path(__file__).parent.parent / "notes" / "parallel_lines.md"
+PARALLEL_SHOWN = 40
+PHRASES_PER_FRAME = 3
+FRAME_WORDS_SHOWN = 20
+PARALLEL_CONTROLS = 20
 random.seed(1)
 
 
@@ -65,6 +78,74 @@ def genre_lines(genre):
     return [run for run in HAN.findall(genre_text(genre)) if len(run) > 1]
 
 
+def is_parallel(four):
+    x, a, again, b = four
+    return x == again and a != b and x != a
+
+
+def parallel_phrases():
+    """X a X b phrase → how often the medical books have it"""
+    return Counter(line[i:i + 4] for line in genre_lines(DEFAULT_GENRE) for i in range(len(line) - 3) if is_parallel(line[i:i + 4]))
+
+
+@cache
+def word_sound(word, character, variety):
+    """best similarity of any syllable of the word to the character in the variety"""
+    reading = readings(VARIETIES[variety]).get(character)
+    return max((similarity(s, variety, *plain(reading, variety)) for s, _ in units([word], "syllable")), default=0) if reading else 0
+
+
+def frame_fit(four, phrase):
+    """(geometric mean of the three sound matches, dialect): X, a and b must all be read in the same dialect"""
+    return max(((word_sound(four[0], phrase[0], v) * word_sound(four[1], phrase[1], v) * word_sound(four[3], phrase[3], v)) ** (1 / 3), v)
+               for v in FUZZY_VARIETIES)
+
+
+def spelled(word):
+    return f"{word} {glyphs(word)} {shown(word)}"
+
+
+def heard(phrase, variety):
+    return " ".join(readings(VARIETIES[variety]).get(c, "–") for c in phrase)
+
+
+def parallel():
+    phrases = parallel_phrases()
+    lines = defaultdict(list)
+    for t in tokens():
+        lines[t.folio, t.line].append(t.word)
+    frames = [(place, line[i:i + 4]) for place, line in lines.items() for i in range(len(line) - 3)
+              if is_parallel(line[i:i + 4]) and all(w.isalpha() and w.isascii() for w in line[i:i + 4])]
+    found = [(sorted(((*frame_fit(four, p), p) for p in phrases), reverse=True)[:PHRASES_PER_FRAME], place, four) for place, four in frames]
+    found.sort(key=lambda row: -row[0][0][0])
+    pool = [w for line in lines.values() for w in line if w.isalpha() and w.isascii()]
+    best = [row[0][0][0] for row in found]
+    controls = []
+    for _ in range(PARALLEL_CONTROLS):
+        fakes = [(x := random.choice(pool), random.choice(pool), x, random.choice(pool)) for _ in frames]
+        controls.append(statistics.mean(max(frame_fit(four, p)[0] for p in phrases) for four in fakes))
+    out = ["# Voynich lines of the shape X a X b beside the parallel phrases of the medical books  ",
+           "Made by `probes/genre_patterns.py --parallel`. Sound match 1 = X, a and b all fit in the same dialect. Candidates, not readings.  ", "",
+           f"- {len(frames)} places in the Voynich, {len(phrases)} different phrases ({phrases.total()} places) in 黃帝內經, 傷寒論 and 本草.  ",
+           f"- Mean best match {statistics.mean(best):.3f}; the same number of frames made of random Voynich words {statistics.mean(controls):.3f} "
+           f"± {statistics.pstdev(controls):.3f} (z {z(statistics.mean(best), controls):+.1f}).  ", "",
+           "## Frame words: which words stand twice  ", "| Voynich | times | second words | phrase words that sound like it |  ", "|---|---|---|---|  "]
+    by_frame, chinese_frames = defaultdict(list), Counter(p[0] for p in phrases.elements())
+    for _, four in frames:
+        by_frame[four[0]].append(f"{four[1]} … {four[3]}")
+    for word, pairs in sorted(by_frame.items(), key=lambda row: -len(row[1]))[:FRAME_WORDS_SHOWN]:
+        fits = sorted(((max((word_sound(word, c, v), v) for v in FUZZY_VARIETIES), n, c) for c, n in chinese_frames.items()), reverse=True)
+        out.append(f"| {spelled(word)} | {len(pairs)} | {', '.join(pairs[:4])} | "
+                   + ", ".join(f"{c} {score:.2f} {FUZZY_VARIETIES[v]} ({n}×)" for (score, v), n, c in fits[:5]) + " |  ")
+    out += ["", f"## The {PARALLEL_SHOWN} best by sound  "]
+    for options, (folio, line), four in found[:PARALLEL_SHOWN]:
+        out += [f"- **{folio}.{line}** {' · '.join(map(spelled, four))}  "]
+        out += [f"  - {score:.2f} {FUZZY_VARIETIES[v]}: **{p}** ({heard(p, v)}), {phrases[p]}×  " for score, v, p in options]
+        out += [f"  - line: {' '.join(lines[folio, line][:16])}  "]
+    PARALLEL_NOTE.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+
+
 def main():
     voynich = g.voynich()[1]
     by_letter = [[g.first_letter(line[0]), *line[1:]] for line in voynich]  # grammar.md compares opening letters
@@ -84,4 +165,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parallel() if "--parallel" in sys.argv else main()
