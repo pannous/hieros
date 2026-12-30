@@ -3,8 +3,11 @@ For each genre, a phrase between punctuation is a line and a character a word; t
 Measures, each as a z against shuffles: X X repeats, X _ X frames, X a X b frames (shuffled inside each line),
 and same line opening at distance 1 and 2 (line order shuffled). Voynich: z −6.2 / +7.9 openings, +4.4 X_X, +6.1 XaXb.
 --parallel: every Voynich X a X b beside the parallel phrases of the medical books (或緩或急), ranked by sound in one dialect.
-usage: PYTHONPATH=. python3 genre_patterns.py [--parallel]   (writes genre_patterns.out; --parallel notes/parallel_lines.md)"""
+--frame: every line with the frame of f81v.17-19, water word + qok- word + chckhy / shckhy, against lines with stirred words.
+usage: PYTHONPATH=. python3 genre_patterns.py [--parallel | --frame]   (writes genre_patterns.out; --parallel notes/parallel_lines.md;
+--frame notes/water_frame.md)"""
 import random
+import re
 import statistics
 import sys
 from collections import Counter, defaultdict
@@ -28,6 +31,12 @@ PARALLEL_SHOWN = 40
 PHRASES_PER_FRAME = 3
 FRAME_WORDS_SHOWN = 20
 PARALLEL_CONTROLS = 20
+FRAME_NOTE = PARALLEL_NOTE.with_name("water_frame.md")
+WATER = re.compile("(ol|qol|o)?she+d?y")  # shedy, shey and their long forms, also written together with ol
+MIDDLE = re.compile("(qo|o|ol|l|y)?k(a|e|o).*|qol(k|ch)e*d?y")
+REMOVE = re.compile("[cs]h?ckh(e*)y|[cs]he*ckhe*y")
+FRAME_REACH = 3  # at most this many words between the water word and the last one
+FRAME_SHUFFLES = 1000
 random.seed(1)
 
 
@@ -146,6 +155,39 @@ def parallel():
     print("\n".join(out))
 
 
+def water_frame(line):
+    """(start, end) of the first water word, then only qok-like words, then chckhy / shckhy; None without one"""
+    for i, word in enumerate(line):
+        if WATER.fullmatch(word):
+            for j in range(i + 2, min(i + 2 + FRAME_REACH, len(line))):
+                if not MIDDLE.fullmatch(line[j - 1]):
+                    break
+                if REMOVE.fullmatch(line[j]):
+                    return i, j
+    return None
+
+
+def frame_list():
+    lines, sections = defaultdict(list), {}
+    for t in tokens():
+        lines[t.folio, t.line].append(t.word)
+        sections[t.folio] = t.I
+    found = {place: hit for place, line in lines.items() if (hit := water_frame(line))}
+    stirred = [sum(water_frame(line) is not None for line in g.shuffled(lines.values())) for _ in range(FRAME_SHUFFLES)]
+    backward = sum(water_frame(line[::-1]) is not None for line in lines.values())
+    out = ["# Water word + qok- word + chckhy / shckhy in one line  ", "Made by `probes/genre_patterns.py --frame`. Frame seen on f81v.17–19.  ", "",
+           f"- {len(found)} lines have it; with the words of each line stirred {statistics.mean(stirred):.1f} ± {statistics.pstdev(stirred):.1f}, at most {max(stirred)} "
+           f"in {FRAME_SHUFFLES} rounds (z {z(len(found), stirred):+.1f}). Read from right to left: {backward}.  ",
+           f"- By section: {', '.join(f'{s} {n}' for s, n in Counter(sections[f] for f, _ in found).most_common())}.  ",
+           "- Middle words: " + ", ".join(f"{w} {n}" for w, n in Counter(" ".join(lines[k][i + 1:j]) for k, (i, j) in found.items()).most_common()) + "  ", ""]
+    for (folio, line), (i, j) in found.items():
+        words = lines[folio, line]
+        out += [f"- **{folio}.{line}** ({sections[folio]}) {' '.join(words[:i])} **{' '.join(words[i:j + 1])}** {' '.join(words[j + 1:])}  ",
+                f"  - {' · '.join(map(spelled, words[i:j + 1]))}  "]
+    FRAME_NOTE.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+
+
 def main():
     voynich = g.voynich()[1]
     by_letter = [[g.first_letter(line[0]), *line[1:]] for line in voynich]  # grammar.md compares opening letters
@@ -165,4 +207,4 @@ def main():
 
 
 if __name__ == "__main__":
-    parallel() if "--parallel" in sys.argv else main()
+    parallel() if "--parallel" in sys.argv else frame_list() if "--frame" in sys.argv else main()

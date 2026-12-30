@@ -1,0 +1,47 @@
+# Water word + qok- word + chckhy / shckhy in one line  
+Made by `probes/genre_patterns.py --frame`. Frame seen on f81v.17–19.  
+
+- 20 lines have it; with the words of each line stirred 3.5 ± 1.8, at most 11 in 1000 rounds (z +9.3). Read from right to left: 5.  
+- By section: B 11, S 8, H 1.  
+- Middle words: qokain 4, qokar 3, qokaiin 2, kar 1, qokalchedy qokaiin 1, qokey 1, qolchedy qokain 1, qokedy qokedy 1, okedy 1, qokal 1, qokey keedy qokeey 1, okeeey qokaiin 1, qokeey qokeedy 1, qolchey okaiin 1  
+
+- **f46r.12** (H) techy daiin sheockhy choky r aiin ches **shey kar sheckhy** chdy chckham  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · kar 󿐢󿐐󿐃 Kaʳ · sheckhy 󿐊󿐏󿐆󿐌󿐢󿐏󿐗 Šə·kʰiⁿ  
+- **f75r.10** (B) dshor qotar chdy **shey qokain chckhy** dy otey tedy lchedy  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · qokain 󿐝󿐔󿐢󿐐󿐀󿐁 (qo)Kuan · chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 H·kʰiⁿ  
+- **f75r.14** (B) sain al keishy qokain dy **olshedy qokain chckhy** qokain otar aly  
+  - olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 ᴵl·Šeng · qokain 󿐝󿐔󿐢󿐐󿐀󿐁 (qo)Kuan · chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 H·kʰiⁿ  
+- **f77v.32** (B) ycheey **qolshedy qokalchedy qokaiin checkhy** qokal  
+  - qolshedy 󿐝󿐔󿐚󿐊󿐏󿐆󿐉󿐗 (qo)l·Šeng · qokalchedy 󿐝󿐔󿐢󿐐󿐚󿐌󿐏󿐆󿐉󿐗 (qo)Ka·lʰeng · qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 (qo)Kian · checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 Hə·kʰiⁿ  
+- **f80r.21** (B)  **shedy qokey shckhey** qotar chckhy otol teol sheol qotal oltain chcthy  
+  - shedy 󿐊󿐏󿐆󿐉󿐗 Šeng · qokey 󿐝󿐔󿐢󿐆󿐗 (qo)Kəⁿ · shckhey 󿐊󿐏󿐌󿐢󿐏󿐆󿐗 Š·kʰəⁿ  
+- **f81v.17** (B) sshkchdy chedy ol **shedy qolchedy qokain chckhy** dl ral  
+  - shedy 󿐊󿐏󿐆󿐉󿐗 Šeng · qolchedy 󿐝󿐔󿐚󿐌󿐏󿐆󿐉󿐗 (qo)lʰeng · qokain 󿐝󿐔󿐢󿐐󿐀󿐁 (qo)Kuan · chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 H·kʰiⁿ  
+- **f81v.18** (B) qokchdy chey ol cheky ol **shedy qokedy qokedy chckhy** qoky  
+  - shedy 󿐊󿐏󿐆󿐉󿐗 Šeng · qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 (qo)Keng · qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 (qo)Keng · chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 H·kʰiⁿ  
+- **f81v.19** (B) solkeey ol **shedy qokar shckhy** dchedy qokar qokal dol chy  
+  - shedy 󿐊󿐏󿐆󿐉󿐗 Šeng · qokar 󿐝󿐔󿐢󿐐󿐃 (qo)Kaʳ · shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 Š·kʰiⁿ  
+- **f82r.22** (B) qokaiin cheor **sheey qokaiin shckhey** qol keeedy qokeeey rasy  
+  - sheey 󿐊󿐏󿐆󿐆󿐗 ŠEⁿ · qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 (qo)Kian · shckhey 󿐊󿐏󿐌󿐢󿐏󿐆󿐗 Š·kʰəⁿ  
+- **f84r.18** (B) otchy olshedy qokedy **shedy okedy shckhy** chckhy olchey schey dal chckhy ral  
+  - shedy 󿐊󿐏󿐆󿐉󿐗 Šeng · okedy 󿐔󿐢󿐆󿐉󿐗 ᴵKeng · shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 Š·kʰiⁿ  
+- **f84r.24** (B) pol tar shedy qokedy okal **shey qokar chckhy** otchey qokchedy chey qokaiin  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · qokar 󿐝󿐔󿐢󿐐󿐃 (qo)Kaʳ · chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 H·kʰiⁿ  
+- **f84r.40** (B) qokeedy dkedy **olshedy qokal shckhy** olkeedy  
+  - olshedy 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 ᴵl·Šeng · qokal 󿐝󿐔󿐢󿐐󿐚 (qo)Kaˡ · shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 Š·kʰiⁿ  
+- **f103r.17** (S) sar **shey qokey keedy qokeey chckhy** qokal oty or aiin  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · qokey 󿐝󿐔󿐢󿐆󿐗 (qo)Kəⁿ · keedy 󿐢󿐆󿐆󿐉󿐗 KEng · qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 (qo)KEⁿ · chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 H·kʰiⁿ  
+- **f103r.25** (S) dar **shey qokain chckhey** chey kain chedal okeeey qoodain okain oteey ol  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · qokain 󿐝󿐔󿐢󿐐󿐀󿐁 (qo)Kuan · chckhey 󿐌󿐏󿐌󿐢󿐏󿐆󿐗 H·kʰəⁿ  
+- **f103v.34** (S) daiin sheey ol chey qok **shey qokaiin checkhy** otedy lshey lchdy  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 (qo)Kian · checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 Hə·kʰiⁿ  
+- **f111v.12** (S) qear ain **shey okeeey qokaiin checkhy** sho lchal sheey shckhey kshartar  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · okeeey 󿐔󿐢󿐆󿐆󿐆󿐗 ᴵKiːⁿ · qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 (qo)Kian · checkhy 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 Hə·kʰiⁿ  
+- **f115v.34** (S) taiin sheckeey lchckhy ldar shdar qotchdy qoky **shedy qokar chckhy**  
+  - shedy 󿐊󿐏󿐆󿐉󿐗 Šeng · qokar 󿐝󿐔󿐢󿐐󿐃 (qo)Kaʳ · chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 H·kʰiⁿ  
+- **f116r.25** (S) chol sheky **shedy qokeey qokeedy shckhy** qokain otal ches oin ain al om  
+  - shedy 󿐊󿐏󿐆󿐉󿐗 Šeng · qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 (qo)KEⁿ · qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 (qo)KEng · shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 Š·kʰiⁿ  
+- **f116r.34** (S) qokain ar raiin shek okain y r **shey qolchey okaiin shckhy** qokam  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · qolchey 󿐝󿐔󿐚󿐌󿐏󿐆󿐗 (qo)lʰəⁿ · okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ᴵKian · shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 Š·kʰiⁿ  
+- **f116r.40** (S) dsheey shey qokey **shey qokain shckhy** chery ol chedy l chey lchy  
+  - shey 󿐊󿐏󿐆󿐗 Šəⁿ · qokain 󿐝󿐔󿐢󿐐󿐀󿐁 (qo)Kuan · shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 Š·kʰiⁿ  
