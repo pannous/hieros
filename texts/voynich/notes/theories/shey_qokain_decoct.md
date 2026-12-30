@@ -1,4 +1,4 @@
-# shey 󿐊󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 + chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 as a recipe formula (C, collected 2026-12-30, not tested)  
+# shey 󿐊󿐏󿐆󿐗 qokain 󿐝󿐔󿐢󿐐󿐀󿐁 + chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 as a recipe formula (C, collected 2026-12-30; the lines read, no recipe found)  
 
 Found while listing shey/sheey (先?) and cheey (千?) for the planet labels (`probes/sky_phrases.py`, all places in `notes/sky_concordance.md`).  
 
@@ -43,3 +43,20 @@ y, or, ar, r and ol (一, 二, 六 in our key) do stand before it, but just as o
 
 ## Sky pages  
 About 35 places with shey, sheey or cheey, among them the star label sheey 󿐊󿐏󿐆󿐆󿐗 on f68r2. No repeated phrase, so no support for 先/千 in the planet labels.  
+
+## The whole lines read (2026-12-30)  
+- The pair kain word + chckhy type is the real unit, not the three words: 83 places in Currier B, only 8 of them with shey/sheey in front and 6 with chedy. Before it stand many different words, so 水 or 先 is not a fixed part.  
+- What follows is different almost every time: line end 5, qokal 󿐝󿐔󿐢󿐐󿐚 4, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗, qokain 󿐝󿐔󿐢󿐐󿐀󿐁, okeedy 󿐔󿐢󿐆󿐆󿐉󿐗, lchedy 󿐚󿐌󿐏󿐆󿐉󿐗 3 each. A formula "remove the dregs" would have one fixed word there.  
+- About half of the pull is the ordinary link between words. Share followed by a chckhy-type word in B:  
+
+  | word before | share |  
+  |---|---|  
+  | kain family (qokain, okaiin, kaiin …) | 9.3 % (83 of 889) |  
+  | tain family (qotain, otaiin …) | 5.3 % (18 of 342) |  
+  | other words in -n | 5.2 % (129 of 2,492) |  
+  | words in -r, -l | 2.3 % |  
+  | words in -y | 1.9 to 2.5 % |  
+
+  Most of the rest is k 󿐢 before k 󿐢: a chckh- word follows the kain family in 6.5 %, other words in -n in 3.8 %, the tain family in 2.3 %. For chcth- words it is 2.8, 1.4 and 2.9 %.  
+- Best line: f103v.34 `daiin sheey ol chey qok shey qokaiin checkhy otedy lshey lchdy` 󿐉󿐐󿐀󿐀󿐁 󿐊󿐏󿐆󿐆󿐗 󿐔󿐚 󿐌󿐏󿐆󿐗 󿐝󿐔󿐢 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 󿐔󿐣󿐆󿐉󿐗 󿐚󿐊󿐏󿐆󿐗 󿐚󿐌󿐏󿐉󿐗: 水煎去 + otedy 湯 "decoction" (`homonyms.md`). It is the only one of the eight with otedy next.  
+- f75r has the pair on three lines in a row (8, 9, 10: qokain chckhy, qokan checkhy, qokain chckhy) and again on 14, so a repeated instruction on that page is possible.  
