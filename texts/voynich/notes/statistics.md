@@ -288,3 +288,7 @@ Currier B, spellings joined: 745 of 1,870 rare words (40 %; made-up words 25 %; 
 ## Order of the sheets and starts of the bath labels (2026-12-30)  
 - Way through the leans of the sheets (probes/page_habit.py): stars 19.6 against 24.1 stirred (none of 300), baths 17.6 against 19.3 (0.02). Table along the way: theories/original_order.md.  
 - 110 bath labels (probes/bath_label_places.py): d- at water 18 of 21, 0.03 as the best of 18 starts inside the pages.  
+
+## First signs of labels, and one line through the book (2026-12-30)  
+- o- on labels: women of the baths 79 %, zodiac 77 %, stars and rosettes 64 %, plants 53 %, jars 52 %, bath water 50 %; d- 5, 1, 9, 12, 11, 12, 31 % (probes/bath_label_places.py).  
+- Leans of sheets and parts (probes/page_habit.py): distance 103/116 to 79/80 0.78; joint kept in 92 of 100 redraws. theories/original_order.md.  

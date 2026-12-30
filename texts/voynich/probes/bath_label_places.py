@@ -10,9 +10,12 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from genre_patterns import glyphs
+from voynich_corpus import tokens
 
 TABLE = Path(__file__).parent.parent / "notes/theories/bath_labels.md"
 PICKED = [("d", "water"), ("dar", "water"), ("otol", "water"), ("ok", "woman")]
+KINDS = {"Lz": "zodiac women", "Ls": "stars", "Lf": "plants", "Lc": "jars"}
+STARTS = ("o", "ok", "ot", "d", "da", "ch", "s", "y")
 LEAST = 5        # labels a start needs
 LONGEST = 4      # signs of a start
 ROUNDS = 5000
@@ -29,6 +32,20 @@ def read_labels():
         elif kind and (m := re.match(r"\| (f\w+)\.\d+ \| ([a-z ]+) \|", line)):
             out.append((m[1], m[2], kind))
     return out
+
+
+def label_starts():
+    """share of the first signs for every kind of label in the book"""
+    groups, seen = defaultdict(list), set()
+    for _, label, kind in read_labels():
+        groups["baths, " + kind].append(label)
+    for t in tokens():
+        kind = KINDS.get(t.locus_type) or ("rosettes" if t.folio.startswith("fRos") and t.locus_type == "L0" else None)
+        if kind and (t.folio, t.line) not in seen:
+            seen.add((t.folio, t.line))
+            groups[kind].append(t.word)
+    lines = ["", "first signs of all labels of the book (first word of each label), percent", f"  {'':16}{'labels':>7}" + "".join(f"{s:>6}" for s in STARTS)]
+    return lines + [f"  {kind:16}{len(found):7}" + "".join(f"{sum(w.startswith(s) for w in found) / len(found):6.0%}" for s in STARTS) for kind, found in groups.items()]
 
 
 def chance(hits, size, good, total):
@@ -77,6 +94,7 @@ def main():
             cells.append(f"{alone:.3f} / {sum(b <= p + 1e-12 for b in best[inside]) / ROUNDS:.3f}")
         out.append(f"  {start + '- ' + glyphs(start):14} at {kind:6} {sum(kinds[i] == kind for i in members):3} of {len(members):3}   all places {cells[0]}   inside the page {cells[1]}"
                    + ("   (picked by eye)" if (start, kind) in PICKED else ""))
+    out += label_starts()
     OUT.write_text("\n".join(out) + "\n", encoding="utf8")
     print("\n".join(out))
 

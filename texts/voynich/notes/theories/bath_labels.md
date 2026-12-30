@@ -23,7 +23,8 @@ The labels are dealt again over the places, inside their own page only, and the 
 - (C) **Only d- holds:** a label starting with d- stands at water. The three exceptions: dotedy f77r.8 and dolol f82r.43 beside women, daiinoty f82v.3 at the rainbow.  
 - (C) dar- is no more than a part of d-. otol- and ok- are weakened: their pages are mostly water or mostly women anyway.  
 - The places are my own judgement and half of the d- labels are on f75v.  
-- (U) So d- itself may carry the meaning, as a word or first part set before the name, and 落 for darol loses its special place.  
+- 落 for darol loses its special place.  
+- **Seen since over all labels of the book: d- is common with all things and nearly absent with women, so it is no word for water: label_starts.md.**  
 
 
 ## Falling or running water (43)  

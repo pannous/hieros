@@ -1287,3 +1287,6 @@ Fits by the word counts, but 40 % cut in two against 74 to 95 % in Chinese writt
 
 ## Bath labels: otol- where water comes out, ok- beside women, darol = 落 (2026-12-30)  
 Dealt again inside their pages, such patterns come up by chance in 47 to 61 of 100 deals. d- at water stays (0.03), dar- only as part of it. Details: bath_labels.md.  
+
+## d- as a word for water; a key of its own for each sheet (2026-12-30)  
+d- is as common on labels of stars, plants, jars and rosettes (9 to 12 %), it only avoids women: label_starts.md. Words that differ in one sign do not take each other's place from sheet to sheet, except perhaps al/ol and ar/or: page_habit.md.  

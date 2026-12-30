@@ -44,6 +44,17 @@ All sign choices of each sheet; the shortest way from sheet to sheet, all orders
 - Along the star order: -ain of all -ain/-aiin 65, 56, 33, 22, 15, 33 %; ch of all ch/sh 53, 71, 82, 73, 85, 83 %; chedy of all chedy/cheody 97, 96, 90, 81, 86, 84 %.  
 - Davis & Layfield used the words of the pages, we the choices inside the words, but it is the same text: two methods, not two witnesses. Pelling's order from the pictures is a second witness.  
 
+### One line through the book (user's choice "Which sheet came first", 2026-12-30)  
+Baths, stars, herbal and pharma pages by their leans; shortest way, both ends free:  
+**herbal A – pharma A – herbal B – stars 106/113 – 104/115 – 105/114 – 107/112 – 108/111 – 103/116 – baths 79/80 – 75/84 – 78/81 – 76/83 – 77/82**  
+- (C) Nothing told the search which pages belong together, and still the stars and the baths come out as two unbroken stretches (93 of 100 times when the words are drawn again).  
+- (C) They meet at **103/116 and 79/80** (92 of 100). These two sheets are as close (0.78) as neighbours inside one quire, and of all bath sheets 79/80 is the one nearest to the stars.  
+- (C) The other end of the stars, 106/113, lies nearest to herbal B (1.00; 103/116 1.61).  
+- Shaky: the order of 104, 105, 106, and which bath sheet follows 79/80.  
+- (U) If the herbal pages came first, the stars were written before the baths: 104–106 first, 103/116 last, then 79/80. If the baths came first, all runs backwards. The spelling alone gives no direction.  
+- Known before: others too put the parts in the row herbal A, herbal B, stars, baths by their words (from memory, source not looked up). New is the single sheets at the joint.  
+- Odd: stars and baths are given to two different hands (3 and 2, Davis), yet the drift goes on from one to the other.  
+
 ## Own negative  
 - Davis & Layfield's "inner faces of a bifolio are closest" is not reproduced with tf-idf cosine (z +0.2); even recto/verso of one leaf are not closer than random same-section pages (z −1.3): single herbal pages are dominated by their plant, so page-level adjacency is invisible to vocabulary (probe §2)  
 

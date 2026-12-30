@@ -63,3 +63,10 @@ Bits told about each choice, above chance (Currier B).
 | Chinese medical books, syllables with tones | 613 to 850 | 7.7 to 8.1 | 95 to 98 % |  
 - (C) The bits a word come down to those of a Chinese syllable, but only when nearly everything is joined, and then k and t, l and r are no longer told apart.  
 - (C) The number of different words stays three to four times too high; 63 % of them occur once. So free spelling alone does not turn a Voynich word into one syllable. Many words must hold more than one.  
+
+## A key for each sheet? (user's choice "Key per sheet", 2026-12-30)  
+If a sheet only spelled the same words another way, one spelling would take the other's place, and their sum would keep still from sheet to sheet.  
+- (C) It does not. Sum against parts (1.00 = two unrelated words): ain/aiin 0.93, k/t 1.38, ch/sh 1.51, e/ee 1.28, l/r 1.29, qo/o 1.30. Words alike in form rather come and go **together**.  
+- qokain 󿐝󿐔󿐢󿐐󿐀󿐁 and qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁: unrest 14.3 and 6.7, together 10.0; so qokaiin does not simply step in for qokain.  
+- Only a/o looks like an exchange, in two pairs: al 󿐐󿐚 6.4 + ol 󿐔󿐚 23.7 = 10.4, ar 󿐐󿐃 5.6 + or 󿐔󿐃 4.3 = 3.6 (0.57 and 0.72; 8 and 19 of 100 unrelated pairs are as low). If ol is only another al, ol = 浴 "bathe" loses ground.  
+- (U) So a key per sheet by swapping signs has no support, and no sheet was read with one. The sheets differ in which words they use, not only in how they spell them.  
