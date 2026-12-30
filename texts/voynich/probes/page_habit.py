@@ -7,6 +7,7 @@ import math
 import random
 import re
 import statistics
+import sys
 from collections import Counter, defaultdict
 from itertools import combinations, permutations
 from pathlib import Path
@@ -364,6 +365,7 @@ def order_lines(rng):
 
 DRIFT_WORDS = 250   # words a group of pages needs for the line through the whole book
 DRIFT_ROUNDS = 200
+OTHER_WORDS, OTHER_ROUNDS = 200, 200   # for the single sheets of the other Currier B pages
 
 
 def drift_group(token):
@@ -437,6 +439,31 @@ def drift_lines(rng):
         whole += sum(a != b for a, b in zip(kinds, kinds[1:])) == 1
     lines.append(f"  {DRIFT_ROUNDS} times with the words drawn again: baths and stars stay two unbroken stretches {whole / DRIFT_ROUNDS:.0%}; neighbours: "
                  + ", ".join(f"{a} ~ {b} {n / DRIFT_ROUNDS:.0%}" for (a, b), n in joints.most_common(16)))
+    return lines
+
+
+def other_sheet_lines(rng):
+    """--sheets: every other Currier B sheet (herbal, rosettes, text pages) against the sheets of the line through the book"""
+    def group(t):
+        return f"{t.I} {t.Q}{t.B} hand {t.H}" if t.L == "B" and t.I not in "BS" else drift_group(t)
+    folios, by_group = defaultdict(dict), defaultdict(list)
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.word.isalpha() and (g := group(t)):
+            by_group[g].append(t.word)
+            folios[g][t.folio] = True
+    by_group = {g: ws for g, ws in by_group.items() if len(ws) >= OTHER_WORDS}
+    known = sorted(g for g in by_group if g.split()[0] in ("baths", "stars"))
+    others = sorted(set(by_group) - set(known) - {"herbal A", "pharma A"})
+    far = group_distances([(w, g) for g, ws in by_group.items() for w in ws])
+    nearest = defaultdict(Counter)
+    for _ in range(OTHER_ROUNDS):
+        drawn = group_distances([(w, g) for g, ws in by_group.items() for w in rng.choices(ws, k=len(ws))])
+        for g in others:
+            nearest[g][min(known, key=lambda k: drawn[g, k])] += 1
+    lines = [f"other Currier B sheets (picture, quire and sheet, hand): distance of their leans from the sheets of baths and stars; nearest sheet in {OTHER_ROUNDS} new draws of the words"]
+    for g in others:
+        lines += [f"  {g} ({len(by_group[g])} words; {', '.join(folios[g])})", "      " + ", ".join(f"{k} {far[g, k]:.2f}" for k in sorted(known, key=lambda k: far[g, k])[:5])
+                  + "   nearest: " + ", ".join(f"{k} {n / OTHER_ROUNDS:.0%}" for k, n in nearest[g].most_common(3))]
     return lines
 
 
@@ -574,6 +601,11 @@ def neighbour_lines(rng):
 
 
 def main():
+    if "--sheets" in sys.argv:
+        text = "\n".join(other_sheet_lines(random.Random(SEED)))
+        OUT.with_name("page_habit_sheets.out").write_text(text + "\n", encoding="utf8")
+        print(text)
+        return
     rng = random.Random(SEED)
     words = found()
     lines = [__doc__.split("\n")[0], "", "strokes 1 / 2 / 3 before -n and -r"]

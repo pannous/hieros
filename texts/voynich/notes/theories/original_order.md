@@ -55,6 +55,29 @@ Baths, stars, herbal and pharma pages by their leans; shortest way, both ends fr
 - Known before: others too put the parts in the row herbal A, herbal B, stars, baths by their words (from memory, source not looked up). New is the single sheets at the joint.  
 - Odd: stars and baths are given to two different hands (3 and 2, Davis), yet the drift goes on from one to the other.  
 
+### The other Currier B sheets on this line (night shift 2026-12-30, probes/page_habit.py --sheets → page_habit_sheets.out)  
+Which sheet of baths or stars has the most similar spelling, and how often it stays the nearest when the words are drawn again:  
+| sheet | nearest | how often | distance |  
+|---|---|---|---|  
+| **f76r, the text page that opens the baths** | **stars 103/116** | 64 % | **0.66** |  
+| **rosettes sheet, text pages** f85r1, f86v5, f86v6 | **stars 106/113** | 90 % | 0.72 |  
+| rosettes sheet, pages with drawings | stars 106/113 | 59 % | 0.86 |  
+| herbal 26/31 | stars 106/113 | 66 % | 1.09 |  
+| herbal 34/39 | stars 106/113 | 62 % | 1.17 |  
+| herbal 50/55 | stars 107/112 | 54 % | 1.15 |  
+| herbal 33/40 | stars 106/113, 107/112 | 38, 36 % | 1.32 |  
+| herbal 57/66 | stars 106/113 | 94 % | 1.45 |  
+| **herbal 41/48** (hand 5) | **baths 78/81** | 80 % | 0.81 |  
+| herbal 43/46 | stars 106/113, baths 78/81 | 38, 34 % | 1.13, 1.10 |  
+| herbal 94/95 (hand 3) | baths 78/81, stars 106/113 | 40, 26 % | 0.95 |  
+| f66r (hand 5) | baths 76/83 | 58 % | 1.52 |  
+
+- (C) **f76r lies in the region of the joint:** it is as near to the star sheet 103/116 (hand 3) as to the bath sheets of its own hand 2. Which is nearest depends on how the other pages are grouped: 103/116 0.66 before 79/80 0.82, or 103/116 and 75/84 both 0.80.  
+- (C) The rosettes sheet belongs with the stars 106/113, the other end.  
+- (C) **Herbal B is no single step of the line.** Five sheets lie near the stars 106/113 and 107/112, three (41/48, 43/46, 94/95) near the baths 78/81 as well. "Herbal B" as one point was an average.  
+- (U) So the line is a likeness, not a proved order in time: herbal sheets may have been written at different times beside the stars and the baths.  
+- Against sheets as one piece: f76r is nearest to 103/116, but the rest of its own sheet (f76v, f83) is 1.14 to 1.31 away from it, farther than five other sheets.  
+
 ## Own negative  
 - Davis & Layfield's "inner faces of a bifolio are closest" is not reproduced with tf-idf cosine (z +0.2); even recto/verso of one leaf are not closer than random same-section pages (z −1.3): single herbal pages are dominated by their plant, so page-level adjacency is invisible to vocabulary (probe §2)  
 
