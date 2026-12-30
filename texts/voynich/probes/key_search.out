@@ -4,619 +4,86 @@ vocabulary 507 syllables, 524 single part changes; Voynich bigrams: fit half 190
 gain = bits per syllable saved by the previous syllable under the variety's bigram model; Δ = after search − before (identity key)
 
 stream                                   | fit before | fit after | test before | test after |  test Δ
-Dunhuang, Tibetan letters                |    -2.2819 |   -0.2866 |     -2.2612 |    -0.3041 | +1.9570
-  shuffled within lines 1                |    -2.3239 |   -0.8824 |     -2.3266 |    -0.8783 | +1.4483
-  shuffled within lines 2                |    -2.3386 |   -0.8929 |     -2.3286 |    -0.8724 | +1.4561
-  shuffled within lines 3                |    -2.3010 |   -0.8796 |     -2.3533 |    -0.8651 | +1.4882
-  shuffled within lines 4                |    -2.3483 |   -0.7973 |     -2.3395 |    -0.7959 | +1.5436
-  z of test Δ against the shuffled       | +12.6
-Hakka (IPA)                              |    -2.4581 |   -0.3838 |     -2.4721 |    -0.3879 | +2.0841
-  shuffled within lines 1                |    -2.4596 |   -0.8621 |     -2.4368 |    -0.9025 | +1.5343
-  shuffled within lines 2                |    -2.4630 |   -0.3144 |     -2.4742 |    -0.3225 | +2.1517
-  shuffled within lines 3                |    -2.4790 |   -0.8520 |     -2.4821 |    -0.8911 | +1.5909
-  shuffled within lines 4                |    -2.4650 |   -0.2987 |     -2.4843 |    -0.3246 | +2.1597
-  z of test Δ against the shuffled       | +0.8
-Min today (Tâi-lô)                       |    -2.4420 |   -1.0204 |     -2.4445 |    -1.0202 | +1.4243
-  shuffled within lines 1                |    -2.4210 |   -1.0324 |     -2.4246 |    -1.0708 | +1.3538
-  shuffled within lines 2                |    -2.4283 |   -0.9946 |     -2.4302 |    -0.9993 | +1.4309
-  shuffled within lines 3                |    -2.4351 |   -0.9760 |     -2.4518 |    -0.9898 | +1.4620
-  shuffled within lines 4                |    -2.4130 |   -0.9856 |     -2.4399 |    -0.9831 | +1.4568
-  z of test Δ against the shuffled       | -0.0
-Tang (IPA)                               |    -2.3129 |   -0.5745 |     -2.3176 |    -0.5954 | +1.7222
-  shuffled within lines 1                |    -2.3696 |   -1.4228 |     -2.3740 |    -1.4024 | +0.9717
-  shuffled within lines 2                |    -2.3655 |   -1.4429 |     -2.3877 |    -1.4121 | +0.9755
-  shuffled within lines 3                |    -2.3743 |   -1.4392 |     -2.3913 |    -1.4621 | +0.9292
-  shuffled within lines 4                |    -2.3908 |   -1.4522 |     -2.3930 |    -1.4365 | +0.9565
-  z of test Δ against the shuffled       | +42.0
-calibration: Hakka text, wrong key       |    -0.8982 |   +0.1215 |     -0.8885 |    +0.0876 | +0.9761
-  under the true key                     |    +0.2828 |           |     +0.2561 |
+Dunhuang, Tibetan letters                |    -1.9622 |   -0.2075 |     -1.9418 |    -0.2193 | +1.7225
+  shuffled within lines 1                |    -1.9491 |   -0.5151 |     -1.9240 |    -0.5191 | +1.4049
+  shuffled within lines 2                |    -1.9729 |   -0.5510 |     -1.9396 |    -0.5352 | +1.4045
+  shuffled within lines 3                |    -1.9426 |   -0.3605 |     -1.9512 |    -0.3602 | +1.5909
+  shuffled within lines 4                |    -1.9767 |   -0.3088 |     -1.9608 |    -0.3277 | +1.6331
+  z of test Δ against the shuffled       | +2.0
+Hakka (IPA)                              |    -2.2950 |   -0.5587 |     -2.2833 |    -0.6023 | +1.6811
+  shuffled within lines 1                |    -2.2507 |   -0.5434 |     -2.2376 |    -0.5845 | +1.6531
+  shuffled within lines 2                |    -2.2541 |   -0.5428 |     -2.2584 |    -0.5827 | +1.6757
+  shuffled within lines 3                |    -2.2503 |   -0.6491 |     -2.2806 |    -0.6979 | +1.5827
+  shuffled within lines 4                |    -2.2556 |   -0.6247 |     -2.2583 |    -0.6401 | +1.6182
+  z of test Δ against the shuffled       | +1.4
+Min today (Tâi-lô)                       |    -2.1539 |   -0.5075 |     -2.1510 |    -0.5563 | +1.5947
+  shuffled within lines 1                |    -2.1348 |   -0.7307 |     -2.1384 |    -0.7743 | +1.3642
+  shuffled within lines 2                |    -2.1335 |   -0.7651 |     -2.1543 |    -0.7882 | +1.3660
+  shuffled within lines 3                |    -2.1362 |   -0.7476 |     -2.1551 |    -0.7695 | +1.3856
+  shuffled within lines 4                |    -2.1238 |   -1.1969 |     -2.1416 |    -1.2275 | +0.9141
+  z of test Δ against the shuffled       | +1.7
+Tang (IPA)                               |    -2.0418 |   -0.4645 |     -2.0267 |    -0.4756 | +1.5511
+  shuffled within lines 1                |    -2.0819 |   -0.5012 |     -2.0732 |    -0.4833 | +1.5899
+  shuffled within lines 2                |    -2.0722 |   -0.5194 |     -2.0576 |    -0.5016 | +1.5560
+  shuffled within lines 3                |    -2.0619 |   -0.5149 |     -2.0641 |    -0.5028 | +1.5613
+  shuffled within lines 4                |    -2.0983 |   -0.5000 |     -2.0954 |    -0.4943 | +1.6011
+  z of test Δ against the shuffled       | -1.4
+calibration: Hakka text, wrong key       |    +0.0539 |   +0.3371 |     +0.0359 |    +0.3158 | +0.2800
+  under the true key                     |    +0.3858 |           |     +0.3624 |
 
 ## Dunhuang, Tibetan letters: changes found (fit gain, test gain)
-  start: -2.2819 -2.2612
-  coda ∅ → ŋ: -2.0456 -2.0245
-  coda m → ∅: -1.6375 -1.6283
-  vowel a → ə: -1.3284 -1.3017
-  vowel o → a: -1.0843 -1.0722
-  ending ∅ → stop: -0.7907 -0.8195
-  ending nasal → stop: -0.4384 -0.4431
-  onset H → L: -0.3831 -0.3999
-  vowel i → ᵊ: -0.3467 -0.3611
-  onset K → t: -0.3006 -0.3152
-  onset r → Š: -0.2866 -0.3041
+  start: -1.9622 -1.9418
+  coda ∅ → ŋ: -1.6700 -1.6331
+  coda m → ∅: -1.1622 -1.1591
+  vowel a → ə: -0.9512 -0.9292
+  vowel o → a: -0.7646 -0.7538
+  ending ∅ → stop: -0.5438 -0.5649
+  ending nasal → stop: -0.3117 -0.3169
+  onset H → L: -0.2716 -0.2833
+  onset ∅ → t: -0.2535 -0.2760
+  onset fʰ → ŋ: -0.2227 -0.2386
+  vowel i → ᵊ: -0.2075 -0.2193
 
 ## Hakka (IPA): changes found (fit gain, test gain)
-  start: -2.4581 -2.4721
-  coda ∅ → ŋ: -2.3401 -2.3543
-  coda m → ∅: -1.9982 -2.0216
-  onset K → rʰ: -1.6960 -1.6978
-  vowel U → ᵊ: -1.4332 -1.4845
-  ending nasal → stop: -1.1952 -1.2649
-  onset N → rʰ: -0.9559 -1.0267
-  onset H → ∅: -0.8347 -0.8887
-  ending ∅ → stop: -0.6499 -0.6493
-  vowel a → i: -0.4415 -0.4388
-  onset t → rʰ: -0.3838 -0.3879
+  start: -2.2950 -2.2833
+  coda ∅ → m: -1.9471 -1.9952
+  onset ∅ → t: -1.8033 -1.8555
+  onset N → rʰ: -1.7155 -1.7703
+  onset K → rʰ: -1.6418 -1.6749
+  coda n → ∅: -1.5540 -1.5802
+  coda ∅ → ŋ: -1.1721 -1.1791
+  ending ∅ → stop: -0.9069 -0.9367
+  vowel i → ᵊ: -0.7006 -0.7430
+  ending open → stop: -0.6098 -0.6508
+  onset S → L: -0.5587 -0.6023
 
 ## Min today (Tâi-lô): changes found (fit gain, test gain)
-  start: -2.4420 -2.4445
-  ending ∅ → stop: -2.2887 -2.2981
-  ending open → stop: -2.1095 -2.1088
-  onset H → rʰ: -1.9766 -1.9873
-  onset K → rʰ: -1.7964 -1.7928
-  onset l → rʰ: -1.5879 -1.5711
-  onset S → Nʰ: -1.4445 -1.4516
-  onset kʰ → Š: -1.3101 -1.3029
-  onset t → Nʰ: -1.2057 -1.2003
-  onset ∅ → rʰ: -1.0941 -1.1052
-  onset fʰ → ŋ: -1.0204 -1.0202
+  start: -2.1539 -2.1510
+  onset K → rʰ: -1.9323 -1.9248
+  onset H → rʰ: -1.7460 -1.7433
+  onset l → rʰ: -1.5307 -1.5211
+  onset t → rʰ: -1.3922 -1.3652
+  onset Š → rʰ: -1.2580 -1.2368
+  onset ∅ → rʰ: -1.1361 -1.1271
+  coda ∅ → ŋ: -1.0246 -1.0111
+  vowel i → ᵊ: -0.7913 -0.8031
+  coda m → ∅: -0.6175 -0.6349
+  ending ∅ → stop: -0.5075 -0.5563
 
 ## Tang (IPA): changes found (fit gain, test gain)
-  start: -2.3129 -2.3176
-  coda ∅ → m: -2.1357 -2.1274
-  ending nasal → stop: -2.0603 -2.0799
-  onset K → pʰ: -1.9604 -1.9725
-  onset H → Š: -1.8664 -1.8893
-  coda m → ∅: -1.7856 -1.8057
-  coda ∅ → ŋ: -1.0843 -1.0597
-  vowel U → ᵊ: -0.9179 -0.9364
-  onset ∅ → pʰ: -0.7549 -0.7829
-  onset t → pʰ: -0.6242 -0.6561
-  vowel e → y: -0.5745 -0.5954
+  start: -2.0418 -2.0267
+  coda ∅ → m: -1.7537 -1.7668
+  vowel e → o: -1.6732 -1.6921
+  onset K → t: -1.5912 -1.5863
+  ending nasal → stop: -1.5282 -1.5391
+  coda m → ∅: -1.4360 -1.4506
+  coda ∅ → ŋ: -0.9011 -0.8946
+  onset H → pʰ: -0.6885 -0.7057
+  ending open → stop: -0.5973 -0.6045
+  onset Š → pʰ: -0.5277 -0.5372
+  vowel a → ᵊ: -0.4645 -0.4756
 
-## calibration: wrong key onset ŋ → pʰ, onset fʰ → tʰ, onset t → p
-  start: -0.8982 -0.8885
-  onset t → tʰ: -0.1514 -0.1260
-  onset ŋ → t: +0.1069 +0.0770
-  onset fʰ → ŋ: +0.1188 +0.0888
-  onset pʰ → p: +0.1215 +0.0876
-
-# v2: a lost dialect searched against shuffled readings
-source spellings: 15527 characters (Dunhuang letters, else Uyghur letters, else Late Tang); 1365 distinct spellings; rule values per part: onset 24, medial 4, nucleus 8, coda 6, stop 3
-score = gain under the real readings − mean gain under shuffled readings (bits per syllable); test gain = raw gain on the test half
-
-stream                                       | fit before | fit after | test before | test after |  test Δ | raw test after
-Voynich                                      |    -0.0105 |   +0.3638 |     -0.0240 |    +0.2735 | +0.2975 |        -2.2196
-Voynich shuffled within lines 1              |    +0.0136 |   +0.2636 |     -0.0242 |    +0.2148 | +0.2390 |        -2.3289
-Voynich shuffled within lines 2              |    -0.0240 |   +0.2316 |     -0.0079 |    +0.1496 | +0.1576 |        -2.3651
-Voynich shuffled within lines 3              |    -0.0041 |   +0.2367 |     -0.0237 |    +0.1444 | +0.1681 |        -2.3778
-Voynich shuffled within lines 4              |    -0.0006 |   +0.2796 |     -0.0336 |    +0.1742 | +0.2078 |        -2.3862
-calibration: text through a wrong dialect    |    +0.4957 |   +1.6405 |     +0.4318 |    +1.5951 | +1.1633 |        -0.4310
-calibration: text as Hakka                   |    +0.1395 |   +1.9335 |     +0.1211 |    +1.9004 | +1.7793 |        -1.0975
-
-## Voynich: rules found (fit score, test score, raw test gain)
-  start: -0.0105 -0.0240 -2.4113
-  nucleus ɑ → ɨ: +0.0911 +0.0768 -2.3541
-  onset ph → n: +0.1335 +0.1000 -2.3209
-  onset p → th: +0.1727 +0.1406 -2.2841
-  stop no stop → stop: +0.2007 +0.1568 -2.2945
-  onset b → z: +0.2327 +0.1792 -2.2681
-  onset ŋ → l: +0.2478 +0.1970 -2.2528
-  onset s → kh: +0.2570 +0.2030 -2.2517
-  onset v → z: +0.2666 +0.2130 -2.2470
-  onset ts → tsh: +0.2760 +0.2130 -2.2653
-  onset h → n: +0.3209 +0.2400 -2.2535
-  onset kh → ts: +0.3340 +0.2580 -2.2405
-  onset f → p: +0.3398 +0.2605 -2.2431
-  onset n → r: +0.3420 +0.2581 -2.2452
-  onset m → ts: +0.3438 +0.2677 -2.2224
-  onset kh → n: +0.3490 +0.2650 -2.2246
-  onset r → n: +0.3511 +0.2635 -2.2271
-  onset dz → z: +0.3556 +0.2729 -2.2198
-  onset v → r: +0.3592 +0.2693 -2.2183
-  onset ɖ → ts: +0.3615 +0.2700 -2.2194
-  onset r → m: +0.3638 +0.2735 -2.2196
-
-## Voynich shuffled within lines 1: rules found (fit score, test score, raw test gain)
-  start: +0.0136 -0.0242 -2.5032
-  nucleus ɑ → ɨ: +0.0734 +0.0404 -2.4625
-  coda m → ŋ: +0.0944 +0.0683 -2.4337
-  onset dz → h: +0.1115 +0.0793 -2.4173
-  nucleus u → o: +0.1332 +0.0898 -2.3883
-  onset tsh → ∅: +0.1526 +0.1090 -2.3763
-  onset z → th: +0.1678 +0.1140 -2.3692
-  onset b → h: +0.1767 +0.1207 -2.3620
-  onset th → tsh: +0.1848 +0.1226 -2.3643
-  coda i → m: +0.1966 +0.1408 -2.3644
-  onset h → s: +0.2035 +0.1498 -2.3608
-  onset ∅ → ŋ: +0.2112 +0.1638 -2.3651
-  nucleus o → u: +0.2170 +0.1675 -2.3602
-  onset ph → m: +0.2231 +0.1815 -2.3436
-  onset p → m: +0.2338 +0.1831 -2.3413
-  onset v → m: +0.2407 +0.1858 -2.3389
-  onset ɖ → s: +0.2466 +0.1871 -2.3372
-  onset n → r: +0.2514 +0.1899 -2.3351
-  onset ŋ → m: +0.2571 +0.2047 -2.3336
-  onset g → s: +0.2611 +0.2126 -2.3308
-  onset v → tsh: +0.2636 +0.2148 -2.3289
-
-## Voynich shuffled within lines 2: rules found (fit score, test score, raw test gain)
-  start: -0.0240 -0.0079 -2.4966
-  nucleus ɑ → ɨ: +0.0720 +0.0535 -2.4559
-  onset b → z: +0.0937 +0.0563 -2.4502
-  onset g → tsh: +0.1110 +0.0667 -2.4464
-  coda m → ŋ: +0.1275 +0.0875 -2.4154
-  onset ɖ → l: +0.1387 +0.0992 -2.4117
-  coda u → n: +0.1476 +0.0951 -2.4233
-  onset p → th: +0.1620 +0.1178 -2.4070
-  onset z → l: +0.1725 +0.1230 -2.4019
-  onset ph → n: +0.1807 +0.1232 -2.3789
-  stop liquid → stop: +0.1925 +0.1291 -2.3762
-  onset ŋ → z: +0.1998 +0.1334 -2.3741
-  onset r → ɖ: +0.2067 +0.1344 -2.3716
-  onset t → ph: +0.2186 +0.1336 -2.3759
-  onset v → m: +0.2235 +0.1406 -2.3707
-  onset f → m: +0.2272 +0.1455 -2.3680
-  onset s → z: +0.2305 +0.1476 -2.3668
-  medial y → i: +0.2312 +0.1493 -2.3654
-  onset v → n: +0.2316 +0.1496 -2.3651
-
-## Voynich shuffled within lines 3: rules found (fit score, test score, raw test gain)
-  start: -0.0041 -0.0237 -2.5269
-  nucleus ɑ → ɨ: +0.0744 +0.0423 -2.4826
-  coda m → ŋ: +0.1048 +0.0596 -2.4527
-  onset b → s: +0.1230 +0.0706 -2.4411
-  onset ph → n: +0.1418 +0.0805 -2.4263
-  onset p → th: +0.1596 +0.0962 -2.4093
-  onset ɖ → l: +0.1689 +0.0987 -2.4098
-  onset g → kh: +0.1775 +0.1131 -2.3991
-  onset kh → tsh: +0.1844 +0.1263 -2.3905
-  coda m → n: +0.1918 +0.1346 -2.3847
-  onset d → h: +0.1980 +0.1299 -2.3917
-  onset ŋ → n: +0.2063 +0.1301 -2.3988
-  onset n → s: +0.2165 +0.1453 -2.3958
-  onset z → l: +0.2205 +0.1465 -2.3940
-  onset v → n: +0.2239 +0.1481 -2.3899
-  medial y → i: +0.2258 +0.1494 -2.3885
-  onset f → dz: +0.2276 +0.1441 -2.3883
-  onset ɖ → z: +0.2296 +0.1464 -2.3836
-  coda i → n: +0.2299 +0.1384 -2.3803
-  onset kh → s: +0.2331 +0.1445 -2.3810
-  onset n → ŋ: +0.2367 +0.1444 -2.3778
-
-## Voynich shuffled within lines 4: rules found (fit score, test score, raw test gain)
-  start: -0.0006 -0.0336 -2.5031
-  nucleus ɑ → ɨ: +0.0757 +0.0420 -2.4523
-  onset ∅ → z: +0.0991 +0.0387 -2.4824
-  stop no stop → liquid: +0.1147 +0.0633 -2.4457
-  onset z → th: +0.1279 +0.0683 -2.4373
-  onset b → ts: +0.1402 +0.0773 -2.4369
-  onset h → n: +0.1519 +0.1018 -2.4297
-  onset ts → h: +0.1867 +0.1221 -2.4085
-  onset ŋ → ∅: +0.1980 +0.1362 -2.3916
-  stop no stop → stop: +0.2096 +0.1267 -2.4002
-  onset ph → m: +0.2355 +0.1410 -2.4014
-  onset f → r: +0.2463 +0.1476 -2.3939
-  onset ɖ → s: +0.2562 +0.1546 -2.3930
-  onset p → ph: +0.2603 +0.1619 -2.3897
-  onset d → th: +0.2635 +0.1619 -2.3887
-  onset v → kh: +0.2666 +0.1664 -2.3803
-  onset kh → m: +0.2752 +0.1741 -2.3811
-  onset m → n: +0.2779 +0.1758 -2.3808
-  medial y → i: +0.2789 +0.1776 -2.3792
-  onset n → v: +0.2796 +0.1742 -2.3862
-
-## calibration: text through a wrong dialect: rules found (fit score, test score, raw test gain)
-  wrong dialect used: onset ph → s, onset dz → kh, nucleus ɨ → ɑ, nucleus i → ɨ, onset k → b, coda ŋ → ∅
-  start: +0.4957 +0.4318 -0.6720
-  nucleus i → ɨ: +0.9488 +0.9203 -0.0519
-  nucleus ɑ → ɛ: +1.1005 +1.0789 -0.0832
-  nucleus u → ɛ: +1.2036 +1.1839 -0.3563
-  medial u → i: +1.3451 +1.2990 -0.4623
-  onset k → kh: +1.4074 +1.3593 -0.3634
-  onset dz → kh: +1.4411 +1.3963 -0.3590
-  onset g → kh: +1.4806 +1.4295 -0.3844
-  onset f → h: +1.5079 +1.4533 -0.3961
-  onset b → f: +1.5362 +1.4857 -0.3853
-  onset ŋ → l: +1.5505 +1.4965 -0.3817
-  onset p → v: +1.5673 +1.5219 -0.4076
-  onset n → kh: +1.5766 +1.5226 -0.4152
-  onset k → v: +1.5850 +1.5337 -0.4260
-  onset dz → v: +1.6034 +1.5431 -0.4557
-  medial y → u: +1.6128 +1.5498 -0.4396
-  onset z → dz: +1.6219 +1.5576 -0.4392
-  onset n → th: +1.6278 +1.5700 -0.4494
-  onset v → kh: +1.6346 +1.5762 -0.4422
-  onset p → n: +1.6375 +1.5788 -0.4316
-  onset th → h: +1.6405 +1.5951 -0.4310
-
-## calibration: text as Hakka: rules found (fit score, test score, raw test gain)
-  start: +0.1395 +0.1211 -1.2134
-  medial u → i: +0.4604 +0.4337 -1.0869
-  onset ŋ → v: +0.6357 +0.6060 -1.1151
-  onset th → v: +0.7187 +0.6811 -1.0917
-  onset v → ŋ: +0.8264 +0.7868 -0.9171
-  nucleus ɑ → ɛ: +0.9177 +0.8927 -1.0011
-  onset k → m: +0.9906 +0.9756 -0.9347
-  nucleus i → ɨ: +1.1434 +1.1087 -1.4494
-  nucleus e → i: +1.3942 +1.3900 -1.2366
-  onset b → ph: +1.4600 +1.4402 -1.1886
-  nucleus ɑ → ɨ: +1.5209 +1.4985 -1.1991
-  onset g → th: +1.5685 +1.5451 -1.2213
-  nucleus ɛ → ɨ: +1.6140 +1.5866 -1.4114
-  onset d → ts: +1.6887 +1.6377 -1.3746
-  onset f → ɖ: +1.7643 +1.7245 -1.3129
-  onset ph → tsh: +1.8002 +1.7624 -1.2948
-  onset p → kh: +1.8604 +1.8306 -1.2258
-  onset ŋ → l: +1.8879 +1.8593 -1.2244
-  onset r → ∅: +1.9037 +1.8672 -1.2022
-  onset t → dz: +1.9166 +1.8847 -1.1665
-  onset dz → ŋ: +1.9335 +1.9004 -1.0975
-
-# v3: a lost dialect against fresh shuffled readings each round; the raw gain must rise too
-source spellings: 15527 characters (Dunhuang letters, else Uyghur letters, else Late Tang); 1365 distinct spellings; rule values per part: onset 24, medial 4, nucleus 8, coda 6, stop 3
-test score = gain under the real readings − mean gain under 10 fixed shuffled readings on the test half (bits per syllable); raw = gain under the real readings alone
-
-stream                                       | rules | test before | test after |  test Δ | raw before | raw after
-Voynich                                      |    17 |     -0.0147 |    +0.2428 | +0.2575 |    -2.4113 |   -2.1417
-Voynich shuffled within lines 1              |    18 |     -0.0324 |    +0.4156 | +0.4481 |    -2.5032 |   -1.3520
-Voynich shuffled within lines 2              |    18 |     -0.0151 |    +0.2231 | +0.2382 |    -2.4966 |   -2.2436
-Voynich shuffled within lines 3              |    18 |     -0.0382 |    +0.3457 | +0.3839 |    -2.5269 |   -2.2352
-Voynich shuffled within lines 4              |    18 |     -0.0254 |    +0.2863 | +0.3117 |    -2.5031 |   -2.2387
-Voynich shuffled within lines 5              |    16 |     -0.0443 |    +0.1548 | +0.1991 |    -2.5505 |   -2.3215
-Voynich shuffled within lines 6              |    18 |     -0.0511 |    +0.3057 | +0.3568 |    -2.4822 |   -2.2326
-Voynich shuffled within lines 7              |    18 |     -0.0125 |    +0.1450 | +0.1575 |    -2.4943 |   -2.3168
-Voynich shuffled within lines 8              |    18 |     -0.0486 |    +0.1716 | +0.2203 |    -2.5252 |   -2.3055
-Voynich shuffled within lines 9              |    19 |     -0.0231 |    +0.1753 | +0.1984 |    -2.4944 |   -2.2969
-Voynich shuffled within lines 10             |    20 |     -0.0153 |    +0.4454 | +0.4607 |    -2.4828 |   -1.2974
-Voynich shuffled within lines 11             |    15 |     -0.0193 |    +0.4344 | +0.4537 |    -2.4699 |   -1.1211
-Voynich shuffled within lines 12             |    17 |     -0.0283 |    +0.1811 | +0.2094 |    -2.4881 |   -2.2751
-calibration: text through a wrong dialect    |     7 |     +1.1243 |    +1.3282 | +0.2039 |    +0.0154 |   +0.1012
-calibration: text as Hakka                   |    17 |     +0.0941 |    +1.0348 | +0.9408 |    -1.2134 |   -0.5882
-Voynich test Δ +0.2575 vs shuffled-line controls +0.3031 ± 0.1132 (max +0.4607): margin -0.0456, z -0.4, rank 7 of 13
-
-## Voynich: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0147 -2.4113
-  nucleus ɑ → ɨ: +0.0911 +0.0801 -2.3541
-  onset ph → n: +0.1023 +0.1102 -2.3209
-  onset r → tsh: +0.2048 +0.1555 -2.2722
-  onset g → dz: +0.1853 +0.1737 -2.2539
-  onset f → th: +0.1960 +0.1765 -2.2454
-  onset m → l: +0.2266 +0.1545 -2.2390
-  onset dz → z: +0.2056 +0.1761 -2.2262
-  onset m → ts: +0.2124 +0.1967 -2.2239
-  onset b → z: +0.2189 +0.1908 -2.2214
-  onset tsh → ts: +0.2109 +0.1894 -2.2226
-  nucleus u → o: +0.2512 +0.1928 -2.2087
-  onset m → ∅: +0.2206 +0.1992 -2.1988
-  onset ɖ → z: +0.2564 +0.2052 -2.1931
-  onset p → l: +0.2501 +0.2193 -2.1621
-  onset f → l: +0.2862 +0.2327 -2.1524
-  onset z → ph: +0.2729 +0.2385 -2.1529
-  onset l → ɖ: +0.2739 +0.2198 -2.1669
-  onset ŋ → l: +0.2942 +0.2197 -2.1643
-  onset t → tsh: +0.2727 +0.2227 -2.1583
-  onset d → h: +0.2990 +0.2428 -2.1417
-
-## Voynich shuffled within lines 1: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0324 -2.5032
-  nucleus ɑ → ɨ: +0.0513 +0.0204 -2.4625
-  medial ∅ → y: +0.0416 +0.0367 -2.4150
-  nucleus i → ɛ: +0.0806 +0.0601 -2.3835
-  nucleus ɛ → i: +0.0991 +0.0553 -2.3927
-  coda i → ŋ: +0.1349 +0.0781 -2.3665
-  coda ∅ → ŋ: +0.1408 +0.0792 -2.2421
-  coda n → ŋ: +0.1619 +0.1827 -1.8506
-  nucleus a → o: +0.2644 +0.2229 -1.8047
-  nucleus i → e: +0.2477 +0.2431 -1.7300
-  onset tsh → kh: +0.2833 +0.2748 -1.6940
-  nucleus ɑ → e: +0.2917 +0.2799 -1.6239
-  medial i → u: +0.2892 +0.3088 -1.5854
-  onset ph → l: +0.3272 +0.3326 -1.5821
-  onset l → ts: +0.3699 +0.3532 -1.5067
-  onset ts → ph: +0.4212 +0.3785 -1.4853
-  onset ∅ → kh: +0.3607 +0.3850 -1.4844
-  nucleus u → o: +0.4398 +0.3984 -1.4541
-  onset z → kh: +0.4001 +0.3993 -1.4493
-  onset g → tsh: +0.3993 +0.4070 -1.4456
-  onset h → m: +0.4634 +0.4156 -1.3520
-
-## Voynich shuffled within lines 2: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0151 -2.4966
-  medial ∅ → i: +0.0306 +0.0135 -2.4656
-  nucleus ɑ → ɨ: +0.1173 +0.0428 -2.4105
-  coda u → ŋ: +0.1115 +0.0483 -2.4044
-  nucleus ɛ → ɑ: +0.1405 +0.0738 -2.4080
-  onset k → n: +0.1795 +0.0927 -2.4010
-  onset dz → ts: +0.1777 +0.0987 -2.3906
-  onset m → ts: +0.1635 +0.1088 -2.3760
-  nucleus i → ɛ: +0.2269 +0.1143 -2.3385
-  onset n → h: +0.2151 +0.1201 -2.3357
-  nucleus e → o: +0.2367 +0.1390 -2.3329
-  nucleus ɛ → i: +0.2290 +0.1632 -2.3136
-  onset b → th: +0.2580 +0.1818 -2.2916
-  onset z → kh: +0.2540 +0.1755 -2.2959
-  onset ŋ → n: +0.2353 +0.1753 -2.2887
-  stop liquid → stop: +0.2660 +0.1805 -2.2845
-  onset f → z: +0.2445 +0.1885 -2.2759
-  nucleus o → e: +0.3096 +0.2077 -2.2555
-  onset ɖ → l: +0.3026 +0.2126 -2.2496
-  medial i → y: +0.2987 +0.2200 -2.2453
-  onset m → dz: +0.3144 +0.2231 -2.2436
-
-## Voynich shuffled within lines 3: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0382 -2.5269
-  medial ∅ → i: +0.0572 +0.0093 -2.4921
-  nucleus e → ɨ: +0.1081 +0.0789 -2.4153
-  nucleus ɛ → i: +0.1787 +0.1060 -2.4254
-  nucleus u → o: +0.1744 +0.1342 -2.3934
-  onset h → r: +0.1802 +0.1554 -2.3948
-  nucleus ɑ → e: +0.2152 +0.1493 -2.3903
-  nucleus o → u: +0.2120 +0.1489 -2.3959
-  coda i → m: +0.2590 +0.1556 -2.3853
-  onset ts → th: +0.2025 +0.1834 -2.3748
-  coda u → ŋ: +0.2363 +0.1772 -2.3526
-  nucleus i → ɛ: +0.2307 +0.2071 -2.2944
-  nucleus ɨ → i: +0.3150 +0.2815 -2.2897
-  onset t → l: +0.3496 +0.3123 -2.2650
-  onset g → h: +0.3458 +0.3379 -2.2555
-  onset h → m: +0.3153 +0.3359 -2.2539
-  onset n → ɖ: +0.3120 +0.3340 -2.2494
-  onset m → l: +0.3514 +0.3405 -2.2500
-  onset t → dz: +0.3909 +0.3359 -2.2530
-  stop liquid → stop: +0.3724 +0.3458 -2.2424
-  onset r → z: +0.3601 +0.3457 -2.2352
-
-## Voynich shuffled within lines 4: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0254 -2.5031
-  medial ∅ → i: +0.0344 +0.0207 -2.4627
-  nucleus e → ɨ: +0.0925 +0.0623 -2.4128
-  nucleus ɛ → i: +0.1292 +0.1042 -2.4121
-  nucleus i → u: +0.1772 +0.1156 -2.3993
-  onset h → th: +0.1439 +0.1255 -2.4016
-  nucleus i → ɛ: +0.2029 +0.1629 -2.3339
-  onset k → n: +0.1944 +0.1822 -2.3263
-  onset m → ts: +0.2343 +0.2045 -2.3061
-  onset n → h: +0.2522 +0.1953 -2.2974
-  nucleus ɨ → o: +0.2762 +0.2401 -2.2875
-  coda u → ŋ: +0.3472 +0.2566 -2.2822
-  onset r → tsh: +0.3263 +0.2710 -2.2683
-  coda i → m: +0.3732 +0.2851 -2.2563
-  nucleus ɑ → e: +0.3312 +0.2866 -2.2474
-  onset m → tsh: +0.3730 +0.2980 -2.2440
-  onset z → th: +0.3932 +0.3008 -2.2436
-  onset p → ts: +0.3585 +0.3009 -2.2325
-  onset t → m: +0.3339 +0.2927 -2.2336
-  medial i → ∅: +0.3660 +0.2818 -2.2455
-  onset f → n: +0.3806 +0.2863 -2.2387
-
-## Voynich shuffled within lines 5: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0443 -2.5505
-  nucleus ɑ → ɨ: +0.0514 +0.0267 -2.4864
-  onset ph → n: +0.0823 +0.0493 -2.4643
-  coda i → n: +0.1099 +0.0557 -2.4497
-  medial u → i: +0.1214 +0.0749 -2.4174
-  onset k → tsh: +0.0915 +0.0742 -2.4205
-  nucleus u → o: +0.1508 +0.0932 -2.3807
-  stop no stop → stop: +0.1651 +0.0698 -2.3910
-  coda i → ŋ: +0.1613 +0.0774 -2.3911
-  stop liquid → no stop: +0.1621 +0.0760 -2.3970
-  onset b → ts: +0.1719 +0.0897 -2.3843
-  stop stop → no stop: +0.2072 +0.1116 -2.3722
-  onset n → v: +0.1356 +0.1185 -2.3661
-  onset ɖ → l: +0.1563 +0.1262 -2.3647
-  onset z → n: +0.1657 +0.1217 -2.3604
-  onset z → th: +0.1941 +0.1397 -2.3451
-  onset dz → p: +0.1856 +0.1426 -2.3434
-  onset ɖ → th: +0.1998 +0.1409 -2.3399
-  onset k → r: +0.2202 +0.1414 -2.3348
-  onset ŋ → n: +0.2211 +0.1471 -2.3277
-  onset r → tsh: +0.1786 +0.1548 -2.3215
-
-## Voynich shuffled within lines 6: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0511 -2.4822
-  nucleus o → ɨ: +0.0286 -0.0213 -2.4230
-  medial ∅ → i: +0.0886 +0.0231 -2.3839
-  nucleus ɛ → i: +0.1194 +0.0446 -2.4004
-  nucleus u → o: +0.1587 +0.0749 -2.3944
-  onset b → ∅: +0.1649 +0.0965 -2.3744
-  nucleus e → ɨ: +0.1565 +0.1144 -2.3523
-  nucleus ɨ → e: +0.1993 +0.1640 -2.3418
-  onset ∅ → m: +0.2362 +0.1991 -2.3241
-  nucleus o → ɛ: +0.2218 +0.2110 -2.3182
-  coda u → ŋ: +0.2738 +0.2465 -2.2882
-  onset dz → ph: +0.3228 +0.2750 -2.2720
-  onset ph → ɖ: +0.3269 +0.2878 -2.2606
-  onset g → v: +0.3366 +0.3090 -2.2470
-  coda i → m: +0.3574 +0.3185 -2.2395
-  onset f → r: +0.3584 +0.3165 -2.2367
-  nucleus ɑ → o: +0.3432 +0.2993 -2.2372
-  onset v → l: +0.3478 +0.3042 -2.2321
-  onset f → m: +0.3591 +0.3061 -2.2326
-  onset n → m: +0.3621 +0.3117 -2.2326
-  onset ŋ → ts: +0.3342 +0.3057 -2.2326
-
-## Voynich shuffled within lines 7: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0125 -2.4943
-  nucleus ɑ → ɨ: +0.0501 +0.0386 -2.4513
-  nucleus u → o: +0.0880 +0.0495 -2.4224
-  onset ph → m: +0.0937 +0.0734 -2.3948
-  coda m → n: +0.1011 +0.0825 -2.3688
-  onset g → s: +0.1058 +0.0898 -2.3643
-  onset ɖ → l: +0.1395 +0.0994 -2.3623
-  onset b → ts: +0.1559 +0.1116 -2.3522
-  onset f → tsh: +0.1466 +0.1156 -2.3511
-  nucleus e → a: +0.1267 +0.1107 -2.3497
-  onset ŋ → l: +0.1433 +0.1148 -2.3455
-  nucleus o → e: +0.1633 +0.1337 -2.3350
-  nucleus e → ɑ: +0.1780 +0.1228 -2.3405
-  onset v → tsh: +0.1522 +0.1313 -2.3327
-  onset tsh → m: +0.1662 +0.1251 -2.3389
-  onset r → tsh: +0.1713 +0.1347 -2.3301
-  stop liquid → stop: +0.1473 +0.1409 -2.3241
-  onset z → th: +0.1868 +0.1444 -2.3182
-  onset f → th: +0.2114 +0.1487 -2.3126
-  onset th → h: +0.2152 +0.1463 -2.3151
-  onset h → s: +0.2018 +0.1450 -2.3168
-
-## Voynich shuffled within lines 8: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0486 -2.5252
-  nucleus ɑ → ɨ: +0.0342 +0.0135 -2.4796
-  onset ph → n: +0.0725 +0.0379 -2.4538
-  medial u → i: +0.0990 +0.0600 -2.4339
-  nucleus u → o: +0.1290 +0.0852 -2.3899
-  onset k → ∅: +0.1917 +0.0983 -2.3834
-  onset ∅ → ph: +0.1284 +0.1061 -2.3890
-  onset p → ts: +0.1497 +0.1251 -2.3679
-  medial ∅ → u: +0.2075 +0.1259 -2.3746
-  onset dz → z: +0.1831 +0.1374 -2.3634
-  medial i → y: +0.1667 +0.1430 -2.3541
-  onset ∅ → kh: +0.2156 +0.1430 -2.3543
-  coda m → u: +0.2135 +0.1478 -2.3433
-  onset f → th: +0.2376 +0.1555 -2.3283
-  onset ɖ → ph: +0.2435 +0.1585 -2.3351
-  onset z → th: +0.2238 +0.1615 -2.3330
-  coda m → ŋ: +0.2464 +0.1629 -2.3195
-  onset ŋ → ts: +0.2242 +0.1668 -2.3165
-  onset v → z: +0.2347 +0.1675 -2.3127
-  onset n → m: +0.2281 +0.1686 -2.3127
-  onset kh → z: +0.2194 +0.1716 -2.3055
-
-## Voynich shuffled within lines 9: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0231 -2.4944
-  nucleus ɑ → ɨ: +0.0253 +0.0276 -2.4506
-  onset ph → n: +0.1144 +0.0477 -2.4290
-  nucleus u → o: +0.1088 +0.0739 -2.3984
-  onset dz → ts: +0.1347 +0.0781 -2.3956
-  onset p → ts: +0.1106 +0.0807 -2.3931
-  onset ɖ → s: +0.1079 +0.0931 -2.3848
-  onset tsh → ∅: +0.1399 +0.0882 -2.3907
-  onset ∅ → tsh: +0.1569 +0.0978 -2.3799
-  onset z → th: +0.1463 +0.1167 -2.3561
-  nucleus ɑ → ɛ: +0.1718 +0.1261 -2.3503
-  onset f → z: +0.1926 +0.1326 -2.3403
-  medial i → y: +0.2218 +0.1457 -2.3288
-  onset n → tsh: +0.2066 +0.1604 -2.3141
-  onset ŋ → m: +0.1848 +0.1646 -2.3157
-  nucleus o → a: +0.2047 +0.1622 -2.3176
-  onset b → ∅: +0.2057 +0.1654 -2.3038
-  onset d → tsh: +0.2402 +0.1638 -2.3074
-  onset h → n: +0.1990 +0.1545 -2.3148
-  onset v → kh: +0.2143 +0.1592 -2.3063
-  onset kh → tsh: +0.2357 +0.1753 -2.2969
-
-## Voynich shuffled within lines 10: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0153 -2.4828
-  coda n → ŋ: +0.0031 -0.0087 -2.4206
-  onset s → tsh: +0.0620 +0.0353 -2.3716
-  nucleus i → o: +0.1501 +0.1089 -2.2152
-  nucleus a → o: +0.1472 +0.1483 -2.1447
-  nucleus ɑ → i: +0.2522 +0.2253 -2.0615
-  coda ∅ → i: +0.2804 +0.2532 -1.8571
-  coda u → ŋ: +0.3410 +0.3292 -1.6708
-  nucleus ɛ → i: +0.3966 +0.3463 -1.6263
-  nucleus e → o: +0.4374 +0.4004 -1.5360
-  onset ∅ → dz: +0.3943 +0.4044 -1.5368
-  medial ∅ → u: +0.4282 +0.4160 -1.4977
-  onset z → dz: +0.4333 +0.3976 -1.4184
-  onset k → p: +0.4066 +0.4028 -1.3922
-  onset ph → th: +0.4544 +0.4103 -1.3792
-  onset th → kh: +0.4318 +0.4195 -1.3596
-  onset b → tsh: +0.4601 +0.4284 -1.3577
-  onset m → ts: +0.4347 +0.4276 -1.3467
-  coda m → i: +0.4271 +0.4355 -1.3369
-  onset t → ts: +0.4920 +0.4360 -1.3368
-  coda i → ŋ: +0.4744 +0.4454 -1.2974
-
-## Voynich shuffled within lines 11: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0193 -2.4699
-  nucleus ɑ → ɨ: +0.0260 +0.0488 -2.4185
-  onset k → n: +0.0574 +0.0286 -2.4387
-  nucleus u → i: +0.0920 +0.0427 -2.4284
-  nucleus i → a: +0.1062 +0.0650 -2.3999
-  onset s → l: +0.1358 +0.0861 -2.3807
-  nucleus e → o: +0.1509 +0.0975 -2.3388
-  coda n → i: +0.1446 +0.0937 -2.2376
-  nucleus u → o: +0.1519 +0.1527 -2.0393
-  onset k → r: +0.1987 +0.1847 -1.9940
-  coda u → m: +0.2436 +0.2152 -1.9484
-  onset ∅ → tsh: +0.2668 +0.2475 -1.9359
-  coda ∅ → i: +0.3424 +0.2488 -1.7605
-  nucleus a → o: +0.2787 +0.2897 -1.6989
-  nucleus i → o: +0.3667 +0.3420 -1.3083
-  onset h → l: +0.3840 +0.3564 -1.2947
-  onset l → tsh: +0.4002 +0.3767 -1.2835
-  onset m → h: +0.4162 +0.3844 -1.2715
-  coda n → m: +0.3881 +0.3948 -1.2353
-  onset ∅ → ts: +0.3972 +0.4008 -1.1816
-  coda i → ŋ: +0.4333 +0.4344 -1.1211
-
-## Voynich shuffled within lines 12: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan -0.0283 -2.4881
-  onset ph → n: +0.1162 +0.0016 -2.4607
-  onset p → ts: +0.0943 +0.0195 -2.4445
-  nucleus u → o: +0.1122 +0.0403 -2.4093
-  nucleus i → ɛ: +0.1091 +0.0794 -2.3620
-  nucleus ɑ → ɨ: +0.1250 +0.1082 -2.3483
-  nucleus ɛ → i: +0.1170 +0.1324 -2.3262
-  coda m → ŋ: +0.1406 +0.1435 -2.3057
-  coda u → n: +0.2234 +0.1272 -2.3198
-  coda i → ŋ: +0.1754 +0.1308 -2.3172
-  nucleus o → i: +0.1886 +0.1429 -2.3087
-  onset ŋ → m: +0.2198 +0.1428 -2.3111
-  onset f → l: +0.2166 +0.1487 -2.3076
-  onset tsh → th: +0.2140 +0.1519 -2.3135
-  onset ŋ → tsh: +0.2043 +0.1628 -2.3007
-  onset ts → m: +0.2037 +0.1662 -2.3005
-  onset v → tsh: +0.2289 +0.1705 -2.2933
-  onset z → tsh: +0.2365 +0.1732 -2.2884
-  onset tsh → ɖ: +0.1967 +0.1755 -2.2833
-  onset d → s: +0.2342 +0.1766 -2.2819
-  coda m → n: +0.2125 +0.1811 -2.2751
-
-## calibration: text through a wrong dialect: rules found (fit score over this round's shuffles, test score, raw test gain)
-  wrong dialect used: onset n → f, onset g → ts, nucleus ɨ → o, onset l → d, nucleus a → ɑ, onset b → s
-  recovered: 1 of 6: nucleus a → ɑ
-  start: +nan +1.1243 +0.0154
-  onset g → f: +1.1945 +1.1765 +0.0413
-  nucleus a → ɑ: +1.3072 +1.2094 +0.0881
-  onset n → l: +1.2711 +1.2372 +0.1003
-  onset b → l: +1.1975 +1.2575 +0.1045
-  onset z → l: +1.2754 +1.2956 +0.1057
-  onset ɖ → m: +1.3871 +1.3114 +0.1042
-  onset ŋ → th: +1.3442 +1.3273 +0.1009
-  onset z → m: +1.3849 +1.3229 +0.1009
-  onset ɖ → l: +1.2577 +1.3282 +0.1012
-
-## calibration: text as Hakka: rules found (fit score over this round's shuffles, test score, raw test gain)
-  start: +nan +0.0941 -1.2134
-  medial u → i: +0.3869 +0.3539 -1.0869
-  onset v → ŋ: +0.5537 +0.5244 -1.0524
-  onset p → v: +0.7083 +0.6422 -0.8668
-  onset k → ŋ: +0.6408 +0.7070 -0.8292
-  onset f → ∅: +0.7441 +0.7429 -0.8272
-  onset r → tsh: +0.7409 +0.7779 -0.7613
-  onset ph → m: +0.7024 +0.8277 -0.7320
-  onset b → ph: +0.7270 +0.8796 -0.6714
-  onset tsh → kh: +0.9131 +0.9463 -0.6518
-  onset kh → m: +1.0069 +1.0015 -0.6355
-  onset ɖ → th: +0.9311 +1.0092 -0.6213
-  onset ŋ → m: +0.9438 +1.0227 -0.6158
-  onset v → th: +0.8377 +1.0071 -0.6024
-  onset ɖ → m: +1.0730 +1.0245 -0.5996
-  onset f → ts: +1.1099 +1.0261 -0.5978
-  medial y → ∅: +0.9750 +1.0421 -0.5965
-  onset dz → l: +1.0746 +1.0351 -0.5978
-  coda i → m: +1.0414 +1.0399 -0.5920
-  nucleus ɑ → a: +1.1182 +1.0590 -0.5871
-  onset l → ts: +1.1054 +1.0348 -0.5882
-
+## calibration: wrong key onset pʰ → fʰ, onset lʰ → tʰ, onset tʰ → p
+  start: +0.0539 +0.0359
+  onset tʰ → r: +0.3330 +0.3142
+  onset lʰ → l: +0.3371 +0.3158

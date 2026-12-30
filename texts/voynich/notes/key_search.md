@@ -107,3 +107,17 @@ Changes from v2:
 - **(U) Verdict:** no lost dialect reached by free sound changes from the Dunhuang or Uyghur letter spellings reads the Voynich better than its own line-shuffled versions.  
   - Weakened: single substitutions with a bigram model trained on medical prose.  
 - **Oddity:** shuffled runs 1, 10 and 11 reach raw gains near −1.2, far above the real text. The search seems to find rules that suit within-line shuffled order. Not investigated.  
+
+## Free fit rerun with the clean medical texts (2026-12-30)  
+The free fit above was trained on the medical books and the novel 西遊記; now on the three medical books only.  
+
+| stream | test gain before | test gain after | z of the gain against shuffled |  
+|---|---|---|---|  
+| Dunhuang letters | −1.94 | −0.22 | +2.0 (was +12.6) |  
+| Hakka | −2.28 | −0.60 | +1.4 (was +0.8) |  
+| Min today | −2.15 | −0.56 | +1.7 (was 0.0) |  
+| Tang (background) | −2.03 | −0.48 | −1.4 (was +42) |  
+| calibration: Hakka text, wrong key | +0.04 | **+0.32** | true key: +0.36 |  
+
+- The control works better than before: the search repairs the wrong key almost completely.  
+- The large z of Dunhuang and Tang is gone, so it came from the texts, not from the Voynich. No variety reaches a positive gain. Verdict unchanged, now on firmer ground.  
