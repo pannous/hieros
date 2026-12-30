@@ -1265,3 +1265,9 @@ Weakened, both. Details: returning_word.md.
 Idea: the small word that returns before a new word is a list word, as in 以享以祀.  
 - Read by eye, 43 places: no fixed partner, and the words between are often small pieces themselves (ar al ar s, or aiin or o).  
 Weakened. Lines and exceptions: returning_word.md.  
+
+## chckhy = 去 or 氣 in the baths, by context (2026-12-30)  
+Idea: chckhy is one Chinese word with kʰ: 去, 氣, 起 or 器.  
+- chcthy, the same word with t for k, has the same neighbours and follows -n words just as often (41 % each, 14 % for any word). None of the four words has a t twin.  
+- chckhy closes a line once in 113 places, against 去 at the end of a phrase.  
+Weakened, all four. Details: f80r_page.md.  
