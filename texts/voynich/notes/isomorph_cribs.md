@@ -131,3 +131,19 @@ Medical corpus = the three medical books only. The verdicts above do not change.
 - Convergence loop, **open**: against shuffled words the held-out half now rises over the rounds, mean z +1.8, +2.6, +3.7, +2.8, +4.2, +10.1 (before: +0.6, −1.7, +1.0, +0.1, +3.1, +0.3).  
   - Against a find: each z rests on only 3 shuffled runs, so it is rough; the max z does not rise steadily (0.0, 0.1, 1.3, 7.5, 1.3, 3.3); the boosted sound pairs have no direction (a~∅, ŋ~b, tʰ~z, l~d).  
   - To decide: the same loop with other random starts and more shuffled runs.  
+
+## Convergence loop repeated with controls (2026-12-30)  
+`isomorph_cribs.py --loop`: four random halves, 12 stirred versions behind every z. Output: probes/isomorph_cribs_loop.out. Mean z of the held-out half over the four starts:  
+
+| text | round 0 | round 3 | round 5 |  
+|---|---|---|---|  
+| real Voynich, real Chinese | −0.6 | **+1.7** (+1.0, +2.0, +2.0, +1.9) | +1.2 (+1.6, −0.2, +0.9, +2.3) |  
+| Voynich with stirred words | +0.3 | −0.2 | −1.1 |  
+| Chinese shuffled | −0.6 | +0.2 | +0.4 |  
+| Chinese with all repeats, characters given each other's sounds | −0.4 | −0.6 | +0.5 (one start +2.4) |  
+
+- (C) The +10.1 of the single run was luck: no start comes near it.  
+- (U) A small lean remains, and repeated phrases alone do not explain it, since the text with exchanged sounds keeps every repeat. Highest control in round 3: +1.2.  
+- Against it: the lead is 0.02 to 0.06 points of score; the four halves overlap, so they count as little more than one observation; round 3 was picked after seeing the numbers, and in round 5 a control reaches +2.4.  
+- Sound changes learned in three of the four real starts: i~ɛ, lʰ~th, rʰ~v. i~ɛ is a natural neighbour, the other two are not.  
+- To decide: many more texts with exchanged sounds, to see how often luck reaches +1.7 over four halves.  
