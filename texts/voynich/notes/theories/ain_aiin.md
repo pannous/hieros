@@ -1,6 +1,6 @@
 # -ain 󿐐󿐀󿐁 and -aiin 󿐐󿐀󿐀󿐁: ian, yan, yuan, or tone marks? (U, 2026-12-30)  
 User's idea "ain aiin ≈ ian yan yuan or tone markers", with "Read the qokaiin lines" and "Other words for Kian".  
-Source: probes/ain_aiin.py → probes/ain_aiin.out.  
+Source: probes/page_habit.py → probes/page_habit.out.  
 
 ## The page chooses between -ain and -aiin  
 - (C) Whole pages take one of the two. k/t words (qokain, okaiin …) with one stroke: f105v 0 of 36, f86v6 10 of 56, f111v 86 of 105, f116r 41 of 47, f75r 29 of 31.  

@@ -9,6 +9,7 @@ User's choice "Read all bath labels". By eye from the pictures (page cuts in pro
 - The same label comes back five times: darol, otoly and daldy each stand at falling water both times; otedy (four) and okchdy (two) at different things.  
 - okain and okaiin as "pipe" get no more help: the other twelve labels at pipes and mouths have other words.  
 - Against it: outside the baths dar- is a label of plants and jars (nine on the pharma pages), of the rosettes and of stars, and dar in the text is not commoner in the baths (11.5 in 1000) than in the herbal (12.6).  
+- Chinese words for darol: **落 "fall, drop"** fits best (likeness 0.52: Min lo̍h, Hakka lok, Cantonese lok, Dunhuang lag; the final -l is our old stop). It would need d = l as well as n, and darol as one syllable. 瀨 "rapids" 0.22, 流 "flow" and 瀾 "wave" don't fit. For dar alone 沫 "foam" 0.27.  
 - These patterns were picked after looking. Not tested.  
 
 

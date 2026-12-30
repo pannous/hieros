@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
 """-ain and -aiin (user 2026-12-30: "ian yan yuan or tone markers"): which first parts take which, which signs count the strokes,
-and what Chinese rimes in -n do after the same kind of initial.
-usage: PYTHONPATH=. python3 ain_aiin.py   (writes ain_aiin.out)"""
+and what Chinese rimes in -n do after the same kind of initial. Then every sign choice: does the whole page lean, as in no real text with
+fixed spelling; does it in cookery books with free spelling; where does the habit change; what is left of the words without it.
+usage: PYTHONPATH=. python3 page_habit.py   (writes page_habit.out)"""
 import math
 import random
 import re
 import statistics
 from collections import Counter, defaultdict
+from itertools import combinations
 from pathlib import Path
 
 from bath_homophones import TEXTS
 from chinese_varieties import tones
 from freq_candidates import VARIETIES, VARIETY_NAMES, setup
-from genre_patterns import HAN, body
+from genre_patterns import HAN, body, genre_text
 from homonyms import glyphs
+from recipe_repetition import RECIPES, recipe_book
 from ring_syllables import LATIN_WORDS
 from sound_similarity import plain_ipa
 from tone_endings import OLD_VARIETIES
@@ -39,6 +42,13 @@ LATIN_CHOICES = {"-s/-m": (r".*([sm])", "s", "m"), "-a-/-u- m": (r".*([au])m", "
 SYLLABLE_CHOICES = {"k/t": (r"([kt]).*", "k", "t"), "-n/-ŋ": (r".*([nŋ])", "n", "ŋ"), "ian/uan": (r".*([iu])an", "i", "u"),
                     "l/s first": (r"([ls]).*", "l", "s"), "i/a": (r"[^aeiou]*([ia])", "i", "a")}
 CONTROL_PAGE = 300 # words
+GERMAN_CHOICES = {"i/y": (r"[^iy]*([iy])[^iy]*", "i", "y"), "u/v first": (r"([uv])[^aeiou].*", "u", "v"), "-n/-nn": (r".*[^n](n|nn)", "n", "nn"), "-s/-z": (r".*[^sz]([sz])", "s", "z"),
+                  "k/ck": (r".*[^c](c?)k.*", "", "c"), "ai/ei": (r".*([ae])i.*", "a", "e"), "b/p first": (r"([bp]).*", "b", "p"), "f/ff": (r"[^f]+(f|ff)[^f]*", "f", "ff"),
+                  "t/tt": (r"[^t]+(t|tt)[^t]*", "t", "tt"), "z/cz": (r"(c?)z.*", "", "c"), "ae/e end": (r".*[^e](e?)", "", "e")}
+GERMAN_LEAST = 14_000  # words of a cookery manuscript worth cutting into pages
+# what is joined, one step after the other, when the choices a page makes are taken out of the words
+JOINED = [("as written", None, None), ("ain = aiin", r"i+", "i"), ("e = ee = eee", r"e+", "e"), ("qo- = o-", r"^qo", "o"), ("k = t, p = f", r"[tk]|[pf]", lambda m: "K" if m[0] in "tk" else "P"),
+          ("ch = sh", r"[cs]h", "C"), ("l = r", r"[lr]", "L"), ("al = ol", r"[ao](?=L)", "a"), ("ey = edy = eody", r"eo?d?y", "ey")]
 SPLITS = 40        # random halves of the words for one correlation
 FRAME_LEAST = 5    # a word frame counts when both spellings occur and it has this many places
 OUT = Path(__file__).with_suffix(".out")
@@ -201,6 +211,113 @@ def choice_lines(rng, sounds):
     return lines
 
 
+def german_lines(rng):
+    lines = ["", "cookery manuscripts of the 14th to 17th century with free spelling, pages of 300 words",
+             f"  {'manuscript':26}" + "".join(f"{name:>13}" for name in GERMAN_CHOICES)]
+    for path in sorted(RECIPES.glob("*.xml")):
+        date, written = recipe_book(path)
+        if len(written) >= GERMAN_LEAST:
+            paged = [(w, i // CONTROL_PAGE) for i, w in enumerate(written[:CONTROL_PAGE * 80])]
+            lines.append(f"  {path.stem:5}{date[:20]:21}" + "".join(f"{lean_cell(paged, choice, rng):>13}" for choice in GERMAN_CHOICES.values()))
+    return lines
+
+
+def places_in_order(wanted):
+    """[(token, number of its paragraph, number of its line)] in the order of the book, running text only"""
+    out, paragraph, line, last = [], 0, 0, None
+    for t in tokens():
+        if t.locus_type[0] != "P" or not wanted(t):
+            continue
+        if (t.folio, t.line) != last:
+            line += 1
+            paragraph += t.para_start or last is None or last[0] != t.folio
+            last = (t.folio, t.line)
+        out.append((t, paragraph, line))
+    return out
+
+
+def relation(a, b, order, sheet):
+    """how two lines lie to each other; a, b: (page, paragraph, line)"""
+    if a[0] == b[0]:
+        gap = b[2] - a[2]
+        far = "same line" if not gap else "next line" if gap == 1 else "2-3 lines" if gap <= 3 else "4-8 lines" if gap <= 8 else "9+ lines"
+        return far if not gap else f"{far}, {'same' if a[1] == b[1] else 'other'} paragraph"
+    leaf_a, leaf_b = (re.match(r"f(\d+)", page)[1] for page in (a[0], b[0]))
+    if leaf_a == leaf_b:
+        return "front and back of a leaf"
+    if order[b[0]] - order[a[0]] == 1:
+        return "facing pages"
+    return "two leaves of a sheet" if sheet and int(leaf_a) + int(leaf_b) == sheet else "other pages"
+
+
+def habit_lines():
+    """how alike are two words in their choices, both measured against their own habit, by the distance between them"""
+    lines = ["", "where does the habit change? likeness of the choices of two different words (percent of a full match) by their distance"]
+    table = {}
+    for group, wanted, sheet in (("baths", lambda t: t.I == "B", 159), ("stars", lambda t: t.I == "S" and t.L == "B", 219)):
+        placed = places_in_order(wanted)
+        order = {page: i for i, page in enumerate(dict.fromkeys(t.folio for t, *_ in placed))}
+        sums, weights = defaultdict(list), Counter()
+        for pattern, first, second in CHOICES.values():
+            rows, own, spread = [], defaultdict(list), []
+            for t, paragraph, line in placed:
+                if (m := re.fullmatch(pattern, t.word)) and m[1] in (first, second):
+                    frame = t.word[:m.start(1)] + "_" + t.word[m.end(1):]
+                    own[frame].append(m[1] == first)
+                    rows.append((frame, m[1] == first, (t.folio, paragraph, line)))
+            mean = {f: statistics.mean(v) for f, v in own.items() if len(v) >= FRAME_LEAST and len(set(v)) == 2}
+            rows = [(f, mark - mean[f], at) for f, mark, at in rows if f in mean]
+            if len(rows) < 200:
+                continue
+            spread = statistics.mean(v * v for _, v, _ in rows)
+            found = defaultdict(list)
+            for (f, v, a), (h, w, b) in combinations(rows, 2):
+                if f != h:
+                    found[relation(a, b, order, sheet)].append(v * w)
+            for name, products in found.items():
+                sums[name].append(100 * statistics.mean(products) / spread)
+                weights[name] += len(products)
+        table[group] = {name: (statistics.mean(v), weights[name]) for name, v in sums.items()}
+    for name in ("same line", *(f"{far}, {side} paragraph" for far in ("next line", "2-3 lines", "4-8 lines", "9+ lines") for side in ("same", "other")),
+                 "front and back of a leaf", "facing pages", "two leaves of a sheet", "other pages"):
+        lines.append(f"  {name:30}" + "".join(f"{g}: {t[name][0]:+5.1f} ({t[name][1]:7} pairs)   " for g, t in table.items() if name in t))
+    return lines
+
+
+def entropy_and_kinds(units):
+    counts = Counter(units)
+    total = counts.total()
+    top = sorted(counts.values(), reverse=True)
+    return f"{len(counts):7}{-sum(n / total * math.log2(n / total) for n in top):9.2f}{sum(top[:400]) / total:10.0%}{sum(n for n in top if n == 1) / len(top):10.0%}"
+
+
+def remaining_lines(rng, sounds):
+    lines = ["", "who decides a choice, the word (its other signs) or the page? bits above chance, of the bits of the choice (Currier B)",
+             f"  {'choice':34}{'bits':>6}{'word':>8}{'page':>8}"]
+    words = [(t.word, t.folio) for t in tokens() if t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha()]
+    for name, (pattern, first, second) in CHOICES.items():
+        rows = [(w[:m.start(1)] + "_" + w[m.end(1):], m[1] == first, page) for w, page in words if (m := re.fullmatch(pattern, w)) and m[1] in (first, second)]
+        seen = Counter(f for f, *_ in rows)
+        rows = [row for row in rows if seen[row[0]] >= FRAME_LEAST]
+        if len(rows) < 200:
+            continue
+        ones = statistics.mean(mark for _, mark, _ in rows)
+        bits = -sum(p * math.log2(p) for p in (ones, 1 - ones))
+        lines.append(f"  {name:34}{bits:6.2f}{above_chance([(f, mark) for f, mark, _ in rows], rng):8.3f}{above_chance([(page, mark) for _, mark, page in rows], rng):8.3f}   ({len(rows)} words)")
+    lines += ["", f"what is left of the words, {len(words)} of Currier B{'':12}{'kinds':>7}{'bits':>9}{'first 400':>10}{'once only':>10}"]
+    left = [w for w, _ in words]
+    for name, pattern, new in JOINED:
+        left = [re.sub(pattern, new, w) for w in left] if pattern else left
+        lines.append(f"  {'+ ' * (name != 'as written') + name:48}{entropy_and_kinds(left)}")
+    characters = "".join(HAN.findall(genre_text("medical")))
+    for v in OLD_VARIETIES:
+        toned = tones(VARIETIES[v])
+        for label, spell in (("", lambda c: sounds[c][v]), (" with tones", lambda c: (*sounds[c][v], toned.get(c, "")))):
+            syllables = [spell(c) for c in characters if v in sounds.get(c, {})][:len(words)]
+            lines.append(f"  {'medical books, ' + VARIETY_NAMES[v] + label:48}{entropy_and_kinds(syllables)}")
+    return lines
+
+
 def neighbour_lines(rng):
     """does the word before or after decide the stroke count inside one page? shuffled among the same first part of the same page"""
     rows = defaultdict(list)
@@ -275,7 +392,7 @@ def main():
                     counts[initial][rime] += n
         lines.append(VARIETY_NAMES[v])
         lines += [f"   {i:6}" + "".join(f"{r} {counts[i][r] / counts[i].total():4.0%}  " for r in RIMES) + f"({counts[i].total()})" for i in INITIALS if counts[i]]
-    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + neighbour_lines(rng)
+    lines += page_lines(nasal, sounds) + choice_lines(rng, sounds) + german_lines(rng) + neighbour_lines(rng) + habit_lines() + remaining_lines(rng, sounds)
     OUT.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
 
