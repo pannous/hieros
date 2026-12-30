@@ -197,9 +197,29 @@ def small_words():
     return out
 
 
+def q_before_small_word():
+    """does ol take q- where other o- words take it? share with q by the sign before"""
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha():
+            lines[t.folio, t.line, {"S": "stars", "B": "baths"}.get(t.I, "other B")].append(t.word)
+    groups, kinds = ("stars", "baths", "other B"), {"ol": ("ol", "qol"), "or": ("or", "qor"), "ok-, ot-": None}
+    found = defaultdict(list)
+    for (_, _, group), w in lines.items():
+        for k, word in enumerate(w):
+            kind = next((name for name, forms in kinds.items() if forms and word in forms), "ok-, ot-" if re.match("q?o[kt]", word) else None)
+            if kind:
+                before = PLACES["ending before"](w, k)
+                for key in (before if before in ("y", "line start") else "other sign", "all"):
+                    found[kind, key, group].append(word[0] == "q")
+    out = ["", "share written with q-, by the sign before (cases)", f"  {'':26}" + "".join(f"{g:>14}" for g in groups)]
+    return out + [f"  {kind:10}{'after ' + key if key != 'all' else key:16}" + "".join(f"{f'{sum(v) / len(v):.0%} ({len(v)})' if (v := found[kind, key, g]) else '-':>14}" for g in groups)
+                  for kind in kinds for key in ("y", "line start", "other sign", "all")]
+
+
 def main():
     if "--words" in sys.argv:
-        text = "\n".join(whole_words() + small_words())
+        text = "\n".join(whole_words() + small_words() + q_before_small_word())
         WORDS_OUT.write_text(text + "\n", encoding="utf8")
         print(text)
         return

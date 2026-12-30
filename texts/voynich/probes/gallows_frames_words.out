@@ -45,3 +45,18 @@ al, ar, ol, or as one small word: share written with o by the sign before; share
   d                   75% (12)      92% (12)      57% (14)      88% (26)
   l                   76% (34)      100% (7)       80% (5)      100% (1)
   y                    29% (7)       25% (4)      42% (19)      36% (14)
+
+share written with q-, by the sign before (cases)
+                                     stars         baths       other B
+  ol        after y               43% (46)     57% (136)      17% (18)
+  ol        after line start      33% (12)      68% (19)        0% (6)
+  ol        after other sign       4% (82)      8% (171)       3% (70)
+  ol        all                  19% (140)     32% (326)       5% (94)
+  or        after y               21% (19)      16% (25)       0% (33)
+  or        after line start        0% (6)       50% (6)        0% (4)
+  or        after other sign       4% (52)       0% (40)       0% (87)
+  or        all                    8% (77)      10% (71)      0% (124)
+  ok-, ot-  after y             64% (1679)    78% (1248)     54% (708)
+  ok-, ot-  after line start     46% (103)     87% (175)      61% (76)
+  ok-, ot-  after other sign    30% (1277)     35% (396)     27% (530)
+  ok-, ot-  all                 49% (3059)    70% (1819)    44% (1314)

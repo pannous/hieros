@@ -295,3 +295,4 @@ Currier B, spellings joined: 745 of 1,870 rare words (40 %; made-up words 25 %; 
 
 ## al, ar, ol, or as separate words (2026-12-30, probes/gallows_frames.py --words)  
 Per 1,000 words all four together: baths 50.9, stars 42.7, other B 56.7, Currier A 25.7. a/o goes with the sign before (2.4 and 4.1 times the chance spread), l/r with the sign after (6.4 and 5.6), not the other way round. Tables: theories/small_word_al_ol.md.  
+- ol written qol: after -y 43 % (stars), 57 % (baths), after other signs 4 and 8 %; same rhythm as ok-, ot- words (64, 78 against 30, 35 %).  

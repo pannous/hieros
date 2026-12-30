@@ -4,6 +4,6 @@
 
 ## Next step after the label starts and the line through the book (2026-12-30, ask after 10:00)  
 - o- before women = 阿 before names? Write out all women's labels without the o- and see whether names or star names are left (recommended)  
-- al, ar, ol, or behave like one small word (small_word_al_ol.md): accept them as one word? Which Chinese small word: 之, 而, 也, 者? And is qol the same word with q, or 浴?  
+- al, ar, ol, or behave like one small word (small_word_al_ol.md): accept them as one word? Which Chinese small word: 之, 而, 也, 者? (qol is the same word with q-, measured.)  
 - the joint 103/116 and 79/80: read the two sheets side by side  
 - do the herbal B sheets also fall on the line one by one?  
