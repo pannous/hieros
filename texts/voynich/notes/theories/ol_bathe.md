@@ -1,5 +1,6 @@
 # ol 󿐔󿐚 / qol 󿐝󿐔󿐚 = 浴 "bathe"? Combinations and homonyms (2026-12-22)  
 (C), probes/bath_homophones.py (+ .out). **Standing: open. Exact partners speak against it; by edit distance the bath compounds do gather in the baths, but mostly because ol 󿐔󿐚 itself does.**  
+**Weakened 2026-12-30: ol gathers there mostly because the baths write o where other pages write a; qol stays open: small_word_al_ol.md.**  
 Premise: ol 󿐔󿐚 = ok / uk / juk, with final -l a lost stop (the "south" reading of -l 󿐚).  
 
 ## Combinations with 浴 in Chinese (48 uses in five texts, 1.5 million characters)  

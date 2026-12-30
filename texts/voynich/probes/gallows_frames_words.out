@@ -1,0 +1,47 @@
+whole words, Currier B: spread of the choice over the neighbours against the same words dealt again inside their page (1.0 = one word in two spellings), chance
+                                places       ending before         start after       place in line
+  al / ol                  185 +   424        2.40 (0.000)        1.14 (0.260)        2.59 (0.032)
+      ending before: al r 45%, iin 15%, in 10%, s 8%, l 7%, y 5%, o 3%, d 3%, t 1%; ol y 24%, r 22%, iin 15%, l 15%, in 12%, line start 5%, s 4%, d 1%, iiin 1%
+      start after: al o 18%, k 17%, ch 16%, line end 12%, l 8%, a 7%, sh 4%, d 4%, s 4%; ol ch 22%, o 17%, sh 14%, k 13%, line end 9%, l 5%, a 5%, d 5%, q 3%
+  ar / or                  265 +   259        4.12 (0.000)        1.13 (0.272)        4.66 (0.000)
+      ending before: ar r 40%, s 11%, in 11%, l 9%, iin 8%, y 8%, d 4%, o 3%, line start 1%; or r 27%, y 27%, l 15%, iin 13%, s 5%, line start 5%, in 3%, o 2%, k 1%
+      start after: ar a 40%, o 25%, ch 9%, sh 6%, line end 6%, y 4%, l 2%, d 2%, q 2%; or a 42%, ch 18%, o 17%, sh 8%, line end 4%, y 3%, d 2%, l 1%, ee 1%
+  al / ar                  185 +   265        1.01 (0.439)        6.42 (0.000)        1.66 (0.157)
+      ending before: al r 45%, iin 15%, in 10%, s 8%, l 7%, y 5%, o 3%, d 3%, t 1%; ar r 40%, s 11%, in 11%, l 9%, iin 8%, y 8%, d 4%, o 3%, line start 1%
+      start after: al o 18%, k 17%, ch 16%, line end 12%, l 8%, a 7%, sh 4%, d 4%, s 4%; ar a 40%, o 25%, ch 9%, sh 6%, line end 6%, y 4%, l 2%, d 2%, q 2%
+  ol / or                  424 +   259        1.29 (0.144)        5.62 (0.000)        1.65 (0.175)
+      ending before: ol y 24%, r 22%, iin 15%, l 15%, in 12%, line start 5%, s 4%, d 1%, iiin 1%; or r 27%, y 27%, l 15%, iin 13%, s 5%, line start 5%, in 3%, o 2%, k 1%
+      start after: ol ch 22%, o 17%, sh 14%, k 13%, line end 9%, l 5%, a 5%, d 5%, q 3%; or a 42%, ch 18%, o 17%, sh 8%, line end 4%, y 3%, d 2%, l 1%, ee 1%
+  ol / qol                 424 +   136        7.42 (0.000)        0.90 (0.612)        1.71 (0.138)
+  ain / aiin                97 +   368        2.46 (0.000)        1.51 (0.075)        0.68 (0.641)
+  chedy / shedy            492 +   422        1.36 (0.100)        2.98 (0.000)        5.28 (0.000)
+  chey / shey              247 +   201        1.25 (0.191)        1.67 (0.009)        1.69 (0.145)
+  qokain / qokaiin         275 +   243        1.31 (0.141)        1.32 (0.144)        0.65 (0.638)
+  qokeey / qokeedy         262 +   307        1.95 (0.022)        1.27 (0.190)        0.60 (0.696)
+  okaiin / otaiin          168 +   109        1.51 (0.083)        1.19 (0.218)        2.89 (0.020)
+  al / aiin                185 +   368        5.01 (0.000)        7.16 (0.000)        0.57 (0.676)
+  ol / aiin                424 +   368        4.63 (0.000)        4.87 (0.000)        1.24 (0.287)
+  ol / chedy               424 +   492        3.80 (0.000)       10.06 (0.000)        3.15 (0.013)
+  al / chedy               185 +   492        5.43 (0.000)        5.32 (0.000)        2.44 (0.041)
+
+al, ar, ol, or as one small word: share written with o by the sign before; share written with l by the sign after (cases)
+  o- after               stars         baths       other B             A
+  all                40% (465)     90% (318)     59% (372)     72% (290)
+  r                  25% (158)      82% (71)     51% (128)      67% (79)
+  y                   73% (56)      96% (83)      79% (62)      80% (25)
+  l                   50% (42)      98% (60)      56% (45)      79% (53)
+  iin                 44% (73)      92% (25)      84% (50)      88% (24)
+  in                  29% (52)      90% (41)      36% (14)      46% (13)
+  s                   31% (29)      67% (15)      33% (30)      50% (36)
+  line start          93% (15)      100% (9)      83% (12)      97% (34)
+  -l before              stars         baths       other B             A
+  all                54% (465)     75% (318)     34% (372)     46% (290)
+  a                  13% (120)      28% (18)     12% (118)      10% (39)
+  ch                  67% (78)      81% (69)      27% (48)      46% (84)
+  o                   49% (80)      64% (72)      32% (69)      36% (44)
+  sh                  68% (22)      70% (54)      45% (29)      50% (24)
+  line end            79% (28)      80% (35)      36% (25)      43% (23)
+  k                   93% (42)     100% (22)      96% (27)      100% (4)
+  d                   75% (12)      92% (12)      57% (14)      88% (26)
+  l                   76% (34)      100% (7)       80% (5)      100% (1)
+  y                    29% (7)       25% (4)      42% (19)      36% (14)

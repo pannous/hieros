@@ -292,3 +292,6 @@ Currier B, spellings joined: 745 of 1,870 rare words (40 %; made-up words 25 %; 
 ## First signs of labels, and one line through the book (2026-12-30)  
 - o- on labels: women of the baths 79 %, zodiac 77 %, stars and rosettes 64 %, plants 53 %, jars 52 %, bath water 50 %; d- 5, 1, 9, 12, 11, 12, 31 % (probes/bath_label_places.py).  
 - Leans of sheets and parts (probes/page_habit.py): distance 103/116 to 79/80 0.78; joint kept in 92 of 100 redraws. theories/original_order.md.  
+
+## al, ar, ol, or as separate words (2026-12-30, probes/gallows_frames.py --words)  
+Per 1,000 words all four together: baths 50.9, stars 42.7, other B 56.7, Currier A 25.7. a/o goes with the sign before (2.4 and 4.1 times the chance spread), l/r with the sign after (6.4 and 5.6), not the other way round. Tables: theories/small_word_al_ol.md.  

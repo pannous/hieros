@@ -1290,3 +1290,6 @@ Dealt again inside their pages, such patterns come up by chance in 47 to 61 of 1
 
 ## d- as a word for water; a key of its own for each sheet (2026-12-30)  
 d- is as common on labels of stars, plants, jars and rosettes (9 to 12 %), it only avoids women: label_starts.md. Words that differ in one sign do not take each other's place from sheet to sheet, except perhaps al/ol and ar/or: page_habit.md.  
+
+## ol = 浴 "bathe" (2026-12-30)  
+ol is common in the baths because the baths write ol where the stars write al, ar, or: all four together 51 in 1,000 there, 43 in the stars, 57 in the rest of Currier B. Only qol still gathers in the baths. Details: small_word_al_ol.md.  

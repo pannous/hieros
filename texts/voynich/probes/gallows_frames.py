@@ -6,6 +6,7 @@ import random
 import re
 import sys
 from collections import Counter, defaultdict
+from pathlib import Path
 
 from voynich_corpus import tokens
 
@@ -23,6 +24,7 @@ SAMPLE_SIZE = 1867  # words with one f or p in paragraph text: every pair is als
 SAMPLES = 100
 SAMPLE_ROUNDS = 200
 CLEAR = 0.05
+WORDS_OUT = Path(__file__).with_name("gallows_frames_words.out")  # written by --words
 
 
 def occurrences(pair, first_lines_only=False, position=ANYWHERE):
@@ -125,7 +127,82 @@ def across_space(pair):
             print(f"  after {ending}: {hits[ending]}/{n} {hits[ending] / n:.0%}, shuffled {sum(c[ending] for c in shuffles) / ROUNDS / n:.0%}, share as large {as_large:.3f}")
 
 
+WORD_PAIRS = (("al", "ol"), ("ar", "or"), ("al", "ar"), ("ol", "or"), ("ol", "qol"), ("ain", "aiin"), ("chedy", "shedy"), ("chey", "shey"), ("qokain", "qokaiin"),
+              ("qokeey", "qokeedy"), ("okaiin", "otaiin"), ("al", "aiin"), ("ol", "aiin"), ("ol", "chedy"), ("al", "chedy"))
+PLACES = {"ending before": lambda w, k: UNIT.findall(w[k - 1])[-1] if k else "line start", "start after": lambda w, k: UNIT.findall(w[k + 1])[0] if k + 1 < len(w) else "line end",
+          "place in line": lambda w, k: min(4, 5 * k // len(w))}
+
+
+def whole_words():
+    """are two whole words one word? inside one page the choice between them must then not follow the neighbours or the place in the line"""
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha():
+            lines[t.folio, t.line].append(t.word)
+    rng = random.Random(SEED)
+    out = ["whole words, Currier B: spread of the choice over the neighbours against the same words dealt again inside their page (1.0 = one word in two spellings), chance",
+           f"  {'':22}{'places':>14}" + "".join(f"{name:>20}" for name in PLACES)]
+    for a, b in WORD_PAIRS:
+        rows = [(page, w[k] == a, {name: place(w, k) for name, place in PLACES.items()}) for (page, _), w in lines.items() for k in range(len(w)) if w[k] in (a, b)]
+        cells = []
+        for name in PLACES:
+            keys, marks, pages = [r[2][name] for r in rows], [r[1] for r in rows], defaultdict(list)
+            for i, r in enumerate(rows):
+                pages[r[0]].append(i)
+            share = sum(marks) / len(marks)
+
+            def unrest(values):
+                found = defaultdict(list)
+                for key, v in zip(keys, values):
+                    found[key].append(v)
+                return sum((sum(v) - len(v) * share) ** 2 / (len(v) * share * (1 - share)) for v in found.values())
+            real, dealt = unrest(marks), []
+            for _ in range(ROUNDS):
+                moved = marks[:]
+                for group in pages.values():
+                    values = [marks[i] for i in group]
+                    rng.shuffle(values)
+                    for i, v in zip(group, values):
+                        moved[i] = v
+                dealt.append(unrest(moved))
+            cells.append(f"{real / (sum(dealt) / ROUNDS):12.2f} ({sum(d >= real for d in dealt) / ROUNDS:.3f})")
+        out.append(f"  {a + ' / ' + b:22}{sum(r[1] for r in rows):6} + {sum(not r[1] for r in rows):5}" + "".join(f"{c:>20}" for c in cells))
+        if {a, b} <= {"al", "ol", "ar", "or"}:
+            for name in ("ending before", "start after"):
+                seen = {w: Counter(r[2][name] for r in rows if r[1] == (w == a)) for w in (a, b)}
+                out.append(f"      {name}: " + "; ".join(f"{w} " + ", ".join(f"{k} {n / c.total():.0%}" for k, n in c.most_common(9)) for w, c in seen.items()))
+    return out
+
+
+def small_words():
+    """al, ar, ol, or: share of o by the sign before, share of l by the sign after, in the stars, the baths and Currier A"""
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.word.isalpha():
+            lines[t.folio, t.line, "A" if t.L == "A" else {"S": "stars", "B": "baths"}.get(t.I, "other B")].append(t.word)
+    out = ["", "al, ar, ol, or as one small word: share written with o by the sign before; share written with l by the sign after (cases)"]
+    groups = ("stars", "baths", "other B", "A")
+    for title, place, hit in (("o- after", "ending before", lambda w: w[0] == "o"), ("-l before", "start after", lambda w: w[1] == "l")):
+        found = defaultdict(list)
+        for (_, _, group), w in lines.items():
+            for k, word in enumerate(w):
+                if word in ("al", "ar", "ol", "or"):
+                    for key in (PLACES[place](w, k), "all"):
+                        found[key, group].append(hit(word))
+        out.append(f"  {title:14}" + "".join(f"{g:>14}" for g in groups))
+        keys = Counter()
+        for (key, _), v in found.items():
+            keys[key] += len(v)
+        out += [f"  {key:14}" + "".join(f"{f'{sum(v) / len(v):.0%} ({len(v)})':>14}" if (v := found[key, g]) else f"{'-':>14}" for g in groups) for key, n in keys.most_common(13) if n >= 40]
+    return out
+
+
 def main():
+    if "--words" in sys.argv:
+        text = "\n".join(whole_words() + small_words())
+        WORDS_OUT.write_text(text + "\n", encoding="utf8")
+        print(text)
+        return
     for pair in (RING_PAIR, CONTROL):
         for first_lines_only in (True, False):
             report(pair, first_lines_only)
