@@ -1,45 +1,45 @@
 Copy-free decipherment, no parallel text (user 2026-12-23).
 
-Voynich 4360 lines, halves by folio 2221/2139. Medical sampled to 60000 phrases. Function characters with ≥20 occurrences, 60 most frequent cipher words. Vectors: 400 units, ±1 neighbours, PPMI, SVD 30. 10 Procrustes rounds on 40 mutual-best anchors; score = standardised cosine + 1.0 × standardised sound. z against 1000 permutations (200 for held-out and correlation).
+Voynich 4360 lines, halves by folio 2221/2139. Medical sampled to 44615 phrases. Function characters with ≥20 occurrences, 60 most frequent cipher words. Vectors: 400 units, ±1 neighbours, PPMI, SVD 30. 10 Procrustes rounds on 40 mutual-best anchors; score = standardised cosine + 1.0 × standardised sound. z against 1000 permutations (200 for held-out and correlation).
 
 ## A Function words by position profile, then sound
 
 | cipher | reference | sound z of the pairs | profile~sound correlation (z) |
 |---|---|---|---|
-| Voynich | medical | +0.2 | +0.076 (+1.8) |
-| Voynich shuffled within lines | medical | +0.5 | +0.072 (+1.8) |
-| planted Hakka 30% | medical | +1.2 | +0.001 (-0.3) |
-| planted Hakka 60% | medical | +0.9 | +0.010 (+0.1) |
-| Voynich | buddhist | -1.4 | +0.030 (+1.7) |
-| Voynich shuffled within lines | buddhist | +0.1 | -0.048 (-0.1) |
-| planted Hakka 30% | buddhist | +1.0 | +0.112 (+2.3) |
-| planted Hakka 60% | buddhist | +2.8 | +0.076 (+1.8) |
+| Voynich | medical | +2.1 | +0.020 (+1.7) |
+| Voynich shuffled within lines | medical | -0.1 | +0.020 (+1.8) |
+| planted Hakka 30% | medical | +3.0 | -0.023 (+0.2) |
+| planted Hakka 60% | medical | +1.1 | -0.094 (-1.3) |
+| Voynich | buddhist | -1.4 | +0.030 (+1.8) |
+| Voynich shuffled within lines | buddhist | -0.1 | -0.020 (+0.6) |
+| planted Hakka 30% | buddhist | +1.5 | +0.148 (+2.8) |
+| planted Hakka 60% | buddhist | -0.3 | +0.089 (+2.4) |
 | Voynich | dharani | -0.5 | +0.026 (+0.6) |
-| Voynich shuffled within lines | dharani | -0.6 | +0.010 (+0.2) |
-| planted Hakka 30% | dharani | -0.4 | +0.044 (+0.4) |
-| planted Hakka 60% | dharani | -0.5 | -0.179 (-1.2) |
-| Voynich | verse | +0.1 | +0.058 (+1.7) |
-| Voynich shuffled within lines | verse | +0.1 | +0.012 (+0.8) |
-| planted Hakka 30% | verse | +0.9 | -0.055 (-1.2) |
-| planted Hakka 60% | verse | +1.9 | +0.006 (+0.2) |
+| Voynich shuffled within lines | dharani | -0.7 | +0.002 (+0.1) |
+| planted Hakka 30% | dharani | +2.0 | -0.075 (-0.6) |
+| planted Hakka 60% | dharani | -0.4 | -0.072 (-0.5) |
+| Voynich | verse | +0.2 | +0.058 (+1.8) |
+| Voynich shuffled within lines | verse | +0.4 | +0.018 (+1.0) |
+| planted Hakka 30% | verse | +1.0 | -0.050 (-1.3) |
+| planted Hakka 60% | verse | -1.0 | -0.014 (-0.3) |
 
 ### medical: Voynich word ↔ grammar character (best profile first)
 
-- qokal 󿐝󿐔󿐢󿐐󿐚 (qo)Kaˡ ↔ 如 (i / dzu / zʮ / jyu / ɲɨ / ʑi); sound -0.41
-- okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ᴵKian ↔ 二 (ŋi / dzi / ɲi / ji / ɲi / ʑi); sound -0.44
-- okain 󿐔󿐢󿐐󿐀󿐁 ᴵKuan ↔ 當 (toŋ / tɔŋ / tɒŋ / doŋ / tɑŋ / taŋ); sound -0.41
-- qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 (qo)Kian ↔ 又 (iu / – / ɦi / jau / ɰɨw / jiɦu); sound -0.47
-- shol 󿐊󿐏󿐔󿐚 ŠUˡ ↔ 以 (i / – / i / ji / ji / ji); sound -0.47
-- cheey 󿐌󿐏󿐆󿐆󿐗 HEⁿ ↔ 則 (tset / tsik / tsʌʔ / zak / tsɨk / tsig); sound +1.49
-- oteey 󿐔󿐣󿐆󿐆󿐗 ᴵtEⁿ ↔ 皆 (kai / kai / ciɑ / gaai / qaj / ke); sound -0.24
-- qokar 󿐝󿐔󿐢󿐐󿐃 (qo)Kaʳ ↔ 與 (i / – / y / jyu / jɨ / ji); sound -0.47
-- ar 󿐐󿐃 aʳ ↔ 不 (put / put / pəʔ / bat / fɨw / pu); sound -0.31
-- o 󿐔 ᴵ ↔ 其 (kʰi / ki / ɟi / kei / ɡˠi / gi); sound +0.00
-- ol 󿐔󿐚 ᴵˡ ↔ 有 (iu / – / ɦiɤ / jau / ɰɨw / jiɦu); sound +2.98
-- otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 ᴵtian ↔ 無 (mau / bu / vu / mou / ɱu / ɦbu); sound -0.48
-- qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 (qo)KEng ↔ 三 (sam / saŋ / sæŋ / saam / sɑm / sam); sound -0.09
-- okeey 󿐔󿐢󿐆󿐆󿐗 ᴵKEⁿ ↔ 此 (tsʰɿ / tsʰu / tsʰɿ / ci / tsʲʰie / tsʰi); sound +2.48
-- dol 󿐉󿐔󿐚 NUˡ ↔ 乃 (nai / naŋi / nɑ / naai / nəj / ɦdeɦi); sound +0.25
+- oteey 󿐔󿐣󿐆󿐆󿐗 ᴵtEⁿ ↔ 乃 (nai / naŋi / nɑ / naai / nəj / ɦdeɦi); sound +3.47
+- okeey 󿐔󿐢󿐆󿐆󿐗 ᴵKEⁿ ↔ 當 (toŋ / tɔŋ / tɒŋ / doŋ / tɑŋ / taŋ); sound -0.47
+- okal 󿐔󿐢󿐐󿐚 ᴵKaˡ ↔ 二 (ŋi / dzi / ɲi / ji / ɲi / ʑi); sound -0.39
+- ar 󿐐󿐃 aʳ ↔ 為 (– / – / – / wai / ɰwie / –); sound +3.47
+- qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 (qo)Kian ↔ 其 (kʰi / ki / ɟi / kei / ɡˠi / gi); sound -0.43
+- cheey 󿐌󿐏󿐆󿐆󿐗 HEⁿ ↔ 有 (iu / – / ɦiɤ / jau / ɰɨw / jiɦu); sound +3.47
+- qokal 󿐝󿐔󿐢󿐐󿐚 (qo)Kaˡ ↔ 一 (it / – / iʔ / jat / ʔʲit / ʔir); sound -0.24
+- okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 ᴵKian ↔ 皆 (kai / kai / ciɑ / gaai / qaj / ke); sound -0.31
+- cheol 󿐌󿐏󿐆󿐔󿐚 Hoˡ ↔ 以 (i / – / i / ji / ji / ji); sound -0.48
+- otal 󿐔󿐣󿐐󿐚 ᴵtaˡ ↔ 如 (i / dzu / zʮ / jyu / ɲɨ / ʑi); sound -0.45
+- sheey 󿐊󿐏󿐆󿐆󿐗 ŠEⁿ ↔ 則 (tset / tsik / tsʌʔ / zak / tsɨk / tsig); sound +1.50
+- otar 󿐔󿐣󿐐󿐃 ᴵtaʳ ↔ 無 (mau / bu / vu / mou / ɱu / ɦbu); sound -0.29
+- dol 󿐉󿐔󿐚 NUˡ ↔ 亦 (it / – / – / jik / jak / jig); sound -0.47
+- okain 󿐔󿐢󿐐󿐀󿐁 ᴵKuan ↔ 三 (sam / saŋ / sæŋ / saam / sɑm / sam); sound -0.07
+- l 󿐚 l ↔ 而 (i / dzi / əɹ / ji / ɲi / ʑi); sound +2.48
 
 ### buddhist: Voynich word ↔ grammar character (best profile first)
 
@@ -57,7 +57,7 @@ Voynich 4360 lines, halves by folio 2221/2139. Medical sampled to 60000 phrases.
 - okeey 󿐔󿐢󿐆󿐆󿐗 ᴵKEⁿ ↔ 於 (vu / – / ɦy / jyu / ʔˠɨ / ʔu); sound +0.06
 - okain 󿐔󿐢󿐐󿐀󿐁 ᴵKuan ↔ 則 (tset / tsik / tsʌʔ / zak / tsɨk / tsig); sound -0.38
 - o 󿐔 ᴵ ↔ 而 (i / dzi / əɹ / ji / ɲi / ʑi); sound +0.00
-- okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 ᴵKEng ↔ 此 (tsʰɿ / tsʰu / tsʰɿ / ci / tsʲʰie / tsʰi); sound -0.33
+- okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 ᴵKEng ↔ 此 (tsʰɿ / tsʰu / tsʰɿ / ci / tsʲʰie / tsʰi); sound -0.34
 
 ### dharani: Voynich word ↔ grammar character (best profile first)
 
@@ -67,15 +67,15 @@ Voynich 4360 lines, halves by folio 2221/2139. Medical sampled to 60000 phrases.
 
 ### verse: Voynich word ↔ grammar character (best profile first)
 
-- shey 󿐊󿐏󿐆󿐗 Šəⁿ ↔ 此 (tsʰɿ / tsʰu / tsʰɿ / ci / tsʲʰie / tsʰi); sound +1.49
+- shey 󿐊󿐏󿐆󿐗 Šəⁿ ↔ 此 (tsʰɿ / tsʰu / tsʰɿ / ci / tsʲʰie / tsʰi); sound +1.50
 - oteey 󿐔󿐣󿐆󿐆󿐗 ᴵtEⁿ ↔ 及 (kʰip / kip / ɟi / kap / ɡˠip / gib); sound -0.24
 - dol 󿐉󿐔󿐚 NUˡ ↔ 一 (it / – / iʔ / jat / ʔʲit / ʔir); sound -0.47
 - ar 󿐐󿐃 aʳ ↔ 其 (kʰi / ki / ɟi / kei / ɡˠi / gi); sound -0.45
 - o 󿐔 ᴵ ↔ 如 (i / dzu / zʮ / jyu / ɲɨ / ʑi); sound +0.00
-- qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 (qo)Kian ↔ 以 (i / – / i / ji / ji / ji); sound -0.47
+- qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 (qo)Kian ↔ 以 (i / – / i / ji / ji / ji); sound -0.48
 - qokal 󿐝󿐔󿐢󿐐󿐚 (qo)Kaˡ ↔ 與 (i / – / y / jyu / jɨ / ji); sound -0.48
 - okeey 󿐔󿐢󿐆󿐆󿐗 ᴵKEⁿ ↔ 三 (sam / saŋ / sæŋ / saam / sɑm / sam); sound -0.09
-- al 󿐐󿐚 aˡ ↔ 為 (– / – / – / wai / ɰwie / –); sound +2.28
+- al 󿐐󿐚 aˡ ↔ 為 (– / – / – / wai / ɰwie / –); sound +2.29
 - okain 󿐔󿐢󿐐󿐀󿐁 ᴵKuan ↔ 又 (iu / – / ɦi / jau / ɰɨw / jiɦu); sound -0.48
 - otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 ᴵtian ↔ 是 (ʃi / si / zɿ / si / dʑie / ɕi); sound -0.47
 - ol 󿐔󿐚 ᴵˡ ↔ 則 (tset / tsik / tsʌʔ / zak / tsɨk / tsig); sound -0.24
@@ -89,62 +89,62 @@ held-out z: bigram fit of half B translated by the mapping fitted on half A, aga
 
 | run | held-out z | held-out z, sound prior permuted | A/B agreement | A/B agreement, distribution only | sound of distribution-only mapping | stability |
 |---|---|---|---|---|---|---|
-| Voynich / medical | +2.8 | +1.9 | 0.210 (z +25.1) | 0.010 (z +0.8) | 0.184 (z +0.3) | 1.000 |
-| Voynich shuffled within lines / medical | +2.7 | +0.6 | 0.190 (z +24.7) | 0.000 (z -0.5) | 0.114 (z +0.1) | 1.000 |
-| Voynich / buddhist | +4.4 | +0.6 | 0.230 (z +26.5) | 0.010 (z +0.8) | -0.009 (z -1.1) | 1.000 |
-| Voynich shuffled within lines / buddhist | +3.4 | -1.2 | 0.240 (z +28.7) | 0.000 (z -0.6) | 0.306 (z +1.3) | 1.000 |
-| Voynich / dharani | -1.5 | +1.1 | 0.170 (z +22.3) | 0.000 (z -0.6) | 0.167 (z +1.0) | 1.000 |
-| Voynich shuffled within lines / dharani | +0.8 | +2.1 | 0.160 (z +20.9) | 0.010 (z +0.9) | 0.085 (z -0.0) | 1.000 |
-| Voynich / verse | +2.6 | +2.6 | 0.090 (z +10.9) | 0.000 (z -0.4) | 0.104 (z +0.0) | 1.000 |
-| Voynich shuffled within lines / verse | +4.9 | +3.0 | 0.120 (z +14.8) | 0.010 (z +1.3) | 0.006 (z -1.7) | 1.000 |
+| Voynich / medical | +0.4 | +0.5 | 0.170 (z +22.3) | 0.000 (z -0.5) | 0.138 (z -0.1) | 1.000 |
+| Voynich shuffled within lines / medical | +0.5 | +2.9 | 0.170 (z +21.1) | 0.010 (z +1.0) | 0.080 (z -0.5) | 1.000 |
+| Voynich / buddhist | +4.0 | +2.5 | 0.230 (z +25.9) | 0.010 (z +0.9) | -0.009 (z -1.2) | 1.000 |
+| Voynich shuffled within lines / buddhist | +1.4 | -0.5 | 0.210 (z +27.8) | 0.020 (z +2.4) | 0.164 (z -0.2) | 1.000 |
+| Voynich / dharani | -1.7 | -1.2 | 0.170 (z +22.0) | 0.000 (z -0.7) | 0.166 (z +0.9) | 1.000 |
+| Voynich shuffled within lines / dharani | -0.9 | -0.1 | 0.210 (z +25.2) | 0.000 (z -0.6) | -0.059 (z -0.8) | 1.000 |
+| Voynich / verse | +2.2 | +2.3 | 0.090 (z +12.9) | 0.000 (z -0.4) | 0.104 (z -0.1) | 1.000 |
+| Voynich shuffled within lines / verse | +3.1 | +1.3 | 0.210 (z +25.0) | 0.000 (z -0.7) | 0.100 (z -0.9) | 1.000 |
 
 ### Calibration
 
 | run | held-out z | held-out z, sound prior permuted | A/B agreement | A/B agreement, distribution only | sound of distribution-only mapping | stability | recovered | recovered, distribution only | recovered by chance |
 |---|---|---|---|---|---|---|---|---|---|
-| planted Hakka 30% / medical | +4.7 | +5.5 | 0.260 (z +34.8) | 0.010 (z +1.5) | 0.099 (z -0.6) | 1.000 | 0.330 | 0.010 | 0.002 |
-| planted Hakka 60% / medical | +7.3 | +1.7 | 0.230 (z +29.6) | 0.030 (z +3.3) | 0.213 (z +1.0) | 1.000 | 0.240 | 0.020 | 0.002 |
-| planted Hakka 30% / buddhist | -0.8 | -0.2 | 0.210 (z +31.8) | 0.000 (z -0.6) | -0.047 (z -2.1) | 1.000 | 0.280 | 0.000 | 0.008 |
-| planted Hakka 60% / buddhist | +1.9 | -0.6 | 0.140 (z +20.5) | 0.010 (z +1.1) | 0.081 (z -1.0) | 1.000 | 0.250 | 0.020 | 0.007 |
-| planted Hakka 30% / dharani | +7.9 | -0.0 | 0.222 (z +26.9) | 0.000 (z -0.7) | 0.203 (z +1.1) | 1.000 | 0.240 | 0.020 | 0.007 |
-| planted Hakka 60% / dharani | -1.8 | +0.5 | 0.156 (z +22.3) | 0.021 (z +2.1) | 0.321 (z +1.5) | 0.975 | 0.230 | 0.010 | 0.006 |
-| planted Hakka 30% / verse | +7.7 | +3.1 | 0.180 (z +23.7) | 0.000 (z -0.6) | 0.155 (z +0.2) | 1.000 | 0.310 | 0.010 | 0.003 |
-| planted Hakka 60% / verse | +2.0 | +1.7 | 0.180 (z +23.5) | 0.020 (z +2.8) | 0.168 (z +0.1) | 1.000 | 0.210 | 0.000 | 0.002 |
+| planted Hakka 30% / medical | +9.6 | +5.0 | 0.230 (z +28.8) | 0.010 (z +0.9) | 0.149 (z -0.0) | 1.000 | 0.440 | 0.010 | 0.003 |
+| planted Hakka 60% / medical | +1.9 | +2.4 | 0.230 (z +27.0) | 0.010 (z +0.3) | 0.281 (z +1.5) | 1.000 | 0.230 | 0.010 | 0.003 |
+| planted Hakka 30% / buddhist | -1.3 | +0.7 | 0.184 (z +27.6) | 0.000 (z -0.6) | 0.161 (z +0.5) | 1.000 | 0.260 | 0.030 | 0.008 |
+| planted Hakka 60% / buddhist | -1.1 | -0.1 | 0.131 (z +19.8) | 0.020 (z +2.4) | 0.225 (z +0.8) | 1.000 | 0.210 | 0.000 | 0.007 |
+| planted Hakka 30% / dharani | +11.6 | -0.0 | 0.200 (z +27.6) | 0.000 (z -0.7) | -0.099 (z -1.7) | 1.000 | 0.200 | 0.010 | 0.007 |
+| planted Hakka 60% / dharani | +3.6 | -0.2 | 0.229 (z +29.2) | 0.021 (z +2.6) | 0.030 (z -0.7) | 0.975 | 0.180 | 0.010 | 0.006 |
+| planted Hakka 30% / verse | +0.9 | +1.2 | 0.150 (z +20.3) | 0.020 (z +2.8) | 0.047 (z -0.7) | 1.000 | 0.260 | 0.010 | 0.003 |
+| planted Hakka 60% / verse | +5.0 | -0.4 | 0.260 (z +32.7) | 0.000 (z -0.7) | 0.309 (z +0.9) | 1.000 | 0.300 | 0.020 | 0.003 |
 
 ### Power of the context part: Procrustes from true anchors
 
 | planted text | true anchors | held-out pairs with the true character in the top 10 | chance |
 |---|---|---|---|
-| Hakka 0% / medical | 55 | 0.25 | 0.025 |
-| Hakka 30% / medical | 55 | 0.05 | 0.025 |
-| Hakka 60% / medical | 55 | 0.05 | 0.025 |
+| Hakka 0% / medical | 54 | 0.20 | 0.025 |
+| Hakka 30% / medical | 54 | 0.11 | 0.025 |
+| Hakka 60% / medical | 54 | 0.07 | 0.025 |
 | Hakka 0% / buddhist | 51 | 0.02 | 0.025 |
-| Hakka 30% / buddhist | 52 | 0.06 | 0.025 |
-| Hakka 60% / buddhist | 53 | 0.02 | 0.025 |
-| Hakka 0% / dharani | 38 | 0.05 | 0.025 |
-| Hakka 30% / dharani | 51 | 0.02 | 0.025 |
-| Hakka 60% / dharani | 51 | 0.00 | 0.025 |
-| Hakka 0% / verse | 49 | 0.00 | 0.025 |
-| Hakka 30% / verse | 50 | 0.02 | 0.025 |
-| Hakka 60% / verse | 50 | 0.02 | 0.025 |
+| Hakka 30% / buddhist | 53 | 0.00 | 0.025 |
+| Hakka 60% / buddhist | 52 | 0.02 | 0.025 |
+| Hakka 0% / dharani | 38 | 0.03 | 0.025 |
+| Hakka 30% / dharani | 49 | 0.02 | 0.025 |
+| Hakka 60% / dharani | 52 | 0.00 | 0.025 |
+| Hakka 0% / verse | 49 | 0.02 | 0.025 |
+| Hakka 30% / verse | 50 | 0.08 | 0.025 |
+| Hakka 60% / verse | 50 | 0.08 | 0.025 |
 
 ### Voynich / medical: top words
 
 - daiin 󿐉󿐐󿐀󿐀󿐁 Nian → 面 (mien / bin / mieŋ / min / mʲen / mjan); sound +4.46
-- ol 󿐔󿐚 ᴵˡ → 熱 (ŋiet / dziat / zəʔ / jit / ɲet / bʑer); sound +4.46
-- chedy 󿐌󿐏󿐆󿐉󿐗 Heng → 行 (haŋ / kiaŋ / hɑŋ / haŋ / ʁɑŋ / heŋ); sound +2.55
-- shedy 󿐊󿐏󿐆󿐉󿐗 Šeng → 成 (ʃin / tsiaŋ / dzʌŋ / siŋ / dʑaŋ / ɕeŋ); sound +2.86
-- aiin 󿐐󿐀󿐀󿐁 yan → 人 (ŋin / dzin / ɲiʌŋ / jan / ɲin / ʑin); sound +4.46
-- ar 󿐐󿐃 aʳ → 話 (fa / – / ɦuo / waa / ʁwaj / –); sound +4.46
+- ol 󿐔󿐚 ᴵˡ → 藥 (iok / – / iɑk / joek / jɑk / jag); sound +4.46
+- chedy 󿐌󿐏󿐆󿐉󿐗 Heng → 青 (– / tsʰeŋ / – / ciŋ / tsʰeŋ / tsʰeŋ); sound +2.86
+- shedy 󿐊󿐏󿐆󿐉󿐗 Šeng → 升 (ʃin / tsin / sʌŋ / siŋ / ɕɨŋ / –); sound +4.46
+- aiin 󿐐󿐀󿐀󿐁 yan → 焉 (ien / – / ɦieŋ / jin / ʔˠən / ʔen); sound +4.46
+- ar 󿐐󿐃 aʳ → 邪 (sia / sia / ziɑ / ce / ja / sja); sound +4.46
 - or 󿐔󿐃 ᴵʳ → 有 (iu / – / ɦiɤ / jau / ɰɨw / jiɦu); sound +4.46
-- chey 󿐌󿐏󿐆󿐗 Həⁿ → 自 (tsʰɿ / tsu / zɿ / zi / dzʲi / dzi); sound +4.46
-- chol 󿐌󿐏󿐔󿐚 HUˡ → 腹 (puk / pak / – / fuk / fɨwk / –); sound +4.46
-- qokain 󿐝󿐔󿐢󿐐󿐀󿐁 (qo)Kuan → 君 (kiun / kun / ciʌn / gwan / kˠun / kun); sound +4.46
-- dar 󿐉󿐐󿐃 Naʳ → 馬 (ma / bɛ / mo / maa / ma / ɦbaɦ); sound +4.46
-- qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 (qo)KEng → 精 (tsin / tsiaŋ / tsiŋ / ziŋ / tsʲaŋ / tseŋ); sound +4.46
-- qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 (qo)Keng → 曾 (tsʰen / tsiŋ / zʌŋ / caŋ / tsɨŋ / tsiŋ); sound +4.46
-- qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 (qo)KEⁿ → 俱 (ki / ku / – / keoi / kˠu / ku); sound +4.46
-- shey 󿐊󿐏󿐆󿐗 Šəⁿ → 是 (ʃi / si / zɿ / si / dʑie / ɕi); sound +4.46
+- chey 󿐌󿐏󿐆󿐗 Həⁿ → 寸 (tsʰun / tsʰun / tsʰʌn / cyun / tsʰwən / tsʰon); sound +4.46
+- chol 󿐌󿐏󿐔󿐚 HUˡ → 此 (tsʰɿ / tsʰu / tsʰɿ / ci / tsʲʰie / tsʰi); sound +2.98
+- qokain 󿐝󿐔󿐢󿐐󿐀󿐁 (qo)Kuan → 關 (kʰuan / kuaŋ / kuæŋ / gwaan / qwan / –); sound +4.46
+- dar 󿐉󿐐󿐃 Naʳ → 若 (iok / dziak / zɑk / joek / ɲa / ʑag); sound +4.46
+- qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 (qo)KEng → 腫 (tʃuŋ / tsiŋ / tsuŋ / zuŋ / tɕuŋ / –); sound +4.46
+- qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 (qo)Keng → 腫 (tʃuŋ / tsiŋ / tsuŋ / zuŋ / tɕuŋ / –); sound +2.86
+- qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 (qo)KEⁿ → 至 (tʃi / tsi / tsɿ / zi / tɕi / tɕi); sound +4.46
+- shey 󿐊󿐏󿐆󿐗 Šəⁿ → 日 (ŋit / dzit / zəʔ / jat / ɲit / ʑir); sound +4.46
 
 ### Voynich / buddhist: top words
 

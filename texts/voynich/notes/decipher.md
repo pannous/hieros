@@ -51,3 +51,6 @@ Several things could:
 - seeding with secure anchors, such as numbers, labels with pictures, or month names.  
 
 The section-topic and label approaches (probes/topic_labels.py, separate) provide exactly that last kind of anchor.  
+
+## Rerun with the clean medical texts (2026-12-30)  
+Without the novel in the medical part the Voynich is still like its own stirred lines. Context plus sound, z of the top line: Voynich +0.4, stirred lines +0.5, planted Hakka with 30 % errors +9.6 (before +2.8, +2.7, +4.7). Function words, sound z: Voynich +2.1, stirred −0.1, planted Hakka +3.0 at 30 % and +1.1 at 60 % errors (before +0.2, +0.5, +1.2, +0.9); the pairs behind the +2.1 change with the text (cheey 󿐌󿐏󿐆󿐆󿐗 was 則, is now 有), so nothing to read from it. Conclusion unchanged.  

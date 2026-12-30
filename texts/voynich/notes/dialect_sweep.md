@@ -65,3 +65,11 @@ Asked for after "Everything always comes back to Uyghur … one more attempt to 
   - the key is wrong;  
   - the genre differs;  
   - the language is not Chinese, or is a Chinese at least as far from every sampled table as Gan is from Hakka.  
+
+## Rerun with the clean medical texts (2026-12-30)  
+The numbers above were trained on the three medical books **and** the novel 西遊記. Now 黃帝內經, 傷寒論 and 本草 only; 1,422 tables scored, 456 skipped.  
+- (C) Every gain along lines is still negative (about −1.7 to −2.3 bits): no table predicts the Voynich better than plain syllable frequency.  
+- (C) Control: Hakka on its own text z +16.9 (was +12.0). Hakka on the Voynich −2.7.  
+- (C) Highest z along lines: 信宜新宝 (Cantonese area) +2.6, 建宁 +2.6, two Hui tables from Urumqi +2.5 and +2.3; the largest expected from 45 null tables is +2.2. Before the change these four had no such lead (建宁 +0.3, the Hui table +0.4), and with only 20 shuffles z is rough.  
+- (U) New: the 15 tables with few syllables (northwest, Hui, Dungan, modern Dunhuang) average z +1.1, the 30 southern ones −1.0; with the novel it was −0.1 and −0.3. The tables of a group are alike, so this is one or two observations, not 45. Open check: train on the other half of the texts, more shuffles, and give the same model a Voynich with stirred lines.  
+Verdict unchanged for now: no dialect found.  
