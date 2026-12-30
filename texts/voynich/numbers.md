@@ -13,7 +13,7 @@ Folio 49b  The Latin numbers
 3 ≈ 󿐗 EVA 'y' san/sam ⚠️ σ 'ng' / 'nm' in -dy 󿐉  
 4 ≈ 󿐌 EVA 'c' si 󿐆 'e' 󿐏 'h'  
 5 ≈ 󿐛 EVA 'v' wu  
-6 ≈ 󿐢 EVA 'k' liao ⚠️  
+6 ≈ 󿐢 EVA 'k' liao/liuk ⚠️  
 7 ≈ 󿐊 EVA 's' qi  
 8 ≈ 󿐡 EVA 'p' ba  
 
