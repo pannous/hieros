@@ -60,3 +60,4 @@ About 35 places with shey, sheey or cheey, among them the star label sheey 󿐊�
   Most of the rest is k 󿐢 before k 󿐢: a chckh- word follows the kain family in 6.5 %, other words in -n in 3.8 %, the tain family in 2.3 %. For chcth- words it is 2.8, 1.4 and 2.9 %.  
 - Best line: f103v.34 `daiin sheey ol chey qok shey qokaiin checkhy otedy lshey lchdy` 󿐉󿐐󿐀󿐀󿐁 󿐊󿐏󿐆󿐆󿐗 󿐔󿐚 󿐌󿐏󿐆󿐗 󿐝󿐔󿐢 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 󿐌󿐏󿐆󿐌󿐢󿐏󿐗 󿐔󿐣󿐆󿐉󿐗 󿐚󿐊󿐏󿐆󿐗 󿐚󿐌󿐏󿐉󿐗: 水煎去 + otedy 湯 "decoction" (`homonyms.md`). It is the only one of the eight with otedy next.  
 - f75r has the pair on three lines in a row (8, 9, 10: qokain chckhy, qokan checkhy, qokain chckhy) and again on 14, so a repeated instruction on that page is possible.  
+- Kept open by the user (2026-12-30). On the bath pages 水灌 "pour water" is the better reading of shey qokain: f75r_page.md.  

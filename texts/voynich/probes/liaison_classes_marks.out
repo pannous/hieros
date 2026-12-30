@@ -1,0 +1,16 @@
+
+marks taken off 467 of 1556 lines
+
+## Currier A, with pauses, marks taken off: 4854 joints learnt, 5445 judged
+free table 94 millibits, three kinds 46 = 49% of it; luck 42% … median 55% … 62%, as good or better 18 of 20
+  keep       after o 󿐔 s 󿐊 pause
+  change one after l 󿐚 r 󿐃 n 󿐁 m 󿐄 d 󿐉   in 70% of the joints: q 󿐝 > d 󿐉, d 󿐉 > cth 󿐌󿐣󿐏, k 󿐢 > q 󿐝, rest > d 󿐉, t 󿐣 > s 󿐊, s 󿐊 > y 󿐗, cth 󿐌󿐣󿐏 > ch 󿐌󿐏, l 󿐚 > cph 󿐌󿐡󿐏, r 󿐃 > ckh 󿐌󿐢󿐏, ckh 󿐌󿐢󿐏 > s 󿐊, cph 󿐌󿐡󿐏 > ckh 󿐌󿐢󿐏
+  change two after y 󿐗   in 70% of the joints: o 󿐔 > d 󿐉, sh 󿐊󿐏 > o 󿐔, d 󿐉 > cth 󿐌󿐣󿐏, rest > sh 󿐊󿐏, a 󿐐 > s 󿐊, cth 󿐌󿐣󿐏 > ckh 󿐌󿐢󿐏, l 󿐚 > t 󿐣, r 󿐃 > q 󿐝, ckh 󿐌󿐢󿐏 > k 󿐢, e 󿐆 > cph 󿐌󿐡󿐏
+
+marks taken off 1056 of 2478 lines
+
+## Currier B, with pauses, marks taken off: 10676 joints learnt, 10490 judged
+free table 214 millibits, three kinds 139 = 65% of it; luck 59% … median 68% … 71%, as good or better 14 of 20
+  keep       after l 󿐚 o 󿐔 pause
+  change one after n 󿐁 r 󿐃 s 󿐊   in 80% of the joints: q 󿐝 > ch 󿐌󿐏, l 󿐚 > o 󿐔, p 󿐡 > q 󿐝, k 󿐢 > o 󿐔, t 󿐣 > sh 󿐊󿐏, r 󿐃 > a 󿐐, s 󿐊 > l 󿐚
+  change two after y 󿐗 d 󿐉   in 80% of the joints: ch 󿐌󿐏 > q 󿐝, sh 󿐊󿐏 > ch 󿐌󿐏, a 󿐐 > q 󿐝, p 󿐡 > sh 󿐊󿐏, k 󿐢 > d 󿐉, d 󿐉 > l 󿐚

@@ -38,3 +38,11 @@ The t-openers (23 %) could be 治 "treats" (MC ɖɨ), the second slot of a Benca
 ## Paragraph-first words are one-offs (2026-12-23, probes/o_aspiration.py)  
 - (C) About half of all paragraph-first words occur nowhere else in the manuscript: herbal 48 %, recipes 52 %, baths 49 %, pharma 55 %; other words 13 %.  
 - (U) The user's reading: each herbal first word names an obscure plant, which is why they don't look like common Chinese words. The one-off rate is just as high in recipes and baths, so it is "a name per entry" rather than herbal only.  
+
+## All openers with a tall sign listed (2026-12-30, probes/paragraph_openers.py → notes/paragraph_openers_list.md)  
+- (C) Of 331 paragraphs that open with p 󿐡, 57 % leave a common word (5 uses or more) without the p, 15 % a rare word, 28 % no word.  
+- (C) **What follows p is not a free choice of words.** Never qo- 󿐝󿐔 (0 of 331; 16 % of words inside the lines), never l-, k-, r-, t-; ok-/ot- 1 % (12 %). Often ch- 37 % (20 %) and ol 󿐔󿐚 21 % (4.5 %). qokeey, qokeedy, qokain, qokedy and qokaiin, over 200 uses each, never get a p. Openers with t 󿐣 (171) and k 󿐢 (78) have the same gap.  
+- (C) So **凡 "every" or 本 "this" as a separate word written in front is weakened**: it would stand before qo- words too. p stands in the place of qo-/k/t, as the first sound of its own word.  
+- (U) If p is a sound, the openers in pol 󿐡󿐔󿐚 are the best place to look: 71 of 331, 39 in the star recipes and 22 in the baths. pol alone 10 times (`pol shedy qoeedy qokaiin` f77r.38, `pol or olkain` f80v.30, `pol ar shedy qokaiin` f112r.42), else joined: polchedy 5, polaiin 7, polkeey 2. By our key (-l = old stop) pol = 佛 "Buddha", 不 "not", 復 "again" (Hakka, Cantonese fuk).  
+- (U) p + o without l (po, por, pod …, 56 openers) would be 夫 "now, as for" (Cantonese, Hakka, Wu fu; Min hu).  
+- Real openers for comparison: 黃帝內經 3,310 paragraphs, 凡 38, 夫 30; 傷寒論 828, 凡 20, 夫 6; 本草 370, 凡 1. The commonest p/f openers are 白 "white" with 5 % (本草) and 凡 with 2 % (傷寒論), and all characters read with p- in Min together open 2 to 10 %. p at 45 % is far above any of them, in every section. A plain sound value for the paragraph p is therefore unlikely; it may be a decorated form of another tall sign.  

@@ -10,8 +10,11 @@ Luck: the same rows with the first signs renamed separately for every ending: jo
 Check: Fuzhou readings of 西遊記 with the sound changes, as many joints, endings and first sounds treated the same way.
 Joints whose two words also stand joined as one word (split words such as s aiin) are left out.
 "with pauses": the first word of each line counts as standing after a KEEP ending.
-usage: PYTHONPATH=. python3 liaison_classes.py > liaison_classes.out"""
+"marks taken off" (user's choice, 2026-12-30): the same with d, s, t, y taken off the first word of a line, where the word with the mark is
+rarer inside the lines than the word without it (dshedy → shedy, saiin → aiin, but daiin stays).
+usage: PYTHONPATH=. python3 liaison_classes.py [marks] > liaison_classes.out | liaison_classes_marks.out"""
 import random
+import sys
 from collections import Counter
 
 import numpy as np
@@ -28,6 +31,7 @@ LEAST_ENDING, LEAST_FIRST = 0.01, 0.005  # rarer endings are left out, rarer fir
 PHRASES = (1, 2, 3)
 SHARES = np.linspace(0.1, 1, 10)
 KEEP, ONE, TWO = 0, 1, 2
+LINE_MARKS = "dsty"
 PAUSE, OTHER = "pause", "rest"
 SMOOTH = 0.5
 
@@ -45,6 +49,18 @@ def voynich_joints(lines):
             out.append((is_even(folio), PAUSE, one_sign(line[0])[0]))
         out += [(is_even(folio), one_sign(a)[-1], one_sign(b)[0]) for a, b in zip(line, line[1:]) if a and b and a + b not in joined]
     return out
+
+
+def without_marks(lines):
+    """the lines with a line-start mark taken off the first word"""
+    inside = Counter(w for line in lines.values() for w in line[1:])
+
+    def bare(w):
+        return w[1:] if eva(w[:1]) in LINE_MARKS and inside[w[1:]] > inside[w] else w
+
+    changed = {place: [bare(line[0]), *line[1:]] if line and line[0] else line for place, line in lines.items()}
+    print(f"\nmarks taken off {sum(lines[p] != changed[p] for p in lines)} of {len(lines)} lines")
+    return changed
 
 
 def fuzhou_joints(size, rng):
@@ -183,6 +199,10 @@ def with_glyph(sign):
 
 def main():
     rng = random.Random(SEED)
+    if "marks" in sys.argv:
+        for hand, lines in hands().items():
+            show(f"Currier {hand}, with pauses, marks taken off", Tables(voynich_joints(without_marks(lines)), True), rng, with_glyph)
+        return
     for hand, lines in hands().items():
         joints = voynich_joints(lines)
         for pauses in (False, True):

@@ -30,7 +30,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Book of names and formulas](theories/magic_names_sources.md): ritual-magic names, degree images, Lull/Abulafia letter wheels, recipe formulas; sources with links (untested)  
 
 ## Language  
-- [Paragraph openers](theories/paragraph_openers.md): no recurring phrase (max 5×); 45 % of paragraphs open with p: 佛 / 凡 / bismillah as candidates  
+- [Paragraph openers](theories/paragraph_openers.md): no recurring phrase (max 5×); 45 % of paragraphs open with p: 佛 / 凡 / bismillah as candidates; 凡 / 本 weakened, never p + qo-; all openers in [the list](paragraph_openers_list.md)  
 - [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
 - [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones; ★ two onset series (d/s/r ↔ -aiin/-aiir/-m, bench ↔ -y/-ey/-o), a Chinese-like syllable rule  
 - [Sloppily spelled Chinese dialects](theories/sloppy_dialects.md): syllable by syllable Voynich is close to Chinese and to Japanese, further from European languages; small steady key-fit lead for Tang and Gan (Jiangxi) dialects, far from a solution  
@@ -71,6 +71,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [d = m?](theories/d_as_m.md): m alone unlikely (dam, shares, Dunhuang 'b); d = all nasals m n ɲ fits the 10.4 % share; m gives herbal words 味 名 無 目  
 - [kaiin = qian?](theories/kaiin_qian.md): k = plain affricate, so kaiin = 錢 (recipe weight), 煎 (decoct), 前, 根, 斤; the kaiin family leans to recipes; 千 = chaiin  
 - [shey qokain chckhy](theories/shey_qokain_decoct.md): 水煎/先煎 + 去 "decoct, remove (the dregs)", eight places; the lines read: no fixed word for dregs, the pair qokain chckhy is half ordinary word link; weak; 千 = cheey weak  
+- [page f75r](theories/f75r_page.md): written out with glyphs; shey qokain = 水灌 "pour water" three times, qokedy four times in one line; no line reads through  
 - [f67r1 months](theories/f67r1_months.md): 12 sector labels as month names; numeral naming (Chinese/Tibetan/Mongolian) predicts an irregular 1st and two-part 11th–12th  
 
 ## Structure  

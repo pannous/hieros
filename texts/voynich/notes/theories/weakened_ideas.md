@@ -1228,4 +1228,5 @@ The fitted key also leaves Uyghur letters in the middle of the pack (theories/uy
 ## The word link as first sounds changed in speech, as in Fuzhou Min (2026-12-30, user's choice)  
 Idea: the ending of a syllable changes the next first sound inside a phrase and leaves it alone after a pause.  
 Test: `probes/word_edges.py chinese liaison`, `probes/liaison_classes.py`. The strength fits (230 millibits against 239 in B), but with the line start as the plain form three kinds of ending hold only 56 % (A) and 72 % (B) of the link, about luck, against 90 % in Fuzhou itself.  
+With the line-start marks d, s, t, y taken off it is 49 % and 65 %, no better than luck.  
 Weakened; details and what stays: theories/fuzhou_first_sounds.md.  

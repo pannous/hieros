@@ -54,3 +54,6 @@ Test: `probes/liaison_classes.py` (+ .out). Every ending is one of three kinds: 
 - What stays: three groups of endings hold about 85 % of the link inside the line. In B they are -y 󿐗 -o 󿐔 | -n 󿐁 -r 󿐃 -s 󿐊 | -l 󿐚 -d 󿐉; in A -y -o | -r -s -m -d | -l -n. That is the known habit (after -y qo-, after -n and -r o-, after -l often nothing).  
 
 Weakened: the Voynich word link as first sounds changed in speech, with full sounds after a pause. Not covered: a line start with its own marks (d, s, t, y put in front as a writing habit), which would hide the plain sounds.  
+
+## Line-start marks taken off (2026-12-30, user's choice; `probes/liaison_classes.py marks`)  
+d, s, t, y taken off the first word where the word is rarer inside the lines with the mark than without (467 lines in A, 1,056 in B). The fit gets worse: A 49 % (luck as good 18 of 20), B 65 % (14 of 20); with the marks on it was 56 % and 72 %. The marks were not what hid the plain first sounds. Weakened a second time.  
