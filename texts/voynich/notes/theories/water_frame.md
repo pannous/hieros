@@ -19,7 +19,7 @@ User's choice "all" after the three lines f81v.17–19. List with glyphs: `notes
 - 水 = shedy/shey (Hakka sui, Wu sɿ, Tang ɕwi); 煎 = qokain/qokaiin or 煮 (Dunhuang tɕu, Hakka tʃu); 去 = chckhy (kʰ). Order and roles agree: water, cooking verb, remove.  
 
 ## Against it  
-- No fixed word follows chckhy, where the books have 滓 "dregs" nearly every time. After it stand dl, qoky, dchedy, dy, qokain, lshedy, qotar, chckhy, otchey, chey, otedy and others.  
+- No fixed word follows chckhy, where the books have 滓 "dregs" nearly every time. After it stand dl, qoky, dchedy, dy, qokain, qokal, qotar, chckhy, otchey, chey, otedy and others.  
 - No numbers and no 升 between water and verb.  
 - 20 lines among about 2,000 on bath and star pages; the formula of the books comes in nearly every recipe.  
 - shckhy may be another word than chckhy; here they count as one.  
