@@ -30,6 +30,7 @@ WORDS = {
     "千": (["chaiin", "kchaiin"], "thousand; ch = aspirated tsʰ; also 遷 牽", "user's idea qian, theories/kaiin_qian.md"),
     "兩": (["lchdy", "lshdy", "dchdy"], "two, a pair; also the tael weight of recipes (一兩); chdy = iaŋ; d = N if n/l merge (Min, Gan, Sichuan)", "user's idea, 󿑩 = ∟ (L) + 󿐗 + 󿐛 = 兩五, theories/f57v_dial.md"),
     "龍": (["ldy", "lody", "dody"], "dragon; ody = oŋ; ldy = l + ŋ", "user's question, theories/f57v_dial.md"),
+    "器": (["chckhy", "checkhy", "shckhy"], "vessel", "open, theories/returning_word.md"),
     "根": (["kaiin", "okaiin", "qokaiin"], "root (of a plant); also 斤 catty, the weight unit of recipes", "open, theories/p_words.md"),
     "宮": (["okeody", "okeeody", "ykeody", "ykeeody"], "palace; the Chinese word for a zodiac sign, 白羊宮 Aries", "new idea, from the zodiac pages"),
     "東": (["oteody", "oteeody"], "east; or 冬 winter, the same sound in all six dialects", "sound fits well, meaning not shown, theories/planet_labels.md"),
@@ -92,7 +93,7 @@ WORDS = {
     "火": (["chor"], "fire; Hakka/Cantonese fo", "eyeball 2026-12-23"),
     "和": (["chor"], "mix, and", "eyeball 2026-12-23"),
     "合": (["cheol"], "combine; MC hap, -l = stopped", "eyeball 2026-12-23"),
-    "起": (["cheey"], "rise", "eyeball 2026-12-23"),
+    "起": (["cheey", "chckhy", "checkhy", "shckhy"], "rise", "cheey eyeball 2026-12-23; chckhy open, theories/returning_word.md"),
     "所": (["sho"], "that which", "eyeball 2026-12-23"),
     "熟": (["shol"], "cooked; MC dʑjuk, -l = stopped", "eyeball 2026-12-23"),
     "食": (["shol"], "eat; MC dʑik", "eyeball 2026-12-23"),
@@ -152,7 +153,7 @@ WORDS = {
     "者": (["okeol", "qokeol"], "the one who; 204 per 10,000 in the medical texts; Koˡ = zhe/ze", "recipe texts"),
     "則": (["okeol", "qokeol"], "then; 106 per 10,000", "recipe texts"),
     "其": (["cheey"], "its; 168 per 10,000; HEⁿ = qi", "recipe texts"),
-    "氣": (["cheey", "kchy"], "qi; 179 per 10,000", "recipe texts"),
+    "氣": (["cheey", "kchy", "chckhy", "checkhy", "shckhy"], "qi, steam; 179 per 10,000", "cheey recipe texts; chckhy open, theories/returning_word.md"),
     "治": (["okeey", "qokeey"], "treat (an illness); 53 per 10,000", "recipe texts"),
     "寒": (["chaiin"], "cold (傷寒 cold damage); 73 per 10,000; H + an", "recipe texts"),
     "中": (["qokeody", "okeody"], "middle, inside; 69 per 10,000; Kong = zhong", "recipe texts"),
@@ -301,7 +302,7 @@ def main():
         rank = lambda m: m.ravel().argsort().argsort()
         agree = [np.corrcoef(rank(voynich), rank(chinese[np.ix_(p, p)]))[0, 1] for p in deals]
         out.append(f"| {name} | {agree[0]:+.2f} | {np.mean(np.array(agree) >= agree[0] - 1e-9):.2f} |")
-    NOTE.write_text("\n".join(out) + "\n")
+    NOTE.write_text("\n".join(line.rstrip() + "  " if line.strip() else line for line in out) + "\n")
     print("\n".join(out))
 
 

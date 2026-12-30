@@ -1260,3 +1260,8 @@ Idea: what follows chckhy is as varied as what 去 removes in 本草 (worms, spo
 - 12 of 52 去 in 本草 are 去三蟲; nothing after chckhy comes near that share, and 三, 邪, 水, 惡 sound no more present there than elsewhere (×1.0 to ×1.2).  
 - Pages repeat three-word runs 4 times (stirred 1.4, at most 5), two-word runs 11 times (stirred 9.1).  
 Weakened, both. Details: returning_word.md.  
+
+## ol, or, ar, al, aiin as a list word before each item (2026-12-30)  
+Idea: the small word that returns before a new word is a list word, as in 以享以祀.  
+- Read by eye, 41 places: no fixed partner, and the words between are often small pieces themselves (ar al ar s, or aiin or o).  
+Weakened. Lines and exceptions: returning_word.md.  
