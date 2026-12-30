@@ -1277,3 +1277,7 @@ Weakened, all four. Details: f80r_page.md.
 - qokain … ol at the line end: every short word stands there where the paragraph goes on (1–2 signs: 4 % at a paragraph end, 5–6 signs 22 %). ol fills the line.  
 - qokain is as common on pages with pools (2.8 %) as with led water (3.1 %).  
 Weakened, all three. Details: pour_word_pages.md.  
+
+## -ain and -aiin as two rimes or as tone marks (2026-12-30)  
+User's idea ian / yan / yuan or tone markers. The whole page leans to one of the two, in different words at once (correlation +0.72 over 62 pages of Currier B). Chinese texts cut into such pages give about 0, highest +0.32, for ian against uan and for tones alike. Weakened, both; one ending in two lengths fits better. Tone change by the neighbouring word is not tested.  
+With it falls the lead "qokaiin only where water is led", though qokain and qokaiin together are still 5.8 % there against 3.6 % on pool pages. Details: ain_aiin.md.  
