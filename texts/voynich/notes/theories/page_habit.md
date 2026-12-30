@@ -19,9 +19,9 @@ All sign choices taken together, page by page against the usual habit of each wo
 
 ## Texts with free spelling lean too, in some choices  
 Twelve German cookery manuscripts, cut into pages of 300 words.  
-- (C) Some choices lean as strongly as in the Voynich: s/z +0.92 (er2), t/tt +0.68 (wo7), ei/ai +0.65 (wo3), i/y +0.47 (wo1), n/nn +0.45 (er2). Most others are near 0. The Voynich leans in 11 of the 13 choices that could be measured.  
+- (C) Some choices lean as strongly as in the Voynich: s/z +0.92 (er2), t/tt +0.68 (wo7), ei/ai +0.65 (wo3), i/y +0.47 (wo1), n/nn +0.45 (er2). Most others are near 0. Voynich B leans in nearly all common choices at once (+0.43 to +0.74, table in ain_aiin.md).  
 - These books are put together from several sources, which can make such blocks.  
-- So a lean of the page is no wonder where spelling is free. My sentence "no real text does this" held only for texts with fixed spelling.  
+- So a lean of the page is no wonder where spelling is free. The Latin and Chinese texts in ain_aiin.md, which do not lean, have fixed spelling.  
 - The Uyghur sutras (444 words) and the Dunhuang spellings (a word list, no pages) are too small for this test.  
 
 ## Who decides: the word or the page?  

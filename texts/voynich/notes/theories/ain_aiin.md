@@ -9,7 +9,7 @@ Source: probes/page_habit.py → probes/page_habit.out.
 - So -ain against -aiin is hardly a difference of rime (ian / uan) and hardly a tone. A rime or a tone belongs to the word, and different words of a page do not all change it together. It looks like one ending written shorter or longer, as the page goes. (U)  
 - What the word still adds: k and t words take one stroke more often than d words (qok- 51 %, ok- 39 %, d- 20 %, bare 17 %). By itself this would suit ian/uan in Min 1604: uan makes up 48 % of ian + uan after k and 16 % after t and ts. But ot- 38 % and qot- 43 % go with k, not with Min t. So the fit is half.  
 - -air 󿐐󿐀󿐃 has one stroke in 80 %, -ain only in 29 %.  
-- Not settled: whether the two leaves of a sheet agree. In the star quire the partners look alike (103/116 54 and 78 %, 106/113 25 and 20 %, 107/112 30 and 35 %), about 1 in 15 by chance; in the baths 1 in 6.  
+- The two leaves of a sheet agree. With ain/aiin alone this was not sure (1 in 15 by chance in the stars, 1 in 6 in the baths); with all sign choices together it is: page_habit.md.  
 - Not tested: tone marks of another kind, for instance a mark that depends on the neighbouring word (tone change in Min). Neighbours in a line with different first parts do share the stroke count a little, but the page explains that too.  
 
 ## Every sign choice does this, not only -ain / -aiin (second run, same day)  

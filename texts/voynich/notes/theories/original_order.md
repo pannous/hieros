@@ -13,6 +13,7 @@ Viewer: local clone of Voynich Viewer (github.com/writtenbyalina/voynichviewer; 
 - f78v → f81r: one drawing crosses the gutter of a single bifolio that now has 79|80 inside it → 78|81 was the centre of its quire  
 - 14 leaves lost: f12, f74 (stubs), Q8 centre f59–64, Q16 (f91–92), Q18 (f97–98), Q20 centre f109–110; 12 of 14 gone before the present binding (Zandbergen)  
 - Cover: 18th–19th c. limp goatskin; wormholes in the outer leaves imply earlier wooden boards; sewing supports possibly 15th c.  
+- Inside one hand too: the two leaves of a sheet share their spelling habit (stars < 1 in 1,000, baths 4 in 1,000), even 103|116, the outermost sheet. So the sheet was the piece of writing, not the quire: page_habit.md  
 
 ## Disputed facts  
 - Bound once or twice? Davis & Layfield 2026 (conservator Zyats): one sewing only, so the 15th-c. first binding was itself the mis-binding. Davis 2025 blog and Zandbergen: bound, disbound, painted, rebound in the same order  
