@@ -63,7 +63,7 @@ def initials(variety):
 
 def genre_lines(genre):
     lines = [run for run in HAN.findall(genre_text(genre)) if len(run) > 1]
-    return random.sample(lines, MEDICAL_LINES) if genre == DEFAULT_GENRE else lines
+    return random.sample(lines, MEDICAL_LINES) if len(lines) > MEDICAL_LINES else lines
 
 
 def main():

@@ -46,3 +46,10 @@ The t-openers (23 %) could be 治 "treats" (MC ɖɨ), the second slot of a Benca
 - (U) If p is a sound, the openers in pol 󿐡󿐔󿐚 are the best place to look: 71 of 331, 39 in the star recipes and 22 in the baths. pol alone 10 times (`pol shedy qoeedy qokaiin` f77r.38, `pol or olkain` f80v.30, `pol ar shedy qokaiin` f112r.42), else joined: polchedy 5, polaiin 7, polkeey 2. By our key (-l = old stop) pol = 佛 "Buddha", 不 "not", 復 "again" (Hakka, Cantonese fuk).  
 - (U) p + o without l (po, por, pod …, 56 openers) would be 夫 "now, as for" (Cantonese, Hakka, Wu fu; Min hu).  
 - Real openers for comparison: 黃帝內經 3,310 paragraphs, 凡 38, 夫 30; 傷寒論 828, 凡 20, 夫 6; 本草 370, 凡 1. The commonest p/f openers are 白 "white" with 5 % (本草) and 凡 with 2 % (傷寒論), and all characters read with p- in Min together open 2 to 10 %. p at 45 % is far above any of them, in every section. A plain sound value for the paragraph p is therefore unlikely; it may be a decorated form of another tall sign.  
+
+## Openers in pol 󿐡󿐔󿐚 read (2026-12-30, user's choice): 佛, 不, 復, 服, 發?  
+- (C) All 71 first lines read by eye. After pol alone (10 times) comes a different word each time: olshy, shedy, shar, ol, or, dar, char, keeeo, ar, keeo. No phrase comes back.  
+- (C) pol- words: 89 in the whole running text, 71 as paragraph openers, 10 more in first lines, only 8 elsewhere.  
+- (C) A Chinese p/f word with an old stop behaves the other way round (不, 發, 服 "take (medicine)", 必, 復, 白): together 4 to 7 % of a medical text, mostly in mid-sentence, and only 2 to 10 % of its paragraphs open with one. pol- is 0.25 % of the Voynich text and hardly leaves the first lines.  
+- 傷寒論 opens three paragraphs with 服桂枝湯 "having taken cinnamon-twig soup"; in the star recipes pol = 服 would be the best sense, but no fixed soup name stands behind it.  
+Weakened: pol as one Chinese word. The p goes with the place, not with the sound.  

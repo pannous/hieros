@@ -1234,3 +1234,15 @@ Weakened; details and what stays: theories/fuzhou_first_sounds.md.
 ## shey qokain 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 = 水灌 "pour water" in the baths (2026-12-30, user's choice "in all baths")  
 Read by eye on all 42 lines: nothing fixed before or after it, no word for body, head, cold, hot or wash that comes back; chedy-type words attract qokain about as much (33 against 17.5 expected, water words 40 against 20.3).  
 Weakened; the lines are in theories/f75r_page.md.  
+
+## Paragraph opener p 󿐡 as a Chinese word (2026-12-30, user's choices "Paragraph openers", "Openers in pol")  
+凡 "every" / 本 "this": p never stands before qo- 󿐝󿐔 (0 of 331, 16 % expected). pol 󿐡󿐔󿐚 as 佛, 不, 復, 服, 發: 71 of 89 uses open a paragraph and 8 stand outside first lines; such words are 4 to 7 % of a Chinese medical text and mostly in mid-sentence. No phrase after pol.  
+Weakened; theories/paragraph_openers.md, list in paragraph_openers_list.md.  
+
+## qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 in runs as a doubled Chinese word such as 蒸蒸 "steaming" (2026-12-30, user's choice "Repeated qokedy")  
+Counted as alike: the k/t + e + (d)y words whatever stands in front (qokedy, okeedy, lkeedy … one kind; qokeey, okey … another).  
+- Runs of three or more: 27, 0.8 per 1000 words; with the words of each line stirred 15.5 on average, 23 at most in 200 rounds. Seven runs have four or five: f75r.13, f75r.38, f31r.10, f76r.52, f84v.8, f104v.44, f111v.9.  
+- Chinese, three syllables in a row with the same first sound and the same ending: 0 to 1.05 per 1000 by dialect and book, but these are different words side by side (氣有餘也, 桂枝加芍). Four or more in the medical books: none in Hakka, Cantonese and Tang, 2 in Wu, 13 in Min (six of them 桂枝加厚 / 桂枝加桂).  
+- Real doubling comes in twos: 翕翕 5, 蒸蒸 3, 漐漐 3 (傷寒論), 冥冥 11, 洒洒 7 (黃帝內經). The same word three times is an outcry in the novel (好好好) or a row of numbers (三三三).  
+So runs of four and five fit no Chinese medical prose in any of the five dialects, and one word family alone gives as many runs of three as all syllables of Chinese together. Best place for the idea: pairs, as in 蒸蒸發熱 "steaming, fever breaks out".  
+Weakened: qokedy as a word of its own meaning in plain prose. A spell or a table of forms would still allow it.  

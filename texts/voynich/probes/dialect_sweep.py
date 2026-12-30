@@ -19,7 +19,7 @@ from pathlib import Path
 from bath_homophones import TEXTS
 from chinese_varieties import CORE, FOLDER, readings, simplified
 from entropy_languages import HAN, body
-from freq_candidates import OLD_TEXTS, agreement, character_classes, class_distribution, plain, voynich_classes
+from freq_candidates import MEDICAL_TEXTS, agreement, character_classes, class_distribution, plain, voynich_classes
 from sequence_fit import DEFAULT_GENRE, MIN_CLASS_COUNT, SHUFFLES, Model, bigrams, encoded, noisy, shuffled, text_runs, voynich_streams
 from sound_similarity import MIN_SIMILARITY, similarity
 
@@ -42,7 +42,7 @@ SHOWN = 40
 OUT = Path(__file__).with_suffix(".out")
 
 # shared with the worker processes (fork)
-old_counts = Counter(c for name in OLD_TEXTS for run in HAN.findall(body(TEXTS[name])) for c in run)
+old_counts = Counter(c for name in MEDICAL_TEXTS for run in HAN.findall(body(TEXTS[name])) for c in run)
 voynich = voynich_classes()
 vocabulary = {s for s, n in voynich.items() if n >= MIN_CLASS_COUNT}
 ordered = sorted(vocabulary, key=lambda s: -voynich[s])

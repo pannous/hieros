@@ -30,7 +30,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Book of names and formulas](theories/magic_names_sources.md): ritual-magic names, degree images, Lull/Abulafia letter wheels, recipe formulas; sources with links (untested)  
 
 ## Language  
-- [Paragraph openers](theories/paragraph_openers.md): no recurring phrase (max 5×); 45 % of paragraphs open with p: 佛 / 凡 / bismillah as candidates; 凡 / 本 weakened, never p + qo-; all openers in [the list](paragraph_openers_list.md)  
+- [Paragraph openers](theories/paragraph_openers.md): no recurring phrase (max 5×); 45 % of paragraphs open with p: 佛 / 凡 / bismillah as candidates; 凡 / 本 weakened, never p + qo-; pol = 佛 不 復 服 weakened, 71 of 89 stand first; all openers in [the list](paragraph_openers_list.md)  
 - [Latin-based script](theories/latin_based_script.md): our map converges on EVA; naive EVA (by shape) beats 99.5 % of random sound assignments against Chinese  
 - [Chinese / Sino-Tibetan](theories/chinese_sino_tibetan.md): tonal monosyllables without tones; ★ two onset series (d/s/r ↔ -aiin/-aiir/-m, bench ↔ -y/-ey/-o), a Chinese-like syllable rule  
 - [Sloppily spelled Chinese dialects](theories/sloppy_dialects.md): syllable by syllable Voynich is close to Chinese and to Japanese, further from European languages; small steady key-fit lead for Tang and Gan (Jiangxi) dialects, far from a solution  
