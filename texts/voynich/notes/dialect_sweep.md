@@ -73,3 +73,15 @@ The numbers above were trained on the three medical books **and** the novel 西�
 - (C) Highest z along lines: 信宜新宝 (Cantonese area) +2.6, 建宁 +2.6, two Hui tables from Urumqi +2.5 and +2.3; the largest expected from 45 null tables is +2.2. Before the change these four had no such lead (建宁 +0.3, the Hui table +0.4), and with only 20 shuffles z is rough.  
 - (U) New: the 15 tables with few syllables (northwest, Hui, Dungan, modern Dunhuang) average z +1.1, the 30 southern ones −1.0; with the novel it was −0.1 and −0.3. The tables of a group are alike, so this is one or two observations, not 45. Open check: train on the other half of the texts, more shuffles, and give the same model a Voynich with stirred lines.  
 Verdict unchanged for now: no dialect found.  
+
+## The northwest lean checked (2026-12-30)  
+`dialect_sweep.py --lean`: the same 45 tables, trained on each half of the medical texts, 60 shuffles, beside 10 Voynich texts with the words of each line stirred. Output: probes/dialect_sweep_lean.out.  
+
+| group | half A | half A, stirred | half B | half B, stirred |  
+|---|---|---|---|---|  
+| 15 northwest tables | +0.9 | +0.7 | +0.8 | +0.7 |  
+| 30 other tables | −1.0 | −0.9 | −0.9 | −0.7 |  
+
+- (C) The lean is stable in both halves, but a stirred Voynich shows it just as much. It comes from which syllables the Voynich has and not from their order, so it is no sign of a northwest dialect.  
+- (U) Likely reason: the northwest tables have few different syllables, the southern ones many.  
+- (C) For nearly every table the real and the stirred Voynich score within half a point of each other, 信宜新宝 (+2.0 / +1.8) and 建宁 (+1.4 / +1.4) too. A z along lines from this sweep must be read beside its stirred value.  
