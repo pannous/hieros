@@ -1,0 +1,16 @@
+convergence loop from 4 random halves: held-out half, z of the mean score against 12 runs with the words stirred inside each line; in brackets the lead in score
+
+start | text | round 0 | round 3 | round 5 | strongest boosts
+---|---|---|---|---|---
+0 | real | +0.1 (+0.00) | +1.0 (+0.02) | +1.6 (+0.04) | vowel ᵊ~ɔ ×4.00, onset Š~kh ×4.00, onset ŋ~ɰ ×4.00, onset ŋ~b ×4.00, onset t~ɰ ×4.00, onset rʰ~v ×4.00, onset pʰ~tsh ×4.00, onset lʰ~th ×4.00, onset Nʰ~k ×4.00, coda i~u ×4.00
+1 | real | +0.2 (+0.00) | +2.0 (+0.05) | -0.2 (-0.00) | vowel i~ɛ ×4.00, vowel a~∅ ×4.00, onset ŋ~b ×4.00, onset rʰ~c ×4.00, onset pʰ~∅ ×4.00, onset lʰ~th ×4.00, onset fʰ~tsh ×4.00, onset N~b ×4.00, onset H~z ×4.00, onset t~c ×3.94
+2 | real | -2.5 (-0.05) | +2.0 (+0.06) | +0.9 (+0.03) | vowel i~ɛ ×4.00, vowel e~ø ×4.00, vowel a~∅ ×4.00, onset ∅~m ×4.00, onset t~tsh ×4.00, onset rʰ~v ×4.00, onset r~kh ×4.00, onset r~f ×4.00, onset lʰ~th ×4.00, onset kʰ~ŋ ×4.00
+3 | real | -0.4 (-0.01) | +1.9 (+0.06) | +2.3 (+0.06) | vowel i~ɛ ×4.00, vowel E~ɒ ×4.00, onset rʰ~v ×4.00, onset lʰ~k ×4.00, onset l~k ×4.00, onset Kʰ~th ×4.00, coda m~u ×4.00, onset ∅~c ×3.95, onset H~n ×3.87, coda u~i ×3.82
+0 | Voynich stirred | +2.1 (+0.07) | -0.1 (-0.00) | -0.7 (-0.01) | onset t~c ×4.00, onset rʰ~ŋ ×4.00, onset rʰ~z ×4.00, onset pʰ~s ×4.00, onset p~kh ×4.00, onset Nʰ~v ×4.00, onset H~ɟ ×4.00, onset H~t ×4.00, onset kʰ~b ×3.96, onset lʰ~z ×3.96
+1 | Voynich stirred | -0.4 (-0.01) | -0.6 (-0.01) | -1.1 (-0.03) | onset tʰ~m ×4.00, onset f~k ×4.00, onset S~ɰ ×4.00, onset N~c ×4.00, onset Kʰ~ɰ ×4.00, onset H~g ×4.00, coda i~ŋ ×4.00, onset t~ŋ ×3.95, onset N~ph ×3.85, onset pʰ~m ×3.77
+2 | Voynich stirred | +0.2 (+0.00) | +0.4 (+0.01) | -1.2 (-0.03) | vowel ə~ʏ ×4.00, onset ŋ~k ×4.00, onset rʰ~z ×4.00, onset pʰ~t ×4.00, onset lʰ~p ×4.00, onset fʰ~s ×4.00, onset f~ts ×4.00, onset S~n ×4.00, onset S~l ×4.00, onset Kʰ~d ×4.00
+3 | Voynich stirred | -0.8 (-0.02) | -0.4 (-0.01) | -1.4 (-0.03) | onset ŋ~h ×4.00, onset r~th ×4.00, onset r~kh ×4.00, onset pʰ~k ×4.00, onset lʰ~v ×4.00, onset Kʰ~ŋ ×4.00, onset Š~kh ×3.98, onset kʰ~f ×3.84, onset ŋ~dz ×3.80, onset Kʰ~t ×3.71
+0 | Chinese shuffled | +0.2 (+0.00) | -0.9 (-0.02) | -0.7 (-0.02) | vowel o~æ ×4.00, onset Š~ŋ ×4.00, onset r~th ×4.00, onset pʰ~∅ ×4.00, onset pʰ~v ×4.00, onset p~ɟ ×4.00, onset f~k ×4.00, onset Nʰ~d ×4.00, onset H~n ×4.00, onset lʰ~g ×3.96
+1 | Chinese shuffled | -1.2 (-0.02) | -0.2 (-0.00) | +0.9 (+0.03) | vowel E~ʏ ×4.00, onset ∅~l ×4.00, onset tʰ~ɰ ×4.00, onset lʰ~th ×4.00, onset lʰ~b ×4.00, onset kʰ~th ×4.00, onset kʰ~s ×4.00, onset fʰ~th ×4.00, onset Kʰ~ɰ ×4.00, onset Kʰ~ŋ ×4.00
+2 | Chinese shuffled | -0.1 (-0.00) | +1.2 (+0.02) | +0.3 (+0.01) | onset ∅~ph ×4.00, onset Š~kh ×4.00, onset tʰ~n ×4.00, onset pʰ~d ×4.00, onset p~g ×4.00, onset lʰ~tsh ×4.00, onset lʰ~m ×4.00, onset lʰ~g ×4.00, onset f~ŋ ×4.00, onset Nʰ~f ×4.00
+3 | Chinese shuffled | -1.4 (-0.04) | +0.8 (+0.02) | +0.9 (+0.03) | vowel e~ɛ ×4.00, onset t~ŋ ×4.00, onset t~l ×4.00, onset rʰ~c ×4.00, onset r~ŋ ×4.00, onset pʰ~z ×4.00, onset p~th ×4.00, onset kʰ~th ×4.00, onset S~f ×4.00, onset Kʰ~t ×4.00

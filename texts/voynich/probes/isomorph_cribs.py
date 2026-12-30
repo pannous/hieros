@@ -8,7 +8,8 @@ local alignment by sound instead of identity. Each Voynich syllable (or word) is
 similarity (sound_similarity), best of six varieties; gaps allowed on both sides; nulls, a planted noisy Hakka passage, and a
 convergence loop that learns key changes on half the text and tests them on the other half.
 --loop: the convergence loop again from several random halves, with more shuffled runs per z, beside two controls that hold no
-shared text: the Voynich with its words stirred inside each line, and the Chinese text shuffled.
+shared text: the Voynich with its words stirred inside each line, and the Chinese text shuffled. A fourth text keeps every repeat
+of the Chinese but gives its characters each other's sounds. --arm=NAME runs one of them and keeps the other rows of the output.
 usage: PYTHONPATH=. python3 isomorph_cribs.py [--fuzzy | --loop]   (writes isomorph_cribs.out; --fuzzy replaces its fuzzy section;
 --loop writes isomorph_cribs_loop.out)"""
 import math
@@ -40,7 +41,8 @@ LOOP_OUT = Path(__file__).with_name("isomorph_cribs_loop.out")
 LOOP_STARTS = 4
 LOOP_TEST_ROUNDS = (0, 3, 5)
 LOOP_TEST_SHUFFLES = 12
-LOOP_ARMS = ("real", "Voynich stirred", "Chinese shuffled")
+LOOP_ARMS = ("real", "Voynich stirred", "Chinese shuffled", "sounds exchanged")
+ARM_FLAG = "--arm="
 FUZZY_HEADER = "# fuzzy phonetic alignment"
 FUZZY_VARIETIES = {"K": "Hakka", "N": "Min 1604", "W": "Wu 1853", "C": "Cantonese", "T": "Tang", "D": "Dunhuang letters"}
 MODES = ("syllable", "word")  # syllable: a word may hold several characters; word: its first readable syllable stands for it
@@ -533,6 +535,9 @@ def loop_job(job):
         order = [[rng.sample(line, len(line)) for line in para] for para in order]
     if arm == "Chinese shuffled":
         text = np.array(rng.sample(list(text), len(text)))
+    if arm == "sounds exchanged":
+        exchanged = np.array(rng.sample(range(len(char_weights)), len(char_weights)))
+        text, char_weights = exchanged[text], char_weights[np.argsort(exchanged)]
     halves = order[::2], order[1::2]
 
     def queries(half, shuffle_rng=None):
@@ -558,14 +563,17 @@ def loop():
     paras, texts_by_genre, char_id, _, class_id, sounds, class_weights, char_weights = sound_setup(random.Random(7))
     _JOB.update(paras=paras, text=np.array([char_id[c] for c in "".join(texts_by_genre.values())]), sounds=sounds, class_id=class_id,
                 class_weights=class_weights, char_weights=char_weights)
+    chosen = [a.removeprefix(ARM_FLAG) for a in sys.argv if a.startswith(ARM_FLAG)] or LOOP_ARMS
     with get_context("fork").Pool() as pool:
-        rows = pool.map(loop_job, [(start, arm) for start in range(LOOP_STARTS) for arm in LOOP_ARMS], chunksize=1)
+        rows = pool.map(loop_job, [(start, arm) for start in range(LOOP_STARTS) for arm in chosen], chunksize=1)
     out = [f"convergence loop from {LOOP_STARTS} random halves: held-out half, z of the mean score against {LOOP_TEST_SHUFFLES} runs with "
            "the words stirred inside each line; in brackets the lead in score", "",
            "start | text | " + " | ".join(f"round {n}" for n in LOOP_TEST_ROUNDS) + " | strongest boosts", "---|---" + "|---" * (len(LOOP_TEST_ROUNDS) + 1)]
     for start, arm, tested, boosted in sorted(rows, key=lambda row: (LOOP_ARMS.index(row[1]), row[0])):
         cells = [f"{z(real, nulls):+.1f} ({real - statistics.mean(nulls):+.2f})" for real, nulls in tested.values()]
         out.append(f"{start} | {arm} | " + " | ".join(cells) + f" | {boosted}")
+    if len(chosen) < len(LOOP_ARMS):
+        out[4:4] = [row for row in LOOP_OUT.read_text().splitlines()[4:] if row.split(" | ")[1] not in chosen]
     LOOP_OUT.write_text("\n".join(out) + "\n")
     print("\n".join(out))
 
