@@ -1254,3 +1254,9 @@ Weakened; theories/parallel_frames.md. ol = 一 revives if its following words a
 ## Water frame shedy/shey + qok- + chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 as the recipe formula 水 … 煮 … 去滓 (2026-12-30, user's choice)  
 The frame itself is real (20 lines, chance 3.5). As a recipe formula it fails: 去 in 傷寒論 is followed by 滓 or 皮 in two thirds of all cases, chckhy by no family in more than 6 %. The Voynich as a whole has few fixed runs (×2.2 over chance, 傷寒論 ×9).  
 Weakened; theories/water_frame.md, theories/fixed_frames.md. Revives if chckhy has another meaning in third place, or with the varied 去 of 本草 (去三蟲, 去惡, 去邪).  
+
+## chckhy as the 去 of 本草, and refrains as page topics (2026-12-30)  
+Idea: what follows chckhy is as varied as what 去 removes in 本草 (worms, spots, cold, evil), and a line part repeated on one page names its topic.  
+- 12 of 52 去 in 本草 are 去三蟲; nothing after chckhy comes near that share, and 三, 邪, 水, 惡 sound no more present there than elsewhere (×1.0 to ×1.2).  
+- Pages repeat three-word runs 4 times (stirred 1.4, at most 5), two-word runs 11 times (stirred 9.1).  
+Weakened, both. Details: returning_word.md.  

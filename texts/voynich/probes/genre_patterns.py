@@ -6,7 +6,10 @@ and same line opening at distance 1 and 2 (line order shuffled). Voynich: z −6
 --frame: every line with the frame of f81v.17-19, water word + qok- word + chckhy / shckhy, against lines with stirred words.
 --frames: every run of three word families (front mark, vowel length and -d- ignored) that comes far more often than its two
 halves explain, beside the same count for the characters of 傷寒論.
-usage: PYTHONPATH=. python3 genre_patterns.py [--parallel | --frame | --frames]   (writes genre_patterns.out; --parallel notes/parallel_lines.md;
+--return: how often a word comes back after one or two other words, against stirred lines, in the Voynich and in every Chinese book
+and genre cut into lines of the same length (writes genre_patterns_return.out).
+--refrains: runs of two or three word families that one page repeats and the other pages do not (writes notes/page_refrains.md).
+usage: PYTHONPATH=. python3 genre_patterns.py [--parallel | --frame | --frames | --return | --refrains]   (writes genre_patterns.out; --parallel notes/parallel_lines.md;
 --frame notes/water_frame.md; --frames notes/fixed_frames.md)"""
 import random
 import re
@@ -46,6 +49,13 @@ FRAMES_MIN = 6
 FRAMES_SHOWN = 30
 FRAME_EXAMPLES = 4
 RECIPE_BOOK = "傷寒論"
+RETURN_OUT = OUT.with_name("genre_patterns_return.out")
+RETURN_LINE = 9  # characters in a line, as the Voynich words in a line
+RETURN_GAPS = (1, 2, 3, 4)
+RETURN_EXAMPLES = 12
+REFRAINS_NOTE = PARALLEL_NOTE.with_name("page_refrains.md")
+REFRAIN_LINES = 3  # a refrain stands in at least this many lines of its page
+REFRAIN_SHARE = .4  # and this share of all its places is on that page
 FRAME_REACH = 3  # at most this many words between the water word and the last one
 FRAME_SHUFFLES = 1000
 random.seed(1)
@@ -251,6 +261,107 @@ def fixed_frames():
     print("\n".join(out))
 
 
+def returns(lines, gap):
+    """places where a word comes back `gap` words later with none of the words between equal to it"""
+    return [line[i:i + gap + 1] for line in lines for i in range(len(line) - gap) if line[i] == line[i + gap] and line[i] not in line[i + 1:i + gap]]
+
+
+def return_rows(lines):
+    """per gap: (times chance, z) against stirred lines"""
+    stirred = [g.shuffled(lines) for _ in range(SHUFFLES)]
+    row = []
+    for gap in RETURN_GAPS:
+        chance = [len(returns(s, gap)) for s in stirred]
+        real = len(returns(lines, gap))
+        row.append((real, real / (statistics.mean(chance) or 1), z(real, chance)))
+    return row
+
+
+def pair_shapes(lines):
+    """(A B A B, A B A C): the whole pair comes back, or only its first word before a new one"""
+    fours = [line[i:i + 4] for line in lines for i in range(len(line) - 3) if line[i] == line[i + 2] and line[i] not in (line[i + 1], line[i + 3])]
+    whole = sum(four[1] == four[3] for four in fours)
+    return whole, len(fours) - whole
+
+
+def shape_row(lines):
+    chance = list(zip(*(pair_shapes(g.shuffled(lines)) for _ in range(SHUFFLES))))
+    return " | ".join(f"{real} against {statistics.mean(c):.1f}, at most {max(c)}" for real, c in zip(pair_shapes(lines), chance))
+
+
+def cut(text):
+    """the characters of a text in lines of RETURN_LINE, punctuation dropped"""
+    characters = "".join(HAN.findall(text))
+    return [characters[i:i + RETURN_LINE] for i in range(0, len(characters), RETURN_LINE)]
+
+
+def word_returns():
+    voynich = g.voynich()[1]
+    hands = defaultdict(list)
+    for t in tokens():
+        if t.L in "AB":
+            hands[t.L, t.folio, t.line].append(t.word)
+    books = {name: cut(body(TEXTS[name])) for name in TEXTS}
+    books |= {genre: cut(genre_text(genre)) for genre in GENRES}
+    corpora = {"Voynich words": voynich} | {f"Voynich words, {hand}": [line for k, line in hands.items() if k[0] == hand] for hand in "AB"}
+    corpora["Voynich families"] = [[family(w) for w in line] for line in voynich]
+    corpora |= books
+    out = ["times chance (z) that a word or character comes back after 0, 1, 2, 3 others; chance = the same line stirred", "",
+           "| text | lines | " + " | ".join(f"after {gap - 1}" for gap in RETURN_GAPS) + " |", "|---" * (len(RETURN_GAPS) + 2) + "|"]
+    for name, lines in corpora.items():
+        out.append(f"| {name} | {len(lines)} | " + " | ".join(f"×{times:.2f} ({score:+.0f})" for _, times, score in return_rows(lines)) + " |")
+    out += [""] + [f"{name}: " + ", ".join(f"{''.join(four)} {n}" for four, n in Counter("".join(x) for x in returns(lines, 2)).most_common(RETURN_EXAMPLES))
+                   for name, lines in books.items()]
+    out += ["", "| text | A B A B | A B A C |", "|---|---|---|"] + [f"| {name} | {shape_row(lines)} |" for name, lines in corpora.items()]
+    RETURN_OUT.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+
+
+def page_runs(pages, length):
+    """run → {page: the lines it stands in}"""
+    found = defaultdict(lambda: defaultdict(set))
+    for (page, line), words in pages.items():
+        for i in range(len(words) - length + 1):
+            found[tuple(words[i:i + length])][page].add(line)
+    return found
+
+
+def refrains(pages):
+    """[(run, page, lines on the page, lines elsewhere)]"""
+    out = []
+    for length in (2, 3):
+        for run, by_page in page_runs(pages, length).items():
+            page, here = max(by_page.items(), key=lambda row: len(row[1]))
+            everywhere = sum(map(len, by_page.values()))
+            if len(here) >= REFRAIN_LINES and len(here) >= REFRAIN_SHARE * everywhere:
+                out.append((run, page, sorted(here), everywhere - len(here)))
+    return out
+
+
+def page_refrains():
+    places = defaultdict(list)
+    for t in tokens():
+        if t.word.isalpha() and t.word.isascii() and t.locus.startswith("P"):
+            places[t.folio, t.line].append(t.word)
+    families = {k: [family(w) for w in line] for k, line in places.items()}
+    kept = sorted(refrains(families), key=lambda row: (-len(row[0]), -len(row[2]), row[3]))
+    stirred = [Counter(len(run) for run, *_ in refrains(dict(zip(families, g.shuffled(families.values()))))) for _ in range(SHUFFLES)]
+    real = Counter(len(run) for run, *_ in kept)
+    out = ["# Line parts that one page repeats and other pages do not  ", "Made by `probes/genre_patterns.py --refrains`. Word families: front mark, vowel length and the -d- of -dy ignored.  ",
+           f"A refrain stands in {REFRAIN_LINES} or more lines of its page and has at least {REFRAIN_SHARE:.0%} of its places there.  ", ""]
+    for length in (3, 2):
+        chance = [s[length] for s in stirred]
+        out.append(f"- {length} words: {real[length]} refrains; words of each line stirred {statistics.mean(chance):.1f}, at most {max(chance)}.  ")
+    for run, page, here, elsewhere in kept:
+        out += ["", f"**{page}: {' '.join(run)}** {' '.join(map(glyphs, run))}, {len(here)} lines, elsewhere {elsewhere}  "]
+        for line in here:
+            i = next(i for i in range(len(families[page, line])) if tuple(families[page, line][i:i + len(run)]) == run)
+            words = places[page, line]
+            out.append(f"- {line}: {' '.join(words[:i])} **{' '.join(words[i:i + len(run)])}** {' '.join(words[i + len(run):])}  ")
+    REFRAINS_NOTE.write_text("\n".join(out) + "\n")
+    print("\n".join(out))
+
+
 def main():
     voynich = g.voynich()[1]
     by_letter = [[g.first_letter(line[0]), *line[1:]] for line in voynich]  # grammar.md compares opening letters
@@ -270,4 +381,5 @@ def main():
 
 
 if __name__ == "__main__":
-    parallel() if "--parallel" in sys.argv else fixed_frames() if "--frames" in sys.argv else frame_list() if "--frame" in sys.argv else main()
+    MODES = {"--parallel": parallel, "--frames": fixed_frames, "--frame": frame_list, "--return": word_returns, "--refrains": page_refrains}
+    next((run for flag, run in MODES.items() if flag in sys.argv), main)()
