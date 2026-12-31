@@ -93,6 +93,7 @@ Which sheet of baths or stars has the most similar spelling, and how often it st
 
 - (C) The chckhy words fall along the star order, step by step: 37, 23, 11, 8, 2, 6. The baths have 20 to 38. That is a second sign, by a word and not by a spelling, that 103/116 is the end of the stars next to the baths. It comes from the same text, so it is no independent witness.  
 - Caution: the frame was known from the baths before, but its loose form was set while looking at these sheets.  
+- (C) The older list of the frame (notes/water_frame.md, made 2026-12-30 with other rules, before this question) says the same: 6 of its 8 star lines are on 103/116, which holds 14 % of the star words.  
 - The six places: f103r.22 shedy qotar chcthy · f103r.25 shey qokain chckhey · f103v.34 shey qokaiin checkhy · f116r.30 shey qokain chcthy · f116r.34 qolchey okaiin shckhy · f116r.40 shey qokain shckhy.  
 - (U) So the last star pages may speak of the same treatment as the baths.  
 
