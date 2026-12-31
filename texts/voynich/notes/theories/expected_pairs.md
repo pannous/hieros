@@ -89,3 +89,22 @@ Every word or syllable gets 1, 2, 3 … 12 spellings, picked by chance, the n-th
 ### Every other cut inside the word (2026-12-31, probes/piece_freedom.py --cuts → piece_freedom_cuts.out)  
 - (C) 14 places to cut, with and without the front mark, against made-up words with the same local sign rules: 0 to 16 bound pairs of halves, at most 3 % of the words (made-up 0 to 2). The most, after the first o 󿐔, are only o+l, sho+l, cho+l, qo+keedy.  
 - So no cut gives halves that know each other. The word is a chain of signs, each tied to its neighbours only.  
+
+### The ten pairs that are left, read line by line (2026-12-31)  
+User's choice "Where the 10 pairs stand".  
+
+| pair | places | what it is |  
+|---|---|---|  
+| qotchy qokchy 󿐝󿐔󿐣󿐌󿐏󿐗 󿐝󿐔󿐢󿐌󿐏󿐗 | 5 | the same word again, t → k |  
+| otedy okedy 󿐔󿐣󿐆󿐉󿐗 󿐔󿐢󿐆󿐉󿐗 | 5 | the same word again, t → k; three times it goes on: okedy otedy okedy |  
+| qokar okar 󿐝󿐔󿐢󿐐󿐃 󿐔󿐢󿐐󿐃 | 6 | the same word again, qo- → o-; f95r2.6 qokar okar qokar |  
+| ol olaiin 󿐔󿐚 󿐔󿐚󿐐󿐀󿐀󿐁 | 6 | the word begins again and goes on |  
+| ol oiin 󿐔󿐚 󿐔󿐀󿐀󿐁 | 5 | the same, with a changed sign |  
+| chl l 󿐌󿐏󿐚 󿐚 | 5 | four of them on one page, f116r |  
+| y cheey 󿐗 󿐌󿐏󿐆󿐆󿐗 | 7 | five at the line start: the front mark y- with a gap; four of these go on with a qo- word |  
+| **shey qokain** 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁 | 17 | two different words |  
+| **okar chdy** 󿐔󿐢󿐐󿐃 󿐌󿐏󿐉󿐗 | 5 | two different words, twice in one line (f33v.6) |  
+| **chey okaiin** 󿐌󿐏󿐆󿐗 󿐔󿐢󿐐󿐀󿐀󿐁 | 5 | two different words, on five different pages; the sister of shey qokain |  
+
+- (C) Seven of ten are one word: said again with a change, begun again, or cut by a gap. Only three join two different words, and one or two of ten are expected by chance.  
+- (C) So the book has one kind of tie between neighbours besides the joining rules: **the next word is a changed copy of the last one.**  
