@@ -146,6 +146,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 ## Calendar and astronomy  
 - (B) The zodiac year started in March (computus, Paschal tables): "mars" sits on Pisces regardless of binding, and the lost f74 right after Sagittarius is where Capricorn and Aquarius (Jan, Feb) would close a March-to-February cycle. Not certain: the start position depends on the f70–f73 bifolia not having moved, and the month names may postdate the rebinding.  
 - (U) 󿐉 and 󿐔 mark odd and even months (first letters of month labels).  <<  
+- (C, agreed with the user 2026-12-31) Possible, only if f67v1 alone is a wheel of months: its twelve rim labels, read counter-clockwise, mark the lengths of the months: 󿐉- 31 days, 󿐔- with -󿐗 30 days, 󿐗- February. Starts fit 9, endings 11 of 12; the four other wheels of twelve do not fit (theories/f67v_17_rays.md).  
 - (U) A 360-day year in groups of 15, starting with Pisces, matches the Chinese agricultural calendar (jieqi).  
 - (C) The Pisces/March start does not discriminate Asia from Europe: the Chinese first month contains the sun's entry into Pisces (yushui, 330°; from memory, unverified), but March years were standard in Europe (computus, Roman year, Venetian more veneto until 1797 — Polo was Venetian), and with the 15th-c. Julian drift the sun is in Pisces on 1 March anyway; 15-day steps also exist as Hellenistic pentads and half-signs.  
 - (C) The month names were added later by a reader of a northern French or Occitan dialect; they date the reader, not the authors.  

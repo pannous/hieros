@@ -8,3 +8,9 @@
 - are -edy, -eedy and -ody one ending in several spellings? (after k, t: e or ee; after ch, sh: e; -ody instead of -edy in pharma and herbal)  
 - the link stops at the end of a verse line in medieval verse too (theories/linked_syllables.md): are the Voynich lines verse or chant? repeat it on our own verse texts, and on Chinese mantras in characters  
 - -l and -r are at least partly one ending, chosen by the next sign (theories/small_word_al_ol.md): read both as one sound in our key?  
+
+## User's choice 2026-12-31, afternoon popup: all four, in this order  
+1. o 󿐔 and y 󿐗 as vowels, as a second key beside ours  
+2. more hidden structure: number rows and fixed steps in the circles, star pages, plant labels  
+3. what makes the word link: Chinese texts or dialects where sounds change before the next word  
+4. the older dialect comparisons without the novel, on medical books only  
