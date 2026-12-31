@@ -75,6 +75,7 @@ Fixed first: key_fit dropped every ŋ of the new readings (voŋ → vo); earlier
 The old texts were read in each variety and every character was scored against each of our syllable classes by one similarity: onset × medial × vowel (distance in height, backness, rounding) × coda × ending, kept from 0.35 up. A match found only after stripping qo counts 0.9, after o 0.8. Result in probes/dialect_fit.out.  
 - Wu 1853 has the best rank correlation (ρ +0.22) and Min 1604 the best overlap (0.359); Hakka, Min today and Old Mandarin follow close behind; Tang, Cantonese and Mandarin come last.  
 - Every variety scores the same with its readings shuffled over its characters (±0.01). Under our key the frequency of words carries no dialect signal; only the syllable inventory does. With graded matching Hakka and Min today leave no Voynich syllable without a candidate (0 %), so the 'none' share no longer separates them.  
+- Medical books only, without the novel (2026-12-31, now in dialect_fit.out): every variety fits a little worse (overlap 0.31–0.35), Wu 1853 best (0.350, ρ +0.25), Min 1604 next (0.345), Tang last (0.310). All but one still do no better than with shuffled readings; the exception, the Old Uyghur letters (+0.012), covers only 46 % of the text. So no dialect wins.  
 - The earlier yes/no-pattern run put Hakka and Min today first by a small margin; that edge disappears with graded vowels.  
 - The key-free letter test above, where Tang led, is still the only dialect result that is not shaped by our own key.  
 

@@ -39,7 +39,7 @@ MODERN = "modern"  # the user's column: modern Mandarin pinyin, for recognition 
 # old frequency: the medical classics plus 西遊記 (c. 1590), the vernacular Ming text nearest to speech around 1400;
 # writing was Classical or northern vernacular, so there is no separate frequency list per dialect: one old ranking, read in each dialect
 MEDICAL_TEXTS = ["黃帝內經", "傷寒論", "本草"]
-OLD_TEXTS = [*MEDICAL_TEXTS, "西遊記"]
+OLD_TEXTS = [*MEDICAL_TEXTS, "西遊記"]  # for the dictionary columns only: in a test the hero 行者 of the novel decides the rhyme of 行
 # each column in the spelling its source uses (user 2026-12-23: pinyin only for Mandarin), toneless
 VARIETY_NAMES = {"O": "Old Mandarin 1324 (IPA)", "N": "Min 1604 (IPA)", "W": "Wu 1853 (IPA)", "T": "Tang (IPA)", "C": "Cantonese (jyutping)",
                  "K": "Hakka (IPA)", "n": "Min today (Tâi-lô)", "D": "Dunhuang, Tibetan letters", "U": "NW, Old Uyghur letters"}
@@ -275,10 +275,10 @@ def cell_text(word, column, section, sounds, shares):
     return " · ".join(f"{s}: {shown(found[s], spelled, PER_SYLLABLE) or '—'}" for s in syllables)
 
 
-def setup():
-    """frequencies, readings of every character in every variety, the candidate columns, and where each Voynich word occurs"""
+def setup(texts=MEDICAL_TEXTS):
+    """frequencies, readings of every character in every variety, the candidate columns, where each Voynich word occurs, and the character counts of the texts"""
     shares = text_shares()
-    old_counts = Counter("".join(HAN.findall("".join(body(TEXTS[n]) for n in OLD_TEXTS))))
+    old_counts = Counter("".join(HAN.findall("".join(body(TEXTS[n]) for n in texts))))
     modern = frequency_list()
     tables = {v: readings(t) for v, t in VARIETIES.items()}
     mandarin = pinyin()
@@ -299,7 +299,7 @@ def setup():
 
 
 def main():
-    shares, sounds, columns, sections, totals, old_counts = setup()
+    shares, sounds, columns, sections, totals, old_counts = setup(OLD_TEXTS)
     if subprocess.run(["git", "diff", "--quiet", "HEAD", "--", DICTIONARY], cwd=ROOT).returncode:
         sys.exit(f"{DICTIONARY} has uncommitted changes (the user's?): commit them first, then rerun")
     filter_homonyms = FILTER_FLAG in sys.argv[1:]
@@ -473,7 +473,7 @@ def fit_key(sounds, old_counts, voynich=None):
     classes = set().union(*voynich.values())
     rng = random.Random(FIT_SEED)
     gaps, best, summary = [], {}, {}
-    lines = ["Which variety fits under our key: old texts (" + ", ".join(OLD_TEXTS) + ") read in each variety → share of each of our "
+    lines = ["Which variety fits under our key: old texts (" + ", ".join(MEDICAL_TEXTS) + ") read in each variety → share of each of our "
              f"{len(classes)} syllable classes, against the Voynich shares. overlap = summed minimum (1 = same), ρ = rank correlation, "
              f"none = Voynich share with no fitting character; shuffled = readings shuffled over the variety's characters, mean of {FIT_SHUFFLES}.", ""]
     lines.append(f"{'variety':28} {'coverage':>8} | " + " | ".join(f"{k:^31}" for k in voynich))

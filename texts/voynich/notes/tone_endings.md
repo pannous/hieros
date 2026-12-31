@@ -14,4 +14,5 @@ Voynich endings by share of syllables: open 34.6 %, y 17.2 %, dy 12.4 %, l 10.9 
 - (b) The endings depend on the onset less than either tones or codas do in Chinese. Only Tang tones are as low (0.096). The yin/yang split by onset voicing, which ties tone to onset, leaves no trace in the endings.  
 - (a) The share profiles don't settle it. Wu tones are close (0.05) but Tang tones are far (0.34), and the codas range from 0.08 to 0.30.  
 - Caveat: the vowel and the ending come from the same written string, so a spelling convention (a + iin) would raise (c) whatever the sounds are.  
+- Medical books only, without the novel (2026-12-31): the vowel predicts tones 0.10–0.21 (mean 0.14) and codas 0.15–0.36 (mean 0.23), so (c) still points to codas. In (b) both go up (tones 0.21–0.40, codas 0.14–0.37), so the Voynich endings (0.097) depend on the first sound even less than any Chinese variety; the low Tang tones came from the novel.  
 - Verdict: "endings = tone marks" is weakened, not rejected. The endings behave like codas. The -l/-r stop/open hint is compatible with either reading, because the entering tone is a coda property.  

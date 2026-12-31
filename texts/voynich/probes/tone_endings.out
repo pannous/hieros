@@ -13,9 +13,9 @@ Voynich endings (share of syllables): open 34.6%  y 17.2%  dy 12.4%  l 10.9%  r 
                              (a) distance to sorted shares         (b) onset predicts         (c) vowel predicts
                                      tones           codas           tone        coda           tone        coda
 Voynich endings                                                                 0.097                      0.282
-Min 1604 (IPA)                       0.087           0.080          0.203       0.237          0.149       0.289   (8 tones, 7 codas)
-Wu 1853 (IPA)                        0.052           0.296          0.301       0.204          0.108       0.131   (9 tones, 6 codas)
-Tang (IPA)                           0.344           0.143          0.096       0.208          0.078       0.220   (4 tones, 7 codas)
-Cantonese (jyutping)                 0.154           0.155          0.327       0.240          0.200       0.221   (9 tones, 7 codas)
-Hakka (IPA)                          0.240           0.224          0.159       0.224          0.138       0.233   (6 tones, 7 codas)
-Min today (Tâi-lô)                   0.134           0.142          0.132       0.159          0.121       0.267   (9 tones, 8 codas)
+Min 1604 (IPA)                       0.056           0.111          0.322       0.297          0.145       0.301   (8 tones, 7 codas)
+Wu 1853 (IPA)                        0.092           0.332          0.395       0.370          0.211       0.153   (9 tones, 4 codas)
+Tang (IPA)                           0.346           0.115          0.290       0.328          0.106       0.212   (4 tones, 7 codas)
+Cantonese (jyutping)                 0.154           0.102          0.212       0.141          0.104       0.195   (9 tones, 7 codas)
+Hakka (IPA)                          0.215           0.172          0.357       0.298          0.099       0.174   (6 tones, 7 codas)
+Min today (Tâi-lô)                   0.133           0.131          0.267       0.300          0.177       0.359   (9 tones, 8 codas)

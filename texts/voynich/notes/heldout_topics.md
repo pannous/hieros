@@ -42,9 +42,28 @@ Herbal A transfers to other words, but probably through the spelling: the predic
 
 No consistent difference. For example, pharma A gives 1.87 for predicted words against 2.45 for the rest (automatic list), and herbal B gives 3.22 against 1.64 on only 4 words (hand list).  
 
+## Without the novel (2026-12-31): the blind test loses its power for herbal  
+
+Characters now come from the medical books only (heldout_topics.out). The tables above are the first run of 2026-12-23, with the novel.  
+
+| list, topic | lang | with the novel (rerun) | medical books only | above random / shuffled |  
+|---|---|---|---|---|  
+| blind, herbal | A | 1.00 | 1.01 | 0 % / 0 % |  
+| blind, recipes | A | 0.95 | 1.05 | 100 % / 100 % |  
+| blind, recipes | B | 0.97 | 0.94 | 0 % / 0 % |  
+| hand, herbal | A | 1.11 | 1.11 | 100 % / 100 % |  
+| hand, herbal | B | 1.11 | 1.14 | 93 % / 63 % |  
+| hand, bath | B | 0.93 | 1.04 | 90 % / 100 % |  
+| real Chinese (Hakka, no noise), herbal | | 1.13 | 1.02 | 100 % / 90 % |  
+| real Chinese (Hakka, no noise), recipes | | 0.99 | 1.04 | 100 % / 100 % |  
+
+- Real Chinese itself now reaches only 1.02 for herbal. So the failure of the blind herbal prediction no longer speaks against Chinese: the test cannot see it.  
+- Recipes goes up in A and down in B, so it says nothing either way.  
+- The bath words of the hand list come back from 0.93 to 1.04 (chance about 1 in 5): no proof, but no longer a failure.  
+
 ## Verdict  
 
-- This is weakened, not rejected (one failed test). The only blind prediction fails exactly where the calibration says the pipeline has power: herbal at ratio 1.07–1.20 against the Voynich 0.97–0.98.  
+- This is weakened, not rejected (one failed test). The only blind prediction fails for herbal, 0.97–0.98; the calibration of 1.07–1.20 that made this count against Chinese needed the novel (see the section above), so this is now an open result.  
 - Caveats:  
   - The calibration uses the same texts it predicts.  
   - Voynich herbal pages may not share 本草's vocabulary (e.g. drug names against descriptions).  

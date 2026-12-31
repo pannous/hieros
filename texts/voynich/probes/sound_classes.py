@@ -13,10 +13,11 @@ import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
+from operator import itemgetter
 from pathlib import Path
 
 from voynich_corpus import tokens
-from entropy_languages import CHINESE, HAN, han, unihan
+from entropy_languages import CHINESE, han, unihan
 from read_aloud import is_foreign
 
 SAMPLE_CHARACTERS = 200_000
@@ -381,10 +382,9 @@ VOYNICH_NASALS = {"-ady": "ady$", "-edy": "(?<!e)edy$", "-eedy": "ee+dy$", "-ody
 
 
 def medical_sounds():
-    """readings, and character counts of the medical books only: in the novel 西遊記 the hero's name 行者 alone would decide the rhyme of 行"""
+    """readings, and character counts of the medical books"""
     from freq_candidates import setup  # loads every dialect table, so only for this option
-    from sequence_fit import DEFAULT_GENRE, genre_text
-    return setup()[1], Counter("".join(HAN.findall(genre_text(DEFAULT_GENRE))))
+    return itemgetter(1, -1)(setup())
 
 
 def nasal_rhymes():

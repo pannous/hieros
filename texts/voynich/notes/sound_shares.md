@@ -3,6 +3,26 @@
 Source: probes/sound_shares.py → probes/sound_shares.out; probes/first_line_gallows.py → probes/first_line_gallows.out.  
 Voynich syllables (prefixes left out) against six old varieties reading the old texts (Min 1604, Min today, Wu, Tang, Cantonese, Hakka; token shares). Old Mandarin is left out because it lost the stop endings.  
 
+## Without the novel (2026-12-31): the medical books alone  
+
+The old texts used to include the novel 西遊記. The .out files now hold the medical books only (黃帝內經, 傷寒論, 本草); the table below this section still has the novel in it.  
+
+| group | Voynich | difference with the novel | difference, medical books only |  
+|---|---|---|---|  
+| l | 9.2 % | +3.2 | +6.2 (varieties 2.7–3.6 %) |  
+| t | 12.7 % | +0.2 | +4.8 |  
+| vowel i | 8.9 % | −14.6 | −21.5 |  
+| stop ending (-p -t -k) | 10.9 % | −3.8 | −8.8 (varieties 17–21 %) |  
+| velar, affricate, h | 33.3 % | −6.8 | −11.2 |  
+| labial | 4.0 % | −6.8 | −7.8 |  
+| -ŋ ending | 17.0 % | −1.8 | −0.9 |  
+| open ending | 42.2 % | −9.6 | −7.3 |  
+
+- With medical books our key fits worse: too much l and t, half the stop endings, a third of the i. Only -ŋ and the open endings come closer.  
+- The unwritten vowels (+13) no longer fill the whole gap of i (−21.5), only about 60 % of it.  
+- The spoken phrases below do not change (一箇 564 words, still above all random phrases).  
+- The dialect and variant tests stay blind: Hakka text with 30 % and with 90 % wrong syllables both give +0.03, the Voynich +0.01.  
+
 ## Where our key writes too much or too little (Voynich − mean of the varieties)  
 
 | group | Voynich | varieties | difference |  
