@@ -1333,3 +1333,4 @@ Weakened: with up to twelve spellings per syllable, Chinese, Latin and Bavarian 
 
 ## Word endings as weights in the recipes (2026-12-31, probes/weight_ring.py endings)  
 - The endings -l -r -m -aiin read as 2 4 8 32: no falling order, no steady sums, half the words without a weight. What stays: the ring row holds these four endings side by side (f57v_dial.md).  
+- The 15 side words of f66r as a key for the signs beside them (2026-12-31, f57v_f66r_link.md): 15 words for only 10 different signs, y would be rary, qor and fary at once.  

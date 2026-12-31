@@ -189,3 +189,24 @@ rary 󿐃󿐐󿐃󿐗 · rals 󿐃󿐐󿐚󿐊 · qor 󿐝󿐔󿐃 · dary 󿐉�
 ### Same pattern elsewhere; words and signs as one table (C, 2026-12-31, by eye)  
 - Side pattern = ends in al/ar/ol/or + y, s, f, sa, al, ar; no ch or sh; no o- in front; at most 6 signs. 1.1 % of all words, 5 % on f66r. Next to each other it stands mostly on the sky and zodiac wheels and f58: f67v2.8 solal daly; f69r.29 dary dar aloly; f70r2.8 ytals alal; f70v1.15 alals araly; f72r2.32 aly taly; f72v1.1 alal dals; f73v.22 saly ar daly; f73v.33 ytaly alaly; f58r.40 airaly alols ykaly. Never a list as long as on f66r.  
 - Nearest column signs: rary y · rals s (sh, o) · qor y d · dary f (o, @169) · ykeol x air · saly sh d · salf f y · fary y (f, o) · qotesy d s · ykaly c (f, @172) · doly x t · saiin o @195 · qokal r l t · qolsa o x · raral d p. In rary, rals, salf and fary the sign beside the word is its own last sign; later in the list this is not so.  
+
+### The side words beside real Chinese spells (C, 2026-12-31, probes/weight_ring.py spells)  
+Only if the text is Chinese, with our reading (saly = sa·li, r and l as one sound). Eight side words with two clear syllables, looked for in 大悲咒, 楞嚴咒 and 往生咒 (4,741 characters, some lines there twice).  
+
+| side word | in the spells (Tang or Dunhuang sound) |  
+|---|---|  
+| rary 󿐃󿐐󿐃󿐗 | 囉唎, 囉離 |  
+| dary 󿐉󿐐󿐃󿐗 | 那隸, 摩唎, 摩利 |  
+| saly 󿐊󿐐󿐚󿐗 | 舍利 |  
+| fary 󿐠󿐐󿐃󿐗 | 婆利, 婆唎, 波唎 |  
+| ykaly 󿐗󿐢󿐐󿐚󿐗 | 迦利 |  
+| raral 󿐃󿐐󿐃󿐐󿐚 | 邏囉 |  
+
+- Different side words found: spells 5 of 8 (Tang, Dunhuang, Hakka), sutras 1 to 2, medical books 0 to 1. Min, Wu, Cantonese only 1 or 2 in the spells.  
+- Against: every piece stands alone, never two side words near each other in the order of the list. Any row of ra-ri, sa-li looks like a spell, because the spells copy Indian words full of ra and ri. 舍利 and 婆利 are common in sutras too.  
+- So the likeness is of the kind, not of a known spell: weak support, no reading.  
+
+### The list as a key: no (C, 2026-12-31, by eye)  
+- 15 words stand beside only 10 different signs: y 󿐗 has rary, qor, fary; o 󿐔 saiin, qolsa; f 󿐠 dary, salf; x 󿐜 ykeol, doly; d 󿐉 qotesy, raral. One sign would need two or three values.  
+- y 󿐗 closes two of five words of the text; read as ra-ri every line would be full of it.  
+- In the text of the page the side words hardly occur: qokal in lines 51 and 77, inside qokaldy (67, 69) and qokaly (76); dary in 69 and inside kodary (54). They do not explain the text beside them.  

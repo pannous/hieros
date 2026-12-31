@@ -14,7 +14,9 @@ the star pages (opening sign, lines, words) go round?
 "wheels": the labels of the month and sky wheels with the ring numbers put in, printed for reading by eye.
 "builders": two or more single signs before a word: does the word hold the last two again (o d okeeod)? Against the same words dealt again.
 "column": the f66r column with the ring numbers, and how often it holds the start of the inner row, o ? l r, when stirred.
-usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column] > weight_ring[_rows].out"""
+"spells": side words of f66r in our Chinese reading (sa-li, ra-ri …): which two-character pieces of real Chinese spells sound so, and are
+such pieces commoner there than in sutras and medical books of the same length?
+usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column|spells] > weight_ring[_rows].out"""
 import random
 import re
 import sys
@@ -28,6 +30,13 @@ SHUFFLES, SEED = 200_000, 17
 INNER_SIGNS, TEXT_ENDINGS = "o v l r m aiin d @170 c f s y l k x l r @171".split(), {"l", "r", "m", "aiin"}
 WEIGHED_PAGES = ("f103r", "f99r", "f88r")  # recipes and jars, printed for reading by eye
 WHEELS = ("f67r1", "f67r2", "f67v1", "f67v2", "f68r3", "f68v1", "f68v2", "f68v3")
+SPELL_CHARACTERS = dict(zip("囉唎哩嚧娑皤跢怛伽迦馱醯", "羅利里盧沙婆多旦加加陀兮"))  # used only where the dialect table lacks the spell character
+OPEN_A, OPEN_O, THEN_LI = "[aɑɐ]+", "[oɔuə]+", " [lr]ˠ?[ieəj]+"
+SIDE_SHAPES = {  # side word: the two syllables as sound classes, r and l as one sound
+    "rary": f"[lr]ˠ?{OPEN_A}{THEN_LI}", "dary": f"[mnŋ]{OPEN_A}{THEN_LI}", "saly": f"[sʃɕʂ]{OPEN_A}{THEN_LI}",
+    "fary": f"[pbfv]ʰ?{OPEN_A}{THEN_LI}", "ykaly": f"[kgɡ]ʰ?{OPEN_A}{THEN_LI}", "doly": f"[mnŋ]{OPEN_O}{THEN_LI}",
+    "raral": f"[lr]ˠ?{OPEN_A} [lr]ˠ?{OPEN_A}", "qolsa": f"[kgɡ]ʰ?{OPEN_O} [sʃɕʂ]{OPEN_A}"}
+SAMPLES = 300
 PLACE = dict(o=1, l=2, d=3, r=4, v=5, x=6, k=7, m=8, f=9, p=9, i=10, n=10, t=11, s=12, y=15, c=16, q=17)  # numbers.md, i and n = 10
 A_AND_E = ((2, 0), (0, 0), (1, 1), (0, 16))  # values tried for the two signs outside the ring
 
@@ -418,8 +427,41 @@ def wheels():
             print(f"{folio} {locus}{line:>3} {' '.join(words)}: {' '.join(str(n) for n in numbers[0] if n)}; {' '.join(str(sum(n)) for n in numbers)}")
 
 
+def side_shape_hits(characters, sounds):
+    """side word -> pieces of two characters that sound like it"""
+    heard = [sounds.get(c) or sounds.get(SPELL_CHARACTERS.get(c), "") for c in characters]
+    hits = defaultdict(Counter)
+    for i, (a, b) in enumerate(zip(heard, heard[1:])):
+        for word, shape in SIDE_SHAPES.items():
+            hits[word][characters[i:i + 2]] += bool(a and b and re.fullmatch(shape, f"{a} {b}"))
+    return {word: +pieces for word, pieces in hits.items()}
+
+
+def spells():
+    from homonyms import dialects
+    from sequence_fit import HAN, genre_text
+    texts = {genre: "".join(HAN.findall(genre_text(genre))) for genre in ("dharani", "buddhist", "medical")}
+    spell, rng = texts.pop("dharani"), random.Random(SEED)
+    size = min(len(spell), len(texts["buddhist"]))
+    print(f"{len(spell)} spell characters, compared at {size}; hits (different side words) per text, other texts as mean of {SAMPLES} pieces")
+
+    def total(found):
+        return sum(sum(c.values()) for c in found.values()), sum(bool(c) for c in found.values())
+
+    for dialect, sounds in dialects().items():
+        found = side_shape_hits(spell, sounds)
+        row = [f"spells {total(side_shape_hits(spell[:size], sounds))}"]
+        for name, text in texts.items():
+            starts = [rng.randrange(len(text) - size + 1) for _ in range(SAMPLES)]
+            sums = [total(side_shape_hits(text[i:i + size], sounds)) for i in starts]
+            row.append(f"{name} {sum(h for h, _ in sums) / SAMPLES:.1f} ({sum(d for _, d in sums) / SAMPLES:.1f})")
+        print(f"\n{dialect}: {', '.join(row)}")
+        for word, pieces in found.items():
+            print(f"  {word:6}", " ".join(f"{piece}{n}" for piece, n in pieces.most_common(8)) or "-")
+
+
 def main():
-    for mode in (endings, wheels, builders, column):
+    for mode in (endings, wheels, builders, column, spells):
         if mode.__name__ in sys.argv:
             return mode()
     if "sizes" in sys.argv:
