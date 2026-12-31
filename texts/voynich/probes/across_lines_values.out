@@ -1,0 +1,52 @@
+Check: sounds of one dialect hidden, looked for with the table of another (right endings, right starts)
+  Hakka (Meixian, 1900s) read with Tang: 150 millibits, endings 2 of 7, starts 2 of 5  {'k': 'ŋ', 'm': 'ŋ', 'n': 't', 'p': 'k', 't': 't', 'vowel': 'ŋ', 'ŋ': 'ŋ'} {'back k g': 'back k g', 'l': 'l', 'lips p b m': 'back k g', 's ts': 'back k g', 'teeth t d n': 'l'}
+  Tang read with Cantonese: 148 millibits, endings 0 of 7, starts 0 of 5  {'k': 't', 'm': 't', 'n': 'm', 'p': 'n', 't': 'm', 'vowel': 't', 'ŋ': 't'} {'back k g': 'l', 'l': 'lips p b m', 'lips p b m': 'l', 's ts': 'l', 'teeth t d n': 'lips p b m'}
+  Min (Taiwan) read with Hakka (Meixian, 1900s): 159 millibits, endings 1 of 7, starts 0 of 5  {'k': 't', 'm': 'ŋ', 'n': 't', 'p': 't', 't': 't', 'vowel': 'ŋ', 'ŋ': 'm'} {'back k g': 'lips p b m', 'l': 'back k g', 'lips p b m': 'back k g', 's ts': 'lips p b m', 'teeth t d n': 'l'}
+
+Voynich, Currier A, Min (Taiwan): best 184 millibits, stirred joints as good 13 of 40 (mean 173); best with -y = ŋ, -n = n: 172, place 85 of 116340
+   184  -l=ŋ -n=m -o=t -r=m -s=m -y=t  |  C-=lips S-=lips d-=back k-=l l-=l q-=l r-=l s-=l t-=l
+   182  -l=p -n=p -o=ŋ -r=t -s=t -y=ŋ  |  C-=l S-=l d-=lips k-=back l-=back q-=back r-=back s-=back t-=back
+   182  -l=m -n=p -o=ŋ -r=t -s=t -y=ŋ  |  C-=l S-=l d-=lips k-=back l-=back q-=back r-=back s-=back t-=back
+   172  -l=t -n=n -o=ŋ -r=p -s=p -y=ŋ  |  C-=l S-=l d-=s k-=back l-=back q-=back r-=back s-=s t-=back
+
+Voynich, Currier A, Hakka (Meixian, 1900s): best 255 millibits, stirred joints as good 10 of 40 (mean 234); best with -y = ŋ, -n = n: 221, place 189 of 116340
+   255  -l=ŋ -n=m -o=t -r=m -s=m -y=t  |  C-=lips S-=lips d-=back k-=l l-=l q-=l r-=l s-=l t-=l
+   251  -l=n -n=t -o=m -r=t -s=t -y=m  |  C-=l S-=l d-=teeth k-=lips l-=lips q-=lips r-=lips s-=lips t-=lips
+   247  -l=ŋ -n=ŋ -o=t -r=m -s=m -y=t  |  C-=lips S-=lips d-=back k-=l l-=l q-=l r-=l s-=l t-=l
+   221  -l=t -n=n -o=m -r=t -s=t -y=ŋ  |  C-=l S-=l d-=back k-=lips l-=lips q-=back r-=lips s-=back t-=back
+
+Voynich, Currier A, Cantonese: best 244 millibits, stirred joints as good 9 of 40 (mean 226); best with -y = ŋ, -n = n: 213, place 240 of 116340
+   244  -l=n -n=t -o=m -r=t -s=t -y=m  |  C-=l S-=l d-=s k-=lips l-=lips q-=lips r-=lips s-=lips t-=lips
+   241  -l=k -n=m -o=t -r=m -s=m -y=t  |  C-=lips S-=lips d-=back k-=l l-=l q-=l r-=l s-=l t-=l
+   238  -l=ŋ -n=m -o=t -r=m -s=m -y=t  |  C-=lips S-=lips d-=back k-=l l-=l q-=l r-=l s-=l t-=l
+   213  -l=t -n=n -o=m -r=n -s=n -y=ŋ  |  C-=teeth S-=teeth d-=l k-=lips l-=lips q-=back r-=lips s-=back t-=lips
+
+Voynich, Currier A, Tang: best 237 millibits, stirred joints as good 12 of 40 (mean 228); best with -y = ŋ, -n = n: 219, place 123 of 116340
+   237  -l=m -n=ŋ -o=t -r=ŋ -s=ŋ -y=t  |  C-=back S-=back d-=lips k-=l l-=l q-=l r-=l s-=l t-=l
+   236  -l=m -n=k -o=t -r=ŋ -s=ŋ -y=t  |  C-=back S-=back d-=lips k-=l l-=l q-=l r-=l s-=l t-=l
+   235  -l=n -n=n -o=m -r=t -s=t -y=m  |  C-=l S-=l d-=teeth k-=lips l-=lips q-=lips r-=lips s-=lips t-=lips
+   219  -l=t -n=n -o=m -r=t -s=t -y=ŋ  |  C-=l S-=l d-=teeth k-=back l-=lips q-=back r-=lips s-=back t-=back
+
+Voynich, Currier B, Min (Taiwan): best 269 millibits, stirred joints as good 4 of 40 (mean 217); best with -y = ŋ, -n = n: 226, place 2930 of 116340
+   269  -l=ŋ -n=m -o=t -r=m -s=m -y=t  |  C-=lips S-=lips d-=l k-=back l-=l q-=l r-=l s-=l t-=s
+   266  -l=ŋ -n=m -o=n -r=m -s=m -y=t  |  C-=lips S-=lips d-=l k-=back l-=teeth q-=l r-=l s-=l t-=s
+   265  -l=ŋ -n=m -o=t -r=m -s=ŋ -y=t  |  C-=lips S-=lips d-=l k-=back l-=l q-=l r-=l s-=l t-=s
+   226  -l=m -n=n -o=ŋ -r=t -s=t -y=ŋ  |  C-=l S-=l d-=back k-=lips l-=back q-=back r-=back s-=back t-=lips
+
+Voynich, Currier B, Hakka (Meixian, 1900s): best 374 millibits, stirred joints as good 4 of 40 (mean 281); best with -y = ŋ, -n = n: 281, place 3396 of 116340
+   374  -l=ŋ -n=m -o=t -r=m -s=m -y=t  |  C-=lips S-=lips d-=l k-=back l-=l q-=l r-=l s-=l t-=l
+   370  -l=ŋ -n=m -o=t -r=m -s=ŋ -y=t  |  C-=lips S-=lips d-=l k-=back l-=l q-=l r-=l s-=l t-=l
+   369  -l=n -n=t -o=m -r=t -s=t -y=m  |  C-=l S-=l d-=lips k-=teeth l-=lips q-=lips r-=lips s-=lips t-=lips
+   281  -l=t -n=n -o=m -r=t -s=t -y=ŋ  |  C-=l S-=l d-=back k-=l l-=lips q-=back r-=lips s-=back t-=back
+
+Voynich, Currier B, Cantonese: best 359 millibits, stirred joints as good 2 of 40 (mean 275); best with -y = ŋ, -n = n: 302, place 1124 of 116340
+   359  -l=n -n=t -o=m -r=t -s=t -y=m  |  C-=l S-=l d-=lips k-=teeth l-=lips q-=lips r-=lips s-=lips t-=lips
+   357  -l=k -n=m -o=t -r=m -s=m -y=t  |  C-=lips S-=lips d-=l k-=back l-=l q-=l r-=l s-=l t-=l
+   357  -l=t -n=t -o=m -r=t -s=n -y=m  |  C-=l S-=l d-=lips k-=l l-=lips q-=lips r-=lips s-=lips t-=lips
+   302  -l=p -n=n -o=m -r=n -s=n -y=ŋ  |  C-=teeth S-=teeth d-=lips k-=lips l-=lips q-=back r-=lips s-=back t-=lips
+
+Voynich, Currier B, Tang: best 345 millibits, stirred joints as good 1 of 40 (mean 244); best with -y = ŋ, -n = n: 285, place 3583 of 116340
+   345  -l=m -n=ŋ -o=t -r=ŋ -s=ŋ -y=t  |  C-=back S-=back d-=l k-=lips l-=l q-=l r-=l s-=l t-=l
+   345  -l=m -n=ŋ -o=t -r=ŋ -s=k -y=t  |  C-=back S-=back d-=l k-=lips l-=l q-=l r-=l s-=l t-=l
+   343  -l=m -n=ŋ -o=t -r=ŋ -s=m -y=t  |  C-=back S-=back d-=l k-=lips l-=l q-=l r-=l s-=l t-=l
+   285  -l=p -n=n -o=m -r=t -s=t -y=ŋ  |  C-=l S-=l d-=back k-=lips l-=lips q-=back r-=lips s-=back t-=lips

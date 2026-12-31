@@ -110,6 +110,13 @@ About 190 foreign names written from memory before the count (drugs, places and 
 - So the rule belongs to foreign words of every kind, not to spells alone. A book full of foreign drug, star and place names would show it as a spell does.  
 - Against: the list is from memory and small; sky names are too few (6) to tell. Such a joint is a third of a name at most, and the Voynich link runs through the whole text.  
 
+## Can the joints give us the sounds? No (night shift, 2026-12-31, probes/across_lines.py --values)  
+Every ending and start of the Voynich was given a place in the mouth so that its joints look most like those of the spells (116,340 ways for each dialect).  
+- (C) **The check fails:** with the sounds of one dialect's spells hidden and another's table as guide, 0 to 2 of 7 endings and 0 to 2 of 5 starts are found again. The tables of the spells are too small. So no key can be read from this, and ch 󿐌󿐏, d 󿐉 and -r 󿐃 stay open.  
+- (C) The likeness of the best way is no better than stirred joints in A (9 to 13 of 40 as good) and a little better in B (1 to 4 of 40).  
+- (C) What every best way has in common needs no sounds: **the Voynich has two camps.** Endings -y 󿐗 and -o 󿐔 on one side, -n 󿐁, -r 󿐃 and -s 󿐊 on the other, -l 󿐚 by itself; starts q, k, t, l, r go with the first, ch 󿐌󿐏 and sh 󿐊󿐏 with the second.  
+- (U) The spells have a rule of four places (ŋk, nt, mp, tl), the Voynich more a rule of two. That weakens the likeness in kind; the likeness in size stays. Two camps would suit "ends in a vowel or not", as in the reading of -y and -o as vowels (o_joins_words.md).  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

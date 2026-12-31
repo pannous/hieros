@@ -149,3 +149,19 @@ Share of -l 󿐚 (against -r 󿐃) after a or o, by the next sign (probes/gallow
 - (C) Neighbours that differ only in it (ar al 16, or ol 10, chor chol 8, chol chor 7, shor shol 5): 90, stirred 77, as many in 11 of 300. The same size as eedy = edy (40 against 31); aiin = ain, eey = ey and ar = y show no gathering.  
 - (C) 74 strings of three words match only now, more than for any other pair of endings, but -l and -r are also the commonest endings.  
 - (U) Speaks weakly for one sound, or one word said twice with a change. No line becomes readable by it.  
+
+## Four words that return with other endings (night shift, 2026-12-31, probes/weight_ring.py refrains)  
+- (C) 146 strings of four words come back with the same stems and other endings; with the words dealt again inside their page (first and last sign kept, so the joining rules stay) 89, at most 114 in 40 deals. Exact strings of four return only once in the whole book.  
+- By eye the best, each from two places:  
+
+  | | | |  
+  |---|---|---|  
+  | f83v.23 | sheol qokaiin shckhy lchey | 󿐊󿐏󿐆󿐔󿐚 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 󿐊󿐌󿐢󿐏󿐗 󿐚󿐌󿐏󿐆󿐗 |  
+  | f111v.16 | sheol qokain shckhey lchedy | 󿐊󿐏󿐆󿐔󿐚 󿐝󿐔󿐢󿐐󿐀󿐁 󿐊󿐌󿐢󿐏󿐆󿐗 󿐚󿐌󿐏󿐆󿐉󿐗 |  
+  | f82r.15 | lchedy qokedy qokeedy lkeedy | 󿐚󿐌󿐏󿐆󿐉󿐗 󿐝󿐔󿐢󿐆󿐉󿐗 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 󿐚󿐢󿐆󿐆󿐉󿐗 |  
+  | f108r.49 | lchedy qokey qokeey lkedy | 󿐚󿐌󿐏󿐆󿐉󿐗 󿐝󿐔󿐢󿐆󿐗 󿐝󿐔󿐢󿐆󿐆󿐗 󿐚󿐢󿐆󿐉󿐗 |  
+  | f35r.14 | otchor daiin shol qotaiin | 󿐔󿐣󿐌󿐏󿐔󿐃 󿐉󿐐󿐀󿐀󿐁 󿐊󿐏󿐔󿐚 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 |  
+  | f44v.2 | otchol daiin shol qotor | 󿐔󿐣󿐌󿐏󿐔󿐚 󿐉󿐐󿐀󿐀󿐁 󿐊󿐏󿐔󿐚 󿐝󿐔󿐣󿐔󿐃 |  
+
+- (U) So phrases do return, only written or spoken with other endings. That is one half of an answer to "no fixed phrases": the stem carries the phrase, the ending is free.  
+- Against: the stems are few (qok-, ch-, sh-, ok-), and neighbours in the book resemble each other, which the dealing breaks; part of the surplus may come from that.  

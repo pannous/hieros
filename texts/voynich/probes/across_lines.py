@@ -8,18 +8,23 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--rules": which last sound seeks or avoids which first sound, Voynich beside the spells.
 "--places": does an ending seek a start made at the same place in the mouth?
 "--names": do foreign names in Chinese characters (foreign_names.txt) join inside by that rule?
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names] > across_lines[_verse|_once|_rules|_places|_names].out"""
+"--values": which place in the mouth would each Voynich ending and start need, if its joints were those of the spells?
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values] > across_lines[_verse|_once|_rules|_places|_names|_values].out"""
 import html
 import random
 import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
+from itertools import product
+from math import log2
 from pathlib import Path
 
 from edge_by_hand import information
 from place_tables import bits
 from repeat_pool import SEED
+import numpy as np
+
 from voynich_corpus import tokens
 
 DEALS = 2000
@@ -31,6 +36,8 @@ VERSE_DATA = Path(__file__).parent / "data" / "verse"
 RULE_FLOOR, RULES_SHOWN = 4, 12  # expected joints a rule needs to be shown
 SAME_PLACE = (("ŋ", "back k g"), ("n", "teeth t d n"), ("m", "lips p b m"), ("t", "l"))  # ending, start: the rule of the spells
 FOREIGN_NAMES, NAME_DEALS = Path(__file__).parent / "foreign_names.txt", 2000
+ENDING_CLASSES, VOYNICH_ENDS, VOYNICH_STARTS = ("ŋ", "n", "m", "t", "k", "p", "vowel"), "ynlrso", "qktCSsdlr"
+FEWEST_ENDINGS, SMOOTH, STIRRED_KEYS = 3, 3, 40  # different ending sounds a key must have; added to counts of small tables
 PLACES = {  # endings, and starts by place in the mouth; Voynich signs as one_sign writes them: C = ch, S = sh, capitals = benched tall signs
     "Chinese": ("ŋnmt", {"back k g": "kgɡqŋ", "teeth t d n": "tdnʈɖɳ", "s ts": "sʃɕʂczʑ", "lips p b m": "pbmfv", "l": "l"}),
     "Voynich": ("ynlr", {"q": "q", "k t": "kt", "ch": "C", "sh s": "Ss", "d": "d", "l r": "lr", "o a y": "oay"})}
@@ -226,7 +233,73 @@ def names():
             print(f"  {group:20} {hit:3} / {chance:5.1f} ({share_as_good:.3f}) of {len(joints):4}  {' '.join(shown[:16])}")
 
 
+def class_table(lines):
+    """(ending class, start class) -> found, every pair of neighbours once"""
+    classes = PLACES["Chinese"][1]
+    start_class = {sign: title for title, signs in classes.items() for sign in signs}
+    pairs = {pair for line in lines for pair in zip(line, line[1:])}
+    return Counter((a[-1] if a[-1] in ENDING_CLASSES else ENDING_CLASSES[-1], start_class[b[0]]) for a, b in pairs if b[0] in start_class)
+
+
+def expected(table):
+    ends, starts, size = Counter(), Counter(), sum(table.values())
+    for (e, s), n in table.items():
+        ends[e] += n
+        starts[s] += n
+    return {(e, s): ends[e] * starts[s] / size for e in ends for s in starts}
+
+
+def best_values(found, leaning):
+    """every way to give the endings a class; each start then takes the class that suits best. -> [(millibits per joint, endings, starts)], best first"""
+    ends, starts = sorted({e for e, _ in found}), sorted({s for _, s in found})
+    sounds, openings = sorted({e for e, _ in leaning}), sorted({s for _, s in leaning})
+    chance = expected(found)  # only what goes beyond chance counts, else every sign becomes the strongest pair (m before lips)
+    counts = np.array([[found[e, s] - chance[e, s] for s in starts] for e in ends], float)
+    lean = np.array([[leaning[sound, opening] for opening in openings] for sound in sounds])
+    given = np.array([way for way in product(range(len(sounds)), repeat=len(ends)) if len(set(way)) >= FEWEST_ENDINGS])
+    gain = sum(np.einsum("s,wo->wso", counts[e], lean[given[:, e]]) for e in range(len(ends)))  # way, start, opening
+    score, chosen = 1000 * gain.max(2).sum(1) / sum(found.values()), gain.argmax(2)
+    return [(score[w], {e: sounds[g] for e, g in zip(ends, given[w])}, {s: openings[o] for s, o in zip(starts, chosen[w])}) for w in np.argsort(-score)]
+
+
+def values():
+    """which place in the mouth would every Voynich ending and start need, if its joints were those of the spells?"""
+    texts = dict(verse_texts())
+    spells = {name.split(", ", 1)[1]: class_table(lines) for name, lines in texts.items() if "spells" in name and "Wu" not in name}
+    rng = random.Random(SEED)
+    leanings = {}
+    for dialect, table in spells.items():
+        chance = expected(table)
+        leanings[dialect] = {pair: log2((table[pair] + SMOOTH) / (chance[pair] + SMOOTH)) for pair in chance}
+    print("Check: sounds of one dialect hidden, looked for with the table of another (right endings, right starts)")
+    for hidden, reader in (("Hakka (Meixian, 1900s)", "Tang"), ("Tang", "Cantonese"), ("Min (Taiwan)", "Hakka (Meixian, 1900s)")):
+        score, ends, starts = best_values(spells[hidden], leanings[reader])[0]
+        print(f"  {hidden} read with {reader}: {score:.0f} millibits, endings {sum(k == v for k, v in ends.items())} of {len(ends)}, "
+              f"starts {sum(k == v for k, v in starts.items())} of {len(starts)}  {ends} {starts}")
+    for name in ("Voynich, Currier A", "Voynich, Currier B"):
+        pairs = {pair for line in texts[name] for pair in zip(line, line[1:])}
+        found = Counter((a[-1], b[0]) for a, b in pairs if a[-1] in VOYNICH_ENDS and b[0] in VOYNICH_STARTS)
+        chance = expected(found)
+        for dialect, leaning in leanings.items():
+            ways = best_values(found, leaning)
+            stirred = []
+            for _ in range(STIRRED_KEYS):
+                mixed = Counter()
+                for s in VOYNICH_STARTS:
+                    order = rng.sample(VOYNICH_ENDS, len(VOYNICH_ENDS))
+                    for e, other in zip(VOYNICH_ENDS, order):
+                        mixed[e, s] = chance[e, s] * found[other, s] / chance[other, s]
+                stirred.append(best_values(mixed, leaning)[0][0])
+            old = next(i for i, (_, ends, _) in enumerate(ways) if ends["y"] == "ŋ" and ends["n"] == "n")
+            print(f"\n{name}, {dialect}: best {ways[0][0]:.0f} millibits, stirred joints as good {sum(x >= ways[0][0] for x in stirred)} of {STIRRED_KEYS} "
+                  f"(mean {sum(stirred) / STIRRED_KEYS:.0f}); best with -y = ŋ, -n = n: {ways[old][0]:.0f}, place {old + 1} of {len(ways)}")
+            for score, ends, starts in (*ways[:3], ways[old]):
+                print(f"  {score:4.0f}  " + " ".join(f"-{e}={v}" for e, v in ends.items()) + "  |  " + " ".join(f"{s}-={v.split()[0]}" for s, v in starts.items()))
+
+
 def main():
+    if "--values" in sys.argv:
+        return values()
     if "--names" in sys.argv:
         return names()
     if "--places" in sys.argv:

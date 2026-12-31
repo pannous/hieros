@@ -15,10 +15,11 @@ the star pages (opening sign, lines, words) go round?
 "builders": two or more single signs before a word: does the word hold the last two again (o d okeeod)? Against the same words dealt again.
 "closers": words like ary, saly, arar: how often last in their label, ring text or line, against their share of the places?
 "twins": do neighbours like chol chor and strings like chol s aiin okol = chor s aiin okor gather when -l and -r are one sound?
+"refrains": strings of four words that return with other endings (sheol qokaiin shckhy lchey = sheol qokain shckhey lchedy).
 "column": the f66r column with the ring numbers (@195 = @172 = 17, seen by the user 2026-12-31), and how often it holds the start of the inner row, o ? l r, when stirred.
 "spells": side words of f66r in our Chinese reading (sa-li, ra-ri …): which two-character pieces of real Chinese spells sound so, and are
 such pieces commoner there than in sutras and medical books of the same length?
-usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column|spells|closers|twins] > weight_ring[_rows].out"""
+usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column|spells|closers|twins|refrains] > weight_ring[_rows].out"""
 import random
 import re
 import sys
@@ -38,7 +39,8 @@ SIDE_SHAPES = {  # side word: the two syllables as sound classes, r and l as one
     "rary": f"[lr]ˠ?{OPEN_A}{THEN_LI}", "dary": f"[mnŋ]{OPEN_A}{THEN_LI}", "saly": f"[sʃɕʂ]{OPEN_A}{THEN_LI}",
     "fary": f"[pbfv]ʰ?{OPEN_A}{THEN_LI}", "ykaly": f"[kgɡ]ʰ?{OPEN_A}{THEN_LI}", "doly": f"[mnŋ]{OPEN_O}{THEN_LI}",
     "raral": f"[lr]ˠ?{OPEN_A} [lr]ˠ?{OPEN_A}", "qolsa": f"[kgɡ]ʰ?{OPEN_O} [sʃɕʂ]{OPEN_A}"}
-SAMPLES = 300
+SAMPLES, DEALS = 300, 40
+ENDING = r"(aiin|ain|al|ar|ol|or|am|eey|ey|eedy|edy|dy|y|s)$"
 PLACE = dict(o=1, l=2, d=3, r=4, v=5, x=6, k=7, m=8, f=9, p=9, i=10, n=10, t=11, s=12, y=15, c=16, q=17)  # numbers.md, i and n = 10
 A_AND_E = ((2, 0), (0, 0), (1, 1), (0, 16))  # values tried for the two signs outside the ring
 
@@ -474,6 +476,44 @@ def twins():
             print(f"  strings of {length} that match only now: {len(new_ones)}" + ("" if length == 3 else "  " + " | ".join("; ".join(s) for s in new_ones)))
 
 
+def refrains():
+    """strings of four words that return with other endings, against lines whose words are dealt again among the same places of the page,
+    kept by last sign and next first sign (so the joining rules stay)"""
+    def stem(word):
+        return re.sub(ENDING, "", word)
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.locus == "P":
+            lines[t.folio, t.line].append(t.word)
+
+    def returning(rows):
+        strings = defaultdict(list)
+        for key, row in rows.items():
+            for i in range(len(row) - 3):
+                four = row[i:i + 4]
+                stems = tuple(map(stem, four))
+                if sum(len(x) > 1 for x in stems) >= 3 and len(set(stems)) >= 3:
+                    strings[stems].append((key, four))
+        return {s: v for s, v in strings.items() if len({tuple(four) for _, four in v}) > 1}
+
+    def dealt_again(rng):
+        rows, pools = {k: list(v) for k, v in lines.items()}, defaultdict(list)
+        for (folio, line), row in rows.items():
+            for i, word in enumerate(row):
+                pools[folio, word[0], word[-1]].append((folio, line, i))
+        for places in pools.values():
+            words = [rows[f, n][i] for f, n, i in places]
+            for (f, n, i), word in zip(places, rng.sample(words, len(words))):
+                rows[f, n][i] = word
+        return rows
+    rng, found = random.Random(SEED), returning(lines)
+    chance = [len(returning(dealt_again(rng))) for _ in range(DEALS)]
+    print(f"{len(found)} strings of four return with other endings; words dealt inside the page, first and last sign kept: "
+          f"mean {sum(chance) / DEALS:.1f}, highest {max(chance)}")
+    for places in sorted(found.values(), key=lambda v: -min(sum(map(len, four)) for _, four in v)):
+        print("  " + "; ".join(f"{folio}.{line} {' '.join(four)}" for (folio, line), four in places))
+
+
 def side_shape_hits(characters, sounds):
     """side word -> pieces of two characters that sound like it"""
     heard = [sounds.get(c) or sounds.get(SPELL_CHARACTERS.get(c), "") for c in characters]
@@ -508,7 +548,7 @@ def spells():
 
 
 def main():
-    for mode in (endings, wheels, builders, column, spells, closers, twins):
+    for mode in (endings, wheels, builders, column, spells, closers, twins, refrains):
         if mode.__name__ in sys.argv:
             return mode()
     if "sizes" in sys.argv:
