@@ -30,6 +30,12 @@ WHOLE_OUT = Path(__file__).with_name("pair_attraction_whole_words.out")  # writt
 WHOLE_ROUNDS, WHOLE_SPELLINGS = 3, (1, 2, 3, 4, 6)  # joining again gives words of up to 2, 4, 8 syllables
 COPIES_OUT = Path(__file__).with_name("pair_attraction_changed_copies.out")  # written by --changed-copies
 COPY_REACH, COPY_LEAST_SIGNS, COPY_LEAST_PLACES, COPY_SHOWN = 4, 3, 12, 28  # words apart, signs in the longer word, places an exchange needs, exchanges listed
+MERGED_OUT = Path(__file__).with_name("pair_attraction_merged.out")  # written by --merged
+MERGES = {"as written": [], "q off": [("^q", "")], "o- off (control)": [("^o(?=.)", "")], "y- off (control)": [("^y(?=.)", "")], "d- off (control)": [("^d(?=.)", "")], "ch- off (control)": [("^ch(?=.)", "")],
+          "t = k": [("t", "k")], "sh = ch": [("sh", "ch")], "q off, t = k": [("^q", ""), ("t", "k")], "q and o off": [("^qo?(?=.)|^o(?=.)", "")]}
+SINGLES_OUT, COMMON_WORDS, COMMON_LEAST = Path(__file__).with_name("pair_attraction_singles.out"), 500, 10  # written by --singles
+RARE_OUT = Path(__file__).with_name("pair_attraction_rare_free.out")  # written by --rare-free
+STEADY_WORDS, RARE_SPELLINGS = (0, 30, 100, 300), (3, 6, 12, 25)  # so many commonest words keep one spelling, the others have so many
 NUMBERS_OUT = Path(__file__).with_name("pair_attraction_numbers.out")  # written by --numbers
 DAILY_MOTION = {"Saturn": .033460, "Jupiter": .083091, "Mars": .524033, "Sun": .985647, "Venus": 1.602136, "Mercury": 4.092339, "Moon": 13.176396}  # mean, degrees a day
 START_PLACE, DIGITS, HIGHEST_NUMBER = 47.0, "〇一二三四五六七八九", 9999  # START_PLACE times the row number of a planet: where the table begins
@@ -343,6 +349,138 @@ def numbers():
     NUMBERS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
+def rare_free():
+    """Chinese by whole words: the commonest words always spelled alike, the others in many ways. Does that give many words that occur once together with few pairs?"""
+    rng = random.Random(SEED)
+    toks, real = voynich_joints()
+    out = [f"{'text':26}{'joined':>7}{'steady':>8}{'spellings':>10}{'bound':>7}{'kinds':>8}{'bits':>7}{'once':>6}{'top 100':>9}   strongest"]
+
+    def row(name, rounds, steady, amount, words, joints):
+        bound, _ = joints_beyond(joints, rng, FREEDOM_DEALS)
+        counts = Counter(words)
+        bits = -sum(c / len(words) * math.log2(c / len(words)) for c in counts.values())
+        out.append(f"{name:26}{rounds:>7}{steady:>8}{amount:>10}{len(bound):7}{len(counts):8}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}{sum(c for _, c in counts.most_common(100)) / len(words):9.0%}   " + ", ".join(f"{a} {b} {n}/{e:.0f}" for _, (a, b), n, e in bound[:4]))
+        print(out[-1], flush=True)
+    row("Voynich", "-", "-", "-", [t.word for t in toks], real)
+    for book in CONTROL_TEXTS[:2]:
+        units = by_ear(book)
+        for rounds in range(1, WHOLE_ROUNDS):
+            units = joined_words(units, rng)
+            words = units[:len(toks)]
+            for steady in STEADY_WORDS:
+                fixed = {w for w, _ in Counter(words).most_common(steady)}
+                for amount in RARE_SPELLINGS:
+                    weights = [1 / (k + 1) for k in range(amount)]
+                    written = [w if w in fixed else f"{w}{rng.choices(range(amount), weights)[0]}" for w in words]
+                    row(f"{book} by ear", rounds, steady, amount, written, [(written[i], written[i + 1], (i // (CONTROL_PAGE * CONTROL_SECTION), words[i][-1], words[i + 1][0])) for i in range(len(words) - 1) if (i + 1) % CONTROL_LINE])
+    RARE_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def merged():
+    """a sign taken off or two signs written alike: do the pairs, the page's habit or the link between words come out clearer than when another sign is taken off?"""
+    rng = random.Random(SEED)
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    out = [f"{'':22}{'changed':>8}{'kinds':>7}{'bits':>7}{'once':>6}{'bound':>7}{'chance':>7}{'link':>7}{'page':>7}{'same next':>11}{'expected':>9}   strongest pairs"]
+
+    def tells(pairs):
+        both, first, second, n = Counter(pairs), Counter(a for a, _ in pairs), Counter(b for _, b in pairs), len(pairs)
+        return sum(c / n * math.log2(c * n / first[a] / second[b]) for (a, b), c in both.items())
+    for name, steps in MERGES.items():
+        words = []
+        for t in toks:
+            word = t.word
+            for pattern, sign in steps:
+                word = re.sub(pattern, sign, word) or word
+            words.append(word)
+        beside = [i for i in range(len(toks) - 1) if (toks[i].folio, toks[i].line) == (toks[i + 1].folio, toks[i + 1].line) and not toks[i + 1].after_gap]
+        joints = [(words[i], words[i + 1], (toks[i].I + toks[i].L, *group_of(words[i], words[i + 1], 2))) for i in beside]
+        bound, chance = joints_beyond(joints, rng)
+        counts, pages = Counter(words), defaultdict(Counter)
+        for t, w in zip(toks, words):
+            pages[t.folio][w] += 1
+        bits = -sum(c / len(words) * math.log2(c / len(words)) for c in counts.values())
+        kind_page = [(t.folio, w) for t, w in zip(toks, words)]
+        sections = defaultdict(list)
+        for t, w in zip(toks, words):
+            sections[t.I + t.L].append(w)
+        for some in sections.values():
+            rng.shuffle(some)
+        page = tells(kind_page) - tells([(t.folio, sections[t.I + t.L].pop()) for t in toks])
+        same = sum(words[i] == words[i + 1] for i in beside)
+        expected = sum(c * (c - 1) / (n.total() - 1) for n in pages.values() if n.total() > 1 for c in n.values()) * len(beside) / len(words)
+        out.append(f"{name:22}{sum(w != t.word for t, w in zip(toks, words)):8}{len(counts):7}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}{len(bound):7}{chance:7.1f}{tells([(a[-1], b[0]) for a, b, _ in joints]):7.3f}{page:7.3f}{same:11}{expected:9.0f}   "
+                   + ", ".join(f"{a} {b} {n}/{e:.0f}" for _, (a, b), n, e in bound[:12]))
+        print(out[-1], flush=True)
+    MERGED_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def singles():
+    """words that occur once: a common word with one sign changed, two common words run together, or new? Beside Latin, and beside made-up words with the same local sign rules"""
+    from ring_syllables import LATIN_WORDS
+    from seed_words import SIGN
+    rng = random.Random(SEED)
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    latin = [w.lower() for w in LATIN_WORDS][:len(toks)]
+    out = []
+
+    def masks(signs):
+        return {(i, *signs[:i], None, *signs[i + 1:]) for i in range(len(signs))}
+
+    def kinds(words, counts, cut):
+        common = {w for w, _ in counts.most_common(COMMON_WORDS)}
+        often = [tuple(cut(w)) for w, n in counts.items() if n >= COMMON_LEAST]
+        exact, masked = set(often), {m for w in often for m in masks(w)}
+        shorter = {w[:i] + w[i + 1:] for w in often for i in range(len(w))}
+        result = {}
+        for w in words:
+            signs = tuple(cut(w))
+            near = signs in shorter or any(signs[:i] + signs[i + 1:] in exact for i in range(len(signs))) or not masks(signs).isdisjoint(masked)
+            joined = any(w[:i] in common and w[i:] in common for i in range(1, len(w)))
+            result[w] = ("both" if near and joined else "one sign changed" if near else "two common words" if joined else "new")
+        return result
+
+    def share(words, counts, cut):
+        found = Counter(kinds(words, counts, cut).values())
+        return "".join(f"{found[k] / len(words):20.0%}" for k in ("one sign changed", "both", "two common words", "new"))
+
+    def made_up(counts, cut, amount):
+        chain = defaultdict(Counter)
+        for w, n in counts.items():
+            signs = ["^", "^", *cut(w), "$"]
+            for a, b, c in zip(signs, signs[1:], signs[2:]):
+                chain[a, b][c] += n
+        found = set()
+        while len(found) < amount:
+            signs = ["^", "^"]
+            while signs[-1] != "$":
+                after = chain[signs[-2], signs[-1]]
+                signs.append(rng.choices(list(after), after.values())[0])
+            if (word := "".join(signs[2:-1])) not in counts:
+                found.add(word)
+        return found
+    out.append(f"{'words that occur once':38}{'number':>7}" + "".join(f"{k:>20}" for k in ("one sign changed", "both", "two common words", "new")))
+    texts = {"Voynich": ([t.word for t in toks], SIGN.findall), **{f"Voynich {x}": ([t.word for t in toks if t.L == x], SIGN.findall) for x in "AB"}, "Latin Bible": (latin, list)}
+    for name, (words, cut) in texts.items():
+        counts = Counter(words)
+        once = [w for w, n in counts.items() if n == 1]
+        out.append(f"{name:38}{len(once):7}{share(once, counts, cut)}")
+        out.append(f"{'  made up by its own sign rules':38}{len(once):7}{share(made_up(counts, cut, len(once)), counts, cut)}")
+    counts = Counter(t.word for t in toks)
+    sort_of = kinds([w for w, n in counts.items() if n == 1], counts, SIGN.findall)
+    places = {"first word of a paragraph": lambda t: t.para_start and t.line_pos in ("first", "only"), "rest of a first line": lambda t: t.para_start and t.line_pos not in ("first", "only"),
+              "first word of a later line": lambda t: not t.para_start and t.line_pos == "first", "last word of a later line": lambda t: not t.para_start and t.line_pos == "last",
+              "inside a later line": lambda t: not t.para_start and t.line_pos not in ("first", "last", "only")}
+    out += ["", f"{'where they stand':38}{'words':>7}{'occur once':>12}{'new kind':>10}"]
+    for name, test in places.items():
+        here = [t.word for t in toks if test(t)]
+        out.append(f"{name:38}{len(here):7}{sum(w in sort_of for w in here) / len(here):12.1%}{sum(sort_of.get(w) == 'new' for w in here) / len(here):10.1%}")
+    for kind in ("one sign changed", "both", "two common words", "new"):
+        some = [w for w, k in sort_of.items() if k == kind]
+        out.append(f"{kind}: " + " ".join(rng.sample(some, 40)))
+    SINGLES_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+    print("\n".join(out))
+
+
 def freedom():
     """how many spellings must every word or syllable have before its fixed pairs vanish, and what do the word counts look like then?"""
     from ring_dot_vowels import german_words
@@ -407,6 +545,12 @@ def beyond_rules():
 
 
 if __name__ == "__main__":
+    if "--merged" in sys.argv:
+        sys.exit(merged())
+    if "--singles" in sys.argv:
+        sys.exit(singles())
+    if "--rare-free" in sys.argv:
+        sys.exit(rare_free())
     if "--numbers" in sys.argv:
         sys.exit(numbers())
     if "--changed-copies" in sys.argv:

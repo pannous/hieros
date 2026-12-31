@@ -200,3 +200,58 @@ User's choice "Magic names closer". About 5,000 words each (Ars notoria 1,200). 
 - (C) The names are free between words like the Voynich, but inside they are Latin: long, hard to guess, many endings. They never say a name twice in a row. As a model weakened again (first: likeness fades along the row, ping_pong.md).  
 - (C) Timm's rule gives the easy inside, the short words and the doubled words, but not the link from an ending to the next word.  
 - (C) So no text here has all three at once: easy inside, free pairs, and a strong link across the space.  
+
+### Common words steady, rare words freely spelled (2026-12-31, probes/pair_attraction.py --rare-free → pair_attraction_rare_free.out)  
+User's choice. Chinese by whole words (joined twice), the commonest words always written alike, every other word in many ways.  
+
+| | bound pairs | different words | bits a word | occur once | share of the 100 commonest |  
+|---|---|---|---|---|---|  
+| **Voynich** | 10 | 7,058 | 10.2 | 68 % | 45 % |  
+| 黃帝內經, 300 steady words, 6 spellings for the rest | 50 | 7,206 | 10.2 | 57 % | 45 % |  
+| the same, 12 spellings | 50 | 8,609 | 10.3 | **69 %** | 45 % |  
+| 黃帝內經, 100 steady, 12 spellings | 37 | 10,233 | 10.9 | 63 % | 45 % |  
+| 傷寒論 (18,700 joints only), 100 steady, 25 spellings | 20 | 7,258 | 10.7 | 69 % | 45 % |  
+
+- (C) **All word counts of the Voynich can be had from a Chinese medical book this way**: different words, bits, single words and the weight of the common words.  
+- (C) What stays too high are the fixed pairs, 50 against 10: they sit between the steady common words (hojyu keibaakjyut, 35 times against 8). The Voynich's common words are as free as its rare ones.  
+- Two numbers were chosen freely here (how many steady words, how many spellings), so the fit of the counts alone is weak evidence.  
+
+### Is q only a mark? (2026-12-31, probes/pair_attraction.py --merged → pair_attraction_merged.out)  
+User's choice. q 󿐝 taken off everywhere (5,319 words), beside other first signs taken off as controls.  
+
+| | different words | bound pairs | link ending → next first sign | page habit | same word next, found / expected |  
+|---|---|---|---|---|---|  
+| as written | 7,058 | 11 | 0.201 | 0.146 | 282 / 218 (1.29) |  
+| **q off** | 6,614 | 15 | 0.155 | 0.143 | 373 / 265 (**1.41**) |  
+| o- off | 6,448 | 8 | 0.155 | 0.145 | 324 / 244 (1.33) |  
+| d- off | 6,734 | 10 | 0.156 | 0.140 | 314 / 260 (1.21) |  
+| y- off | 6,730 | 10 | 0.191 | 0.142 | 297 / 226 (1.31) |  
+| ch- off | 6,618 | 6 | 0.190 | 0.136 | 329 / 243 (1.35) |  
+| t read as k | 6,384 | 13 | 0.200 | 0.153 | 353 / 255 (1.38) |  
+| q off and t read as k | 5,996 | 16 | 0.154 | 0.149 | 497 / 329 (**1.51**) |  
+
+- (C) Doubled words gain a little more by taking q off than by taking off another sign, most of all together with t = k. Pairs and page habit do not get clearer.  
+- (C) So q as a mere mark is possible, not shown. A quarter of the link between words goes with it, as with o- or d-.  
+
+### What are the words that occur once? (2026-12-31, probes/pair_attraction.py --singles → pair_attraction_singles.out)  
+User's choice. Common = the 500 commonest words, or for "one sign changed" words that occur ten times or more. Made up = new words from the text's own rules for which sign follows which two.  
+
+| | number | one sign changed | two common words together | both possible | new |  
+|---|---|---|---|---|---|  
+| **Voynich** | 4,805 | 23 % | 15 % | 18 % | **44 %** |  
+| made up by the Voynich's sign rules | 4,805 | 17 % | 18 % | 11 % | 54 % |  
+| Latin Bible | 4,860 | 5 % | 1 % | 0 % | **94 %** |  
+| made up by the Bible's sign rules | 4,860 | 19 % | 1 % | 1 % | 79 % |  
+
+- (C) **In Latin a rare word is really a new word. In the Voynich it is mostly a turned-over common one**: lkeshdy, okchop, cphoaiin (one sign changed), otarokar, tolkol, dolsheey (put together).  
+- (C) Real rare words keep away from the common ones (Latin 94 % new, by its rules only 79 %). The Voynich's lean the other way (44 against 54 %). That speaks for changed or joined spelling, and against a stock of thousands of real words.  
+
+| where | words | occur once |  
+|---|---|---|  
+| first word of a paragraph | 717 | 49 % |  
+| rest of the first line | 6,127 | 21 % |  
+| first word of a later line | 3,358 | 17 % |  
+| last word of a later line | 3,347 | 22 % |  
+| **inside a later line** | 21,381 | **9 %** |  
+
+- (C) Six of ten once-only words stand in first lines or at a line's edge, where only four of ten words stand. The stock of words inside the lines is much smaller than 7,058 suggests.  
