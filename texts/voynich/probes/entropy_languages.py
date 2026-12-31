@@ -8,13 +8,14 @@ Tibetan (classical: Blue Annals, Milarepa) in Wylie, Mongolian (modern Khalkha) 
 --controls: other languages with strict syllables (Japanese, Hawaiian, Māori, native Vietnamese, Thai, Burmese; user 2026-12-31),
 with the link between neighbouring units and the number of different units beside the entropy.
 Texts go to data/ (not committed): Project Gutenberg, Unihan_Readings.txt from unicode.org, Wikipedia extracts."""
-import json
+import bz2
+import codecs
+import html
 import math
 import random
 import re
 import subprocess
 import sys
-import time
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -39,13 +40,13 @@ HAN = re.compile(r"[\u4e00-\u9fff]+")
 GUTENBERG_URL = "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt"
 GUTENBERG_BODY = re.compile(r"\*\*\* START OF.*?\*\*\*(.*)\*\*\* END OF", re.S)
 
-WIKIPEDIA = "https://{code}.wikipedia.org/w/api.php?"
+DUMP = "https://dumps.wikimedia.org/{code}wiki/latest/{code}wiki-latest-pages-articles.xml.bz2"  # the live site refuses many requests
+DUMP_PIECE, ARTICLE_LETTERS = 1 << 18, 6_000
 USER_AGENT = {"User-Agent": "text-statistics-script/1.0"}
 SUBJECTS = ("Water", "Medicine", "Plant", "Human", "Sun", "Moon", "Star", "Blood", "Heart", "Disease", "Fire", "Earth", "Food", "Tree", "Flower", "Root", "Animal", "Fish", "Bird", "Woman",
             "Child", "Human body", "Skin", "Bone", "Salt", "Rice", "Tea", "River", "Sea", "Mountain", "Rain", "Wind", "Year", "Calendar", "Astronomy", "Planet", "Mars", "Venus", "Jupiter", "Saturn",
             "History", "Language", "Religion", "Buddhism", "Christianity", "Music", "House", "City", "King", "War", "China", "Japan", "India", "Thailand", "Myanmar", "Vietnam", "Hawaii", "New Zealand")
 CONTROL_LETTERS = 400_000   # characters of running text wanted for each control language
-PAUSE, LONG_PAUSE, TOO_MANY = 2, 60, 429  # seconds between requests, after a refusal without a time, and the refusal itself
 RANDOM_PAGES = 600          # at most so many random articles when the subjects are not enough
 LEAST_SENTENCES = 60        # shorter lines are headings and list entries
 UNITS_COMPARED = 37_000     # as many units as the Voynich has words
@@ -133,44 +134,45 @@ def latin():
     return list(re.sub(r"[^a-z ]+", " ", body(LATIN).lower()).replace("  ", " "))
 
 
-def wikipedia_query(code, **wanted):
-    address = WIKIPEDIA.format(code=code) + urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2, "redirects": 1, **wanted})
-    while True:
-        time.sleep(PAUSE)
-        try:
-            with urllib.request.urlopen(urllib.request.Request(address, headers=USER_AGENT), timeout=60) as answer:
-                return json.load(answer)["query"]["pages"]
-        except urllib.error.HTTPError as error:
-            if error.code != TOO_MANY:
-                raise
-            wait = int(error.headers.get("Retry-After") or LONG_PAUSE)
-            print(f"  {code}: the server asks for a pause of {wait} s", file=sys.stderr)
-            time.sleep(wait)
+def dump_pages(code):
+    """wiki text of the articles in the newest dump, read as it arrives, so the big ones are never loaded whole"""
+    unpack, rest = bz2.BZ2Decompressor(), ""
+    decode = codecs.getincrementaldecoder("utf8")().decode
+    with urllib.request.urlopen(urllib.request.Request(DUMP.format(code=code), headers=USER_AGENT), timeout=60) as answer:
+        while packed := answer.read(DUMP_PIECE):
+            while packed:
+                rest += decode(unpack.decompress(packed))
+                packed = unpack.unused_data
+                if unpack.eof:
+                    unpack = bz2.BZ2Decompressor()
+            *pages, rest = rest.split("</page>")
+            for page in pages:
+                if "<ns>0</ns>" in page and "<redirect" not in page and (text := re.search(r"<text[^>]*>(.*?)</text>", page, re.S)):
+                    yield html.unescape(html.unescape(text.group(1)))
 
 
 def running_text(code):
-    """whole sentences of Wikipedia articles, the same subjects in every language, then random articles; kept in data/"""
+    """whole sentences of Wikipedia articles in the order of the dump, at most ARTICLE_LETTERS from each; kept in data/"""
     path = DATA / f"wikipedia_{code}.txt"
     if path.exists():
         return path.read_text()
-    kept = {}
-
-    def add(page):
-        kept.update(dict.fromkeys(line.strip() for line in page.get("extract", "").splitlines() if len(line) >= LEAST_SENTENCES))
-    titles = [link["title"] for i in range(0, len(SUBJECTS), 20)
-              for page in wikipedia_query("en", prop="langlinks", lllang=code, lllimit=50, titles="|".join(SUBJECTS[i:i + 20])) for link in page.get("langlinks", [])]
-    for title in titles:
-        for page in wikipedia_query(code, prop="extracts", explaintext=1, titles=title):
-            add(page)
-        if sum(map(len, kept)) >= CONTROL_LETTERS:
+    kept, size, articles = {}, 0, 0
+    for text in dump_pages(code):
+        text = re.sub(r"<ref[^>]*/>|<ref.*?</ref>|<!--.*?-->|<[^>]+>", "", text, flags=re.S)
+        for nested in (r"\{\{[^{}]*\}\}", r"\{\|[^{}]*\|\}"):
+            while re.search(nested, text):
+                text = re.sub(nested, "", text)
+        text = re.sub(r"\[https?:\S+ ?([^\]]*)\]", r"\1", re.sub(r"\[\[(?:[^\[\]|:]*\|)?([^\[\]|:]*)\]\]", r"\1", text)).replace("\'\'", "")
+        lines = [line.strip() for line in text.splitlines() if len(line) >= LEAST_SENTENCES and not re.search(r"^[*#|!:;={]|\[\[|\{\{|\|\|", line)]
+        taken = 0
+        for line in lines:
+            if line not in kept and taken < ARTICLE_LETTERS:
+                kept[line] = None
+                taken += len(line)
+        size, articles = size + taken, articles + bool(taken)
+        if size >= CONTROL_LETTERS:
             break
-    subjects = sum(map(len, kept))
-    for _ in range(RANDOM_PAGES):
-        if sum(map(len, kept)) >= CONTROL_LETTERS:
-            break
-        for page in wikipedia_query(code, generator="random", grnnamespace=0, prop="extracts", explaintext=1):
-            add(page)
-    print(f"  {code}: {len(titles)} subjects, {subjects} characters from them, {sum(map(len, kept))} in all", file=sys.stderr)
+    print(f"  {code}: {articles} articles, {size} characters", file=sys.stderr, flush=True)
     path.write_text("\n".join(kept))
     return path.read_text()
 

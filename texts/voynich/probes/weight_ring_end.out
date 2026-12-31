@@ -1,0 +1,13 @@
+Does the margin sign of f49v say anything about its line? stirred = margin signs dealt among the lines
+   words in the line by ring number                     0.15   stirred as high  46.3%
+   words in the line by f49v number                     0.11   stirred as high  57.4%
+   signs in the line by ring number                     0.02   stirred as high  91.7%
+   signs in the line by f49v number                     0.14   stirred as high  48.9%
+   tall signs k t p f by ring number                    0.00   stirred as high  98.2%
+   tall signs k t p f by f49v number                    0.10   stirred as high  62.0%
+   margin sign opens its line                           1.00   stirred as high  89.5%
+   how often the margin sign stands in its line        43.00   stirred as high  79.4%
+   same words in lines with the same margin sign        0.54   stirred as high  76.8%
+
+end d y c k y: ring numbers [3, 15, 16, 7, 15], f49v numbers (d is not in the loop, shown as 9) [9, 3, 4, 6, 3]
+y c = 15 16 also stand in the loop; the two other signs, d k = 3 7, are both full sums 1 3 7: 8.3% of pairs of the common signs [1, 2, 3, 4, 7, 8, 9, 11, 12]; both a weight or a full sum: 41.7%

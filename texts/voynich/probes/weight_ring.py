@@ -5,7 +5,9 @@
 so only the order can carry evidence.
 "rows" (user's wish for more structures of this kind, 2026-12-31): every row of single signs in the book (inner ring, f49v and f66r columns,
 f76r edge signs), read with the ring places, against famous number rows, equal steps and rounds; each against the same row stirred.
-usage: PYTHONPATH=. python3 weight_ring.py [rows] > weight_ring[_rows].out"""
+"end" (user's question, 2026-12-31): what makes the last five signs of the f49v column, d y c k y, special, and does a margin sign say
+anything about its text line (word count, signs, first sign, likeness of lines with the same margin sign)?
+usage: PYTHONPATH=. python3 weight_ring.py [rows|end] > weight_ring[_rows].out"""
 import random
 import sys
 from collections import Counter
@@ -89,7 +91,58 @@ def rows():
           + ", ".join(f"{a} {b}" for (a, b), k in zip(zip(column, column[1:]), kept) if not k))
 
 
+def rank_link(xs, ys):
+    """rank correlation, equal values share their mean rank"""
+    from statistics import correlation
+
+    def ranks(v):
+        return [sum(x < y for x in v) + sum(x == y for x in v) / 2 for y in v]
+    return abs(correlation(ranks(xs), ranks(ys)))
+
+
+def end():
+    from itertools import combinations
+    from ring_column import F49V_SIGNS, SIGN_RING
+    from voynich_corpus import glyphs, tokens
+    alike = {"p": "f"}
+    margin = [alike.get(x, x) for x in F49V_SIGNS]
+    lines = {}
+    for t in tokens():
+        if t.folio == "f49v" and t.locus_type[0] == "P":
+            lines.setdefault(t.line, []).append(t.word)
+    lines = list(lines.values())
+    assert len(lines) == len(margin)
+    ring = {alike.get(sign, sign): n for n, (sign, _) in enumerate(SIGN_RING[:PLACES], 1)} | {"@140;": 5}
+    first_run = {sign: n for n, sign in enumerate("o r y c @140; k s f".split(), 1)} | {"d": 9}
+    signs = [Counter(c for w in line for c in glyphs(w)) for line in lines]
+    facts = {"words in the line": [len(line) for line in lines], "signs in the line": [sum(c.values()) for c in signs],
+             "tall signs k t p f": [sum(c[x] for x in "ktpf") for c in signs]}
+
+    def share(a, b):
+        return len(set(a) & set(b)) / len(set(a) | set(b))
+    tests = {f"{fact} by {name}": lambda m, v=v, number=number: rank_link([number[x] for x in m], v)
+             for fact, v in facts.items() for name, number in (("ring number", ring), ("f49v number", first_run))}
+    tests["margin sign opens its line"] = lambda m: sum(alike.get(glyphs(line[0])[0], glyphs(line[0])[0]) == x for x, line in zip(m, lines))
+    tests["how often the margin sign stands in its line"] = lambda m: sum(c[x] for x, c in zip(m, signs))
+    pairs = {(i, j): share(lines[i], lines[j]) for i, j in combinations(range(len(lines)), 2)}
+    tests["same words in lines with the same margin sign"] = lambda m: sum(v for (i, j), v in pairs.items() if m[i] == m[j])
+    rng = random.Random(SEED)
+    print("Does the margin sign of f49v say anything about its line? stirred = margin signs dealt among the lines")
+    for name, test in tests.items():
+        real = test(margin)
+        print(f"   {name:50} {real:6.2f}   stirred as high {sum(test(rng.sample(margin, len(margin))) >= real for _ in range(2000)) / 2000:6.1%}")
+    tail = margin[-5:]
+    print(f"\nend {' '.join(tail)}: ring numbers {[ring[x] for x in tail]}, f49v numbers (d is not in the loop, shown as 9) {[first_run[x] for x in tail]}")
+    full, weights = {1, 3, 7, 15}, set(DOUBLING)
+    others = [n for x, n in ring.items() if x in "oldrkmfts" and len(x) == 1]
+    drawn = list(combinations(others, 2))
+    print(f"y c = 15 16 also stand in the loop; the two other signs, d k = 3 7, are both full sums 1 3 7: {sum(set(p) <= full for p in drawn) / len(drawn):.1%} "
+          f"of pairs of the common signs {sorted(others)}; both a weight or a full sum: {sum(set(p) <= full | weights for p in drawn) / len(drawn):.1%}")
+
+
 def main():
+    if "end" in sys.argv:
+        return end()
     if "rows" in sys.argv:
         return rows()
     rng = random.Random(SEED)

@@ -106,3 +106,23 @@ Ring = ring of 17; ɔ = @140, a mirrored c 󿐌; r 󿐃 includes @192, which is 
 - (C) Five signs come in the same order: 󿐔 󿐃 󿐛 󿐢 󿐡, 0.8 % of other orders (4 % with 󿐔 first).  
 - (C) This hangs on 󿐰 = 󿐛 and 󿐠 = 󿐡. Places 2, 3, 4 and 8 differ.  
 - (U) If both rows are numbers, then 󿐔 = 1, 󿐛 = 5 are likely, and 󿐢 is 6 or 7, 󿐡 8 or 9.  
+
+## 11. What is special about the end, d y c k y 󿐉 󿐗 󿐌 󿐢 󿐗? (user's question, 2026-12-31, probes/weight_ring.py end)  
+- (C) **It is the group before it with two signs changed.** The last nine signs stand beside paragraph 3: r y c ɔ | d y c k | y. The y c 󿐗 󿐌 stays, r 󿐃 becomes d 󿐉, ɔ becomes k 󿐢, and o 󿐔 is missing.  
+- (C) **The spacers shrink:** p | o r y c ɔ | k s p | o r y c ɔ | s p | o r y c ɔ | nothing | d y c k y.  
+- (C) The loop runs on over both paragraph breaks (after line 13 and line 17). So the signs count lines or stand for themselves, they do not mark paragraphs.  
+- (C) **No sign that they were taken out of the text:** the margin sign is not the first sign of its line (1 of 26), is not more frequent in it, and goes with neither the number of words, of signs nor of tall signs. Lines with the same margin sign share no more words (all 46 to 98 % by chance). 26 lines are few, so a weak link could hide.  
+- (C) As a word, dyeky is nowhere in the book.  
+
+| counted as | d y c k y | what it could be | how strong |  
+|---|---|---|---|  
+| f57v ring places | 3 15 16 7 15 | 3, 7, 15 = all one can weigh with 1 2, with 1 2 4, with 1 2 4 8; 16 = the next weight | y c 15 16 are in every round. Only d and k are new: both full sums in 8 % of sign pairs |  
+| the same, round before | r y c ɔ = 4 15 16 5 | 5 is no such number | |  
+| f49v numbers | ? 3 4 6 3 | 3 + 4 + 6 + 3 = 16, the ounces of a pound, 兩 of a 斤 | luck is likely: many totals would have looked good, and d has no number here |  
+| tripling 1 3 9 27, sums 4 13 40 | no | | |  
+| Fibonacci numbers, squares, primes | no | | |  
+| moon cycle of 8 years | 8 fits the loop, nothing fits the end | | |  
+
+- (U) If the end uses the numbers of the f57v ring, it lists the limits of the weight set that f57v shows as 1 _ 2 4 8: 3, 7, 15, and then 16.  
+- (U) If it does not, the end is a fourth round written with substitutes, or a slip once the scribe had only five lines left.  
+- (C) Source check: Fibonacci's weights in the Liber Abaci are 1 3 9 27 for forty pounds (Knobloch, Sigler p. 420, after arXiv 1010.5486). For the doubling set 1 2 4 8 no place in the Liber Abaci was found, although 17.md says he teaches both. Open.  
