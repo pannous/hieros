@@ -34,6 +34,8 @@ CLEAR = 0.05
 ONE_TALL = re.compile(r"(q?o|y)?([^kt]*)([kt])([^kt]*)")  # front mark, rest before, the sign, rest after
 FRONTS = ("o", "qo", "y", "", "inside")
 FRONT_LEAST, RING_LEAST, PARAGRAPH_LINES, SHOWN_LINES = 5, 5, 4, 6
+SAID_TWICE = {"the same word": None, "k and t": ("k", "t"), "ch and sh": ("ch", "sh"), "qo- and o-": ("^qo", "^o"), "-edy and -ey": ("edy$", "ey$"), "l and r at the end": ("l$", "r$"),
+              "-ain and -aiin": ("ain$", "aiin$"), "-eey and -ey": ("(?<!e)eey$", "(?<!e)ey$")}  # a word said again right away with one part exchanged
 T_OR_K_OUT = Path(__file__).with_name("gallows_frames_t_or_k.out")  # written by --t-or-k
 WORDS_OUT = Path(__file__).with_name("gallows_frames_words.out")  # written by --words
 
@@ -413,6 +415,43 @@ def t_or_k():
     return out
 
 
+def exchanged(a, b, parts):
+    """1 when b is a with the first part turned into the second, -1 the other way round, 0 for neither"""
+    if parts is None:
+        return int(a == b)
+    first, second = parts
+    plain = [re.sub(r"[$^]|\(.*?\)", "", p) for p in parts]
+    for before, after, way in ((first, plain[1], 1), (second, plain[0], -1)):
+        if len(re.findall(before, a)) == 1 and re.sub(before, after, a) == b:
+            return way
+    return 0
+
+
+def said_twice():
+    """a word followed by itself with one part exchanged (qotchy qokchy), against stirred lines, both directions; every place with t and k"""
+    rng, lines = random.Random(SEED), defaultdict(list)
+    for t in tokens():
+        if t.locus == "P":
+            lines[t.folio, t.line].append(t.word)
+    out = ["", "a word said again right away with one part exchanged: found / in stirred lines; first form first, second form first (stirred)"]
+
+    def ways(rows, parts):
+        return Counter(way for row in rows for a, b in zip(row, row[1:]) if (way := exchanged(a, b, parts)))
+    stirred = [[rng.sample(row, len(row)) for row in lines.values()] for _ in range(SAMPLES)]
+    for name, parts in SAID_TWICE.items():
+        real, chance = ways(lines.values(), parts), [ways(rows, parts) for rows in stirred]
+        mean = {way: sum(c[way] for c in chance) / SAMPLES for way in (1, -1)}
+        total = real.total()
+        as_many = sum(c.total() >= total for c in chance) / SAMPLES
+        out.append(f"  {name:20}{total:4} / {sum(mean.values()):5.1f} = {total / sum(mean.values()):.2f}  as many {as_many:.2f}   {real[1]} ({mean[1]:.1f}), {real[-1]} ({mean[-1]:.1f})")
+    out.append("  places with k and t:")
+    for (page, line), row in lines.items():
+        for i, (a, b) in enumerate(zip(row, row[1:])):
+            if exchanged(a, b, SAID_TWICE["k and t"]):
+                out.append(f"    {page}.{line:<4}{' '.join(row[max(i - 2, 0):i])} [{a} {b}] {' '.join(row[i + 2:i + 5])}")
+    return out
+
+
 JOINING = "而以與及"
 JOIN_LEAST = 60        # places a word needs to be compared
 
@@ -716,7 +755,7 @@ def endings_and_o():
 
 def main():
     if "--t-or-k" in sys.argv:
-        text = "\n".join(t_or_k())
+        text = "\n".join(t_or_k() + said_twice())
         T_OR_K_OUT.write_text(text + "\n", encoding="utf8")
         print(text)
         return

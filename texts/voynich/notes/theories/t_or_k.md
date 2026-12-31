@@ -11,3 +11,21 @@ What it means
 - (U) t behaves like the fuller, more solemn form of k: used more at the beginning, on the sky pages, and by all words alike. p 󿐡 does the same far more strongly.  
 - (U) As two consonants of Chinese this is hard to explain: a new subject brings new words, it does not turn k into t in the words that stay. Likely one sound or two close ones, only if the text is Chinese in plain spelling.  
 - Against one sound: the choice still depends on the rest of the word (statistics.md, frame test 0.21) and on the sign before (after l 󿐚 91 % k).  
+
+## The same word said again with t and k exchanged (2026-12-31)  
+User's choice "Words said with t then k". Source: gallows_frames.py --t-or-k, last part (all 72 places written out there). Word and next word differ only in one part; stirred = the words of each line in another order.  
+
+| exchanged | found | stirred | ratio | first way / other way |  
+|---|---|---|---|---|  
+| nothing (the same word twice) | 287 | 282.4 | 1.02 | |  
+| **k 󿐢 and t 󿐣** | 72 | 51.0 | **1.41** | k then t 37, t then k 35 |  
+| qo- 󿐝󿐔 and o- 󿐔 | 91 | 64.0 | 1.42 | 46, 45 |  
+| last l 󿐚 and r 󿐃 | 90 | 65.8 | 1.37 | l then r 39, r then l 51 |  
+| ch 󿐌󿐏 and sh 󿐊󿐏 | 44 | 49.7 | 0.89 | 23, 21 |  
+| -edy 󿐆󿐉󿐗 and -ey 󿐆󿐗 | 43 | 49.6 | 0.87 | 26, 17 |  
+| -ain 󿐐󿐀󿐁 and -aiin 󿐐󿐀󿐀󿐁 | 24 | 28.5 | 0.84 | 11, 13 |  
+
+- (C) Three exchanges come more often than chance, three do not. In none of the 100 stirred versions were k and t, qo- and o-, l and r as frequent.  
+- (C) For qo-/o- and l/r the joining rules can do this (qo- follows -y, l goes before k). For k and t they hardly can.  
+- (C) No order: k first as often as t first. Fixed Chinese words of this build (same rime, k then t: 疙瘩 lump, 骨朵 bud, 崆峒) would have one order.  
+- (U) So rather one word with a changed spelling, to avoid writing it twice in the same way. That suits "one sound", with the condition above.  
