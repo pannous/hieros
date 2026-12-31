@@ -194,7 +194,7 @@ Joints found at most a quarter as often as expected: in Currier B -y a-, -n l-, 
 | Currier B | 28/166 | 111/849 | 43/223 | 114/721 | 26/189 | 24/168 |  
 | Currier A | 8/51 | 34/151 | 11/57 | 10/36 | – | 30/173 |  
 
-- (C) About one in five to one in eight of what chance would give, at every place and on every kind of page. The surplus before the last word in B (24 % of them, 13 % of all joints) comes mostly from words in a- (am, ar, al), which like the line end; what is left (43 against about 32) is weak.  
+- (C) 13 to 19 % of what chance would give in B, 16 to 28 % in A (few cases), at every place and on every kind of page. The surplus before the last word in B (24 % of them, 13 % of all joints) comes mostly from words in a- (am, ar, al), which like the line end; what is left (43 against about 32) is weak.  
 - (C) No word is behind them: -y a- is ar 21 of 260, aiin 19 of 366, al 9 of 185.  
 - (U) So the exceptions look like slips or free choices, not like pauses. A few pages have more: f115v 11 (3 expected), f112r 9 (3), f105v 8 (3).  
 
