@@ -13,10 +13,11 @@ the star pages (opening sign, lines, words) go round?
 "endings": the row opens o v l r m aiin, and l r m aiin are the four endings after a and o in the text; how often does a stirred row do that?
 "wheels": the labels of the month and sky wheels with the ring numbers put in, printed for reading by eye.
 "builders": two or more single signs before a word: does the word hold the last two again (o d okeeod)? Against the same words dealt again.
-"column": the f66r column with the ring numbers, and how often it holds the start of the inner row, o ? l r, when stirred.
+"closers": words like ary, saly, arar: how often last in their label, ring text or line, against their share of the places?
+"column": the f66r column with the ring numbers (@195 = @172 = 17, seen by the user 2026-12-31), and how often it holds the start of the inner row, o ? l r, when stirred.
 "spells": side words of f66r in our Chinese reading (sa-li, ra-ri …): which two-character pieces of real Chinese spells sound so, and are
 such pieces commoner there than in sutras and medical books of the same length?
-usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column|spells] > weight_ring[_rows].out"""
+usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column|spells|closers] > weight_ring[_rows].out"""
 import random
 import re
 import sys
@@ -95,7 +96,7 @@ def repeated_joints(row):
 
 def rows():
     from ring_column import COLUMN_SIGNS, F49V_SIGNS, SIGN_RING
-    alike = {"p": "f", "sh": "s", "@195;": "r", "@192;": "r"}
+    alike = {"p": "f", "sh": "s", "@195;": "@172;", "@192;": "r"}
     place = {sign: n for n, (sign, _) in enumerate(SIGN_RING[:PLACES], 1)}
     written = {"inner ring": "o v l r m aiin d @170; c f s y l k x l r @171;".split(), "f49v column": F49V_SIGNS,
                "f66r column": [s for s, _ in COLUMN_SIGNS], "f76r edge": [*F76R_SIGNS, "s"]}
@@ -406,7 +407,7 @@ def builders():
 
 def column():
     signs = [t.word for t in tokens() if t.folio == "f66r" and t.locus == "L" and (len(t.word) == 1 or t.word in ("sh", "@169;", "@172;", "@195;"))]
-    print(" ".join(f"{s}={ {**PLACE, 'sh': 16, '@169;': 10, '@172;': 17}.get(s, '?')}" for s in signs))
+    print(" ".join(f"{s}={ {**PLACE, 'sh': 16, '@169;': 10, '@172;': 17, '@195;': 17}.get(s, '?')}" for s in signs))
 
     def opens_like_the_ring(row):
         return any(row[i] == "o" and row[i + 2:i + 4] == ["l", "r"] for i in range(len(row) - 3))
@@ -425,6 +426,21 @@ def wheels():
         if all(u.isalpha() for u in signs):
             numbers = [[{**PLACE, "a": a, "e": e, "ch": 16, "sh": 16}.get(u, 0) for u in signs] for a, e in A_AND_E]
             print(f"{folio} {locus}{line:>3} {' '.join(words)}: {' '.join(str(n) for n in numbers[0] if n)}; {' '.join(str(sum(n)) for n in numbers)}")
+
+
+def closers():
+    def like_side_word(word):
+        return re.search(r"[ao][lr](y|s|f|sa|al|ar)$", word) and not re.search("[cs]h", word) and word[0] != "o" and len(word) <= 6
+    lines = defaultdict(list)
+    for t in tokens():
+        lines[t.locus, t.folio, t.line].append(t.word)
+    for locus, longest in (("L", 4), ("R", 9), ("P", 99)):
+        chosen = {key: words for key, words in lines.items() if key[0] == locus and 2 <= len(words) <= longest}
+        places = [(i, len(words)) for words in chosen.values() for i, word in enumerate(words) if like_side_word(word)]
+        print(f"{locus}: {len(places)} words, last {sum(i == n - 1 for i, n in places)}, first {sum(i == 0 for i, _ in places)}, "
+              f"by chance {sum(1 / n for _, n in places):.1f}")
+        if locus != "P":
+            print("  " + "; ".join(f"{folio}.{line} {' '.join(words)}" for (_, folio, line), words in chosen.items() if any(map(like_side_word, words))))
 
 
 def side_shape_hits(characters, sounds):
@@ -461,7 +477,7 @@ def spells():
 
 
 def main():
-    for mode in (endings, wheels, builders, column, spells):
+    for mode in (endings, wheels, builders, column, spells, closers):
         if mode.__name__ in sys.argv:
             return mode()
     if "sizes" in sys.argv:

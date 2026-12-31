@@ -13,11 +13,11 @@
    same step on the ring                             4   stirred as good  55.990%
    joints that come back                            18   stirred as good   0.000%
 
-## f66r column: y o s s y d o f @169; x air d s y f f y o d s f c @172; x t o r l r t o x f d
-   ring places [15, 1, 12, 12, 15, 3, 1, 9, 10, 6, 3, 12, 15, 9, 9, 15, 1, 3, 12, 9, 16, 17, 6, 11, 1, 4, 2, 4, 11, 1, 6, 9, 3]
+## f66r column: y o s s y d o f @169; x air d s y f f y o d s f c @172; x t o @172; l r t o x f d
+   ring places [15, 1, 12, 12, 15, 3, 1, 9, 10, 6, 3, 12, 15, 9, 9, 15, 1, 3, 12, 9, 16, 17, 6, 11, 1, 17, 2, 4, 11, 1, 6, 9, 3]
    tripling 1 3 9, in order                        yes   stirred as good  94.940%
-   same step on the ring                             6   stirred as good  27.630%
-   joints that come back                             8   stirred as good  27.205%
+   same step on the ring                             5   stirred as good  65.595%
+   joints that come back                             8   stirred as good  27.025%
 
 ## f76r edge: s d q o l k r s s
    ring places [12, 3, 1, 2, 7, 4, 12, 12]

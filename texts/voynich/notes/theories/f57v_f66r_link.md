@@ -210,3 +210,21 @@ Only if the text is Chinese, with our reading (saly = sa·li, r and l as one sou
 - 15 words stand beside only 10 different signs: y 󿐗 has rary, qor, fary; o 󿐔 saiin, qolsa; f 󿐠 dary, salf; x 󿐜 ykeol, doly; d 󿐉 qotesy, raral. One sign would need two or three values.  
 - y 󿐗 closes two of five words of the text; read as ra-ri every line would be full of it.  
 - In the text of the page the side words hardly occur: qokal in lines 51 and 77, inside qokaldy (67, 69) and qokaly (76); dary in 69 and inside kodary (54). They do not explain the text beside them.  
+
+## Sign 17 again: the circled sign of line 26 is @172 󿑀 (settled by the user, 2026-12-31)  
+User: "it's the same sign as four lines above, letter 17 in the alphabet". So @195 = @172 = 17; this replaces "leans to r" in section 3 and "o ? l r = 1 5 2 4" above. The v101 transcription had the same.  
+- Column: … c 16, **17**, x 6, t 11, o 1, **17**, l 2, r 4, t 11, o 1, x 6, p 9, d 3.  
+- (C, by eye) The same shape stands in the inner ring of f57v at 106°, where the transcriptions read r: a slanting stem and a short arm to the right, ink dark only at the tip. Four side by side: https://pannous.com/files/voynich/seventeen_four.png (f66r line 22, f66r line 26, outer ring place 17, inner ring 106°).  
+- **Then both places run alike:** f57v inner ring o 17 (y or a) t l r d · 󿐔 󿑀 󿐗 󿐣 󿐚 󿐃 󿐉; f66r o 17 l r t · 󿐔 󿑀 󿐚 󿐃 󿐣. After o 17 the same three signs l r t, in another order. Seen after looking; no chance worked out.  
+- Sign 17 then stands on f57v and f66r only, twice in the column.  
+- If ɔ on f49v is 17 as well (it follows c 16 there, as on the ring), its row o r y c ɔ is 1 4 15 16 17, climbing. (U)  
+
+## Words like ary, saly, arar close a label (C, 2026-12-31, probes/weight_ring.py closers)  
+| place | such words | last | by chance |  
+|---|---|---|---|  
+| labels of 2 to 4 words | 19 | **17** | 9 |  
+| ring texts of 2 to 9 words | 12 | **9** | 5 |  
+| lines of the text | 321 | **137** | 39 |  
+
+- okal ary, okeey ary (twice), oaiin ar ary, otal arar, oteos arar, oteotey rary, otar ar aly, chetar araly, ytedar ary, dar ary. Only sary okoral (f67v2.20) has it in front.  
+- So the 15 side words of f66r are the kind of word that ends things. That fits a list of endings or closing words set out beside the text. (U)  
