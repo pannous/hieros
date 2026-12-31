@@ -9,14 +9,15 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--places": does an ending seek a start made at the same place in the mouth?
 "--names": do foreign names in Chinese characters (foreign_names.txt) join inside by that rule?
 "--values": which place in the mouth would each Voynich ending and start need, if its joints were those of the spells?
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values] > across_lines[_verse|_once|_rules|_places|_names|_values].out"""
+"--spelling": when a word is exchanged in the same frame (爍皤囉 / 室皤囉), does the start of the syllable stay or its ending?
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling] > across_lines[_verse|_once|...].out"""
 import html
 import random
 import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
-from itertools import product
+from itertools import combinations, product
 from math import log2
 from pathlib import Path
 
@@ -297,7 +298,82 @@ def values():
                 print(f"  {score:4.0f}  " + " ".join(f"-{e}={v}" for e, v in ends.items()) + "  |  " + " ".join(f"{s}-={v.split()[0]}" for s, v in starts.items()))
 
 
+def exchanges(lines, before, after):
+    """two different words that stand in one and the same frame (so many words before and after), each pair once"""
+    frames = defaultdict(set)
+    for line in lines:
+        for i in range(before, len(line) - after):
+            frames[tuple(line[i - before:i]), tuple(line[i + 1:i + 1 + after])].add(line[i])
+    return {pair for words in frames.values() for pair in combinations(sorted(words), 2)}
+
+
+def exchanges_with_rules_held(lines):
+    """share of exchanged words with the same first / last sign, against words exchanged in other frames whose neighbours touch with the same
+    two signs: what the joining rules alone would give."""
+    rng = random.Random(SEED)
+    frames = defaultdict(set)
+    for line in lines:
+        for before, word, after in zip(line, line[1:], line[2:]):
+            frames[before, after].add(word)
+    by_touch = defaultdict(list)
+    for (before, after), words in frames.items():
+        by_touch[before[-1], after[0]] += [(pair, (before, after)) for pair in combinations(sorted(words), 2)]
+    found, chance, total = [0, 0], [0.0, 0.0], 0
+    for exchanged in by_touch.values():
+        for pair, frame in exchanged:
+            elsewhere = [word for other, place in exchanged if place != frame for word in other]
+            if not elsewhere:
+                continue
+            for word, partner in (pair, pair[::-1]):
+                others = [w for w in rng.choices(elsewhere, k=NAME_DEALS // 10) if w != word]
+                if not others:
+                    continue
+                total += 1
+                for i, sign in enumerate((0, -1)):
+                    found[i] += word[sign] == partner[sign]
+                    chance[i] += sum(w[sign] == word[sign] for w in others) / len(others)
+    return [n / total for n in found], [n / total for n in chance]
+
+
+def spelling():
+    """a foreign word written with other characters: does the start of the syllable stay, or its ending? Words exchanged in the same frame
+    against any two words of the text (each word counted as often as it is exchanged)"""
+    from chinese_varieties import CORE, readings
+    from sequence_fit import HAN, genre_text
+    from weight_ring import SPELL_CHARACTERS
+    from word_edges import voynich
+    rng = random.Random(SEED)
+    place = {sign: title for title, signs in PLACES["Chinese"][1].items() for sign in signs}
+
+    def report(name, pairs, start, ending, shown):
+        left, right = zip(*pairs)
+        found = [sum(part(a) == part(b) for a, b in pairs) for part in (start, ending)]
+        deals = [[p for p in zip(left, rng.sample(right, len(right))) if p[0] != p[1]] for _ in range(NAME_DEALS // 10)]
+        chance = [sum(sum(part(a) == part(b) for a, b in d) / len(d) for d in deals) / len(deals) for part in (start, ending)]
+        print(f"{name:34} {len(pairs):6} exchanges  same start {found[0] / len(pairs):4.0%} (chance {chance[0]:4.0%})  "
+              f"same ending {found[1] / len(pairs):4.0%} (chance {chance[1]:4.0%})   {shown}")
+    for kind, genre in (("spells", "dharani"), ("medical", "medical"), ("sutras", "buddhist")):
+        runs = [list(run) for run in dict.fromkeys(HAN.findall(genre_text(genre)))]
+        pairs = exchanges(runs, 2, 1) | exchanges(runs, 1, 2)
+        for dialect, source in CORE.items():
+            known = readings(source)
+
+            def sound(c, known=known):
+                return known.get(c) or known.get(SPELL_CHARACTERS.get(c))
+            heard = sorted(p for p in pairs if sound(p[0]) and sound(p[1]))
+            alike = [a + b for a, b in heard if place.get(sound(a)[0], sound(a)[0]) == place.get(sound(b)[0], sound(b)[0])]
+            report(f"{kind}, {dialect}", heard, lambda c: place.get(sound(c)[0], sound(c)[0]),
+                   lambda c: sound(c)[-1] if sound(c)[-1] in "ŋnmtkpʔh" else "open", " ".join(alike[:14]) if kind == "spells" else "")
+    for name, lines in voynich().items():
+        pairs = sorted(exchanges(lines, 1, 1))
+        report(f"Voynich, {name}", pairs, lambda w: w[0], lambda w: w[-1], "frame of one word on each side")
+        found, chance = exchanges_with_rules_held(lines)
+        print(f"{'   joining rules held':34} same start {found[0]:4.0%} (chance {chance[0]:4.0%})  same ending {found[1]:4.0%} (chance {chance[1]:4.0%})")
+
+
 def main():
+    if "--spelling" in sys.argv:
+        return spelling()
     if "--values" in sys.argv:
         return values()
     if "--names" in sys.argv:

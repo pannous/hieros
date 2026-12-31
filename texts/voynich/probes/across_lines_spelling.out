@@ -1,0 +1,19 @@
+spells, Min (Taiwan)                   58 exchanges  same start  36% (chance  14%)  same ending  36% (chance  38%)   三身 伽迦 你唎 吉羯 嚧盧 多帝 多騰 夜耶 夜野 娑寫 娑悉 娑薩 婆波 婆般
+spells, Wu (Shanghai)                  59 exchanges  same start  42% (chance  22%)  same ending  49% (chance  50%)   三身 什薩 伽迦 佛婆 佛皤 嚧盧 多帝 多騰 夜耶 夜野 奴尼 娑寫 娑悉 娑薩
+spells, Hakka (Meixian, 1900s)         75 exchanges  same start  43% (chance  18%)  same ending  47% (chance  45%)   三身 什薩 伽迦 佛婆 佛皤 兔菟 勃毗 吉羯 嚧盧 多帝 多騰 夜耶 夜野 奴尼
+spells, Cantonese                      75 exchanges  same start  43% (chance  16%)  same ending  47% (chance  45%)   三身 什參 什薩 伽迦 佛婆 佛皤 兔菟 勃毗 吉羯 商斫 嚧盧 多帝 多騰 夜耶
+spells, Tang                           75 exchanges  same start  44% (chance  18%)  same ending  56% (chance  51%)   三身 伽迦 佛婆 佛皤 兔菟 勃毗 吉羯 嚧盧 多帝 多騰 夜耶 奴尼 娑寫 娑悉
+medical, Min (Taiwan)                8212 exchanges  same start  17% (chance  16%)  same ending  27% (chance  27%)   
+medical, Wu (Shanghai)               8562 exchanges  same start  20% (chance  20%)  same ending  40% (chance  40%)   
+medical, Hakka (Meixian, 1900s)      8706 exchanges  same start  18% (chance  18%)  same ending  27% (chance  27%)   
+medical, Cantonese                   8982 exchanges  same start  19% (chance  19%)  same ending  27% (chance  27%)   
+medical, Tang                        8888 exchanges  same start  16% (chance  16%)  same ending  30% (chance  29%)   
+sutras, Min (Taiwan)                  117 exchanges  same start  21% (chance  16%)  same ending  23% (chance  21%)   
+sutras, Wu (Shanghai)                 121 exchanges  same start  21% (chance  20%)  same ending  38% (chance  35%)   
+sutras, Hakka (Meixian, 1900s)        116 exchanges  same start  20% (chance  19%)  same ending  22% (chance  23%)   
+sutras, Cantonese                     122 exchanges  same start  24% (chance  22%)  same ending  25% (chance  22%)   
+sutras, Tang                          122 exchanges  same start  16% (chance  15%)  same ending  30% (chance  27%)   
+Voynich, Currier A                   1137 exchanges  same start  14% (chance   7%)  same ending  25% (chance  23%)   frame of one word on each side
+   joining rules held              same start  14% (chance  12%)  same ending  25% (chance  24%)
+Voynich, Currier B                   3353 exchanges  same start  20% (chance  11%)  same ending  36% (chance  27%)   frame of one word on each side
+   joining rules held              same start  22% (chance  21%)  same ending  39% (chance  37%)

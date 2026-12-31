@@ -133,6 +133,24 @@ Every ending and start of the Voynich was given a place in the mouth so that its
 - Against: two words out of about fifty vary; most words are written the same way each time (娑婆訶 14 times, 摩訶, 悉陀夜). A pattern seen by eye, not counted against chance.  
 - For the counts above: the spell texts hold some lines of plain Chinese (the translation beside 大悲咒, the opening verses of 楞嚴咒). That can only make the spells' link look weaker.  
 
+## Words exchanged in the same frame: the spells keep the start, the Voynich only follows its joining rules (night shift, 2026-12-31, probes/across_lines.py --spelling)  
+Two places with the same neighbours but another word in the middle (爍皤囉 / 室皤囉). How often do the two words share the start, how often the ending? Spells = 大悲咒, 楞嚴咒, 往生咒.  
+
+| text | exchanges | same start (chance) | same ending (chance) |  
+|---|---|---|---|  
+| spells, Tang | 75 | 44 % (18) | 56 % (51) |  
+| spells, Cantonese / Hakka | 75 | 43 % (16) / 43 % (18) | 47 % (45) / 47 % (45) |  
+| spells, Wu / Min | 59 / 58 | 42 % (22) / 36 % (14) | 49 % (50) / 36 % (38) |  
+| medical books, five dialects | 8212 to 8982 | 16 to 20 % (the same) | 27 to 40 % (the same) |  
+| Voynich A | 1137 | 14 % (7) | 25 % (23) |  
+| Voynich B | 3353 | 20 % (11) | 36 % (27) |  
+| Voynich A, joining rules held | | 14 % (12) | 25 % (24) |  
+| Voynich B, joining rules held | | 22 % (21) | 39 % (37) |  
+
+- (C) In the spells the start of the syllable stays more than twice as often as by chance (Wu just under), the ending is free: the 大悲咒 table above holds for the long spell too. Plain medical Chinese shows nothing of the kind.  
+- (C) The Voynich looked the same at first, but the surplus is the joining rules: against words from other frames with the same two touching signs almost nothing is left. **No sign that exchanged Voynich words are one word in several spellings.**  
+- Limits: only 58 to 75 exchanges in the spells, some of them different words or two versions of one text; the rules were not held there (too few). The spells are compared by the class of the first consonant, the Voynich by the first sign.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  
