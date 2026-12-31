@@ -432,3 +432,15 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 - The "2" of this row is an ordinary l 󿐚, only faint (user and C, 2026-12-31): with more contrast the loop shows at the upper left (probes/data/f57v_plus_contrast.png). The earlier doubt, a cross without a loop, is gone; the row 1 5 2 4 8 stands as read.  
 - (C) 153 needs aiin = 30, while the doubling row wants aiin = 32. With 32 the sum is 153 only if the last three signs are dropped and one l counts 20. The two readings do not hold together without such a change.  
 - (U) So the row is a good candidate, not a fact.  
+
+## The weight signs are the word endings of the text (C, 2026-12-31, probes/weight_ring.py endings, wheels)  
+User's question: put the ring numbers into the text, for example on the month page, and look by eye.  
+- (C) **l 󿐚 r 󿐃 m 󿐄 aiin 󿐐󿐀󿐀󿐁, the weights 2 4 8 (32) of the inner row, are the four signs that close a word after a 󿐐 or o 󿐔.** 91 % of all a 󿐐 inside words go on with l, r, m or strokes with n; 46 % of all words end this way (aiin, ol, ar, or, al, ain, am …).  
+  - The four stand side by side in 1 of 36 stirred rows, right at places 3 to 6 in 1 of 500. Seen after looking, so the true chance is higher.  
+  - So the start of the inner row has a second explanation without weights: a table of endings.  
+- (C) **Place 2 decides: v 󿐛 or a 󿐐?** ZL gives [v:a], the v101 transcription a. If it is a, the row opens o a · l r m aiin: the two openers, then their four endings (1 in 5,000 stirred rows).  
+  - By eye undecided (probes/data/f57v_v_or_a.png; first the sign, then three a's of the same page, last two v's of the outer ring). For a: a round top and a curled left foot, and a's on this page are open below too. For v: the legs spread wide and the right leg is thick, as in the outer v's.  
+  - What a would cost: the 5 disappears, so 1 2 4 8 stand closer together, but the sum 153 is lost (148 + a with aiin = 30; 150 + a with aiin = 32).  
+- (C) **Month page f67r1 with the numbers put in: nothing to see.** Sums (a = 2, e left out) in ring order 34 35 38 55 51 36 56 39 41 27 41 28; other values for a and e do not help. No steps, no month lengths, no common total. The same for f67r2, f67v1, f67v2 and the star wheels.  
+  - f67v1 starts 31 30 (damamm, dairkal) and goes on 33 40 33 84: luck.  
+- Zodiac labels as numbers failed before (weakened_ideas.md).  

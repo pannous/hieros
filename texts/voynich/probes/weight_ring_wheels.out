@@ -1,0 +1,145 @@
+label: ring numbers (a = 2, e left out); sums with a, e = (2, 0), (0, 0), (1, 1), (0, 16)
+f67r1 R  8 otaldy: 1 11 2 2 3 15; 34 32 33 32
+f67r1 R  9 otoky: 1 11 1 7 15; 35 35 35 35
+f67r1 R 10 seeaiir: 12 2 10 10 4; 38 36 39 68
+f67r1 R 11 ykees ary: 15 7 12 2 4 15; 55 53 56 85
+f67r1 R 12 sosaiir: 12 1 12 2 10 10 4; 51 49 50 49
+f67r1 R 13 oteey dar: 1 11 15 3 2 4; 36 34 37 66
+f67r1 R 14 yto daiir: 15 11 1 3 2 10 10 4; 56 54 55 54
+f67r1 R 15 sheosam: 16 1 12 2 8; 39 37 39 53
+f67r1 R 16 ykeeody: 15 7 1 3 15; 41 41 43 73
+f67r1 R 17 okeol sal: 1 7 1 2 12 2 2; 27 25 27 41
+f67r1 R 18 okeey sar: 1 7 15 12 2 4; 41 39 42 71
+f67r1 R 19 dalary: 3 2 2 2 4 15; 28 24 26 24
+f67r2 L  1 ykshy s aram: 15 7 16 15 12 2 4 2 8; 81 77 79 77
+f67r2 L  2 ykecho ols eesydy: 15 7 16 1 1 2 12 12 15 3 15; 99 99 102 147
+f67r2 L  3 cey shs okar: 16 15 16 12 1 7 2 4; 73 71 73 87
+f67r2 L  4 shekchy sykos: 16 7 16 15 12 15 7 1 12; 101 101 102 117
+f67r2 L  5 ykeody okchy: 15 7 1 3 15 1 7 16 15; 80 80 81 96
+f67r2 L  6 dchetay: 3 16 11 2 15; 47 45 47 61
+f67r2 L  7 ykchy kchey ykchys: 15 7 16 15 7 16 15 15 7 16 15 12; 156 156 157 172
+f67r2 L  8 chkchdar: 16 7 16 3 2 4; 48 46 47 46
+f67r2 L  9 ykar ykaly: 15 7 2 4 15 7 2 2 15; 69 65 67 65
+f67r2 L 10 lkshy kchy okar: 2 7 16 15 7 16 15 1 7 2 4; 92 90 91 90
+f67r2 L 11 chky chykchs chy: 16 7 15 16 15 7 16 12 16 15; 135 135 135 135
+f67r2 L 12 ykees ykchos: 15 7 12 15 7 16 1 12; 85 85 87 117
+f67r2 L 15 dolchsody: 3 1 2 16 12 1 3 15; 53 53 53 53
+f67r2 L 22 okal: 1 7 2 2; 12 10 11 10
+f67r2 L 28 okain am: 1 7 2 10 10 2 8; 40 36 38 36
+f67r2 L 31 opcholdy: 1 9 16 1 2 3 15; 47 47 47 47
+f67r2 L 34 ofar oeoldan: 1 9 2 4 1 1 2 3 2 10; 35 31 34 47
+f67r2 L 37 ytoaiin: 15 11 1 2 10 10 10; 59 57 58 57
+f67r2 L 47 yfain: 15 9 2 10 10; 46 44 45 44
+f67r2 L 52 qotoear: 17 1 11 1 2 4; 36 34 36 50
+f67r2 L 53 dchdar: 3 16 3 2 4; 28 26 27 26
+f67r2 L 54 y saldal: 15 12 2 2 3 2 2; 38 34 36 34
+f67r2 L 55 ytodal: 15 11 1 3 2 2; 34 32 33 32
+f67r2 L 56 tol daiin: 11 1 2 3 2 10 10 10; 49 47 48 47
+f67r2 L 57 otar dy: 1 11 2 4 3 15; 36 34 35 34
+f67r2 L 58 cho dal g: 16 1 3 2 2; 24 22 23 22
+f67r2 L 59 ytchodly: 15 11 16 1 3 2 15; 63 63 63 63
+f67r2 L 60 octhys: 1 16 11 15 12; 55 55 55 55
+f67r2 L 61 ytokar: 15 11 1 7 2 4; 40 38 39 38
+f67r2 L 62 otolor: 1 11 1 2 1 4; 20 20 20 20
+f67r2 L 63 okodar: 1 7 1 3 2 4; 18 16 17 16
+f67r2 L 64 s air: 12 2 10 4; 28 26 27 26
+f67r2 L 65 soear: 12 1 2 4; 19 17 19 33
+f67r2 L 66 cpheey: 16 9 15; 40 40 42 72
+f67r2 L 67 okodar: 1 7 1 3 2 4; 18 16 17 16
+f67r2 L 68 oepchod: 1 9 16 1 3; 30 30 31 46
+f67r2 L 69 s acthhy: 12 2 16 11 15; 56 54 55 54
+f67r2 L 70 osar: 1 12 2 4; 19 17 18 17
+f67r2 L 71 oran: 1 4 2 10; 17 15 16 15
+f67v2 L  1 otchdy: 1 11 16 3 15; 46 46 46 46
+f67v2 L  2 otararain: 1 11 2 4 2 4 2 10 10; 46 40 43 40
+f67v2 R 11 dcheeor ochepalain: 3 16 1 4 1 16 9 2 2 2 10 10; 76 72 77 120
+f67v2 R 12 oeolales aisar: 1 1 2 2 2 12 2 10 12 2 4; 50 44 49 76
+f67v2 R 13 okydseog oeepoaly: 1 7 15 3 12 1 1 9 1 2 2 15; 69 67 71 115
+f67v2 R 14 or ykaly char: 1 4 15 7 2 2 15 16 2 4; 68 64 66 64
+f67v2 R 15 o chekais okolaim: 1 16 7 2 10 12 1 7 1 2 2 10 8; 79 75 78 91
+f67v2 R 16 okar alet olkao: 1 7 2 4 2 2 11 1 2 7 2 1; 42 36 40 52
+f67v2 R 17 qokoaiin ocfhhy: 17 1 7 1 2 10 10 10 1 16 9 15; 99 97 98 97
+f67v2 R 18 okeeey oekchdy: 1 7 15 1 7 16 3 15; 65 65 69 129
+f67v2 L 19 soaiin dalam: 12 1 2 10 10 10 3 2 2 2 8; 62 56 59 56
+f67v2 L 20 sary okoral: 12 2 4 15 1 7 1 4 2 2; 50 46 48 46
+f67v2 L 21 oko: 1 7 1; 9 9 9 9
+f67v2 L 22 okchos am: 1 7 16 1 12 2 8; 47 45 46 45
+f67v1 L  1 damamm: 3 2 8 2 8 8; 31 27 29 27
+f67v1 L  2 dairkal: 3 2 10 4 7 2 2; 30 26 28 26
+f67v1 L  3 okal ary: 1 7 2 2 2 4 15; 33 29 31 29
+f67v1 L  4 dar echkalal: 3 2 4 16 7 2 2 2 2; 40 34 38 50
+f67v1 L  5 okol aldy: 1 7 1 2 2 2 3 15; 33 31 32 31
+f67v1 L  6 dchesykchy: 3 16 12 15 7 16 15; 84 84 85 100
+f67v1 L  7 ykeodar: 15 7 1 3 2 4; 32 30 32 46
+f67v1 L  8 deeeoskol: 3 1 12 7 1 2; 26 26 29 74
+f67v1 L  9 ockhosam: 1 16 7 1 12 2 8; 47 45 46 45
+f67v1 L 10 kochardy: 7 1 16 2 4 3 15; 48 46 47 46
+f67v1 L 11 ochodare: 1 16 1 3 2 4; 27 25 27 41
+f67v1 L 12 ols aiiny: 1 2 12 2 10 10 10 15; 62 60 61 60
+f67v1 R 13 otorkeol orsheey dary: 1 11 1 4 7 1 2 1 4 16 15 3 2 4 15; 87 85 89 133
+f67v1 R 14 okechey cheody cheky: 1 7 16 15 16 1 3 15 16 7 15; 112 112 116 176
+f67v1 R 15 otechodor odcheey: 1 11 16 1 3 1 4 1 3 16 15; 72 72 75 120
+f67v1 R 16 chockhey chockhy: 16 1 16 7 15 16 1 16 7 15; 110 110 111 126
+f67v1 R 17 yteeey keeochy dair ockey: 15 11 15 7 1 16 15 3 2 10 4 1 16 7 15; 138 136 143 232
+f67v1 R 18 keechey chy koldy: 7 16 15 16 15 7 1 2 3 15; 97 97 100 145
+f67v1 R 19 pchodaiin otch oekeey dy: 9 16 1 3 2 10 10 10 1 11 16 1 7 15 3 15; 130 128 132 176
+f67v1 R 20 dcheeos qokeeeody eeis olcheeg: 3 16 1 12 17 1 7 1 3 15 10 12 1 2 16; 117 117 126 261
+f67v1 R 21 ykeeo cheo daiin ypcheg oty: 15 7 1 16 1 3 2 10 10 10 15 9 16 1 11 15; 142 140 145 204
+f67v1 R 22 opcheey chso cheey chedaly: 1 9 16 15 16 12 1 16 15 16 3 2 2 15; 139 137 143 217
+f67v1 R 23 ykeeey qokeey olokeey s: 15 7 15 17 1 7 15 1 2 1 7 15 12; 115 115 122 227
+f67v1 R 24 osheey keeody cheedals: 1 16 15 7 1 3 15 16 3 2 2 12; 93 91 98 187
+f67v1 R 25 okar shey qokcheor daiiin: 1 7 2 4 16 15 17 1 7 16 1 4 3 2 10 10 10 10; 136 132 136 164
+f67v1 R 26 oeees otechy o keey: 1 12 1 11 16 15 1 7 15; 79 79 85 175
+f67v1 R 27 okeeodaiin saii dairal: 1 7 1 3 2 10 10 10 12 2 10 10 3 2 10 4 2 2; 101 93 99 125
+f67v1 R 28 oksheeody or aral: 1 7 16 1 3 15 1 4 2 4 2 2; 58 54 58 86
+f67v1 R 29 olar aroky: 1 2 2 4 2 4 1 7 15; 38 34 36 34
+f68r3 R  2 toees ykeo she qokolchey qokchdy: 11 1 12 15 7 1 16 17 1 7 1 2 16 15 17 1 7 16 3 15; 181 181 186 261
+f68r3 R  3 tochedy chocphy qokchdy dyl okald: 11 1 16 3 15 16 1 16 9 15 17 1 7 16 3 15 3 15 2 1 7 2 2 3; 197 195 197 211
+f68r3 R  4 dchy kchy daiir chok ockhydar: 3 16 15 7 16 15 3 2 10 10 4 16 1 7 1 16 7 15 3 2 4; 173 169 171 169
+f68r3 R  5 qokol chdchol qoteey che kechy okchdy: 17 1 7 1 2 16 3 16 1 2 17 1 11 15 16 7 16 15 1 7 16 3 15; 206 206 210 270
+f68r3 R  6 dchokchy chhy okey oteos okolshy: 3 16 1 7 16 15 16 15 1 7 15 1 11 1 12 1 7 1 2 16 15; 179 179 181 211
+f68r3 R  7 pchody qokchy dshol dcy o tgolg: 9 16 1 3 15 17 1 7 16 15 3 16 1 2 3 16 15 1 11 1 2; 171 171 171 171
+f68r3 R  8 keeoty oteey daiin dcheeody oteey: 7 1 11 15 1 11 15 3 2 10 10 10 3 16 1 3 15 1 11 15; 161 159 168 287
+f68r3 R  9 dchey qokeey dcheey daiir otchal: 3 16 15 17 1 7 15 3 16 15 3 2 10 10 4 1 11 16 2 2; 169 165 172 245
+f68r3 L 10 dchol day: 3 16 1 2 3 2 15; 42 40 41 40
+f68r3 L 11 doaro: 3 1 2 4 1; 11 9 10 9
+f68r3 L 12 oalcheol: 1 2 2 16 1 2; 24 22 24 38
+f68r3 L 13 okos: 1 7 1 12; 21 21 21 21
+f68r3 L 14 otary: 1 11 2 4 15; 33 31 32 31
+f68r3 L 15 chky oky: 16 7 15 1 7 15; 61 61 61 61
+f68r3 L 16 e cphy: 16 9 15; 40 40 41 56
+f68r3 L 17 okolchy: 1 7 1 2 16 15; 42 42 42 42
+f68r3 L 18 o cthyd: 1 16 11 15 3; 46 46 46 46
+f68r3 L 19 otydg: 1 11 15 3; 30 30 30 30
+f68r3 L 20 darall: 3 2 4 2 2 2; 15 11 13 11
+f68r3 L 21 okchody: 1 7 16 1 3 15; 43 43 43 43
+f68v3 R  6 ocheal qoeey keody cheoky okeey chody dy otem: 1 16 2 2 17 1 15 7 1 3 15 16 1 7 15 1 7 15 16 1 3 15 3 15 1 11 8; 215 213 222 341
+f68v3 R  7 r al chdail schekol okeody: 4 2 2 16 3 2 10 2 12 16 7 1 2 1 7 1 3 15; 106 102 106 134
+f68v3 R  8 okeol cheody qoekeey ocheky eeody okchdy oko okos: 1 7 1 2 16 1 3 15 17 1 7 15 1 16 7 15 1 3 15 1 7 16 3 15 1 7 1 1 7 1 12; 216 216 224 344
+f68v3 R  9 shoekechy sheky okolchey okolmom: 16 1 7 16 15 16 7 15 1 7 1 2 16 15 1 7 1 2 8 1 8; 163 163 167 227
+f68v3 R 10 qokeody okeey chekchy chckhy okal ody chedy: 17 1 7 1 3 15 1 7 15 16 7 16 15 16 16 7 15 1 7 2 2 1 3 15 16 3 15; 240 238 244 318
+f68v3 R 11 ycheeo key qokal okeeg: 15 16 1 7 15 17 1 7 2 2 1 7; 91 89 95 169
+f68v3 R 12 ochey chekchy dkeeeg cheekey teokechey saiir: 1 16 15 16 7 16 15 3 7 16 7 15 11 1 7 16 15 12 2 10 10 4; 222 220 232 396
+f68v3 R 13 ydaiil ol chek okchyd: 15 3 2 10 10 2 1 2 16 7 1 7 16 15 3; 110 108 110 124
+f68v3 L 15 otodol: 1 11 1 3 1 2; 19 19 19 19
+f68v3 L 16 opcholdg: 1 9 16 1 2 3; 32 32 32 32
+f68v2 R  7 otey dalar: 1 11 15 3 2 2 2 4; 40 36 39 52
+f68v2 R  8 otosey sary: 1 11 1 12 15 12 2 4 15; 73 71 73 87
+f68v2 R  9 yshesas ar shy: 15 16 12 2 12 2 4 16 15; 94 90 93 106
+f68v2 R 10 socths chety: 12 1 16 11 12 16 11 15; 94 94 95 110
+f68v2 R 11 oteoys orasaly: 1 11 1 15 12 1 4 2 12 2 2 15; 78 74 77 90
+f68v2 R 12 yteody chetey: 15 11 1 3 15 16 11 15; 87 87 90 135
+f68v2 R 13 oteeos alamchy: 1 11 1 12 2 2 2 8 16 15; 70 66 70 98
+f68v2 R 14 otchdy chetal: 1 11 16 3 15 16 11 2 2; 77 75 77 91
+f68v2 R 15 adairchdy aiin: 2 3 2 10 4 16 3 15 2 10 10 10; 87 81 84 81
+f68v2 R 16 dchedal daiin: 3 16 3 2 2 3 2 10 10 10; 61 57 60 73
+f68v2 R 17 ykeeepol ypchy: 15 7 9 1 2 15 9 16 15; 89 89 92 137
+f68v2 R 18 choteey dary: 16 1 11 15 3 2 4 15; 67 65 68 97
+f68v1 R  3 dair apeeety dy: 3 2 10 4 2 9 11 15 3 15; 74 70 75 118
+f68v1 R  4 sair aroyser: 12 2 10 4 2 4 1 15 12 4; 66 62 65 78
+f68v1 R  5 oteeor arany: 1 11 1 4 2 4 2 10 15; 50 46 50 78
+f68v1 R  6 okechdaral: 1 7 16 3 2 4 2 2; 37 33 36 49
+f68v1 R  7 otol ches otaly: 1 11 1 2 16 12 1 11 2 2 15; 74 72 74 88
+f68v1 R  8 okeey chek chekeys: 1 7 15 16 7 16 7 15 12; 96 96 101 176
+f68v1 R  9 dar shes shokey: 3 2 4 16 12 16 1 7 15; 76 74 77 106
+f68v1 R 10 oteodain sam: 1 11 1 3 2 10 10 12 2 8; 60 56 59 72

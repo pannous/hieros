@@ -320,3 +320,41 @@ User's choice "Words on the same page". Clumping: how unevenly a word is spread 
 - (C) **The page does tell something, unlike the order.** In B a part stays when the page's endings and openings are given; it is about as much as in 本草, less than in the other two books.  
 - What gathers most in B: qokeey 27 times on f103r, qokain 26 on f80r and 24 on f111v, qokaiin 13 on f77r, okedy 16 on f108r and 14 on f84v, qol 12 on f75v and f78v.  
 - (C) But the words that go together are **alike in form**: okedy okeedy, okedy qokey, shedy shey, qokedy qokey, qokeedy qokeey. In 黃帝內經 they belong together by meaning: 陰 陽 (jam joeŋ), 寒 熱 (hon jit), 岐伯 曰 (keibaak jyut). A subject would do the second; the first looks like a habit of the page (page_habit.md).  
+
+### Reading down and in other orders (2026-12-31, probes/pair_attraction.py --down → pair_attraction_down.out)  
+User's choice "Read down the page". Common words compared at every distance from 2 to 60 words, and with the word at the same place in the lines below.  
+- (C) **No other reading order shows up.** Voynich B stays at 0.5 to 1.6 at all distances, dealt pages at 0.5 to 1.3. Same place in the lines below: 0.8 to 1.4, once 1.8 six lines down.  
+- Chinese by ear keeps traces up to about 20 words on.  
+
+### One sign per word (2026-12-31, probes/pair_attraction.py --one-sign → pair_attraction_one_sign.out)  
+User's choice. Does one part of each word form its own row? Thousandths of a bit above the same line in other orders.  
+
+| | next word | two on | three on |  
+|---|---|---|---|  
+| Voynich B, first sign | 58 | 10 | 0 |  
+| Voynich B, ending | 44 | 6 | 0 |  
+| Voynich B, a 󿐐 or o 󿐔 | 10 | 5 | 1 |  
+| Voynich B, ch 󿐌󿐏 or sh 󿐊󿐏 | 2 | 4 | 3 |  
+| 黃帝內經 by ear, rime | 171 | 55 | 28 |  
+| 黃帝內經 by ear, first consonant | 33 | 12 | 7 |  
+
+- (C) **No part is a running row of letters.** A small trace lasts two words, then it is gone; only ch or sh keeps a little.  
+
+### A word as a code number of up to three digits (2026-12-31, probes/pair_attraction.py --places → pair_attraction_places.out)  
+User's question: is there a reason to say that a word is 1, 2 or 3 digits? One digit = 3.3 bits.  
+
+| | bits | digits' worth |  
+|---|---|---|  
+| all words | 10.2 | 3.1 |  
+| inside the lines | 9.4 | 2.8 |  
+| inside, loosely spelled | 8.1 | 2.5 |  
+
+| place, inside the lines | digits' worth | values that cover 95 % | digit place |  
+|---|---|---|---|  
+| front mark (none, o, qo, y) | 0.4 | 3 | 1.0, 10 |  
+| middle | 1.7 | 385 | 1.0, 10 |  
+| ending | 1.3 | 17 | 1.0, 10 |  
+
+- (C) The size fits three digits; that is an upper limit and says nothing about how it is written.  
+- (C) The three places are not three equal digits. Front and ending are free of each other as in a code (0.08 bits), front and middle (0.56) and middle and ending (1.28; 0.42 by chance) are not.  
+- Agrees with "One decimal digit per word slot" in weakened_ideas.md, which cut the word finer.  

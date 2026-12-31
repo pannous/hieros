@@ -1,0 +1,12 @@
+                                            bits  digits    front: bits, values        middle        ending   shared bits: front-middle, middle-ending, front-ending (by chance)    parts free: sum of bits - bits
+Voynich                                    10.22    3.08       1.50     3    6.54  1082    4.21    18      0.54 (0.14)  1.34 (0.51)  0.06 (0.00)      2.03
+Voynich, inside the lines                   9.43    2.84       1.48     3    5.76   385    4.17    17      0.56 (0.11)  1.28 (0.42)  0.08 (0.00)      1.98
+the same, loosely spelled                   8.14    2.45       1.26     3    4.94   176    3.72    14      0.56 (0.07)  1.12 (0.25)  0.05 (0.00)      1.78
+inside the lines, Currier A                 9.03    2.72       1.27     3    5.92   400    3.88    16      0.52 (0.17)  1.38 (0.64)  0.06 (0.01)      2.04
+inside the lines, Currier B                 8.99    2.71       1.54     3    5.39   249    4.10    17      0.59 (0.11)  1.30 (0.40)  0.08 (0.01)      2.04
+numbers 000 to 999, all alike               9.93    2.99       3.32    10    3.32    10    3.32    10      0.00 (0.00)  0.00 (0.00)  0.00 (0.00)      0.03
+the same, small numbers commoner (1/n)      7.47    2.25       1.78     7    2.75     9    3.23    10      0.17 (0.00)  0.08 (0.00)  0.03 (0.00)      0.29
+code numbers for words, shuffled (1/n)      7.47    2.25       3.14    10    3.15    10    3.19     9      0.49 (0.00)  0.57 (0.00)  0.63 (0.00)      2.02
+front: none 61%, o 20%, qo 16%, y 3%
+middle: k 15%, none 13%, ch 9%, t 7%, d 6%, sh 5%, lk 2%, kch 2%, che 2%, tch 1%, cth 1%, lch 1%, l 1%, s 1%, ke 1%, she 1%, chckh 1%, ckh 1%, r 1%, cho 1%, ched 1%, lsh 1%, kee 1%, cheo 0%
+ending: y 11%, aiin 10%, edy 9%, ol 8%, ar 7%, ey 6%, dy 6%, al 6%, eey 5%, ain 5%, or 4%, eedy 4%, l 4%, s 3%, o 3%, none 3%, r 2%, air 1%, am 1%, eeey 1%, iin 0%, aiiin 0%, an 0%, m 0%

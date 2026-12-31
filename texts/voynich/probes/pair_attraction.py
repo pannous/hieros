@@ -39,6 +39,14 @@ INSIDE_OUT = Path(__file__).with_name("pair_attraction_inside.out")  # written b
 COMMON_OUT, TOP_COMMON = Path(__file__).with_name("pair_attraction_common.out"), 100  # written by --common
 DISTANT_OUT, FAR_REACH = Path(__file__).with_name("pair_attraction_distant.out"), 8  # written by --distant
 PAGES_OUT, PAGE_LEAST, PAGE_EXPECTED, CLASS_MOST = Path(__file__).with_name("pair_attraction_pages.out"), 60, 1, .8  # written by --pages: words a page needs, a word's expected places on it, a word's largest share of its class
+ONE_SIGN_OUT, SIGN_REACH = Path(__file__).with_name("pair_attraction_one_sign.out"), 5  # written by --one-sign
+TAKEN = {"front mark (qo, o, y)": lambda w: re.match(r"(qo|[oy](?=.)|)", w)[0], "first sign": lambda w: OPENING.match(w)[0], "first sign after the mark": lambda w: OPENING.match(re.sub(r"^(qo(?=.)|[oy](?=.))", "", w))[0],
+         "tall sign (k t p f)": lambda w: "".join(re.findall(r"[ktpf]", w))[:1], "ch or sh": lambda w: "".join(re.findall(r"[cs]h", w))[:2], "number of e": lambda w: w.count("e"), "number of i": lambda w: w.count("i"),
+         "vowel a or o": lambda w: "".join(re.findall(r"[ao]", w[1:]))[-1:], "last sign": lambda w: w[-1], "ending": lambda w: ENDING.search(w)[0], "length": len}
+SYLLABLE_PARTS = {"first consonant": lambda w: re.match(r"[^aeiouyøɐəɛɔœ]*", w)[0], "vowel": lambda w: "".join(re.findall(r"[aeiouyøɐəɛɔœ]+", w))[:1], "last sign": lambda w: w[-1], "rime": lambda w: re.sub(r"^[^aeiouyøɐəɛɔœ]*", "", w), "length": len}
+PLACES_OUT, DIGIT_BITS = Path(__file__).with_name("pair_attraction_places.out"), math.log2(10)  # written by --places
+WORD_PLACES = re.compile(r"(qo(?=.)|[oy](?=.)|)(.*?)(e*d?y|a?i*[nrlm]|o[lr]?|s|)$")  # front mark, middle, ending
+DOWN_OUT, DOWN_REACH = Path(__file__).with_name("pair_attraction_down.out"), 60  # written by --down
 RARE_OUT = Path(__file__).with_name("pair_attraction_rare_free.out")  # written by --rare-free
 STEADY_WORDS, RARE_SPELLINGS = (0, 30, 100, 300), (3, 6, 12, 25)  # so many commonest words keep one spelling, the others have so many
 NUMBERS_OUT = Path(__file__).with_name("pair_attraction_numbers.out")  # written by --numbers
@@ -691,6 +699,118 @@ def page_company():
     PAGES_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
+def informed(pairs):
+    """bits the first of a pair tells about the second"""
+    both, first, second, n = Counter(pairs), Counter(a for a, _ in pairs), Counter(b for _, b in pairs), len(pairs)
+    return sum(c / n * math.log2(c * n / first[a] / second[b]) for (a, b), c in both.items())
+
+
+def one_sign():
+    """one part of every word as a row of signs of its own: does it have an order, beyond the words that share a line? Against the same lines with their words in another order"""
+    rng = random.Random(SEED)
+    out = [f"thousandths of a bit one word's part tells about the same part of a later word, above {FREEDOM_DEALS} other orders of each line; z in brackets", f"{'':26}{'part':>28}" + "".join(f"{f'{d} on':>16}" for d in range(1, SIGN_REACH + 1))]
+    for name, texts in sources().items():
+        if "joined" in name:
+            continue
+        lines = [row for _, _, row in texts]
+        dealt = [[rng.sample(row, len(row)) for row in lines] for _ in range(FREEDOM_DEALS)]
+        for part, take in (TAKEN if name.startswith("Voynich") else SYLLABLE_PARTS).items():
+            taken = {w: take(w) for row in lines for w in row}
+            cells = []
+            for d in range(1, SIGN_REACH + 1):
+                def value(rows):
+                    return informed([(taken[a], taken[b]) for row in rows for a, b in zip(row, row[d:])])
+                chance = [value(rows) for rows in dealt]
+                mean = sum(chance) / len(chance)
+                off = (sum((c - mean) ** 2 for c in chance) / len(chance)) ** .5
+                cells.append(f"{1000 * (value(lines) - mean):7.1f} ({(value(lines) - mean) / off:5.1f})")
+            out.append(f"{name:26}{part:>28}" + "".join(f"{c:>16}" for c in cells))
+            print(out[-1], flush=True)
+    ONE_SIGN_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def down():
+    """the words in another reading order: every second, third … sixtieth word of a page, and the word at the same place one or more lines below"""
+    rng = random.Random(SEED)
+    out = [f"spread of found against expected among the {TOP_COMMON} commonest words, expected from the words of the same page; other order of the page's words in brackets; 1 = chance"]
+
+    def spread(joints, common):
+        groups = defaultdict(list)
+        for a, b, group in joints:
+            groups[group].append((a, b))
+        expected, found = Counter(), Counter((a, b) for a, b, _ in joints if a in common and b in common)
+        for rows in groups.values():
+            firsts, seconds = (Counter(w for w in side if w in common) for side in zip(*rows))
+            for a, n in firsts.items():
+                for b, m in seconds.items():
+                    expected[a, b] += n * m / len(rows)
+        likely = [p for p, e in expected.items() if e >= MIN_EXPECTED and p[0] != p[1]]
+        return sum((found[p] - expected[p]) ** 2 / expected[p] for p in likely) / max(len(likely), 1), len(likely)
+    for name, texts in sources().items():
+        if name == "Voynich A" or "joined twice" in name:
+            continue
+        pages = defaultdict(list)
+        for page, _, row in texts:
+            pages[page].append(row)
+        common = {w for w, _ in Counter(w for rows in pages.values() for row in rows for w in row).most_common(TOP_COMMON)}
+        mixed = {}
+        for page, rows in pages.items():
+            words = iter(rng.sample([w for row in rows for w in row], sum(map(len, rows))))
+            mixed[page] = [[next(words) for _ in row] for row in rows]
+
+        def apart(book, d):
+            return [(a, b, page) for page, rows in book.items() for words in [[w for row in rows for w in row]] for a, b in zip(words, words[d:])]
+
+        def below(book, d, from_end=False):
+            return [(a, b, page) for page, rows in book.items() for upper, lower in zip(rows, rows[d:]) for a, b in (zip(upper[::-1], lower[::-1]) if from_end else zip(upper, lower))]
+        values = {d: (*spread(apart(pages, d), common), spread(apart(mixed, d), common)[0]) for d in range(1, DOWN_REACH + 1)}
+        out.append(f"\n{name}, pairs judged {values[2][1]}\n  words on: " + "  ".join(f"{d}: {v:.2f} ({c:.2f})" for d, (v, _, c) in values.items()))
+        out.append("  same place, lines below, counted from the left: " + "  ".join(f"{d}: {spread(below(pages, d), common)[0]:.2f} ({spread(below(mixed, d), common)[0]:.2f})" for d in range(1, 7)))
+        out.append("  the same, counted from the right: " + "  ".join(f"{d}: {spread(below(pages, d, True), common)[0]:.2f} ({spread(below(mixed, d, True), common)[0]:.2f})" for d in range(1, 7)))
+        print("\n".join(out[-3:]), flush=True)
+    DOWN_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def places():
+    """a word as a code number: how many digits' worth is in it, how many values has each place, are the places free of each other? Beside numbers of three digits"""
+    rng = random.Random(SEED)
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    core = [t for t in toks if inner(t)]
+    texts = {"Voynich": [t.word for t in toks], "Voynich, inside the lines": [t.word for t in core], "the same, loosely spelled": [loose(t.word) for t in core],
+             **{f"inside the lines, Currier {x}": [t.word for t in core if t.L == x] for x in "AB"}}
+    rows = {name: [WORD_PLACES.match(w).groups() for w in words] for name, words in texts.items()}
+    size = len(core)
+    rows["numbers 000 to 999, all alike"] = [tuple(f"{rng.randrange(1000):03}") for _ in range(size)]
+    rows["the same, small numbers commoner (1/n)"] = [tuple(f"{n:03}") for n in rng.choices(range(1000), [1 / (n + 1) for n in range(1000)], k=size)]
+    order = rng.sample(range(1000), 1000)
+    rows["code numbers for words, shuffled (1/n)"] = [tuple(f"{order[n]:03}") for n in rng.choices(range(1000), [1 / (n + 1) for n in range(1000)], k=size)]
+
+    def bits(values):
+        counts = Counter(values)
+        return -sum(c / len(values) * math.log2(c / len(values)) for c in counts.values())
+
+    def values_for(values, part=.95):
+        reached, needed = 0, 0
+        for _, n in Counter(values).most_common():
+            reached, needed = reached + n, needed + 1
+            if reached >= part * len(values):
+                return needed
+    out = [f"{'':42}{'bits':>6}{'digits':>8}   {'front: bits, values':>20}{'middle':>14}{'ending':>14}   shared bits: front-middle, middle-ending, front-ending (by chance)    parts free: sum of bits - bits"]
+    for name, words in rows.items():
+        whole = bits(words)
+        parts = list(zip(*words))
+        shared = []
+        for a, b in ((0, 1), (1, 2), (0, 2)):
+            chance = informed(list(zip(parts[a], rng.sample(parts[b], len(parts[b])))))
+            shared.append(f"{informed(list(zip(parts[a], parts[b]))):.2f} ({chance:.2f})")
+        out.append(f"{name:42}{whole:6.2f}{whole / DIGIT_BITS:8.2f}   " + "".join(f"{bits(p):8.2f} {values_for(p):5}" for p in parts) + f"      {'  '.join(shared)}    {sum(map(bits, parts)) - whole:6.2f}")
+    for i, place in enumerate(("front", "middle", "ending")):
+        counts = Counter(row[i] or "none" for row in rows["Voynich, inside the lines"])
+        out.append(f"{place}: " + ", ".join(f"{v} {n / size:.0%}" for v, n in counts.most_common(24)))
+    PLACES_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+    print("\n".join(out))
+
+
 def freedom():
     """how many spellings must every word or syllable have before its fixed pairs vanish, and what do the word counts look like then?"""
     from ring_dot_vowels import german_words
@@ -755,6 +875,12 @@ def beyond_rules():
 
 
 if __name__ == "__main__":
+    if "--places" in sys.argv:
+        sys.exit(places())
+    if "--one-sign" in sys.argv:
+        sys.exit(one_sign())
+    if "--down" in sys.argv:
+        sys.exit(down())
     if "--distant" in sys.argv:
         sys.exit(distant())
     if "--pages" in sys.argv:
