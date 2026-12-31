@@ -1,0 +1,73 @@
+share of t among k and t
+  section, hand              all             o-            qo-             y-           bare         inside   front marks mixed as in the whole book
+  A 4               40 % of  403   48 % of  166   13 % of   23   37 % of   51   40 % of   35   36 % of  128   34 %
+  B 2               31 % of 2990   48 % of  599   20 % of 1266   39 % of   67   52 % of  255   28 % of  803   35 %
+  C 2               64 % of  245   86 % of   73   48 % of   56   74 % of   42   78 % of   27   30 % of   47   59 %
+  C 4               43 % of  655   49 % of  349   32 % of   28   36 % of   69   55 % of   47   33 % of  162   40 %
+  H 1               52 % of 3276   52 % of  625   48 % of  521   53 % of  285   42 % of  624   59 % of 1221   52 %
+  H 2               29 % of 1064   30 % of  291   18 % of  175   40 % of  118   39 % of  184   23 % of  296   27 %
+  H 3               39 % of  315   49 % of   92   23 % of   62   45 % of   22   61 % of   54   24 % of   85   37 %
+  H 5               38 % of  317   51 % of   81   23 % of   48   45 % of   42   45 % of   49   29 % of   97   37 %
+  P 1               25 % of 1034   27 % of  318   12 % of  197   24 % of   72   35 % of  108   28 % of  339   25 %
+  S 3               35 % of 5323   51 % of 1610   26 % of 1494   45 % of  195   42 % of  616   22 % of 1408   35 %
+  S ?               37 % of  174   55 % of   22   39 % of   85   33 % of    3   27 % of   22   29 % of   42   39 %
+  T 2               41 % of  766   57 % of  195   27 % of  202   59 % of   90   48 % of   91   28 % of  188   41 %
+  T 5               30 % of  149   41 % of   27   26 % of   42    9 % of   11   39 % of   18   29 % of   51   32 %
+  Z 4               56 % of  709   61 % of  464   33 % of   12   35 % of   48   63 % of   41   47 % of  144   49 %
+
+zodiac words with the same rest as at least 5 words elsewhere: 434, with t 258, expected 194
+
+zodiac pages: circle text, labels
+  f70v2       81 % of   48    59 % of   27
+  f70v1       59 % of   27    73 % of   15
+  f71r        43 % of   49    83 % of   12
+  f71v        56 % of   41    75 % of    8
+  f72r1       52 % of   48    80 % of   10
+  f72r2       56 % of   43    33 % of   24
+  f72r3       51 % of   59    46 % of   13
+  f72v3       50 % of   46    44 % of   18
+  f72v2       54 % of   46    31 % of   16
+  f72v1       79 % of   38    41 % of   17
+  f73r        83 % of   24    40 % of   25
+  f73v        57 % of   37    22 % of   18
+
+zodiac rings (35): first half 65 % t, second half 53 %; as large a drop in stirred rings 0.003
+  f70v2  line   1  ktktttttttkkttkttttktt
+  f70v2  line  21  ttttttttttttkkk
+  f70v2  line  32  ttttttttttt
+  f70v1  line   1  tkttttkttttktktt
+  f70v1  line  12  ktkkkktkktt
+  f71r   line   1  kkkkkttttkkkkkktktttkkk
+  f71r   line  12  ttkttkttkktkkkkktt
+  f71r   line  18  ttktktkk
+  f71v   line   1  tttttkttkttktttk
+  f71v   line  12  tkkkttkttttkttk
+  f71v   line  18  kktkkkkktk
+  f72r1  line   1  ttttkkkkktkkkkttttkktk
+  f72r1  line  12  ttttkkttttttkktkktk
+  f72r1  line  18  kkktttk
+  f72r2  line   6  tkkkkktkkktttkktkkktt
+  f72r2  line  22  tttktktttktktttt
+  f72r2  line  32  tktttk
+  f72r3  line   1  kktkktttktktkkkkktkkkktt
+  f72r3  line  14  ttktktkttktkttttkttkkk
+  f72r3  line  26  ttkttttk
+  f72r3  line  34  ktktk
+  f72v3  line   1  ttttttkkkkkttkkkkttktttttk
+  f72v3  line  20  tttktkkkkkktttk
+  f72v3  line  33  kkkkt
+  f72v2  line   1  ttttttttktkkkkkkktkkkkk
+  f72v2  line  20  tttttkktttkktktt
+  f72v2  line  33  ttkttkk
+  f72v1  line   1  tttktttttttttktttttkk
+  f72v1  line  22  tttttkkkttt
+  f72v1  line  33  tktttt
+  f73r   line   5  ttttttttttttktk
+  f73r   line  22  tttktt
+  f73v   line   5  tkkttkkttkktktkttkk
+  f73v   line  22  tkttttttkktk
+  f73v   line  33  tktktt
+
+by line of the paragraph (paragraphs of 4 lines or more; 6 = this line and all later ones but the last)
+  Currier A: 1: 55 % of  536, 2: 42 % of  786, 3: 43 % of  760, 4: 41 % of  510, 5: 47 % of  380, 6: 45 % of  998, last: 37 % of  382
+  Currier B: 1: 40 % of 1150, 2: 33 % of 1459, 3: 33 % of 1426, 4: 34 % of  984, 5: 31 % of  648, 6: 31 % of 2137, last: 29 % of  732

@@ -31,6 +31,10 @@ SAMPLE_SIZE = 1867  # words with one f or p in paragraph text: every pair is als
 SAMPLES = 100
 SAMPLE_ROUNDS = 200
 CLEAR = 0.05
+ONE_TALL = re.compile(r"(q?o|y)?([^kt]*)([kt])([^kt]*)")  # front mark, rest before, the sign, rest after
+FRONTS = ("o", "qo", "y", "", "inside")
+FRONT_LEAST, RING_LEAST, PARAGRAPH_LINES, SHOWN_LINES = 5, 5, 4, 6
+T_OR_K_OUT = Path(__file__).with_name("gallows_frames_t_or_k.out")  # written by --t-or-k
 WORDS_OUT = Path(__file__).with_name("gallows_frames_words.out")  # written by --words
 
 
@@ -337,6 +341,78 @@ def paragraph_places():
     return out
 
 
+def t_share(rows):
+    return f"{100 * sum(r[1] for r in rows) / len(rows):3.0f} % of {len(rows):4}" if rows else f"{'-':>13}"
+
+
+def tall_rows():
+    """(token, is it t, front mark, word with the sign blanked) for every word with exactly one k or t"""
+    rows = []
+    for t in tokens():
+        if m := ONE_TALL.fullmatch(t.word):
+            front = "inside" if m[2] else m[1] or ""
+            rows.append((t, m[3] == "t", front, (m[1] or "") + m[2] + GAP + m[4]))
+    return rows
+
+
+def t_or_k():
+    """Share of t among k and t: by section and hand with the front mark held fixed, zodiac circle text against labels, down the rings, by line of the paragraph"""
+    rng, rows = random.Random(SEED), tall_rows()
+    book = Counter(r[2] for r in rows)
+    out = ["share of t among k and t", f"  {'section, hand':16}{'all':>14}" + "".join(f"{(f or 'bare') + ('-' if f in ('o', 'qo', 'y') else ''):>15}" for f in FRONTS) + "   front marks mixed as in the whole book"]
+    for kind in sorted({(r[0].I, r[0].H) for r in rows}):
+        here = [r for r in rows if (r[0].I, r[0].H) == kind]
+        if len(here) < 100:
+            continue
+        parts = {f: [r for r in here if r[2] == f] for f in FRONTS}
+        known = {f: sum(r[1] for r in p) / len(p) for f, p in parts.items() if len(p) >= FRONT_LEAST}
+        level = sum(book[f] * v for f, v in known.items()) / sum(book[f] for f in known)
+        out.append(f"  {' '.join(kind):16}{t_share(here):>14}" + "".join(f"{t_share(p):>15}" for p in parts.values()) + f"   {100 * level:.0f} %")
+    inside, outside = defaultdict(list), defaultdict(list)
+    for r in rows:
+        (inside if r[0].I == "Z" else outside)[r[3]].append(r[1])
+    both = [f for f in inside if len(outside[f]) >= FRONT_LEAST]
+    out += ["", f"zodiac words with the same rest as at least {FRONT_LEAST} words elsewhere: {sum(len(inside[f]) for f in both)}, with t {sum(sum(inside[f]) for f in both)}, "
+            f"expected {sum(len(inside[f]) * sum(outside[f]) / len(outside[f]) for f in both):.0f}", "", "zodiac pages: circle text, labels"]
+    zodiac = [r for r in rows if r[0].I == "Z"]
+    for page in dict.fromkeys(r[0].folio for r in zodiac):
+        out.append(f"  {page:8}" + "".join(f"{t_share([r for r in zodiac if r[0].folio == page and r[0].locus == c]):>16}" for c in "CL"))
+    rings = defaultdict(list)
+    for r in zodiac:
+        if r[0].locus == "C":
+            rings[r[0].folio, r[0].line].append(r[1])
+    rings = {k: v for k, v in rings.items() if len(v) >= RING_LEAST}
+
+    def halves(units):
+        first, second = [x for u in units for x in u[:len(u) // 2]], [x for u in units for x in u[(len(u) + 1) // 2:]]
+        return sum(first) / len(first), sum(second) / len(second)
+    a, b = halves(rings.values())
+    stirred = [halves([rng.sample(u, len(u)) for u in rings.values()]) for _ in range(ROUNDS)]
+    out += ["", f"zodiac rings ({len(rings)}): first half {100 * a:.0f} % t, second half {100 * b:.0f} %; as large a drop in stirred rings {sum(x - y >= a - b for x, y in stirred) / ROUNDS:.3f}"]
+    out += [f"  {page:6} line {line:3}  " + "".join("kt"[x] for x in u) for (page, line), u in rings.items()]
+    lines_of, number, start = {}, 0, None
+    for t in tokens():
+        if t.locus == "P":
+            if t.folio != start or (t.para_start and t.line_pos in ("first", "only")):
+                number, start = number + 1, t.folio
+            lines_of[t.folio, t.line] = number
+    paragraphs = defaultdict(list)
+    for (page, line), n in lines_of.items():
+        paragraphs[n].append((page, line))
+    place = {}
+    for lines in paragraphs.values():
+        if len(lines) >= PARAGRAPH_LINES:
+            place |= {line: "last" if i == len(lines) - 1 else str(min(i + 1, SHOWN_LINES)) for i, line in enumerate(lines)}
+    out += ["", f"by line of the paragraph (paragraphs of {PARAGRAPH_LINES} lines or more; {SHOWN_LINES} = this line and all later ones but the last)"]
+    for language in "AB":
+        counted = defaultdict(list)
+        for r in rows:
+            if r[0].locus == "P" and r[0].L == language and (r[0].folio, r[0].line) in place:
+                counted[place[r[0].folio, r[0].line]].append(r)
+        out.append(f"  Currier {language}: " + ", ".join(f"{k}: {t_share(v).strip()}" for k, v in sorted(counted.items())))
+    return out
+
+
 JOINING = "而以與及"
 JOIN_LEAST = 60        # places a word needs to be compared
 
@@ -639,6 +715,11 @@ def endings_and_o():
 
 
 def main():
+    if "--t-or-k" in sys.argv:
+        text = "\n".join(t_or_k())
+        T_OR_K_OUT.write_text(text + "\n", encoding="utf8")
+        print(text)
+        return
     if "--endings" in sys.argv:
         text = "\n".join(endings_and_o())
         ENDINGS_OUT.write_text(text + "\n", encoding="utf8")
