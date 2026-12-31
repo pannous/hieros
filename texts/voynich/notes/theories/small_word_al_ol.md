@@ -14,6 +14,17 @@ Spread of the choice over the neighbours, against the same words dealt again ins
 - (C) **l or r:** before a- it is r (l only 12 to 28 %), before k- it is l (93 to 100 %).  
 - (C) The two choices do not disturb each other: al and ol have the same words after them, al and ar the same words before them.  
 - Not a law: before o-, ch-, sh- and at the line end both l and r are common.  
+- **Not only in the small words (2026-12-31, probes/gallows_frames.py --endings → last lines of gallows_frames_endings.out).** All longer words on -al -ar -ol -or (qokal 󿐝󿐔󿐢󿐐󿐚, qokar 󿐝󿐔󿐢󿐐󿐃, dal, dar, chol, chor …), the choice dealt again among words with the same stem on the same page:  
+  | | sign before | sign after | place in line |  
+  |---|---|---|---|  
+  | B, 4,282 words | 0.83 (0.78) | **9.84** (0.000) | 1.07 (0.37) |  
+  | B, without joints that also occur as one word | 0.80 (0.81) | **7.69** (0.000) | 0.73 (0.56) |  
+  | A, 3,072 words | 1.65 (0.008) | **2.42** (0.000) | 3.85 (0.003) |  
+  | A, without such joints | 1.81 (0.004) | 1.42 (0.08) | 3.61 (0.004) |  
+
+  Share of -l in B by the start of the next word: a 14 %, y 42 %, o 45 % | sh 53, ch 55, line end 60, q 68, s 72, l 79, t 82, d 85, k 88 %. In A the same order, weaker: a 24, y 43, o 51 | sh 48, ch 53, line end 56, s 60, q 62, d 72, t 75, k 76 %.  
+- (C) **So -r stands before vowel signs (a, o, y), -l before the others.** One ending in two forms, at least in part. As a rule of sound it is what Korean does with its one liquid: r before a vowel, l before a consonant and at the end; and Korean writes the old Chinese -t as this sound (日 il, 月 wol, 一 il; general knowledge, not looked up). As a rule of writing it would be a letter that takes the form that joins best to the next sign.  
+- Not a law: before o half the words have -l.  
 - Other pairs do not split so cleanly: chedy/shedy differ by the sign after and by the place in the line, ain/aiin by the sign before.  
 
 ## What it does to ol = 浴 "bathe"  

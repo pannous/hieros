@@ -54,7 +54,7 @@ Real Chinese written by ear in a foreign alphabet, without tones: the situation 
   - The balance moves as in real books: -k for every -t 0.7 to 1.8 in Dunhuang readings; -l for every -r 1.2 in A, 2.0 in the baths, 1.0 in the stars, 0.6 in herbal B.  
   - **Against two separate sounds:** between al and ar, ol and or the next word chooses: r before a-, l before k- (small_word_al_ol.md). -t and -k are part of the word and do not do that.  
   - **Against stops at all:** -l and -r almost never follow e 󿐆 (under 1 %), while Chinese -t is common after e and i (一 日 七 必 結 節). The words with these vowels would have to be written differently.  
-  - Standing: -r = -t beside -l = -k is weakened; one merged stop written -l or -r by the next sound stays open and now has the right size.  
+  - Standing: -r = -t beside -l = -k is weakened; one merged stop written -l or -r by the next sound stays open and now has the right size; the rule holds in all words, -r before a, o, y and -l before the rest (small_word_al_ol.md).  
 
 ## Original spellings as varieties (2026-12-23)  
 User: "rather use original material with unknown phonetics" than reconstructions. So the Tibetan-letter table (Zhou & Xie, 1435 characters, the most-cited spelling each) and the Old-Uyghur-letter table (886 characters) are now varieties D and U in freq_candidates.py, read letter by letter (`letters()`):  

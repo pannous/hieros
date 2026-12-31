@@ -1316,5 +1316,5 @@ Weakened: ZL alone reads it; on the scan it is probably a worn o 󿐔. With it t
 
 ## -r as old -t and -l as old -k, two separate stops (2026-12-31, night shift)  
 Test and numbers: dunhuang.md → New idea. The size fits (-l + -r 21.6 % of syllables, stops 15 to 21 % in the medical books) and the vowels lean the right way (+0.2), but the next word chooses between l 󿐚 and r 󿐃 (r before a-, l before k-), and neither follows e 󿐆.  
-Revives if: the choice by the next word turns out to be limited to the small words al ar ol or.  
+Revives if: the choice by the next word turns out to be limited to the small words al ar ol or. Checked the same day: it is not, all longer words do it too (small_word_al_ol.md), so the idea stays weakened.  
 Not weakened: -l and -r as one merged stop.  

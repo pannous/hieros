@@ -7,3 +7,4 @@
 - o before l follows the word before (after -n, -r written, after -y dropped): is o a helping vowel, and is -y then a vowel? (notes/theories/o_joins_words.md)  
 - are -edy, -eedy and -ody one ending in several spellings? (after k, t: e or ee; after ch, sh: e; -ody instead of -edy in pharma and herbal)  
 - the link stops at the end of a verse line in medieval verse too (theories/linked_syllables.md): are the Voynich lines verse or chant? repeat it on our own verse texts, and on Chinese mantras in characters  
+- -l and -r are at least partly one ending, chosen by the next sign (theories/small_word_al_ol.md): read both as one sound in our key?  

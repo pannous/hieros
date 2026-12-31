@@ -530,6 +530,31 @@ def split_o(word, a, b):
     return rest, ("o" if word[0] == "o" else "") if re.match(b, rest) else None
 
 
+def split_last(word, a, b):
+    return word[:-1], word[-1]
+
+
+def last_l_or_r(lines):
+    """-l or -r: does the next word choose in longer words too (qokal, qokar), as it does in al, ar, ol, or? also without joints that are written as one word elsewhere (or aiin, oraiin)"""
+    small, known = ("al", "ar", "ol", "or"), {w for words in lines.values() for w in words}
+    kinds = {"small words": lambda w: w in small, "longer words": lambda w: w not in small and len(w) > 2 and w[-2] in "ao"}
+    out, shares = [], {}
+    for part, wanted in {"A": lambda s: s in ("herbal A", "pharma"), "B": lambda s: s in ("herbal B", "baths", "stars")}.items():
+        for kind, chosen in kinds.items():
+            for joints, kept in {"all joints": lambda w, k: True, "never joined": lambda w, k: k + 1 == len(w) or w[k] + w[k + 1] not in known}.items():
+                own = {key: [x if x[-1] not in "lr" or (chosen(x) and kept(w, k)) else x + "|" for k, x in enumerate(w)] for key, w in lines.items() if wanted(key[2])}
+                title = f"{part} {kind}, {joints}"
+                table = choice_table("", [("l", "r")], split_last, own)
+                out.append(f"  {title:32}" + table[3][18:])
+                found = shares[title] = defaultdict(list)
+                for _, mark, near in choice_rows("l", "r", split_last, own)[0]:
+                    found[near["start after"]].append(mark)
+    starts = ("a", "o", "q", "d", "ch", "sh", "s", "k", "t", "l", "y", "line end")
+    head = ["", "-l or -r on the same stem and page: spread over the neighbours against the choice dealt again, chance", f"  {'':32}{'l + r':>14}{'in play':>9}" + "".join(f"{n:>18}" for n in NEAR)]
+    return head + out + ["", "share of -l by the start of the next word (words)", " " * 34 + "".join(f"{x:>11}" for x in starts)] + [
+        f"  {title:32}" + "".join(f"{f'{sum(v) / len(v):.0%} ({len(v)})' if (v := found[x]) else '-':>11}" for x in starts) for title, found in shares.items()]
+
+
 def endings_and_o():
     lines = text_lines()
     out = by_section("endings with d, per 1,000 words", ending_rates, lines)
@@ -539,7 +564,7 @@ def endings_and_o():
     for sign in O_BEFORE:
         table = choice_table("the same for o or no o at the word start", [("o", "")], lambda w, a, b, sign=sign: split_o(w, a, sign + ("(?![kct]|sh)" if sign == "l" else "")), lines)
         out += (table[:3] if sign == O_BEFORE[0] else []) + [f"  o before {sign:7}" + table[3][18:]]
-    return out + o_by_ending_before(lines) + o_by_section_and_ending(lines)
+    return out + o_by_ending_before(lines) + o_by_section_and_ending(lines) + last_l_or_r(lines)
 
 
 def main():
