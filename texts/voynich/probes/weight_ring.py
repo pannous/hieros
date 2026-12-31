@@ -8,7 +8,9 @@ f76r edge signs), read with the ring places, against famous number rows, equal s
 "end" (user's question, 2026-12-31): what makes the last five signs of the f49v column, d y c k y, special, and does a margin sign say
 anything about its text line (word count, signs, first sign, likeness of lines with the same margin sign)?
 "loops": does any other row (first or last signs of lines, words, labels) go round with a fixed period?
-usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops] > weight_ring[_rows].out"""
+"sizes": how many words and signs has every ring; does a long text (ring, page) repeat its signs at one fixed distance; do the paragraphs of
+the star pages (opening sign, lines, words) go round?
+usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes] > weight_ring[_rows].out"""
 import random
 import re
 import sys
@@ -49,7 +51,10 @@ SHORTEST = 9
 LOOP_SHUFFLES = 2000
 LOOPS_SHOWN = 30
 HABIT_PAGES = 50_000
+DISTANCE_SHUFFLES = 200
+LONGEST_DISTANCE = 120
 UNIT = re.compile(r"ch|sh|qo|.")
+SIGN = re.compile(r"ch|sh|@\d+;|.")
 CLOSE = 5  # the first four of a row within this many neighbours
 F76R_SIGNS = "s d q o l k r s".split()  # beside the text lines 4 to 37; the ninth and last, s, follows the first eight
 ROUND = "p o r y c @140; k s".split()  # the loop read from the f49v column, f and p taken as one sign as at ring place 9
@@ -265,7 +270,69 @@ def pair_habit_pages():
     print("  qo- stands under:", {x: f"{v.count('qo')} of {len(v)}" for x, v in sorted(after.items(), key=lambda kv: -len(kv[1]))[:9]})
 
 
+def fixed_distance(signs):
+    """(excess over chance, distance) of the distance at which most signs stand again"""
+    share = sum((n / len(signs)) ** 2 for n in Counter(signs).values())
+    fits = []
+    for distance in range(8, min(LONGEST_DISTANCE, len(signs) // 2) + 1):
+        places = len(signs) - distance
+        same = sum(a == b for a, b in zip(signs, signs[distance:]))
+        fits.append(((same - share * places) / (places * share * (1 - share)) ** 0.5, distance))
+    return max(fits)
+
+
+def chance_of(value, row, measure, rounds):
+    rng = random.Random(SEED)
+    return sum(measure(rng.sample(row, len(row))) >= value for _ in range(rounds)) / rounds
+
+
+def sizes():
+    rings, pages, paragraphs = defaultdict(list), defaultdict(list), defaultdict(list)
+    for t in tokens():
+        if t.locus_type[0] == "C":
+            rings[t.folio, t.line].append(t.word)
+        elif t.locus_type[0] == "P" and t.word.isalpha():
+            pages[t.folio].append(t.word)
+            if t.I == "S":
+                if t.para_start and t.line_pos in ("first", "only"):
+                    paragraphs[t.folio].append([])
+                if paragraphs[t.folio]:
+                    paragraphs[t.folio][-1].append((t.line, t.word))
+    print("## rings: words, signs (ch and sh one sign), letters")
+    for (folio, line), words in rings.items():
+        print(f"  {folio:7} ring line {line:3}: {len(words):3} words {len(SIGN.findall(''.join(words))):4} signs {sum(map(len, words)):4} letters")
+
+    def spelled(words):
+        return UNIT.findall("".join(words))
+    texts = {f"{folio} ring {line}": words for (folio, line), words in rings.items()} | dict(pages)
+    found = []
+    for name, words in texts.items():
+        if len(spelled(words)) >= 60:
+            excess, distance = fixed_distance(spelled(words))
+            found.append((chance_of(excess, words, lambda w: fixed_distance(spelled(w))[0], DISTANCE_SHUFFLES), -excess, distance, name))
+    print(f"\n## the same sign again at one fixed distance (8 to {LONGEST_DISTANCE} signs), words stirred as control: {len(found)} texts, "
+          f"chance below 1 %: {sum(f[0] < .01 for f in found)} ({len(found) / 100:.1f} expected)")
+    for chance, excess, distance, name in sorted(found)[:15]:
+        print(f"  {chance:.3f} {name:16} distance {distance:3}, excess {-excess:.1f}")
+    print("\n## star pages: the paragraphs as a row (opening sign; lines; words)")
+    rows = {"opening sign": lambda p: UNIT.findall(p[0][1])[0], "lines": lambda p: len({line for line, _ in p}), "words": len}
+    whole = {name: [value(p) for page in paragraphs.values() for p in page] for name, value in rows.items()}
+    for folio, page in paragraphs.items():
+        cells = []
+        for name, value in rows.items():
+            row = [value(p) for p in page]
+            best = best_period(row)
+            chance = chance_of(best[0], row, lambda r: best_period(r)[0], LOOP_SHUFFLES) if len(row) >= SHORTEST else None
+            cells.append(f"{name} {' '.join(map(str, row))}" + (f" [period {best[1]}, {best[2]} of {best[3]}, chance {chance:.2f}]" if chance is not None else ""))
+        print(f"  {folio:6} {len(page):3} paragraphs | " + " | ".join(cells))
+    for name, row in whole.items():
+        best = best_period(row)
+        print(f"  whole section, {name}: {len(row)} paragraphs, period {best[1]}, {best[2]} of {best[3]}, chance {chance_of(best[0], row, lambda r: best_period(r)[0], LOOP_SHUFFLES):.3f}")
+
+
 def main():
+    if "sizes" in sys.argv:
+        return sizes()
     if "loops" in sys.argv:
         loops()
         steady_qo_lines()
