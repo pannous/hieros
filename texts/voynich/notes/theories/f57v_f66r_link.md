@@ -89,9 +89,20 @@ Ring = ring of 17; ɔ = @140, a mirrored c 󿐌; r 󿐃 includes @192, which is 
 ## 9. f49v is one loop of eight signs (C for the repeat, U for the loop, 2026-12-31, probes/weight_ring.py rows)  
 **p o r y c ɔ k s** 󿐡 󿐔 󿐃 󿐗 󿐌 ɔ 󿐢 󿐊, and from s 󿐊 back to p 󿐡.  
 - The f 󿐠 above the first round is the p that ends the round before, so the column starts inside the loop. f and p change places in the same way at ring place 9.  
-- The five signs o r y c ɔ coming three times were found before us (d2kx/voynich-research, Attack 170, which calls k s a bridge and p a header). Ours is only that p, k and s belong to the loop.  
+- The five signs o r y c ɔ coming three times were found before us (d2kx/voynich-research, Attack 170, which calls k s a bridge and p a header). The whole row of eight, with k s p, stands in the user's voynich.md, long before this note.  
 - Picture with the signs cut from the scan: probes/f49v_loop.html  
 - 20 of the 25 steps keep the loop. Broken: k is left out once (ɔ s), and after the third ɔ the tail d y c k y goes its own way.  
 - Stirred, the column never has as many joints that come back (18; 0 of 20,000). f66r (8, 27 % by chance) and the f76r edge have no such loop.  
 - So the book has two loops of single signs: 17 signs four times around (f57v), 8 signs almost three times (f49v).  
 - (U) The user reads the first run as 1 to 8 with o = 1. The digits 1 to 5 beside it, by a later hand, start at the same o.  
+
+## 10. The two number rows side by side (the user's rows from voynich.md, tested 2026-12-31)  
+| place | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |  
+|---|---|---|---|---|---|---|---|---|---|  
+| f57v ring | **󿐔** | 󿐚 | 󿐉 | 󿐃 | **󿐛** | 󿐜 | **󿐢** | 󿐄 | **󿐠/󿐡** |  
+| f49v | **󿐔** | 󿐃 | 󿐗 | 󿐌 | **󿐰** | _ | **󿐢** | 󿐊 | **󿐡** |  
+
+- (C) With the gap for the rare 󿐜, as in voynich.md, four signs have the same place: 1, 5, 7, 9. Other orders of the eight signs do as well in 0.6 %, the gap free to stand anywhere. If 󿐔 is taken as given first, 4 %.  
+- (C) Five signs come in the same order: 󿐔 󿐃 󿐛 󿐢 󿐡, 0.8 % of other orders (4 % with 󿐔 first).  
+- (C) This hangs on 󿐰 = 󿐛 and 󿐠 = 󿐡. Places 2, 3, 4 and 8 differ.  
+- (U) If both rows are numbers, then 󿐔 = 1, 󿐛 = 5 are likely, and 󿐢 is 6 or 7, 󿐡 8 or 9.  
