@@ -30,6 +30,16 @@ each page has a favourite ending, and all its words follow it
 # word is a unit  
 - fixed order: front mark (qo, o, y) + body + ending; 12 endings cover 95 % of the words  
 
+# predictable inside the word, almost free between words  
+The signs inside a word are easy to guess, but the next word is not, apart from the joining rules. Chinese is the reverse: few different syllables, hundreds of fixed pairs.  
+
+| about 30,000 words | different words | fixed pairs beyond the joining rules |  
+|---|---|---|  
+| Voynich | 7,058 | 10 |  
+| 黃帝內經 by sound | 437 | 370 |  
+
+- the halves inside a word form no fixed pairs either (theories/expected_pairs.md)  
+
 
 ## The book  
 - Vellum of 1404–1438, iron-gall ink, about 240 pages left, 14 leaves lost. Made in the Alpine band, northern Italy to southern Germany; first certain mention 1639 in Prague.  
@@ -56,7 +66,6 @@ Four short lines, mostly in Latin letters, in a Latin and German mix. Some lette
 - **The ending of a word influences the start of the next one**, more than in any natural text we compared, but only inside a line. After -y comes qo-, after -n and -r comes o-, after -l often nothing. It is a strong habit, not a law.  
 - qo-, o-, y- and no front mark before the same stem count as forms of one word. Labels like o- and almost never take qo-.  
 - **Otherwise neighbouring words hardly know each other**, about as little as whole Latin words. Words often repeat right away; longer phrases almost never come back.  
-- Neighbouring words form almost no fixed pairs beyond the joining rules: 10, against 198 to 495 in three Chinese books written by sound (theories/expected_pairs.md).  
 - p and f are mostly ornamental openers of paragraphs and look like one letter in two forms.  
 - Spaces after -r, -s, -l, -o are unreliable; after -y and -n they are firm.  
 - Rare signs are mostly variants of common ones: b u g of y, x v of s.  
