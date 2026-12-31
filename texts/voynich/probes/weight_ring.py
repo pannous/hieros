@@ -48,6 +48,7 @@ PERIODS = range(3, 18)
 SHORTEST = 9
 LOOP_SHUFFLES = 2000
 LOOPS_SHOWN = 30
+HABIT_PAGES = 50_000
 UNIT = re.compile(r"ch|sh|qo|.")
 CLOSE = 5  # the first four of a row within this many neighbours
 F76R_SIGNS = "s d q o l k r s".split()  # beside the text lines 4 to 37; the ninth and last, s, follows the first eight
@@ -223,10 +224,52 @@ def steady_qo_lines():
         print(f"  {folio:7} step {step}, {times} times running; qo- lines {at} of {pages[folio][1]}: {' '.join(word for word in opens[folio].values() if word.startswith('qo'))}")
 
 
+def pair_habit_pages():
+    """can the habit "each opening is chosen by the opening above" write the steady qo- lines by itself? baths and f76r, the judged page left out of the table"""
+    rng, pages = random.Random(SEED), defaultdict(list)
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.line_pos in ("first", "only") and (t.I == "B" or t.folio == "f76r"):
+            pages[t.folio].append(UNIT.findall(t.word)[0])
+
+    def table(left_out):
+        after = defaultdict(list)
+        for folio, row in pages.items():
+            if folio not in left_out:
+                for above, below in zip(row, row[1:]):
+                    after[above].append(below)
+        return after
+
+    def written(row, after):
+        out = [row[0]]
+        while len(out) < len(row):
+            out.append(rng.choice(after.get(out[-1]) or after["o"]))
+        return out
+
+    def longest(row):
+        return steady_steps([i for i, x in enumerate(row) if x == "qo"])[0]
+    print(f"\npages written with the pair habit only (each opening drawn from what stands under the same opening elsewhere in the baths), {HABIT_PAGES} each")
+    for folio in ("f78v", "f76r"):
+        row, after = pages[folio], table({"f78v", "f76r"})
+        single = {x: sum(pages.values(), []) for x in after}
+        for name, source in {"pair habit": after, "openings alone": single}.items():
+            drawn = [written(row, source) for _ in range(HABIT_PAGES)]
+            alike = [d for d in drawn if abs(d.count("qo") - row.count("qo")) <= 1]
+            print(f"  {folio} {name:15} run of {longest(row)} steps or more: {sum(longest(d) >= longest(row) for d in drawn) / HABIT_PAGES:.2%}; "
+                  f"among pages with as many qo- lines ({len(alike)}): {sum(longest(d) >= longest(row) for d in alike) / len(alike):.2%}")
+    after = table({"f78v", "f76r"})
+    books = [sorted((longest(written(row, after)) for row in pages.values()), reverse=True) for _ in range(LOOP_SHUFFLES)]
+    first, second = sorted((longest(row) for row in pages.values()), reverse=True)[:2]
+    print(f"  all {len(pages)} pages written so: one page with {first} or more {sum(b[0] >= first for b in books) / LOOP_SHUFFLES:.1%}, two pages with {second} or more {sum(b[1] >= second for b in books) / LOOP_SHUFFLES:.1%}, "
+          f"both {sum(b[0] >= first and b[1] >= second for b in books) / LOOP_SHUFFLES:.2%}")
+    print("  under qo- stands:", dict(Counter(after["qo"]).most_common(8)))
+    print("  qo- stands under:", {x: f"{v.count('qo')} of {len(v)}" for x, v in sorted(after.items(), key=lambda kv: -len(kv[1]))[:9]})
+
+
 def main():
     if "loops" in sys.argv:
         loops()
-        return steady_qo_lines()
+        steady_qo_lines()
+        return pair_habit_pages()
     if "end" in sys.argv:
         return end()
     if "rows" in sys.argv:

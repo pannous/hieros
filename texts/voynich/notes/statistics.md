@@ -330,3 +330,15 @@ Searched: the first and the last signs of the lines on every page, of the words 
 - Acrostic group on f84v, f82v, f79v, f78v, only listed as "observed" (https://thevoynich.org/resources/tools/substrate/static/folio-f78v.html).  
 - Wild ideas about the page, none about its lines: ḍākinīs making medicine for the seven Medicine Buddhas (https://historymedieval.com/why-folio-78v-changes-everything-about-the-voynich-manuscript/), pools of a second birth in a Cappadocian monastery (https://medium.com/@zzzyzzyva/the-enigma-unraveled-decoding-the-voynich-manuscript-as-a-cappadocian-monastic-guide-to-healing-bc3c3117a190), rain made by the Pleiades and Hyades (https://www.scribd.com/document/583209116/Voynich-8-The-Misinterpretation-and-Reinterpretation-of-the-Voynich-Manuscript). A poem about baths is guessed for the neighbouring block of text (https://ciphermysteries.com/2014/12/07/introducing-the-block-paradigm-for-voynich-manuscript-research-part-1), page not checked.  
 - (C) **The three steps of the beat:** lines 11 to 22 of f78v open qo sh d | qo ch l | qo ch l | qo ch o. So ch or sh stands under qo four times running. tavie's pairs (ch/sh under q, q under d) would make such a round of three by themselves. Not tested: how often those pair habits alone give eight in a row.  
+
+### Can the habit "each opening is chosen by the line above" make the beat? (2026-12-31, weight_ring.py loops) Hardly  
+Pages of the same length written with the baths' own pair habit, f78v and f76r left out of the table.  
+| run of evenly spaced qo- lines | pair habit | openings without any habit |  
+|---|---|---|  
+| f78v, as long as found | 0.08 % of pages | 0.03 % |  
+| f76r, as long as found | 1.9 % | 0.9 % |  
+| both somewhere in 20 pages | 0.5 % | |  
+- (C) The habit makes such runs two to three times as likely, but still rare. Elsewhere in the baths ch- or sh- stands under qo- 󿐝󿐔 only 28 times in 172 (s- 40, d- 31); on f78v four times running.  
+- (C) Caution: the pattern was picked after searching the whole book; there a run like f78v's comes by chance in about 4 of 100 books.  
+- (C) **The groups of three lines do not hold together on f78v:** neighbouring lines share fewer words inside a group (0.11) than across its border (0.19), and shared pieces of three signs do not differ (0.34 / 0.38). On f76r the pieces do (0.44 inside, 0.30 across), but that is 18 lines. No difference in length or last words that stands out. First words left out.  
+- (U) So the beat stays unexplained. It sits in the openings only, it is not a stanza that shows in the rest of the text.  

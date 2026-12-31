@@ -42,3 +42,12 @@ steady distance between lines that open with qo-: longest on one page in the dea
   f84v    step 2, 4 times running; qo- lines [5, 8, 10, 12, 15, 17, 23, 25, 30, 32, 34, 36, 38] of 51: qokeey qokedy qoteed qokees qokshedy qokeey qokeey qokain qokey qokedy qokain qokey qokchey
   f77r    step 2, 4 times running; qo- lines [3, 5, 7, 9, 11, 12, 14, 18, 22, 23, 24, 26, 34, 37] of 40: qoteedy qokeedy qokeedy qoteedy qokeedy qotain qoteedy qoteedy qokaiin qokain qor qokaiin qokeedy qokaiin
   f84r    step 3, 3 times running; qo- lines [3, 7, 9, 10, 14, 17, 20, 23, 25, 28, 31] of 34: qokeey qokey qokaiin qotchsdy qotol qokeedy qotar qokal qoteedy qokeedy qokain
+
+pages written with the pair habit only (each opening drawn from what stands under the same opening elsewhere in the baths), 50000 each
+  f78v pair habit      run of 7 steps or more: 0.08%; among pages with as many qo- lines (22309): 0.05%
+  f78v openings alone  run of 7 steps or more: 0.03%; among pages with as many qo- lines (19531): 0.01%
+  f76r pair habit      run of 5 steps or more: 1.90%; among pages with as many qo- lines (22731): 1.54%
+  f76r openings alone  run of 5 steps or more: 0.88%; among pages with as many qo- lines (19027): 0.56%
+  all 20 pages written so: one page with 7 or more 2.3%, two pages with 5 or more 3.8%, both 0.50%
+  under qo- stands: {'s': 40, 'd': 31, 'y': 21, 'qo': 14, 'sh': 14, 'ch': 14, 'o': 13, 'p': 9}
+  qo- stands under: {'qo': '14 of 172', 's': '41 of 130', 'd': '43 of 96', 'p': '13 of 66', 'y': '12 of 61', 'o': '19 of 55', 't': '12 of 47', 'l': '2 of 18', 'sh': '8 of 17'}
