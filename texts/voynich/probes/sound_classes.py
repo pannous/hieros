@@ -2,7 +2,7 @@
 """Onset and coda shares of Chinese-sphere varieties against EVA, by sound class (the exact dialect is unknown, so
 what all varieties share is the evidence; where they disagree, nothing follows).
 
-Chinese side: the characters of 西遊記 (data/pg23962.txt) read in Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese
+Chinese side: the characters of the three medical books read in Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese
 and Tang Late Middle Chinese (Unihan), each syllable split into an onset class and a coda class.
 EVA side: words of ZL 3b with a prefix (qo/o) stripped (y- is the onset ŋ-); the first sign is the onset, the ending the coda, both
 classed by the candidate mapping below (beliefs.md, 2026-12-21).
@@ -17,10 +17,10 @@ from operator import itemgetter
 from pathlib import Path
 
 from voynich_corpus import tokens
-from entropy_languages import CHINESE, han, unihan
+from bath_homophones import medical_characters
+from entropy_languages import unihan
 from read_aloud import is_foreign
 
-SAMPLE_CHARACTERS = 200_000
 # sounds the script does not tell apart: the Chinese class on the left is counted as the one on the right
 MERGED_CLASSES = {"H": "K", "M": "N"}  # k ≈ h: Mandarin h is velar [x]; d 󿐉 = n/m (user 2026-12-21)
 ONSET_CLASSES = [c for c in ["P", "T", "K", "F", "M", "N", "NG", "L", "R", "TS", "S", "H", "0"] if c not in MERGED_CLASSES]
@@ -538,7 +538,7 @@ def main():
         Path(__file__).with_name("sound_classes_min.out").write_text(text + "\n", encoding="utf8")
         print(text)
         return
-    text = "".join(han(CHINESE["西遊記"]) for _ in [0])[:SAMPLE_CHARACTERS]
+    text = medical_characters()
     eva_onsets, eva_codas = eva()
     onset_rows, coda_rows = [("EVA (candidate map)", shares(eva_onsets, ONSET_CLASSES))], [
         ("EVA (candidate map)", shares(eva_codas, CODA_CLASSES))]
@@ -551,7 +551,7 @@ def main():
         return [sum(col) / (len(rows) - 1) for col in zip(*[v for _, v in rows[1:]])]
     onset_rows.append(("cluster mean", cluster(onset_rows)))
     coda_rows.append(("cluster mean", cluster(coda_rows)))
-    print(f"{len(text)} characters of 西遊記")
+    print(f"{len(text)} characters of the medical books")
     table("onsets", ONSET_CLASSES, onset_rows)
     table("codas", CODA_CLASSES, coda_rows)
     best_onset_map(onset_rows[-1][1])

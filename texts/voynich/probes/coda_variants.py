@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 """Does a new reading of a word ending bring the EVA codas closer to Chinese?
 Each variant puts one ending before the baseline coda list (sound_classes.EVA_CODAS) and reports the coda
-distance (half-L1) to five varieties of 西遊記. Variants from the user's zodiac observations (2026-12-21):
+distance (half-L1) to five varieties of the three medical books. Variants from the user's zodiac observations (2026-12-21):
 final y = -p (okary = ʿaqrab), final d = entering stop -t/-k (oteesed = al-asad), final o after e = nasal -n
 (osarsheeeo = sartan); final -l/-r as open endings (gap 6: vowel or tone marks, not consonants).
 Usage: coda_variants.py"""
 from collections import Counter
 
 import sound_classes as sc
-from entropy_languages import CHINESE, han
+from bath_homophones import medical_characters
 from voynich_corpus import tokens
 
-SAMPLE_CHARACTERS = 200_000
 VARIANTS = {  # name → endings put in front of the baseline list (first match wins)
     "baseline": [],
     "final y = -p": [("dy", "NG"), ("y", "P")],
@@ -19,6 +18,9 @@ VARIANTS = {  # name → endings put in front of the baseline list (first match 
     "final d = -t (with l/r)": [("d", "T/L/R")],
     "final eo/eeo = -n": [("eo", "N")],
     "final o = -n": [("o", "N")],
+    "final dy = open": [("dy", "open")],
+    "final dy, l, r = open": [("dy", "open"), ("l", "open"), ("r", "open")],
+    "final dy, r = open, l = -t/-k": [("dy", "open"), ("r", "open"), ("l", "K")],
     "final l/r = open": [("l", "open"), ("r", "open")],
     "final r = open, l = -t/-k": [("r", "open"), ("l", "K")],
     "final l = open, r = -t/-k": [("l", "open"), ("r", "K")],
@@ -33,7 +35,7 @@ def eva_codas(endings):
 
 
 def main():
-    text = han(CHINESE["西遊記"])[:SAMPLE_CHARACTERS]
+    text = medical_characters()
     chinese = {name: sc.shares(sc.variety(text, field, parse)[1], sc.CODA_CLASSES) for name, field, parse in sc.VARIETIES}
     print(f"{'variant':26}" + "".join(f"{c:>7}" for c in sc.CODA_CLASSES) + "  " + " ".join(f"{n[:9]:>9}" for n in chinese) + "     mean")
     for name, values in chinese.items():

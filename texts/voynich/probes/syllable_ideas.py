@@ -16,8 +16,9 @@ import re
 from collections import Counter, defaultdict
 from itertools import groupby
 
-from entropy_languages import CHINESE, han, unihan
-from sound_classes import CANTONESE, EVA_CODAS, SAMPLE_CHARACTERS, parts, strip_tones
+from bath_homophones import medical_characters
+from entropy_languages import unihan
+from sound_classes import CANTONESE, EVA_CODAS, parts, strip_tones
 from phonetic_angles import counter_cosine
 from voynich_corpus import tokens
 
@@ -223,7 +224,7 @@ def idea_f():
 
 
 def main():
-    text = han(CHINESE["西遊記"])[:SAMPLE_CHARACTERS]
+    text = medical_characters()
     mandarin = unihan("kMandarin")
     toned = [mandarin[c] for c in text if c in mandarin]
     toneless = [strip_tones(r) for r in toned]

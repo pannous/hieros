@@ -2,7 +2,7 @@
 """Which assignment of the onset signs to consonant classes makes Voynich syllables most Chinese?
 
 Every word is taken as one syllable (onset after the prefix, coda = word ending; sound_classes.py does the same).
-The joint table onset × coda is compared with the same table of each Chinese variety (200k characters of 西遊記,
+The joint table onset × coda is compared with the same table of each Chinese variety (the three medical books,
 Unihan readings). All 10! one-to-one assignments of the ten onset sign groups to ten consonant classes are scored:
 - joint: half-L1 between the two onset × coda tables (frequencies AND which onsets go with which codas)
 - marginal: the same for onsets alone
@@ -18,11 +18,11 @@ from collections import Counter
 
 import numpy as np
 
-from entropy_languages import CHINESE, han, unihan
+from bath_homophones import medical_characters
+from entropy_languages import unihan
 from sound_classes import VARIETIES
 from voynich_corpus import tokens
 
-SAMPLE_CHARACTERS = 200_000
 SEED = 1
 NULL_ROUNDS = 20
 TOP_SHOWN = 5
@@ -111,7 +111,7 @@ def current_index(perms):
 
 
 def main():
-    text = han(CHINESE["西遊記"])[:SAMPLE_CHARACTERS]
+    text = medical_characters()
     pairs = voynich_syllables()
     voynich = voynich_table(pairs)
     perms = all_maps()

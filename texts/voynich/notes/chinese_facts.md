@@ -97,6 +97,24 @@ Syllable onsets (every syllable, not only word starts) against 西遊記 initial
   The breathy map halves the Mandarin distance and wins in all three. It was chosen after seeing the shares, so it has one fitted degree of freedom. What remains off: d 11.7 % against n + m 5.9 %, l 8.9 against 5.7 %, p + f 4.1 against 7–9 %.  
 - The clusters tsh 󿐣󿐍󿐏 (151 words at the start), dsh 󿐉󿐍󿐏 (138) and ksh 󿐢󿐍󿐏 (164) could spell ts/dz/tɕ. Together they are 1.2 % of words, too few to carry the plain affricates.  
 
+## First sounds and endings on the medical books only (user's choice "dialects without the novel", 2026-12-31)  
+Sources: affricate_slots.out, onset_permutations.out, coda_variants.out, sound_classes.out, syllable_ideas.out. They now read 黃帝內經, 傷寒論 and 本草 (97,099 characters); every older table in this file that names 西遊記 still has the novel in it.  
+
+| distance of the first sounds, lower is closer | with the novel | medical books |  
+|---|---|---|  
+| Mandarin, ch = h + aspirated affricates | 0.097 | 0.187 |  
+| Cantonese, the same | 0.113 | 0.205 |  
+| Sino-Korean, the same | 0.214 | 0.266 |  
+
+- (C) **The first sounds fit clearly worse.** t 󿐣 opens 13.2 % of the words; t and tʰ open 12.3 % of the syllables in the novel (的 他 道 大 頭), 6.4 % in the medical books (Mandarin and Cantonese alike). Words without a first sound are too rare instead: 12.9 % against 19 to 22 %.  
+- (C) The order of the maps stays: ch as h + aspirated affricates still beats the two others.  
+- (C) All 3.6 million swaps: our map falls from rank 17,106 to 158,159 (Mandarin), 1,746 to 13,197 (Cantonese), 485 to 1,598 (Tang, still the best). Its joint distance is 0.32 to 0.39 (before 0.24 to 0.35).  
+- (C) Endings: best variant still one of l, r = stop -t/-k and the other open, mean distance 0.137 (0.114). Stops are 20 % in Cantonese medical text, 12 to 13 % in the novel, which suits -l 󿐚 = stop (15 %).  
+- (C) **-dy 󿐉󿐗 = ng fits only on average:** 17.8 % of all words against 17.2 to 18.8 % in five varieties. Currier A alone has 7.2 %, B 23.8 %.  
+- (C) -dy as an open ending instead makes the fit worse (0.300 against 0.266), since nothing else is left for -ng.  
+- (C) The same syllable twice running: Voynich 0.90 %, characters 0.52 % (novel 0.92), toneless Mandarin 1.07 % (1.18).  
+- (U) Which first sound goes with which ending: no steady signal (gain -0.018 to +0.007 with our map).  
+
 ## Coda variants from the zodiac loans (probes/coda_variants.py, 2026-12-21)  
 Coda distance (half-L1, mean of five varieties; lower is closer). Baseline 0.265.  
 

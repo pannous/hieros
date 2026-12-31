@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Where are the plain affricates? ch 󿐌󿐏 is aspiration (alone tsʰ), so z/zh/j (ts tʂ tɕ) have no sign yet.
 Compares fine-grained syllable onsets: Voynich (read_aloud units, every syllable, with the sign that follows)
-against Mandarin and Cantonese initials of 西遊記, aspirated and plain apart. A sign that is over-represented
+against Mandarin and Cantonese initials of the medical books, aspirated and plain apart. A sign that is over-represented
 by about the share of the plain affricates is the candidate.
 Usage: affricate_slots.py"""
 import re
@@ -9,10 +9,10 @@ import unicodedata
 from collections import Counter
 
 from voynich_corpus import tokens
-from entropy_languages import CHINESE, han, unihan
+from bath_homophones import medical_characters
+from entropy_languages import unihan
 from read_aloud import CODAS, ONSETS, PREFIXES, UNITS, VARIANT_SIGNS, WORD_INITIAL_ONLY, ASPIRATION, with_rhyme, RHYME_MARK
 
-SAMPLE_CHARACTERS = 200_000
 SHOWN = 22
 # pinyin / jyutping initial → phonetic category (plain vs aspirated kept apart)
 MANDARIN_INITIALS = [("zh", "tʂ"), ("ch", "tʂʰ"), ("sh", "ʂ"), ("z", "ts"), ("c", "tsʰ"), ("j", "tɕ"), ("q", "tɕʰ"),
@@ -95,7 +95,7 @@ def shares(counter):
 
 
 def main():
-    text = han(CHINESE["西遊記"])[:SAMPLE_CHARACTERS]
+    text = medical_characters()
     for name, field, scheme in [("Mandarin", "kMandarin", MANDARIN_INITIALS), ("Cantonese", "kCantonese", CANTONESE_INITIALS)]:
         s = shares(chinese_onsets(field, scheme, text))
         plain = sum(v for k, v in s.items() if k in PLAIN_AFFRICATES)

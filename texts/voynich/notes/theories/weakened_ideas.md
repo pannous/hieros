@@ -1318,3 +1318,6 @@ Weakened: ZL alone reads it; on the scan it is probably a worn o 󿐔. With it t
 Test and numbers: dunhuang.md → New idea. The size fits (-l + -r 21.6 % of syllables, stops 15 to 21 % in the medical books) and the vowels lean the right way (+0.2), but the next word chooses between l 󿐚 and r 󿐃 (r before a-, l before k-), and neither follows e 󿐆.  
 Revives if: the choice by the next word turns out to be limited to the small words al ar ol or. Checked the same day: it is not, all longer words do it too (small_word_al_ol.md), so the idea stays weakened.  
 Not weakened: -l and -r as one merged stop.  
+
+## -dy 󿐉󿐗 as "of" 底 / 之 (user's idea, 2026-12-31)  
+In Currier B a quarter of all words end in -dy, 之 is at most 3 % of the characters. In Currier A the number is nearer (6.6 %) and it does look like a suffix (cho, chody), but it goes to the line end (22 %, alone 39 %; the same words bare 9 %), where "of" should be rare. Not tested: -dy as a noun ending 兒 or 子, or as a sign that only fills the line. Table: theories/dy_suffix.md.  

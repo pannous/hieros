@@ -7,10 +7,18 @@ from collections import Counter, defaultdict
 from chinese_varieties import CORE, readings
 from dialect_statistics import MEDICAL
 from dunhuang_labels import dunhuang
-from entropy_languages import CHINESE, HAN, body
+from entropy_languages import han, CHINESE, HAN, body
 from voynich_corpus import tokens
 
 TEXTS = {"黃帝內經": MEDICAL, "傷寒論": "shanghan.txt", "本草": "bencao.txt", "西遊記": CHINESE["西遊記"], "紅樓夢": CHINESE["紅樓夢"]}
+MEDICAL_BOOKS = ("黃帝內經", "傷寒論", "本草")
+
+
+def medical_characters():
+    """the characters of the three medical books, for every count of Chinese sounds: the novel 西遊記 bends them with its names (行者)"""
+    return "".join(han(TEXTS[name]) for name in MEDICAL_BOOKS)
+
+
 BATH = "浴"
 WITH_GLIDE = r"[jiy][iyɨʉ]?[uoɔ]w?[kgh]|[jiy]ɨw[kg]"  # juk, iuk, yoh
 BARE = r"[ʔv]?[ɨ]?[uoɔw]+[kgh]"  # ok, uk, ʔɨwk, vuk

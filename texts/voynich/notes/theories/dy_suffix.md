@@ -15,3 +15,18 @@ Counts: running text, words in letters only (one-off count, no probe).
 - (C) **"of" is too rare for B.** 之 is 3.2, 1.8 and 0.2 % of the characters in 黃帝內經, 傷寒論 and 本草; 底 and 的 do not occur in them. In A 6.6 % is nearer.  
 - (U) Sounds. "of" in the dialects: Min e, Wu geh, Hakka kai, Cantonese ge: none starts with d, t or n. "de" fits only 底 (Min te, Wu ti, Tang tej), used for "of" in spoken Tang and Song texts (general knowledge, not looked up), and it needs d 󿐉 = t/d, while our key has n/m.  
 - (U) With d = n/m, -dy = ni: 兒 (Tang ɲie), a small ending on nouns, would fit the sound better than "of". Not tested.  
+
+## Where the words with -dy stand (2026-12-31)  
+| Currier A | words | last in the line | last in the paragraph |  
+|---|---|---|---|  
+| dy 󿐉󿐗 alone | 124 | 39 % | 4.8 % |  
+| word + dy (chody, shody, choldy) | 456 | 22 % | 3.5 % |  
+| the same words without dy (cho, sho, chol) | 2,667 | 9 % | 1.0 % |  
+| all words | 11,267 | 14 % | 2.1 % |  
+
+Currier B: dy alone 29 % last in the line, word + dy 10 %, bare 9 %, all 11 %.  
+- (C) In Currier A dy goes to the **line end**, four times as often as the bare words when it stands alone. "of" 之, 底 leads on to the next word and should avoid an end, as far as a line is a unit of sense.  
+- (C) A closing word like 也 or 者 (before a mark 71 to 87 % in the medical books for 者) should gather most at the paragraph end. It does not: of the dy words at a line end 16 % also end a paragraph, of all words at a line end 15 %. So it looks like a habit of the line end, as -am does.  
+- (C) 兒 is as good as absent from the medical books (5 and 1 times); the novel has it. It can be judged only as speech.  
+- "of" for -dy: weakened, in A by its place, in B by its number.  
+- (C) What stands against dropping "ng": without it Chinese -ng (17 to 19 % of syllables) has no sign at all. But the match of 17.8 % is a mean of two unlike halves, A 7.2 %, B 23.8 % (chinese_facts.md → First sounds and endings on the medical books only).  

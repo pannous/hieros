@@ -1,0 +1,47 @@
+
+## A  prefix as tone mark: prefix by coda (EVA) against tone class by coda (Cantonese)
+
+  EVA prefix by coda: Cramér's V 0.068
+    open     n= 13204  none  68%  o-  19%  qo-  13%
+    T/L/R    n= 11862  none  71%  o-  18%  qo-  11%
+    N        n=  5957  none  63%  o-  21%  qo-  15%
+    NG       n=  6964  none  60%  o-  21%  qo-  18%
+    M        n=  1031  none  68%  o-  25%  qo-   7%
+
+  Cantonese tone class by coda: Cramér's V 0.618
+    K        n= 10140  level   0%  rising   0%  departing   0%  entering 100%
+    open     n= 45409  level  33%  rising  32%  departing  35%  entering   0%
+    NG       n= 16823  level  68%  rising   7%  departing  25%  entering   0%
+    N        n= 11094  level  64%  rising  12%  departing  24%  entering   0%
+    T/L/R    n=  8510  level   0%  rising   0%  departing   0%  entering 100%
+    M        n=  3847  level  85%  rising   8%  departing   7%  entering   0%
+    P        n=  1270  level   0%  rising   0%  departing   0%  entering 100%
+    tone classes of non-stop syllables: level 48%  rising 23%  departing 30%
+
+## B  immediate repetition (same unit twice in a row)
+  Voynich words (within a line) 0.90%   Chinese characters 0.52%   Mandarin toneless syllables 1.07%
+
+## C  token coverage by the most frequent types
+  Voynich words               8247 types  top10  12%  top50  32%  top100  43%  top400  64%  top1000  75%
+  Mandarin toneless syllables   368 types  top10  25%  top50  60%  top100  80%  top400 100%  top1000 100%
+  Mandarin toned syllables     888 types  top10  17%  top50  46%  top100  65%  top400  96%  top1000 100%
+  Chinese characters          2418 types  top10  14%  top50  39%  top100  53%  top400  84%  top1000  96%
+
+## D  variant letters: neighbour-context cosine of half samples, per pair on its own scale: 1 = like each word with itself, 0 = like the first word with words as frequent as the second
+  l/r     22 pairs  median position 0.44   sol/sor 2.47, sheol/sheor 1.45, cthol/cthor 1.09, chol/chor 0.86, qotal/qotar 0.82, dal/dar 0.81, qokal/qokar 0.79, cheol/cheor 0.74, shol/shor 0.54, otal/otar 0.47, lol/lor 0.45, al/ar 0.44, qokol/qokor 0.42, okol/okor 0.40, dol/dor 0.27, sal/sar 0.26, ol/or 0.25, okal/okar 0.22, chal/char 0.22, l/r 0.14, otol/otor -0.04, cheal/chear -6.57
+  ee/e    12 pairs  median position 0.84   okeey/okey 0.98, qokeey/qokey 0.98, oteedy/otedy 0.94, qoteedy/qotedy 0.90, qokeedy/qokedy 0.88, sheedy/shedy 0.87, keedy/kedy 0.84, cheedy/chedy 0.83, sheey/shey 0.80, cheey/chey 0.75, okeedy/okedy 0.51, oteey/otey 0.21
+
+## E  prefix (none / o- / qo-) predicted by: (bits of information beyond a shuffled condition)
+  prefix entropy 1.239 bits
+  its stem                 +0.412 bits
+  previous word            +0.101 bits
+  previous word's ending   +0.078 bits
+  next word                +0.007 bits
+  line position            +0.019 bits
+
+## F  line-end signs as sentence particles
+  -m: line-final 666 tokens, 269 types, top 5 types 28% (am, dam, otam, qokam, okam); mid-line top 5 31%
+  -g: line-final 95 tokens, 78 types, top 5 types 20% (g, dag, dg, cheg, og); mid-line top 5 28%
+  share of line-final words ending in m or g, by section and language:
+    A 11% (n 138)  B 8% (n 742)  C 21% (n 233)  H 16% (n 1607)  P 16% (n 238)  S 25% (n 1163)  T 20% (n 226)  Z 12% (n 77)
+    ? 15% (n 345)  A 14% (n 1567)  B 19% (n 2512)
