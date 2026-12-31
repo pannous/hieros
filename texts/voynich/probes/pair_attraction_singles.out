@@ -1,12 +1,16 @@
 words that occur once                  number    one sign changed                both    two common words                 new
 Voynich                                  4805                 23%                 18%                 15%                 44%
-  made up by its own sign rules          4805                 17%                 11%                 18%                 54%
+  made up by its own sign rules          4805                 18%                 11%                 17%                 53%
 Voynich A                                2232                 17%                 18%                 24%                 41%
-  made up by its own sign rules          2232                 10%                 11%                 25%                 53%
+  made up by its own sign rules          2232                 11%                 11%                 25%                 52%
 Voynich B                                3270                 21%                 18%                 18%                 42%
-  made up by its own sign rules          3270                 14%                 11%                 22%                 52%
-Latin Bible                              4860                  5%                  0%                  1%                 94%
-  made up by its own sign rules          4860                 19%                  1%                  1%                 79%
+  made up by its own sign rules          3270                 15%                 12%                 20%                 53%
+黃帝內經 by ear, whole words                  328                 20%                  9%                 59%                 12%
+  made up by its own sign rules           328                 14%                 23%                 27%                 36%
+傷寒論 by ear, whole words                    98                 46%                  7%                 46%                  1%
+  made up by its own sign rules            98                 16%                 13%                 21%                 49%
+本草 by ear, whole words                     94                 60%                  7%                 32%                  1%
+  made up by its own sign rules            94                 13%                 27%                 43%                 18%
 
 where they stand                        words  occur once  new kind
 first word of a paragraph                 717       49.0%     32.4%
@@ -14,7 +18,7 @@ rest of a first line                     6127       20.5%     10.6%
 first word of a later line               3358       17.3%      7.8%
 last word of a later line                3347       21.5%      9.2%
 inside a later line                     21381        8.8%      3.0%
-one sign changed: lkeshdy okchop ckhs pshdy lcheg qoekaiin okshody ctheos ekey keeeo techedy oeeeody olked choksy okedody kchar anl aiiil fcham oeckhy cyky cphoaiin olshty shckhhy qchar ykhedy okchoy lt qetain otiir dey chekam ytchaiin qkeey lshes ckey shoeey ychod olkeal fychey
-both: polchey okeeydy olaiiny rolkeedy chodam shetey odair olkeody qotydy amy qocthor alcheey qolkchey shas otkchedy qosheedy otl ocheedy lodar qoldar olainy dodar osho daiino skey roral lotar schos soain lolchedy damo soty shdaly ochaiin sheedain cheesg qolair olair dalg odchedy
-two common words: sorcheey arshey sheokedy odalar qokaiinos dlls shosheky shekaly chocthody sarols orolkain ycheockhy alkeody oteeylshedy oeesody qoolkeey shdydy qokairor dosar tolkol roees dolody qooldy dolsheey keeodchey sholos otorsheey okeeeykeey charor olkardam pchoraiin poldshedy oteedyram alchor torchey araiiin otarokar dolas chealol otchedain
-new: otchedair adeeody oallchdm keeaiin odcho dcheoky qopary kaithy opcheor chedkaly cthodoaly qokaloro qopchair olchod shkakeedy tsheed shotcho kchedshedy dyeees qoteiir kchochaiin paror lkealshedy tshodody opolde otdady chetam lklor deedar taidy yteeol oshctho sosho alcheeg otchodor pshoain chotcheey dalchd otchald aiiiro
+one sign changed: ytaiir ykeshy qokeee qkeeody pshey tokol sheyk chockhdy cheolk qokoeey ox chocphar fchoky kchan chokcheey pychol ytched kchdpy tcheodaiin oteechy soeey tshaiin okeeeey chots ytady chekeody oekeey arojy chpchedy kaiir ador kiin ase ochkchor qkol chodey qokeg tas shkshy kches
+both: shocthey otsheody ldyr qotals dainl dykain otlaiin cheocphy lolshedy okeeydy raiiin cheds scthey skey karody shekol asy chydaiin qotchain ykaro rsheol qodol dyair qokeolo chopchdy shoteol shopchy ochokeey chsy ckhory chotchedy dairl doal qolkedy okeoldy yokeey daiiry rkeey dolchedy qodary
+two common words: sheokeol dsheyteey olkardam polchor aiinchodar qokshe ralos ykoldam roees okeolor shepchdy shekaly otalair oeesody aloiiin okolol dainchey dolshed saiinchy tarair arom araral chedyty otodal ytedykor amchy koroiin dosal chockhor qolchedar chaltar cheolkaiin cheolkeey dalchor talchor qotolol chotchody sholkair shedytedy sorshy
+new: araroy olseeg ofydy okeoschso cholalaiin shotcho chcti cykeeeochy oteeedchey tarairy odshchol okeodof opchory esedy oeeseary chekeos odeedaiin dcheodain pdsairy odeeeg chekair toairchy ychykchy qofcheepy choeea ctechy eeedeeg qokomo sotoiiin qoteeos ykcholy ksam kaithy dalkalytam qopcham dago qopydaiin keedar toealchs dcheocy

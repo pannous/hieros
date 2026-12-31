@@ -239,12 +239,13 @@ User's choice. Common = the 500 commonest words, or for "one sign changed" words
 | | number | one sign changed | two common words together | both possible | new |  
 |---|---|---|---|---|---|  
 | **Voynich** | 4,805 | 23 % | 15 % | 18 % | **44 %** |  
-| made up by the Voynich's sign rules | 4,805 | 17 % | 18 % | 11 % | 54 % |  
-| Latin Bible | 4,860 | 5 % | 1 % | 0 % | **94 %** |  
-| made up by the Bible's sign rules | 4,860 | 19 % | 1 % | 1 % | 79 % |  
+| made up by the Voynich's sign rules | 4,805 | 18 % | 17 % | 11 % | 53 % |  
+| 黃帝內經 by ear, whole words | 328 | 20 % | 59 % | 9 % | **12 %** |  
+| made up by its sign rules | 328 | 14 % | 27 % | 23 % | 36 % |  
+| 傷寒論 / 本草 by ear, whole words | 98 / 94 | 46 / 60 % | 46 / 32 % | 7 / 7 % | 1 / 1 % |  
 
-- (C) **In Latin a rare word is really a new word. In the Voynich it is mostly a turned-over common one**: lkeshdy, okchop, cphoaiin (one sign changed), otarokar, tolkol, dolsheey (put together).  
-- (C) Real rare words keep away from the common ones (Latin 94 % new, by its rules only 79 %). The Voynich's lean the other way (44 against 54 %). That speaks for changed or joined spelling, and against a stock of thousands of real words.  
+- (C) **A rare Voynich word is mostly a common one changed or joined**: lkeshdy, okchop, cphoaiin (one sign changed), otarokar, tolkol, dolsheey (put together).  
+- (C) Chinese by whole words leans the same way: its rare words are built from common syllables, more than made-up words are (88 against 64 %; Voynich 56 against 47 %). Condition: Chinese syllables are few and the words were joined by us, so its share must be high.  
 
 | where | words | occur once |  
 |---|---|---|  
@@ -255,3 +256,38 @@ User's choice. Common = the 500 commonest words, or for "one sign changed" words
 | **inside a later line** | 21,381 | **9 %** |  
 
 - (C) Six of ten once-only words stand in first lines or at a line's edge, where only four of ten words stand. The stock of words inside the lines is much smaller than 7,058 suggests.  
+
+### Only the inside of the lines (2026-12-31, probes/pair_attraction.py --inside → pair_attraction_inside.out)  
+User's choice. Left out: first lines of paragraphs, the first and the last word of every line. 21,381 words remain.  
+
+| 21,381 words each | different words | bits a word | occur once | the 100 commonest | words that make 80 % | bound pairs |  
+|---|---|---|---|---|---|---|  
+| whole Voynich, a sample | 5,019 | 10.1 | 68 % | 45 % | 1,162 | |  
+| first lines and edges (13,575) | 4,818 | 10.7 | 72 % | 35 % | 2,103 | 1 |  
+| **inside the lines** | 3,715 | 9.4 | 64 % | 53 % | **596** | 4 |  
+| the same, loosely spelled (k t, ch sh, e ee, qo- o- alike) | 2,484 | 8.1 | 62 % | 70 % | 215 | 5 |  
+| Chinese syllables by ear | 402, 411 | 7.2, 7.3 | 11, 10 % | 81, 80 % | 97, 101 | 238, 314 |  
+| Chinese words, joined once | 1,556, 1,016 | 8.8, 8.6 | 27, 10 % | 55, 55 % | 331, 291 | 174, 219 |  
+| Chinese words, joined twice | 2,465, 1,408 | 9.6, 9.2 | 30, 10 % | 45, 45 % | 674, 482 | 80, 80 |  
+
+(黃帝內經, 傷寒論; 本草 is shorter, see the .out)  
+
+- (C) The calm core has the size of a stock of **Chinese words of one to three syllables**, not of single syllables: bits, the weight of the 100 commonest and the 600 words that make 80 % all lie between "joined once" and "joined twice".  
+- (C) Not solved by the core: words that occur once (64 %) and the missing pairs (4).  
+
+### Why are the common words free? (2026-12-31, probes/pair_attraction.py --common → pair_attraction_common.out)  
+User's choice. The 100 commonest words inside the lines among themselves, every ordered pair expected five times or more. Spread = how far found and expected lie apart; 1 = pure chance.  
+
+| | nothing kept | joining rules kept | pairs judged |  
+|---|---|---|---|  
+| **Voynich** | 4.9 | **1.2** | 93 |  
+| **Voynich, Currier B alone** | 6.0 | **1.1** | 69 |  
+| 黃帝內經, syllables / joined once / joined twice | 11.7 / 6.2 / 5.1 | 6.9 / 4.2 / 2.6 | 512 / 113 / 39 |  
+| 傷寒論, the same | 23.5 / 6.6 / 6.6 | 8.8 / 9.3 / 3.2 | 457 / 117 / 35 |  
+| 本草, syllables / joined once | 127 / 5.0 | 12.8 / 14.0 | 246 / 45 |  
+
+- (C) **At first sight the common words do seek and avoid each other, as strongly as Chinese words**: chedy qokain 18 (6 expected), ol chedy 22 (10), but ol qokain 0 (6), chedy aiin 0 (6).  
+- (C) **The last sign and the next opening explain all of it.** With these two held, hardly more than chance is left. In Chinese it stays far above chance: zi ji 0 (18 expected) in 傷寒論, whatever the sounds.  
+- (C) So in the Voynich the word itself does not matter for what follows, only its last sign. A common word there has no company of its own, as a real word or syllable has.  
+- What is left at the top: shey qokain 13 (6), or aiin 41 (28), aiin okal 10 (5), chedy qokeey 18 (11).  
+- Way out for a real text: one Voynich spelling stands for many different words, so that their company evens out. Chinese by ear already joins all homonyms of a syllable and still keeps 7.  

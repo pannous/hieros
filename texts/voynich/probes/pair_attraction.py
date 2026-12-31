@@ -34,6 +34,8 @@ MERGED_OUT = Path(__file__).with_name("pair_attraction_merged.out")  # written b
 MERGES = {"as written": [], "q off": [("^q", "")], "o- off (control)": [("^o(?=.)", "")], "y- off (control)": [("^y(?=.)", "")], "d- off (control)": [("^d(?=.)", "")], "ch- off (control)": [("^ch(?=.)", "")],
           "t = k": [("t", "k")], "sh = ch": [("sh", "ch")], "q off, t = k": [("^q", ""), ("t", "k")], "q and o off": [("^qo?(?=.)|^o(?=.)", "")]}
 SINGLES_OUT, COMMON_WORDS, COMMON_LEAST = Path(__file__).with_name("pair_attraction_singles.out"), 500, 10  # written by --singles
+INSIDE_OUT = Path(__file__).with_name("pair_attraction_inside.out")  # written by --inside
+COMMON_OUT, TOP_COMMON = Path(__file__).with_name("pair_attraction_common.out"), 100  # written by --common
 RARE_OUT = Path(__file__).with_name("pair_attraction_rare_free.out")  # written by --rare-free
 STEADY_WORDS, RARE_SPELLINGS = (0, 30, 100, 300), (3, 6, 12, 25)  # so many commonest words keep one spelling, the others have so many
 NUMBERS_OUT = Path(__file__).with_name("pair_attraction_numbers.out")  # written by --numbers
@@ -415,12 +417,10 @@ def merged():
 
 
 def singles():
-    """words that occur once: a common word with one sign changed, two common words run together, or new? Beside Latin, and beside made-up words with the same local sign rules"""
-    from ring_syllables import LATIN_WORDS
+    """words that occur once: a common word with one sign changed, two common words run together, or new? Beside Chinese by whole words, and beside made-up words with the same local sign rules"""
     from seed_words import SIGN
     rng = random.Random(SEED)
     toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
-    latin = [w.lower() for w in LATIN_WORDS][:len(toks)]
     out = []
 
     def masks(signs):
@@ -459,7 +459,7 @@ def singles():
                 found.add(word)
         return found
     out.append(f"{'words that occur once':38}{'number':>7}" + "".join(f"{k:>20}" for k in ("one sign changed", "both", "two common words", "new")))
-    texts = {"Voynich": ([t.word for t in toks], SIGN.findall), **{f"Voynich {x}": ([t.word for t in toks if t.L == x], SIGN.findall) for x in "AB"}, "Latin Bible": (latin, list)}
+    texts = {"Voynich": ([t.word for t in toks], SIGN.findall), **{f"Voynich {x}": ([t.word for t in toks if t.L == x], SIGN.findall) for x in "AB"}, **{f"{book} by ear, whole words": (joined_words(by_ear(book), rng)[:len(toks)], list) for book in CONTROL_TEXTS}}
     for name, (words, cut) in texts.items():
         counts = Counter(words)
         once = [w for w, n in counts.items() if n == 1]
@@ -469,7 +469,7 @@ def singles():
     sort_of = kinds([w for w, n in counts.items() if n == 1], counts, SIGN.findall)
     places = {"first word of a paragraph": lambda t: t.para_start and t.line_pos in ("first", "only"), "rest of a first line": lambda t: t.para_start and t.line_pos not in ("first", "only"),
               "first word of a later line": lambda t: not t.para_start and t.line_pos == "first", "last word of a later line": lambda t: not t.para_start and t.line_pos == "last",
-              "inside a later line": lambda t: not t.para_start and t.line_pos not in ("first", "last", "only")}
+              "inside a later line": inner}
     out += ["", f"{'where they stand':38}{'words':>7}{'occur once':>12}{'new kind':>10}"]
     for name, test in places.items():
         here = [t.word for t in toks if test(t)]
@@ -479,6 +479,95 @@ def singles():
         out.append(f"{kind}: " + " ".join(rng.sample(some, 40)))
     SINGLES_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
     print("\n".join(out))
+
+
+def inner(t):
+    """inside a line that isn't the first of its paragraph: neither its first nor its last word"""
+    return not t.para_start and t.line_pos not in ("first", "last", "only")
+
+
+def inside():
+    """the calm core of the text, without first lines and line edges, beside as many words of the whole text and of Chinese"""
+    rng = random.Random(SEED)
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    out = [f"{'text':44}{'words':>7}{'kinds':>7}{'bits':>7}{'once':>6}{'top 100':>9}{'80 % of words by':>18}{'joints':>8}{'bound':>7}   strongest"]
+
+    def row(name, words, joints):
+        counts, reached, needed = Counter(words), 0, 0
+        for _, n in counts.most_common():
+            reached, needed = reached + n, needed + 1
+            if reached >= .8 * len(words):
+                break
+        bits = -sum(c / len(words) * math.log2(c / len(words)) for c in counts.values())
+        bound, _ = joints_beyond(joints, rng)
+        out.append(f"{name:44}{len(words):7}{len(counts):7}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}{sum(c for _, c in counts.most_common(100)) / len(words):9.0%}{needed:>12} kinds{len(joints):8}{len(bound):7}   "
+                   + ", ".join(f"{a} {b} {n}/{e:.0f}" for _, (a, b), n, e in bound[:12]))
+        print(out[-1], flush=True)
+
+    def beside(some, form=str):
+        return [(form(a.word), form(b.word), (a.I + a.L, *group_of(form(a.word), form(b.word), 2))) for a, b in zip(some, some[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap]
+    core = [t for t in toks if inner(t)]
+    edge = [t for t in toks if not inner(t)]
+    row("whole text, as many words", [t.word for t in rng.sample(toks, len(core))], beside(toks)[:len(beside(core))])
+    row("first lines and line edges", [t.word for t in edge], beside(edge))
+    row("inside the lines", [t.word for t in core], beside(core))
+    row("inside the lines, loosely spelled", [loose(t.word) for t in core], beside(core, loose))
+    for language in "AB":
+        some = [t for t in core if t.L == language]
+        row(f"inside the lines, Currier {language}", [t.word for t in some], beside(some))
+    for book in CONTROL_TEXTS:
+        units = by_ear(book)
+        for rounds, name in enumerate(("syllables", "joined once", "joined twice")):
+            words = units[:len(core)]
+            row(f"{book} by ear, {name}", words, [(a, b, (i // (CONTROL_PAGE * CONTROL_SECTION), a[-1], b[0])) for i, (a, b) in enumerate(zip(words, words[1:])) if (i + 1) % CONTROL_LINE])
+            units = joined_words(units, rng)
+    INSIDE_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def common_words():
+    """the commonest words among themselves: which seek and which avoid each other, with and without the joining rules, beside the commonest Chinese syllables and words"""
+    rng = random.Random(SEED)
+    toks, _ = voynich_joints()
+    core = [t for t in toks if inner(t)]
+    out = []
+
+    def table(name, joints):
+        """joints (first, second, section): expected from the counts inside a section, then inside a section with last sign and opening kept"""
+        counts = Counter(w for a, b, _ in joints for w in (a, b))
+        common = {w for w, _ in counts.most_common(TOP_COMMON)}
+        cells = []
+        for keep_joint in (False, True):
+            groups = defaultdict(list)
+            for a, b, section in joints:
+                groups[(section, *(group_of(a, b, 2) if keep_joint else ()))].append((a, b))
+            expected, found = Counter(), Counter((a, b) for a, b, _ in joints if a in common and b in common)
+            for rows in groups.values():
+                firsts, seconds = (Counter(w for w in side if w in common) for side in zip(*rows))
+                for a, n in firsts.items():
+                    for b, m in seconds.items():
+                        expected[a, b] += n * m / len(rows)
+            likely = [pair for pair, e in expected.items() if e >= MIN_EXPECTED and pair[0] != pair[1]]
+            strength = {pair: (found[pair] - expected[pair]) / expected[pair] ** .5 for pair in likely}
+            cells.append((len(likely), sum(z * z for z in strength.values()) / max(len(likely), 1), sum(found[p] >= 2 * expected[p] for p in likely) / max(len(likely), 1), sum(found[p] <= expected[p] / 2 for p in likely) / max(len(likely), 1),
+                          sorted(strength, key=strength.get), found, expected))
+        for label, (number, spread, double, half, order, found, expected) in zip(("free", "joining rules kept"), cells):
+            out.append(f"{name:36}{label:>20}{number:7}{spread:9.2f}{double:9.0%}{half:7.0%}")
+            for word, some in (("seek", order[::-1]), ("avoid", order)):
+                out.append(f"      {word}: " + ", ".join(f"{a} {b} {found[a, b]}/{expected[a, b]:.0f}" for a, b in some[:14]))
+        print("\n".join(out[-6:]), flush=True)
+    out.append(f"{f'the {TOP_COMMON} commonest among themselves':36}{'':>20}{'pairs':>7}{'spread':>9}{'double':>9}{'half':>7}   (spread 1 = chance)")
+    print(out[0])
+    voynich = [(a, b) for a, b in zip(core, core[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap]
+    table("Voynich, inside the lines", [(a.word, b.word, a.I + a.L) for a, b in voynich])
+    for language in "AB":
+        table(f"Voynich {language}, inside the lines", [(a.word, b.word, a.I) for a, b in voynich if a.L == language])
+    for book in CONTROL_TEXTS:
+        units = by_ear(book)
+        for name in ("syllables", "joined once", "joined twice"):
+            words = units[:len(core)]
+            table(f"{book}, {name}", [(a, b, i // (CONTROL_PAGE * CONTROL_SECTION)) for i, (a, b) in enumerate(zip(words, words[1:])) if (i + 1) % CONTROL_LINE])
+            units = joined_words(units, rng)
+    COMMON_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
 def freedom():
@@ -545,6 +634,10 @@ def beyond_rules():
 
 
 if __name__ == "__main__":
+    if "--inside" in sys.argv:
+        sys.exit(inside())
+    if "--common" in sys.argv:
+        sys.exit(common_words())
     if "--merged" in sys.argv:
         sys.exit(merged())
     if "--singles" in sys.argv:

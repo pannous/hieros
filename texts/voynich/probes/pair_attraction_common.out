@@ -1,0 +1,73 @@
+the 100 commonest among themselves                        pairs   spread   double   half   (spread 1 = chance)
+Voynich, inside the lines                           free     36     4.86      17%    28%
+      seek: chedy qokain 18/6, shedy qokedy 17/6, ol chedy 22/10, ol shedy 19/8, shedy qokeedy 14/5, chedy qokedy 13/5, chol daiin 20/11, qokain chedy 10/6, shedy qokain 9/6, chedy qokeedy 8/6, qokain shedy 7/5, ol daiin 8/6, qokedy chedy 7/6, chor daiin 7/6
+      avoid: ol qokain 0/6, ol qokedy 0/6, chedy aiin 0/6, chey chedy 0/6, ol qokeedy 0/6, s daiin 0/6, chedy shedy 1/7, qokeedy ol 0/5, aiin chedy 1/6, chol s 2/6, chedy ol 5/8, daiin ol 3/5, daiin chol 5/8, shedy ol 6/8
+Voynich, inside the lines             joining rules kept     93     1.19       1%     9%
+      seek: shey qokain 13/6, or aiin 41/28, r ain 11/6, aiin okal 10/5, chedy qokeey 18/11, o l 15/9, shedy qokaiin 14/9, s or 10/6, chedy qol 10/6, r aiin 17/12, chedy qokain 18/13, qokedy qokeedy 9/6, shedy chedy 8/5, aiin chey 10/7
+      avoid: aiin chedy 1/6, ol chol 1/6, or ar 7/14, cheo l 1/5, qokain chey 3/7, chedy qokeedy 8/14, daiin ol 3/7, shey qokeedy 3/7, shedy qokar 2/5, or al 5/9, shedy qokain 9/14, daiin dar 3/6, shedy qokal 5/8, or ain 5/8
+Voynich A, inside the lines                         free      4     3.12       0%    25%
+      seek: chol daiin 20/10, chor daiin 7/6, daiin chol 5/7, chol s 2/5
+      avoid: chol s 2/5, daiin chol 5/7, chor daiin 7/6, chol daiin 20/10
+Voynich A, inside the lines           joining rules kept      6     0.47       0%     0%
+      seek: chol daiin 20/15, chor daiin 7/6, s aiin 16/16, daiin chol 5/5, chol chor 4/5, daiin cthy 4/6
+      avoid: daiin cthy 4/6, chol chor 4/5, daiin chol 5/5, s aiin 16/16, chor daiin 7/6, chol daiin 20/15
+Voynich B, inside the lines                         free     26     6.02      23%    31%
+      seek: chedy qokain 18/6, shedy qokedy 17/6, ol chedy 22/9, ol shedy 19/8, shedy qokeedy 14/5, chedy qokedy 13/5, qokain chedy 10/6, shedy qokain 9/6, chedy qokeedy 8/6, qokain shedy 7/5, qokedy chedy 7/6, qokain ol 6/5, qokedy ol 5/5, shedy chedy 8/9
+      avoid: ol qokain 0/6, ol qokedy 0/6, chedy aiin 0/6, ol qokeedy 0/6, chey chedy 0/6, chedy shedy 1/7, qokeedy ol 0/5, aiin chedy 1/6, chedy ol 5/8, shedy ol 6/8, or chedy 4/5, qokeedy chedy 5/6, shedy chedy 8/9, qokedy ol 5/5
+Voynich B, inside the lines           joining rules kept     69     1.06       1%     6%
+      seek: shey qokain 13/6, chedy qokeey 18/11, or aiin 34/24, shedy qokaiin 14/9, chedy qol 10/6, o l 9/5, aiin chey 10/6, chedy qokain 18/13, qokedy qokeedy 9/6, r aiin 14/10, shedy chedy 8/5, l chedy 9/6, ol kaiin 8/5, or shedy 8/5
+      avoid: aiin chedy 1/6, or ar 7/14, qokain chey 3/7, chedy qokeedy 8/14, shey qokeedy 3/7, shedy qokar 2/5, shedy qokain 9/14, or al 5/9, shey qokeey 3/6, shedy qokal 5/8, qokeedy qokain 5/8, or ain 5/7, chedy qokal 5/7, qokeedy qokaiin 4/6
+黃帝內經, syllables                                     free    342    11.72      15%    37%
+      seek: siu jam 63/5, jaa kei 76/12, so zi 67/11, so wai 40/6, kei faa 46/10, jam joeŋ 34/6, zi wai 71/21, kei wan 30/6, si wai 27/5, faa soeŋ 30/8, kei biŋ 32/9, soeŋ siu 24/6, hon faa 22/5, ci jyu 22/5
+      avoid: jaa zi 1/17, jyu zi 7/24, kei jyu 2/16, taai zi 0/11, jam kei 0/11, zi jyut 1/12, jaa jyu 0/10, kei ji 4/17, siu kei 0/10, kei siu 0/10, taai kei 0/10, zi jyu 10/25, ji jyut 0/8, ji ze 1/10
+黃帝內經, syllables                       joining rules kept    512     6.89      11%    27%
+      seek: dai jyut 86/10, taai jam 66/16, kyut jam 54/13, baak jyut 87/29, kei baak 92/38, siŋ fuk 30/7, taai joeŋ 56/19, dou jaa 34/10, taai soeŋ 22/6, siu joeŋ 62/28, biŋ zoi 28/9, taai kok 21/6, ci jyu 22/6, taai kuŋ 20/6
+      avoid: kei bat 6/37, baak ji 1/19, taai ji 0/16, taai jyut 0/16, siu jaa 2/19, taai jaa 1/17, siu ji 1/16, sik jyut 0/14, siu kei 0/14, taai kei 0/14, haa kei 1/14, soeŋ faa 1/14, dai jyu 0/11, ji jyut 0/11
+黃帝內經, joined once                                   free     64     6.22      12%    28%
+      seek: zi hei 35/9, siŋ zi 23/6, zuŋ zi 22/6, ji jaa 25/9, zi seoi 17/6, hei jyu 15/6, si zi 16/7, ji wai 18/8, zi jaa 21/12, ji zi 32/22, zi jyu 23/15, jau zi 11/7, jyu ji 17/12, san zi 12/8
+      avoid: zi wai 0/11, hei zi 0/10, bat zi 0/10, jaa zi 2/13, zi soeŋ 0/9, zi kei 0/8, seoi zi 0/7, ji bat 0/6, zik zi 0/6, zi biŋ 0/6, si ji 0/5, jaa jyu 1/6, kei ji 1/6, jaa ji 4/9
+黃帝內經, joined once                     joining rules kept    113     4.24       8%    21%
+      seek: keibaak jyut 75/23, siu soeŋ 18/5, zuŋ zi 22/9, sei zi 17/7, zi hei 35/19, siŋ zi 23/11, zi seoi 17/7, sozi wai 54/35, jyu ci 15/7, zi zak 12/5, jik zi 28/16, jyu ji 17/9, hei jyu 15/8, zi jyun 11/5
+      avoid: keibaak ji 0/18, keibaak jyu 0/9, zi soeŋ 0/8, hei zi 0/8, jyu kei 0/7, zi kei 0/6, zi wai 0/6, bat zi 0/6, seoi zi 0/6, joeŋ zi 0/6, wai jaa 0/6, wai hei 0/5, jyu san 0/5, faa zoi 0/5
+黃帝內經, joined twice                                  free     22     5.12      14%    36%
+      seek: ji wai 17/5, zi jyu 18/8, si zi 13/5, ji zi 21/14, zi jaa 11/6, jyu zi 12/8, soeŋ zi 8/5, jyu ji 10/7, wai ji 7/5, zi san 7/6, san zi 7/6, zi si 6/5, ji jyu 6/7, jaa ji 4/6
+      avoid: zi ji 0/14, zi wai 0/7, wai zi 0/7, hei zi 0/5, zi hei 0/5, zi soeŋ 0/5, ji jaa 1/5, jaa zi 2/7, jaa ji 4/6, ji jyu 6/7, zi si 6/5, san zi 7/6, zi san 7/6, wai ji 7/5
+黃帝內經, joined twice                    joining rules kept     39     2.62       5%    18%
+      seek: zi seoi 21/8, zi jyu 18/9, hon jyu 11/5, jau zi 10/5, si zi 13/7, jyu zi 12/7, ji wai 17/12, faat zi 8/5, soeŋ wai 9/6, jyu ji 10/7, zi nin 9/6, ji zi 21/17, ze si 10/8, zi jaa 11/9
+      avoid: zi ji 0/12, bat zi 0/7, wai zi 0/6, zi soeŋ 0/5, hei zi 0/5, ji jaa 1/7, ji ze 1/5, zi jau 5/7, hei wai 4/5, zi ze 6/7, ji seoi 5/6, jyu wai 5/6, ji jyu 6/6, ji soeŋ 5/5
+傷寒論, syllables                                      free    284    23.52      11%    43%
+      seek: kwai zi 105/6, soeŋ hon 73/6, ji seoi 68/7, zyu zi 81/10, jat siŋ 55/6, mei ji 67/9, haa zi 60/9, heoi zi 66/11, ji loeŋ 60/10, fuk jat 47/7, jat loeŋ 39/6, zi wan 34/6, cou ji 31/5, zi toŋ 40/12
+      avoid: loeŋ zi 0/12, toŋ zi 0/12, zi loeŋ 0/11, jat zi 4/18, mak ji 0/10, ji toŋ 0/10, jat ze 0/10, saam zi 0/10, ji hon 4/16, bat ze 0/9, jat hon 0/9, zi joeŋ 1/11, zyu ji 0/9, joek zi 1/11
+傷寒論, syllables                        joining rules kept    457     8.76      12%    33%
+      seek: taai joeŋ 70/11, loeŋ zek 45/7, miŋ jyut 44/8, saaŋ koeŋ 38/7, ceoi saam 34/6, faat jit 53/14, soeŋ hon 73/24, mei ji 67/25, toŋ zyu 73/29, ji seoi 68/27, toŋ foŋ 65/27, hon ceot 81/37, kwai zi 105/53, daai bin 27/8
+      avoid: daai zi 1/22, taai ji 1/21, soeŋ heoi 0/18, siŋ hon 2/21, loeŋ zyu 0/17, jan ceot 0/17, zi joeŋ 1/16, soeŋ hei 1/16, toŋ faat 1/15, bat hon 7/25, zyu ze 1/15, bat ze 0/13, mei jat 0/13, jat lei 0/12
+傷寒論, joined once                                    free     56     6.56      11%    41%
+      seek: ji fuk 25/6, toŋ ji 25/7, bat zi 26/9, soeŋ ji 17/5, jaa ji 19/8, zi jyu 24/11, zi joek 14/7, zi si 10/5, ze zi 19/12, zi kei 10/6, ze ji 18/12, ji jat 17/12, fuk zi 10/7, si zi 8/5
+      avoid: zi ji 0/27, jyu ji 0/10, ji zi 11/26, ji seoi 0/7, toŋ zi 0/6, jaa zi 1/8, zi toŋ 0/6, joek zi 1/7, ji biŋ 2/9, jat ze 0/5, zi saam 0/5, kwaizi zi 0/5, ji ze 4/11, zi ze 5/12
+傷寒論, joined once                      joining rules kept    117     9.28      15%    21%
+      seek: meiji seoi 72/12, wanfuk jatsiŋ 41/8, taaijoeŋ biŋ 51/21, saamloeŋ cit 21/6, makfau ji 22/6, toŋzyu zi 91/48, kamcou ji 33/13, siŋheoi zi 56/27, zi jyu 24/9, kwaizi toŋ 27/11, ji loeŋzek 39/18, saam siŋheoi 33/15, zi wanfuk 34/17, bat zi 26/12
+      avoid: zi ji 0/18, jyu ji 0/15, ji seoi 0/12, toŋzyu ze 0/11, siŋheoi ze 0/10, jatsiŋ ji 0/7, zi saam 0/7, zi toŋ 0/7, zi ze 5/15, meiji saam 0/6, taaijoeŋ bun 0/6, taaijoeŋ bat 0/5, heoi zi 0/5, saam saamloeŋ 0/5
+傷寒論, joined twice                                   free     14     6.61      21%    29%
+      seek: ze ji 20/7, zi jyu 21/8, ji jat 13/5, ze zi 11/8, jat ji 7/5, jat zi 7/6, jyu zi 10/9, zi jat 5/5, ji zi 12/16, ji ze 4/7, zi ze 2/7, ji jyu 2/7, jyu ji 0/8, zi ji 0/15
+      avoid: zi ji 0/15, jyu ji 0/8, ji jyu 2/7, zi ze 2/7, ji ze 4/7, ji zi 12/16, zi jat 5/5, jyu zi 10/9, jat zi 7/6, jat ji 7/5, ze zi 11/8, ji jat 13/5, zi jyu 21/8, ze ji 20/7
+傷寒論, joined twice                     joining rules kept     35     3.24      11%    20%
+      seek: zi jyu 21/7, zi wanfukjatsiŋ 22/8, ji jat 13/6, fuk zi 11/5, zi bat 10/6, bit zi 9/6, zi kei 8/5, ze ji 20/16, jat zi 7/5, jat ŋ 8/6, zi wo 7/6, zi joek 6/5, jyu zi 10/9, ze zi 11/10
+      avoid: zi ji 0/12, joek zi 0/6, zi ze 2/9, jyu ji 0/5, ji faan 0/5, ji jyu 2/7, ci zi 3/6, bat ji 3/5, mei zi 4/6, zi wai 3/5, seoi zi 5/7, ji joek 4/5, jat ji 7/8, zi jat 5/5
+本草, syllables                                       free    151   127.08       8%    72%
+      seek: jat miŋ 262/8, zyu zi 308/20, mei fu 121/6, piŋ zyu 105/5, hon zyu 98/10, mei san 85/9, duk zyu 47/5, zi soeŋ 18/5, san hon 18/6, fu mei 17/6, mei hon 18/8, san jat 13/6, san miŋ 16/8, zi mei 27/17
+      avoid: mei zi 2/18, san zi 0/13, zyu mei 0/13, jat zi 0/13, mei zyu 1/14, saaŋ zyu 0/11, hon zi 1/13, zi miŋ 3/16, mei miŋ 0/11, zi kuk 0/10, miŋ zyu 1/12, zyu hei 0/10, jat zyu 0/10, zyu san 0/10
+本草, syllables                         joining rules kept    246    12.79      14%    46%
+      seek: saaŋ saan 110/28, mei san 85/23, zik zeoi 34/6, mei kam 69/19, hiŋ san 115/41, piŋ zyu 105/39, duk zyu 47/13, ziŋ kaa 24/5, noi lou 26/6, mei haam 30/8, jik hei 64/26, hon jit 92/43, ok coŋ 24/6, fuk hiŋ 54/22
+      avoid: saaŋ san 0/34, zyu zuŋ 0/31, hiŋ saan 0/27, piŋ zi 0/25, jat mei 0/23, jik hiŋ 0/23, fuk hei 0/20, mei fuŋ 0/19, piŋ zuŋ 0/19, bou zi 0/19, hon jat 1/20, zi fu 8/30, cyun zyu 0/16, mei fuk 0/14
+本草, joined once                                     free     10     5.00       0%    80%
+      seek: zi jatmiŋ 7/6, jatmiŋ zi 4/6, zi zyuzi 3/6, jatmiŋ saaŋ 0/5, saaŋ jatmiŋ 0/5, zyuzi saaŋ 0/6, saaŋ zyuzi 0/6, zyuzi zi 0/7, jatmiŋ zyuzi 0/9, zyuzi jatmiŋ 0/9
+      avoid: zyuzi jatmiŋ 0/9, jatmiŋ zyuzi 0/9, zyuzi zi 0/7, saaŋ zyuzi 0/6, zyuzi saaŋ 0/6, saaŋ jatmiŋ 0/5, jatmiŋ saaŋ 0/5, zi zyuzi 3/6, jatmiŋ zi 4/6, zi jatmiŋ 7/6
+本草, joined once                       joining rules kept     45    14.02      13%    38%
+      seek: saaŋ saankuk 101/35, piŋ zyuzi 86/32, saaŋ cizaak 29/7, mouduk zyuzi 30/9, saaŋcyun kuk 77/40, hon zyuzi 74/45, kaufuk hiŋsan 57/33, meifu hon 36/19, jinnin jatmiŋ 14/6, noilou jatmiŋ 13/5, wan zyuzi 43/27, saaŋ piŋzaak 21/11, hiŋsan batlou 17/10, meifu wan 12/6
+      avoid: piŋ zi 0/21, saaŋcyun zyuzi 0/15, jatmiŋ saankuk 0/12, hon zaak 0/9, zyuzi saaŋ 0/9, mouduk zi 0/8, saaŋ saaŋcyun 0/8, zyuzi kaufuk 0/7, saaŋcyun kap 0/6, san jatmiŋ 0/6, wan zaak 0/6, jatmiŋ zyuzi 0/6, saaŋ seoi 0/5, kin kuk 0/5
+本草, joined twice                                    free      0     0.00       0%     0%
+      seek: 
+      avoid: 
+本草, joined twice                      joining rules kept      7     3.62      14%     0%
+      seek: meifu honzyuzi 23/10, meisan piŋzyuzi 15/9, meikam honzyuzi 12/8, meifu piŋzyuzi 27/21, meihaam honzyuzi 8/6, meikam piŋzyuzi 25/23, meihaam piŋzyuzi 14/13
+      avoid: meihaam piŋzyuzi 14/13, meikam piŋzyuzi 25/23, meihaam honzyuzi 8/6, meifu piŋzyuzi 27/21, meikam honzyuzi 12/8, meisan piŋzyuzi 15/9, meifu honzyuzi 23/10
