@@ -155,3 +155,9 @@ The user: it recalls the Hebrew Bereshit "in the beginning", which would do the 
 - (C) So the word stands on its meaning, not on the letters. A test needs the same values to work elsewhere, and simple substitution is ruled out for the running text (weakened_ideas.md); the row could still be a spelled word of its own.  
 - (C, web) **Shrinking rows:** abracadabra is the only one found before 1450, drawn as a triangle in a 13th-century copy of Serenus from Canterbury ([National Geographic](https://www.nationalgeographic.com/premium/article/abracadabra-meaning-malaria-spell-magic)). Nothing with rows of 8, 7, 6, 5 was found. It drops the last letter each time; f49v does not. Weakened.  
 - (C, web) Others see six or seven signs going round ([voynich.ninja](https://www.voynich.ninja/thread-458.html), [thevoynich.org](https://thevoynich.org/resources/tools/substrate/static/folio-f1r.html)); no accepted reading (search excerpts only).  
+
+## The start of the weight row in the column? (C, 2026-12-31, probes/weight_ring.py column)  
+- Column with the ring numbers: y15 o1 s12 sh16 y15 d3 o1 f9 @169 10 x6 (air) d3 sh16 y15 f9 f9 y15 o1 d3 s12 f9 c16 @172 17 x6 t11 **o1 @195 l2 r4** t11 o1 x6 p9 d3.  
+- **o ? l r 󿐔 ? 󿐚 󿐃 = 1 ? 2 4 stands as at the start of the inner ring, o v l r = 1 5 2 4.** l and r occur only here in the column. Stirred: 1 in 220, but seen after looking.  
+- Against: the sign in between is @195, by eye a slanting stem with a comma, close to r 󿐃 and not a turned v 󿐛. And no m 8 follows but t 11. Three of four places agree.  
+- No other row, step or sum seen by eye.  

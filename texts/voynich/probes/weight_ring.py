@@ -12,7 +12,9 @@ anything about its text line (word count, signs, first sign, likeness of lines w
 the star pages (opening sign, lines, words) go round?
 "endings": the row opens o v l r m aiin, and l r m aiin are the four endings after a and o in the text; how often does a stirred row do that?
 "wheels": the labels of the month and sky wheels with the ring numbers put in, printed for reading by eye.
-usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels] > weight_ring[_rows].out"""
+"builders": two or more single signs before a word: does the word hold the last two again (o d okeeod)? Against the same words dealt again.
+"column": the f66r column with the ring numbers, and how often it holds the start of the inner row, o ? l r, when stirred.
+usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column] > weight_ring[_rows].out"""
 import random
 import re
 import sys
@@ -373,6 +375,36 @@ def ending_weight(word):
     return end and ({"l": 2, "r": 4, "m": 8}.get(end[0]) or 2 + 10 * len(end[0]))
 
 
+def builders():
+    lines, found = defaultdict(list), []
+    for t in tokens():
+        lines[t.folio, t.line, t.locus].append(t.word)
+    for place, words in lines.items():
+        for i in range(2, len(words)):
+            if len(words[i]) > 1 and len(words[i - 1]) == len(words[i - 2]) == 1:
+                found.append((place, words[i - 2] + words[i - 1], words[i]))
+
+    def holds(signs, word):
+        return re.search(".*".join(map(re.escape, signs)), word) is not None
+    for (folio, line, _), signs, word in found:
+        print(f"{folio}.{line} {' '.join(signs)} · {word}{'   <- holds them' if holds(signs, word) else ''}")
+    rng, dealt, words = random.Random(SEED), 0, [word for *_, word in found]
+    for _ in range(2000):
+        rng.shuffle(words)
+        dealt += sum(holds(signs, word) for (_, signs, _), word in zip(found, words))
+    print(f"{sum(holds(s, w) for _, s, w in found)} of {len(found)} words hold the signs before them, dealt again {dealt / 2000:.1f}")
+
+
+def column():
+    signs = [t.word for t in tokens() if t.folio == "f66r" and t.locus == "L" and (len(t.word) == 1 or t.word in ("sh", "@169;", "@172;", "@195;"))]
+    print(" ".join(f"{s}={ {**PLACE, 'sh': 16, '@169;': 10, '@172;': 17}.get(s, '?')}" for s in signs))
+
+    def opens_like_the_ring(row):
+        return any(row[i] == "o" and row[i + 2:i + 4] == ["l", "r"] for i in range(len(row) - 3))
+    rng = random.Random(SEED)
+    print(f"o ? l r in the column: {opens_like_the_ring(signs)}, stirred {sum(opens_like_the_ring(rng.sample(signs, len(signs))) for _ in range(SHUFFLES))} of {SHUFFLES}")
+
+
 def wheels():
     labels = defaultdict(list)
     for t in tokens():
@@ -387,7 +419,7 @@ def wheels():
 
 
 def main():
-    for mode in (endings, wheels):
+    for mode in (endings, wheels, builders, column):
         if mode.__name__ in sys.argv:
             return mode()
     if "sizes" in sys.argv:
