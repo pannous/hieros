@@ -1306,3 +1306,4 @@ As common as in the medical classics, but they stand side by side as often as ch
 ## -edy as -ung, -ong; sol = 水; olk- words as bath words (2026-12-31)  
 - -edy has not the first sounds of -ung or -ong in Hakka and Cantonese (+0.06 to +0.28 in the medical books). -edy as the -ang/-eng of 行 生 更 is weakened too: +0.90 with the novel 西遊記 in the counts (hero 行者), +0.54 (chance 0.15) without it. Details: ang_gap.md.  
 - sol is mostly ol with the s- of the line start. olkain and olkeedy are lkain and lkeedy of the star pages with an o. Details: original_order.md.  
+- -eedy as -ung (2026-12-31): the likeness comes from 中 alone (+0.50 → -0.01 without it). -edy as Min -ong: only Zhangzhou 1604 and Fuzhou agree, Amoy and Quanzhou do not, and it is twice too common. Details: ang_gap.md.  

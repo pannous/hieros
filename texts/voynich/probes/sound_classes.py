@@ -404,22 +404,41 @@ CHINESE_FIRST = (("tsh|tʂh|tɕh|ch", "H"), ("kh", "Kh"), ("th", "Th"), ("ts|tʂ
 EVA_FIRST = (("ckh", "Kh"), ("cth", "Th"), ("cph|cfh", "P"), ("ch", "H"), ("sh", "S"), ("k", "K"), ("t", "T"), ("p|f", "P"), ("d", "N"), ("l|r", "L"), ("s", "S"))
 EVA_ENDING = re.compile(r"(.*?)(e*d?y|e*o?dy|a[iy]*[nrlm]|e*o[lr]?|e*)")
 NG_SPELLINGS = ("-edy", "-eedy", "-ody")
+NG_JOINED = {"-edy -eedy": "e+dy$", "-edy -ody": "(?<!e)edy$|ody$", "all three": "[eo]dy$"}  # the spellings taken as one rhyme
+MIN_TABLES = {"Zhangzhou 1604": "1604马尼拉漳州2026-06-22.tsv", "Zhangzhou": "漳州2026-11-13.tsv", "Amoy 1883": "1883厦门（英厦辞典）2025-10-15.tsv", "Amoy": "厦门2026-10-4.tsv",
+              "Quanzhou": "泉州2026-10-23.tsv", "Chaozhou": "方言调查字表（潮州）3.2.0.tsv", "Jieyang": "揭阳2025-7-15.tsv", "Haikou": "海口2026-12-14.tsv",
+              "Putian": "莆田话同音字表2026-3-25.tsv", "Fuzhou": "福州话同音字表2025-5-21.tsv", "Fuqing": "福清2026-7-7.tsv", "Jian'ou": "建瓯话同音字表2026-9-18.tsv"}
 RHYME_LEAST = .01      # share of all syllables a rhyme needs
 RHYME_ROUNDS = 1000
 
 
-def ng_onsets():
-    """which first sounds stand before -edy, -eedy, -ody, and before which Chinese -ng rhyme do the same ones stand? likeness of the leanings (+1 = the same), and how often as many characters picked at random are as like"""
+def min_sounds():
+    """name → character → reading for every Min table, and the character counts of the medical books"""
+    from chinese_varieties import readings
+    from freq_candidates import plain
+    old = medical_sounds()[1]
+    tables = {name: readings(table) for name, table in MIN_TABLES.items()}
+    return {name: {c: plain(table[c].replace("ng", "ŋ"), "N")[0] for c in old if table.get(c)} for name, table in tables.items()}, old
+
+
+def core_sounds():
     sounds, old = medical_sounds()
+    return {name: {c: sounds[c][v][0] for c in old if v in sounds.get(c, {})} for v, name in CORE_VARIETIES.items()}, old
+
+
+def ng_onsets(readings_of=core_sounds, spellings=NG_SPELLINGS):
+    """which first sounds stand before -edy, -eedy, -ody, and before which Chinese -ng rhyme do the same ones stand? likeness of the leanings (+1 = the same), and how often as many characters picked at random are as like"""
+    varieties, old = readings_of()
+    patterns = {n: (VOYNICH_NASALS | NG_JOINED)[n] for n in spellings}
     rng = random.Random(1)
-    endings, every = {n: Counter() for n in NG_SPELLINGS}, Counter()
+    endings, every = {n: Counter() for n in spellings}, Counter()
     for t in tokens():
         if t.locus_type[0] == "P" and t.word.isalpha():
             stem = EVA_ENDING.fullmatch(t.word)[1]
             first = next((c for sign, c in EVA_FIRST if re.search(f"({sign})$", stem)), "none")
             every[first] += 1
-            for n in NG_SPELLINGS:
-                if re.search(VOYNICH_NASALS[n], t.word):
+            for n, pattern in patterns.items():
+                if re.search(pattern, t.word):
                     endings[n][first] += 1
 
     def lean(part, whole):
@@ -428,11 +447,10 @@ def ng_onsets():
     def alike(a, b):
         return sum(x * y for x, y in zip(a, b)) / (sum(x * x for x in a) * sum(y * y for y in b)) ** .5
     wanted = {n: lean(c, every) for n, c in endings.items()}
-    out = ["", "first sounds before the -ng endings, %", "  " + " " * 8 + "".join(f"{c:>6}" for c in FIRST_CLASSES)]
-    out += [f"  {n:8}" + "".join(f"{100 * c[k] / c.total():6.0f}" for k in FIRST_CLASSES) for n, c in {**endings, "all": every}.items()]
-    out += ["", "likeness to the first sounds of each Chinese rhyme (chance)", f"  {'':18}{'share %':>8}" + "".join(f"{n:>15}" for n in NG_SPELLINGS)]
-    for v, name in CORE_VARIETIES.items():
-        known = {c: sounds[c][v][0] for c in old if v in sounds.get(c, {})}
+    out = ["", "first sounds before the -ng endings, %", "  " + " " * 10 + "".join(f"{c:>6}" for c in FIRST_CLASSES)]
+    out += [f"  {n:10}" + "".join(f"{100 * c[k] / c.total():6.0f}" for k in FIRST_CLASSES) for n, c in {**endings, "all": every}.items()]
+    out += ["", "likeness to the first sounds of each Chinese rhyme (chance); last: the same without its most frequent character", f"  {'':18}{'share %':>8}" + "".join(f"{n:>15}" for n in spellings)]
+    for name, known in varieties.items():
         first = {c: next((k for sign, k in CHINESE_FIRST if re.match(sign, s)), "none") for c, s in known.items()}
         whole, rhymes = Counter(), defaultdict(list)
         for c, s in known.items():
@@ -451,7 +469,9 @@ def ng_onsets():
                 continue
             real = lean(part, whole)
             drawn = [lean(profile(rng.sample(list(known), len(characters))), whole) for _ in range(RHYME_ROUNDS)]
-            out.append(f"  {name + ' -' + rhyme:18}{100 * part.total() / whole.total():8.1f}" + "".join(f"{f'{alike(real, wanted[n]):+.2f} ({sum(alike(d, wanted[n]) >= alike(real, wanted[n]) for d in drawn) / RHYME_ROUNDS:.3f})':>15}" for n in NG_SPELLINGS))
+            heaviest = max(characters, key=lambda c: old[c])
+            without = lean(profile([c for c in characters if c != heaviest]), whole)
+            out.append(f"  {name + ' -' + rhyme:18}{100 * part.total() / whole.total():8.1f}" + "".join(f"{f'{alike(real, wanted[n]):+.2f} ({sum(alike(d, wanted[n]) >= alike(real, wanted[n]) for d in drawn) / RHYME_ROUNDS:.3f})':>15}" for n in spellings) + f"   without {heaviest}: " + " ".join(f"{alike(without, wanted[n]):+.2f}" for n in spellings))
     return out
 
 
@@ -459,6 +479,11 @@ def main():
     if "--ang" in sys.argv:
         text = "\n".join(nasal_rhymes() + ng_onsets())
         Path(__file__).with_name("sound_classes_ang.out").write_text(text + "\n", encoding="utf8")
+        print(text)
+        return
+    if "--min" in sys.argv:
+        text = "\n".join(ng_onsets(min_sounds, (*NG_SPELLINGS, *NG_JOINED)))
+        Path(__file__).with_name("sound_classes_min.out").write_text(text + "\n", encoding="utf8")
         print(text)
         return
     text = "".join(han(CHINESE["西遊記"]) for _ in [0])[:SAMPLE_CHARACTERS]

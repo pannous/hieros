@@ -35,3 +35,29 @@ Do the same first sounds stand before the EVA ending and before the Chinese rhym
 - (C) About 26 rhymes were tried with three endings (78 values), so a few values of 0.01 to 0.05, like Min -ong, are expected by luck.  
 - (U) chedy = 行, shedy = 生, qokedy = 更, otedy = 等 lose their support from the first sounds. They stay possible by our key only, like other words of the same sound.  
 - (U) -eedy as -ung: right size (3.4 against 3.6 and 3.7 %), likeness +0.47 to +0.61, within chance.  
+
+## -eedy as -ung, -edy as Min -ong (user's choice, 2026-12-31): both weakened  
+Twelve Min tables, medical books only, each value also without the rhyme's most frequent character. Source: probes/sound_classes.py --min → sound_classes_min.out (and --ang).  
+
+| -eedy 󿐆󿐆󿐉󿐗 against -ung | likeness (chance) | without 中 |  
+|---|---|---|  
+| Hakka | +0.50 (0.15) | -0.01 |  
+| Cantonese | +0.47 (0.16) | -0.03 |  
+| Dunhuang | +0.61 (0.17) | -0.07 |  
+
+- (C) The likeness of -eedy to -ung is the one word 中; without it nothing is left.  
+
+| -edy 󿐆󿐉󿐗 against the Min -ong kind | % of syllables | likeness (chance) | without the most frequent |  
+|---|---|---|---|  
+| Zhangzhou 1604 -ong (上 風 藏 傷 從) | 4.0 | +0.61 (0.03) | +0.70 (上) |  
+| Zhangzhou today -ong | 2.3 | +0.57 (0.11) | +0.25 (黃) |  
+| Fuzhou -ung (風 藏 湯) | 4.1 | +0.72 (0.04) | +0.59 (風) |  
+| Putian -ong (黃 藏 湯) | 3.0 | +0.71 (0.04) | +0.31 (黃) |  
+| Amoy 1883 / today -ong | 3.9 / 3.1 | -0.39 / -0.20 | +0.22 / +0.76 (陽) |  
+| Quanzhou -ong | 4.1 | -0.06 | +0.41 (陽) |  
+
+- (C) Only Zhangzhou 1604 and Fuzhou hold without their most frequent word. Amoy and Quanzhou do not agree, and -edy (8.1 %) is twice as common as the rhyme. About 55 Min rhymes were tried, so some values near 0.03 are luck.  
+- (C) General lesson: one frequent character (行, 中, 陽, 上) decides such a likeness. The probe now always shows the value without it.  
+- (C) -edy and -eedy look like one ending in two spellings: after k and t both are common (qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 276, qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 307), after ch and sh mostly one e (chedy 󿐌󿐏󿐆󿐉󿐗 507, cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 59; shedy 󿐊󿐏󿐆󿐉󿐗 435, sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 83). They have the same neighbours (shedy, chedy, qokeey) and stand beside each other as often as beside themselves. This fits the older e/ee value 0.83 (statistics.md).  
+- (C) -edy and -ody change by section: baths 187 and 2 per 1,000, pharma 2 and 57. Joined with -ody the likeness to Zhangzhou 1604 stays +0.62.  
+- (U) If -edy, -eedy (and perhaps -ody) are one rhyme, it is 11.5 (14) % of the words, more than any single -ng rhyme in the six core dialects except Wu -ang; that suggests several rhymes in one spelling.  
