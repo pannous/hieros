@@ -122,3 +122,24 @@ Two words that differ only in the last sign, on the same page: does the next wor
 Medical books, probes/key_compare.out. Likeness minus the shuffled control, mean of 12 varieties: as now -0.010, both one old stop -0.010, both open -0.011.  
 - (C) The match per syllable gets a little worse as a stop (0.838 against 0.850) and a little better as an open ending (0.861).  
 - (C) No dialect wins under any of the three. So this test cannot tell what -l and -r are.  
+
+## Compared with the Korean l (rule only, no readings; user's choice, 2026-12-31): the order of the signs fits, the strength does not  
+Korean has one liquid, spoken r or l by what follows. Measured for Korean by Crosby & Dalola 2021 (https://doi.org/10.3765/plsa.v6i1.5002, table 1): share of l between vowels 0.7 %, before h 40 %, before other consonants 100 %, before a pause 100 %.  
+Share of -l 󿐚 (against -r 󿐃) after a or o, by the next sign (probes/gallows_frames.py --endings, l_or_r_by_next_sign):  
+| next sign | Currier B, inside the word | B, over the space | A, inside | A, over the space |  
+|---|---|---|---|---|  
+| a 󿐐 | 44 % | 14 % | 28 % | 21 % |  
+| o 󿐔 | 63 | 45 | 59 | 50 |  
+| y 󿐗 | 73 | 39 | 56 | 43 |  
+| sh 󿐊󿐏 | 89 | 54 | 75 | 48 |  
+| ch 󿐌󿐏 | 90 | 56 | 68 | 52 |  
+| d 󿐉 | 91 | 84 | 93 | 73 |  
+| k 󿐢 | 99 | 90 | 100 (17 cases) | 77 |  
+| line end | | 63 | | 54 |  
+
+- (C) **The same order inside the word and over the space:** a lowest, then o and y, then ch and sh, then d and k. Rank agreement over ten signs 0.73 in B, 0.68 in A. So the choice is not only a matter of the space.  
+- (C) **ch and sh stand in the middle,** clearly so over the space, as Korean h does (40 %). Seen after the count, not predicted before it.  
+- (C) **Against a Korean-like rule:** before o and y about half have l, inside words of B even most (oly 󿐔󿐚󿐗 42, olaiin 󿐔󿐚󿐐󿐀󿐀󿐁 26, ory 󿐔󿐃󿐗 12); Korean has next to none. At the line end only 63 and 54 % have l, Korean has all before a pause.  
+- (C) So l and r are not simply one sound in two forms. A lean of this order would also come from two different sounds, or from a pen habit.  
+- Caveat: some words written as one may be two words with a missing space.  
+- (U) Likely, only if -l and -r are one ending: the next sound chooses between them, a, o, y act as vowels, k and d as consonants, and ch, sh as something weak like h. That would agree with our reading of ch alone as a breath.  

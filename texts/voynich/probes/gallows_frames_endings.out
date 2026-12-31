@@ -100,6 +100,13 @@ share of -l by the start of the next word (words)
   B longer words, all joints        14% (429) 45% (1020)  68% (360)  85% (193)  55% (778)  53% (540)   72% (40)  88% (169)   82% (77)  79% (136)  42% (100)  60% (343)
   B longer words, never joined      16% (302)  44% (949)  68% (360)  83% (154)  49% (667)  47% (481)   72% (39)  85% (137)   81% (75)  79% (136)   39% (80)  60% (343)
 
+l or r after a or o: share of l by the sign that follows (cases); a rule of sound must hold inside the word too
+                                       a           o           y          ch          sh           q           s           d           k           t           p           f           l           r    line end
+  A inside the word             28% (98)   59% (124)   56% (145)    68% (82)    75% (32)    100% (1)    94% (49)   93% (179)   100% (17)    100% (5)     75% (4)    100% (2)      0% (3)    100% (2)           -
+  A over the space              21% (63)   50% (542)   43% (142)   52% (808)   48% (355)   62% (189)   63% (120)   73% (509)    77% (53)    77% (22)     44% (9)     50% (4)    70% (10)     67% (9)   54% (245)
+  B inside the word            44% (438)   63% (313)   73% (328)   90% (325)   89% (155)    100% (1)   100% (46)   91% (172)   99% (513)    98% (48)    88% (17)    95% (20)    67% (12)   100% (10)           -
+  B over the space             14% (640)  45% (1211)   39% (125)   56% (961)   54% (628)   68% (386)    77% (52)   84% (226)   90% (243)    81% (89)    65% (17)    75% (12)   79% (178)    78% (55)   63% (421)
+
 A: two last signs on the same stem and page, joints never written as one word: spread over the neighbours (chance), and share of the first before vowel signs a o y / other signs / at the line end
                 in play     ending before       start after     place in line    vowel  other   end
   l / r             867      1.77 (0.000)      1.48 (0.052)      2.95 (0.016)      49%    57%   53%

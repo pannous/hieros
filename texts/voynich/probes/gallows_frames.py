@@ -26,6 +26,7 @@ MIN_FRAME = 5
 SHOWN = 14
 SEED = 17
 GAP = "_"
+NEXT_SIGNS = ("a", "o", "y", "ch", "sh", "q", "s", "d", "k", "t", "p", "f", "l", "r", "line end")
 SAMPLE_SIZE = 1867  # words with one f or p in paragraph text: every pair is also judged on that many words
 SAMPLES = 100
 SAMPLE_ROUNDS = 200
@@ -558,6 +559,28 @@ def last_l_or_r(lines):
         f"  {title:32}" + "".join(f"{f'{sum(v) / len(v):.0%} ({len(v)})' if (v := found[x]) else '-':>11}" for x in starts) for title, found in shares.items()]
 
 
+def l_or_r_by_next_sign(lines):
+    """Korean speaks its one liquid as r before a vowel, l before a consonant and in a pause: does -l / -r after a or o follow that inside the word as well as over the space?"""
+    out = ["", "l or r after a or o: share of l by the sign that follows (cases); a rule of sound must hold inside the word too",
+           " " * 28 + "".join(f"{x:>12}" for x in NEXT_SIGNS)]
+    parts = {"A": ("herbal A", "pharma"), "B": ("herbal B", "baths", "stars")}
+    for part, sections in parts.items():
+        found = {"inside the word": defaultdict(list), "over the space": defaultdict(list)}
+        for (_, _, section), words in lines.items():
+            if section not in sections:
+                continue
+            for k, word in enumerate(words):
+                units = UNIT.findall(word)
+                following = UNIT.match(words[k + 1])[0] if k + 1 < len(words) else "line end"
+                for i in range(1, len(units)):
+                    if units[i] in ("l", "r") and units[i - 1] in ("a", "o"):
+                        place, sign = ("inside the word", units[i + 1]) if i + 1 < len(units) else ("over the space", following)
+                        found[place][sign].append(units[i] == "l")
+        for place, shares in found.items():
+            out.append(f"  {part + ' ' + place:26}" + "".join(f"{f'{sum(v) / len(v):.0%} ({len(v)})' if (v := shares[x]) else '-':>12}" for x in NEXT_SIGNS))
+    return out
+
+
 def split_last_unit(word, a, b):
     m = re.fullmatch(r"(.+?)(dy|i+n|i+r|.)", word)
     return (m[1], m[2]) if m else (word, None)
@@ -594,7 +617,7 @@ def endings_and_o():
     for sign in O_BEFORE:
         table = choice_table("the same for o or no o at the word start", [("o", "")], lambda w, a, b, sign=sign: split_o(w, a, sign + ("(?![kct]|sh)" if sign == "l" else "")), lines)
         out += (table[:3] if sign == O_BEFORE[0] else []) + [f"  o before {sign:7}" + table[3][18:]]
-    return out + o_by_ending_before(lines) + o_by_section_and_ending(lines) + last_l_or_r(lines) + every_last_sign(lines)
+    return out + o_by_ending_before(lines) + o_by_section_and_ending(lines) + last_l_or_r(lines) + l_or_r_by_next_sign(lines) + every_last_sign(lines)
 
 
 def main():
