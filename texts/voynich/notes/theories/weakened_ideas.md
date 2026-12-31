@@ -1327,3 +1327,6 @@ Weakened: beyond the joining rules 10 bound pairs (0.2 % of the joints), Chinese
 
 ## Chinese two-syllable words inside one Voynich word (2026-12-31)  
 Weakened for words cut after l, r, y: 1 bound pair beyond the joining rules against 8 to 31 among neighbouring syllables of three Chinese books. Details: expected_pairs.md.  
+
+## One Voynich word = one syllable, spelled freely (2026-12-31)  
+Weakened: with up to twelve spellings per syllable, Chinese, Latin and Bavarian syllables keep 10 to 47 bound pairs, and only 25 to 59 % of their different words occur once (Voynich 10 and 68 %). No other cut inside the word gives halves that bind. Details: expected_pairs.md.  

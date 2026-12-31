@@ -22,6 +22,7 @@ LATIN = Path(__file__).resolve().parent / "data" / "latin"
 VOWEL_GROUP = re.compile(r"[aeiouyæœ]+")
 ROUNDS = 50
 SEED = 17
+CUT_SAMPLE, CUT_DEALS = 10000, 60
 LATIN_ENDINGS = sorted("a ae am arum as is us i o um orum os em e es ibus it at et unt ant ent".split(), key=len, reverse=True)
 COMMON_STEMS = 15
 FREE_PIECES = ("al", "dal", "kal", "ar", "chol", "tal", "tol", "pol")
@@ -153,6 +154,44 @@ def report(name, pairs, rng):
     print(f"{'':28} commonest: " + "  ".join(f"{a}+{b} {c}" for (a, b), c in Counter(pairs).most_common(10)))
 
 
+def sign_chain(words, rng):
+    """as many made-up words, every unit drawn after the two before it: only the local sign rules of real words"""
+    follow = defaultdict(list)
+    for w in words:
+        padded = ["^", "^", *w, "$"]
+        for k in range(len(padded) - 2):
+            follow[padded[k], padded[k + 1]].append(padded[k + 2])
+    out = []
+    for _ in words:
+        made = ["^", "^"]
+        while (unit := rng.choice(follow[made[-2], made[-1]])) != "$":
+            made.append(unit)
+        out.append(made[2:])
+    return out
+
+
+def every_cut():
+    """cut the word after its first, second … or before its last, second last … unit, or after one kind of sign: do the halves bind anywhere more than local sign rules give?"""
+    rng = random.Random(SEED)
+    words = [UNIT.findall(split_prefix(t.word)[1]) for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    whole = [UNIT.findall(t.word) for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    rules = {f"after unit {k}": lambda w, k=k: k for k in (1, 2, 3)} | {f"before the last {k}": lambda w, k=k: len(w) - k for k in (1, 2, 3)}
+    rules |= {f"after the first {name}": lambda w, signs=signs: next((i + 1 for i, u in enumerate(w) if u[0] in signs), 0)
+              for name, signs in (("l r y", "lry"), ("tall sign", "ktpf"), ("ch sh", "cs"), ("e", "e"), ("o a", "oa"), ("d", "d"), ("l", "l"), ("r", "r"), ("y", "y"), ("o", "o"), ("s", "s"))}
+    for source, real in (("front mark off", words), ("whole word", whole)):
+        made = sign_chain(real, rng)
+        print(f"\n{source}: bound pairs of halves, join kept: real words / made-up words (share of the words cut)")
+        for name, rule in rules.items():
+            cells = []
+            for material in (real, made):
+                halves = [("".join(w[:i]), "".join(w[i:])) for w in material if 0 < (i := rule(w)) < len(w)]
+                sample = rng.sample(halves, min(len(halves), CUT_SAMPLE))
+                bound, chance = joints_beyond([(a, b, (UNIT.findall(a)[-1], UNIT.match(b)[0])) for a, b in sample], rng, CUT_DEALS)
+                cells.append((len(sample), len(bound), sum(r[2] - r[3] for r in bound) / len(sample), bound))
+            (n, r, share, bound), (_, m, made_share, _) = cells
+            print(f"  {name:24}{n:6} words  {r:4} / {m:4}   ({share:5.1%} / {made_share:5.1%})   " + "  ".join(f"{a}+{b} {c}/{e:.0f}" for _, (a, b), c, e in bound[:6]))
+
+
 def against_chinese():
     """the two halves of a Voynich word against neighbouring syllables of Chinese books by ear, drawn at random, equally many"""
     rng = random.Random(SEED)
@@ -167,6 +206,9 @@ def against_chinese():
 
 
 def main():
+    if "--cuts" in sys.argv:
+        every_cut()
+        return
     if "--chinese" in sys.argv:
         against_chinese()
         return

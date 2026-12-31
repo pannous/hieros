@@ -1,0 +1,38 @@
+
+front mark off: bound pairs of halves, join kept: real words / made-up words (share of the words cut)
+  after unit 1             10000 words     0 /    0   ( 0.0% /  0.0%)   
+  after unit 2             10000 words     2 /    0   ( 0.2% /  0.0%)   qo+k 9/1  qo+l 45/33
+  after unit 3             10000 words     0 /    0   ( 0.0% /  0.0%)   
+  before the last 1        10000 words     0 /    0   ( 0.0% /  0.0%)   
+  before the last 2        10000 words     1 /    1   ( 0.1% /  0.0%)   ct+ho 8/3
+  before the last 3        10000 words     5 /    0   ( 0.7% /  0.0%)   ch+eky 38/23  lch+edy 97/73  c+tho 14/5  po+laiin 5/1  ch+eol 95/73
+  after the first l r y     5512 words     4 /    0   ( 0.7% /  0.0%)   y+k 8/1  py+daiin 6/2  r+aiin 95/74  al+am 10/3
+  after the first tall sign 10000 words     6 /    0   ( 0.5% /  0.0%)   lk+chedy 11/3  ck+hol 16/6  ct+hol 28/17  ck+heey 7/2  shok+chy 5/1  chct+hy 51/35
+  after the first ch sh    10000 words     7 /    0   ( 1.1% /  0.0%)   lch+edy 103/62  ch+eky 39/24  ch+ear 33/22  dsh+or 12/4  kch+d 11/4  lch+o 7/2
+  after the first e        10000 words     1 /    0   ( 0.0% /  0.0%)   chee+daiin 6/1
+  after the first o a      10000 words     7 /    0   ( 1.0% /  0.0%)   so+raiin 7/0  qo+k 6/1  o+l 256/206  o+t 6/1  o+r 186/166  qo+t 5/1
+  after the first d        10000 words     3 /    0   ( 0.8% /  0.0%)   d+yky 5/0  d+aiin 864/793  pchd+air 6/1
+  after the first l         3935 words     1 /    0   ( 0.2% /  0.0%)   al+am 10/3
+  after the first r         1311 words     1 /    0   ( 1.7% /  0.0%)   r+aiin 95/73
+  after the first y          467 words     2 /    0   ( 2.6% /  0.0%)   y+k 8/1  py+daiin 6/1
+  after the first o        10000 words    16 /    0   ( 3.0% /  0.0%)   o+l 520/418  qo+t 13/2  qo+k 13/1  po+laiin 9/1  o+t 11/2  so+raiin 8/1
+  after the first s         5240 words     4 /    0   ( 0.9% /  0.0%)   dsh+or 14/5  lsh+edy 64/41  ksh+o 15/6  psh+eody 5/1
+
+whole word: bound pairs of halves, join kept: real words / made-up words (share of the words cut)
+  after unit 1             10000 words     0 /    0   ( 0.0% /  0.0%)   
+  after unit 2             10000 words     8 /    0   ( 0.6% /  0.0%)   cho+ty 13/4  po+laiin 5/1  cho+ky 14/5  lch+edy 43/27  ych+eo 6/2  cho+kchy 6/1
+  after unit 3             10000 words     1 /    0   ( 0.1% /  0.0%)   olk+am 7/2
+  before the last 1        10000 words     0 /    0   ( 0.0% /  0.0%)   
+  before the last 2        10000 words     3 /    1   ( 0.4% /  0.1%)   k+eo 5/1  d+aiin 277/243  ych+eo 7/2
+  before the last 3        10000 words     7 /    0   ( 0.7% /  0.0%)   ch+eky 30/16  chct+hdy 6/1  cho+kchy 8/2  qot+ched 5/1  lch+edy 57/40  qok+eedy 136/122
+  after the first l r y     6849 words     1 /    1   ( 0.3% /  0.1%)   l+chedy 116/94
+  after the first tall sign 10000 words     7 /    2   ( 1.3% /  0.1%)   lk+chedy 12/4  qok+ain 165/124  qok+edy 146/116  shct+hy 23/12  qok+ol 64/45  ct+hol 35/22
+  after the first ch sh    10000 words    12 /    0   ( 1.1% /  0.0%)   qotch+ed 5/0  lch+edy 73/39  oc+khedy 6/1  ch+eckhy 34/19  ych+eo 9/2  okch+d 5/1
+  after the first e        10000 words     3 /    1   ( 0.3% /  0.0%)   qoke+dy 230/210  pche+dar 7/2  chee+daiin 5/1
+  after the first o a      10000 words     8 /    0   ( 1.4% /  0.0%)   cho+ty 17/5  cho+l 150/115  cho+ky 13/4  qo+keedy 121/92  sho+l 80/59  o+daiin 34/19
+  after the first d        10000 words     3 /    0   ( 0.3% /  0.0%)   d+yky 5/0  oted+ar 9/3  chod+aiin 43/28
+  after the first l         3935 words     1 /    1   ( 0.2% /  0.1%)   al+am 10/3
+  after the first r         1311 words     0 /    0   ( 0.0% /  0.0%)   
+  after the first y         1878 words     0 /    0   ( 0.0% /  0.0%)   
+  after the first o        10000 words    13 /    0   ( 2.7% /  0.0%)   sho+l 98/66  qo+keedy 178/127  cheo+l 94/62  cho+l 207/161  cho+ky 16/5  sho+kchy 5/1
+  after the first s         5240 words     4 /    0   ( 0.6% /  0.0%)   psh+eody 5/1  ksh+eody 5/1  dsh+or 14/5  lsh+edy 40/25

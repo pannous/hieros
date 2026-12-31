@@ -1,5 +1,6 @@
 """Do neighbouring words follow their frequencies (observed/expected ≈ 1)?
 Random frequent pairs in the Voynich (prefixes stripped) against the five Chinese texts, plus known compounds."""
+import math
 import random
 import re
 import sys
@@ -21,6 +22,9 @@ ENDING = re.compile(r"(e*d?y|a?i*[nrlm]|o[lr]?|s|.)$")
 SAME_LETTER = ((r"^q?o(?=[kt])", "o"), ("t", "k"), ("sh", "ch"), ("e+", "e"), ("i+", "i"))  # loosely: spellings that share their neighbours count as one
 CONTROL_TEXTS, CONTROL_PAGE, CONTROL_LINE = ("黃帝內經", "傷寒論", "本草"), 180, 9  # characters on a page and in a line
 CONTROL_SECTION = 20  # pages
+SPELLINGS = (1, 2, 3, 4, 6, 8, 12)  # so many spellings of every unit, the n-th used 1/n as often as the first
+FREEDOM_DEALS = 60
+FREEDOM_OUT = Path(__file__).with_name("pair_attraction_freedom.out")  # written by --freedom
 BEYOND_OUT = Path(__file__).with_name("pair_attraction_beyond_rules.out")  # written by --beyond-rules
 
 
@@ -98,14 +102,14 @@ def loose(word):
     return word
 
 
-def joints_beyond(joints, rng):
+def joints_beyond(joints, rng, deals_wanted=STIRS):
     """joints (first word, second word, group): the first words are dealt again inside a group. Pairs far above that, and how many such pairs chance gives"""
     groups = defaultdict(list)
     for a, b, group in joints:
         groups[group].append((a, b))
     found = Counter((a, b) for a, b, _ in joints)
     sums, squares, deals = Counter(), Counter(), []
-    for _ in range(STIRS):
+    for _ in range(deals_wanted):
         dealt = Counter()
         for rows in groups.values():
             firsts = [a for a, _ in rows]
@@ -117,17 +121,49 @@ def joints_beyond(joints, rng):
             squares[pair] += n * n
 
     def z(pair, n):
-        mean = sums[pair] / STIRS
-        return (n - mean) / max(squares[pair] / STIRS - mean * mean, 1 / STIRS) ** .5
+        mean = sums[pair] / deals_wanted
+        return (n - mean) / max(squares[pair] / deals_wanted - mean * mean, 1 / deals_wanted) ** .5
 
     def bound(counts):
-        return [(z(pair, n), pair, n, sums[pair] / STIRS) for pair, n in counts.items() if n >= BOUND_LEAST and pair[0] != pair[1] and z(pair, n) >= BOUND_Z]
+        return [(z(pair, n), pair, n, sums[pair] / deals_wanted) for pair, n in counts.items() if n >= BOUND_LEAST and pair[0] != pair[1] and z(pair, n) >= BOUND_Z]
     return sorted(bound(found), reverse=True), sum(len(bound(d)) for d in deals[:50]) / 50
 
 
 def group_of(first, second, strictness):
     """what a redealt joint keeps: nothing, last sign and next opening, or the ending of the second word as well"""
     return (first[-1], OPENING.match(second)[0], ENDING.search(second)[0])[:strictness]
+
+
+def freedom():
+    """how many spellings must every word or syllable have before its fixed pairs vanish, and what do the word counts look like then?"""
+    from ring_dot_vowels import german_words
+    from ring_syllables import LATIN_WORDS
+    from scribal_ties import GERMAN_SYLLABLE, INITIAL_V_AS_U, SYLLABLE, syllabified
+    rng = random.Random(SEED)
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    beside = [(a, b) for a, b in zip(toks, toks[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap]
+    out = [f"{'text':38}{'spellings':>10}{'joints':>8}{'bound':>7}{'chance':>7}{'share':>8}{'kinds':>8}{'bits':>7}{'once':>7}"]
+
+    def row(name, spellings, units, joints):
+        rows, chance = joints_beyond(joints, rng, FREEDOM_DEALS)
+        counts = Counter(units)
+        bits = -sum(c / len(units) * math.log2(c / len(units)) for c in counts.values())
+        out.append(f"{name:38}{spellings:>10}{len(joints):8}{len(rows):7}{chance:7.1f}{sum(r[2] - r[3] for r in rows) / len(joints):8.1%}{len(counts):8}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):7.0%}")
+        print(out[-1], flush=True)
+    row("Voynich", "-", [t.word for t in toks], [(a.word, b.word, (a.I + a.L, *group_of(a.word, b.word, 2))) for a, b in beside])
+    for language in "AB":
+        part = [(a, b) for a, b in beside if a.L == language]
+        row(f"Voynich {language}", "-", [t.word for t in toks if t.L == language], [(a.word, b.word, (a.I, *group_of(a.word, b.word, 2))) for a, b in part])
+    latin, german = [w.lower() for w in LATIN_WORDS], [re.sub(INITIAL_V_AS_U, "u", w.lower()) for w in german_words()]
+    texts = {f"{book} by ear": by_ear(book) for book in CONTROL_TEXTS} | {"Latin words": latin, "Latin syllables": syllabified(latin, SYLLABLE), "Bavarian words": german, "Bavarian syllables": syllabified(german, GERMAN_SYLLABLE)}
+    for name, units in texts.items():
+        units = [u for u in units if u][:len(toks)]
+        for amount in SPELLINGS:
+            weights = [1 / (k + 1) for k in range(amount)]
+            written = [f"{u}{k}" for u, k in zip(units, rng.choices(range(amount), weights, k=len(units)))]
+            joints = [(written[i], written[i + 1], (i // (CONTROL_PAGE * CONTROL_SECTION), units[i][-1], units[i + 1][0])) for i in range(len(units) - 1) if (i + 1) % CONTROL_LINE]
+            row(name, amount, written, joints)
+    FREEDOM_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
 def by_ear(text, limit=None, dialect="Cantonese"):
@@ -162,6 +198,8 @@ def beyond_rules():
 
 
 if __name__ == "__main__":
+    if "--freedom" in sys.argv:
+        sys.exit(freedom())
     if "--beyond-rules" in sys.argv:
         sys.exit(beyond_rules())
     voynich()

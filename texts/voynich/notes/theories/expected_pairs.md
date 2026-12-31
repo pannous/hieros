@@ -61,3 +61,31 @@ Voynich words cut after l, r, y (front mark off), the halves against neighbourin
 - (C) The halves do not bind either; what they have is mostly the joining rules (kal+y, kol+dy, ar+al).  
 - The Chinese numbers are the least one would expect: they come from any neighbours, real two-syllable words bind more.  
 - (U) So the way out "the pairs are inside the word" is closed for this cut. Left for plain Chinese: another cut, or a spelling so free that no pair looks the same twice.  
+
+### How free must the spelling be? (2026-12-31, probes/pair_attraction.py --freedom → pair_attraction_freedom.out)  
+Every word or syllable gets 1, 2, 3 … 12 spellings, picked by chance, the n-th used 1/n as often as the first. About 31,000 units each; last sign and next opening kept.  
+
+| text | spellings | bound pairs | different words | bits | occur once |  
+|---|---|---|---|---|---|  
+| **Voynich** | | **10** | **7,058** | **10.2** | **68 %** |  
+| 黃帝內經, syllables | 1 | 370 | 437 | 7.2 | 12 % |  
+| | 12 | 34 | 3,247 | 10.2 | 25 % |  
+| Latin syllables | 1 | 364 | 867 | 7.5 | 19 % |  
+| | 12 | 18 | 4,562 | 10.5 | 39 % |  
+| Bavarian syllables (Megenberg) | 1 | 285 | 2,868 | 8.7 | 46 % |  
+| | 4 | 43 | 5,633 | 10.3 | 51 % |  
+| Latin words (Bible) | 1 | 147 | 7,953 | 10.2 | 61 % |  
+| | 2 | 47 | 10,032 | 10.9 | 67 % |  
+| | 6 | 12 | 13,407 | 11.9 | 73 % |  
+| Bavarian words (Megenberg) | 1 | 171 | 5,712 | 9.1 | 66 % |  
+| | 3 | 34 | 8,027 | 10.3 | 68 % |  
+| | 4 | 16 | 8,638 | 10.6 | 68 % |  
+
+- (C) No language as it stands has so few pairs. The gap is not only a gap to Chinese.  
+- (C) Syllables, Chinese or European, never reach the Voynich: with enough bits they still have too few different words, too few that occur once, and too many pairs.  
+- (C) Closest is **Bavarian by whole words with three or four spellings each**: bits, different words and once-only words fit almost exactly, pairs 34 or 16 against 10.  
+- Against it stands the inside of the word: the signs are far too easy to guess for letters of a European word (facts.md). So this fits only if a written word stands for a whole word by some code or number, not letter by letter. (U)  
+
+### Every other cut inside the word (2026-12-31, probes/piece_freedom.py --cuts → piece_freedom_cuts.out)  
+- (C) 14 places to cut, with and without the front mark, against made-up words with the same local sign rules: 0 to 16 bound pairs of halves, at most 3 % of the words (made-up 0 to 2). The most, after the first o 󿐔, are only o+l, sho+l, cho+l, qo+keedy.  
+- So no cut gives halves that know each other. The word is a chain of signs, each tied to its neighbours only.  
