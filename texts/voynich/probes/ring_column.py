@@ -40,6 +40,8 @@ RING_WORDS = {  # ring: [(word, degrees)]; loose signs that could close up to a 
         ("kedar", 213.4), ("dal", 226.5), ("daiin", 247.5), ("aiin", 260), ("otal", 272.6), ("daro", 284.6)],
     4: [("aiin", 343), ("ar", 90), ("dar", 166), ("teodar", 187), ("otodal", 212.6), ("sheky", 236), ("oteeody", 259)],
 }
+# f49v left column read from the scan, one sign per text line: @192 = r with a flat foot, @140 = open mirrored c, @164 = s-like (y over c)
+F49V_SIGNS = "f o r y c @140; k s p o r y c @140; s p o r y c @140; d y c k y".split()
 START_LINE = {1: (844, 790), 2: (978, 950), 3: (1106, 1067), 4: (1198, 1194)}  # page pixels, middle of the stroke in each band
 CENTRE, PIXELS_PER_MM = (1722, 1458), 13.7
 
@@ -228,6 +230,24 @@ def report_sign_order(rng):
           " ".join(s for s in counts if s not in place))
 
 
+def report_third_list(rng):
+    print("\n## 9. the f49v column (26 signs on 26 text lines) beside the ring and the f66r column (sh = s, p = f, disputed @169 = o)")
+    alike = {"p": "f", "sh": "s", "@169;": "o"}
+    third, column, ring = ([alike.get(x, x) for x in row] for row in (F49V_SIGNS, [s for s, _ in COLUMN_SIGNS], [s for s, _ in SIGN_RING[:17]]))
+    ring[9] = "@169;"
+    print("  in all three:", " ".join(sorted(set(third) & set(column) & set(ring))), "| only ring + f66r:", " ".join(sorted(set(column) & set(ring) - set(third))),
+          "| only ring + f49v:", " ".join(sorted(set(third) & set(ring) - set(column))), "| only f49v:", " ".join(sorted(set(third) - set(ring) - set(column))))
+
+    def shared_steps(row, order):
+        steps = set(zip(order, order[1:]))
+        return [a + b for a, b in zip(row, row[1:]) if (a, b) in steps]
+
+    for name, row, order in (("f66r in f49v order", column, third), ("f49v in ring order", third, ring + ring[:1]), ("f66r in ring order", column, ring + ring[:1])):
+        real = shared_steps(row, order)
+        stirred = [len(shared_steps(rng.sample(row, len(row)), order)) for _ in range(SHUFFLES)]
+        print(f"  {name}: {len(real)} steps {' '.join(real)}; stirred mean {sum(stirred) / SHUFFLES:.1f}, as many in {sum(x >= len(real) for x in stirred) / SHUFFLES:.1%}")
+
+
 def report_start_line():
     print("\n## 8. the start line through the four rings")
     (x1, y1), (x2, y2) = START_LINE[1], START_LINE[4]
@@ -251,6 +271,7 @@ def main():
     report_column_layout(rng)
     report_sign_order(rng)
     report_start_line()
+    report_third_list(rng)
 
 
 if __name__ == "__main__":

@@ -86,3 +86,5 @@ Probe: er_er_san.py (+ .out). No key was changed.
 - 三 sam would be sam 󿐊󿐐󿐄 or sham 󿐊󿐏󿐐󿐄: 18 times, 15 of them the last word of the line, so more likely a line-end form than a number.  
 - Elsewhere: f104r.28 has "or aror sheey", f84r.14 "or sheey"; no longer row of numbers was seen around them.  
 - Standing: set aside (user, 2026-12-26). The same two words give 1 1 2, 2 2 3 or 1 2 3 depending on the dialect, so they decide nothing. Worth reopening only with a longer row of numbers, where the order itself is a check.  
+
+Scan reading of the whole column, three rounds, beside the ring and the f66r column (2026-12-31): f57v_f66r_link.md, section 8.  

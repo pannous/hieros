@@ -34,7 +34,7 @@ Degrees clockwise from 12 o'clock; column line = text line beside it. "Loose" = 
 |---|---|---|---|  
 | @172 󿑀 | 17 | **only f66r, line 22** of the column | C: same shape as the five on f57v |  
 | x 󿐜 alone | 6 | 4 times: **three in the f66r column**, one on the Rosettes | C; two more x inside words of the f66r text |  
-| @195, a slanting stem with a separate comma | none | **only f66r, line 25** of the column | C for the shape: the inner ring has the same form at 106°, where ZL and v101 read a plain r. U whether it is a sign of its own or an r with a short head |  
+| @195, a slanting stem with a separate comma | (4 or 12, if r) | f66r line 25; the same form stands in the inner ring of f57v at 106°, where ZL and v101 read r | C for the shape. **Leans to r** 󿐃 (user: keep open): ordinary r on both pages are also a stem with a separate head, only the head is a hook, not a comma (r_forms.png). f49v does not have the form |  
 | @169 󿑩 | part of 10 | f66r line 9, ZL only | U, **probably a worn o**: the ink left stands where the other o of the column have theirs, no L corner, a third of the ring sign's size. EVA 2017 reads o |  
 | @170 󿑪, @171 󿑫, v 󿐛 alone | 13, 14, 5 | nowhere | C |  
 
@@ -69,3 +69,19 @@ Degrees clockwise from 12 o'clock; column line = text line beside it. "Loose" = 
 - A pale straight line crosses all four bands near 10 o'clock: 307° in the outer ring, 304° in the 17-sign ring (two strokes side by side), 302° in the third, 297° in the inner one (only a tick). The four pieces lie on one straight line within about 1 mm. It passes the centre at about 16 mm, so it was not aimed at it.  
 - **Each ring starts right after it:** outer v 󿐛 309°, sign ring o 󿐔 309°, third daiin 󿐉󿐐󿐀󿐀󿐁 310°, inner o 󿐔 300°. So the start of every ring is certain, and the first word of the outer ring is v, not dairal 󿐉󿐐󿐀󿐃󿐐󿐚, which stands outside at 310–316°.  
 - Before this, only the piece in the 17-sign ring was known (f57v_dial.md).  
+
+## 8. The third list: the f49v column (C, from the scan, 2026-12-31)  
+Ring = ring of 17; ɔ = @140, a mirrored c 󿐌; r 󿐃 includes @192, which is a 2-shaped r with a flat foot.  
+| round | f49v, top to bottom |  
+|---|---|  
+| before | f 󿐠 |  
+| 1 | **o r y c ɔ** k s p · 󿐔 󿐃 󿐗 󿐌 ɔ 󿐢 󿐊 󿐡 |  
+| 2 | **o r y c ɔ** (s) p · 󿐔 󿐃 󿐗 󿐌 ɔ (󿐊) 󿐡; (s) = @164, looks like y over c |  
+| 3 | **o r y c ɔ** d y c k y · 󿐔 󿐃 󿐗 󿐌 ɔ 󿐉 󿐗 󿐌 󿐢 󿐗 |  
+
+- **26 signs on 26 text lines, exactly one each.** f66r is different: 34 signs on 32 lines, out of step with them.  
+- **f49v goes round like the ring:** the same five signs open each of three rounds. f66r has no rounds.  
+- In all three lists: o 󿐔, r 󿐃, y 󿐗, c 󿐌, d 󿐉, s 󿐊, f/p 󿐠/󿐡. Only ring and f66r: **@172 󿑀, x 󿐜**, l 󿐚, t 󿐣. Only ring and f49v: k 󿐢. Only f49v: ɔ.  
+- The f66r column does not follow the f49v order (2 steps, chance 2.4).  
+- **y c 󿐗 󿐌** stand together in the ring (places 15, 16) and every time in f49v (4 times). As f49v repeats itself this is one shared pair, not four; the 0.2 % in the .out is too good for that reason.  
+- (U) After c the ring has @172 󿑀, f66r has @172 󿑀, f49v has ɔ. So ɔ may hold the place of @172.  

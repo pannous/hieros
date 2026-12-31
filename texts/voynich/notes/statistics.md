@@ -312,3 +312,4 @@ Per 1,000 words all four together: baths 50.9, stars 42.7, other B 56.7, Currier
 - saly 󿐊󿐐󿐚󿐗 5 times in the book: f57v, f66r, f73v, f80v, f116r. dairal 󿐉󿐐󿐀󿐃󿐐󿐚 on 9 pages.  
 - Single signs outside f57v 1,319: f66r 35, f49v 33, Rosettes 28, f76r 26, f116r 25. x alone 4 (f66r 3), @172 1 (f66r).  
 - Details: theories/f57v_f66r_link.md.  
+- f49v column: 26 signs on 26 text lines, three rounds opening o r y c @140; f66r column in f49v order 2 steps, chance 2.4.  
