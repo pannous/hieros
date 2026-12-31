@@ -141,3 +141,17 @@ The user: it recalls the Hebrew Bereshit "in the beginning", which would do the 
 - Against: in Hebrew letters the word has six, בראשית, not eight. The sounds of p and r come from the EVA names, which are only look-alikes. Without a fixed key a word of eight letters can nearly always be found.  
 - (C) Cut before each p (f counted as p), the column falls into 8, 7, 6 and 5 signs: p o r y c ɔ k s | p o r y c ɔ s | p o r y c ɔ | d y c k y. The same shortening as in section 11, seen from p. (U) A magic word written shorter each time, as abracadabra, does this; but round 2 loses k from the middle, not its last sign, and the last row is no shorter copy.  
 - (U) Another reading: p as the opener, then seven different signs going round: the planets, in Hebrew kept as the letters שצם חנכל (from memory). The digits 1 to 5 beside the column start at o, after p. No sign value supports it yet.  
+
+### Compared with other words, o and y, the shrinking rows (user's choice, 2026-12-31; one-off counts and web search)  
+- (C, web) **The medieval spelling is Bresith**, not Beresith: "Incipit liber Bresith quem nos Genesim dicimus" in a late 13th-century Bible (Christ Church MS. 108) and in the Gutenberg Bible, c. 1455; from Jerome's preface to Kings ([Jerome](http://www.bible-researcher.com/jerome.html), [Christ Church MS. 108](https://medieval.bodleian.ox.ac.uk/catalog/manuscript_3915)). No medieval "Beresith" was found.  
+- (U) **That removes the double e:** b r e s i t h has seven different letters. With o 󿐔 as the short helping vowel of the Hebrew (bə-re-), the row is b ə r e s i t h, eight different sounds:  
+
+  | p 󿐡 | o 󿐔 | r 󿐃 | y 󿐗 | c 󿐌 | ɔ | k 󿐢 | s 󿐊 |  
+  |---|---|---|---|---|---|---|---|  
+  | b | ə | r | e | s | i | t | h |  
+
+- (C) **o and y are each other's nearest partner** at the edges of the word: exchange one and a known word comes out for first o → y 16 % (next best ch 11 %), first y → o 49 % (l 25 %), last o → y 69 % (s 28 %). In the middle o goes with a and e instead. So two vowels of one kind would suit them; it does not say which.  
+- (C) **The EVA names prove nothing:** of 2,413 Latin words of eight letters 380 have all letters different, and 17 of these have p, b or f first and r third (about 1 in 22). By the names alone *formatus* or *porticus* (p o r … s, from memory, not in the list) fit better than Bresith.  
+- (C) So the word stands on its meaning, not on the letters. A test needs the same values to work elsewhere, and simple substitution is ruled out for the running text (weakened_ideas.md); the row could still be a spelled word of its own.  
+- (C, web) **Shrinking rows:** abracadabra is the only one found before 1450, drawn as a triangle in a 13th-century copy of Serenus from Canterbury ([National Geographic](https://www.nationalgeographic.com/premium/article/abracadabra-meaning-malaria-spell-magic)). Nothing with rows of 8, 7, 6, 5 was found. It drops the last letter each time; f49v does not. Weakened.  
+- (C, web) Others see six or seven signs going round ([voynich.ninja](https://www.voynich.ninja/thread-458.html), [thevoynich.org](https://thevoynich.org/resources/tools/substrate/static/folio-f1r.html)); no accepted reading (search excerpts only).  
