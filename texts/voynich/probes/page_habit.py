@@ -731,9 +731,32 @@ def bath_word_pages():
     return out + [f"  {p}, by paragraph (first line): " + ", ".join(f"{line} {times(w):.1f}" for q, line, w in paragraphs if q == p and len(w) >= 15) for p in sheet if p in pages]
 
 
+SPELLING_PAIRS = {"olk- (olkain, olkeedy)": "q?olk.*", "lk- (lkain, lkeedy)": "lk.*", "dal dar dol dor": "d[ao][lr]", "al ar": "a[lr]", "ol or qol": "q?o[lr]", "dy": "dy", "-dal -dar joined": ".+d[ao][lr]", "daiin dain dair": "da+i+[nr]",
+                  "sol sar sal sor, line start": "s[ao][lr]", "sol sar sal sor, later": "s[ao][lr]"}
+
+
+def spelling_pair_lines():
+    """bath words and star words that may be one word in two spellings: per 1,000 words on every sheet and section"""
+    groups = defaultdict(list)
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.word.isalpha():
+            leaf = int(re.search(r"\d+|$", t.folio)[0] or 0)   # the rosettes have no leaf number
+            total = {"S": 219, "B": 159}.get(t.I)
+            groups[f"{min(leaf, total - leaf)}/{max(leaf, total - leaf)}" if total and t.L == "B" else {"P": "pharma"}.get(t.I, "herbal " + t.L if t.I == "H" else "rest")].append(t)
+    names = [n for n in sorted(groups, key=lambda n: (not n[0].isdigit(), int(n.split("/")[0]) if n[0].isdigit() else 0, n)) if len(groups[n]) > 300]
+    out = ["", "one word in two spellings? per 1,000 words", " " * 30 + "".join(f"{n:>10}" for n in names)]
+    for label, pattern in SPELLING_PAIRS.items():
+        row = []
+        for n in names:
+            hits = sum(bool(re.fullmatch(pattern, t.word)) and ("line start" not in label or t.line_pos == "first") and ("later" not in label or t.line_pos != "first") for t in groups[n])
+            row.append(f"{1000 * hits / len(groups[n]):10.1f}")
+        out.append(f"  {label:28}" + "".join(row))
+    return out
+
+
 def main():
     if "--joint" in sys.argv:
-        text = "\n".join(joint_lines(random.Random(SEED)) + frame_lines(random.Random(SEED)) + bath_word_lines() + bath_word_pages())
+        text = "\n".join(joint_lines(random.Random(SEED)) + frame_lines(random.Random(SEED)) + bath_word_lines() + bath_word_pages() + spelling_pair_lines())
         OUT.with_name("page_habit_joint.out").write_text(text + "\n", encoding="utf8")
         print(text)
         return

@@ -393,9 +393,66 @@ def nasal_rhymes():
     return out + ["", "Voynich endings, % of all words: " + ", ".join(f"{name} {100 * sum(bool(re.search(p, w)) for w in words) / len(words):.1f}" for name, p in VOYNICH_NASALS.items())]
 
 
+FIRST_CLASSES = ("K", "Kh", "T", "Th", "H", "S", "N", "L", "P", "none")
+CHINESE_FIRST = (("tsh|tʂh|tɕh|ch", "H"), ("kh", "Kh"), ("th", "Th"), ("ts|tʂ|tɕ|dz|dʐ|dʑ|k|g|ɟ", "K"), ("t|d|ɖ", "T"), ("h|x|ɣ|ɦ", "H"), ("s|ʂ|ɕ|z|ʑ|ʐ", "S"), ("n|m|ŋ|ɲ|ɳ", "N"), ("l|r|ɾ|ʀ", "L"), ("p|b|f|v", "P"))
+EVA_FIRST = (("ckh", "Kh"), ("cth", "Th"), ("cph|cfh", "P"), ("ch", "H"), ("sh", "S"), ("k", "K"), ("t", "T"), ("p|f", "P"), ("d", "N"), ("l|r", "L"), ("s", "S"))
+EVA_ENDING = re.compile(r"(.*?)(e*d?y|e*o?dy|a[iy]*[nrlm]|e*o[lr]?|e*)")
+NG_SPELLINGS = ("-edy", "-eedy", "-ody")
+RHYME_LEAST = .01      # share of all syllables a rhyme needs
+RHYME_ROUNDS = 1000
+
+
+def ng_onsets():
+    """which first sounds stand before -edy, -eedy, -ody, and before which Chinese -ng rhyme do the same ones stand? likeness of the leanings (+1 = the same), and how often as many characters picked at random are as like"""
+    from freq_candidates import setup
+    _, sounds, _, _, _, old = setup()
+    rng = random.Random(1)
+    endings, every = {n: Counter() for n in NG_SPELLINGS}, Counter()
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.word.isalpha():
+            stem = EVA_ENDING.fullmatch(t.word)[1]
+            first = next((c for sign, c in EVA_FIRST if re.search(f"({sign})$", stem)), "none")
+            every[first] += 1
+            for n in NG_SPELLINGS:
+                if re.search(VOYNICH_NASALS[n], t.word):
+                    endings[n][first] += 1
+
+    def lean(part, whole):
+        return [part[c] / part.total() - whole[c] / whole.total() for c in FIRST_CLASSES]
+
+    def alike(a, b):
+        return sum(x * y for x, y in zip(a, b)) / (sum(x * x for x in a) * sum(y * y for y in b)) ** .5
+    wanted = {n: lean(c, every) for n, c in endings.items()}
+    out = ["", "first sounds before the -ng endings, %", "  " + " " * 8 + "".join(f"{c:>6}" for c in FIRST_CLASSES)]
+    out += [f"  {n:8}" + "".join(f"{100 * c[k] / c.total():6.0f}" for k in FIRST_CLASSES) for n, c in {**endings, "all": every}.items()]
+    out += ["", "likeness to the first sounds of each Chinese rhyme (chance)", f"  {'':18}{'share %':>8}" + "".join(f"{n:>15}" for n in NG_SPELLINGS)]
+    for v, name in CORE_VARIETIES.items():
+        known = {c: sounds[c][v][0] for c in old if v in sounds.get(c, {})}
+        first = {c: next((k for sign, k in CHINESE_FIRST if re.match(sign, s)), "none") for c, s in known.items()}
+        whole, rhymes = Counter(), defaultdict(list)
+        for c, s in known.items():
+            whole[first[c]] += old[c]
+            if s.endswith("ŋ") and len(s) > 1:
+                rhymes[s[-2:]].append(c)
+
+        def profile(characters):
+            part = Counter()
+            for c in characters:
+                part[first[c]] += old[c]
+            return part
+        for rhyme, characters in sorted(rhymes.items(), key=lambda r: -profile(r[1]).total()):
+            part = profile(characters)
+            if part.total() < RHYME_LEAST * whole.total():
+                continue
+            real = lean(part, whole)
+            drawn = [lean(profile(rng.sample(list(known), len(characters))), whole) for _ in range(RHYME_ROUNDS)]
+            out.append(f"  {name + ' -' + rhyme:18}{100 * part.total() / whole.total():8.1f}" + "".join(f"{f'{alike(real, wanted[n]):+.2f} ({sum(alike(d, wanted[n]) >= alike(real, wanted[n]) for d in drawn) / RHYME_ROUNDS:.3f})':>15}" for n in NG_SPELLINGS))
+    return out
+
+
 def main():
     if "--ang" in sys.argv:
-        text = "\n".join(nasal_rhymes())
+        text = "\n".join(nasal_rhymes() + ng_onsets())
         Path(__file__).with_name("sound_classes_ang.out").write_text(text + "\n", encoding="utf8")
         print(text)
         return
