@@ -5,10 +5,19 @@ Same method and sample size for every text: characters plus the word space, firs
 Chinese is romanized syllable by syllable: Mandarin pinyin (also with its digraphs zh ch sh ng as one letter),
 Cantonese jyutping, Tang-era Middle Chinese and Sino-Vietnamese readings from Unihan (kTang, kVietnamese).
 Tibetan (classical: Blue Annals, Milarepa) in Wylie, Mongolian (modern Khalkha) in its Cyrillic alphabet.
+--controls: other languages with strict syllables (Japanese, Hawaiian, Māori, native Vietnamese, Thai, Burmese; user 2026-12-31),
+with the link between neighbouring units and the number of different units beside the entropy.
 Texts go to data/ (not committed): Project Gutenberg, Unihan_Readings.txt from unicode.org, Wikipedia extracts."""
-import unicodedata
+import json
 import math
+import random
 import re
+import subprocess
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
 import urllib.request
 from collections import Counter
 from functools import cache
@@ -29,6 +38,18 @@ PINYIN_DIGRAPHS = {"zh": "Z", "ch": "C", "sh": "S", "ng": "N"}
 HAN = re.compile(r"[\u4e00-\u9fff]+")
 GUTENBERG_URL = "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt"
 GUTENBERG_BODY = re.compile(r"\*\*\* START OF.*?\*\*\*(.*)\*\*\* END OF", re.S)
+
+WIKIPEDIA = "https://{code}.wikipedia.org/w/api.php?"
+USER_AGENT = {"User-Agent": "text-statistics-script/1.0"}
+SUBJECTS = ("Water", "Medicine", "Plant", "Human", "Sun", "Moon", "Star", "Blood", "Heart", "Disease", "Fire", "Earth", "Food", "Tree", "Flower", "Root", "Animal", "Fish", "Bird", "Woman",
+            "Child", "Human body", "Skin", "Bone", "Salt", "Rice", "Tea", "River", "Sea", "Mountain", "Rain", "Wind", "Year", "Calendar", "Astronomy", "Planet", "Mars", "Venus", "Jupiter", "Saturn",
+            "History", "Language", "Religion", "Buddhism", "Christianity", "Music", "House", "City", "King", "War", "China", "Japan", "India", "Thailand", "Myanmar", "Vietnam", "Hawaii", "New Zealand")
+CONTROL_LETTERS = 400_000   # characters of running text wanted for each control language
+PAUSE, LONG_PAUSE, TOO_MANY = 2, 60, 429  # seconds between requests, after a refusal without a time, and the refusal itself
+RANDOM_PAGES = 600          # at most so many random articles when the subjects are not enough
+LEAST_SENTENCES = 60        # shorter lines are headings and list entries
+UNITS_COMPARED = 37_000     # as many units as the Voynich has words
+CONTROLS_OUT = Path(__file__).with_name("entropy_controls.out")
 
 
 def entropies(units):
@@ -112,6 +133,108 @@ def latin():
     return list(re.sub(r"[^a-z ]+", " ", body(LATIN).lower()).replace("  ", " "))
 
 
+def wikipedia_query(code, **wanted):
+    address = WIKIPEDIA.format(code=code) + urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2, "redirects": 1, **wanted})
+    while True:
+        time.sleep(PAUSE)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(address, headers=USER_AGENT), timeout=60) as answer:
+                return json.load(answer)["query"]["pages"]
+        except urllib.error.HTTPError as error:
+            if error.code != TOO_MANY:
+                raise
+            wait = int(error.headers.get("Retry-After") or LONG_PAUSE)
+            print(f"  {code}: the server asks for a pause of {wait} s", file=sys.stderr)
+            time.sleep(wait)
+
+
+def running_text(code):
+    """whole sentences of Wikipedia articles, the same subjects in every language, then random articles; kept in data/"""
+    path = DATA / f"wikipedia_{code}.txt"
+    if path.exists():
+        return path.read_text()
+    kept = {}
+
+    def add(page):
+        kept.update(dict.fromkeys(line.strip() for line in page.get("extract", "").splitlines() if len(line) >= LEAST_SENTENCES))
+    titles = [link["title"] for i in range(0, len(SUBJECTS), 20)
+              for page in wikipedia_query("en", prop="langlinks", lllang=code, lllimit=50, titles="|".join(SUBJECTS[i:i + 20])) for link in page.get("langlinks", [])]
+    for title in titles:
+        for page in wikipedia_query(code, prop="extracts", explaintext=1, titles=title):
+            add(page)
+        if sum(map(len, kept)) >= CONTROL_LETTERS:
+            break
+    subjects = sum(map(len, kept))
+    for _ in range(RANDOM_PAGES):
+        if sum(map(len, kept)) >= CONTROL_LETTERS:
+            break
+        for page in wikipedia_query(code, generator="random", grnnamespace=0, prop="extracts", explaintext=1):
+            add(page)
+    print(f"  {code}: {len(titles)} subjects, {subjects} characters from them, {sum(map(len, kept))} in all", file=sys.stderr)
+    path.write_text("\n".join(kept))
+    return path.read_text()
+
+
+def split_words(code, text):
+    """Thai and Burmese write no spaces between words: the splitter of the Unicode library in node"""
+    script = f"const t=require('fs').readFileSync(0,'utf8');const s=new Intl.Segmenter('{code}',{{granularity:'word'}});console.log(t.split('\\n').map(l=>[...s.segment(l)].filter(x=>x.isWordLike).map(x=>x.segment).join(' ')).join('\\n'))"
+    return subprocess.run(["node", "-e", script], input=text, capture_output=True, text=True, check=True).stdout.split()
+
+
+def without_tones(word):
+    return unicodedata.normalize("NFC", "".join(c for c in unicodedata.normalize("NFD", word) if c not in TONE_MARKS))
+
+
+def only(letters, words):
+    return [w for w in words if re.fullmatch(f"[{letters}]+", w)]
+
+
+def japanese_words():
+    import pykakasi
+    converter = pykakasi.kakasi()
+    return only("a-z", [piece["hepburn"].lower() for line in running_text("ja").splitlines() for piece in converter.convert(line)])
+
+
+def control_units():
+    """name → units of each control language, as words and as syllables"""
+    plain_words = {code: re.findall(r"[^\W\d_ʻ‘’']+(?:[ʻ‘’'][^\W\d_]+)*|[ʻ‘’'][^\W\d_]+", re.sub("[‘’']", "ʻ", running_text(code).lower())) for code in ("haw", "mi")}
+    hawaiian, maori = only("aeiouāēīōūhklmnpwʻ", plain_words["haw"]), only("aeiouāēīōūhkmnprtwg", plain_words["mi"])
+    vietnamese = only("a-zăâêôơưđ", [without_tones(w) for w in re.findall(r"[^\W\d_]+", running_text("vi").lower())])
+    japanese = japanese_words()
+    thai = only("\u0e01-\u0e3a\u0e40-\u0e4e", split_words("th", running_text("th")))
+    burmese = only("\u1000-\u103f", split_words("my", running_text("my")))
+    burmese_syllable = "[\u1000-\u102a\u103f](?:\u1039[\u1000-\u1021])?[\u102b-\u1038\u103b-\u103e]*(?:[\u1000-\u1021]\u103a[\u102b-\u1038]*)*"
+
+    def pieces(pattern, words):
+        return [x for w in words for x in re.findall(pattern, w)]
+    open_syllable = "[^aeiouāēīōū]*[aeiouāēīōū]"
+    return {"Hawaiian, words": hawaiian, "Hawaiian, syllables": pieces(open_syllable, hawaiian), "Māori, words": maori, "Māori, syllables": pieces(open_syllable, maori),
+            "Japanese in Latin letters, words": japanese, "Japanese in Latin letters, syllables": pieces("[^aeiou]*[aeiou](?:n(?![aeiouy]))?", japanese),
+            "Vietnamese without tones, syllables": vietnamese,
+            "Vietnamese with tone marks, syllables": only("[^\\W\\d_]", re.findall(r"[^\W\d_]+", unicodedata.normalize("NFC", running_text("vi").lower()))),
+            "Thai script, words": thai, "Burmese script, words": burmese, "Burmese script, syllables": pieces(burmese_syllable, burmese)}
+
+
+def controls():
+    from syllable_contact import entropy
+    from vc_units import boundary
+    rng = random.Random(1)
+    text = han(CHINESE["西遊記"])
+    rows = {"Voynich EVA": [glyphs(t.word) for t in tokens() if t.locus_type[0] == "P"], "Mandarin pinyin, toneless": lazy_pinyin(text, style=Style.NORMAL),
+            "Cantonese jyutping, toneless": "".join(jyutping(text, False)).split(), "Tang": "".join(unihan_reading(text, "kTang")).split(), "Latin, words": "".join(latin()).split(), **control_units()}
+    out = [f"h1, h2 over letters and spaces; link = how much the last letter of a unit tells about the first of the next, % of the possible; different units among the first {UNITS_COMPARED}",
+           f"{'':40}{'h1':>6}{'h2':>6}{'link %':>8}{'different':>11}{'units':>8}{'letters a unit':>16}"]
+    for name, units in rows.items():
+        units = [u for u in units if u]
+        stream = [c for u in units for c in (*u, " ")]
+        h1, h2, _ = entropies(stream)
+        first = units[:UNITS_COMPARED]
+        link = boundary(first, rng) / min(entropy([u[-1] for u in first]), entropy([u[0] for u in first]))
+        out.append(f"{name:40}{h1:6.2f}{h2:6.2f}{100 * link:8.1f}{len({tuple(u) for u in first}):11}{len(first):8}{sum(map(len, first)) / len(first):16.1f}")
+    CONTROLS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+    print("\n".join(out))
+
+
 def main():
     rows = [("Voynich EVA", voynich()), ("Latin, Caesar", latin())]
     for title, name in CHINESE.items():
@@ -175,6 +298,9 @@ def repeats():
 
 
 if __name__ == "__main__":
-    main()
-    vocabulary_growth()
-    repeats()
+    if "--controls" in sys.argv:
+        controls()
+    else:
+        main()
+        vocabulary_growth()
+        repeats()
