@@ -27,3 +27,4 @@ Summary: facts.md
 - f57v ring written freehand, copy A first: the angle from o to 󿑩 is steady (42.5-46.5°) while the spans of the copies narrow (A 98°, B 87, C 85, D 81); the circle was closed at about 300-308° with a pale ruled line at 304° (notes/theories/f57v_dial.md).  
 - Ring 17, not 18: 󿑫 (@171) has stem and 8-loop joined in all four copies; an 18 can only come from a model it was copied from (18.md).  
 - f67v1: 17 text rays; ray 7 carries two flames joined at the tip, at the foot of a 󿐡 p, so 18 flames on 17 rays (user). Rays split 10 o-openers + 7 others, the 7 nearly a block (0.6 % by chance), but nothing else on the page marks the two groups (notes/theories/f67v_17_rays.md). Every group of 17 in the manuscript: 17.md.  
+- **One start line through all four rings** (C, 2026-12-31): pale, straight within 1 mm, at 307°, 304°, 302°, 297° from the outer to the inner ring; every ring starts right after it. The f66r column: notes/theories/f57v_f66r_link.md.  

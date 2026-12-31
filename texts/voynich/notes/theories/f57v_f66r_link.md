@@ -1,5 +1,71 @@
 # f57v ring ↔ f66r column  
-Stolfi: f66r, on the same side of the same bifolio, has a 34-word column (34 = 2 × 17).  
-- the f66r column contains two adjacent ring pairs: "c @172" (slots 16–17) and, in ZL only (EVA 2017: o, v101: @165), "f @169" (slots 8–9) — facts.md  
-https://www.ic.unicamp.br/~stolfi/EXPORT/projects/voynich/Notes/034/Note-034.html  
-- ring-successive isolated pairs (probes/alphabet_runs.py): the f66r column holds three — f @169 (lines 23–24, ZL), c @172 (37–38), d r (49–59); two involve near-hapax signs, so not chance; the only other rare-sign pair in the whole text is "x k" (ring v x k) on the Rosettes (fRos line 62)  
+**Answer (C, 2026-12-31):** the two pages share rare *signs*, and that is the hard part. The shared *words* are few: only saly 󿐊󿐐󿐚󿐗 counts. No common order, and no word goes with the same sign in both places. Probe: probes/ring_column.py + .out. Pictures: probes/data/ring_column/ (rings.png = all four rings unrolled, signs_side_by_side.png, start_line.png, o_and_r.png), main folder and worktree, not in git.  
+
+## What the column is (C, from the scan)  
+- **34 single signs and 15 words** beside 32 text lines. (An older line here said "34-word column": wrong, the 34 are signs. Stolfi's Note 034 could not be reopened on 2026-12-31: 403, web archive 429. https://www.ic.unicamp.br/~stolfi/EXPORT/projects/voynich/Notes/034/Note-034.html)  
+- Steps: signs 68 px, text lines 75 px, words 160 px. The first signs stand on the text lines, then they run closer than the lines; signs, words and text all end at the same height. So the signs are no line numbers but a list of their own, fitted to the height of the text (U).  
+- The sign is the first sign of its text line 3 times, stirred 2.4: no link with the text beside it.  
+- 34 = 2 × 17, but the second 17 signs do not repeat the first (1 equal place).  
+
+## 1. Shared words, each with its place  
+Degrees clockwise from 12 o'clock; column line = text line beside it. "Loose" = single ring signs that only make the word when joined.  
+| column word | in the book | line | ring partner | in the book | where | how sure |  
+|---|---|---|---|---|---|---|  
+| **saly 󿐊󿐐󿐚󿐗** | 5 | 13 | the same | 5 | outer ring, 316° (2nd item after the start line) | C: gap before y no wider than inside the word; the others: f73v, f80v, f116r |  
+| saiin 󿐊󿐐󿐀󿐀󿐁 | 153 | 25 | the same | 153 | outer ring, 302° (last item before the start line) | C, but a common word |  
+| qokal 󿐝󿐔󿐢󿐐󿐚 | 197 | 27 | okal 󿐔󿐢󿐐󿐚 twice, qokar 󿐝󿐔󿐢󿐐󿐃 | 157, 159 | outer ring, 236°, 243°, 226° | C, common |  
+| salf 󿐊󿐐󿐚󿐠 | 1 | 15 | saly 󿐊󿐐󿐚󿐗 | 5 | outer ring, 316° | one sign off |  
+| sals 󿐊󿐐󿐚󿐊 (or rals) | 1 | 3 | saly 󿐊󿐐󿐚󿐗 | 5 | outer ring, 316° | one sign off, first sign damaged |  
+| doly 󿐉󿐔󿐚󿐗 | 8 | 23 | d o l 󿐉󿐔󿐚 | 109 | outer ring, 249–255° | U: three loose signs, evenly spaced |  
+| dary 󿐉󿐐󿐃󿐗 | 23 | 8 | daro 󿐉󿐐󿐃󿐔 | 1 | third ring, 285° | one sign off |  
+| qotesy 󿐝󿐔󿐣󿐆󿐊󿐗 | 1 | 19 | otey 󿐔󿐣󿐆󿐗 | 61 | outer ring 117°, third ring 322° | two signs off |  
+| dary 󿐉󿐐󿐃󿐗, rary 󿐃󿐐󿐃󿐗, fary 󿐠󿐐󿐃󿐗 | 23, 5, 1 | 8, 1, 17 | y · dar | | inner ring, 153° and 166° | U: separate items, and in the wrong order |  
+| qor 󿐝󿐔󿐃 | 22 | 5 | o · r | | inner ring, 99° and 106° | U: loose signs |  
+| ykeol 󿐗󿐢󿐆󿐔󿐚 | 16 | 10 | lkeeol 󿐚󿐢󿐆󿐆󿐔󿐚 | 5 | third ring, 40° | two signs off |  
+| ykaly 󿐗󿐢󿐐󿐚󿐗, qolsa 󿐝󿐔󿐚󿐊󿐐, raral 󿐃󿐐󿐃󿐐󿐚 | 7, 1, 1 | 21, 29, 31 | nothing near | | | |  
+
+## 2. More than chance?  
+- **Exact words:** the column fits f57v better than 97.6 % of equal samples from other pages (81 of 3,380 are as good). All of this hangs on saly 󿐊󿐐󿐚󿐗: without it 1,311 of 3,380 are as good, with it but without saiin 󿐊󿐐󿐀󿐀󿐁 200.  
+- **One sign off:** ordinary, 1,327 of 3,380 as good. So the many lines in the picture are what any page gives.  
+- The other way round: the rare words of f57v (2 to 20 times in the book) are on f66r more than on most pages (10th of 226): saly 󿐊󿐐󿐚󿐗 in the column, dairal 󿐉󿐐󿐀󿐃󿐐󿐚, shes 󿐊󿐏󿐆󿐊, okees 󿐔󿐢󿐆󿐆󿐊 in the text. dairal 󿐉󿐐󿐀󿐃󿐐󿐚 is the word outside the ring at the start; it stands on 9 pages.  
+
+## 3. Rare signs: the real link  
+| sign | ring place | outside f57v | sure? |  
+|---|---|---|---|  
+| @172 󿑀 | 17 | **only f66r, line 22** of the column | C: same shape as the five on f57v |  
+| x 󿐜 alone | 6 | 4 times: **three in the f66r column**, one on the Rosettes | C; two more x inside words of the f66r text |  
+| @195, a slanting stem with a separate comma | none | **only f66r, line 25** of the column | C for the shape: the inner ring has the same form at 106°, where ZL and v101 read a plain r. U whether it is a sign of its own or an r with a short head |  
+| @169 󿑩 | part of 10 | f66r line 9, ZL only | U, **probably a worn o**: the ink left stands where the other o of the column have theirs, no L corner, a third of the ring sign's size. EVA 2017 reads o |  
+| @170 󿑪, @171 󿑫, v 󿐛 alone | 13, 14, 5 | nowhere | C |  
+
+- f66r has 2.7 % of all single signs outside f57v. @172 there by chance: 2.7 %; three of the four x: below 0.01 %. The other long column, f49v (33 single signs), has neither.  
+- **c 󿐌 is followed by @172 󿑀 as on the ring** (places 16, 17; column signs 22, 23): 3 % by chance. With "f @169" as well 0.4 %, but that pair falls if the sign is an o.  
+- Withdrawn: the third pair "d r". d is the last sign of the column, the r stands in the paragraph text.  
+- v101 sorts the two column signs the other way round: it gives line 25 (@195) its code for ring place 17 and line 22 a code of its own (@203). On the scan line 22 is the one that matches the ring.  
+- The chances here are counted after the link was noticed, so take them as rough.  
+- So both lists draw on one stock of signs. Two hands according to Davis (f57v hand 1, f66r hand 5): then @172 was no whim of one scribe.  
+
+## 4. Order  
+- Matched words along the column against the way round from the start line: 8 of 10 pairs forwards, 12 % of stirred orders do as well. No even steps, no quarters.  
+- Column signs in steps of 1, 2 or 3 ring places, both directions: all within chance (best +3, 13 %).  
+
+## 5. Does a word keep its sign?  
+| word | sign beside it in the column | ring sign at its angle |  
+|---|---|---|  
+| saly 󿐊󿐐󿐚󿐗 | sh 󿐊󿐏 (d just above) | l 󿐚 |  
+| saiin 󿐊󿐐󿐀󿐀󿐁 | o 󿐔 | end of the ring, after @172 󿑀 |  
+| qokal 󿐝󿐔󿐢󿐐󿐚 | r 󿐃 (l just above) | v 󿐛, k 󿐢 |  
+| doly 󿐉󿐔󿐚󿐗 | x 󿐜 | f/p 󿐡 |  
+| qotesy 󿐝󿐔󿐣󿐆󿐊󿐗 | d 󿐉 | @171 󿑫; third ring d 󿐉 |  
+
+**No.** 1 equal of 8 tries, chance 0.4. The words of the rings do not hold the ring sign at their angle either (3 of 34, chance 5).  
+- Within the column 5 of 15 words hold the sign beside them (rary y, sals s, **salf f**, fary y, qolsa o); chance 3.1. salf 󿐊󿐐󿐚󿐠 with its odd last f 󿐠 next to an f is worth remembering.  
+
+## 6. One sheet?  
+- **Certain:** 57 and 66 are paired today as the outer sheet of quire 8, f57v and f66r on the same side. Laid flat they are side by side, as in the picture. In the bound book they are not: f57v faces f58r, f66r faces f65v, so both can only be seen at once with the sheet loose.  
+- **Not certain:** that they were always one sheet. Davis: held by conservation tissue; Zandbergen disagrees. It is one of only two sheets with mixed hands. The shared rare signs speak for the pair, but they do not prove one skin.  
+
+## 7. New on the ring itself: one start line through all four rings (C)  
+- A pale straight line crosses all four bands near 10 o'clock: 307° in the outer ring, 304° in the 17-sign ring (two strokes side by side), 302° in the third, 297° in the inner one (only a tick). The four pieces lie on one straight line within about 1 mm. It passes the centre at about 16 mm, so it was not aimed at it.  
+- **Each ring starts right after it:** outer v 󿐛 309°, sign ring o 󿐔 309°, third daiin 󿐉󿐐󿐀󿐀󿐁 310°, inner o 󿐔 300°. So the start of every ring is certain, and the first word of the outer ring is v, not dairal 󿐉󿐐󿐀󿐃󿐐󿐚, which stands outside at 310–316°.  
+- Before this, only the piece in the 17-sign ring was known (f57v_dial.md).  

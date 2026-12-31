@@ -305,3 +305,10 @@ Per 1,000 words all four together: baths 50.9, stars 42.7, other B 56.7, Currier
 - Same word family on both sides, ol and or against other words: baths 9.6 / 8.6 %, stars 5.0 / 5.3 %, other B 3.1 / 3.9 %. theories/small_word_al_ol.md.  
 - Bath words by star page and by section: theories/original_order.md.  
 - olk- and lk- words together per 1,000: baths 23 to 46, stars 27 to 54; olk- alone 16 to 39 and 5 to 19. First sounds before -edy against Chinese rhymes: theories/ang_gap.md.  
+
+## f57v rings against the f66r column (2026-12-31, probes/ring_column.py + .out)  
+- Column: 34 single signs (step 68 px), 15 words (160 px), 32 text lines (75 px).  
+- Exact shared words 21.1 bits, 81 of 3,380 equal samples of other pages as good; without saly 󿐊󿐐󿐚󿐗 1,311, without saiin 󿐊󿐐󿐀󿐀󿐁 200. One sign off: 1,327 of 3,380.  
+- saly 󿐊󿐐󿐚󿐗 5 times in the book: f57v, f66r, f73v, f80v, f116r. dairal 󿐉󿐐󿐀󿐃󿐐󿐚 on 9 pages.  
+- Single signs outside f57v 1,319: f66r 35, f49v 33, Rosettes 28, f76r 26, f116r 25. x alone 4 (f66r 3), @172 1 (f66r).  
+- Details: theories/f57v_f66r_link.md.  

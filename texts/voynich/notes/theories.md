@@ -61,7 +61,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Chinese sets of 18](theories/eighteen_chinese.md): hou of a season, star names, yarrow oracle against the ring  
 - [72 names of God](theories/f57v_72_names.md): 4 × 18 = 72 as on the Sigillum Dei's ring of 72 single letters; but that ring does not repeat in quarters, so f57v could only be an index to 72 names  
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  
-- [link to the f66r column](theories/f57v_f66r_link.md): 34 = 2 × 17  
+- [link to the f66r column](theories/f57v_f66r_link.md): shared rare signs (@172, x) and saly; no common order  
 - [Babylonian path of the moon](theories/babylonian_moon_path.md): MUL.APIN's 17-or-18 stations, ambiguous for the same reason (one sign or two)  
 - [f49v numerals](theories/f49v_numerals.md): column o r y c v k s p = 1–8 read with Chinese number names; r = 二 also at ring slot 12 (十二), r y c in ring order at 12, 15, 16; all 8 fit in Teochew Min, 3 = sã  
 - [16 rhyme groups](theories/rhyme_groups.md): not the 17 ring signs (those are letters, the groups are endings), but about the size of our set of common word endings; tested: first sounds don't fit the groups (weakened); the vowel follows the first sound, the last letter doesn't  

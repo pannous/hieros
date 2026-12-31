@@ -1307,3 +1307,9 @@ As common as in the medical classics, but they stand side by side as often as ch
 - -edy has not the first sounds of -ung or -ong in Hakka and Cantonese (+0.06 to +0.28 in the medical books). -edy as the -ang/-eng of 行 生 更 is weakened too: +0.90 with the novel 西遊記 in the counts (hero 行者), +0.54 (chance 0.15) without it. Details: ang_gap.md.  
 - sol is mostly ol with the s- of the line start. olkain and olkeedy are lkain and lkeedy of the star pages with an o. Details: original_order.md.  
 - -eedy as -ung (2026-12-31): the likeness comes from 中 alone (+0.50 → -0.01 without it). -edy as Min -ong: only Zhangzhou 1604 and Fuzhou agree, Amoy and Quanzhou do not, and it is twice too common. Details: ang_gap.md.  
+
+## The f66r column as a key or index to the f57v rings (2026-12-31)  
+Weakened: no common order (12 % of stirred orders as good), no word with the same sign in both places (1 of 8, chance 0.4), near matches as on any page. What stays: saly 󿐊󿐐󿐚󿐗, the sign @172 󿑀 after c 󿐌, the loose x 󿐜. Details: f57v_f66r_link.md.  
+
+## @169 in the f66r column (2026-12-31)  
+Weakened: ZL alone reads it; on the scan it is probably a worn o 󿐔. With it the pair "f @169" weakens. Details: f57v_f66r_link.md.  
