@@ -7,7 +7,8 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--once": is the link only made by repeats? every line and every pair of neighbours counted once.
 "--rules": which last sound seeks or avoids which first sound, Voynich beside the spells.
 "--places": does an ending seek a start made at the same place in the mouth?
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places] > across_lines[_verse|_once|_rules|_places].out"""
+"--names": do foreign names in Chinese characters (foreign_names.txt) join inside by that rule?
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names] > across_lines[_verse|_once|_rules|_places|_names].out"""
 import html
 import random
 import re
@@ -28,6 +29,8 @@ RANGE = (0.05, 0.95)
 LANGUAGES = "AB"
 VERSE_DATA = Path(__file__).parent / "data" / "verse"
 RULE_FLOOR, RULES_SHOWN = 4, 12  # expected joints a rule needs to be shown
+SAME_PLACE = (("ŋ", "back k g"), ("n", "teeth t d n"), ("m", "lips p b m"), ("t", "l"))  # ending, start: the rule of the spells
+FOREIGN_NAMES, NAME_DEALS = Path(__file__).parent / "foreign_names.txt", 2000
 PLACES = {  # endings, and starts by place in the mouth; Voynich signs as one_sign writes them: C = ch, S = sh, capitals = benched tall signs
     "Chinese": ("ŋnmt", {"back k g": "kgɡqŋ", "teeth t d n": "tdnʈɖɳ", "s ts": "sʃɕʂczʑ", "lips p b m": "pbmfv", "l": "l"}),
     "Voynich": ("ynlr", {"q": "q", "k t": "kt", "ch": "C", "sh s": "Ss", "d": "d", "l r": "lr", "o a y": "oay"})}
@@ -188,7 +191,44 @@ def places():
                                          for title, signs in classes.items()))
 
 
+def same_place(blocks, rng):
+    """joints at the same place in the mouth: found, mean when the second words are dealt anew, share of deals with as many"""
+    pairs = [(a[-1], b[0]) for a, b in blocks]
+    classes = PLACES["Chinese"][1]
+    fits = lambda chosen: sum(any(e == ending and s in classes[start] for ending, start in SAME_PLACE) for e, s in chosen)  # noqa: E731
+    found = fits(pairs)
+    ends, starts = zip(*pairs)
+    chance = [fits(zip(ends, rng.sample(starts, len(starts)))) for _ in range(NAME_DEALS)]
+    return found, sum(chance) / NAME_DEALS, sum(c >= found for c in chance) / NAME_DEALS
+
+
+def names():
+    """do foreign names in Chinese characters join inside by the rule of the spells?"""
+    from chinese_varieties import CORE, readings
+    from sequence_fit import genre_text
+    from weight_ring import SPELL_CHARACTERS
+    rng = random.Random(SEED)
+    groups = dict(line.split(": ") for line in FOREIGN_NAMES.read_text().splitlines() if line and line[0] != "#")
+    groups = {group: text.split() for group, text in groups.items()}
+    books = genre_text("medical") + genre_text("buddhist")
+    print("in our own books: " + ", ".join(f"{group} {sum(n in books for n in found)} of {len(found)}" for group, found in groups.items()))
+    groups["all names"] = sorted({n for found in groups.values() for n in found})
+    plain = [run for run in re.findall("[一-鿿]+", genre_text("medical")) if len(run) >= 2]
+    groups["plain medical words"] = [run[:3] for run in rng.sample(plain, 4 * len(groups["all names"]))]
+    for dialect, source in CORE.items():
+        known = readings(source)
+        print(f"\n{dialect}: same place found / expected (deals with as many)")
+        for group, found in groups.items():
+            heard = [[known.get(c) or known.get(SPELL_CHARACTERS.get(c)) for c in name] for name in found]
+            joints = {(x, y): (a, b) for name, sounds in zip(found, heard) for x, y, a, b in zip(name, name[1:], sounds, sounds[1:]) if a and b}
+            hit, chance, share_as_good = same_place(joints.values(), rng)
+            shown = [x + y for (x, y), pair in joints.items() if any(pair[0][-1] == e and pair[1][0] in PLACES["Chinese"][1][s] for e, s in SAME_PLACE)]
+            print(f"  {group:20} {hit:3} / {chance:5.1f} ({share_as_good:.3f}) of {len(joints):4}  {' '.join(shown[:16])}")
+
+
 def main():
+    if "--names" in sys.argv:
+        return names()
     if "--places" in sys.argv:
         return places()
     if "--rules" in sys.argv:

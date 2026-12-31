@@ -94,6 +94,22 @@ Our older key has -y 󿐗 = ŋ, -n 󿐁 = n (2026-12-21, from other reasons). Vo
 - (U) Likely only if the text is Chinese in our key: -y = ŋ before k-sounds and -n = n before sounds at the teeth (ch as ts, sh as s) is the rule of the spells. It needs t 󿐣 to be a k-sound too, as in the belief that k and t are one or two close sounds.  
 - Against: -r 󿐃 behaves like -n (shuns q, k, t, seeks ch, sh), so the rule is not one of nasals alone; -n should then seek d 󿐉 (nd) and does not; -y seeks l- in B, while -ŋ shuns l in the spells; q 󿐝 may be only a mark; ch is breath (h) in our key, not ts.  
 
+## Foreign names in Chinese join by the same rule, plain words do not (user's choice, 2026-12-31; probes/across_lines.py --names, foreign_names.txt)  
+About 190 foreign names written from memory before the count (drugs, places and peoples, sky, Buddhist); 55 of them stand in our own books. Joints inside the names at the same place in the mouth (ŋ+k, n+t, m+p, t+l), every joint once; chance = the second syllables dealt anew.  
+| | drugs | places, peoples | Buddhist | all names | plain medical words |  
+|---|---|---|---|---|---|  
+| Tang | 9 / 5.5 | 9 / 4.5 | 19 / 9.1 | **36 / 19** | 86 / 82 |  
+| Cantonese | 11 / 5.4 | 9 / 4.2 | 17 / 8.0 | **36 / 17** | 42 / 42 |  
+| Hakka | 9 / 5.9 | 10 / 4.9 | 18 / 9.7 | **36 / 20** | 91 / 89 |  
+| Min | 7 / 4.2 | 5 / 2.5 | 13 / 6.1 | **24 / 12** | 83 / 82 |  
+| Wu | 1 / 0.9 | 2 / 1.9 | 3 / 2.7 | 6 / 6 | 50 / 59 |  
+
+- (C) All names together: about twice chance in Tang, Cantonese, Hakka and Min, no deal of 2,000 as good. Plain medical words: chance.  
+- (C) Examples: 曼陀 man-da, 旃檀 tɕan-dan, 三菩 sam-bu, 占婆 Champa, 僧伽 saṅ-gha, 康居 kʰaŋ-kɨ, 勃勒 -t-l-, 必栗 -t-l-, 忽鹿 -t-l-.  
+- (C) Wu shows nothing: it has lost the difference between -n, -ŋ, -m and between -t, -k. So if the Voynich follows this rule, Wu is a poor candidate. (U)  
+- So the rule belongs to foreign words of every kind, not to spells alone. A book full of foreign drug, star and place names would show it as a spell does.  
+- Against: the list is from memory and small; sky names are too few (6) to tell. Such a joint is a third of a name at most, and the Voynich link runs through the whole text.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

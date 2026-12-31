@@ -234,3 +234,10 @@ User: "it's the same sign as four lines above, letter 17 in the alphabet". So @1
 - Outer ring: … y 15, c 16, 17, o 1, l 2 …; f66r: f 9, **c 16, 17**, x 6; f49v: o 1, r 4, y 15, **c 16, ɔ**, k 7, s 12, p 9.  
 - The only neighbours all three rows share are **c and the sign after it**: 󿐌 󿑀, 󿐌 󿑀, 󿐌 ɔ. So ɔ at place 17 is likely, only if the f49v row uses the ring's signs. Against: the later hand wrote 5 beside ɔ, and the user's rows read it as 5 󿐛.  
 - With ɔ = 17 the repeated row climbs: 1 4 15 16 17 (1 in 24 for the order of the four signs after o).  
+
+### What stands before ary and aly (C, 2026-12-31, by eye)  
+- 32 of 52 follow a word on -r: the two sound like an echo. **qokar ary** 󿐝󿐔󿐢󿐐󿐃 󿐐󿐃󿐗 three times (f78v.30, f101v.26, f104v.24), **otar aly** 󿐔󿐣󿐐󿐃 󿐐󿐚󿐗 twice (f75r.14, f113v.22), dar ary twice (f80r.29, f99v.5), okeey ary twice (f72r1.16, f72r2.12): all nine at the very end of their line or label. ar ary twice of three.  
+- That -r seeks a- is an old joining rule; new is that the whole pair closes the line.  
+- They close a line, not a paragraph: 18 of 138 closing words end a paragraph (13 %), of all lines 18 %.  
+- Pages with most of them: f58v (24 words) and f58r (18), the first star pages, then f80v, f66r (text), f77r, f106v, f116r.  
+- (U) So ary could be the last word cut in two or drawn out to fill the line (qokar + ary), not a word of its own.  

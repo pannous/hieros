@@ -1,0 +1,41 @@
+in our own books: drugs 4 of 55, places 1 of 43, sky 1 of 6, buddhist 49 of 87
+
+Min (Taiwan): same place found / expected (deals with as many)
+  drugs                  7 /   4.2 (0.093) of   70  勃勒 曼陀 必栗 法郎 忽鹿 澄茄 瞻蔔
+  places                 5 /   2.5 (0.081) of   38  天竺 身毒 康居 占婆 頡利
+  sky                    0 /   0.3 (1.000) of    6  
+  buddhist              13 /   6.1 (0.002) of  113  般若 三藐 三菩 緊那 曼陀 閻浮 難陀 賓頭 賓那 僧伽 三昧 禪那 南無
+  all names             24 /  12.4 (0.000) of  218  三昧 三菩 三藐 僧伽 南無 占婆 天竺 康居 必栗 忽鹿 賓那 法郎 曼陀 瞻蔔 禪那 緊那
+  plain medical words   83 /  82.4 (0.492) of 1150  病者 因得 人之 狂言 傷寒 生池 慎之 不能 盡刺 汗出 心脈 宗氣 溫進 病徐 先煮 重感
+
+Wu (Shanghai): same place found / expected (deals with as many)
+  drugs                  1 /   0.9 (0.611) of   74  渾子
+  places                 2 /   1.9 (0.642) of   48  身毒 匈奴
+  sky                    0 /   0.4 (1.000) of    5  
+  buddhist               3 /   2.7 (0.553) of  123  緊那 賓頭 賓那
+  all names              6 /   5.9 (0.560) of  242  匈奴 賓那 緊那 賓頭 身毒 渾子
+  plain medical words   50 /  59.2 (0.954) of 1196  病者 因得 人之 從足 慎之 問天 陽之 項痛 生川 黃帝 上至 人多 名地 陰者 陰則 芳草
+
+Hakka (Meixian, 1900s): same place found / expected (deals with as many)
+  drugs                  9 /   5.9 (0.100) of   81  菴摩 勃勒 曼陀 必栗 茉莉 渾子 忽鹿 旃檀 瞻蔔
+  places                10 /   4.9 (0.009) of   54  天竺 身毒 康居 犍陀 室利 占婆 拂菻 蒙兀 頡利 咄祿
+  sky                    0 /   0.3 (1.000) of    7  
+  buddhist              18 /   9.7 (0.003) of  159  三藐 三菩 乾闥 緊那 曼陀 閻浮 槃陀 難陀 梵波 賓頭 賓那 僧祇 曼荼 三昧 禪那 南無
+  all names             36 /  20.4 (0.000) of  291  三昧 三菩 三藐 乾闥 南無 占婆 槃陀 天竺 室利 康居 必栗 忽鹿 梵波 拂菻 賓那 旃檀
+  plain medical words   91 /  88.7 (0.400) of 1178  因得 人之 狂言 善溺 五九 盡刺 汗出 心脈 溫進 先煮 重感 感於 五宮 從其 聽其 或利
+
+Cantonese: same place found / expected (deals with as many)
+  drugs                 11 /   5.4 (0.013) of   83  菴摩 勃勒 曼陀 必栗 茉莉 曇缽 法郎 忽鹿 澄茄 旃檀 瞻蔔
+  places                 9 /   4.2 (0.013) of   55  身毒 康居 犍陀 室利 占婆 拂菻 蒙兀 頡利 咄祿
+  sky                    0 /   0.3 (1.000) of    6  
+  buddhist              17 /   8.0 (0.002) of  156  三藐 三菩 乾闥 緊那 曼陀 閻浮 槃陀 難陀 賓頭 賓那 僧伽 僧祇 曼荼 三昧 南無 旃陀
+  all names             36 /  16.8 (0.000) of  291  三昧 三菩 三藐 乾闥 僧伽 曇缽 南無 占婆 槃陀 室利 康居 必栗 忽鹿 拂菻 賓那 法郎
+  plain medical words   42 /  42.1 (0.516) of 1231  因得 善溺 五九 心脈 重感 五宮 從其 聽其 問天 滿痛 傷筋 人多 不了 陰病 明其 生薑
+
+Tang: same place found / expected (deals with as many)
+  drugs                  9 /   5.5 (0.069) of   77  菴摩 勃勒 曼陀 必栗 渾子 忽鹿 澄茄 旃檀 瞻蔔
+  places                 9 /   4.5 (0.018) of   53  天竺 身毒 康居 犍陀 室利 占婆 拂菻 頡利 咄祿
+  sky                    0 /   0.3 (1.000) of    7  
+  buddhist              19 /   9.1 (0.000) of  159  三藐 三菩 乾闥 緊那 文殊 曼陀 曼殊 閻浮 槃陀 難陀 賓頭 賓那 僧伽 僧祇 曼荼 三昧
+  all names             36 /  18.9 (0.000) of  286  三昧 三菩 三藐 乾闥 僧伽 占婆 槃陀 天竺 室利 康居 必栗 忽鹿 拂菻 賓那 文殊 旃檀
+  plain medical words   86 /  81.9 (0.321) of 1217  因得 人之 狂言 慎之 盡刺 緩甚 汗出 心脈 宗氣 溫進 承氣 重感 從其 聽其 問天 天之
