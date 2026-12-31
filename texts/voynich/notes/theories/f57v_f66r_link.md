@@ -177,6 +177,15 @@ rary 󿐃󿐐󿐃󿐗 · rals 󿐃󿐐󿐚󿐊 · qor 󿐝󿐔󿐃 · dary 󿐉�
 - **13 of 15 are built on ar, al, or, ol** (text 36 %, other labels 56 %). In 9 of 15 a closing sign comes after it (rary, saly, doly …): text 2 %, other labels 12 %. The pattern was picked after looking.  
 - **None has ch 󿐌󿐏 or sh 󿐊󿐏** (text 41 %, labels 25 %), none starts with o 󿐔 (text 21 %, labels 58 %).  
 - So they are neither cut from the text nor ordinary labels. They look like one start sign tried with one body after another.  
-- **Numbers: no.** Ring numbers added up: 25 20 22 24 25 31 25 30 56 28 21 44 29 34 14, no order. As number words 1 to 15: 11 to 15 should share a part with 10 or with 1 to 5, and they do not.  
+- **Numbers: no.** Ring numbers added up: 25 20 22 24 25 31 25 30 56 41 21 44 29 34 14, no order (ykaly corrected from 28 to 41). As number words 1 to 15: 11 to 15 should share a part with 10 or with 1 to 5, and they do not.  
 - (U) What else has this look: a syllable or spelling table, or the syllables of a spell. In our Chinese reading rary = ra·riᵝ, dary = nᵈa·riᵝ, saly = sa·liᵝ: like the ra-ri, sa-li strings of a dhāraṇī, likely only if the text is Chinese. Not tested.  
 - The unclear sign @195 again on the page photo: a short stem and a dot at the upper right; the r two signs below has the same stem. Picture: https://pannous.com/files/voynich/f66r_column.png  
+
+### Numbers above the alphabet? (user's idea, 2026-12-31)  
+- Values: places 1 to 17 of the signs on the f57v ring (numbers.md); a = 2, aiin = 32 and e = 0 are our assumptions, not on the ring. The sum of a word is our addition too.  
+- (C) Sorted: 14 20 21 22 24 25 25 25 29 30 31 34 41 44 56. 14 of 15 lie above 17, as if they went on where the signs stop (letters first, then syllables, as in the Italian number ciphers).  
+- (C) Against: 83 % of the ordinary words of 3 to 6 signs lie above 17 too, simply because several signs are added; and rary, ykeol and salf share 25, so 25 would not name one syllable.  
+
+### Same pattern elsewhere; words and signs as one table (C, 2026-12-31, by eye)  
+- Side pattern = ends in al/ar/ol/or + y, s, f, sa, al, ar; no ch or sh; no o- in front; at most 6 signs. 1.1 % of all words, 5 % on f66r. Next to each other it stands mostly on the sky and zodiac wheels and f58: f67v2.8 solal daly; f69r.29 dary dar aloly; f70r2.8 ytals alal; f70v1.15 alals araly; f72r2.32 aly taly; f72v1.1 alal dals; f73v.22 saly ar daly; f73v.33 ytaly alaly; f58r.40 airaly alols ykaly. Never a list as long as on f66r.  
+- Nearest column signs: rary y · rals s (sh, o) · qor y d · dary f (o, @169) · ykeol x air · saly sh d · salf f y · fary y (f, o) · qotesy d s · ykaly c (f, @172) · doly x t · saiin o @195 · qokal r l t · qolsa o x · raral d p. In rary, rals, salf and fary the sign beside the word is its own last sign; later in the list this is not so.  
