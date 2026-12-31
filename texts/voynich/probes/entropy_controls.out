@@ -1,0 +1,18 @@
+h1, h2 over letters and spaces; link = how much the last letter of a unit tells about the first of the next, % of the possible; different units among the first 37000
+                                            h1    h2  link %  different   units  letters a unit
+Voynich EVA                               3.87  2.14     6.6       7170   35070             5.0
+Mandarin pinyin, toneless                 3.87  2.25     0.5        390   37000             3.1
+Cantonese jyutping, toneless              3.84  2.40     0.4        532   37000             3.2
+Tang                                      4.37  2.64     0.8       1520   37000             4.2
+Latin, words                              4.02  3.31     1.1       8373   30880             6.3
+Hawaiian, words                           3.58  2.66     6.2       1769   37000             4.0
+Hawaiian, syllables                       3.23  1.88     6.2        128   37000             1.8
+Māori, words                              3.72  2.72     2.7       3180   37000             3.6
+Māori, syllables                          3.36  1.95     4.5        118   37000             1.8
+Japanese in Latin letters, words          3.94  2.91     2.3       7392   37000             5.5
+Japanese in Latin letters, syllables      3.53  2.11     7.5        208   37000             2.0
+Vietnamese without tones, syllables       4.21  2.88     1.3       1853   37000             3.5
+Vietnamese with tone marks, syllables     4.82  3.12     2.5       2696   37000             3.5
+Thai script, words                        4.98  3.56     2.1       3391   37000             4.2
+Burmese script, words                     4.65  2.97     3.1       3866   37000             4.4
+Burmese script, syllables                 4.45  2.65     7.4       1286   37000             2.9

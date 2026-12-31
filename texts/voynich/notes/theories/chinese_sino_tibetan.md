@@ -32,7 +32,24 @@ Same method for all: characters plus word space, first 150,000 characters; Chine
 - Losing the tones lowers h1 (fewer symbols) and barely moves h2. The low h2 comes from the rigid syllable (onset + medial + nucleus + small coda set) written letter by letter, not from the tones.  
 - Ranking: Mandarin 2.2–2.4 < Cantonese 2.4 < Sino-Vietnamese 2.5 < Tang Middle Chinese 2.6 < Tibetan 2.9 < Latin 3.3 < Mongolian 3.5 < Arabic 3.60 < Hebrew 3.66 (abjads, the Wikipedia texts of probes/key_fit.py; 2026-12-22). Only the Sinitic readings come near the Voynich text; the Yuan court's other languages and the Semitic abjads do not, so the narrow Arabic lead in the held-out key fit (chinese_facts.md → Same test with our reading built in) is not an entropy match. Pinyin's digraphs account for 0.14 of its low h2.  
 - A 14th-c. variety sits between: Old Mandarin (no stop codas, -m kept) near modern Mandarin, a southern variety with -p -t -k near Cantonese/Vietnamese, 2.4–2.5.  
-- Caveats: the texts are Ming vernacular novels read in modern or Tang readings, not a 14th-c. text; Wylie spells Tibetan's silent prefixes; Mongolian is modern. Hawaiian and Japanese, the obvious rigid-syllable controls, are not measured.  
+- Caveats: the texts are Ming vernacular novels read in modern or Tang readings, not a 14th-c. text; Wylie spells Tibetan's silent prefixes; Mongolian is modern.  
+
+### Control languages: the low h2 is not special to Chinese (entropy_languages.py --controls, 2026-12-31)  
+Measured only as a control, no reading attempts. The Chinese rows are spaced syllable by syllable, so their fair partners are the syllable rows. Full table: probes/entropy_controls.out.  
+
+| text | h2 | link to the next unit, % | different units in 37,000 |  
+|---|---|---|---|  
+| **Voynich words, running text (35,070)** | **2.14** | **6.6** | **7170** |  
+| Mandarin / Cantonese / Tang syllables | 2.25 / 2.40 / 2.64 | 0.5 / 0.4 / 0.8 | 390 / 532 / 1520 |  
+| Hawaiian / Māori / Japanese syllables | 1.88 / 1.95 / 2.11 | 6.2 / 4.5 / 7.5 | 128 / 118 / 208 |  
+| Hawaiian / Māori / Japanese words | 2.66 / 2.72 / 2.91 | 6.2 / 2.7 / 2.3 | 1769 / 3180 / 7392 |  
+| Vietnamese syllables, without / with tone marks | 2.88 / 3.12 | 1.3 / 2.5 | 1853 / 2696 |  
+| Latin words (30,880) | 3.31 | 1.1 | 8373 |  
+
+- (C) Any language with strict syllables, written syllable by syllable, gets an h2 as low as the Voynich. It speaks for strict syllables, not for Chinese.  
+- (C) No row has all three: every syllable row has far too few different units, every word row a too high h2.  
+- (C) The link to the next word is weak in Chinese syllables and strong in the Japanese, Hawaiian and Māori ones.  
+- Caveats: modern encyclopedia texts; the Hawaiian is partly machine-translated nonsense; Hawaiian, Māori and Japanese syllables were cut by rule out of words, which can raise their link; Thai and Burmese are measured in their own scripts, so their h2 cannot be compared with Latin letters.  
 
 ## Word ≠ syllable; the qo prefix (2026-12-20)  
 - **How fast new types appear** (probes/entropy_languages.py vocabulary_growth(); distinct types after 5k / 10k / 20k / 37k tokens):  

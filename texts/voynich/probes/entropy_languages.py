@@ -213,7 +213,7 @@ def control_units():
     return {"Hawaiian, words": hawaiian, "Hawaiian, syllables": pieces(open_syllable, hawaiian), "Māori, words": maori, "Māori, syllables": pieces(open_syllable, maori),
             "Japanese in Latin letters, words": japanese, "Japanese in Latin letters, syllables": pieces("[^aeiou]*[aeiou](?:n(?![aeiouy]))?", japanese),
             "Vietnamese without tones, syllables": vietnamese,
-            "Vietnamese with tone marks, syllables": only("[^\\W\\d_]", re.findall(r"[^\W\d_]+", unicodedata.normalize("NFC", running_text("vi").lower()))),
+            "Vietnamese with tone marks, syllables": re.findall(r"[^\W\d_]+", unicodedata.normalize("NFC", running_text("vi").lower())),
             "Thai script, words": thai, "Burmese script, words": burmese, "Burmese script, syllables": pieces(burmese_syllable, burmese)}
 
 
