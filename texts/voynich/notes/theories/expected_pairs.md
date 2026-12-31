@@ -184,3 +184,19 @@ User's choice "Numbers as text". The planet table is reckoned, not a copy of an 
 - (C) What is missing are the many words that occur once (48 against 68 %), as with Chinese by whole words.  
 - The Voynich's own count moves between 10 and 15 with the dealing, since several pairs lie just at the limit (or aiin 54 against 35).  
 - Older measures of spelled numbers (h2, length, start and end): spelled_numbers.md.  
+
+### The magic names closer (2026-12-31, probes/litany_twins.py --shape → litany_twins_shape.out)  
+User's choice "Magic names closer". About 5,000 words each (Ars notoria 1,200). Benches ch, sh, cth … count as one sign.  
+
+| text | signs a word | h2 | 12 commonest endings (last two signs) | link ending → next first sign / stirred | same word next |  
+|---|---|---|---|---|---|  
+| **Voynich A / B** | 3.9 / 4.4 | **2.29 / 2.12** | **74 / 83 %** | **0.20 / 0.07, 0.28 / 0.05** | **1.0 / 1.1 %** |  
+| names, Liber Juratus | 7.5 | 3.34 | 59 % | 0.16 / 0.11 | 0 |  
+| invented prayers, Ars notoria | 7.8 | 2.94 | 69 % | 0.19 / 0.16 | 0 |  
+| Latin herbal, Macer | 5.8 | 3.28 | 54 % | 0.21 / 0.04 | 0 |  
+| Latin Bible | 5.4 | 3.27 | 58 % | 0.09 / 0.05 | 0 |  
+| Timm, made by a rule | 4.3 | 2.06 | 93 % | 0.04 / 0.03 | 1.0 % |  
+
+- (C) The names are free between words like the Voynich, but inside they are Latin: long, hard to guess, many endings. They never say a name twice in a row. As a model weakened again (first: likeness fades along the row, ping_pong.md).  
+- (C) Timm's rule gives the easy inside, the short words and the doubled words, but not the link from an ending to the next word.  
+- (C) So no text here has all three at once: easy inside, free pairs, and a strong link across the space.  

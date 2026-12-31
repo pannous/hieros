@@ -7,7 +7,9 @@ written to data/litanies/ars_notoria_prayers.txt, one prayer per line. Lull: the
 import random
 import re
 import sys
+from collections import Counter
 from itertools import combinations
+from math import log2
 from pathlib import Path
 
 from recipe_repetition import near_twins
@@ -20,6 +22,7 @@ RUN, SHOWN, LULL_LETTERS, DISTANCES = 10, 25, "bcdefghik", (1, 2, 3, 4, 5, 6)
 SINGLE_WORDS = re.compile(r"(?:[A-Za-zęæœ]{3,}\s*[,.;:]\s*){%d,}" % RUN)
 MARKS = re.compile(r"\[[^\]]*\]|[|*]|-\|\s*")
 PLANT_HEADING, EDIT_LINK = re.compile(r"^##H .*$", re.M), "recensere"
+SHAPE_WORDS, SHAPE_OUT, COMMON_ENDINGS, SHAPE_STIRS = (1200, 5000), Path(__file__).with_name("litany_twins_shape.out"), 12, 20
 PLAIN = {"god", "lord", "holy", "deus", "dominus", "amen", "sanctus", "and", "the"}
 
 
@@ -86,6 +89,50 @@ def pool_table(texts, rng):
         print(f"{name:15}{len(groups):5} paragraphs   " + "   ".join(f"{a:5.2f} / {b:5.2f}" for a, b in cells))
 
 
+def bits(pairs):
+    """how much the first of a pair tells about the second, and how unsure the second is with and without it"""
+    both, first, second, n = Counter(pairs), Counter(a for a, _ in pairs), Counter(b for _, b in pairs), len(pairs)
+    alone = -sum(c / n * log2(c / n) for c in second.values())
+    known = -sum(c / n * log2(c / first[a]) for (a, _), c in both.items())
+    return alone - known, known
+
+
+def shape():
+    """word shape at equal length of text: how easy the signs are to guess, how few endings do the work, how far an ending chooses the next first sign"""
+    from ring_syllables import LATIN_WORDS
+    from seed_words import SIGN
+    rng, lines = random.Random(SEED), {}
+    for t in tokens():
+        if t.locus == "P" and t.word.isalpha():
+            lines.setdefault((t.L, t.folio, t.line), []).append(t.word)
+    latin = [w.lower() for w in LATIN_WORDS]
+    texts = {f"Voynich {language}": ([row for key, row in lines.items() if key[0] == language], SIGN.findall) for language in "AB"}
+    texts |= {"Timm, text made by a rule": (timm_sample()[1], SIGN.findall), "names, Liber Juratus": (litanies("juratus.txt"), list), "invented prayers, Ars notoria": (prayers(), list),
+              "Latin herbal, Macer": (macer(), list), "Latin Bible": ([latin[i:i + RUN] for i in range(0, len(latin), RUN)], list)}
+    out = [f"{'text':32}{'words':>7}{'length':>8}{'h2':>6}{f'{COMMON_ENDINGS} endings':>12}{'link':>7}{'stirred':>9}{'same next':>11}"]
+    for size in SHAPE_WORDS:
+        for name, (rows, cut) in texts.items():
+            taken, words = [], 0
+            for row in rows:
+                if words < size:
+                    taken.append([cut(w) for w in row])
+                    words += len(row)
+            if words < size:
+                continue
+            flat = [w for row in taken for w in row]
+            _, h2 = bits([pair for w in flat for pair in zip([" ", *w], [*w, " "])])
+            endings = Counter("".join(w[-2:]) for w in flat)
+
+            def link(some):
+                return bits([(a[-1], b[0]) for row in some for a, b in zip(row, row[1:])])[0]
+            stirred = sum(link([rng.sample(row, len(row)) for row in taken]) for _ in range(SHAPE_STIRS)) / SHAPE_STIRS
+            joints = [(a, b) for row in taken for a, b in zip(row, row[1:])]
+            out.append(f"{name:32}{len(flat):7}{sum(map(len, flat)) / len(flat):8.1f}{h2:6.2f}{sum(c for _, c in endings.most_common(COMMON_ENDINGS)) / len(flat):12.0%}{link(taken):7.2f}{stirred:9.2f}{sum(a == b for a, b in joints) / len(joints):11.2%}")
+        out.append("")
+    SHAPE_OUT.write_text("\n".join(out).rstrip() + "\n", encoding="utf8")
+    print("\n".join(out))
+
+
 def main():
     rng = random.Random(SEED)
     texts = {"Voynich": voynich(by_paragraph=False), "Timm's sample": timm_sample()[1], "Ars notoria": prayers(), "Liber Juratus": litanies("juratus.txt"), "Lull's table": lull_table()}
@@ -106,4 +153,6 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--shape" in sys.argv:
+        sys.exit(shape())
     sys.exit(main())
