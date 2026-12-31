@@ -64,3 +64,39 @@ Currier B: dy alone 29 % and 11 %, all words 11 % and 1 %.
 - (C) Not a filler for short lines: the lines it closes are as full as the others (0.93 of the page's usual line before it, 1.00 with it).  
 - (U) So in A the lone dy looks like a sign for a stop: a closing word, or a spelling habit at a stop as after l and r (ping_pong.md, "forms at a stop"). It hardly closes paragraphs more than other line ends do, so 也 or 者 as a full stop fits badly.  
 - (U) For the key: in A a dy at the end of a stretch should not be counted as the sound ng.  
+
+## All stop signs: two kinds of -dy 󿐉󿐗 (2026-12-31, probes/ending_choice.py --stops → ending_choice_stops.out)  
+Every word (15 times or more) and every ending (40 or more), seen at the line end or before a drawing against what the share of stops on its own pages gives.  
+
+| ending, line end: seen (expected) | Currier A | Currier B |  
+|---|---|---|  
+| -m 󿐄 | 167 (45) | 440 (57) |  
+| -g | 43 (8) | 34 (5) |  
+| -ry 󿐃󿐗 | 37 (10) | 73 (12) |  
+| -ly 󿐚󿐗 | 31 (18) | 108 (22) |  
+| -ldy 󿐚󿐉󿐗 | 32 (13) | 42 (11) |  
+| dy alone 󿐉󿐗 | 48 (17) | 33 (12) |  
+| -ky, -ty 󿐢󿐗 󿐣󿐗 | 72 (49) | 119 (70) |  
+| **-edy 󿐆󿐉󿐗** | rare | **222 (431)** |  
+| -ey 󿐆󿐗 | 42 (121) | 110 (277) |  
+| -ol, -or 󿐔󿐚 󿐔󿐃 | 98 (342) | -ol 77 (131), -or no lean |  
+| -iin 󿐀󿐀󿐁 | 240 (196) | 165 (263) |  
+
+- (C) **-dy is two things in B.** Alone and after l it goes to the stops, three to four times as often as expected; after e it avoids them, half as often as expected. The same for -y: after l, r, k, t to the stops, after e away from them.  
+- (C) Before a drawing the same ones rise: dy alone (A 28 for 7, B 13 for 4), -ly (B 15 for 3), -ry and -ldy (A), and in A also s alone (29 for 10) and sy (14 for 2). -m and -g do not: they belong to the line end alone.  
+- (C) -aiin changes sides: it leans to the line end in A (daiin 102 for 68) and away from it in B.  
+- (U) For the key: y and dy after l and r, dy alone, -m and -g at a stop are writing, not sound; -edy, -ey and -eey are the real endings.  
+
+## Why chedy and chey differ: the word before (2026-12-31, one-off count, same pages, minimal_pairs.compared)  
+| Currier B, word before: seen (expected) | -edy form | -ey form |  
+|---|---|---|  
+| chedy / chey after -l 󿐚 | 131 (111) | 40 (60) |  
+| chedy / chey after -n 󿐁 | 98 (122) | 97 (73) |  
+| shedy / shey after -l | 122 (103) | 31 (50) |  
+| shedy / shey after -n | 77 (87) | 62 (52) |  
+| qokeedy / qokeey after -edy | 145 (133) | 89 (101) |  
+| qokeedy / qokeey after -ey | 46 (60) | 82 (68) |  
+
+- (C) **After -l comes -edy, after -n comes -ey** (chedy / chey z +6.5, shedy / shey +3.9). So the word before leans on the ending of the next word too, not only on its front mark.  
+- (C) qokeedy and qokeey only look like one word because qo- hardly stands after -l and -n at all. Where they can differ they lean the same way as their neighbour: -edy beside -edy, -ey beside -ey (weak, z +2.3). So "one ending after qokee-, two after ch-" was too quick; it is one rule.  
+- (U) A joining rule would do this (an ending chosen to suit its surroundings), and so would a writer who copies from the words just written. Meaning is not needed.  

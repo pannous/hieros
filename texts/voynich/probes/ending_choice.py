@@ -5,9 +5,12 @@ Measure: mutual information between the ending and each feature, net of shufflin
 (page, stem) group; for the section, inside the same stem only (the page would fix the section). Places split into
 line start, middle, before a drawing gap, line end, paragraph end and label: if the ending marks a spoken stop, gap
 and paragraph end look like line ends; if it is a layout habit at the page edge, the gap looks like the middle.
-Then each stem alone, and every word whose body ends in l or r (partner)."""
+Then each stem alone, and every word whose body ends in l or r (partner).
+--stops: all words and endings that gather where the writing stops (line end, drawing gap), Currier A and B apart,
+against the share of stops on their own pages. usage: ending_choice.py [--stops] > ending_choice[_stops].out"""
 import math
 import random
+import sys
 from collections import Counter, defaultdict
 
 from voynich_corpus import split_prefix, tokens
@@ -21,6 +24,8 @@ PLACES = ("first", "mid", "gap", "last", "para end", "label")
 MIN_STEM_TOKENS = 40
 JOIN_BODIES = ("che", "qoke", "okee", "she", "oke")  # partner: bodies whose ending may be a joining form
 MIN_BODY_TOKENS = 30
+STOP_FLAG, STOP_PLACES = "--stops", ("last", "gap")
+ENDING_LENGTHS, MIN_STOP_WORD, MIN_STOP_ENDING, MIN_LINE, STOP_Z = (1, 2, 3), 15, 40, 3, 3
 
 
 def named_stem(stem):
@@ -109,7 +114,46 @@ def table(title, data, feature, columns, endings=(BARE,) + ENDINGS):
             print(f"  {str(value):8} {total:5}  " + "  ".join(f"{e} {counts[value][e] / total:4.0%}" for e in endings))
 
 
+def stop_rows(language):
+    """(page, word, place) of the running text, lines of a few words at least; a paragraph end counts as a line end"""
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.locus == "P" and t.L == language and t.word.isascii() and t.word.isalpha():
+            lines[t.folio, t.line].append(t)
+    return [(t.folio, t.word, "last" if i == len(ts) - 1 else "gap" if ts[i + 1].after_gap else "mid")
+            for ts in lines.values() if len(ts) >= MIN_LINE for i, t in enumerate(ts)]
+
+
+def stops(language):
+    data = stop_rows(language)
+    pages, at_place = Counter(p for p, _, _ in data), Counter((p, place) for p, _, place in data)
+    print(f"\n## Currier {language}: {len(data)} words, " + ", ".join(f"{place} {sum(r[2] == place for r in data) / len(data):.1%}" for place in STOP_PLACES))
+    units = {"words": (MIN_STOP_WORD, lambda w: [w]), "endings": (MIN_STOP_ENDING, lambda w: ["-" + w[-n:] for n in ENDING_LENGTHS if len(w) > n])}
+    for title, (least, forms) in units.items():
+        where = defaultdict(list)
+        for page, word, place in data:
+            for form in forms(word):
+                where[form].append((page, place))
+        found = []
+        for form, places in where.items():
+            if len(places) < least:
+                continue
+            cells = {}
+            for place in STOP_PLACES:
+                shares = [at_place[page, place] / pages[page] for page, _ in places]
+                seen, expected = sum(x == place for _, x in places), sum(shares)
+                cells[place] = seen, expected, (seen - expected) / max(sum(q * (1 - q) for q in shares), .5) ** .5
+            found.append((form, len(places), cells))
+        for name, sign in (("gather at stops", 1), ("avoid stops", -1)):
+            chosen = [f for f in found if max(sign * c[2] for c in f[2].values()) >= STOP_Z]
+            print(f"\n{title} that {name} ({len(chosen)} of {len(found)})\nform | words | " + " | ".join(f"{place}: seen (expected) z" for place in STOP_PLACES))
+            for form, n, cells in sorted(chosen, key=lambda f: -max(sign * c[2] for c in f[2].values())):
+                print(f"{form} | {n} | " + " | ".join(f"{seen} ({expected:.0f}) {z:+.1f}" for seen, expected, z in cells.values()))
+
+
 def main():
+    if STOP_FLAG in sys.argv:
+        return [stops(language) for language in "AB"]
     rng = random.Random(SEED)
     data = rows()
     page_stem = lambda row: (row["page"], row["stem"])
