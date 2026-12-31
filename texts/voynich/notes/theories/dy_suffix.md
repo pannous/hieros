@@ -115,3 +115,15 @@ Currier B, all words that exist with -edy and with -ey, same pages; -edy form se
 - (C) **-edy beside -edy, -ey beside -ey is likeness of neighbours:** it works backwards and forwards and still shows two words away, as copying or a favourite ending of the line would.  
 - (C) -n is mixed: it favours -ey on both sides, so it belongs mostly to the likeness, not to a joining rule. "After -n comes chey" above is to be read that way.  
 - (C) -aiin / -ain and -ar / -al show next to nothing of either kind in B. Across the line break and in Currier A there are too few pairs to tell.  
+
+## The dialect comparison without the stop signs (2026-12-31, probes/freq_candidates.py --compare-stops → stop_compare.out)  
+Left out at line ends and before drawings: dy alone, y and dy after l or r, words in -m and -g (about 4 % of the words changed or gone in A, 3 % in B).  
+
+| overlap minus shuffled, mean of 12 varieties | A, all | A, without | B, all | B, without |  
+|---|---|---|---|---|  
+| present key | -0.011 | -0.011 | -0.008 | -0.008 |  
+| -y open, -dy = ng | -0.005 | -0.005 | -0.003 | -0.003 |  
+| both open | -0.009 | -0.010 | +0.005 | +0.005 |  
+
+- (C) No change: too few words to matter. The match per syllable rises by 0.001 to 0.005 under every key, as it must when odd endings go.  
+- (C) So the stop signs do not hide a dialect, and the lean of A towards -dy = ng does not come from them. Leaving them out is right for reading, not needed for the comparison.  

@@ -17,6 +17,7 @@ import math
 import re
 import subprocess
 import sys
+from dataclasses import replace
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -89,6 +90,9 @@ WIGGLES = {"d also b-, l also n- (Min m > b, n > l)": {"similarity": {"onsets": 
            "first-line p/f an opener": {"openers": True}}
 OPENER = re.compile(r"(?<!c)[pf](?!h)")
 openers_stripped = False  # set by a variant: the first p/f of a paragraph-first-line word is an opening sign, not a sound
+stops_stripped = False  # set by a variant: the signs of a stop are writing, not sounds
+STOP_FLAG, STOP_OUT = "--compare-stops", Path(__file__).with_name("stop_compare.out")
+STOP_KEYS = (CANONICAL, "y is an open ending", "y and dy both open")
 KEY_FLAG = "--key"
 GOOD_FIT = .6  # a Voynich syllable whose best character stays below this is poorly matched in that variety
 GAP_SHOWN = 10  # gaps listed per variety and direction
@@ -372,10 +376,23 @@ def main():
         print(f"{len(unglyphed)} words with signs missing from the glyph table (homonyms.glyphs): {' '.join(unglyphed)}")
 
 
+# signs of a stop (ending_choice.py --stops): dy or y after l, r, a dy alone, and the words in -m and -g, at a line end or before a drawing
+STOP_SIGN = re.compile(r"^dy$|(?<=[lr])d?y$|^.*[mg]$")
+
+
+def without_stop_signs():
+    """the tokens, with the sign of a stop taken off the last word of each stretch; a word that is nothing else is left out"""
+    running = list(tokens())
+    for t, following in zip(running, running[1:] + [None]):
+        stop = t.locus == "P" and (following is None or following.after_gap or (following.folio, following.line) != (t.folio, t.line))
+        if (word := STOP_SIGN.sub("", t.word) if stop else t.word):
+            yield replace(t, word=word)
+
+
 def voynich_classes(language=None):
     """our readable syllables, counted over the running text (prefixes and the bare o sound left out; a prefixed word weighs less)"""
     counts = Counter()
-    for t in tokens():
+    for t in without_stop_signs() if stops_stripped else tokens():
         if (language and t.L != language) or not re.fullmatch("[a-z]+", t.word) or is_foreign(t.word):
             continue
         word = OPENER.sub("", t.word, count=1) if openers_stripped and t.para_start else t.word
@@ -530,17 +547,17 @@ def gallows_variants():
 
 
 def run_variant(name, spec, sounds, old_counts):
-    global openers_stripped
+    global openers_stripped, stops_stripped
     KEYS.setdefault(name, spec.get("key", {}))
     use_key(name)
-    openers_stripped = spec.get("openers", False)
+    openers_stripped, stops_stripped = spec.get("openers", False), spec.get("stops", False)
     _FOUND.clear()
     try:
         with patched(spec.get("similarity", {})):
             return fit_key(sounds, old_counts)[3]
     finally:
         use_key(CANONICAL)
-        openers_stripped = False
+        openers_stripped = stops_stripped = False
 
 
 def compare(specs, out, title):
@@ -578,6 +595,11 @@ def compare(specs, out, title):
 
 def compare_keys():
     compare({key: {} for key in KEYS}, COMPARE_OUT, "Keys compared (freq_candidates.py --compare-keys)")
+
+
+def compare_stops():
+    specs = {CANONICAL: {}} | {k + mark: {"key": KEYS[k], "stops": bool(mark)} for k in STOP_KEYS for mark in ("", ", no stop signs")}
+    compare(specs, STOP_OUT, "Stop signs left out (freq_candidates.py --compare-stops)")
 
 
 def compare_variants():
@@ -639,6 +661,8 @@ if __name__ == "__main__":
         compare_keys()
     elif CALIBRATE_FLAG in sys.argv[1:]:
         calibrate()
+    elif STOP_FLAG in sys.argv[1:]:
+        compare_stops()
     elif VARIANT_FLAG in sys.argv[1:]:
         compare_variants()
     elif FIT_FLAG in sys.argv[1:]:
