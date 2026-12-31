@@ -65,7 +65,9 @@ KEYS = {CANONICAL: {},
         # as i, or it only marks an open syllable; the o in front is a helping vowel, which the dialect test leaves out under every key
         "y is the vowel i": {"codas": {"y": FINAL_Y_VOWEL}, "onsets": {"y": FINAL_Y_VOWEL}},
         "y is an open ending": Y_OPEN, "dy is an open ending": DY_OPEN,
-        "y and dy both open": DY_OPEN | Y_OPEN | {"codas": DY_OPEN["codas"] | Y_OPEN["codas"]}}
+        "y and dy both open": DY_OPEN | Y_OPEN | {"codas": DY_OPEN["codas"] | Y_OPEN["codas"]},
+        # k and t have the same neighbours (minimal_pairs.py), so they may be one consonant (user's choice 2026-12-31)
+        "k and t both k": {"onsets": {"t": PLAIN_AFFRICATE_OR_K, "cth": "kʰ"}}, "k and t both t": {"onsets": {"k": "t", "ckh": "tʰ"}}}
 _CANONICAL_TABLES = {"vowels": dict(VOWELS), "rhymes": list(RHYME_ENDINGS), "onsets": dict(ONSETS), "codas": dict(CODAS), "zero": dict(ZERO_ONSET), "bare": BARE_NG}
 
 

@@ -71,3 +71,20 @@ Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the
 - (C) But o- 󿐔 and qo- 󿐝󿐔 hold only 31 % (A) and 41 % (B) of the Voynich link. The rest sits in the words behind them (after -y rather k, t; after -n, -r rather ch, sh), and an added sound does not explain that.  
 - (U) In kind it agrees in one point: something is put between two vowels (qo- after -y). It differs in another: Chinese repeats the nasal after a nasal, the Voynich writes o-.  
 - (C) As with Fuzhou, a match in size is no match in kind.  
+
+## All joining rules between neighbours (user's choice, 2026-12-31, probes/minimal_pairs.py --rules → minimal_pairs_rules.out)  
+Every ending against every neighbour; control: the same body on the same page with its other endings. A clean rule is strong next door and absent at the mirror place and two words away.  
+
+| next word begins with | Currier B: more often before it, seen (expected) | less often |  
+|---|---|---|  
+| a- 󿐐 | -ar 218 (110), -r 207 (127), -or 80 (37), -s 82 (34) | -l 40 (111), -al 24 (55) |  
+| k- 󿐢 | -l 88 (54), -ol 86 (45), -y 101 (64) | -r 5 (39), -dy 40 (83) |  
+| l- 󿐚 | -y 288 (216), -l 52 (32) | -dy 184 (242), -or 2 (17) |  
+| d- 󿐉 | -al 85 (56) | -ar 23 (50) |  
+| o- 󿐔 | -aiin 464 (368) | -y 387 (476) |  
+| sh- 󿐊󿐏 | -or 69 (40) | -y 109 (167) |  
+
+- (C) B: 55 of 577 cells pass |z| 4 (chance 0.04), 33 are clean, 31 of them of the kind "ending – next first sign", 2 tie an ending to a neighbour's ending. A: 18 of 415, among them -or before ch- 180 (130), -ol before d- 201 (146), -y before k- 78 (47), t- 41 (24).  
+- (C) So the word fits itself to the **first sign of the next word**, hardly to anything behind it. (Ending and next sign are tied; which of the two gives way cannot be told from counts.) The pairs r–a, l–k were known (small_word_al_ol.md); new is that the whole set is clean.  
+- (C) The same sign pairs are liked **inside words**: rank agreement 0.60 in B and 0.75 in A over 84 pairs, with the word after next only 0.16 and 0.15 (one-off count).  
+- (U) Two causes fit: a habit of the script that does not care about the space, or spaces that cut some words in two (r|a, s|a, l|k, o|l, o|r; see cipher_facts.md, "Loose spaces"). -y before l- is liked over the space (+0.5) but not inside words (-2.6), so the space is not meaningless everywhere.  

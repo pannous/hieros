@@ -1,0 +1,87 @@
+
+## Currier B: seen (expected) z; mirror and two words away must stay below 2 for a clean rule
+
+place | neighbour | ending | next door | two away | mirror | clean
+---|---|---|---|---|---|---
+start after | a | -ar | 218 (110) +12.7 | 77 (67) +1.5 | 58 (54) +0.7 | clean
+start after | a | -s | 82 (34) +10.6 | 17 (17) +0.1 | 13 (15) -0.7 | clean
+start after | a | -r | 207 (127) +10.6 | 41 (46) -1.1 | 42 (49) -1.4 | clean
+start after | l | -o | 93 (41) +9.8 | 17 (18) -0.2 | 35 (24) +2.6 | 
+start after | a | -l | 40 (111) -9.4 | 53 (47) +1.2 | 70 (61) +1.6 | clean
+start after | q | -dy | 1084 (903) +9.2 | 506 (490) +1.1 | 673 (607) +4.0 | 
+start after | a | -dy | 26 (87) -9.0 | 99 (124) -3.2 | 96 (117) -2.8 | 
+start after | a | -or | 80 (37) +8.6 | 23 (23) -0.1 | 15 (18) -0.9 | clean
+start after | k | -ol | 86 (45) +7.8 | 18 (18) +0.1 | 20 (24) -0.9 | clean
+start after | k | -r | 5 (39) -7.6 | 13 (13) +0.1 | 15 (14) +0.5 | clean
+start after | k | -l | 88 (54) +7.4 | 18 (15) +0.9 | 11 (14) -1.1 | clean
+start after | l | -y | 288 (216) +6.8 | 160 (154) +0.6 | 132 (133) -0.1 | clean
+start after | a | -y | 23 (69) -6.8 | 141 (120) +2.5 | 138 (115) +2.8 | 
+start after | k | -dy | 40 (83) -6.7 | 53 (61) -1.5 | 77 (78) -0.1 | clean
+start after | r | -o | 30 (12) +6.4 | 6 (6) -0.2 | 5 (4) +0.6 | clean
+start after | o | -aiin | 464 (368) +6.4 | 271 (256) +1.2 | 260 (275) -1.1 | clean
+start after | a | -aiin | 59 (112) -6.4 | 84 (84) -0.0 | 57 (70) -2.0 | 
+ending after | edy | -y | 329 (423) -5.9 | 334 (372) -2.5 | 433 (476) -2.5 | 
+start after | k | -y | 101 (64) +5.9 | 54 (62) -1.3 | 86 (76) +1.5 | clean
+ending after | edy | -dy | 716 (624) +5.9 | 577 (547) +2.0 | 720 (647) +4.7 | 
+start after | o | -am | 17 (54) -5.8 | 10 (43) -5.7 | 75 (62) +2.0 | 
+start after | sh | -y | 109 (167) -5.8 | 179 (184) -0.5 | 230 (235) -0.4 | clean
+ending before | ey | -dy | 257 (326) -5.6 | 317 (338) -1.7 | 299 (331) -2.5 | 
+start after | l | -dy | 184 (242) -5.5 | 154 (165) -1.3 | 159 (161) -0.2 | clean
+ending before | m | -am | 15 (5) +5.5 | 4 (4) +0.2 | 13 (11) +0.7 | clean
+start after | q | -s | 12 (41) -5.4 | 23 (29) -1.3 | 37 (38) -0.3 | clean
+ending after | r | -am | 6 (33) -5.3 | 4 (25) -4.7 | 41 (33) +1.6 | 
+start after | o | -y | 387 (476) -5.3 | 425 (446) -1.3 | 459 (479) -1.2 | clean
+ending before | l | -dy | 542 (466) +5.3 | 361 (350) +0.9 | 365 (391) -2.0 | 
+start after | sh | -or | 69 (40) +5.3 | 39 (32) +1.5 | 38 (32) +1.2 | clean
+start after | y | -aiin | 80 (51) +5.1 | 41 (36) +1.1 | 74 (64) +1.6 | clean
+start after | l | -l | 52 (32) +5.1 | 33 (32) +0.4 | 29 (28) +0.2 | clean
+start after | q | -o | 22 (54) -5.0 | 39 (48) -1.6 | 46 (50) -0.6 | clean
+start after | a | -al | 24 (55) -4.9 | 36 (36) +0.1 | 43 (37) +1.1 | clean
+ending after | other y | -am | 11 (37) -4.8 | 6 (29) -4.9 | 44 (44) +0.1 | 
+ending after | edy | -ol | 203 (154) +4.8 | 156 (129) +2.9 | 158 (155) +0.3 | 
+ending before | ey | -y | 419 (354) +4.7 | 348 (314) +2.6 | 337 (314) +1.8 | 
+start after | ch | -y | 218 (280) -4.7 | 346 (318) +2.1 | 337 (325) +0.9 | 
+start after | d | -o | 27 (13) +4.7 | 9 (11) -0.6 | 24 (20) +1.1 | clean
+ending before | edy | -dy | 720 (647) +4.7 | 623 (521) +7.0 | 716 (624) +5.9 | 
+start after | d | -al | 85 (56) +4.7 | 40 (40) -0.1 | 54 (46) +1.4 | clean
+start after | d | -ar | 23 (50) -4.7 | 54 (46) +1.3 | 53 (53) -0.1 | clean
+start after | l | -aiin | 14 (36) -4.6 | 80 (69) +1.7 | 60 (69) -1.4 | clean
+start after | k | -aiin | 4 (20) -4.5 | 43 (45) -0.3 | 32 (41) -1.8 | clean
+start after | k | -al | 39 (22) +4.4 | 16 (21) -1.2 | 30 (27) +0.6 | clean
+ending after | edy | -am | 8 (28) -4.3 | 5 (23) -4.3 | 52 (48) +0.7 | 
+start after | a | -am | 3 (19) -4.2 | 3 (15) -3.4 | 23 (17) +1.8 | 
+ending after | l | -am | 7 (26) -4.2 | 4 (22) -4.2 | 40 (33) +1.4 | 
+ending after | ey | -am | 2 (18) -4.1 | 3 (11) -2.7 | 20 (30) -2.0 | 
+start after | ch | -o | 16 (38) -4.1 | 55 (55) +0.1 | 33 (45) -2.1 | 
+start after | y | -d | 16 (7) +4.1 | 6 (5) +0.7 | 11 (10) +0.5 | clean
+start after | ch | -aiin | 376 (319) +4.1 | 174 (167) +0.7 | 237 (240) -0.3 | clean
+ending after | other y | -aiin | 275 (226) +4.1 | 156 (165) -0.9 | 208 (217) -0.7 | clean
+start before | q | -dy | 673 (607) +4.0 | 507 (484) +1.6 | 1084 (903) +9.2 | 
+start after | l | -or | 2 (17) -4.0 | 15 (18) -0.9 | 15 (18) -0.9 | clean
+
+577 cells tested; |z| ≥ 4 in 55; by chance about 0.04
+
+## Currier A: seen (expected) z; mirror and two words away must stay below 2 for a clean rule
+
+place | neighbour | ending | next door | two away | mirror | clean
+---|---|---|---|---|---|---
+start after | r | -o | 32 (11) +8.3 | 3 (2) +1.2 | 0 (2) -1.6 | clean
+start after | l | -o | 18 (6) +6.3 | 4 (5) -0.5 | 2 (2) -0.3 | clean
+start after | k | -y | 78 (47) +6.3 | 31 (31) -0.1 | 46 (39) +1.4 | clean
+start after | d | -ol | 201 (146) +6.2 | 108 (95) +1.7 | 79 (89) -1.4 | clean
+start after | ch | -or | 180 (130) +5.4 | 113 (93) +2.6 | 100 (107) -0.9 | 
+start after | ch | -y | 100 (147) -5.0 | 100 (114) -1.7 | 176 (172) +0.4 | clean
+start after | a | -ar | 27 (12) +4.8 | 18 (12) +1.9 | 19 (12) +2.4 | 
+start after | t | -y | 41 (24) +4.8 | 13 (15) -0.7 | 27 (27) -0.0 | clean
+start after | k | -o | 43 (24) +4.8 | 11 (10) +0.2 | 11 (14) -1.1 | clean
+ending after | n | -ol | 174 (136) +4.3 | 121 (110) +1.4 | 91 (110) -2.4 | 
+start after | k | -or | 6 (22) -4.3 | 24 (21) +0.7 | 20 (27) -1.7 | clean
+start after | sh | -y | 36 (61) -4.2 | 39 (43) -0.8 | 81 (78) +0.4 | clean
+ending after | l | -ol | 238 (196) +4.2 | 165 (147) +2.1 | 264 (232) +2.9 | 
+ending after | l | -y | 97 (134) -4.2 | 98 (120) -2.6 | 172 (165) +0.6 | 
+start after | s | -l | 9 (3) +4.1 | 2 (3) -0.5 | 5 (6) -0.5 | clean
+start after | d | -or | 57 (88) -4.1 | 62 (68) -1.0 | 54 (63) -1.4 | clean
+start after | cth | -aiin | 63 (45) +4.1 | 29 (24) +1.3 | 30 (32) -0.6 | clean
+start after | q | -aiin | 72 (51) +4.0 | 46 (41) +1.1 | 77 (70) +1.2 | clean
+
+415 cells tested; |z| ≥ 4 in 18; by chance about 0.03

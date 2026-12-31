@@ -126,3 +126,18 @@ Ring = ring of 17; ɔ = @140, a mirrored c 󿐌; r 󿐃 includes @192, which is 
 - (U) If the end uses the numbers of the f57v ring, it lists the limits of the weight set that f57v shows as 1 _ 2 4 8: 3, 7, 15, and then 16.  
 - (U) If it does not, the end is a fourth round written with substitutes, or a slip once the scribe had only five lines left.  
 - (C) Source check: Fibonacci's weights in the Liber Abaci are 1 3 9 27 for forty pounds (Knobloch, Sigler p. 420, after arXiv 1010.5486). For the doubling set 1 2 4 8 no place in the Liber Abaci was found, although 17.md says he teaches both. Open.  
+
+## 12. p o r y c ɔ k s as a word: Beresith? (user's idea, 2026-12-31) (U, not tested)  
+The user: it recalls the Hebrew Bereshit "in the beginning", which would do the same job as the p 󿐡 that opens paragraphs.  
+
+| place | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |  
+|---|---|---|---|---|---|---|---|---|  
+| f49v | p 󿐡 | o 󿐔 | r 󿐃 | y 󿐗 | c 󿐌 | ɔ | k 󿐢 | s 󿐊 |  
+| Bereshit | b | e | r | e | s | h | i | t |  
+| Beresith (Latin Bibles, from memory; Jerome also Bresith) | b | e | r | e | s | i | t | h |  
+
+- For: eight letters for eight signs; p = b and r = r stand where their names say; the first sign is the one that opens paragraphs.  
+- Against: e comes twice, but places 2 and 4 are two signs, o and y. It holds only if both write e. (Both are front marks, see beliefs.md, "One article, two sounds".)  
+- Against: in Hebrew letters the word has six, בראשית, not eight. The sounds of p and r come from the EVA names, which are only look-alikes. Without a fixed key a word of eight letters can nearly always be found.  
+- (C) Cut before each p (f counted as p), the column falls into 8, 7, 6 and 5 signs: p o r y c ɔ k s | p o r y c ɔ s | p o r y c ɔ | d y c k y. The same shortening as in section 11, seen from p. (U) A magic word written shorter each time, as abracadabra, does this; but round 2 loses k from the middle, not its last sign, and the last row is no shorter copy.  
+- (U) Another reading: p as the opener, then seven different signs going round: the planets, in Hebrew kept as the letters שצם חנכל (from memory). The digits 1 to 5 beside the column start at o, after p. No sign value supports it yet.  

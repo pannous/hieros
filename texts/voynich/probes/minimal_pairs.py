@@ -11,7 +11,9 @@ the rule inside the line against across the line break, and the commonest pairs 
 then the commonest pairs one by one.
 --reach: what leans on the choice between -edy and -ey (and -aiin / -ain, -ar / -al): the ending of the word before, two before, after, two after, or
 the last word of the line above? A joining rule works forwards, next door and not over the break; copying works in every direction.
-usage: PYTHONPATH=. python3 minimal_pairs.py [--slots|--currier|--reach] > minimal_pairs[_slots|_currier|_reach].out"""
+--rules: every ending against every neighbour, the same body on the same page as control. A joining rule is strong at one place next door
+and absent at the mirror place and two words away.
+usage: PYTHONPATH=. python3 minimal_pairs.py [--slots|--currier|--reach|--rules] > minimal_pairs[_slots|_currier|_reach|_rules].out"""
 import re
 import sys
 from collections import Counter, defaultdict
@@ -123,6 +125,60 @@ def reach(language, rng):
             print(f"{name} | {title} | " + ("too few" if result is None else f"{result[0]} | {result[1]:.2f} ({result[2]:+.1f}) | " + ", ".join(result[3])))
 
 
+BODY_ENDINGS = ("aiin", "ain", "air", "am", "an", "ar", "al", "or", "ol", "om", "dy", "y", "s", "d", "o", "l", "r")  # longest first; e-runs stay in the body
+# place: (step to the neighbour, what is looked at, places where a rule must be absent)
+RULE_PLACES = {"ending before": (-1, ending_class), "ending 2 before": (-2, ending_class), "ending after": (1, ending_class), "ending 2 after": (2, ending_class),
+               "start after": (1, first_sign), "start 2 after": (2, first_sign), "start before": (-1, first_sign), "start 2 before": (-2, first_sign)}
+NEXT_DOOR = {"ending before": ("ending 2 before", "ending after"), "ending after": ("ending 2 after", "ending before"),
+             "start after": ("start 2 after", "start before"), "start before": ("start 2 before", "start after")}
+RULE_Z, QUIET_Z, RULE_MIN = 4, 2, 8
+
+
+def split_body(word):
+    return next(((word[:-len(e)], e) for e in BODY_ENDINGS if word.endswith(e) and len(word) > len(e)), None)
+
+
+def stretches(language):
+    """(page, words) of every unbroken piece of a line"""
+    out, last = [], None
+    for t in tokens():
+        if t.locus == "P" and t.L == language and t.word.isascii() and t.word.isalpha() and not is_foreign(t.word):
+            if (t.folio, t.line) != last or t.after_gap:
+                out.append((t.folio, []))
+            last = t.folio, t.line
+            out[-1][1].append(t.word)
+    return out
+
+
+def rules(language):
+    words = [(page, line, i, *split) for page, line in stretches(language) for i, w in enumerate(line) if (split := split_body(w))]
+    groups = defaultdict(Counter)
+    for page, _, _, body, ending in words:
+        groups[page, body][ending] += 1
+    cells = {}
+    for place, (step, look) in RULE_PLACES.items():
+        seen, expected, variance = Counter(), Counter(), Counter()
+        for page, line, i, body, ending in words:
+            group = groups[page, body]
+            if len(group) > 1 and 0 <= i + step < len(line):
+                value = look(line[i + step])
+                seen[value, ending] += 1
+                for e, n in group.items():
+                    share = n / group.total()
+                    expected[value, e] += share
+                    variance[value, e] += share * (1 - share)
+        cells[place] = {k: (seen[k], x, (seen[k] - x) / max(variance[k], .5) ** .5) for k, x in expected.items()}
+    print(f"\n## Currier {language}: seen (expected) z; mirror and two words away must stay below {QUIET_Z} for a clean rule\n\nplace | neighbour | ending | next door | two away | mirror | clean\n---|---|---|---|---|---|---")
+    none = 0, 0, 0
+    found = [(place, k, c, *(cells[other].get(k, none) for other in NEXT_DOOR[place])) for place in NEXT_DOOR for k, c in cells[place].items()
+             if abs(c[2]) >= RULE_Z and max(c[:2]) >= RULE_MIN]
+    for place, (value, ending), *three in sorted(found, key=lambda f: -abs(f[2][2])):
+        clean = all(abs(c[2]) < QUIET_Z for c in three[1:])
+        print(f"{place} | {value} | -{ending} | " + " | ".join(f"{n} ({x:.0f}) {z:+.1f}" for n, x, z in three) + f" | {'clean' if clean else ''}")
+    tested = sum(max(c[:2]) >= RULE_MIN for place in NEXT_DOOR for c in cells[place].values())
+    print(f"\n{tested} cells tested; |z| ≥ {RULE_Z} in {len(found)}; by chance about {tested * 6.3e-5:.2f}")
+
+
 OPENINGS = ("qo", "ol", "o", "y", "l", "")  # tried in this order
 ENDINGS = "ynlrosdm"
 SLOT_MIN = 15  # expected number below which a multiple is not shown
@@ -200,6 +256,8 @@ def main():
     if "--slots" in sys.argv:
         return [slots(language) for language in "BA"]
     rng = np.random.default_rng(SEED)
+    if "--rules" in sys.argv:
+        return [rules(language) for language in "BA"]
     if "--reach" in sys.argv:
         return [reach(language, rng) for language in "BA"]
     if "--currier" not in sys.argv:
