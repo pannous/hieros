@@ -494,18 +494,20 @@ def fit_key(sounds, old_counts, voynich=None):
             rng.shuffle(moved)
             shuffled.append(class_distribution(dict(zip(fits, moved)), counts))
         coverage = sum(counts.values()) / old_counts.total()
-        cells = []
+        cells, lifts = [], {}
         for part, counts_v in voynich.items():
             ov, rho, none = agreement(real, counts_v)
             controls = [agreement(sh, counts_v) for sh in shuffled]
             ov_control, rho_control = (sum(c[k] for c in controls) / FIT_SHUFFLES for k in (0, 1))
             cells.append(f"{ov:.3f} {rho:+.2f} {none:4.0%}  {ov_control:.3f} {rho_control:+.2f}")
+            lifts[part] = ov - ov_control
             if part == "all":
                 summary[name] = (ov, ov_control, rho, rho_control)
         lines.append(f"{name:28} {coverage:8.0%} | " + " | ".join(cells))
         print(lines[-1], flush=True)
         best[name], graded, text = variety_gaps(name, v, scores, by_reading, counts, voynich["all"])
-        summary[name] = (graded, *summary[name])
+        per_part = {part: (sum(n * best[name][s] for s, n in counts_v.items()) / counts_v.total(), lifts[part]) for part, counts_v in voynich.items()}
+        summary[name] = (graded, *summary[name], per_part)
         gaps.append(text)
     gaps.append(orphans(best, voynich["all"]))
     return lines, gaps, best, summary
@@ -564,6 +566,11 @@ def compare(specs, out, title):
                      + " ".join(f"{results[k][n][0]:9.3f}" for n in old))
     lines += ["", "overlap minus its shuffled control, per variety"]
     lines += [f"{k:44} {'':22} | " + " ".join(f"{results[k][n][1] - results[k][n][2]:+9.3f}" for n in old) for k in ranked_names]
+    for language in "AB":
+        for column, title in enumerate(("match", "overlap minus its shuffled control")):
+            lines += ["", f"Currier {language} alone: {title}, mean and per variety"]
+            lines += [f"{k:44} {mean(k, lambda r: r[-1][language][column]):+22.3f} | "
+                      + " ".join(f"{results[k][n][-1][language][column]:+9.3f}" for n in old) for k in ranked_names]
     out.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
     report_unknown()

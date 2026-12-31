@@ -44,6 +44,11 @@ RHYME_ENDINGS = [(("ee", "dy"), E_OR_I + "ng"), (("e", "dy"), "eng"), (("o", "dy
                  (("a", "in"), "uan"), (("g",), "uang")]  # pinyin spelling (user 2026-12-23); eedy = E + ng, uang dropped as too rare (user 2026-12-23)
 BARE_NG = "iang"  # dy straight after a consonant (chdy, shdy)
 RHYME_MARK = "="
+OPEN = FINAL_LR["normal"]["r"]
+# -dy as an open ending, not ng (2026-12-31): the vowel before it stays, and a bare consonant takes i, as before -y
+DY_OPEN = {"codas": {"dy": OPEN}, "bare": FINAL_Y_VOWEL + OPEN,
+           "rhymes": {("ee", "dy"): E_OR_I + OPEN, ("e", "dy"): VOWELS["e"] + OPEN, ("o", "dy"): O_AFTER_CONSONANT + OPEN}}
+Y_OPEN = {"codas": {"y": OPEN}, "onsets": {"y": FINAL_Y_VOWEL}}
 ZERO_ONSET = {"ia": "ya", "ian": "yan", "iang": "yang", "uan": "yuan", "uang": "wang"}  # pinyin for a rhyme with no onset; uan = yuan 元 (user 2026-12-23)
 # keys (user 2026-12-23): canonical = aiin as pinyin ian, which is said [iɛn] (Wade-Giles nien): ian and ien are one sound; the others are the
 # wiggles the sound similarity asks for to fit one variety (freq_candidates.py --dialect-fit, notes/theories/sloppy_dialects.md)
@@ -59,13 +64,16 @@ KEYS = {CANONICAL: {},
         # o before l, k, t is dropped after -y, so -y ends in a vowel (user's choice 2026-12-31, notes/theories/o_joins_words.md): it is said
         # as i, or it only marks an open syllable; the o in front is a helping vowel, which the dialect test leaves out under every key
         "y is the vowel i": {"codas": {"y": FINAL_Y_VOWEL}, "onsets": {"y": FINAL_Y_VOWEL}},
-        "y is an open ending": {"codas": {"y": FINAL_LR["normal"]["r"]}, "onsets": {"y": FINAL_Y_VOWEL}}}
-_CANONICAL_TABLES = {"vowels": dict(VOWELS), "rhymes": list(RHYME_ENDINGS), "onsets": dict(ONSETS), "codas": dict(CODAS), "zero": dict(ZERO_ONSET)}
+        "y is an open ending": Y_OPEN, "dy is an open ending": DY_OPEN,
+        "y and dy both open": DY_OPEN | Y_OPEN | {"codas": DY_OPEN["codas"] | Y_OPEN["codas"]}}
+_CANONICAL_TABLES = {"vowels": dict(VOWELS), "rhymes": list(RHYME_ENDINGS), "onsets": dict(ONSETS), "codas": dict(CODAS), "zero": dict(ZERO_ONSET), "bare": BARE_NG}
 
 
 def use_key(name):
     """switch every reading to one key; the tables change in place, so all importers follow"""
+    global BARE_NG
     changes = KEYS[name]
+    BARE_NG = changes.get("bare", _CANONICAL_TABLES["bare"])
     for table, canonical in (("vowels", VOWELS), ("onsets", ONSETS), ("codas", CODAS)):
         canonical.clear()
         canonical.update(_CANONICAL_TABLES[table] | changes.get(table, {}))

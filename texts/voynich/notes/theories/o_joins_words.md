@@ -66,3 +66,21 @@ The user gave it only as a rival to the vowels, without a reason of its own; voy
 - (C) **Against, 2: no open e or i left.** Hardly any word ends in a bare e. Syllables ending in an open front vowel are 26 % in Min and Hakka, 28 % in Cantonese, 35 % in Wu, 17 % in Tang. If every e + y is a nasal, they have no spelling.  
 - (U) It does not explain the o- and qo- rule by itself: -n and -ñ, both nasals, would call different front marks, and -o 󿐔 would side with ñ.  
 - (U) A middle way: only -dy is the nasal, -y the open vowel. Nasals are then about 25 % in A (fits) and 43 % in B (too many).  
+
+### The middle way against the dialects, Currier A and B apart (2026-12-31, probes/freq_candidates.py --compare-keys → key_compare.out)  
+Said before the run: if -dy 󿐉󿐗 is a real ng only in A, then "-y open, -dy = ng" should do best of the four in A and "both open" best in B. Overlap minus shuffled readings, mean of the 12 old varieties:  
+
+| -y 󿐗 | -dy 󿐉󿐗 | Currier A | Currier B |  
+|---|---|---|---|  
+| nasal | ng (present key) | -0.011 | -0.008 |  
+| open | ng (middle way) | **-0.005** | -0.003 |  
+| nasal | open | -0.014 | -0.000 |  
+| open | open | -0.009 | **+0.005** |  
+
+- (C) It came out as said, in both halves. "Both open" in B is the first key whose mean is above its control; 9 of the 12 varieties are above it (Min 1604 +0.013, Wu 1853 +0.011, Hakka +0.010; Northwest in Uyghur letters +0.015 does not count, it is above its control even for random text, see fit_calibration.out).  
+- (C) Repeated with 60 shuffles instead of 5 and another seed: A -0.011, -0.006, -0.015, -0.009 and B -0.009, -0.003, +0.000, +0.005 (same order as the table). The order holds, so it is not luck of the shuffling.  
+- (C) Making two endings into one does not raise the number by itself: -l 󿐚 and -r 󿐃 as one open ending gives -0.011 in A and -0.010 in B, no gain.  
+- (C) Scale: real Hakka text written with our present key gives +0.026 against Hakka, with 60 % random syllables mixed in still +0.006 (fit_calibration.out). So +0.005 is what a badly blurred text would give.  
+- (C) The steps are tiny (0.004 to 0.013), the 12 varieties are not independent, and in A every key stays below its control. A lean, no proof, and no dialect wins.  
+- (U) Likely only if the text is Chinese: -dy is a sound of its own (ng) in A, and in B mostly another way to write -y, so chedy 󿐌󿐏󿐆󿐉󿐗 = chey 󿐌󿐏󿐆󿐗.  
+- (U) Against it: with -y and -dy both open, only about 19 % of the words in B end in a nasal, fewer than in any of our Chinese dialects (24–33 %).  
