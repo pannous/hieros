@@ -100,3 +100,18 @@ Every word (15 times or more) and every ending (40 or more), seen at the line en
 - (C) **After -l comes -edy, after -n comes -ey** (chedy / chey z +6.5, shedy / shey +3.9). So the word before leans on the ending of the next word too, not only on its front mark.  
 - (C) qokeedy and qokeey only look like one word because qo- hardly stands after -l and -n at all. Where they can differ they lean the same way as their neighbour: -edy beside -edy, -ey beside -ey (weak, z +2.3). So "one ending after qokee-, two after ch-" was too quick; it is one rule.  
 - (U) A joining rule would do this (an ending chosen to suit its surroundings), and so would a writer who copies from the words just written. Meaning is not needed.  
+
+## Joining rule or copying? Both, in two layers (2026-12-31, probes/minimal_pairs.py --reach → minimal_pairs_reach.out)  
+Currier B, all words that exist with -edy and with -ey, same pages; -edy form seen (expected):  
+
+| neighbour's ending | one before | two before | one after | two after |  
+|---|---|---|---|---|  
+| -l 󿐚 | **413 (357)** | 261 (261) | 274 (286) | 220 (238) |  
+| -n 󿐁 | 293 (338) | 223 (231) | 281 (318) | 220 (218) |  
+| -edy 󿐆󿐉󿐗 | 571 (530) | 438 (389) | 565 (501) | 449 (421) |  
+| -ey 󿐆󿐗 | 212 (264) | 239 (271) | 250 (267) | 173 (195) |  
+
+- (C) **-l before → -edy is a real joining rule:** only next door and only forwards.  
+- (C) **-edy beside -edy, -ey beside -ey is likeness of neighbours:** it works backwards and forwards and still shows two words away, as copying or a favourite ending of the line would.  
+- (C) -n is mixed: it favours -ey on both sides, so it belongs mostly to the likeness, not to a joining rule. "After -n comes chey" above is to be read that way.  
+- (C) -aiin / -ain and -ar / -al show next to nothing of either kind in B. Across the line break and in Currier A there are too few pairs to tell.  

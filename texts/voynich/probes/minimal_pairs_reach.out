@@ -1,0 +1,46 @@
+
+## Currier B: strength (z), then the neighbour's endings, first form seen (expected) : second form
+
+ch, sh + -edy / -ey | one before | 1218 | 0.20 (+11.0) | l 252 (215) : 71 (108), n 172 (208) : 159 (123), edy 117 (103) : 30 (44)
+ch, sh + -edy / -ey | two before | 976 | 0.12 (+2.9) | s 8 (14) : 13 (7), edy 169 (154) : 52 (67), ey 104 (115) : 78 (67)
+ch, sh + -edy / -ey | one after | 1143 | 0.11 (+3.0) | edy 176 (157) : 48 (67), n 123 (137) : 103 (89), m 16 (12) : 5 (9)
+ch, sh + -edy / -ey | two after | 991 | 0.07 (+1.1) | ey 64 (75) : 60 (49), edy 175 (161) : 74 (88), o 4 (7) : 9 (6)
+ch, sh + -edy / -ey | last word of the line above (first words only) | too few
+all -edy / -ey | one before | 3366 | 0.15 (+16.4) | ey 212 (264) : 278 (226), l 413 (357) : 170 (226), n 293 (338) : 296 (251)
+all -edy / -ey | two before | 2691 | 0.10 (+5.2) | edy 438 (389) : 189 (238), ey 239 (271) : 239 (207), s 25 (31) : 30 (24)
+all -edy / -ey | one after | 3397 | 0.12 (+9.8) | edy 565 (501) : 232 (296), n 281 (318) : 290 (253), m 47 (35) : 17 (29)
+all -edy / -ey | two after | 2873 | 0.06 (+2.3) | ey 173 (195) : 198 (176), edy 449 (421) : 243 (271), l 220 (238) : 201 (183)
+all -edy / -ey | last word of the line above (first words only) | 64 | 0.21 (+0.8) | other y 15 (15) : 10 (10)
+all -aiin / -ain | one before | 1581 | 0.08 (+2.3) | s 58 (47) : 10 (21), o 19 (26) : 25 (18), n 132 (139) : 119 (112)
+all -aiin / -ain | two before | 1350 | 0.05 (+0.6) | s 7 (12) : 16 (11), d 14 (11) : 3 (6), l 114 (110) : 87 (91)
+all -aiin / -ain | one after | 1715 | 0.07 (+1.7) | ey 98 (113) : 125 (110), other y 194 (178) : 131 (147), d 9 (11) : 10 (8)
+all -aiin / -ain | two after | 1434 | 0.00 (-0.5) | d 9 (12) : 11 (8), n 170 (164) : 135 (141), l 120 (116) : 98 (102)
+all -aiin / -ain | last word of the line above (first words only) | 149 | 0.00 (-1.1) | other y 21 (24) : 25 (22), m 21 (18) : 11 (14), l 16 (15) : 8 (9)
+all -ar / -al | one before | 1526 | 0.06 (+1.3) | l 126 (107) : 84 (103), other y 106 (117) : 114 (103), d 13 (10) : 7 (10)
+all -ar / -al | two before | 1309 | 0.00 (-0.9) | l 108 (98) : 91 (101), n 124 (132) : 134 (126), ey 73 (79) : 83 (77)
+all -ar / -al | one after | 1433 | 0.09 (+2.4) | edy 93 (113) : 134 (114), n 132 (118) : 83 (97), ey 79 (70) : 46 (55)
+all -ar / -al | two after | 1136 | 0.00 (-0.6) | d 6 (9) : 12 (9), o 16 (13) : 8 (11), other y 115 (110) : 89 (94)
+all -ar / -al | last word of the line above (first words only) | too few
+
+## Currier A: strength (z), then the neighbour's endings, first form seen (expected) : second form
+
+ch, sh + -edy / -ey | one before | too few
+ch, sh + -edy / -ey | two before | too few
+ch, sh + -edy / -ey | one after | too few
+ch, sh + -edy / -ey | two after | too few
+ch, sh + -edy / -ey | last word of the line above (first words only) | too few
+all -edy / -ey | one before | too few
+all -edy / -ey | two before | too few
+all -edy / -ey | one after | too few
+all -edy / -ey | two after | too few
+all -edy / -ey | last word of the line above (first words only) | too few
+all -aiin / -ain | one before | 329 | 0.19 (+4.2) | n 26 (35) : 24 (15), ey 23 (19) : 3 (7), s 10 (8) : 3 (5)
+all -aiin / -ain | two before | 259 | 0.00 (-1.1) | ey 15 (18) : 10 (7), o 21 (19) : 6 (8), n 31 (32) : 17 (16)
+all -aiin / -ain | one after | 276 | 0.00 (-0.2) | r 27 (32) : 19 (14), other y 51 (46) : 14 (19), n 26 (29) : 17 (14)
+all -aiin / -ain | two after | 158 | 0.00 (-0.5) | other y 25 (27) : 14 (12), n 22 (20) : 9 (11), l 14 (13) : 5 (6)
+all -aiin / -ain | last word of the line above (first words only) | too few
+all -ar / -al | one before | 263 | 0.00 (-0.1) | other y 32 (26) : 26 (32), s 5 (7) : 9 (7), n 15 (17) : 24 (22)
+all -ar / -al | two before | 219 | 0.00 (-0.2) | other y 12 (17) : 27 (22), ey 11 (9) : 6 (8), r 23 (25) : 26 (24)
+all -ar / -al | one after | 211 | 0.12 (+0.7) | other y 17 (23) : 29 (23), ey 12 (8) : 4 (8), m 12 (11) : 7 (8)
+all -ar / -al | two after | 155 | 0.10 (+0.4) | l 23 (20) : 15 (18), other y 11 (13) : 21 (19), s 4 (4) : 8 (8)
+all -ar / -al | last word of the line above (first words only) | too few

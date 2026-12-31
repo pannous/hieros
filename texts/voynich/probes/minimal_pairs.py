@@ -9,7 +9,9 @@ first signs in general as a multiple of what the pages' own frequencies give, th
 the rule inside the line against across the line break, and the commonest pairs with their reverse order.
 --currier: is -dy another spelling of -y? A and B apart, with -eey/-ey and -eedy/-edy (one word in two spellings) as the yardstick,
 then the commonest pairs one by one.
-usage: PYTHONPATH=. python3 minimal_pairs.py [--slots|--currier] > minimal_pairs[_slots|_currier].out"""
+--reach: what leans on the choice between -edy and -ey (and -aiin / -ain, -ar / -al): the ending of the word before, two before, after, two after, or
+the last word of the line above? A joining rule works forwards, next door and not over the break; copying works in every direction.
+usage: PYTHONPATH=. python3 minimal_pairs.py [--slots|--currier|--reach] > minimal_pairs[_slots|_currier|_reach].out"""
 import re
 import sys
 from collections import Counter, defaultdict
@@ -80,6 +82,45 @@ def compared(rows, context, rng):
     most = sorted((i for i in range(len(names)) if total[i] >= VALUE_MIN), key=lambda i: -abs(seen[i] - expected[i]) / expected[i] ** .5)[:VALUES_SHOWN]
     return mixed.sum(), (max(0, real - np.mean(null)) / mixed.sum()) ** .5, (real - np.mean(null)) / np.std(null), [
         f"{names[i]} {seen[i]:.0f} ({expected[i]:.0f}) : {total[i] - seen[i]:.0f} ({total[i] - expected[i]:.0f})" for i in most]
+
+
+REACH = {"one before": -1, "two before": -2, "one after": 1, "two after": 2}
+OVER_BREAK = "last word of the line above (first words only)"
+REACH_PAIRS = {"ch, sh + -edy / -ey": ("^(ch|sh)edy$", "edy$", "ey"), "all -edy / -ey": ("edy$", "edy$", "ey"), "all -aiin / -ain": ("aiin$", "aiin$", "ain"), "all -ar / -al": ("ar$", "ar$", "al")}
+
+
+def ending_class(word):
+    """the ending of a neighbour, -edy, -ey and other -y apart"""
+    return next((e for e in ("edy", "ey") if word.endswith(e)), "other y" if word.endswith("y") else word[-1])
+
+
+def reach(language, rng):
+    pages = defaultdict(list)
+    for t in tokens():
+        if t.locus == "P" and t.L == language and t.word.isascii() and t.word.isalpha() and not is_foreign(t.word):
+            lines = pages[t.folio]
+            if not lines or lines[-1][0] != t.line or t.after_gap:  # a drawing ends a stretch too
+                lines.append((t.line, []))
+            lines[-1][1].append(t.word)
+    known = {w for lines in pages.values() for _, line in lines for w in line}
+    print(f"\n## Currier {language}: strength (z), then the neighbour's endings, first form seen (expected) : second form\n")
+    for name, (chosen, pattern, other) in REACH_PAIRS.items():
+        pair_of = {}
+        for w in known:
+            if re.search(chosen, w) and (second := re.sub(pattern, other, w)) in known:
+                pair_of[w], pair_of[second] = (w, True), (w, False)
+        for title, step in (REACH | {OVER_BREAK: None}).items():
+            rows = []
+            for page, lines in pages.items():
+                for n, (_, line) in enumerate(lines):
+                    for i, w in enumerate(line):
+                        if w not in pair_of:
+                            continue
+                        source, at = (line, i + step) if step else (lines[n - 1][1] if n and i == 0 else [], -1)
+                        if 0 <= at < len(source) or (step is None and source):
+                            rows.append((f"{pair_of[w][0]} {page}", pair_of[w][1], (ending_class(source[at]),)))
+            result = compared(rows, 0, rng)
+            print(f"{name} | {title} | " + ("too few" if result is None else f"{result[0]} | {result[1]:.2f} ({result[2]:+.1f}) | " + ", ".join(result[3])))
 
 
 OPENINGS = ("qo", "ol", "o", "y", "l", "")  # tried in this order
@@ -159,6 +200,8 @@ def main():
     if "--slots" in sys.argv:
         return [slots(language) for language in "BA"]
     rng = np.random.default_rng(SEED)
+    if "--reach" in sys.argv:
+        return [reach(language, rng) for language in "BA"]
     if "--currier" not in sys.argv:
         return table(CONTRASTS, occurrences(), rng)
     for language in "BA":
