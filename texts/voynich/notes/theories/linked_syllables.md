@@ -82,7 +82,7 @@ Every pair of neighbours once, found / expected by chance.
 | Min | 17/9 | 43/28 | 9/3 | 8/6 |  
 | plain verse, Tang | 309/299 | 446/456 | 49/60 | 35/26 |  
 
-- (C) In the spells an ending seeks a start made at the same place in the mouth, as Indian words do inside (ṅk, nt, mp). In plain verse nothing of it.  
+- (C) In the spells an ending seeks a start made at the same place in the mouth, as Indian words do inside (ṅk, nt, mp). In plain verse nothing of it, except a little for -t before l (35/26).  
 
 Our older key has -y 󿐗 = ŋ, -n 󿐁 = n (2026-12-21, from other reasons). Voynich, A · B:  
 | | before q 󿐝 | before k 󿐢, t 󿐣 | before ch 󿐌󿐏 | before sh, s 󿐊 | before d 󿐉 | before l, r |  
@@ -90,9 +90,9 @@ Our older key has -y 󿐗 = ŋ, -n 󿐁 = n (2026-12-21, from other reasons). Vo
 | **-y 󿐗 (ŋ)** | 429/286 · 2206/1386 | 337/190 · 456/421 | 491/595 · 936/1260 | 332/393 · 646/857 | 429/383 · 583/450 | 25/48 · 916/679 |  
 | **-n 󿐁 (n)** | 118/123 · 233/507 | 23/81 · 28/154 | 269/255 · 752/461 | 170/169 · 416/314 | 171/164 · 121/164 | 6/20 · 44/249 |  
 
-- (C) **The two endings part the starts between them:** -y takes q, k, t and shuns ch, sh; -n takes ch, sh and shuns q, k, t.  
+- (C) **In B the two endings part the starts between them:** -y takes q and shuns ch, sh; -n takes ch, sh and shuns q, k, t. In A -y takes q, k, t, and -n only shuns k, t.  
 - (U) Likely only if the text is Chinese in our key: -y = ŋ before k-sounds and -n = n before sounds at the teeth (ch as ts, sh as s) is the rule of the spells. It needs t 󿐣 to be a k-sound too, as in the belief that k and t are one or two close sounds.  
-- Against: -n should then seek d 󿐉 (nd) and does not; -y seeks l- in B, while -ŋ shuns l in the spells; q 󿐝 may be only a mark; ch is breath (h) in our key, not ts.  
+- Against: -r 󿐃 behaves like -n (shuns q, k, t, seeks ch, sh), so the rule is not one of nasals alone; -n should then seek d 󿐉 (nd) and does not; -y seeks l- in B, while -ŋ shuns l in the spells; q 󿐝 may be only a mark; ch is breath (h) in our key, not ts.  
 
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
