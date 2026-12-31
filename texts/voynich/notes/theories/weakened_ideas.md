@@ -1321,3 +1321,6 @@ Not weakened: -l and -r as one merged stop.
 
 ## -dy 󿐉󿐗 as "of" 底 / 之 (user's idea, 2026-12-31)  
 In Currier B a quarter of all words end in -dy, 之 is at most 3 % of the characters. In Currier A the number is nearer (6.6 %) and it does look like a suffix (cho, chody), but it goes to the line end (22 %, alone 39 %; the same words bare 9 %), where "of" should be rare. Not tested: -dy as a noun ending 兒 or 子, or as a sign that only fills the line. Table: theories/dy_suffix.md.  
+
+## Chinese words of two syllables written as two Voynich words (2026-12-31)  
+Weakened: beyond the joining rules 10 bound pairs (0.2 % of the joints), Chinese by ear judged the same way 376 (12.6 %). Loose spelling does not change it. Left: shey qokain. Details: expected_pairs.md.  

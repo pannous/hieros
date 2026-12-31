@@ -45,7 +45,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [Prefixes o-/qo- in the world's languages](theories/prefix_article.md): article + "and the" (Arabic/Hebrew), Japanese o-/go-, Tibeto-Burman a-, 阿 a-  
 - [o- as the opposite of aspiration](theories/o_plain_marker.md): after o-/qo-/y- the aspirated k/t share drops from 35–55 % to 12–22 % inside every ending; not for p/f  
 - [Directions, 北風, Four Symbols](theories/directions.md): 北風 qopar qopchedy on the rosettes page (2 against 0.4 expected); 四象 pairs at chance  
-- [Expected pairs and clusters](theories/expected_pairs.md): Chinese compounds give no signal (key too coarse); the Voynich's own pairs are split endings (s aiin, or aiin, o l) plus a few section-bound terms (shey qokain, qol chedy, chol cthol)  
+- [Expected pairs and clusters](theories/expected_pairs.md): Chinese compounds give no signal (key too coarse); the Voynich's own pairs are split endings (s aiin, or aiin, o l) plus a few section-bound terms (shey qokain, qol chedy, chol cthol); beyond the joining rules 10 bound pairs against 376 in Chinese by ear  
 
 
 

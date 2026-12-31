@@ -1,0 +1,165 @@
+
+Voynich, as written; kept: section: 30076 joints, 105 bound pairs (chance 3.6), 2.8 % of all joints beyond expectation
+  s         aiin        56 /   3.1  z 34.0  turned round   3  {'HB': 16, 'PA': 12, 'SB': 10}
+  o         l           21 /   0.7  z 26.4  turned round   2  {'SB': 8, 'HA': 5, 'BB': 3}
+  or        aiin        54 /   5.6  z 21.6  turned round   3  {'HB': 14, 'SB': 14, 'TB': 9}
+  r         ain         13 /   0.4  z 19.4  turned round   1  {'BB': 5, 'SB': 4, 'TB': 2}
+  okeeo     l            6 /   0.1  z 18.5  turned round   0  {'SB': 6}
+  r         aiin        22 /   1.6  z 16.4  turned round   0  {'SB': 13, 'BB': 4, 'HA': 2}
+  d         aiin         8 /   0.2  z 14.9  turned round   4  {'HA': 7, 'HB': 1}
+  l         keey         7 /   0.3  z 12.7  turned round   0  {'SB': 7}
+  or        aiiin        9 /   0.6  z 12.5  turned round   0  {'SB': 4, 'TB': 3, 'HB': 1}
+  sar       ain          5 /   0.2  z 11.4  turned round   0  {'SB': 5}
+  ches      aiin         7 /   0.4  z 11.4  turned round   1  {'BB': 2, 'TB': 2, 'SB': 2}
+  qotchy    qokchy       5 /   0.2  z 11.3  turned round   1  {'HA': 4, 'SB': 1}
+  l         keedy        8 /   0.4  z 11.2  turned round   1  {'SB': 6, 'BB': 2}
+  chl       l            5 /   0.2  z 11.1  turned round   0  {'SB': 5}
+  cheo      r            6 /   0.3  z  9.9  turned round   0  {'HA': 3, 'TB': 1, 'PA': 1}
+  or        ain         12 /   1.2  z  9.9  turned round   1  {'SB': 4, 'HB': 3, 'BB': 3}
+  ol        kaiin       10 /   1.0  z  9.3  turned round   2  {'BB': 3, 'TB': 3, 'SB': 3}
+  s         ar          16 /   2.1  z  8.8  turned round   1  {'HA': 4, 'HB': 4, 'TB': 4}
+  or        air          7 /   0.6  z  8.7  turned round   1  {'HB': 3, 'SB': 3, 'BB': 1}
+  shey      qokain      17 /   2.9  z  8.7  turned round   6  {'BB': 9, 'SB': 8}
+  sar       al           7 /   0.5  z  8.6  turned round   0  {'SB': 3, 'BB': 2, 'HB': 1}
+  chey      keey         6 /   0.5  z  8.4  turned round   0  {'HA': 2, 'SB': 2, 'TA': 1}
+  ar        al          16 /   3.0  z  8.0  turned round   8  {'SB': 11, 'HB': 2, 'SA': 1}
+  chey      kain         6 /   0.5  z  8.0  turned round   0  {'SB': 4, 'HA': 1, 'HB': 1}
+  ar        aiin        25 /   6.2  z  8.0  turned round   2  {'SB': 11, 'TB': 6, 'HB': 4}
+
+Voynich, as written; kept: section, last sign, next opening: 30076 joints, 10 bound pairs (chance 1.7), 0.2 % of all joints beyond expectation
+  qotchy    qokchy       5 /   0.8  z  5.1  turned round   1  {'HA': 4, 'SB': 1}
+  y         cheey        7 /   1.4  z  5.0  turned round   0  {'SB': 5, 'BB': 1, 'TB': 1}
+  chl       l            5 /   0.9  z  4.8  turned round   0  {'SB': 5}
+  ol        oiin         5 /   0.9  z  4.8  turned round   0  {'HA': 2, 'BB': 2, 'SB': 1}
+  ol        olaiin       6 /   1.2  z  4.6  turned round   1  {'BB': 3, 'HB': 1, 'PA': 1}
+  shey      qokain      17 /   6.5  z  4.5  turned round   6  {'BB': 9, 'SB': 8}
+  qokar     okar         6 /   1.2  z  4.4  turned round   1  {'HB': 4, 'TB': 2}
+  okar      chdy         5 /   1.1  z  4.3  turned round   2  {'HB': 2, 'HA': 1, 'TB': 1}
+  chey      okaiin       5 /   0.9  z  4.3  turned round   2  {'SB': 2, 'HB': 1, 'TB': 1}
+  otedy     okedy        5 /   1.1  z  4.1  turned round   4  {'SB': 2, 'HB': 1, 'TB': 1}
+
+Voynich, as written; kept: section, last sign, next opening and ending: 30076 joints, 0 bound pairs (chance 0.1), 0.0 % of all joints beyond expectation
+
+Voynich, loosely spelled (qo- o-, k t, ch sh, e ee, i ii alike); kept: section: 30076 joints, 119 bound pairs (chance 4.7), 4.8 % of all joints beyond expectation
+  s         ain         65 /   4.0  z 32.1  turned round   3  {'HB': 17, 'PA': 13, 'SB': 12}
+  or        ain         75 /   7.7  z 25.0  turned round   4  {'SB': 22, 'HB': 18, 'TB': 12}
+  r         ain         37 /   2.1  z 23.6  turned round   1  {'SB': 19, 'BB': 9, 'PA': 3}
+  o         l           21 /   0.7  z 22.8  turned round   2  {'SB': 8, 'HA': 5, 'BB': 3}
+  okeo      l           12 /   0.6  z 14.9  turned round   0  {'SB': 10, 'HB': 1, 'PA': 1}
+  d         ain          8 /   0.3  z 14.5  turned round   5  {'HA': 7, 'HB': 1}
+  sar       al           7 /   0.4  z 10.9  turned round   0  {'SB': 3, 'BB': 2, 'HB': 1}
+  okain     chckhy      53 /  13.8  z 10.6  turned round  23  {'BB': 25, 'SB': 21, 'HB': 5}
+  ar        ain         38 /   8.3  z 10.4  turned round   8  {'SB': 19, 'TB': 8, 'HB': 6}
+  l         key          8 /   0.6  z 10.1  turned round   1  {'SB': 8}
+  l         kedy        12 /   1.2  z 10.0  turned round   1  {'SB': 9, 'BB': 2, 'HB': 1}
+  chl       l            5 /   0.2  z  9.9  turned round   0  {'SB': 5}
+  sar       ain         11 /   1.1  z  9.5  turned round   0  {'SB': 8, 'HB': 1, 'BB': 1}
+  oked      y            5 /   0.2  z  9.4  turned round   0  {'BB': 3, 'HB': 1, 'SB': 1}
+  ol        kain        16 /   2.2  z  9.3  turned round   5  {'BB': 6, 'TB': 5, 'SB': 4}
+  y         kain        11 /   1.2  z  9.2  turned round   3  {'HA': 7, 'SB': 3, 'TB': 1}
+  ches      ain         13 /   1.6  z  9.2  turned round   4  {'SB': 6, 'HB': 2, 'BB': 2}
+  s         ar          16 /   2.2  z  9.0  turned round   1  {'HA': 4, 'HB': 4, 'TB': 4}
+  qol       chedy       35 /   9.1  z  8.7  turned round  25  {'BB': 28, 'SB': 5, 'TB': 2}
+  okal      chedy       58 /  22.1  z  8.6  turned round  32  {'BB': 32, 'SB': 18, 'HB': 5}
+  chedy     okey        73 /  32.0  z  8.3  turned round  21  {'SB': 47, 'BB': 19, 'HB': 4}
+  ain       d            5 /   0.4  z  8.1  turned round   8  {'HA': 4, 'BB': 1}
+  keol      cheol        7 /   0.7  z  7.9  turned round   2  {'HA': 3, 'PA': 2, 'BB': 1}
+  chey      key         16 /   2.9  z  7.8  turned round   1  {'HA': 6, 'SB': 5, 'PA': 2}
+  ar        al          16 /   3.0  z  7.7  turned round   8  {'SB': 11, 'HB': 2, 'SA': 1}
+
+Voynich, loosely spelled (qo- o-, k t, ch sh, e ee, i ii alike); kept: section, last sign, next opening: 30076 joints, 12 bound pairs (chance 2.0), 0.5 % of all joints beyond expectation
+  chey      okain       83 /  46.7  z  6.2  turned round  59  {'SB': 38, 'BB': 34, 'HB': 4}
+  or        ain         75 /  48.9  z  5.7  turned round   4  {'SB': 22, 'HB': 18, 'TB': 12}
+  ol        olain        7 /   1.3  z  5.5  turned round   1  {'BB': 4, 'HB': 1, 'PA': 1}
+  y         cheo         7 /   1.4  z  5.3  turned round   1  {'SB': 5, 'PA': 2}
+  ol        oin          7 /   1.4  z  5.1  turned round   0  {'BB': 3, 'HA': 2, 'SB': 2}
+  ykey      okey        11 /   3.1  z  4.9  turned round   2  {'SB': 3, 'HA': 2, 'BB': 2}
+  r         ain         37 /  20.5  z  4.8  turned round   1  {'SB': 19, 'BB': 9, 'PA': 3}
+  chl       l            5 /   1.0  z  4.5  turned round   0  {'SB': 5}
+  keol      cheol        7 /   1.6  z  4.4  turned round   2  {'HA': 3, 'PA': 2, 'BB': 1}
+  ky        dy           5 /   1.1  z  4.2  turned round   2  {'HA': 4, 'HB': 1}
+  r         ol           8 /   2.3  z  4.1  turned round   3  {'BB': 4, 'TB': 2, 'HA': 1}
+  okedy     chedy       61 /  40.1  z  4.0  turned round 121  {'BB': 38, 'SB': 14, 'HB': 7}
+
+Voynich, loosely spelled (qo- o-, k t, ch sh, e ee, i ii alike); kept: section, last sign, next opening and ending: 30076 joints, 0 bound pairs (chance 0.2), 0.0 % of all joints beyond expectation
+
+黃帝內經 by ear, Cantonese; kept: section: 31072 joints, 635 bound pairs (chance 9.8), 25.0 % of all joints beyond expectation
+  suk       saat         8 /   0.0  z 113.1  turned round   0  {6: 4, 3: 2, 4: 1}
+  dai       jyut       152 /   2.8  z 105.0  turned round   0  {5: 24, 8: 24, 9: 23}
+  baak      jyut       142 /   3.2  z 78.1  turned round   0  {8: 25, 5: 24, 9: 21}
+  zam       sek          5 /   0.0  z 70.7  turned round   0  {2: 2, 0: 1, 1: 1}
+  kau       nuk          7 /   0.0  z 70.3  turned round   0  {0: 2, 8: 2, 3: 1}
+  boŋ       kwoŋ         8 /   0.0  z 65.7  turned round   0  {0: 2, 1: 2, 6: 2}
+  kei       baak       148 /   5.5  z 65.7  turned round   2  {5: 29, 8: 25, 2: 19}
+  kyut      jam         85 /   2.2  z 57.6  turned round   1  {5: 20, 4: 15, 8: 10}
+  woŋ       dai         32 /   0.4  z 47.3  turned round   0  {0: 5, 5: 5, 6: 5}
+  aai       kon         12 /   0.1  z 46.8  turned round   1  {8: 4, 3: 2, 4: 2}
+  maan      mat         12 /   0.1  z 44.9  turned round   0  {0: 5, 3: 3, 1: 1}
+  zyut      sei         12 /   0.1  z 42.7  turned round   0  {8: 8, 9: 4}
+  biu       leoi        11 /   0.1  z 42.5  turned round   0  {1: 5, 0: 2, 2: 2}
+  joeŋ      miŋ         89 /   3.7  z 41.4  turned round   2  {5: 19, 3: 12, 4: 12}
+  noi       ho          31 /   0.5  z 41.1  turned round   0  {8: 8, 9: 6, 3: 5}
+  sat       sau         44 /   1.1  z 41.1  turned round   0  {6: 23, 7: 16, 5: 5}
+  cin       ziŋ         37 /   0.9  z 40.8  turned round   0  {6: 14, 5: 12, 7: 11}
+  joek      sik         27 /   0.4  z 39.7  turned round   0  {4: 27}
+  jaa       dai         80 /   3.9  z 38.5  turned round   0  {9: 16, 4: 12, 8: 12}
+  jim       syu          7 /   0.0  z 37.9  turned round   0  {3: 5, 5: 1, 8: 1}
+  tau       tuŋ         21 /   0.3  z 36.9  turned round   1  {2: 7, 3: 3, 8: 3}
+  saam      nin         23 /   0.3  z 36.4  turned round   0  {6: 10, 7: 7, 5: 6}
+  taai      kwo         34 /   0.8  z 36.4  turned round   0  {7: 14, 4: 6, 5: 6}
+  man       biŋ         59 /   2.5  z 36.3  turned round   3  {6: 20, 3: 14, 8: 9}
+  taai      jam         93 /   5.9  z 36.2  turned round  11  {5: 23, 3: 13, 4: 11}
+
+黃帝內經 by ear, Cantonese; kept: section, last sign, next opening: 31072 joints, 376 bound pairs (chance 2.0), 12.6 % of all joints beyond expectation
+  dai       jyut       152 /  19.4  z 33.5  turned round   0  {5: 24, 8: 24, 9: 23}
+  baak      jyut       142 /  48.8  z 22.6  turned round   0  {8: 25, 5: 24, 9: 21}
+  taai      jam         93 /  19.7  z 20.6  turned round  11  {5: 23, 3: 13, 4: 11}
+  kei       baak       148 /  57.2  z 18.7  turned round   2  {5: 29, 8: 25, 2: 19}
+  kyut      jam         85 /  19.6  z 18.0  turned round   1  {5: 20, 4: 15, 8: 10}
+  taai      kwo         34 /   4.7  z 15.6  turned round   0  {7: 14, 4: 6, 5: 6}
+  aai       kon         12 /   0.6  z 15.2  turned round   1  {8: 4, 3: 2, 4: 2}
+  zoi       baai         7 /   0.2  z 15.1  turned round   0  {5: 2, 6: 2, 3: 1}
+  boŋ       kwoŋ         8 /   0.5  z 13.4  turned round   0  {0: 2, 1: 2, 6: 2}
+  taai      joeŋ        76 /  22.7  z 13.2  turned round   8  {5: 18, 4: 12, 1: 11}
+  diu       jyun         5 /   0.1  z 12.8  turned round   1  {3: 1, 4: 1, 6: 1}
+  noi       ho          31 /   5.2  z 12.6  turned round   0  {8: 8, 9: 6, 3: 5}
+  siu       joeŋ        87 /  34.4  z 12.3  turned round   2  {4: 16, 5: 16, 1: 12}
+  hyut      sit          9 /   0.6  z 12.2  turned round   0  {8: 3, 3: 2, 7: 2}
+  joeŋ      miŋ         89 /  48.4  z 12.1  turned round   2  {5: 19, 3: 12, 4: 12}
+  huŋ       zuŋ         12 /   0.9  z 12.0  turned round   1  {2: 3, 8: 3, 9: 3}
+  siŋ       fuk         36 /   9.8  z 11.6  turned round   1  {4: 20, 3: 10, 9: 5}
+  hyut      jat         16 /   2.0  z 11.5  turned round   4  {3: 6, 6: 3, 5: 2}
+  miŋ       jyut        26 /   4.5  z 11.3  turned round   3  {2: 10, 7: 9, 1: 4}
+  ci        zuk         25 /   4.7  z 11.0  turned round   0  {5: 14, 2: 7, 6: 4}
+  dou       jaa         38 /  10.3  z 11.0  turned round   1  {4: 26, 0: 4, 3: 3}
+  suk       saat         8 /   0.5  z 10.8  turned round   0  {6: 4, 3: 2, 4: 1}
+  man       jyut        14 /   1.5  z 10.7  turned round   0  {5: 4, 1: 3, 2: 3}
+  ci        sau         17 /   2.7  z 10.7  turned round   2  {5: 8, 2: 5, 6: 3}
+  hau       saam        12 /   1.2  z 10.5  turned round   0  {7: 7, 6: 2, 1: 1}
+
+黃帝內經 by ear, Cantonese; kept: section, last sign, next opening and ending: 31072 joints, 62 bound pairs (chance 0.1), 1.5 % of all joints beyond expectation
+  dai       jyut       152 / 108.3  z 13.4  turned round   0  {5: 24, 8: 24, 9: 23}
+  baak      jyut       142 / 126.2  z  8.7  turned round   0  {8: 25, 5: 24, 9: 21}
+  kiŋ       haai         7 /   0.8  z  7.6  turned round   0  {0: 2, 6: 2, 3: 1}
+  kei       baak       148 / 138.2  z  7.2  turned round   2  {5: 29, 8: 25, 2: 19}
+  biŋ       zoi         32 /  13.5  z  7.1  turned round   1  {0: 16, 1: 11, 2: 1}
+  hei       kaau        19 /   7.9  z  6.5  turned round   0  {3: 6, 6: 6, 4: 3}
+  taai      kuŋ         20 /  11.6  z  6.4  turned round  13  {3: 15, 4: 5}
+  man       jyut        14 /   6.0  z  6.4  turned round   0  {5: 4, 1: 3, 2: 3}
+  miŋ       jyut        26 /  13.6  z  6.4  turned round   3  {2: 10, 7: 9, 1: 4}
+  taai      joeŋ        76 /  59.4  z  6.2  turned round   8  {5: 18, 4: 12, 1: 11}
+  tin       sou         20 /   8.7  z  6.2  turned round   0  {7: 13, 5: 4, 6: 2}
+  siu       ziŋ         20 /  10.4  z  6.2  turned round  16  {3: 13, 4: 7}
+  woŋ       dai         32 /  19.2  z  6.1  turned round   0  {0: 5, 5: 5, 6: 5}
+  taai      kok         22 /  14.2  z  5.9  turned round  11  {3: 16, 4: 5, 7: 1}
+  kwai      hoi          7 /   1.3  z  5.9  turned round   0  {4: 3, 7: 3, 6: 1}
+  naai      koŋ          5 /   0.9  z  5.7  turned round   0  {3: 3, 4: 1, 7: 1}
+  ŋ         coŋ         35 /  27.2  z  5.5  turned round   2  {2: 14, 0: 11, 1: 8}
+  kei       jiu          9 /   2.0  z  5.5  turned round   1  {8: 3, 4: 2, 5: 2}
+  biŋ       saaŋ        17 /   9.9  z  5.4  turned round   2  {9: 7, 1: 4, 3: 2}
+  taai      heoi        11 /   3.9  z  5.4  turned round   1  {5: 4, 7: 4, 3: 2}
+  si        kwai        11 /   3.6  z  5.3  turned round   1  {7: 6, 6: 4, 1: 1}
+  siu       joeŋ        87 /  80.4  z  5.2  turned round   2  {4: 16, 5: 16, 1: 12}
+  faan      sau          6 /   1.2  z  5.0  turned round   0  {7: 5, 0: 1}
+  zyut      sei         12 /   5.5  z  5.0  turned round   0  {8: 8, 9: 4}
+  kei       sou         11 /   4.7  z  4.9  turned round   1  {0: 5, 4: 4, 6: 1}

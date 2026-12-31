@@ -30,3 +30,20 @@ Like Sudoku cells: two guesses should meet more often than chance where Chinese 
 - 無毒 "not poisonous" (40× in the 本草): dor/dol/do + otol 󿐔󿐣󿐔󿐚: 0 vs 0.6, so not both  
 - 紅花 safflower: chody/cheody + char 󿐌󿐏󿐐󿐃: 0 vs 0.4  
 Small numbers; none is proof.  
+
+## Neighbours beyond the joining rules, against Chinese judged the same way (2026-12-31)  
+User's choice "Two-syllable words". Source: probes/pair_attraction.py --beyond-rules → pair_attraction_beyond_rules.out. The first words of all pairs are dealt again; a pair is bound when it comes at least 5 times and stands 4 deviations above that. Chinese: 黃帝內經 (same length) by its Cantonese sound, so homophones are merged.  
+
+| kept fixed while dealing | Voynich: bound pairs (share of all joints) | Voynich, spelled loosely | Chinese by ear |  
+|---|---|---|---|  
+| section | 105 (2.8 %) | 119 (4.8 %) | 635 (25.0 %) |  
+| + last sign and next opening | 10 (0.2 %) | 12 (0.5 %) | 376 (12.6 %) |  
+| + next ending | 0 | 0 | 62 (1.5 %) |  
+
+- (C) **Between spaces there are almost no fixed two-word terms.** Loosely = qo- o-, k t, ch sh, e ee, i ii alike. Merging these spellings does not bring them back.  
+- (C) Most of the 105 are one word with a gap in it: s aiin 56, or aiin 54, o l 21, r aiin 22, r ain 13.  
+- (C) qol chedy, qotal chedy, qotal shedy (section 2) are the joining rule -l → -edy, no terms.  
+- (C) What stays: **shey qokain 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁** 17 times, 6.5 expected, turned round 6. The words around it change every time (before it 17 times something else; after it chedy three times).  
+- (C) Small: **qotchy qokchy** 󿐝󿐔󿐣󿐌󿐏󿐗 󿐝󿐔󿐢󿐌󿐏󿐗 5 (0.8), **otedy okedy** 󿐔󿐣󿐆󿐉󿐗 󿐔󿐢󿐆󿐉󿐗 5 (1.1): the same word with t and then with k (t_or_k.md).  
+- Limits: one Chinese book, and one full of dialogue formulas (歧伯曰, 黃帝曰); the terms 太陰 太陽 陽明 are left among the bound pairs without them.  
+- (U) If the text is Chinese, its two-syllable words must stand inside one written word, or the spelling is so free that pairs do not come back.  
