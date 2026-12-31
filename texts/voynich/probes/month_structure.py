@@ -5,12 +5,19 @@ fingerprint. The labels' own similarity matrix is compared with it under all 12 
 over the 66 pairs); the best r is judged against random 12-label sets from other pages.
 Month names are standard romanizations, written from memory (2026-12-20)."""
 import random
+import sys
 from difflib import SequenceMatcher
+from pathlib import Path
 from statistics import correlation
 from month_isomorph import MONTHS, PAGE, labels_by_page
 from voynich_corpus import glyphs
 
 NULL_SETS = 2000
+LENGTHS_OUT = Path(__file__).with_name("month_lengths.out")  # written by --lengths
+LENGTHS_NULLS = 100_000
+MONTH_LENGTHS = dict(zip("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)))
+RIM_LABELS = {"f67v1": "damamm dairkal okalary darechkalal okolaldy dchesykchy ykeodar deeeoskol ockhosam kochardy ochodare olsaiiny".split(),
+              "f67r1": "otaldy otoky seeaiir ykeesary sosaiir oteeydar ytodaiir sheosam ykeeody okeolsal okeeysar dalary".split()}
 CALENDARS = {
     "Chinese numeral": "zheng yue|er yue|san yue|si yue|wu yue|liu yue|qi yue|ba yue|jiu yue|shi yue|shi yi yue|shi er yue",
     "Chinese numeral bare": "zheng|er|san|si|wu|liu|qi|ba|jiu|shi|shi yi|shi er",
@@ -52,6 +59,29 @@ def best_fit(label_glyphs, fingerprint):
     return best
 
 
+def length_fit(labels, first_month, step):
+    """labels that agree with the month lengths: by first sign (d = 31 days, o = 30, any other = February), by last sign (y = 30 days, no y = longer or February)"""
+    days = [list(MONTH_LENGTHS.values())[(first_month + step * i) % 12] for i in range(12)]
+    starts = sum({"d": 31, "o": 30}.get(w[0], 28) == n for w, n in zip(labels, days))
+    return starts, sum((w[-1] == "y") == (n == 30) for w, n in zip(labels, days))
+
+
+def month_lengths():
+    """do the rim labels follow the lengths of the months? whole labels dealt again, best of all 24 turns each time"""
+    turns = [(first, step) for first in range(12) for step in (1, -1)]
+    rng, out = random.Random(1), []
+    for page, labels in RIM_LABELS.items():
+        def best(order, score=sum):
+            return max(score(length_fit(order, *turn)) for turn in turns)
+        ranked = sorted(turns, key=lambda turn: -sum(length_fit(labels, *turn)))[:3]
+        deals = [rng.sample(labels, 12) for _ in range(LENGTHS_NULLS)]
+        chance = [sum(best(d, score) >= best(labels, score) for d in deals) / LENGTHS_NULLS for score in (sum, lambda x: x[0], lambda x: x[1])]
+        out += [f"{page}: chance of the best turn, starts and ends together {chance[0]:.3f}, starts alone {chance[1]:.3f}, ends alone {chance[2]:.3f}"]
+        out += [f"  label 1 = {list(MONTH_LENGTHS)[first]}, {'clockwise' if step == 1 else 'reverse'}: starts {length_fit(labels, first, step)[0]}, ends {length_fit(labels, first, step)[1]} of 12" for first, step in ranked]
+    LENGTHS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+    print("\n".join(out))
+
+
 def main():
     pages = labels_by_page()
     circle = [w for w in pages[PAGE] if glyphs(w)][-MONTHS:]
@@ -67,4 +97,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    month_lengths() if "--lengths" in sys.argv else main()

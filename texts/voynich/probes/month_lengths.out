@@ -1,0 +1,8 @@
+f67v1: chance of the best turn, starts and ends together 0.006, starts alone 0.153, ends alone 0.108
+  label 1 = Aug, reverse: starts 9, ends 11 of 12
+  label 1 = Jul, clockwise: starts 7, ends 11 of 12
+  label 1 = Dec, clockwise: starts 7, ends 9 of 12
+f67r1: chance of the best turn, starts and ends together 0.462, starts alone 0.805, ends alone 0.849
+  label 1 = Aug, clockwise: starts 4, ends 9 of 12
+  label 1 = Jun, clockwise: starts 5, ends 7 of 12
+  label 1 = Jul, reverse: starts 3, ends 9 of 12

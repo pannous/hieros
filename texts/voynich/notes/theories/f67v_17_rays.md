@@ -31,3 +31,30 @@ Soft patterns only, no test. Words from voynich.zl3b.txt (ZL 3b, 2025), the tran
   - Against: word counts do not follow. Commandments 5–7 are the shortest (two words), rays 5–7 have 4, 3 and 4. Commandment 8 is the longest, ray 8 has 4 words. Twin words side by side are common anywhere in the text. The seven gifts, sins and virtues and Isidore's names show nothing by eye.  
   - Soft and seen after the fact. Its strength: the start of the count is the user's older count, not turned to fit.  
   - Partner (ping_pong.md): the 57 words of the 17 rays are all different, and no two rays open alike. "non" stands in 8 of 10 commandments, so catechism wording is out. Running 57-word stretches repeat 8.6 words on average and only 0.6 % repeat none. A list of 17 here must be names, or with its small words dropped or fused.  
+
+## Do the 12 rim labels follow the lengths of the months? (user's question, 2026-12-31, probes/month_structure.py --lengths)  
+The user: labels 2 to 9 begin d o d o d y d o; is y 󿐗 February? Clockwise it fails (December and January are both long). **Counter-clockwise, with y on February, it fits 9 of 12:**  
+| label | month | days | text | begins | ends |  
+|---|---|---|---|---|---|  
+| 6 | March | 31 | dchesykchy 󿐉󿐌󿐏󿐆󿐊󿐗󿐢󿐌󿐏󿐗 | d ✓ | y ✗ |  
+| 5 | April | 30 | okol aldy 󿐔󿐢󿐔󿐚 󿐐󿐚󿐉󿐗 | o ✓ | y ✓ |  
+| 4 | May | 31 | dar echkalal 󿐉󿐐󿐃 󿐆󿐌󿐏󿐢󿐐󿐚󿐐󿐚 | d ✓ | l ✓ |  
+| 3 | June | 30 | okal ary 󿐔󿐢󿐐󿐚 󿐐󿐃󿐗 | o ✓ | y ✓ |  
+| 2 | July | 31 | dairkal 󿐉󿐐󿐀󿐃󿐢󿐐󿐚 | d ✓ | l ✓ |  
+| 1 | August | 31 | damamm 󿐉󿐐󿐄󿐐󿐄󿐄 | d ✓ | m ✓ |  
+| 12 | September | 30 | ols aiiny 󿐔󿐚󿐊 󿐐󿐀󿐀󿐁󿐗 | o ✓ | y ✓ |  
+| 11 | October | 31 | ochodare 󿐔󿐌󿐏󿐔󿐉󿐐󿐃󿐆 | o ✗ | e ✓ |  
+| 10 | November | 30 | kochardy 󿐢󿐔󿐌󿐏󿐐󿐃󿐉󿐗 | k ✗ | y ✓ |  
+| 9 | December | 31 | ockhosam 󿐔󿐌󿐢󿐏󿐔󿐊󿐐󿐄 | o ✗ | m ✓ |  
+| 8 | January | 31 | deeeoskol 󿐉󿐆󿐆󿐆󿐔󿐊󿐢󿐔󿐚 | d ✓ | l ✓ |  
+| 7 | February | 28 | ykeodar 󿐗󿐢󿐆󿐔󿐉󿐐󿐃 | y ✓ | r ✓ |  
+
+- (C) **July and August, the only two long months in a row besides December and January, fall on the only two d labels in a row** (2 and 1).  
+- (C) **All four 30-day months end in -y 󿐗, of the other eight only March does.** Not looked for; seen after the turn was set by the first signs.  
+- (C) By chance, whole labels dealt again and the best of all 24 turns taken: starts and ends together 0.6 %, starts alone 15 %, ends alone 11 %. The rule for the ends was made after looking, so the true figure is higher. Starts and ends are partly one fact: dealt again only among labels with the same first sign, the ends fit as well in 10 %.  
+- (C) **The gaps in the rim** at 3 and 9 o'clock (seen on the scan) lie between February | March and August | September: two halves of six months, and the year begins in March. One of the two gaps falls between February and March in 1 of 6 turns by chance.  
+- (C) The y of label 7 is small and has a short tail on the scan, but both transcriptions (ZL, v101) read it so.  
+- (C) Against: it fails for October to December; the other wheel of 12, f67r1, does not follow the rule (13 of 24, the f67v1 wheel has 20). A second turn is not far behind (label 1 = July, clockwise: 18).  
+- (C) Against: d- and o- are common first signs and -y the most common last sign of the whole book, with no months near.  
+- (U) Possible, only if the 12 labels are months: d- marks 31 days, o- with -y 30 days, y- February; what stands between would be the name. Standing: candidate.  
+- A year that runs the other way round is how the zodiac runs in a horoscope drawing (general knowledge, not looked up).  
