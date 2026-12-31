@@ -10,7 +10,8 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--names": do foreign names in Chinese characters (foreign_names.txt) join inside by that rule?
 "--values": which place in the mouth would each Voynich ending and start need, if its joints were those of the spells?
 "--spelling": when a word is exchanged in the same frame (爍皤囉 / 室皤囉), does the start of the syllable stay or its ending?
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling] > across_lines[_verse|_once|...].out"""
+"--groups": is the link of the spells only inside a group of Indian words or also across the 。 between two groups?
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups] > across_lines[_verse|_once|...].out"""
 import html
 import random
 import re
@@ -42,6 +43,8 @@ FEWEST_ENDINGS, SMOOTH, STIRRED_KEYS = 3, 3, 40  # different ending sounds a key
 PLACES = {  # endings, and starts by place in the mouth; Voynich signs as one_sign writes them: C = ch, S = sh, capitals = benched tall signs
     "Chinese": ("ŋnmt", {"back k g": "kgɡqŋ", "teeth t d n": "tdnʈɖɳ", "s ts": "sʃɕʂczʑ", "lips p b m": "pbmfv", "l": "l"}),
     "Voynich": ("ynlr", {"q": "q", "k t": "kt", "ch": "C", "sh s": "Ss", "d": "d", "l r": "lr", "o a y": "oay"})}
+SPELL_JOINTS = {"inside": r"(?=([㐀-鿿])([㐀-鿿]))", "across": r"([㐀-鿿])[。，、]\s*(?=([㐀-鿿]))"}
+CLOSING_SOUNDS = "ŋnmtkpʔh"
 BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
 VERSE_DEALS, SAMPLES = 50, 20
 PROSE_LINE = {"Latin": 6, "German": 7, "Sanskrit": 5}  # words, as long as the verse lines
@@ -108,14 +111,21 @@ def sanskrit():
     return [h for h in halves if len(h) >= 3], cut(plain(" ".join(prose)), PROSE_LINE["Sanskrit"])
 
 
-def chinese():
-    from chinese_varieties import CORE, readings
-    from sequence_fit import HAN, genre_text
+def sound_of(source):
+    """character -> syllable in one dialect; a rare spell character by its common twin"""
+    from chinese_varieties import readings
     from weight_ring import SPELL_CHARACTERS
+    known = readings(source)
+    return lambda c: known.get(c) or known.get(SPELL_CHARACTERS.get(c))
+
+
+def chinese():
+    from chinese_varieties import CORE
+    from sequence_fit import HAN, genre_text
     for name, source in CORE.items():
-        known = readings(source)
+        sound = sound_of(source)
         for kind, genre in (("verse", "verse"), ("spells", "dharani"), ("medical prose, ends at the commas", "medical")):
-            runs = [[known.get(c) or known.get(SPELL_CHARACTERS.get(c)) for c in run] for run in HAN.findall(genre_text(genre))]
+            runs = [[sound(c) for c in run] for run in HAN.findall(genre_text(genre))]
             yield f"Chinese {kind}, {name}", [run for run in runs if len(run) >= 3 and all(run)]
 
 
@@ -338,9 +348,8 @@ def exchanges_with_rules_held(lines):
 def spelling():
     """a foreign word written with other characters: does the start of the syllable stay, or its ending? Words exchanged in the same frame
     against any two words of the text (each word counted as often as it is exchanged)"""
-    from chinese_varieties import CORE, readings
+    from chinese_varieties import CORE
     from sequence_fit import HAN, genre_text
-    from weight_ring import SPELL_CHARACTERS
     from word_edges import voynich
     rng = random.Random(SEED)
     place = {sign: title for title, signs in PLACES["Chinese"][1].items() for sign in signs}
@@ -356,14 +365,11 @@ def spelling():
         runs = [list(run) for run in dict.fromkeys(HAN.findall(genre_text(genre)))]
         pairs = exchanges(runs, 2, 1) | exchanges(runs, 1, 2)
         for dialect, source in CORE.items():
-            known = readings(source)
-
-            def sound(c, known=known):
-                return known.get(c) or known.get(SPELL_CHARACTERS.get(c))
+            sound = sound_of(source)
             heard = sorted(p for p in pairs if sound(p[0]) and sound(p[1]))
             alike = [a + b for a, b in heard if place.get(sound(a)[0], sound(a)[0]) == place.get(sound(b)[0], sound(b)[0])]
-            report(f"{kind}, {dialect}", heard, lambda c: place.get(sound(c)[0], sound(c)[0]),
-                   lambda c: sound(c)[-1] if sound(c)[-1] in "ŋnmtkpʔh" else "open", " ".join(alike[:14]) if kind == "spells" else "")
+            report(f"{kind}, {dialect}", heard, lambda c, sound=sound: place.get(sound(c)[0], sound(c)[0]),
+                   lambda c, sound=sound: sound(c)[-1] if sound(c)[-1] in CLOSING_SOUNDS else "open", " ".join(alike[:14]) if kind == "spells" else "")
     for name, lines in voynich().items():
         pairs = sorted(exchanges(lines, 1, 1))
         report(f"Voynich, {name}", pairs, lambda w: w[0], lambda w: w[-1], "frame of one word on each side")
@@ -371,7 +377,30 @@ def spelling():
         print(f"{'   joining rules held':34} same start {found[0]:4.0%} (chance {chance[0]:4.0%})  same ending {found[1]:4.0%} (chance {chance[1]:4.0%})")
 
 
+def groups():
+    """the spells set a 。 after every one to three Indian words: is the link only inside such a group (man-tra), or also from group to group?
+    Every pair of neighbours once; inside is measured on as many pairs as there are across, mean of SAMPLES draws"""
+    from chinese_varieties import CORE
+    from sequence_fit import genre_text
+    rng = random.Random(SEED)
+    text = genre_text("dharani")
+    neighbours = {title: sorted({(m[1], m[2]) for m in re.finditer(pattern, text)}) for title, pattern in SPELL_JOINTS.items()}
+    print("millibits from the last sound to the next first one, above chance; closed = the first of the two ends in a consonant\n")
+    for dialect, source in CORE.items():
+        sound = sound_of(source)
+        pairs = {title: [(sound(a), sound(b)) for a, b in found if sound(a) and sound(b)] for title, found in neighbours.items()}
+        size = len(pairs["across"])
+        inside = sorted(tie([[(a[-1], b[0]) for a, b in rng.sample(pairs["inside"], size)]], rng) for _ in range(SAMPLES))
+        across_groups = tie([[(a[-1], b[0]) for a, b in pairs["across"]]], rng)
+        closed = {title: sum(a[-1] in CLOSING_SOUNDS for a, _ in found) / len(found) for title, found in pairs.items()}
+        print(f"{dialect:24} pairs {len(pairs['inside']):5} inside {size:4} across   link inside {sum(inside) / SAMPLES:6.1f} "
+              f"[{inside[0]:6.1f} - {inside[-1]:6.1f}]  across {across_groups:6.1f}   closed inside {closed['inside']:4.0%}  across {closed['across']:4.0%}",
+              flush=True)
+
+
 def main():
+    if "--groups" in sys.argv:
+        return groups()
     if "--spelling" in sys.argv:
         return spelling()
     if "--values" in sys.argv:

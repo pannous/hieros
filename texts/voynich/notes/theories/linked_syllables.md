@@ -151,6 +151,22 @@ Two places with the same neighbours but another word in the middle (爍皤囉 / 
 - (C) The Voynich looked the same at first, but the surplus is the joining rules: against words from other frames with the same two touching signs almost nothing is left. **No sign that exchanged Voynich words are one word in several spellings.**  
 - Limits: only 58 to 75 exchanges in the spells, some of them different words or two versions of one text; the rules were not held there (too few). The spells are compared by the class of the first consonant, the Voynich by the first sign.  
 
+## The spells link only inside a group of Indian words, not from group to group (night shift, 2026-12-31, probes/across_lines.py --groups)  
+In 大悲咒 and 楞嚴咒 a 。 closes every one to three Indian words (南無薩怛他。蘇伽多耶。阿囉訶帝。). Every pair of neighbours once, millibits above chance; inside is measured on as many pairs as there are across, mean of 20 draws [lowest, highest].  
+
+| spells | pairs across | link inside a group | link across the 。 |  
+|---|---|---|---|  
+| Tang | 437 | 102 [62, 137] | 16 |  
+| Cantonese | 446 | 88 [23, 142] | -46 |  
+| Hakka | 445 | 78 [31, 126] | -38 |  
+| Min | 290 | 63 [-13, 120] | 6 |  
+| Wu | 321 | 59 [-28, 146] | -44 |  
+
+- (C) The joining comes from splitting Indian words over several characters (man-tra), not from one word leaning on the next. Where a group ends, the link ends.  
+- (C) The Voynich link also stops at a border, but its stretch is the whole line, 8 to 10 written words, against four or five characters in the spells. Sanskrit verse does what the Voynich does: linked through the whole half verse (516), nothing across its end (10).  
+- (U) So, only if the text is Chinese: with foreign words as in the spells, a Voynich word would be a piece of a foreign word and the pieces would have to run on through the line without a break. A Chinese spoken with linked sounds fits the long stretch better.  
+- Limits: few pairs, wide ranges; for Min and Wu the inside link itself is unsure at this size. The texts hold a little plain Chinese (opening verses of 楞嚴咒). Joints between two Indian words inside one group are not split off.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  
