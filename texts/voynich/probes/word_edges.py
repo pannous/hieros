@@ -24,6 +24,9 @@ ending: a word shaped from both sides (2026-12-28).
 "chinese liaison": Fuzhou Min as it is spoken: inside a phrase the end of a syllable changes the first sound of the next (after a vowel p > β,
 t s > l, k h > nothing, ts > ʒ; after ŋ p > m, t s l > n, k h nothing > ŋ, ts > ʒ; after ʔ no change; rules from general knowledge of
 the dialect). Phrases of FEET syllables (LINE = the whole line), and the same with the Voynich's lean on top (2026-12-29).
+"chinese added": a sound added between two words, as in 啊 = ya, wa, na, nga (from general knowledge): a syllable that starts with a vowel gets y
+after a front vowel or a, w after u and o, the nasal again after a nasal, nothing after a stop; medical books, the rule kept in the whole line
+(user's choice "What makes the word link", 2026-12-31). With it the Voynich without its front pieces: how much of the link do qo-, o-, y- hold?
 "stems": the same stem bare and with a sign in front, at the line start and after each kind of ending: does the front sign look like
 a first sound that is kept after a pause and lost inside a phrase (2026-12-29)?
 "starts": which pairs of first signs (word i, word i+1) come above or below chance, as counted and with the ending of word i held
@@ -36,7 +39,7 @@ the line's start and from its end, against the words dealt inside their line. Ch
 initial and rime (Hakka).
 "ring": do the joints of the Voynich follow the f57v ring? For ending and next first sign that are both ring signs, the excess over chance by
 their distance on the ring (next minus last, 13 places), and how much one distance stands out, against rings dealt again (RINGS).
-usage: PYTHONPATH=. python3 word_edges.py [examples|stems|second|planted|chinese [shifted|marks|soft|fitted|both|sticky|liaison]|ring] > word_edges[_mode].out"""
+usage: PYTHONPATH=. python3 word_edges.py [examples|stems|second|planted|chinese [shifted|marks|soft|fitted|both|sticky|liaison|added]|ring] > word_edges[_mode].out"""
 import random
 import sys
 from collections import Counter
@@ -56,6 +59,7 @@ STICKS = (0.1, 0.2, 0.4)
 STEMS = ("aiin", "ain", "ar", "al", "ol", "or", "chedy", "chey", "chol", "shedy", "kaiin", "keedy")
 FEET = ((2,), (1, 2, 3), (1, 2, 3, 4), (LINE,))  # phrase lengths, dealt evenly along the text
 FUZHOU_VOWELS = set("aeiouyɛɔøœ")
+OPEN_SOUNDS, ROUNDED, NASALS = set("aeiouyɛɔøœəɐɑɒɨɯʉɪʊʌɤæɿʅ"), set("uoɔʊʉ"), set("nmŋ")
 FUZHOU = "福州话同音字表2025-5-21.tsv"
 INITIALS = {"tsʰ": "C", "ts": "Z", "pʰ": "P", "tʰ": "T", "kʰ": "K"}  # one letter each, so that the first letter is the whole first sound
 AFTER_VOWEL = {"p": "β", "P": "β", "t": "l", "T": "l", "s": "l", "k": "", "K": "", "h": "", "Z": "ʒ", "C": "ʒ"}
@@ -370,6 +374,37 @@ def liaison(lines, feet, rng):
     return out
 
 
+def added(lines):
+    """an added sound before every syllable that starts with a vowel, chosen by the end of the syllable before"""
+    def joined(before, word):
+        if word[0] not in OPEN_SOUNDS:
+            return word
+        last = before[-1]
+        return (last if last in NASALS else "w" if last in ROUNDED else "j" if last in OPEN_SOUNDS else "") + word
+    return [[line[0]] + [joined(a, b) for a, b in zip(line, line[1:])] for line in lines]
+
+
+def with_added(rng):
+    from bath_homophones import TEXTS
+    from chinese_varieties import CORE, readings
+    from entropy_languages import han
+    from freq_candidates import MEDICAL_TEXTS
+    text = "".join(han(TEXTS[name]) for name in MEDICAL_TEXTS)
+    texts = voynich()
+    for name, lines in list(texts.items()):
+        marks = [m for line in lines for word in line for m in ("qo", "o") if word.startswith(m) and word != m]
+        bare = [[word.removeprefix("q").removeprefix("o") or word for word in line] for line in lines]
+        texts[f"{name}, o- and qo- taken off ({len(marks) / sum(map(len, lines)):.0%} of the words)"] = bare
+    for name, source in CORE.items():
+        known = {c: sound.replace("ng", "ŋ") for c, sound in readings(source).items()}
+        lines = cut([known[c] for c in text if c in known])
+        open_start = sum(w[0] in OPEN_SOUNDS for line in lines for w in line) / sum(map(len, lines))
+        texts |= {f"{name}, medical books ({open_start:.0%} start with a vowel)": lines, f"{name}, with the added sound": added(lines)}
+    print(f"millibits above the same words dealt inside the line; columns: {'  '.join(f'{a} i -> {b} i+1' for a, b in PAIRS)}")
+    for name, lines in texts.items():
+        report(name, [line for line in lines if len(line) >= 2], rng)
+
+
 def fuzhou(text, rng):
     from chinese_varieties import readings
     known = readings(FUZHOU)
@@ -422,6 +457,8 @@ def main():
         return starts()
     if "ring" in sys.argv:
         return ring(rng)
+    if "added" in sys.argv:
+        return with_added(rng)
     if "chinese" in sys.argv:
         return chinese(rng)
     table(voynich() | {name: cut(words) for name, words in LANGUAGES.items()}, rng)

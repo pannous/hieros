@@ -55,3 +55,19 @@ Link from the last letter of a word to the first of the next, in millibits above
 - (C) In prose the link runs on over a line end that only the width of the page makes. In verse it stops. The Voynich behaves like verse.  
 - (C) Only Sanskrit, which writes its linked sounds, has a link as strong as Currier B.  
 - (U) This does not make it verse: there is no rhyme, and the lines fill the width of the page. It says that a Voynich line is a unit of its own when it is written, as a verse, a list entry or a line enciphered by itself.  
+
+## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
+Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
+| text | as in the dictionary | with the added sound |  
+|---|---|---|  
+| Min (15 % start with a vowel) | 22 | 271 |  
+| Hakka (13 %) | 11 | 248 |  
+| Wu (14 %) | 21 | 181 |  
+| Cantonese, Tang (0 to 1 %: the sources already write a first sound) | 14, 36 | 19, 36 |  
+| **Voynich A**, and without o-, qo- | 130 | 90 |  
+| **Voynich B**, and without o-, qo- | 240 | 142 |  
+
+- (C) One small habit on a seventh of the syllables lifts plain Chinese to the size of the Voynich link. Nothing exotic is needed for the size.  
+- (C) But o- 󿐔 and qo- 󿐝󿐔 hold only 31 % (A) and 41 % (B) of the Voynich link. The rest sits in the words behind them (after -y rather k, t; after -n, -r rather ch, sh), and an added sound does not explain that.  
+- (U) In kind it agrees in one point: something is put between two vowels (qo- after -y). It differs in another: Chinese repeats the nasal after a nasal, the Voynich writes o-.  
+- (C) As with Fuzhou, a match in size is no match in kind.  

@@ -45,3 +45,6 @@ Source: probes/gallows_frames.py --endings → front_by_ending_before. The table
 
 - (C) Mean of the 12 old varieties. Both vowel keys come closer to the shuffled control, none gets above it. Best single ones: Dunhuang +0.016 (present key +0.011), Hakka +0.003 (-0.005), the second Min list +0.002 (-0.007).  
 - (C) So the vowel reading costs nothing in the Chinese comparison, and does not decide it. -dy was kept as ng in both keys.  
+
+### What the vowel reading rests on (user's question, 2026-12-31)  
+Counted: which front mark follows which ending. Assumed: (1) the signs write sounds; (2) o 󿐔 is a vowel; (3) the language avoids two vowels or two consonants at a joint. Only with all three are -y, -o vowels and -n, -r consonants. If (1) is wrong, the table shows just two classes of endings. (2) was not derived here, so -o as a vowel is an assumption that fits, not a result. ch- and sh- never take an o after a consonant, which speaks against (3) as a general rule.  
