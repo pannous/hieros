@@ -6,3 +6,4 @@
 - the novel 西遊記 is in the character counts of the other dialect fits too: repeat them on the medical books alone?  
 - o before l follows the word before (after -n, -r written, after -y dropped): is o a helping vowel, and is -y then a vowel? (notes/theories/o_joins_words.md)  
 - are -edy, -eedy and -ody one ending in several spellings? (after k, t: e or ee; after ch, sh: e; -ody instead of -edy in pharma and herbal)  
+- the link stops at the end of a verse line in medieval verse too (theories/linked_syllables.md): are the Voynich lines verse or chant? repeat it on our own verse texts, and on Chinese mantras in characters  

@@ -37,7 +37,7 @@ Idea: in spoken Fuzhou (Eastern Min) the end of a syllable changes the first sou
 - The phrase length 1 to 3 was picked after seeing the numbers. Start → next start stays below Currier B (37 against 57).  
 - A match in strength is not a match in kind: many rules give a joint of this size.  
 - The text here is one syllable per word, the Voynich word is not simply one syllable.  
-- Whether Fuzhou did this around 1400 is unknown to me; to be looked up.  
+- Whether Fuzhou did this around 1400: looked up 2026-12-31, no source dates it (linked_syllables.md).  
 
 ## Fitted sound classes (user's choice, 2026-12-30): weakened  
 Test: `probes/liaison_classes.py` (+ .out). Every ending is one of three kinds: it keeps the next first sound, or changes it by table one or table two. All three must share one stock of plain first signs. Learnt on odd leaves, judged on even leaves. Score: how much of the link the three kinds hold, against a free table with a row for every ending.  

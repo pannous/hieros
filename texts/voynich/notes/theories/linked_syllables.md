@@ -1,0 +1,38 @@
+# When Chinese linked the end of a syllable to the start of the next: what is known (web search, 2026-12-31)  
+
+Question (user): lore in the Chinese context for a link from the end of one word or syllable to the start of the next.  
+The modern dialect that does it most, Fuzhou, was tested before: fuzhou_first_sounds.md (weakened).  
+
+## Found  
+| when, where | what happens | example | written down? |  
+|---|---|---|---|  
+| old Chinese books, 1st millennium BC to Han (Yu Min 俞敏 1948, four kinds) | the end adapts to the next start; or the next start gains a sound from the end before it (後增音) | 納亨 read 納烹: nap + hang → nap + pang; 導服 → 禫服 | yes, by choosing another character |  
+| 金日磾, a man of the Han | the -m of 金 changes the start of 日 | 日 read mì | the reading is late (Zhongyuan Yinyun, 1324), not in the older commentaries |  
+| Sanskrit in Chinese characters, 3rd to 8th c. | one consonant is heard twice, as the end of one character and the start of the next | sama → 三昧 sam-muai, Śākya → 釋迦 -k k-, anā → 安那 -n n- | **yes, very common** |  
+| the doctrine 連聲之法, Annen 安然, 9th c., Japan, from Tang teaching | "either the first sound of the lower character is called along with the end of the upper one, or the end sound of the upper is added again to the head of the lower": 或以下字之首響連呼上字之尾響。或成上字之尾音重加下字之首字 | 薩埵 | **a written rule** |  
+| the same text | "the early translators mostly wrote the linking and not vowel length, the recent ones write length and not the linking": 上代多注連聲…近世多注短長合聲不注連聲 | | a writing habit that came and went |  
+| Japan, Chinese words, before and through the Muromachi time (15th c.) | -n -m -t is copied onto a next word that starts with a vowel, w or y (renjō 連声) | 觀音 kwan-on → kannon, 三位 sam-wi → sanmi, 今日は → konnitta | in kana glosses |  
+| Min today, the ending 仔 -a | takes over the consonant before it | 竹仔 tik-a → tik-ga | not dated |  
+| Fuzhou, Ningde, Fu'an today | vowel, nasal or stop before decides how the next start softens | 枋 pang → mang after ŋ | church spelling leaves it out; **no source dates it** |  
+
+- Yu Min and Shi Xiangdong 施向東 both take this as a habit of spoken Chinese itself, not only of Sanskrit. (A reader's comment under the article doubts part of the Sanskrit examples.)  
+- No source found for a foreigner who wrote such links for Chinese around 1400, nor for Dunhuang texts in Tibetan letters. The most likely places: Takata 1988; Klöter 2011 for Min in Manila about 1600; Chen Zeping 陳澤平 1987 on Fuzhou.  
+
+## Against the Voynich  
+- **Copying does not fit.** In 連聲 and renjō the same sound stands on both sides of the joint. In the Voynich the next word starts with the sign the last one ended in *less* often than chance: A 164 times for 289 expected, B 442 for 647. Only l 󿐚 in B is at chance (181 for 181).  
+  The strong pairs are different signs: y.q 󿐗.󿐝, s.a 󿐊.󿐐, r.a 󿐃.󿐐, n.ch 󿐁.󿐌󿐏, l.k 󿐚.󿐢.  
+- **An added front sound fits better in form** (Yu Min's third kind, Fuzhou, Cantonese 啊 = ya, wa, na, ga after different endings; the last from general knowledge). qo- 󿐝󿐔 after -y, o- 󿐔 after -n and -r: the ending decides which front piece comes, the word behind it stays the same. That is also what o_joins_words.md shows.  
+- Size: ordinary Chinese has a link of 0.3 to 0.7 %, the Voynich 5.8 to 7.0 %. So the writer must have written the linking on purpose or by ear, all the time, as "the early translators" did.  
+
+## The stop at the line end  
+A contributor to the project cyphersolver (issue 1520; not reviewed, and the owner could only repeat the Voynich half) measured medieval verse: the link between words falls to 14 % at the end of a verse line in Old Occitan, and to about nothing in 41 French, Latin and Italian verse manuscripts; in prose it stays at 94 to 99 %. The Voynich falls to about 0.  
+So the stop at the line end is what **verse or chant** does: a breath at each line. That would weaken our argument "speech would run on" (ping_pong.md). Still against: no rhyme at the line ends, and the link also stops at a drawing.  
+
+## Sources  
+- Annen, 悉曇十二例, T2703: https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?mode=detail&useid=2703_&nonum=1 (read in the original)  
+- Yu Min's four kinds, as told by Lai Guolong 2008: https://cccp.uchicago.edu/archive/2008_IFBSD/Guolong_Lai_2008_IFBSD.pdf  
+- Shi Xiangdong on Sanskrit spellings: https://yifertw.blogspot.com/2011/03/blog-post_9097.html  
+- Gao 2011, Great Compassion Mantra: https://ccsndb.ncl.edu.tw/nclccs/pdf/01_029_003_01_03.pdf  
+- Unger 2026 on renjō: https://www.jstage.jst.go.jp/article/lij/3/0/3_89/_pdf/-char/en  
+- Min 仔: https://www.researchgate.net/publication/333580045 (search excerpt only); Fuzhou spelling: https://cdo.wikipedia.org/wiki/幫助:Ciŏng-iông_tĕ̤k (search excerpt only)  
+- Verse and the line end: https://github.com/dbourdeau/cyphersolver/issues/1520  
