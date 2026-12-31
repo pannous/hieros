@@ -5,13 +5,15 @@ among the lines of one page (so that a page's own habits cannot fake a link). Be
 "--verse" (user's choice, 2026-12-31): does the link from the last letter of a word to the first of the next stop at the end of a verse line?
 Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani), beside prose cut into lines of the same length (sources: data/verse/README.md).
 "--once": is the link only made by repeats? every line and every pair of neighbours counted once.
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once] > across_lines[_verse|_once].out"""
+"--rules": which last sound seeks or avoids which first sound, Voynich beside the spells.
+"--places": does an ending seek a start made at the same place in the mouth?
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places] > across_lines[_verse|_once|_rules|_places].out"""
 import html
 import random
 import re
 import sys
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from edge_by_hand import information
@@ -25,6 +27,10 @@ ENDINGS = {"-y": "y", "-n": "n", "-r": "r", "-l": "l", "-m": "m"}
 RANGE = (0.05, 0.95)
 LANGUAGES = "AB"
 VERSE_DATA = Path(__file__).parent / "data" / "verse"
+RULE_FLOOR, RULES_SHOWN = 4, 12  # expected joints a rule needs to be shown
+PLACES = {  # endings, and starts by place in the mouth; Voynich signs as one_sign writes them: C = ch, S = sh, capitals = benched tall signs
+    "Chinese": ("ŋnmt", {"back k g": "kgɡqŋ", "teeth t d n": "tdnʈɖɳ", "s ts": "sʃɕʂczʑ", "lips p b m": "pbmfv", "l": "l"}),
+    "Voynich": ("ynlr", {"q": "q", "k t": "kt", "ch": "C", "sh s": "Ss", "d": "d", "l r": "lr", "o a y": "oay"})}
 BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
 VERSE_DEALS, SAMPLES = 50, 20
 PROSE_LINE = {"Latin": 6, "German": 7, "Sanskrit": 5}  # words, as long as the verse lines
@@ -152,7 +158,41 @@ def once():
         print(f"{name:52} {ties[0]:8.1f} {ties[1]:11.1f} {ties[2]:11.1f}   {len(joints[2])}", flush=True)
 
 
+def rules():
+    """which last sound goes with which first sound, every pair of neighbours once: found / expected, strongest first"""
+    for name, lines in verse_texts():
+        if not re.search("Voynich|spells|Sanskrit verse", name):
+            continue
+        pairs = {pair for line in lines for pair in zip(line, line[1:])}
+        joints = Counter((a[-1], b[0]) for a, b in pairs)
+        ends, starts = Counter(a[-1] for a, _ in pairs), Counter(b[0] for _, b in pairs)
+        pull = {(e, s): (joints[e, s] - ends[e] * starts[s] / len(pairs)) / (ends[e] * starts[s] / len(pairs)) ** .5
+                for e in ends for s in starts if ends[e] * starts[s] / len(pairs) >= RULE_FLOOR}
+        print(f"\n{name} ({len(pairs)} pairs)")
+        for title, order in (("seek", sorted(pull, key=pull.get, reverse=True)), ("avoid", sorted(pull, key=pull.get))):
+            print(f"  {title:5}", "  ".join(f"-{e} {s}- {joints[e, s]}/{ends[e] * starts[s] / len(pairs):.0f}" for e, s in order[:RULES_SHOWN]))
+
+
+def places():
+    """does an ending seek a start made at the same place in the mouth? every pair of neighbours once: found / expected"""
+    for name, lines in verse_texts():
+        if not re.search("Voynich|spells|Chinese verse", name):
+            continue
+        pairs = {pair for line in lines for pair in zip(line, line[1:])}
+        joints = Counter((a[-1], b[0]) for a, b in pairs)
+        ends, starts = Counter(a[-1] for a, _ in pairs), Counter(b[0] for _, b in pairs)
+        endings, classes = PLACES["Voynich" if "Voynich" in name else "Chinese"]
+        print(f"\n{name} ({len(pairs)} pairs)")
+        for e in filter(ends.get, endings):
+            print(f"  -{e}  " + "  ".join(f"{title} {sum(joints[e, s] for s in signs)}/{sum(ends[e] * starts[s] for s in signs) / len(pairs):.0f}"
+                                         for title, signs in classes.items()))
+
+
 def main():
+    if "--places" in sys.argv:
+        return places()
+    if "--rules" in sys.argv:
+        return rules()
     if "--once" in sys.argv:
         return once()
     if "--verse" in sys.argv:

@@ -1,0 +1,32 @@
+
+Voynich, Currier A (8579 pairs)
+  seek  -o r- 48/5  -o l- 36/4  -o k- 74/24  -r a- 94/36  -y q- 429/286  -y k- 218/126  -s a- 31/9  -y t- 119/64  -o t- 30/12  -l d- 286/215  -r S- 199/146  -n T- 75/46
+  avoid -r k- 14/68  -y a- 16/68  -r q- 86/154  -n k- 14/54  -o o- 42/94  -r d- 129/206  -y S- 188/272  -r t- 8/34  -s q- 12/39  -y C- 491/595  -o C- 69/114  -s d- 23/52
+
+Voynich, Currier B (17095 pairs)
+  seek  -r a- 443/145  -s a- 134/24  -y q- 2206/1386  -o l- 121/29  -l k- 218/80  -n C- 752/461  -o r- 44/9  -n o- 945/714  -n S- 391/263  -y l- 692/520  -r S- 328/223  -r o- 767/606
+  avoid -y a- 100/467  -r q- 155/430  -n q- 233/507  -n l- 38/190  -y S- 459/720  -y C- 936/1260  -r l- 48/162  -n k- 12/98  -l q- 246/416  -r d- 49/140  -n r- 6/58  -o o- 41/109
+
+Sanskrit verse, Hitopadesha (8587 pairs)
+  seek  -s t- 126/12  -y a- 102/10  -s c- 110/12  -h s- 304/88  -m a- 279/108  -h p- 164/60  -h k- 135/49  -n m- 44/9  -d a- 64/18  -r a- 63/18  -n n- 48/13  -m i- 59/20
+  avoid -a a- 21/194  -o s- 12/81  -i a- 6/65  -h v- 1/51  -h n- 1/46  -o a- 0/40  -h a- 2/43  -o k- 4/45  -h b- 0/36  -d s- 0/36  -h d- 1/37  -s s- 0/33
+
+Chinese spells, Min (Taiwan) (786 pairs)
+  seek  -n t- 39/24  -ŋ k- 14/7  -e s- 14/8  -ŋ s- 17/11  -a l- 15/10  -t t- 23/16  -k t- 14/9  -o k- 24/17  -a n- 8/5  -o m- 7/4  -i t- 31/24  -h p- 7/4
+  avoid -o t- 26/42  -i l- 2/9  -o b- 0/5  -ŋ l- 1/6  -ŋ p- 1/6  -u t- 7/14  -e t- 7/14  -t p- 2/5  -n p- 4/8  -n s- 10/14  -k s- 3/5  -t k- 4/7
+
+Chinese spells, Wu (Shanghai) (788 pairs)
+  seek  -e t- 24/14  -n z- 17/9  -e d- 9/5  -h l- 20/14  -h d- 15/10  -i n- 8/5  -i s- 15/11  -u s- 35/30  -n c- 11/8  -n s- 19/15  -a n- 6/4  -h t- 34/30
+  avoid -n l- 3/10  -e s- 4/10  -u t- 30/40  -n n- 3/7  -h z- 8/13  -h y- 3/7  -i t- 10/15  -n b- 2/5  -u v- 4/7  -n p- 2/4  -i d- 3/5  -e n- 3/5
+
+Chinese spells, Hakka (Meixian, 1900s) (1288 pairs)
+  seek  -n t- 69/40  -t l- 34/16  -m p- 12/5  -i i- 23/14  -ŋ k- 15/9  -a n- 16/10  -o n- 20/13  -o p- 33/24  -t t- 54/44  -u s- 17/12  -i h- 7/4  -a m- 10/7
+  avoid -n p- 6/16  -t p- 8/18  -ŋ l- 1/7  -o t- 44/60  -m l- 0/4  -a f- 2/7  -n m- 2/6  -n k- 11/18  -ŋ n- 1/4  -t k- 13/20  -a s- 9/15  -t ʃ- 6/11
+
+Chinese spells, Cantonese (1343 pairs)
+  seek  -t l- 33/14  -n c- 15/5  -n t- 11/5  -o h- 14/7  -n z- 14/8  -n d- 19/11  -k g- 9/4  -u f- 9/4  -i j- 28/20  -o n- 21/14  -a n- 8/4  -o k- 18/12
+  avoid -t b- 2/9  -ŋ d- 5/13  -n p- 0/5  -ŋ n- 1/7  -t k- 2/7  -ŋ l- 5/11  -n k- 1/5  -k l- 2/6  -i k- 7/13  -n b- 2/6  -o c- 7/13  -ŋ p- 2/6
+
+Chinese spells, Tang (1393 pairs)
+  seek  -t l- 29/14  -n d- 20/10  -i j- 9/4  -ɑ n- 18/11  -n t- 28/19  -ŋ ɕ- 9/5  -ɑ χ- 11/7  -u l- 20/14  -ɑ b- 29/22  -ɑ s- 25/18  -ɑ k- 32/25  -ɑ ɕ- 19/14
+  avoid -ɑ ɖ- 1/8  -ŋ l- 3/11  -n b- 1/7  -ŋ b- 1/7  -a d- 2/8  -n s- 1/6  -m l- 0/4  -u t- 14/24  -i s- 2/7  -u j- 1/5  -ɑ q- 3/7  -t p- 2/6
