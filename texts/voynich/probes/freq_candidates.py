@@ -562,6 +562,8 @@ def compare(specs, out, title):
     for k in ranked_names:
         lines.append(f"{k:44} {mean(k, lambda r: r[0]):6.3f} {mean(k, lambda r: r[1] - r[2]):+7.3f} {mean(k, lambda r: r[3] - r[4]):+7.3f} | "
                      + " ".join(f"{results[k][n][0]:9.3f}" for n in old))
+    lines += ["", "overlap minus its shuffled control, per variety"]
+    lines += [f"{k:44} {'':22} | " + " ".join(f"{results[k][n][1] - results[k][n][2]:+9.3f}" for n in old) for k in ranked_names]
     out.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
     report_unknown()

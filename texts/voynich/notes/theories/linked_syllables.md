@@ -36,3 +36,22 @@ So the stop at the line end is what **verse or chant** does: a breath at each li
 - Unger 2026 on renjō: https://www.jstage.jst.go.jp/article/lij/3/0/3_89/_pdf/-char/en  
 - Min 仔: https://www.researchgate.net/publication/333580045 (search excerpt only); Fuzhou spelling: https://cdo.wikipedia.org/wiki/幫助:Ciŏng-iông_tĕ̤k (search excerpt only)  
 - Verse and the line end: https://github.com/dbourdeau/cyphersolver/issues/1520  
+
+## Does the link stop at the end of a verse line? (user's choice, 2026-12-31): yes, in every verse text tried (probes/across_lines.py --verse)  
+Link from the last letter of a word to the first of the next, in millibits above chance. Same number of joints inside and across.  
+| text | inside the line | across its end |  
+|---|---|---|  
+| **Voynich A** | 128 | **-10** |  
+| **Voynich B** | 248 | **10** |  
+| Latin verse, Vergil | 99 | 8 |  
+| German verse, Nibelungenlied | 106 | 4 |  
+| Sanskrit verse, Hitopadesha | 465 | 10 |  
+| Chinese verse: Tang, Wu, Hakka, Cantonese, Min | 33, 23, 15, 21, 35 | 2, 0, 3, 5, 15 |  
+| Sanskrit prose, same book, cut into lines | 359 | 355 |  
+| German prose, Megenberg, cut into lines | 47 | 48 |  
+| Latin prose, Caesar, cut into lines | 21 (too few joints to tell) | 47 |  
+| Chinese medical prose, ends at the commas: Tang, Min, Wu, Hakka, Cantonese | 52, 36, 27, 19, 17 | 26, 21, 14, 12, 20 |  
+
+- (C) In prose the link runs on over a line end that only the width of the page makes. In verse it stops. The Voynich behaves like verse.  
+- (C) Only Sanskrit, which writes its linked sounds, has a link as strong as Currier B.  
+- (U) This does not make it verse: there is no rhyme, and the lines fill the width of the page. It says that a Voynich line is a unit of its own when it is written, as a verse, a list entry or a line enciphered by itself.  

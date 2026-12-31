@@ -117,3 +117,8 @@ Two words that differ only in the last sign, on the same page: does the next wor
 - (C) -y / -dy differ too (4.9), but mostly by place in the line (10.1) and not by the next sign's kind (40, 42, 35 %).  
 - (U) A ratio far above 1 does not show that two signs are one ending. The next word goes with nearly every ending here, so any two endings differ. Only the low ratios say something: the next word does not tell -r from -s, -ir or -iir.  
 - (U) So the choice of -l or -r is no special rule. It is the strongest clear case of one general link.  
+
+## -l and -r read as one sound (user's choice, 2026-12-31): the dialect test does not care  
+Medical books, probes/key_compare.out. Likeness minus the shuffled control, mean of 12 varieties: as now -0.010, both one old stop -0.010, both open -0.011.  
+- (C) The match per syllable gets a little worse as a stop (0.838 against 0.850) and a little better as an open ending (0.861).  
+- (C) No dialect wins under any of the three. So this test cannot tell what -l and -r are.  

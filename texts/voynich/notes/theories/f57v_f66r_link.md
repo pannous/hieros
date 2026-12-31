@@ -85,3 +85,11 @@ Ring = ring of 17; ɔ = @140, a mirrored c 󿐌; r 󿐃 includes @192, which is 
 - The f66r column does not follow the f49v order (2 steps, chance 2.4).  
 - **y c 󿐗 󿐌** stand together in the ring (places 15, 16) and every time in f49v (4 times). As f49v repeats itself this is one shared pair, not four; the 0.2 % in the .out is too good for that reason.  
 - (U) After c the ring has @172 󿑀, f66r has @172 󿑀, f49v has ɔ. So ɔ may hold the place of @172.  
+
+## 9. f49v is one loop of eight signs (C for the repeat, U for the loop, 2026-12-31, probes/weight_ring.py rows)  
+**p o r y c ɔ k s** 󿐡 󿐔 󿐃 󿐗 󿐌 ɔ 󿐢 󿐊, and from s 󿐊 back to p 󿐡.  
+- The f 󿐠 above the first round is the p that ends the round before, so the column starts inside the loop. f and p change places in the same way at ring place 9.  
+- 20 of the 25 steps keep the loop. Broken: k is left out once (ɔ s), and after the third ɔ the tail d y c k y goes its own way.  
+- Stirred, the column never has as many joints that come back (18; 0 of 20,000). f66r (8, 27 % by chance) and the f76r edge have no such loop.  
+- So the book has two loops of single signs: 17 signs four times around (f57v), 8 signs almost three times (f49v).  
+- (U) The user reads the first run as 1 to 8 with o = 1. The digits 1 to 5 beside it, by a later hand, start at the same o.  

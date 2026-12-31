@@ -1,0 +1,21 @@
+Link from the last letter of a word to the first letter of the next, millibits above chance (next words dealt among 20 lines). 'inside' is measured on as many joints as there are line ends, mean of 20 draws [lowest - highest].
+
+text                                                  lines          inside the line  across its end
+Voynich, Currier A                                     1511    127.5 [ 97.2 - 161.8]           -10.4   koiin Corody qokaiin Chory otal Sor Seor dar
+Voynich, Currier B                                     2449    247.5 [221.5 - 283.5]            10.2   lSar okar qoeedy qotar otal olky qokal ol kaiin oTear lo
+Latin verse, Vergil                                    3013     98.7 [ 86.4 - 112.1]             8.0   et numidae infreni cingunt et inhospita syrtis
+Latin prose, Caesar                                    1364     20.8 [ -7.8 -  53.4]            46.7   reliquasque civitates stipendiarias haberent petierunt uti
+German verse, Nibelungen B                             3120    105.9 [ 93.7 - 124.5]             4.1   daz er ir niht erchande daz was gvnthere leit
+German prose, Megenberg                               34402     46.5 [ 41.8 -  49.7]            47.6   dem schaten des paums von ainerlai slangen
+Sanskrit verse, Hitopadesha                            1641    464.9 [423.2 - 514.5]             9.8   ajna bhanga karan raja na ksameta sutan api
+Sanskrit prose, Hitopadesha                            2350    358.9 [326.7 - 397.8]           354.6   deva asti mahati varta tam
+Chinese verse, Min (Taiwan)                            4772     34.6 [ 23.2 -  43.1]            15.1   hu bio senn gua
+Chinese medical prose, ends at the commas, Min (Taiwan)  35206     36.3 [ 34.1 -  38.6]            20.8   bak tai sik
+Chinese verse, Wu (Shanghai)                           6352     23.3 [ 19.9 -  28.9]             0.2   vi sy zy
+Chinese medical prose, ends at the commas, Wu (Shanghai)  37343     26.9 [ 24.7 -  29.0]            14.0   kheh r yoh in
+Chinese verse, Hakka (Meixian, 1900s)                  8068     15.4 [ 11.7 -  20.8]             2.7   tsʰak sam iu sɿ
+Chinese medical prose, ends at the commas, Hakka (Meixian, 1900s)  37702     18.7 [ 16.6 -  20.9]            12.0   ku hi put in tset pʰi mau tsiau
+Chinese verse, Cantonese                               8267     20.5 [ 15.3 -  25.7]             5.0   gei fuk kei gu
+Chinese medical prose, ends at the commas, Cantonese  40460     17.4 [ 15.2 -  18.9]            19.8   haam haa zak gau zi
+Chinese verse, Tang                                    8274     33.3 [ 30.3 -  38.0]             1.9   tɕɨk ɡˠaŋ jɨw ɲin
+Chinese medical prose, ends at the commas, Tang       39585     51.8 [ 48.4 -  55.7]            26.4   qwɑ ʁak qwət ʁɨw

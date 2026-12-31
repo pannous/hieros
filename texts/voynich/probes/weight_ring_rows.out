@@ -1,0 +1,26 @@
+
+## inner ring: o v l r m aiin d @170; c f s y l k x l r @171;
+   ring places [1, 5, 2, 4, 8, 3, 13, 16, 9, 12, 15, 2, 7, 6, 2, 4, 14]
+   doubling 1 2 4 8 16, in order                   yes   stirred as good   3.210%
+   tripling 1 3 9, in order                        yes   stirred as good  16.355%
+   doubling 1 2 4 8 16, first four within 5        yes   stirred as good   0.630%
+   same step on the ring                             3   stirred as good  78.060%
+   joints that come back                             2   stirred as good   5.785%
+
+## f49v column: f o r y c @140; k s f o r y c @140; s f o r y c @140; d y c k y
+   ring places [9, 1, 4, 15, 16, 7, 12, 9, 1, 4, 15, 16, 12, 9, 1, 4, 15, 16, 3, 15, 16, 7, 15]
+   squares 1 4 9 16, in order                      yes   stirred as good  58.730%
+   same step on the ring                             4   stirred as good  55.990%
+   joints that come back                            18   stirred as good   0.000%
+
+## f66r column: y o s s y d o f @169; x air d s y f f y o d s f c @172; x t o r l r t o x f d
+   ring places [15, 1, 12, 12, 15, 3, 1, 9, 10, 6, 3, 12, 15, 9, 9, 15, 1, 3, 12, 9, 16, 17, 6, 11, 1, 4, 2, 4, 11, 1, 6, 9, 3]
+   tripling 1 3 9, in order                        yes   stirred as good  94.940%
+   same step on the ring                             6   stirred as good  27.630%
+   joints that come back                             8   stirred as good  27.205%
+
+## f76r edge: s d q o l k r s s
+   ring places [12, 3, 1, 2, 7, 4, 12, 12]
+   same step on the ring                             2   stirred as good  57.860%
+
+f49v as one loop of eight (f o r y c @140; k s): 20 of 25 steps kept; broken at @140; s, @140; d, d y, c k, k y

@@ -53,7 +53,9 @@ KEYS = {CANONICAL: {},
         "min": {"vowels": {"e": "i", "ee": "i"}, "rhymes": {("e", "dy"): "ing", ("ee", "dy"): "ing"}, "onsets": {"d": LIQUID_OR_NASAL}},
         "hakka": {"rhymes": {("e", "dy"): "ung", ("a", "in"): "on"}},
         "tang": {"rhymes": {("a", "iin"): "en"}},  # Tang nen ken, Cantonese nin gin: no i medial
-        "south": {"codas": FINAL_LR["south"]}}
+        "south": {"codas": FINAL_LR["south"]},
+        # the next word chooses -l or -r, so they may be one sound (user's choice 2026-12-31): one old stop, or one open ending as the control
+        "l and r one stop": {"codas": {"l": "ˡ", "r": "ˡ"}}, "l and r both open": {"codas": {"l": "ʳ", "r": "ʳ"}}}
 _CANONICAL_TABLES = {"vowels": dict(VOWELS), "rhymes": list(RHYME_ENDINGS), "onsets": dict(ONSETS), "codas": dict(CODAS), "zero": dict(ZERO_ONSET)}
 
 

@@ -425,3 +425,10 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - The other words after oteos are mostly a-words too: ar 2, al 2, alar 2, air, am, alal, arar, aly. So the slot after oteos looks like noun + a number-like ending.  
   - If aiin = 30, "oteos aiin" could be "… 30", a day count. Weakened by probes/word_numbers.py: the words most often followed by a small a-word all end in -s or -r (s, or, r, ar, …), so oteos aiin is most likely a cut oteo saiin.  
   - Further candidate: written smallest-first, 31 = Α + Λ = l + aiin = -laiin. The -laiin ending is 4.8× as common on the zodiac pages as elsewhere (1.43 % against 0.30 % of words). By contrast, -daiin (32) is half as common there (1.79 % against 3.71 %). Caveat: the zodiac labels are full of l stems (otal-, okal-), so this may be the stems, not 31.  
+
+## The weight row again, against other number rows (2026-12-31, probes/weight_ring.py rows)  
+- (C) Inner row o v l r m = 1 5 2 4 8: the first four doublings inside five neighbours come in 0.6 % of stirred rows (1 in 160). 1 2 4 8 16 in order: 3 %.  
+- (C) Fibonacci numbers, squares, triangle numbers, odd numbers and primes: none in order in the inner row. The columns of f49v and f66r and the edge signs of f76r have no doubling row.  
+- (C) Weak spot: the "2" of this row is the faint cross "+" without a loop, which ZL reads as l. If it is no l, 1 2 4 8 is gone at this place.  
+- (C) 153 needs aiin = 30, while the doubling row wants aiin = 32. With 32 the sum is 153 only if the last three signs are dropped and one l counts 20. The two readings do not hold together without such a change.  
+- (U) So the row is a good candidate, not a fact.  

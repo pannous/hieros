@@ -1,12 +1,20 @@
 #!/usr/bin/env python3
 """Does the last word of a line still steer the first word of the next line in the same paragraph?
 Openings of the first word by the ending of the line above, against the same with the line beginnings dealt again
-among the lines of one page (so that a page's own habits cannot fake a link). Beside it the same cells inside the line."""
+among the lines of one page (so that a page's own habits cannot fake a link). Beside it the same cells inside the line.
+"--verse" (user's choice, 2026-12-31): does the link from the last letter of a word to the first of the next stop at the end of a verse line?
+Latin, Middle High German, Sanskrit and Chinese verse, beside prose cut into lines of the same length (sources: data/verse/README.md).
+usage: PYTHONPATH=. python3 across_lines.py [--verse] > across_lines[_verse].out"""
+import html
 import random
+import re
 import sys
+import unicodedata
 from collections import defaultdict
+from pathlib import Path
 
 from edge_by_hand import information
+from place_tables import bits
 from repeat_pool import SEED
 from voynich_corpus import tokens
 
@@ -15,6 +23,10 @@ OPENINGS = ("qo", "o", "y", "ch", "sh", "d", "s", "a", "l")
 ENDINGS = {"-y": "y", "-n": "n", "-r": "r", "-l": "l", "-m": "m"}
 RANGE = (0.05, 0.95)
 LANGUAGES = "AB"
+VERSE_DATA = Path(__file__).parent / "data" / "verse"
+BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
+VERSE_DEALS, SAMPLES = 50, 20
+PROSE_LINE = {"Latin": 6, "German": 7, "Sanskrit": 5}  # words, as long as the verse lines
 
 
 def lines_of(language):
@@ -48,7 +60,85 @@ def dealt(pages, rng):
     return out
 
 
+def plain(text):
+    """words in small letters without accents; a letter's own mark (ṃ, ḥ, ś) is lost, long vowels become short"""
+    return re.findall("[a-z]+", "".join(c for c in unicodedata.normalize("NFD", text.lower()) if not unicodedata.combining(c)))
+
+
+def page_text(name, line_mark):
+    raw = (VERSE_DATA / name).read_text(errors="replace")
+    raw = re.sub(r"<span style=\"font-size[^>]*>.*?</span>", "", raw)  # verse numbers
+    return html.unescape(re.sub(r"<[^>]+>", "", re.sub(line_mark, "\n", raw.replace("\r", "").replace("\n", " "))))
+
+
+def verse_lines(names, line_mark):
+    lines = [plain(line) for name in names for line in page_text(name, line_mark).split("\n")]
+    return [line for line in lines if 3 <= len(line) <= 14]
+
+
+def cut(words, length):
+    return [words[i:i + length] for i in range(0, len(words) - length, length)]
+
+
+def sanskrit():
+    """half verses of the Hitopadeśa and its prose; both written with the sounds linked"""
+    text = (VERSE_DATA / "hitopadesa.txt").read_text().split("\n# Text")[-1]
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", text)]
+    verses = [b for b in blocks if re.search(r"// hit_", b)]
+    prose = [b for b in blocks if b not in set(verses)]
+    halves = [plain(re.sub(r"//.*", "", half)) for b in verses for half in b.split("\n")]
+    return [h for h in halves if len(h) >= 3], cut(plain(" ".join(prose)), PROSE_LINE["Sanskrit"])
+
+
+def chinese():
+    from chinese_varieties import CORE, readings
+    from sequence_fit import HAN, genre_text
+    for name, source in CORE.items():
+        known = readings(source)
+        for kind, genre in (("verse", "verse"), ("medical prose, ends at the commas", "medical")):
+            runs = [[known.get(c) for c in run] for run in HAN.findall(genre_text(genre))]
+            yield f"Chinese {kind}, {name}", [run for run in runs if len(run) >= 3 and all(run)]
+
+
+def verse_texts():
+    from own_or_next import LANGUAGES as PLAIN_WORDS
+    from word_edges import voynich
+    yield from ((f"Voynich, {name}", [line for line in lines if len(line) >= 3]) for name, lines in voynich().items())
+    yield "Latin verse, Vergil", verse_lines([f"vergil_aeneid{n}.html" for n in (1, 2, 4, 6)], "<br ?/?>")
+    yield "Latin prose, Caesar", cut(plain(page_text("caesar_gallic1.html", "<br ?/?>")), PROSE_LINE["Latin"])
+    yield "German verse, Nibelungen B", verse_lines([f"nibelungen_b_{n:02}.html" for n in range(1, 13)], "</?h3[^>]*>")
+    yield "German prose, Megenberg", cut(plain(" ".join(PLAIN_WORDS["Bavarian"])), PROSE_LINE["German"])
+    verses, prose = sanskrit()
+    yield "Sanskrit verse, Hitopadesha", verses
+    yield "Sanskrit prose, Hitopadesha", prose
+    yield from chinese()
+
+
+def tie(blocks, rng):
+    """millibits that the last letter tells about the next first one, above the second words dealt inside their block"""
+    flat = [p for block in blocks for p in block]
+    chance = sum(bits([p for block in blocks for p in zip([a for a, _ in block], rng.sample([b for _, b in block], len(block)))])
+                 for _ in range(VERSE_DEALS)) / VERSE_DEALS
+    return 1000 * (bits(flat) - chance)
+
+
+def verse():
+    rng = random.Random(SEED)
+    print("Link from the last letter of a word to the first letter of the next, millibits above chance (next words dealt among "
+          f"{BLOCK} lines). 'inside' is measured on as many joints as there are line ends, mean of {SAMPLES} draws [lowest - highest].\n")
+    print(f"{'text':52} {'lines':>6} {'inside the line':>24} {'across its end':>15}")
+    for name, lines in verse_texts():
+        blocks = [lines[i:i + BLOCK] for i in range(0, len(lines) - BLOCK, BLOCK)]
+        ends = [[(a[-1][-1], b[0][0]) for a, b in zip(block, block[1:])] for block in blocks]
+        joints = [[(a[-1], b[0]) for line in block for a, b in zip(line, line[1:])] for block in blocks]
+        inside = sorted(tie([rng.sample(j, min(len(j), len(e))) for j, e in zip(joints, ends)], rng) for _ in range(SAMPLES))
+        print(f"{name:52} {len(lines):6} {sum(inside) / SAMPLES:8.1f} [{inside[0]:5.1f} - {inside[-1]:5.1f}] {tie(ends, rng):15.1f}   "
+              f"{' '.join(lines[len(lines) // 2])}", flush=True)
+
+
 def main():
+    if "--verse" in sys.argv:
+        return verse()
     rng = random.Random(SEED)
     for language in LANGUAGES:
         lines = lines_of(language)
