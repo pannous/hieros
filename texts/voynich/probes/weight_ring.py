@@ -24,6 +24,7 @@ RING = [1, 5, 2, 4, 8, 3, 13, 16, 9, 12, 15, 2, 7, 6, 2, 4, 14]   # aiin left ou
 DOUBLING, TRIPLING, PARTIAL_SUMS = (1, 2, 4, 8, 16), (1, 3, 9), (1, 3, 7, 15)
 SHUFFLES, SEED = 200_000, 17
 INNER_SIGNS, TEXT_ENDINGS = "o a l r m aiin d @170 c f s y l k x l r @171".split(), {"l", "r", "m", "aiin"}
+WEIGHED_PAGES = ("f103r", "f99r", "f88r")  # recipes and jars, printed for reading by eye
 WHEELS = ("f67r1", "f67r2", "f67v1", "f67v2", "f68r3", "f68v1", "f68v2", "f68v3")
 PLACE = dict(o=1, l=2, d=3, r=4, v=5, x=6, k=7, m=8, f=9, p=9, i=10, n=10, t=11, s=12, y=15, c=16, q=17)  # numbers.md, i and n = 10
 A_AND_E = ((2, 0), (0, 0), (1, 1), (0, 16))  # values tried for the two signs outside the ring
@@ -352,6 +353,25 @@ def endings():
     words = [t.word for t in tokens() if t.locus == "P" and t.word.isalpha()]
     closed = Counter(m[0] for w in words if (m := re.search(r"[oa](?:[lrm]|i*n)$", w)))
     print(f"words ending in o or a + l, r, m or strokes with n: {sum(closed.values()) / len(words):.0%}: " + ", ".join(f"{e} {n}" for e, n in closed.most_common()))
+
+
+    lines, turns = defaultdict(list), Counter()
+    for t in tokens():
+        if t.locus == "P":
+            lines[t.folio, t.line].append(t)
+    for (folio, line), row in lines.items():
+        weights = [ending_weight(t.word) for t in row]
+        known = [w for w in weights if w]
+        turns.update("rising" if b > a else "falling" if b < a else "same again" for a, b in zip(known, known[1:]))
+        if folio in WEIGHED_PAGES:
+            print(f"{folio} {'¶' if row[0].para_start else ' '}{line:>3}  {' '.join(str(w or '.') for w in weights):50} sum {sum(known)}")
+    print("next weight in the line, whole book:", dict(turns))
+
+
+def ending_weight(word):
+    """-l 2, -r 4, -m 8, strokes with n: 2 for the a and 10 for each stroke (aiin 32); other words none"""
+    end = re.search(r"(?:[lrm]|i*n)$", word)
+    return end and ({"l": 2, "r": 4, "m": 8}.get(end[0]) or 2 + 10 * len(end[0]))
 
 
 def wheels():

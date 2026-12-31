@@ -1330,3 +1330,6 @@ Weakened for words cut after l, r, y: 1 bound pair beyond the joining rules agai
 
 ## One Voynich word = one syllable, spelled freely (2026-12-31)  
 Weakened: with up to twelve spellings per syllable, Chinese, Latin and Bavarian syllables keep 10 to 47 bound pairs, and only 25 to 59 % of their different words occur once (Voynich 10 and 68 %). No other cut inside the word gives halves that bind. Details: expected_pairs.md.  
+
+## Word endings as weights in the recipes (2026-12-31, probes/weight_ring.py endings)  
+- The endings -l -r -m -aiin read as 2 4 8 32: no falling order, no steady sums, half the words without a weight. What stays: the ring row holds these four endings side by side (f57v_dial.md).  
