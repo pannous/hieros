@@ -12,6 +12,7 @@ only last word ends with m
 - -am is mostly a short form of other endings, more often where the paragraph goes on than at its end  
 - the first word is longer: a sign like s, d, t or y is put in front; bare aiin, chedy, ol hardly ever open a line  
 - neighbouring lines avoid the same first sign, lines two apart like it  
+- f78v: every third line opens with qo- 󿐝󿐔, eight times running (lines 5 to 26), across a paragraph break; f76r does it six times (lines 16 to 31)  
 - the link from an ending to the next word stops at the line end, and at a drawing inside the line  
 - no rhyme at the line ends, no phrase that runs on over the line break  
 
