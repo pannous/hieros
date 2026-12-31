@@ -143,3 +143,9 @@ Share of -l 󿐚 (against -r 󿐃) after a or o, by the next sign (probes/gallow
 - (C) So l and r are not simply one sound in two forms. A lean of this order would also come from two different sounds, or from a pen habit.  
 - Caveat: some words written as one may be two words with a missing space.  
 - (U) Likely, only if -l and -r are one ending: the next sound chooses between them, a, o, y act as vowels, k and d as consonants, and ch, sh as something weak like h. That would agree with our reading of ch alone as a breath.  
+
+## -l and -r as one sound: what matches then (user's choice, 2026-12-31, probes/weight_ring.py twins)  
+- (C) f3r.20 chol s aiin okol 󿐌󿐏󿐔󿐚 󿐊 󿐐󿐀󿐀󿐁 󿐔󿐢󿐔󿐚 = f101v.20 chor s aiin okor 󿐌󿐏󿐔󿐃 󿐊 󿐐󿐀󿐀󿐁 󿐔󿐢󿐔󿐃: four words, both endings turned together. Strings of four hardly ever return in the book.  
+- (C) Neighbours that differ only in it (ar al 16, or ol 10, chor chol 8, chol chor 7, shor shol 5): 90, stirred 77, as many in 11 of 300. The same size as eedy = edy (40 against 31); aiin = ain, eey = ey and ar = y show no gathering.  
+- (C) 74 strings of three words match only now, more than for any other pair of endings, but -l and -r are also the commonest endings.  
+- (U) Speaks weakly for one sound, or one word said twice with a change. No line becomes readable by it.  

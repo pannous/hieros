@@ -14,10 +14,11 @@ the star pages (opening sign, lines, words) go round?
 "wheels": the labels of the month and sky wheels with the ring numbers put in, printed for reading by eye.
 "builders": two or more single signs before a word: does the word hold the last two again (o d okeeod)? Against the same words dealt again.
 "closers": words like ary, saly, arar: how often last in their label, ring text or line, against their share of the places?
+"twins": do neighbours like chol chor and strings like chol s aiin okol = chor s aiin okor gather when -l and -r are one sound?
 "column": the f66r column with the ring numbers (@195 = @172 = 17, seen by the user 2026-12-31), and how often it holds the start of the inner row, o ? l r, when stirred.
 "spells": side words of f66r in our Chinese reading (sa-li, ra-ri …): which two-character pieces of real Chinese spells sound so, and are
 such pieces commoner there than in sutras and medical books of the same length?
-usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column|spells|closers] > weight_ring[_rows].out"""
+usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels|builders|column|spells|closers|twins] > weight_ring[_rows].out"""
 import random
 import re
 import sys
@@ -443,6 +444,36 @@ def closers():
             print("  " + "; ".join(f"{folio}.{line} {' '.join(words)}" for (_, folio, line), words in chosen.items() if any(map(like_side_word, words))))
 
 
+def twins():
+    """neighbours and longer strings that become equal when -l and -r are one sound, beside other pairs of endings"""
+    merged = {"l = r": ("r$", "l"), "aiin = ain": ("aiin$", "ain"), "eedy = edy": ("ee?dy$", "edy"), "aiin = al": ("aiin$", "al"),
+              "ar = y": ("ar$", "y"), "eey = ey": ("ee?y$", "ey")}
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.locus == "P":
+            lines[t.folio, t.line].append(t.word)
+    rng = random.Random(SEED)
+
+    def near_doubles(rows, same):
+        return [(a, b) for row in rows for a, b in zip(row, row[1:]) if a != b and same(a) == same(b)]
+
+    def inner_stirred(row):
+        return row[:1] + rng.sample(row[1:-1], len(row) - 2) + row[-1:] if len(row) > 2 else row
+    for name, (old, new) in merged.items():
+        def same(word, old=old, new=new):
+            return re.sub(old, new, word)
+        found = near_doubles(lines.values(), same)
+        chance = [len(near_doubles(map(inner_stirred, lines.values()), same)) for _ in range(SAMPLES)]
+        print(f"{name}: {len(found)} near doubles, stirred {sum(chance) / SAMPLES:.1f}, as many in {sum(c >= len(found) for c in chance)} of {SAMPLES}")
+        for length in (4, 3):
+            strings = defaultdict(list)
+            for (folio, line), row in lines.items():
+                for i in range(len(row) - length + 1):
+                    strings[tuple(map(same, row[i:i + length]))].append(f"{folio}.{line} {' '.join(row[i:i + length])}")
+            new_ones = [s for s in strings.values() if len({x.split(" ", 1)[1] for x in s}) > 1]
+            print(f"  strings of {length} that match only now: {len(new_ones)}" + ("" if length == 3 else "  " + " | ".join("; ".join(s) for s in new_ones)))
+
+
 def side_shape_hits(characters, sounds):
     """side word -> pieces of two characters that sound like it"""
     heard = [sounds.get(c) or sounds.get(SPELL_CHARACTERS.get(c), "") for c in characters]
@@ -477,7 +508,7 @@ def spells():
 
 
 def main():
-    for mode in (endings, wheels, builders, column, spells, closers):
+    for mode in (endings, wheels, builders, column, spells, closers, twins):
         if mode.__name__ in sys.argv:
             return mode()
     if "sizes" in sys.argv:

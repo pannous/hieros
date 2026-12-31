@@ -3,8 +3,9 @@
 Openings of the first word by the ending of the line above, against the same with the line beginnings dealt again
 among the lines of one page (so that a page's own habits cannot fake a link). Beside it the same cells inside the line.
 "--verse" (user's choice, 2026-12-31): does the link from the last letter of a word to the first of the next stop at the end of a verse line?
-Latin, Middle High German, Sanskrit and Chinese verse, beside prose cut into lines of the same length (sources: data/verse/README.md).
-usage: PYTHONPATH=. python3 across_lines.py [--verse] > across_lines[_verse].out"""
+Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani), beside prose cut into lines of the same length (sources: data/verse/README.md).
+"--once": is the link only made by repeats? every line and every pair of neighbours counted once.
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once] > across_lines[_verse|_once].out"""
 import html
 import random
 import re
@@ -93,10 +94,11 @@ def sanskrit():
 def chinese():
     from chinese_varieties import CORE, readings
     from sequence_fit import HAN, genre_text
+    from weight_ring import SPELL_CHARACTERS
     for name, source in CORE.items():
         known = readings(source)
-        for kind, genre in (("verse", "verse"), ("medical prose, ends at the commas", "medical")):
-            runs = [[known.get(c) for c in run] for run in HAN.findall(genre_text(genre))]
+        for kind, genre in (("verse", "verse"), ("spells", "dharani"), ("medical prose, ends at the commas", "medical")):
+            runs = [[known.get(c) or known.get(SPELL_CHARACTERS.get(c)) for c in run] for run in HAN.findall(genre_text(genre))]
             yield f"Chinese {kind}, {name}", [run for run in runs if len(run) >= 3 and all(run)]
 
 
@@ -136,7 +138,23 @@ def verse():
               f"{' '.join(lines[len(lines) // 2])}", flush=True)
 
 
+def once():
+    """the link inside the line when repeats are taken out: every line once, then every pair of neighbours once (dealt in one block)"""
+    rng = random.Random(SEED)
+    print(f"{'text':52} {'all':>8} {'lines once':>11} {'pairs once':>11}   different pairs")
+    for name, lines in verse_texts():
+        if not re.search("Voynich|spells|Chinese verse|Sanskrit", name):
+            continue
+        lines_once = [list(line) for line in dict.fromkeys(map(tuple, lines))]
+        joints = [[pair for line in kept for pair in zip(line, line[1:])] for kept in (lines, lines_once)]
+        joints.append(sorted(set(joints[1])))
+        ties = [tie([[(a[-1], b[0]) for a, b in pairs]], rng) for pairs in joints]
+        print(f"{name:52} {ties[0]:8.1f} {ties[1]:11.1f} {ties[2]:11.1f}   {len(joints[2])}", flush=True)
+
+
 def main():
+    if "--once" in sys.argv:
+        return once()
     if "--verse" in sys.argv:
         return verse()
     rng = random.Random(SEED)

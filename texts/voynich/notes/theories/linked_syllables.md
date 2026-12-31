@@ -56,6 +56,22 @@ Link from the last letter of a word to the first of the next, in millibits above
 - (C) Only Sanskrit, which writes its linked sounds, has a link as strong as Currier B.  
 - (U) This does not make it verse: there is no rhyme, and the lines fill the width of the page. It says that a Voynich line is a unit of its own when it is written, as a verse, a list entry or a line enciphered by itself.  
 
+## Chinese spells link like the Voynich, ordinary Chinese does not (user's choice "verse or chant lines", 2026-12-31; probes/across_lines.py --once, --verse)  
+Link from the last sound of a word to the first of the next, millibits above chance. "Pairs once" = every pair of neighbours counted a single time, so repeats cannot make it.  
+| text | inside the line | pairs once | across the line end |  
+|---|---|---|---|  
+| **Voynich A** | 137 | **112** | -10 |  
+| **Voynich B** | 247 | **190** | 10 |  
+| **Chinese spells**: Tang, Min, Cantonese, Hakka, Wu | 401, 352, 318, 260, 229 | **109, 85, 84, 72, 19** | 93, -3, 53, 34, 83 |  
+| Chinese verse, same order | 32, 36, 20, 15, 22 | **3, 1, 4, 2, -1** | 3, 15, 5, 3, 0 |  
+| Sanskrit verse, prose | 520, 380 | **516, 340** | 10, 355 |  
+
+- (C) The spells are the first Chinese text found with a real joining rule. In plain verse nothing is left once each pair counts once.  
+- (C) Reason: the spells write Indian words. A cluster is split over two characters, so the end of the first is chosen to suit the start of the second: Tang -n before d, -t before l (r), Hakka -m before p, 揭囉 kat-la for gra.  
+- (U) So, only if the text is Chinese: joining this strong points to foreign words written in Chinese syllables, or to a Chinese spoken with linked sounds, not to plain prose or verse.  
+- Against: about two thirds of the spells' link is repetition, in the Voynich only a fifth; the spells are short (about 800 to 1,400 different pairs, some lines in two versions); Wu shows little; the link across the line end is small but not gone in four of five.  
+- The Voynich rules are other ones (-y before q-, -r before a-); a match in size is no match in kind.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

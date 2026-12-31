@@ -228,3 +228,8 @@ User: "it's the same sign as four lines above, letter 17 in the alphabet". So @1
 
 - okal ary, okeey ary (twice), oaiin ar ary, otal arar, oteos arar, oteotey rary, otar ar aly, chetar araly, ytedar ary, dar ary. Only sary okoral (f67v2.20) has it in front.  
 - So the 15 side words of f66r are the kind of word that ends things. That fits a list of endings or closing words set out beside the text. (U)  
+
+## f49v, f66r and ring side by side, with 17 (C, 2026-12-31, by eye)  
+- Outer ring: … y 15, c 16, 17, o 1, l 2 …; f66r: f 9, **c 16, 17**, x 6; f49v: o 1, r 4, y 15, **c 16, ɔ**, k 7, s 12, p 9.  
+- The only neighbours all three rows share are **c and the sign after it**: 󿐌 󿑀, 󿐌 󿑀, 󿐌 ɔ. So ɔ at place 17 is likely, only if the f49v row uses the ring's signs. Against: the later hand wrote 5 beside ɔ, and the user's rows read it as 5 󿐛.  
+- With ɔ = 17 the repeated row climbs: 1 4 15 16 17 (1 in 24 for the order of the four signs after o).  
