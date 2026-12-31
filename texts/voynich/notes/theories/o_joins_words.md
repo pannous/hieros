@@ -35,3 +35,13 @@ Source: probes/gallows_frames.py --endings → front_by_ending_before. The table
 - (U) As sounds: -n and -r end in a consonant, -y and -o in a vowel. The o is a helping vowel after a consonant; after a vowel it falls away, or a q comes between the two vowels: …y + q + o…  
 - (C) **-dy goes with -y, not with -n.** Whatever -y is, -dy ends in the same way. Our value ng for -dy (chedy 󿐌󿐏󿐆󿐉󿐗 = Heng) does not fit a rule in which -n (aiin) calls the o; with -y as a vowel -dy would be ni or mi, or one open rhyme.  
 - (U) Against: this rule is about classes of signs. A pure writing habit with two classes of endings would give the same table, and before ch and sh, also consonants, no o is ever written.  
+
+### Does a dialect fit better with y as a vowel? A little better, still none wins (probes/freq_candidates.py --compare-keys → key_compare.out)  
+| key | match | overlap minus shuffled readings |  
+|---|---|---|  
+| present key, final y = nasal ⁿ | 0.850 | -0.010 |  
+| y is an open ending (cheey = HE) | 0.857 | -0.004 |  
+| y is the vowel i (cheey = HEi) | 0.843 | -0.004 |  
+
+- (C) Mean of the 12 old varieties. Both vowel keys come closer to the shuffled control, none gets above it. Best single ones: Dunhuang +0.016 (present key +0.011), Hakka +0.003 (-0.005), the second Min list +0.002 (-0.007).  
+- (C) So the vowel reading costs nothing in the Chinese comparison, and does not decide it. -dy was kept as ng in both keys.  
