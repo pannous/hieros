@@ -16,6 +16,7 @@ only last word ends with m
 - the link from an ending to the next word stops at the line end, and at a drawing inside the line  
 - a dy standing alone 󿐉󿐗 marks a stop in Currier A: 39 % at the line end, 23 % right before a drawing (all words 14 and 5 %); ol, or, ar do not  
 - no rhyme at the line ends, no phrase that runs on over the line break  
+- half of the words that open a paragraph occur only once, inside later lines only 9 %; there 600 words make up 80 % of the text  
 
 # page is a unit  
 each page has a favourite ending, and all its words follow it  
@@ -39,6 +40,7 @@ The signs inside a word are easy to guess, but the next word is not, apart from 
 | 黃帝內經 by sound | 437 | 370 |  
 
 - the halves inside a word form no fixed pairs either (theories/expected_pairs.md)  
+- the 100 commonest words follow each other as by chance once the last sign and the next first sign are held (1.2, chance 1, Chinese 2.6 to 14)  
 
 
 ## The book  

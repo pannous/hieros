@@ -272,7 +272,7 @@ User's choice. Left out: first lines of paragraphs, the first and the last word 
 
 (黃帝內經, 傷寒論; 本草 is shorter, see the .out)  
 
-- (C) The calm core has the size of a stock of **Chinese words of one to three syllables**, not of single syllables: bits, the weight of the 100 commonest and the 600 words that make 80 % all lie between "joined once" and "joined twice".  
+- (C) The calm core has the size of a stock of **Chinese words of one to four syllables**, not of single syllables: bits, the weight of the 100 commonest and the 600 words that make 80 % all lie between "joined once" and "joined twice".  
 - (C) Not solved by the core: words that occur once (64 %) and the missing pairs (4).  
 
 ### Why are the common words free? (2026-12-31, probes/pair_attraction.py --common → pair_attraction_common.out)  
@@ -291,3 +291,32 @@ User's choice. The 100 commonest words inside the lines among themselves, every 
 - (C) So in the Voynich the word itself does not matter for what follows, only its last sign. A common word there has no company of its own, as a real word or syllable has.  
 - What is left at the top: shey qokain 13 (6), or aiin 41 (28), aiin okal 10 (5), chedy qokeey 18 (11).  
 - Way out for a real text: one Voynich spelling stands for many different words, so that their company evens out. Chinese by ear already joins all homonyms of a syllable and still keeps 7.  
+
+### The word after next, and further on (2026-12-31, probes/pair_attraction.py --distant → pair_attraction_distant.out)  
+User's choice "Two words further on". The 100 commonest words, every ordered pair in a line, expected from the words of the same page. Spread 1 = chance; in brackets the same page with its words dealt again.  
+
+| words apart | 1 | 2 | 3 | 4 |  
+|---|---|---|---|---|  
+| **Voynich B** | 10.2 (0.9) | **1.0 (1.0)** | **1.0 (0.9)** | 0.6 (0.7) |  
+| Voynich A (few pairs) | 2.9 (0.7) | 0.6 (0.4) | 0.4 (0.3) | 0.8 (0.1) |  
+| 黃帝內經, syllables | 24.3 (0.9) | 7.7 (1.1) | 3.4 (0.9) | 2.3 (1.1) |  
+| 黃帝內經, words joined once / twice | 7.0 / 4.6 | 2.9 / 3.3 | 1.6 / 2.0 | 1.3 / 1.3 |  
+| 傷寒論, words joined once / twice | 5.2 / 5.7 | 5.5 / 2.9 | 2.5 / 0.7 | 2.4 / 0.9 |  
+
+- (C) **From the second word on nothing is left in the Voynich, not a trace.** Chinese keeps its order over two words at least (by ear kei … jyut 120 times where 13 are expected, so … wai 60 where 13 are).  
+- (C) With the joining rules held, the next word is at chance too (see above). So the order of the common words inside a line tells nothing except which ending meets which opening.  
+
+### Which common words share pages (2026-12-31, probes/pair_attraction.py --pages → pair_attraction_pages.out)  
+User's choice "Words on the same page". Clumping: how unevenly a word is spread over the pages of its section; 1 = evenly. Kept = the page's own share of endings (and openings) is taken as given.  
+
+| | as it stands | ending kept | ending and opening kept | by chance |  
+|---|---|---|---|---|  
+| Voynich A | 1.58 | 1.30 | 1.10 | 0.9 |  
+| **Voynich B** | 1.83 | 1.41 | **1.25** | 0.9 |  
+| 黃帝內經, words joined once | 2.34 | 2.06 | 1.81 | 0.9 |  
+| 傷寒論, words joined once | 1.94 | 1.72 | 1.56 | 0.95 |  
+| 本草, words joined once | 1.43 | 1.43 | 1.31 | 0.9 |  
+
+- (C) **The page does tell something, unlike the order.** In B a part stays when the page's endings and openings are given; it is about as much as in 本草, less than in the other two books.  
+- What gathers most in B: qokeey 27 times on f103r, qokain 26 on f80r and 24 on f111v, qokaiin 13 on f77r, okedy 16 on f108r and 14 on f84v, qol 12 on f75v and f78v.  
+- (C) But the words that go together are **alike in form**: okedy okeedy, okedy qokey, shedy shey, qokedy qokey, qokeedy qokeey. In 黃帝內經 they belong together by meaning: 陰 陽 (jam joeŋ), 寒 熱 (hon jit), 岐伯 曰 (keibaak jyut). A subject would do the second; the first looks like a habit of the page (page_habit.md).  

@@ -5,6 +5,7 @@ import random
 import re
 import sys
 from collections import Counter, defaultdict
+from itertools import combinations
 from pathlib import Path
 from voynich_corpus import stem, tokens
 from bath_homophones import TEXTS
@@ -36,6 +37,8 @@ MERGES = {"as written": [], "q off": [("^q", "")], "o- off (control)": [("^o(?=.
 SINGLES_OUT, COMMON_WORDS, COMMON_LEAST = Path(__file__).with_name("pair_attraction_singles.out"), 500, 10  # written by --singles
 INSIDE_OUT = Path(__file__).with_name("pair_attraction_inside.out")  # written by --inside
 COMMON_OUT, TOP_COMMON = Path(__file__).with_name("pair_attraction_common.out"), 100  # written by --common
+DISTANT_OUT, FAR_REACH = Path(__file__).with_name("pair_attraction_distant.out"), 8  # written by --distant
+PAGES_OUT, PAGE_LEAST, PAGE_EXPECTED, CLASS_MOST = Path(__file__).with_name("pair_attraction_pages.out"), 60, 1, .8  # written by --pages: words a page needs, a word's expected places on it, a word's largest share of its class
 RARE_OUT = Path(__file__).with_name("pair_attraction_rare_free.out")  # written by --rare-free
 STEADY_WORDS, RARE_SPELLINGS = (0, 30, 100, 300), (3, 6, 12, 25)  # so many commonest words keep one spelling, the others have so many
 NUMBERS_OUT = Path(__file__).with_name("pair_attraction_numbers.out")  # written by --numbers
@@ -570,6 +573,124 @@ def common_words():
     COMMON_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
+def sources(least_page=0):
+    """running texts as rows of (page, section, line's words): Voynich A and B, Chinese by ear in syllables and whole words, cut into pages and lines of the same size"""
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    lines = defaultdict(list)
+    for t in toks:
+        lines[t.L, t.I, t.folio, t.line].append(t.word)
+    texts = {f"Voynich {language}": [(folio, section, row) for (kind, section, folio, _), row in lines.items() if kind == language] for language in "AB"}
+    rng = random.Random(SEED)
+    for book in CONTROL_TEXTS:
+        units = by_ear(book)
+        for name in ("syllables", "joined once", "joined twice"):
+            words = units[:len(toks)]
+            texts[f"{book}, {name}"] = [(i // CONTROL_PAGE, i // (CONTROL_PAGE * CONTROL_SECTION), words[i:i + CONTROL_LINE]) for i in range(0, len(words), CONTROL_LINE)]
+            units = joined_words(units, rng)
+    sizes = Counter()
+    for name, rows in texts.items():
+        for page, _, row in rows:
+            sizes[name, page] += len(row)
+    return {name: [r for r in rows if sizes[name, r[0]] >= least_page] for name, rows in texts.items()}
+
+
+def distant():
+    """do common words keep company with the second, third … word after them? Expected from the words of the same page; for the next word the joining rules are kept as well"""
+    rng = random.Random(SEED)
+    out = [f"spread of found against expected among the {TOP_COMMON} commonest words, by distance in the line, other order of the page's words in brackets; 1 = chance", f"{'':28}" + "".join(f"{d:>14}" for d in range(1, FAR_REACH + 1)) + f"{'next, rules kept':>20}"]
+
+    def spread(joints, common):
+        groups = defaultdict(list)
+        for a, b, group in joints:
+            groups[group].append((a, b))
+        expected, found = Counter(), Counter((a, b) for a, b, _ in joints if a in common and b in common)
+        for rows in groups.values():
+            firsts, seconds = (Counter(w for w in side if w in common) for side in zip(*rows))
+            for a, n in firsts.items():
+                for b, m in seconds.items():
+                    expected[a, b] += n * m / len(rows)
+        likely = [p for p, e in expected.items() if e >= MIN_EXPECTED and p[0] != p[1]]
+        strength = {p: (found[p] - expected[p]) / expected[p] ** .5 for p in likely}
+        return sum(z * z for z in strength.values()) / max(len(likely), 1), sorted(((z, p, found[p], expected[p]) for p, z in strength.items()), reverse=True)
+
+    def dealt(joints):
+        groups = defaultdict(list)
+        for a, b, group in joints:
+            groups[group].append((a, b))
+        return [(a, b, g) for g, rows in groups.items() for a, (_, b) in zip(rng.sample([a for a, _ in rows], len(rows)), rows)]
+    for name, texts in sources().items():
+        common = {w for w, _ in Counter(w for _, _, row in texts for w in row).most_common(TOP_COMMON)}
+        cells, listed = [], []
+        for distance in range(1, FAR_REACH + 1):
+            joints = [(a, b, page) for page, _, row in texts for a, b in zip(row, row[distance:])]
+            value, order = spread(joints, common)
+            cells.append(f"{value:6.2f} ({spread(dealt(joints), common)[0]:4.2f})")
+            if distance in (2, 3):
+                listed.append(f"      {distance} on: " + ", ".join(f"{a} … {b} {n}/{e:.0f}" for _, (a, b), n, e in order[:10]) + "   never or seldom: " + ", ".join(f"{a} … {b} {n}/{e:.0f}" for _, (a, b), n, e in order[:-7:-1]))
+        kept = [(a, b, (page, *group_of(a, b, 2))) for page, _, row in texts for a, b in zip(row, row[1:])]
+        out += [f"{name:28}" + "".join(f"{c:>14}" for c in cells) + f"{spread(kept, common)[0]:13.2f} ({spread(dealt(kept), common)[0]:4.2f})", *listed]
+        print("\n".join(out[-3:]), flush=True)
+    DISTANT_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def page_company():
+    """which common words gather on some pages of a section, beyond the page's lean to an ending (and opening), and which gather on the same pages?"""
+    rng = random.Random(SEED)
+    out = [f"{'':28}{'kept':>20}{'words':>7}{'clumping':>10}{'chance':>8}{'pairs':>9}{'chance':>8}   (clumping 1 = spread evenly; pairs = share of word pairs that go together or apart beyond 2 deviations)"]
+
+    def classes(word, level):
+        return (ENDING.search(word)[0], OPENING.match(word)[0])[:level]
+
+    def measure(rows, level, common):
+        """rows (page, section, word) → a word's clumping over pages and the pairs that share them"""
+        whole, page_class, section_word = Counter(), Counter(), Counter()
+        for page, section, w in rows:
+            whole[section, classes(w, level)] += 1
+            page_class[page, section, classes(w, level)] += 1
+            section_word[section, w] += 1
+        here = Counter((page, w) for page, _, w in rows)
+        gaps = {w: {} for w in common}
+        for (page, section, kind), n in page_class.items():
+            for w in common:
+                if classes(w, level) == kind and (share := section_word[section, w] / whole[section, kind]) and share < CLASS_MOST and n * share >= PAGE_EXPECTED:
+                    gaps[w][page] = (here[page, w] - n * share) / (n * share * (1 - share)) ** .5
+        clump = {w: sum(z * z for z in g.values()) / len(g) for w, g in gaps.items() if len(g) >= 8}
+        together = {}
+        for a, b in combinations(sorted(clump), 2):
+            if classes(a, 1) != classes(b, 1) and len(shared := gaps[a].keys() & gaps[b].keys()) >= 15:
+                x, y = ([gaps[w][p] for p in shared] for w in (a, b))
+                size = (sum(v * v for v in x) * sum(v * v for v in y)) ** .5
+                together[a, b] = sum(v * u for v, u in zip(x, y)) / size * len(shared) ** .5
+        return clump, together, here
+    for name, texts in sources(PAGE_LEAST).items():
+        rows = [(page, section, w) for page, section, row in texts for w in row]
+        common = {w for w, _ in Counter(w for _, _, w in rows).most_common(TOP_COMMON)}
+        for level, label in enumerate(("nothing", "ending", "ending, opening")):
+            clump, together, here = measure(rows, level, common)
+            groups = defaultdict(list)
+            for i, (_, section, w) in enumerate(rows):
+                groups[section, classes(w, level)].append(i)
+            stirred = list(rows)
+            for places in groups.values():
+                for i, j in zip(places, rng.sample(places, len(places))):
+                    stirred[i] = (*rows[i][:2], rows[j][2])
+            even, by_chance, _ = measure(stirred, level, common)
+
+            def mean(values):
+                return sum(values) / max(len(values), 1)
+
+            def strong(pairs):
+                return mean([abs(z) > 2 for z in pairs.values()])
+            out.append(f"{name:28}{label:>20}{len(clump):7}{mean(list(clump.values())):10.2f}{mean(list(even.values())):8.2f}{strong(together):9.1%}{strong(by_chance):8.1%}")
+            if level:
+                best = sorted(clump, key=clump.get, reverse=True)[:12]
+                out.append("      gather most: " + ", ".join(f"{w} {clump[w]:.1f} ({', '.join(f'{p} {n}' for (p, x), n in here.most_common() if x == w and n > 2)[:40]})" for w in best))
+                order = sorted(together, key=together.get, reverse=True)
+                out.append("      same pages: " + ", ".join(f"{a} {b} {together[a, b]:+.1f}" for a, b in order[:14]) + "   apart: " + ", ".join(f"{a} {b} {together[a, b]:+.1f}" for a, b in order[:-9:-1]))
+        print("\n".join(out[-7:]), flush=True)
+    PAGES_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
 def freedom():
     """how many spellings must every word or syllable have before its fixed pairs vanish, and what do the word counts look like then?"""
     from ring_dot_vowels import german_words
@@ -634,6 +755,10 @@ def beyond_rules():
 
 
 if __name__ == "__main__":
+    if "--distant" in sys.argv:
+        sys.exit(distant())
+    if "--pages" in sys.argv:
+        sys.exit(page_company())
     if "--inside" in sys.argv:
         sys.exit(inside())
     if "--common" in sys.argv:
