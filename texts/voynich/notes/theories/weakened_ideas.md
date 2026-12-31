@@ -1313,3 +1313,8 @@ Weakened: no common order (12 % of stirred orders as good), no word with the sam
 
 ## @169 in the f66r column (2026-12-31)  
 Weakened: ZL alone reads it; on the scan it is probably a worn o 󿐔. With it the pair "f @169" weakens. Details: f57v_f66r_link.md.  
+
+## -r as old -t and -l as old -k, two separate stops (2026-12-31, night shift)  
+Test and numbers: dunhuang.md → New idea. The size fits (-l + -r 21.6 % of syllables, stops 15 to 21 % in the medical books) and the vowels lean the right way (+0.2), but the next word chooses between l 󿐚 and r 󿐃 (r before a-, l before k-), and neither follows e 󿐆.  
+Revives if: the choice by the next word turns out to be limited to the small words al ar ol or.  
+Not weakened: -l and -r as one merged stop.  

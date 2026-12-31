@@ -48,7 +48,13 @@ Real Chinese written by ear in a foreign alphabet, without tones: the situation 
 - then ol 󿐔󿐚 = 浴 jog and dol 󿐉󿐔󿐚 = 木 (ɦbog, mo), both already our candidates, and okar 󿐔󿐢󿐐󿐃 = 月 gwar  
 - it explains why both letters exist and both are common; it is the "south" option of beliefs.md with -r closed as well  
 - **against:** -r and -l together end 30 % of words, old -t, -k and -p only 14 % of syllables. A related dialect does not cure that, since every Chinese dialect has about this share. So some -r and -l must be something else, for instance 兒 or open syllables  
-- **test to come:** -r words should behave like 一 日 月 八 七 出 說, -l words like 六 國 北 百 浴 藥  
+- **tested 2026-12-31** (probes/sound_shares.py --stops → sound_shares_stops.out, medical books only):  
+  - **The share fits after all, for -l and -r together.** The 14 % above came from texts with the novel. In the medical books -p -t -k are 15 to 21 % (Hakka 20.8, Cantonese 20.9, Dunhuang 18.0, Min 15.8 and 16.3, Tang 14.9). The Voynich has -l 10.9 + -r 10.7 = 21.6 % of the syllables in our cut (30 % of the words).  
+  - Vowels: in Chinese -t follows the vowels of -n and -k those of -ŋ (pairing +0.03 to +0.89 in six varieties). With -r as -t and -l as -k the Voynich gives +0.19 to +0.22 in every part: right direction, small. It rests on -r taking a more often than -l (B 67 against 45 %), and a or o also follows the sign before (small_word_al_ol.md), so it is weak support.  
+  - The balance moves as in real books: -k for every -t 0.7 to 1.8 in Dunhuang readings; -l for every -r 1.2 in A, 2.0 in the baths, 1.0 in the stars, 0.6 in herbal B.  
+  - **Against two separate sounds:** between al and ar, ol and or the next word chooses: r before a-, l before k- (small_word_al_ol.md). -t and -k are part of the word and do not do that.  
+  - **Against stops at all:** -l and -r almost never follow e 󿐆 (under 1 %), while Chinese -t is common after e and i (一 日 七 必 結 節). The words with these vowels would have to be written differently.  
+  - Standing: -r = -t beside -l = -k is weakened; one merged stop written -l or -r by the next sound stays open and now has the right size.  
 
 ## Original spellings as varieties (2026-12-23)  
 User: "rather use original material with unknown phonetics" than reconstructions. So the Tibetan-letter table (Zhou & Xie, 1435 characters, the most-cited spelling each) and the Old-Uyghur-letter table (886 characters) are now varieties D and U in freq_candidates.py, read letter by letter (`letters()`):  

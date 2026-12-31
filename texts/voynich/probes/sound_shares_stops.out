@@ -1,0 +1,43 @@
+shares of the old stop endings, % of all syllables in the medical books, and how their vowels pair with the nasals (> 0 = -t with -n, -k with -ŋ)
+                                 -t     -k     -p     -n     -ŋ     -m   t+k+p  pairing   distances -t:-n  -k:-ŋ  -t:-ŋ  -k:-n
+Min 1604 (IPA)                  7.8    6.2    1.8    7.9   20.4    1.8    15.8    +0.28              0.25   0.21   0.43   0.31
+Min today (Tâi-lô)              9.3    5.9    1.1   10.3   10.6    3.8    16.3    +0.78              0.16   0.15   0.56   0.54
+Tang (IPA)                      7.0    6.2    1.7   10.7   12.7    3.9    14.9    +0.89              0.26   0.41   0.82   0.75
+Cantonese (jyutping)            9.7    9.7    1.6   10.6   15.9    3.7    20.9    +0.12              0.18   0.35   0.46   0.19
+Hakka (IPA)                    12.6    6.4    1.8   13.6   13.0    3.9    20.8    +0.76              0.30   0.25   0.70   0.61
+Dunhuang, Tibetan letters       8.0    8.6    1.4    9.8   15.0    3.8    18.0    +0.03              0.12   0.37   0.31   0.21
+
+Voynich words: share of the endings after a, o, e, and the same pairing with -r as -t, -l as -k, -iin as -n, -dy as -ŋ
+                                 -r     -l   -iin    -dy     -m          pairing   distances -r:-iin -l:-dy -r:-dy -l:-iin
+A                              14.8   17.8   14.8    3.9    2.7            +0.22              0.61   0.19   0.31   0.72
+B                              11.8   12.9   16.7   19.6    2.2            +0.22              0.30   0.88   0.88   0.53
+B baths                         8.6   17.4   13.5   26.1    0.9            +0.22              0.39   0.99   0.99   0.61
+B stars                        11.6   11.9   19.2   17.1    2.6            +0.19              0.27   0.85   0.85   0.45
+B herbal                       14.5    8.8   14.6   17.8    3.2            +0.20              0.29   0.75   0.75   0.49
+
+vowel sign before each ending, %
+  A         -r a 32 o 68 e 0; -l a 21 o 79 e 0; -iin a 92 o 8 e 0; -dy a 1 o 93 e 5; -m a 63 o 36 e 1
+  B         -r a 67 o 32 e 0; -l a 45 o 55 e 0; -iin a 98 o 2 e 0; -dy a 0 o 12 e 88; -m a 91 o 9 e 0
+  B baths   -r a 58 o 42 e 0; -l a 35 o 65 e 0; -iin a 96 o 4 e 0; -dy a 0 o 1 e 99; -m a 81 o 19 e 0
+  B stars   -r a 71 o 29 e 0; -l a 52 o 48 e 0; -iin a 98 o 2 e 0; -dy a 0 o 15 e 85; -m a 90 o 10 e 0
+  B herbal  -r a 70 o 30 e 0; -l a 50 o 50 e 0; -iin a 99 o 1 e 0; -dy a 0 o 24 e 75; -m a 98 o 2 e 0
+
+-k for every -t, by pieces of 6000 characters: lowest, middle, highest; and the characters that carry them
+  Min 1604 (IPA)              黃帝內經   0.52  0.76  1.41  -k 則足六逆絡色復腹  -t 不熱出日得骨發必
+  Min 1604 (IPA)              傷寒論    0.52  0.65  0.72  -k 服則六若逆腹復足  -t 不發熱日出七必得
+  Min 1604 (IPA)              本草     1.38  1.50  1.50  -k 谷毒服澤目腹逆積  -t 熱不殺結骨出實疾
+  Min today (Tâi-lô)          黃帝內經   0.48  0.62  0.97  -k 則足得六逆色復腹  -t 不曰熱血出一日骨
+  Min today (Tâi-lô)          傷寒論    0.44  0.55  0.63  -k 服則六得逆惡腹復  -t 不一發熱日出七必
+  Min today (Tâi-lô)          本草     0.98  0.98  0.98  -k 谷服澤目惡腹石逆  -t 一熱不血殺結骨食
+  Tang (IPA)                  黃帝內經   0.43  0.94  1.58  -k 則脈伯得逆絡色各  -t 曰熱血一日骨厥發
+  Tang (IPA)                  傷寒論    0.48  0.59  1.07  -k 脈則欲得藥逆白弱  -t 一發熱日七必曰八
+  Tang (IPA)                  本草     0.91  1.12  1.12  -k 毒澤益石白逆百赤  -t 一熱血結骨實節疾
+  Cantonese (jyutping)        黃帝內經   0.75  0.95  1.36  -k 則脈伯足得六肉逆  -t 不曰熱血出一日骨
+  Cantonese (jyutping)        傷寒論    0.80  0.91  1.09  -k 脈服則六若欲得藥  -t 不一發熱日出七必
+  Cantonese (jyutping)        本草     1.39  1.47  1.47  -k 谷毒服澤益目惡腹  -t 一熱不血殺結骨咳
+  Hakka (IPA)                 黃帝內經   0.33  0.46  0.63  -k 脈伯足六肉逆絡復  -t 不曰則熱血出一日
+  Hakka (IPA)                 傷寒論    0.55  0.60  0.72  -k 脈服六若欲藥逆炙  -t 不一發熱日則出七
+  Hakka (IPA)                 本草     0.68  0.79  0.79  -k 谷毒服目腹石白逆  -t 一熱不澤益血殺積
+  Dunhuang, Tibetan letters   黃帝內經   0.72  1.05  1.65  -k 則伯足得六肉逆色  -t 曰熱血出一日骨厥
+  Dunhuang, Tibetan letters   傷寒論    0.84  0.94  1.17  -k 服則六若欲得藥逆  -t 一發熱日出七曰八
+  Dunhuang, Tibetan letters   本草     1.35  1.81  1.81  -k 谷毒服益目惡石白  -t 一熱血殺骨出實節
