@@ -56,6 +56,7 @@ Four short lines, mostly in Latin letters, in a Latin and German mix. Some lette
 - **The ending of a word influences the start of the next one**, more than in any natural text we compared, but only inside a line. After -y comes qo-, after -n and -r comes o-, after -l often nothing. It is a strong habit, not a law.  
 - qo-, o-, y- and no front mark before the same stem count as forms of one word. Labels like o- and almost never take qo-.  
 - **Otherwise neighbouring words hardly know each other**, about as little as whole Latin words. Words often repeat right away; longer phrases almost never come back.  
+- Neighbouring words form almost no fixed pairs beyond the joining rules: 10, against 198 to 495 in three Chinese books written by sound (theories/expected_pairs.md).  
 - p and f are mostly ornamental openers of paragraphs and look like one letter in two forms.  
 - Spaces after -r, -s, -l, -o are unreliable; after -y and -n they are firm.  
 - Rare signs are mostly variants of common ones: b u g of y, x v of s.  
