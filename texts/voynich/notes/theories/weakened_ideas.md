@@ -1324,3 +1324,6 @@ In Currier B a quarter of all words end in -dy, 之 is at most 3 % of the charac
 
 ## Chinese words of two syllables written as two Voynich words (2026-12-31)  
 Weakened: beyond the joining rules 10 bound pairs (0.2 % of the joints), Chinese by ear judged the same way 376 (12.6 %). Loose spelling does not change it. Left: shey qokain. Details: expected_pairs.md.  
+
+## Chinese two-syllable words inside one Voynich word (2026-12-31)  
+Weakened for words cut after l, r, y: 1 bound pair beyond the joining rules against 8 to 31 among neighbouring syllables of three Chinese books. Details: expected_pairs.md.  

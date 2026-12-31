@@ -19,7 +19,7 @@ STIRS, BOUND_LEAST, BOUND_Z, SHOWN_BOUND = 200, 5, 4, 25
 OPENING = re.compile(r"qo|ch|sh|.")
 ENDING = re.compile(r"(e*d?y|a?i*[nrlm]|o[lr]?|s|.)$")
 SAME_LETTER = ((r"^q?o(?=[kt])", "o"), ("t", "k"), ("sh", "ch"), ("e+", "e"), ("i+", "i"))  # loosely: spellings that share their neighbours count as one
-CONTROL_TEXT, CONTROL_PAGE, CONTROL_LINE = "黃帝內經", 180, 9  # characters on a page and in a line
+CONTROL_TEXTS, CONTROL_PAGE, CONTROL_LINE = ("黃帝內經", "傷寒論", "本草"), 180, 9  # characters on a page and in a line
 CONTROL_SECTION = 20  # pages
 BEYOND_OUT = Path(__file__).with_name("pair_attraction_beyond_rules.out")  # written by --beyond-rules
 
@@ -130,18 +130,22 @@ def group_of(first, second, strictness):
     return (first[-1], OPENING.match(second)[0], ENDING.search(second)[0])[:strictness]
 
 
+def by_ear(text, limit=None, dialect="Cantonese"):
+    """syllables of a Chinese book as a European ear hears them"""
+    sounds = dialects()[dialect]
+    return [heard(sounds[c]) if sounds.get(c) else c for c in body(TEXTS[text]) if "\u4e00" <= c <= "\u9fff"][:limit]
+
+
 def beyond_rules():
     """pairs of neighbours beyond the joining rules, redealt inside one section with more and more of the joint held fixed; Chinese by ear judged the same way"""
     rng, out = random.Random(SEED), []
     toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
     beside = [(a, b) for a, b in zip(toks, toks[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap]
-    text = [c for c in body(TEXTS[CONTROL_TEXT]) if "\u4e00" <= c <= "\u9fff"][:len(toks)]
-    sounds = dialects()["Cantonese"]
-    heard_text = [heard(sounds[c]) if sounds.get(c) else c for c in text]
-    chinese_joints = [(a, b, i // (CONTROL_PAGE * CONTROL_SECTION)) for i, (a, b) in enumerate(zip(heard_text, heard_text[1:])) if (i + 1) % CONTROL_LINE]
     sources = {"Voynich, as written": [(a.word, b.word, a.I + a.L) for a, b in beside],
-               "Voynich, loosely spelled (qo- o-, k t, ch sh, e ee, i ii alike)": [(loose(a.word), loose(b.word), a.I + a.L) for a, b in beside],
-               f"{CONTROL_TEXT} by ear, Cantonese": chinese_joints}
+               "Voynich, loosely spelled (qo- o-, k t, ch sh, e ee, i ii alike)": [(loose(a.word), loose(b.word), a.I + a.L) for a, b in beside]}
+    for book in CONTROL_TEXTS:
+        units = by_ear(book, len(toks))
+        sources[f"{book} by ear, Cantonese"] = [(a, b, i // (CONTROL_PAGE * CONTROL_SECTION)) for i, (a, b) in enumerate(zip(units, units[1:])) if (i + 1) % CONTROL_LINE]
     for name, plain in sources.items():
         for strictness, kept in ((0, "section"), (2, "section, last sign, next opening"), (3, "section, last sign, next opening and ending")):
             joints = [(a, b, (section, *group_of(a, b, strictness))) for a, b, section in plain]

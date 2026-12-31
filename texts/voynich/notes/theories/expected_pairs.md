@@ -45,5 +45,19 @@ User's choice "Two-syllable words". Source: probes/pair_attraction.py --beyond-r
 - (C) qol chedy, qotal chedy, qotal shedy (section 2) are the joining rule -l → -edy, no terms.  
 - (C) What stays: **shey qokain 󿐊󿐏󿐆󿐗 󿐝󿐔󿐢󿐐󿐀󿐁** 17 times, 6.5 expected, turned round 6. The words around it change every time (before it 17 times something else; after it chedy three times).  
 - (C) Small: **qotchy qokchy** 󿐝󿐔󿐣󿐌󿐏󿐗 󿐝󿐔󿐢󿐌󿐏󿐗 5 (0.8), **otedy okedy** 󿐔󿐣󿐆󿐉󿐗 󿐔󿐢󿐆󿐉󿐗 5 (1.1): the same word with t and then with k (t_or_k.md).  
-- Limits: one Chinese book, and one full of dialogue formulas (歧伯曰, 黃帝曰); the terms 太陰 太陽 陽明 are left among the bound pairs without them.  
+- (C) Not the fault of one book: beyond last sign and next opening 傷寒論 has 495 bound pairs (20.7 %), 本草 198 (19.7 %) though it is less than half as long. 黃帝內經 with its set phrases is the lowest.  
 - (U) If the text is Chinese, its two-syllable words must stand inside one written word, or the spelling is so free that pairs do not come back.  
+
+### Inside one word (2026-12-31, probes/piece_freedom.py --chinese → piece_freedom_chinese.out)  
+Voynich words cut after l, r, y (front mark off), the halves against neighbouring syllables of Chinese books by ear, 2,431 pairs each, drawn at random.  
+
+| | bound pairs, join kept | bound pairs, dealt freely |  
+|---|---|---|  
+| Voynich halves | 1 (0.2 %) | 11 (3.8 %) |  
+| 黃帝內經 | 8 (2.1 %) | 16 (4.4 %) |  
+| 傷寒論 | 13 (3.1 %) | 38 (11.3 %) |  
+| 本草 | 31 (9.4 %) | 54 (25.5 %) |  
+
+- (C) The halves do not bind either; what they have is mostly the joining rules (kal+y, kol+dy, ar+al).  
+- The Chinese numbers are the least one would expect: they come from any neighbours, real two-syllable words bind more.  
+- (U) So the way out "the pairs are inside the word" is closed for this cut. Left for plain Chinese: another cut, or a spelling so free that no pair looks the same twice.  

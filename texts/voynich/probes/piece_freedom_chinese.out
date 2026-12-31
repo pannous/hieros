@@ -1,0 +1,16 @@
+Voynich halves                       2431    376 first /   354 second halves  MI 2.602  H(second) 6.13  join kept: net +0.022 =  0.4%   plain re-deal: net +0.204 =  3.3%
+                             commonest: kal+y 39  dal+y 28  kal+dy 20  al+y 19  tal+y 19  dal+dy 18  ar+y 18  dar+y 18  kol+dy 17  ar+al 16
+          bound pairs, join kept: 1 (chance 0.1), 0.2% of all; py+daiin 6/1.5
+          bound pairs, plain: 11 (chance 0.3), 3.8% of all; py+daiin 6/0.2  sor+aiin 8/0.7  ar+al 16/3.7  tar+ar 7/1.1  ar+ody 11/2.3  kol+dy 17/5.6  pol+chedy 7/1.2  kal+y 39/18.9  dy+ky 5/0.8  sol+chedy 6/1.2  dar+am 7/1.7
+黃帝內經, neighbours                     2431    301 first /   292 second halves  MI 3.566  H(second) 7.11  join kept: net +0.177 =  2.5%   plain re-deal: net +0.232 =  3.3%
+                             commonest: kei+baak 12  dai+jyut 11  baak+jyut 9  siu+jam 9  jaa+kei 8  taai+joeŋ 7  zi+zi 7  zi+kei 7  siŋ+zak 7  jam+joeŋ 7
+          bound pairs, join kept: 8 (chance 0.0), 2.1% of all; dai+jyut 11/1.2  siŋ+zak 7/1.0  siu+jam 9/2.2  baak+jyut 9/2.1  taai+joeŋ 7/1.3  kei+baak 12/4.3  taai+jam 6/1.2  ŋ+coŋ 5/1.2
+          bound pairs, plain: 16 (chance 0.3), 4.4% of all; woŋ+dai 6/0.1  dai+jyut 11/0.3  baak+jyut 9/0.3  ŋ+coŋ 5/0.1  kei+baak 12/0.5  siu+jam 9/0.5  taai+joeŋ 7/0.4  siŋ+zak 7/0.4  taai+jam 6/0.3  siu+joeŋ 6/0.4  jam+joeŋ 7/0.6  bat+zuk 5/0.3
+傷寒論, neighbours                      2431    267 first /   283 second halves  MI 3.817  H(second) 7.16  join kept: net +0.375 =  5.2%   plain re-deal: net +0.572 =  8.0%
+                             commonest: hon+ceot 15  kam+cou 14  mei+ji 13  toŋ+zyu 12  kwai+zi 12  soeŋ+hon 12  haa+zi 11  jat+siŋ 11  zi+ji 11  zyu+zi 10
+          bound pairs, join kept: 13 (chance 0.0), 3.1% of all; miŋ+jyut 6/0.6  soeŋ+hon 12/3.1  sau+zuk 6/0.9  faat+jit 6/1.0  saaŋ+koeŋ 8/2.1  kon+koeŋ 5/0.9  zoek+joek 6/1.2  mei+ji 13/4.7  kwai+zi 12/4.7  toŋ+zyu 12/4.8  hon+ceot 15/9.3  bat+ho 5/1.3
+          bound pairs, plain: 38 (chance 0.2), 11.3% of all; kam+cou 14/0.1  sau+zuk 6/0.0  zoek+joek 6/0.1  kon+koeŋ 5/0.0  saaŋ+koeŋ 8/0.1  se+sam 5/0.0  hon+ceot 15/0.4  miŋ+jyut 6/0.1  toŋ+foŋ 8/0.2  heoi+pei 6/0.1  bat+naŋ 5/0.1  toŋ+zyu 12/0.6
+本草, neighbours                       2431    276 first /   272 second halves  MI 4.151  H(second) 6.99  join kept: net +0.517 =  7.4%   plain re-deal: net +1.090 = 15.6%
+                             commonest: zyu+zi 60  jat+miŋ 48  mei+fu 26  piŋ+zyu 24  hiŋ+san 23  cyun+kuk 22  kau+fuk 22  hon+zyu 21  hon+jit 19  saaŋ+cyun 18
+          bound pairs, join kept: 31 (chance 0.0), 9.4% of all; kaai+sou 5/0.3  saaŋ+saan 18/3.6  mei+kam 16/4.2  mei+san 11/1.8  hiŋ+san 23/6.7  bou+zuŋ 8/1.2  piŋ+zyu 24/10.3  zyu+zi 60/46.1  ci+zaak 8/1.2  jat+miŋ 48/42.1  mei+haam 10/2.3  cyun+zaak 7/1.1
+          bound pairs, plain: 54 (chance 0.3), 25.5% of all; kaai+sou 5/0.0  jin+nin 7/0.0  jat+miŋ 48/1.4  kau+fuk 22/0.4  saan+kuk 18/0.3  ku+duk 14/0.2  kat+jik 7/0.1  hiŋ+san 23/0.5  cyun+kuk 22/0.5  zyu+zi 60/4.1  saaŋ+cyun 18/0.5  heoi+leoi 5/0.0

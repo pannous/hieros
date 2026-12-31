@@ -9,9 +9,11 @@ itself may carry the rule) and the same on word types, since a few words rule th
 import math
 import random
 import re
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from pair_attraction import CONTROL_TEXTS, by_ear, joints_beyond
 from voynich_corpus import split_prefix, tokens
 
 UNIT = re.compile(r"ch|sh|e+|i*n|i+|.")
@@ -151,7 +153,23 @@ def report(name, pairs, rng):
     print(f"{'':28} commonest: " + "  ".join(f"{a}+{b} {c}" for (a, b), c in Counter(pairs).most_common(10)))
 
 
+def against_chinese():
+    """the two halves of a Voynich word against neighbouring syllables of Chinese books by ear, drawn at random, equally many"""
+    rng = random.Random(SEED)
+    voynich = voynich_halves()
+    sources = {"Voynich halves": voynich} | {f"{book}, neighbours": list(zip(units := by_ear(book), units[1:])) for book in CONTROL_TEXTS}
+    for name, pairs in sources.items():
+        sample = rng.sample(pairs, min(len(voynich), len(pairs)))
+        report(name, sample, rng)
+        for label, group in (("join kept", lambda a, b: (a[-1], b[0])), ("plain", lambda a, b: 0)):
+            bound, chance = joints_beyond([(a, b, group(a, b)) for a, b in sample], rng)
+            print(f"{'':10}bound pairs, {label}: {len(bound)} (chance {chance:.1f}), {sum(r[2] - r[3] for r in bound) / len(sample):.1%} of all; " + "  ".join(f"{a}+{b} {n}/{e:.1f}" for _, (a, b), n, e in bound[:12]))
+
+
 def main():
+    if "--chinese" in sys.argv:
+        against_chinese()
+        return
     rng = random.Random(SEED)
     voynich, latin = voynich_halves(), latin_halves()
     n = min(len(voynich), len(latin))
