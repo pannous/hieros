@@ -313,3 +313,12 @@ Per 1,000 words all four together: baths 50.9, stars 42.7, other B 56.7, Currier
 - Single signs outside f57v 1,319: f66r 35, f49v 33, Rosettes 28, f76r 26, f116r 25. x alone 4 (f66r 3), @172 1 (f66r).  
 - Details: theories/f57v_f66r_link.md.  
 - f49v column: 26 signs on 26 text lines, three rounds opening o r y c @140; f66r column in f49v order 2 steps, chance 2.4.  
+
+## Loops in the running text and the labels (2026-12-31, probes/weight_ring.py loops → weight_ring_loops.out)  
+Searched: the first and the last signs of the lines on every page, of the words in every line, of the labels; any period from 3 to 17, against the same row stirred. The two known loops (f57v, f49v) are found.  
+- (C) No new loop of several signs. Rows below 1 % chance: 21 of 2,659, about 27 expected.  
+- (C) **f78v 󿐝󿐔- every third line.** The text lines 5, 8, 11, 14, 17, 20, 23, 26 open with qo- 󿐝󿐔, eight lines running, straight over the paragraph break before line 20. Of the page's 32 lines only line 3 does so besides. ZL and v101 agree. Openings: qor, qokedy, qol, qolkeshdy, qol, qofcheol, qol, qokaiin.  
+- (C) **f76r goes the same way:** text lines 16, 19, 22, 25, 28, 31 (every third), before that 4, 6, 8, 10, 12 (every second). Counted without the single margin signs.  
+- (C) By chance, qo- lines dealt again on every page, never two running where the page has none: a run as long as on f78v somewhere in the book 3.8 %, a second page as long as f76r 4.6 %.  
+- (C) Every second line is common elsewhere (f83v, f84v, f77r), as neighbouring lines avoid the same opening.  
+- (U) A rhythm of three, or only the known wish to change the opening on pages where a third of the lines have qo-. Both pages are in the same hand and quire (hand 2, quire 13).  

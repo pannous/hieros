@@ -7,10 +7,14 @@ so only the order can carry evidence.
 f76r edge signs), read with the ring places, against famous number rows, equal steps and rounds; each against the same row stirred.
 "end" (user's question, 2026-12-31): what makes the last five signs of the f49v column, d y c k y, special, and does a margin sign say
 anything about its text line (word count, signs, first sign, likeness of lines with the same margin sign)?
-usage: PYTHONPATH=. python3 weight_ring.py [rows|end] > weight_ring[_rows].out"""
+"loops": does any other row (first or last signs of lines, words, labels) go round with a fixed period?
+usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops] > weight_ring[_rows].out"""
 import random
+import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
+
+from voynich_corpus import tokens
 
 RING = [1, 5, 2, 4, 8, 3, 13, 16, 9, 12, 15, 2, 7, 6, 2, 4, 14]   # aiin left out
 DOUBLING, TRIPLING, PARTIAL_SUMS = (1, 2, 4, 8, 16), (1, 3, 9), (1, 3, 7, 15)
@@ -40,6 +44,11 @@ TESTS = {"doubling 1 2 4 8 16 in order": lambda v: in_order(v, DOUBLING),
 FAMOUS = {"doubling 1 2 4 8 16": DOUBLING, "tripling 1 3 9": TRIPLING, "Fibonacci 1 2 3 5 8 13": (1, 2, 3, 5, 8, 13), "squares 1 4 9 16": (1, 4, 9, 16),
           "triangles 1 3 6 10 15": (1, 3, 6, 10, 15), "odd 1 3 5 7 9": (1, 3, 5, 7, 9), "primes 2 3 5 7 11": (2, 3, 5, 7, 11)}
 PLACES = 17
+PERIODS = range(3, 18)
+SHORTEST = 9
+LOOP_SHUFFLES = 2000
+LOOPS_SHOWN = 30
+UNIT = re.compile(r"ch|sh|qo|.")
 CLOSE = 5  # the first four of a row within this many neighbours
 F76R_SIGNS = "s d q o l k r s".split()  # beside the text lines 4 to 37; the ninth and last, s, follows the first eight
 ROUND = "p o r y c @140; k s".split()  # the loop read from the f49v column, f and p taken as one sign as at ring place 9
@@ -140,7 +149,84 @@ def end():
           f"of pairs of the common signs {sorted(others)}; both a weight or a full sum: {sum(set(p) <= full | weights for p in drawn) / len(drawn):.1%}")
 
 
+def best_period(row):
+    """(excess over chance, period, signs equal to the one a period earlier, places) of the best period"""
+    share = sum((row.count(x) / len(row)) ** 2 for x in set(row))
+    fits = []
+    for period in PERIODS:
+        places = len(row) - period
+        if places >= period:
+            same = sum(row[i] == row[i + period] for i in range(places))
+            fits.append(((same - share * places) / (places * share * (1 - share) + 1e-9) ** 0.5, period, same, places))
+    return max(fits, default=(0, 0, 0, 0))
+
+
+def loops():
+    """does any other row of the book go round like the f49v column? first and last signs of the lines, of the words in a line, of the labels"""
+    rng, rows_of = random.Random(SEED), defaultdict(list)
+    for t in tokens():
+        signs = UNIT.findall(t.word) if t.word.isalpha() else []
+        if not signs:
+            continue
+        kind = "text" if t.locus_type[0] == "P" else "labels"
+        if kind == "labels" or t.line_pos in ("first", "only"):
+            rows_of[t.folio, f"{kind}: first signs"].append(signs[0])
+        if kind == "labels" or t.line_pos in ("last", "only"):
+            rows_of[t.folio, f"{kind}: last signs"].append(signs[-1])
+        if kind == "text":
+            rows_of[f"{t.folio}.{t.line}", "words of one line: first signs"].append(signs[0])
+    rows_of["f49v", "margin column"] = "p o r y c @140; k s p o r y c @140; s p o r y c @140; d y c k y".split()
+    found, tried = [], Counter()
+    for (place, kind), row in rows_of.items():
+        if len(row) < SHORTEST or len(set(row)) < 3:
+            continue
+        tried[kind] += 1
+        best = best_period(row)
+        chance = sum(best_period(rng.sample(row, len(row)))[0] >= best[0] for _ in range(LOOP_SHUFFLES)) / LOOP_SHUFFLES
+        found.append((chance, place, kind, best, row))
+    for kind, n in tried.items():
+        print(f"{kind:32} {n:5} rows, chance below 1 %: {sum(f[0] < .01 and f[2] == kind for f in found):3} ({n / 100:.1f} expected)")
+    for chance, place, kind, (_, period, same, places), row in sorted(found, key=lambda f: (f[0], -f[3][0]))[:LOOPS_SHOWN]:
+        print(f"{chance:.4f} {place:9} {kind:31} period {period:2}, {same} of {places} the same: {' '.join(row)}")
+
+
+def steady_steps(places):
+    """(times in a row, step) of the longest run of equal distances"""
+    steps = [b - a for a, b in zip(places, places[1:])]
+    best, length = (0, 0), 0
+    for i, step in enumerate(steps):
+        length = length + 1 if i and steps[i - 1] == step else 1
+        best = max(best, (length, step))
+    return best
+
+
+def steady_qo_lines():
+    """pages whose qo- lines come at one steady distance; control: as many qo- lines dealt over the same page, never two running where the page has none"""
+    rng, opens = random.Random(SEED), defaultdict(dict)
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.line_pos in ("first", "only"):
+            opens[t.folio][t.line] = t.word
+    pages = {}
+    for folio, lines in opens.items():
+        pages[folio] = ([i for i, word in enumerate(lines.values(), 1) if word.startswith("qo")], len(lines))
+    found = sorted(((steady_steps(at), folio) for folio, (at, _) in pages.items()), reverse=True)
+
+    def dealt(at, lines):
+        if any(b - a == 1 for a, b in zip(at, at[1:])):
+            return sorted(rng.sample(range(1, lines + 1), len(at)))
+        return [x + i for i, x in enumerate(sorted(rng.sample(range(1, lines - len(at) + 2), len(at))))]
+    longest = [sorted((steady_steps(dealt(*page))[0] for page in pages.values()), reverse=True)[:2] for _ in range(LOOP_SHUFFLES)]
+    print(f"\nsteady distance between lines that open with qo-: longest on one page in the dealt book {found[0][0][0]} or more: {sum(x[0] >= found[0][0][0] for x in longest) / LOOP_SHUFFLES:.2%}; "
+          f"second page {found[1][0][0]} or more: {sum(x[1] >= found[1][0][0] for x in longest) / LOOP_SHUFFLES:.1%}")
+    for (times, step), folio in found[:6]:
+        at = pages[folio][0]
+        print(f"  {folio:7} step {step}, {times} times running; qo- lines {at} of {pages[folio][1]}: {' '.join(word for word in opens[folio].values() if word.startswith('qo'))}")
+
+
 def main():
+    if "loops" in sys.argv:
+        loops()
+        return steady_qo_lines()
     if "end" in sys.argv:
         return end()
     if "rows" in sys.argv:

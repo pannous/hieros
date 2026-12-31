@@ -1,0 +1,44 @@
+text: first signs                  178 rows, chance below 1 %:   4 (1.8 expected)
+words of one line: first signs    2197 rows, chance below 1 %:  13 (22.0 expected)
+text: last signs                   180 rows, chance below 1 %:   2 (1.8 expected)
+labels: first signs                 51 rows, chance below 1 %:   1 (0.5 expected)
+labels: last signs                  53 rows, chance below 1 %:   1 (0.5 expected)
+margin column                        1 rows, chance below 1 %:   1 (0.0 expected)
+0.0000 f57v      labels: last signs              period 13, 52 of 166 the same: l v l y s s r s o d s l g s y o f o m sh l r l y s y r y y s y y a r n l y v r y m r l l d o l l y s o k r s n o l d r v x k m f t r y I o l d r v x k m f t r y c o l d r v x k m p t r y c o l d r v x k m p t r y c n y y s o d d l o l r f s s y n k y x l o r ch r l n n l o v o v l r m n d c f s y l k x l r r o r a t l s d y r r l y y x s l g y l y y r y r r
+0.0000 f57v      labels: first signs             period 13, 50 of 166 the same: d v s y s v a o o d s l g s o d f o r sh o s d y s y d o d d o p a r o d k v r o d qo o o d o l sh d d o k sh s a o l d r v x k m f t r y I o l d r v x k m f t r y c o l d r v x k m p t r y c o l d r v x k m p t r y c d o o sh o d o l o l d y a s y ch k e x d v t ch k d d a o d v o v l r m a d c f s y l k x l r a o r a t l s d y d t o sh o x s l o o o o a a o o o
+0.0000 f78v      text: first signs               period  3, 13 of 28 the same: o qo o qo e o qo y d qo sh d qo ch l qo ch l qo ch o qo y t qo l o l s s l
+0.0000 f66v      text: last signs                period  5, 6 of 8 the same: m y y l l m y y l g c y y
+0.0005 f104r.23  words of one line: first signs  period  4, 6 of 9 the same: o sh ch k o l ch k o a ch k a
+0.0010 f49v      margin column                   period  7, 8 of 19 the same: p o r y c @140; k s p o r y c @140; s p o r y c @140; d y c k y
+0.0020 f107r.2   words of one line: first signs  period  4, 4 of 9 the same: d qo a sh o qo a ch o qo ch q l
+0.0020 f28v.2    words of one line: first signs  period  3, 4 of 7 the same: y qo ch d qo ch t qo ch o
+0.0050 f79v      text: last signs                period 16, 14 of 26 the same: l y m y m m y l l y m y r y n y m y m y r n y l l y y y y y n r l y n y y g y l n l
+0.0055 f102r1    text: first signs               period  4, 6 of 9 the same: p d y d p d y d t d o d y
+0.0060 f67r1.1   words of one line: first signs  period  4, 3 of 5 the same: t sh e o y sh e o a
+0.0060 f75r.22   words of one line: first signs  period  4, 3 of 5 the same: o sh qo ch o sh k ch s
+0.0060 f108r.17  words of one line: first signs  period  3, 4 of 7 the same: f o ch qo o ch l o ch t
+0.0065 f80v.11   words of one line: first signs  period  4, 3 of 5 the same: t sh qo o r sh qo ch r
+0.0080 f106v     text: first signs               period 17, 9 of 30 the same: f d y y t d s o t y t y o s k s s p d p y t o s s t o p y o sh p ch p sh s p o qo k o p ch c y y d
+0.0080 f114r.30  words of one line: first signs  period  7, 4 of 7 the same: y ch o l a o qo y o o qo a o r
+0.0085 f75r.27   words of one line: first signs  period  3, 4 of 8 the same: p sh qo p sh o d o o d r
+0.0090 f39v.12   words of one line: first signs  period  4, 4 of 5 the same: p a o ch o a o ch o
+0.0090 f28r      text: first signs               period  3, 3 of 6 the same: p o qo ch o qo sh o y
+0.0095 f33r.2    words of one line: first signs  period  3, 5 of 7 the same: y qo ch o qo o o qo o o
+0.0095 f85r1.17  words of one line: first signs  period  5, 3 of 5 the same: p sh o sh c d sh o sh a
+0.0095 f81v.2    words of one line: first signs  period  4, 4 of 8 the same: qo o k o s o k o a o r d
+0.0105 f103r.21  words of one line: first signs  period  3, 4 of 9 the same: p s d o qo ch o qo p o qo l
+0.0105 f116r.49  words of one line: first signs  period  3, 4 of 9 the same: s sh qo o ch qo o ch qo a o l
+0.0105 f39r.12   words of one line: first signs  period  3, 4 of 8 the same: t ch s a o ch a o ch a d
+0.0110 f111v.50  words of one line: first signs  period  3, 5 of 9 the same: sh qo o ch qo o ch a o l o o
+0.0110 f39v.1    words of one line: first signs  period  5, 3 of 7 the same: p ch f o a sh o k o a d o
+0.0115 f88r      text: first signs               period  8, 4 of 8 the same: d r o qo y k d d t y p qo y k y d
+0.0115 f31v.8    words of one line: first signs  period  3, 4 of 8 the same: y ch k y ch o r ch o l o
+0.0115 f104v.37  words of one line: first signs  period  5, 3 of 8 the same: p y ch sh k s o a sh qo s a a
+
+steady distance between lines that open with qo-: longest on one page in the dealt book 7 or more: 3.75%; second page 5 or more: 4.6%
+  f78v    step 3, 7 times running; qo- lines [3, 5, 8, 11, 14, 17, 20, 23, 26] of 32: qokedy qor qokedy qol qolkeshdy qol qofcheol qol qokaiin
+  f76r    step 3, 5 times running; qo- lines [4, 6, 8, 10, 12, 16, 19, 22, 25, 28, 31, 47] of 47: qokedy qoaiin qotedshedy qokeedy qotes qokchsdy qoloin qokar qokedy qokal qolchey qokaiin
+  f83v    step 2, 5 times running; qo- lines [3, 5, 7, 11, 13, 15, 17, 19, 21, 26, 28, 30] of 31: qotain qokal qokeey qol qokaiin qokain qolchedy qokeed qol qol qokaiin qol
+  f84v    step 2, 4 times running; qo- lines [5, 8, 10, 12, 15, 17, 23, 25, 30, 32, 34, 36, 38] of 51: qokeey qokedy qoteed qokees qokshedy qokeey qokeey qokain qokey qokedy qokain qokey qokchey
+  f77r    step 2, 4 times running; qo- lines [3, 5, 7, 9, 11, 12, 14, 18, 22, 23, 24, 26, 34, 37] of 40: qoteedy qokeedy qokeedy qoteedy qokeedy qotain qoteedy qoteedy qokaiin qokain qor qokaiin qokeedy qokaiin
+  f84r    step 3, 3 times running; qo- lines [3, 7, 9, 10, 14, 17, 20, 23, 25, 28, 31] of 34: qokeey qokey qokaiin qotchsdy qotol qokeedy qotar qokal qoteedy qokeedy qokain

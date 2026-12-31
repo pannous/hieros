@@ -185,9 +185,9 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
   - precedents (C): Hebrew final letters ך ם ן ף ץ (doubles of existing letters, used at word end) = 500-900 in mispar gadol, appended after tav; Greek letters kept only as numerals (ϛ 6, ϙ 90, ϡ 900 at the very end) and the mark ͵α = 1000; place value (Gerbert's apices, Fibonacci's algorism, the Roman bar ×1000): the same 2 is 20 in the tens place; lists built to a sacred total (Augustine's 153, isopsephy, planetary squares with constant sums, 16.md).  
 - Photo check of the innermost run (C, 2026-12-25, probes/data/f57v_inner_start_plus.png, f57v_inner_l2_l3.png from f57v_center.jpg):  
   - the 3rd l (the 2² place, between x and r) has the same ꝭ shape as the 2nd l, a little smaller: nothing visible marks it.  
-  - the 1st "l" (place 3, value 2) is a different sign: a faint cross "+" without a loop, lighter ink than its neighbours; ZL normalizes it to l.  
-  - run as seen: o · small curve [v:a] · + · 2 (r) · ʃ (m) · aiin · δ (d) · ıc (@170) · ɛ (c) · ꝑ (f) · 2 ([s:r]) · 9 (y) · ꝭ (l) · gallows (k) · Y (x) · ꝭ (l) · 2 (r) · big gallows (@171); line 5 ends "x [s:r] l" right before the o, so around the joint: … x r l | o v + r m …  
-  - the pair l r stands at both ends of the run (+ r at the start, ꝭ r before @171): the end echoes the beginning, like qol at the joint of the outer ring. Then the 2² place is a closing echo, not a value.  
+  - the 1st l (place 3, value 2) is an ordinary l 󿐚 in fainter ink; its loop shows with more contrast (user and C, 2026-12-31; first taken for a cross "+").  
+  - run as seen: o · small curve [v:a] · ꝭ (l, faint) · 2 (r) · ʃ (m) · aiin · δ (d) · ıc (@170) · ɛ (c) · ꝑ (f) · 2 ([s:r]) · 9 (y) · ꝭ (l) · gallows (k) · Y (x) · ꝭ (l) · 2 (r) · big gallows (@171); line 5 ends "x [s:r] l" right before the o, so around the joint: … x r l | o v + r m …  
+  - the pair l r stands at both ends of the run (ꝭ r at the start, ꝭ r before @171): the end echoes the beginning, like qol at the joint of the outer ring. Then the 2² place is a closing echo, not a value.  
 
 ### aiin = 32 = 2 + 30 (user, 2026-12-25)  
 - New inner-ring row: 1 5 2 4 8 32 3 13 16 9 12 15 20 7 6 = 153, with the tail l r @171 dropped as an echo.  
@@ -429,6 +429,6 @@ Line 5 read with the outer places (o = 1, s = 12; aiin left out): 1 5 2 4 8 3 13
 ## The weight row again, against other number rows (2026-12-31, probes/weight_ring.py rows)  
 - (C) Inner row o v l r m = 1 5 2 4 8: the first four doublings inside five neighbours come in 0.6 % of stirred rows (1 in 160). 1 2 4 8 16 in order: 3 %.  
 - (C) Fibonacci numbers, squares, triangle numbers, odd numbers and primes: none in order in the inner row. The columns of f49v and f66r and the edge signs of f76r have no doubling row.  
-- (C) Weak spot: the "2" of this row is the faint cross "+" without a loop, which ZL reads as l. If it is no l, 1 2 4 8 is gone at this place.  
+- The "2" of this row is an ordinary l 󿐚, only faint (user and C, 2026-12-31): with more contrast the loop shows at the upper left (probes/data/f57v_plus_contrast.png). The earlier doubt, a cross without a loop, is gone; the row 1 5 2 4 8 stands as read.  
 - (C) 153 needs aiin = 30, while the doubling row wants aiin = 32. With 32 the sum is 153 only if the last three signs are dropped and one l counts 20. The two readings do not hold together without such a change.  
 - (U) So the row is a good candidate, not a fact.  
