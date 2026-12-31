@@ -11,7 +11,8 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--values": which place in the mouth would each Voynich ending and start need, if its joints were those of the spells?
 "--spelling": when a word is exchanged in the same frame (爍皤囉 / 室皤囉), does the start of the syllable stay or its ending?
 "--groups": is the link of the spells only inside a group of Indian words or also across the 。 between two groups?
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups] > across_lines[_verse|_once|...].out"""
+"--breaks": could a Voynich line hide breaks where the next word starts freely, and is the link even along the line?
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks] > across_lines[_verse|_once|...].out"""
 import html
 import random
 import re
@@ -19,7 +20,7 @@ import sys
 import unicodedata
 from collections import Counter, defaultdict
 from itertools import combinations, product
-from math import log2
+from math import exp, lgamma, log, log2
 from pathlib import Path
 
 from edge_by_hand import information
@@ -45,6 +46,7 @@ PLACES = {  # endings, and starts by place in the mouth; Voynich signs as one_si
     "Voynich": ("ynlr", {"q": "q", "k t": "kt", "ch": "C", "sh s": "Ss", "d": "d", "l r": "lr", "o a y": "oay"})}
 SPELL_JOINTS = {"inside": r"(?=([㐀-鿿])([㐀-鿿]))", "across": r"([㐀-鿿])[。，、]\s*(?=([㐀-鿿]))"}
 CLOSING_SOUNDS = "ŋnmtkpʔh"
+BREAK_FLOOR, PLACES_SHOWN = 25, 7  # expected joints an avoided start needs; joints of the line measured one by one
 BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
 VERSE_DEALS, SAMPLES = 50, 20
 PROSE_LINE = {"Latin": 6, "German": 7, "Sanskrit": 5}  # words, as long as the verse lines
@@ -398,7 +400,50 @@ def groups():
               flush=True)
 
 
+def most_free(found, expected_count):
+    """the largest true share of the expected joints that still gives so few in one of twenty cases (Poisson)"""
+    share_free = found / expected_count
+    while sum(exp(k * log(share_free * expected_count) - share_free * expected_count - lgamma(k + 1)) if share_free else 1.0
+              for k in range(found + 1)) > 0.05:
+        share_free += 0.005
+    return share_free
+
+
+def breaks():
+    """could the line hide breaks, as the 。 of the spells? After a break the next word starts freely, so the start that an ending avoids most
+    limits the share of its words that can stand before a break. And: is the link equally strong at every place in the line?"""
+    from word_edges import voynich
+    rng = random.Random(SEED)
+    for name, lines in voynich().items():
+        joints = [(a[-1], b[0]) for line in lines for a, b in zip(line, line[1:])]
+        found, ends, starts = Counter(joints), Counter(a for a, _ in joints), Counter(b for _, b in joints)
+        openers = Counter(line[0][0] for line in lines if line[0][0] not in "pf")  # p and f open paragraphs, not lines
+        total = Counter()
+        print(f"\n{name}: {len(joints)} joints. Ending: its share of the joints; most avoided starts found/expected; most of its words that can stand before a break")
+        for e in VOYNICH_ENDS:
+            shares = []
+            for title, base in (("next words start as inside the line", starts), ("as at the line start", openers)):
+                cells = {s: ends[e] * n / base.total() for s, n in base.items()}
+                limits = sorted((most_free(found[e, s], n), s) for s, n in cells.items() if n >= BREAK_FLOOR)
+                total[title] += ends[e] / len(joints) * (min(limits[0][0], 1) if limits else 1)
+                if limits:
+                    shares.append(f"{title}: {limits[0][0]:4.0%}  " + " ".join(f"{s} {found[e, s]}/{cells[s]:.0f}" for _, s in limits[:3]))
+            print(f"  -{e} {ends[e] / len(joints):4.0%}   " + "   | ".join(shares))
+        print("  all words that can stand before a break, at most (endings not listed left out): "
+              + ", ".join(f"{title} {part:.0%}" for title, part in total.items()) + f"; joints in a line {len(joints) / len(lines):.1f}")
+        for title, order in (("from the line start", 1), ("from the line end", -1)):
+            at = defaultdict(list)
+            for line in lines:
+                for i, joint in enumerate([(a[-1], b[0]) for a, b in zip(line, line[1:])][::order]):
+                    at[i].append(joint)
+            size = min(len(at[i]) for i in range(PLACES_SHOWN))
+            print(f"  link by place {title}, {size} joints each: "
+                  + " ".join(f"{sum(tie([rng.sample(at[i], size)], rng) for _ in range(5)) / 5:.0f}" for i in range(PLACES_SHOWN)), flush=True)
+
+
 def main():
+    if "--breaks" in sys.argv:
+        return breaks()
     if "--groups" in sys.argv:
         return groups()
     if "--spelling" in sys.argv:

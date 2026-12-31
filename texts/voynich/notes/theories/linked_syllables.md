@@ -167,6 +167,24 @@ In 大悲咒 and 楞嚴咒 a 。 closes every one to three Indian words (南無�
 - (U) So, only if the text is Chinese: with foreign words as in the spells, a Voynich word would be a piece of a foreign word and the pieces would have to run on through the line without a break. A Chinese spoken with linked sounds fits the long stretch better.  
 - Limits: few pairs, wide ranges; for Min and Wu the inside link itself is unsure at this size. The texts hold a little plain Chinese (opening verses of 楞嚴咒). Joints between two Indian words inside one group are not split off.  
 
+## Can a Voynich line hide breaks, like the 。 of the spells? Few, in Currier B (night shift, 2027-01-01, probes/across_lines.py --breaks)  
+At a break the next word starts freely, so all starts turn up there, also those the ending avoids. The most avoided start therefore limits how many words with that ending can stand before a break (found/expected; limit = the largest share that gives so few in 1 of 20 cases).  
+
+| Currier B, ending | share of the joints | most avoided start | limit | limit if the next word starts as at a line start |  
+|---|---|---|---|---|  
+| -y 󿐗 | 45 % | a 󿐐 101/662 | 18 % | 16 % |  
+| -n 󿐁 | 18 % | k 󿐢 12/119 | 17 % | 6 % |  
+| -r 󿐃 | 15 % | q 󿐝 160/562 | 32 % | 5 % |  
+| -l 󿐚 | 14 % | q 󿐝 265/556 | 53 % | 15 % |  
+| all words, Currier B | | | **25 %** | **12 %** |  
+| all words, Currier A | | | 39 % | 19 % |  
+
+- (C) The link is even along the line. Currier B, 1st to 7th joint: 274 239 200 220 217 222 257; Currier A: 127 131 122 111 116 116 122 (millibits). No place where it regularly stops.  
+- (C) Breaks inside the line that work like the line end: in Currier B at most one word in eight, about one a line.  
+- (C) Breaks after which the next word starts like any word inside the line: at most one in four (B). The spells break after about 22 % of their characters (445 pairs across the 。 against 1514 inside, each once), so this kind is **not excluded**, only pushed to the edge: it would need every avoided joint to be a break. For -y and -n, 63 % of the words, the limit is 17 to 18 %.  
+- (U) So, only if the text is Chinese: the line is probably said in one go, which suits linked speech or chant better than short groups as in the spells.  
+- Limits: these are upper limits, not a count of breaks. Currier A has fewer words and leaves more room. If words before a break had an ending of their own, the limit per ending still holds. p and f are left out of the line starts (they open paragraphs).  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

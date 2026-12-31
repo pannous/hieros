@@ -1,0 +1,22 @@
+
+Currier A: 9618 joints. Ending: its share of the joints; most avoided starts found/expected; most of its words that can stand before a break
+  -y  32%   next words start as inside the line:  28%  a 16/87 r 11/27 S 193/281   | as at the line start:  29%  y 119/483 t 129/275 s 154/214
+  -n  15%   next words start as inside the line:  37%  k 14/60 t 9/30 a 18/41   | as at the line start:  13%  t 9/128 k 14/62 y 80/224
+  -l  20%   next words start as inside the line:  68%  a 27/55 k 47/81 t 24/41   | as at the line start:  20%  t 24/173 y 69/304 q 142/281
+  -r  18%   next words start as inside the line:  32%  k 15/73 t 8/37 q 87/161   | as at the line start:  10%  t 8/156 k 15/76 q 87/254
+  -s   5%   next words start as inside the line:  45%  q 12/44 d 24/69 C 108/101   | as at the line start:  11%  t 1/42 q 12/69 d 24/76
+  -o   6%   next words start as inside the line:  57%  o 44/100 C 76/129 S 35/56   | as at the line start:  28%  y 18/95 o 44/113 q 45/88
+  all words that can stand before a break, at most (endings not listed left out): next words start as inside the line 39%, as at the line start 19%; joints in a line 6.2
+  link by place from the line start, 687 joints each: 127 131 122 111 116 116 122
+  link by place from the line end, 687 joints each: 125 84 134 128 145 167 129
+
+Currier B: 20584 joints. Ending: its share of the joints; most avoided starts found/expected; most of its words that can stand before a break
+  -y  45%   next words start as inside the line:  18%  a 101/662 S 516/870 C 1059/1511   | as at the line start:  16%  y 219/1539 s 201/1357 t 217/1068
+  -n  18%   next words start as inside the line:  17%  k 12/119 r 6/66 l 38/221   | as at the line start:   6%  t 16/413 s 28/525 d 144/639
+  -l  14%   next words start as inside the line:  53%  q 265/556 a 113/210 y 60/90   | as at the line start:  15%  y 60/488 s 54/431 t 82/339
+  -r  15%   next words start as inside the line:  32%  q 160/562 l 48/183 d 51/169   | as at the line start:   5%  s 15/436 t 17/343 d 51/530
+  -s   2%   next words start as inside the line:  32%  q 20/91 d 4/27 l 14/30   | as at the line start:  11%  d 4/86 t 2/55 s 6/70
+  -o   2%   next words start as inside the line:  37%  S 10/46 o 41/118 C 29/80   | as at the line start:  18%  y 8/81 s 14/71 t 11/56
+  all words that can stand before a break, at most (endings not listed left out): next words start as inside the line 25%, as at the line start 12%; joints in a line 8.3
+  link by place from the line start, 1915 joints each: 274 239 200 220 217 222 257
+  link by place from the line end, 1915 joints each: 262 319 235 235 230 243 242
