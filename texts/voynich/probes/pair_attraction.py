@@ -30,6 +30,9 @@ WHOLE_OUT = Path(__file__).with_name("pair_attraction_whole_words.out")  # writt
 WHOLE_ROUNDS, WHOLE_SPELLINGS = 3, (1, 2, 3, 4, 6)  # joining again gives words of up to 2, 4, 8 syllables
 COPIES_OUT = Path(__file__).with_name("pair_attraction_changed_copies.out")  # written by --changed-copies
 COPY_REACH, COPY_LEAST_SIGNS, COPY_LEAST_PLACES, COPY_SHOWN = 4, 3, 12, 28  # words apart, signs in the longer word, places an exchange needs, exchanges listed
+NUMBERS_OUT = Path(__file__).with_name("pair_attraction_numbers.out")  # written by --numbers
+DAILY_MOTION = {"Saturn": .033460, "Jupiter": .083091, "Mars": .524033, "Sun": .985647, "Venus": 1.602136, "Mercury": 4.092339, "Moon": 13.176396}  # mean, degrees a day
+START_PLACE, DIGITS, HIGHEST_NUMBER = 47.0, "〇一二三四五六七八九", 9999  # START_PLACE times the row number of a planet: where the table begins
 BOTH_WAYS = {"k and t": "kt", "q or none": ("q", ""), "o or none": ("o", ""), "d or none": ("d", ""), "l and r": "lr", "ch and sh": ("ch", "sh"), "one e more or less": ("e", ""), "one i more or less": ("i", "")}
 RECIPE_BOOKS = {"cookery book 1460": "bs1", "cookery book, 16th c.": "wo7"}
 MIXED_BOOK_LEAST, MIXED_BOOK_WORDS, VOYNICH_STRETCHES = 3000, 1500, 5  # mixed recipes: the start of every book long enough
@@ -300,6 +303,46 @@ def changed_copies():
     COPIES_OUT.write_text("\n".join(out).lstrip() + "\n", encoding="utf8")
 
 
+def numbers():
+    """numbers written out: a true table (mean place of seven planets, day by day: sign, degree, minute) and numbers drawn at random, by syllables, by words and one number one word"""
+    from spelled_numbers import spell, spell_big
+    rng = random.Random(SEED)
+    toks, real = voynich_joints()
+    sounds = dialects()["Cantonese"]
+
+    def chinese_number(n):
+        for value, sign in ((1000, "千"), (100, "百")):
+            if n >= value:
+                return DIGITS[n // value] + sign + (chinese_number(n % value) if n % value else "")
+        tens, unit = divmod(n, 10)
+        return ("" if tens < 2 else DIGITS[tens]) + ("十" if tens else "") + (DIGITS[unit] if unit or not tens else "")
+    days, places = [], []
+    while sum(map(len, places)) < len(toks):
+        minutes = [round((START_PLACE * k + speed * len(days)) * 60) % (360 * 60) for k, speed in enumerate(DAILY_MOTION.values())]
+        places.append([m % HIGHEST_NUMBER + 1 for m in minutes])
+        days.append([part for m in minutes for part in (m // 1800 + 1, m // 60 % 30 + 1, m % 60 + 1)])
+    small_first = [1 / n for n in range(1, HIGHEST_NUMBER + 1)]
+    drawn = rng.choices(range(1, HIGHEST_NUMBER + 1), small_first, k=len(toks))
+    drawn = [drawn[i:i + CONTROL_LINE] for i in range(0, len(drawn), CONTROL_LINE)]
+    units = {"Italian, one number one word": lambda n: [spell_big("Italian", n)], "German, one number one word": lambda n: [spell_big("German", n)]}
+    by_parts = {"Chinese by ear, syllables": lambda n: [heard(sounds[c]) for c in chinese_number(n)], "Chinese by ear, one number one word": lambda n: ["".join(heard(sounds[c]) for c in chinese_number(n))]}
+    out = [f"{'numbers':68}{'joints':>8}{'bound':>7}{'chance':>7}{'kinds':>8}{'bits':>7}{'once':>6}   strongest"]
+
+    def row(name, lines, joints):
+        words = [w for line in lines for w in line]
+        bound, chance = joints_beyond(joints[:len(real)], rng, FREEDOM_DEALS)
+        counts = Counter(words[:len(toks)])
+        bits = -sum(c / counts.total() * math.log2(c / counts.total()) for c in counts.values())
+        out.append(f"{name:68}{len(joints[:len(real)]):8}{len(bound):7}{chance:7.1f}{len(counts):8}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}   " + ", ".join(f"{a} {b} {n}/{e:.0f}" for _, (a, b), n, e in bound[:5]))
+        print(out[-1], flush=True)
+    row("Voynich", [[t.word for t in toks]], real)
+    for source, table, ways in (("planet table, sign degree minute", days, units | by_parts | {"Latin, words": lambda n: spell("Latin", n).split()}), ("planet table, each place one number", places, units | by_parts), (f"drawn at random, 1 to {HIGHEST_NUMBER}, small ones commoner", drawn, units)):
+        for way, written in ways.items():
+            lines = [[w for n in line for w in written(n)] for line in table]
+            row(f"{source}: {way}", lines, [(a, b, (k * CONTROL_LINE // (CONTROL_PAGE * CONTROL_SECTION), a[-1], b[0])) for k, line in enumerate(lines) for a, b in zip(line, line[1:])])
+    NUMBERS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
 def freedom():
     """how many spellings must every word or syllable have before its fixed pairs vanish, and what do the word counts look like then?"""
     from ring_dot_vowels import german_words
@@ -364,6 +407,8 @@ def beyond_rules():
 
 
 if __name__ == "__main__":
+    if "--numbers" in sys.argv:
+        sys.exit(numbers())
     if "--changed-copies" in sys.argv:
         sys.exit(changed_copies())
     if "--whole-words" in sys.argv:

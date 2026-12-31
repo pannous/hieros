@@ -166,3 +166,21 @@ User's choice "Changed copies". Copy = the next word is the same but for one sig
 - k and t shrink to 66 against 53 once the joining rules are held (t_or_k.md had 72 against 51 in stirred lines).  
 - The same word twice is above chance in B at every distance from 1 to 4 (1.20 to 1.27): a lean of the line, not a doubling. Chinese by ear does not show this.  
 - Timm's rule does not show the q effect; there d, ch and o fall off the front (286 against 201), hardly ever put on.  
+
+### Numbers written out (2026-12-31, probes/pair_attraction.py --numbers → pair_attraction_numbers.out)  
+User's choice "Numbers as text". The planet table is reckoned, not a copy of an old one: mean places of the seven planets, day after day. About 30,000 joints each.  
+
+| text | bound pairs | different words | bits a word | words that occur once |  
+|---|---|---|---|---|  
+| **Voynich** | 10 to 15 | 7,058 | 10.2 | **68 %** |  
+| planet table, sign, degree and minute apart, Italian / German / Chinese by ear | 113 / 49 / 133 | 60 | 5.4 | 0 % |  
+| the same, Latin number words | 61 | 32 | 4.5 | 0 % |  
+| the same, Chinese syllables | 3 | 10 | 3.0 | 0 % |  
+| planet table, the whole place as one number up to 9,999, one word | 0 | 9,537 | 13.0 | 14 % |  
+| numbers up to 9,999 drawn at random, small ones commoner, one word | 2 | 5,837 | 9.3 | 48 % |  
+
+- (C) Small numbers cannot be the text: far too few different words, and in a table they even form pairs, because the planets come back to the same steps.  
+- (C) Large numbers, each written as one word, are as free as the Voynich and have about as many different words. For the drawn numbers the freedom is no finding, chance has no pairs.  
+- (C) What is missing are the many words that occur once (48 against 68 %), as with Chinese by whole words.  
+- The Voynich's own count moves between 10 and 15 with the dealing, since several pairs lie just at the limit (or aiin 54 against 35).  
+- Older measures of spelled numbers (h2, length, start and end): spelled_numbers.md.  
