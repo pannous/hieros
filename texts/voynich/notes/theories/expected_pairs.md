@@ -127,3 +127,22 @@ User's choice "Do lists have pairs?". Same test; beside each text five Voynich s
 - (C) Nothing long enough to judge is as free as the Voynich. Recipes, the nearest kind of list, are far away; even many books in mixed spelling keep 159.  
 - (C) Closest by ratio: Timm's copying rule and the magic names, both without meaning in the words. Timm's pairs are changed copies as well (cheedy eedy, chedy edy), like seven of the Voynich ten.  
 - Too short to say anything: Ars notoria. Not on disk: a star table or any table of numbers.  
+
+### Chinese by whole words (2026-12-31, probes/pair_attraction.py --whole-words → pair_attraction_whole_words.out)  
+The syllables that form fixed pairs are written as one word (黃帝 woŋdai, 三陵 sanliŋ), once, twice or three times over, then spelled in several ways. 黃帝內經 by Cantonese ear:  
+
+| | bound pairs | different words | bits a word | words that occur once |  
+|---|---|---|---|---|  
+| **Voynich** | 10 | 7,058 | 10.2 | **68 %** |  
+| syllables | 387 | 437 | 7.2 | 12 % |  
+| joined once, one spelling | 276 | 1,779 | 8.8 | 19 % |  
+| joined once, 6 spellings | 11 | 5,877 | 10.9 | 41 % |  
+| joined twice, 3 spellings | 12 | 6,091 | 11.0 | 38 % |  
+| joined twice, 4 spellings | 4 | 7,078 | 11.3 | 43 % |  
+| joined three times, 2 spellings | 6 | 5,472 | 10.9 | 32 % |  
+
+傷寒論 and 本草 go the same way.  
+
+- (C) Better than single syllables (twelve spellings, 34 pairs): whole words with three spellings are as free as the Voynich and nearly as rich in different words.  
+- Mind the circle: the pairs were joined because they are pairs, so fewer of them must be left. Only the other columns are evidence.  
+- (C) What does not fit: the Voynich has more words that occur once (68 against 38 to 43 %) and at the same time fewer bits, so a few very common words beside a great many single ones. An equal number of spellings for every word cannot give that; spelling that is fixed for common words and open for rare ones was not tried.  
