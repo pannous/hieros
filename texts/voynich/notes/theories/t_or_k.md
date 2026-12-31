@@ -26,6 +26,6 @@ User's choice "Words said with t then k". Source: gallows_frames.py --t-or-k, la
 | -ain 󿐐󿐀󿐁 and -aiin 󿐐󿐀󿐀󿐁 | 24 | 28.5 | 0.84 | 11, 13 |  
 
 - (C) Three exchanges come more often than chance, three do not. In none of the 100 stirred versions were k and t, qo- and o-, l and r as frequent.  
-- (C) For qo-/o- and l/r the joining rules can do this (qo- follows -y, l goes before k). For k and t they hardly can.  
+- (C) For qo-/o- and l/r the joining rules can do this (qo- follows -y, l goes before k). For k and t they hardly can. With the joining rules and the page held fixed, k/t shrinks to 66 against 53 (1.25), l/r to 48 against 35, while qo-/o- stays strong in B, 82 against 47 (expected_pairs.md, changed copies).  
 - (C) No order: k first as often as t first. Fixed Chinese words of this build (same rime, k then t: 疙瘩 lump, 骨朵 bud, 崆峒) would have one order.  
 - (U) So rather one word with a changed spelling, to avoid writing it twice in the same way. That suits "one sound", with the condition above.  

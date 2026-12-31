@@ -1,0 +1,143 @@
+Voynich A: found / expected (ratio), by how many words apart
+  ALL CHANGED COPIES         396 /  355.8 (1.11)   295 /  273.7 (1.08)   224 /  212.1 (1.06)   169 /  163.8 (1.03)
+  first sign changed         118 /  113.1 (1.04)    80 /   85.9 (0.93)    65 /   60.4 (1.08)    46 /   44.3 (1.04)
+  inner sign changed          37 /   38.4 (0.96)    28 /   21.5 (1.31)    15 /   18.3 (0.82)    14 /   15.9 (0.88)
+  last sign changed           56 /   45.3 (1.24)    46 /   38.3 (1.20)    23 /   22.5 (1.02)    25 /   22.7 (1.10)
+  same word                   95 /   88.6 (1.07)    87 /   85.1 (1.02)    72 /   68.5 (1.05)    55 /   51.6 (1.07)
+  sign added, end             20 /   15.2 (1.32)    17 /   16.8 (1.01)     8 /    6.8 (1.17)     4 /    4.6 (0.87)
+  sign added, front           44 /   33.7 (1.30)    32 /   25.4 (1.26)    31 /   29.0 (1.07)    18 /   17.9 (1.01)
+  sign added, inside          33 /   29.1 (1.13)    30 /   22.6 (1.33)    22 /   19.0 (1.16)    14 /   14.2 (0.98)
+  sign dropped, end            8 /   10.3 (0.77)     6 /    5.2 (1.14)     4 /    5.3 (0.75)     7 /    6.4 (1.09)
+  sign dropped, front         45 /   38.2 (1.18)    26 /   30.5 (0.85)    29 /   28.2 (1.03)    28 /   26.1 (1.07)
+  sign dropped, inside        35 /   32.3 (1.08)    30 /   27.5 (1.09)    27 /   22.7 (1.19)    13 /   11.6 (1.12)
+  ~ ch and sh                 23 /   22.0 (1.04)     9 /   13.5 (0.66)    12 /   10.5 (1.15)     9 /    7.4 (1.21)
+  ~ d or none                 18 /   13.7 (1.31)    18 /   13.5 (1.34)    16 /   15.6 (1.03)     7 /   10.4 (0.67)
+  ~ k and t                   16 /   11.4 (1.40)     7 /    4.9 (1.42)     2 /    5.5 (0.36)     1 /    2.8 (0.35)
+  ~ l and r                   33 /   24.2 (1.36)    21 /   17.1 (1.23)    13 /   12.0 (1.09)     9 /   10.1 (0.89)
+  ~ o or none                 14 /    9.3 (1.50)     6 /    6.7 (0.89)     9 /    8.7 (1.03)     6 /    5.8 (1.03)
+  ~ one e more or less        32 /   27.8 (1.15)    24 /   21.5 (1.12)    18 /   16.5 (1.09)    10 /   10.3 (0.97)
+  ~ one i more or less        18 /   14.1 (1.28)    14 /   13.0 (1.08)    12 /   10.5 (1.14)     5 /    5.7 (0.87)
+  ~ q or none                  9 /    5.3 (1.69)     3 /    5.2 (0.58)     7 /    5.8 (1.21)     4 /    5.1 (0.78)
+  joints                    9710                  8160                  6645                  5220                
+  next word, strongest exchanges: r→l [last sign changed] 19/12 z+1.9, l→r [last sign changed] 14/12 z+0.6, e→- [sign dropped, inside] 17/15 z+0.6, +→e [sign added, inside] 15/13 z+0.5, ch→sh [first sign changed] 12/11 z+0.4, +→ch [sign added, front] 10/12 z-0.7
+
+Voynich B: found / expected (ratio), by how many words apart
+  ALL CHANGED COPIES         669 /  562.3 (1.19)   672 /  602.8 (1.11)   522 /  481.0 (1.09)   459 /  417.7 (1.10)
+  first sign changed          94 /   87.7 (1.07)   106 /  101.4 (1.04)    95 /   82.2 (1.16)    72 /   67.2 (1.07)
+  inner sign changed         133 /  131.3 (1.01)   140 /  143.9 (0.97)   102 /  108.2 (0.94)    99 /   90.8 (1.09)
+  last sign changed           36 /   27.1 (1.33)    47 /   37.0 (1.27)    32 /   23.2 (1.38)    29 /   29.1 (1.00)
+  same word                  190 /  149.4 (1.27)   219 /  175.2 (1.25)   161 /  134.2 (1.20)   137 /  109.5 (1.25)
+  sign added, end             10 /    7.8 (1.29)     8 /    8.7 (0.92)    11 /    7.4 (1.49)     5 /    5.1 (0.98)
+  sign added, front           83 /   59.2 (1.40)    68 /   62.7 (1.08)    58 /   49.7 (1.17)    52 /   46.9 (1.11)
+  sign added, inside          92 /   74.3 (1.24)   110 /   85.0 (1.29)    62 /   64.2 (0.97)    62 /   55.0 (1.13)
+  sign dropped, end            5 /    4.4 (1.13)     7 /    4.9 (1.42)     6 /    4.2 (1.41)     2 /    2.1 (0.95)
+  sign dropped, front        122 /   80.8 (1.51)    81 /   71.0 (1.14)    93 /   75.9 (1.22)    82 /   67.7 (1.21)
+  sign dropped, inside        94 /   89.7 (1.05)   105 /   87.9 (1.19)    63 /   65.9 (0.96)    56 /   53.8 (1.04)
+  ~ ch and sh                 17 /   15.6 (1.09)    48 /   34.0 (1.41)    24 /   23.2 (1.04)    23 /   19.8 (1.16)
+  ~ d or none                 68 /   56.7 (1.20)    77 /   71.2 (1.08)    54 /   53.9 (1.00)    61 /   54.1 (1.13)
+  ~ k and t                   50 /   41.4 (1.21)    45 /   40.3 (1.12)    21 /   25.9 (0.81)    26 /   25.1 (1.03)
+  ~ l and r                   15 /   11.2 (1.34)    22 /   16.6 (1.32)    18 /   11.4 (1.58)    10 /   10.9 (0.92)
+  ~ o or none                 30 /   22.5 (1.33)    23 /   19.7 (1.17)    18 /   19.1 (0.94)    13 /   15.0 (0.87)
+  ~ one e more or less        74 /   62.1 (1.19)    73 /   60.9 (1.20)    50 /   46.1 (1.08)    46 /   39.1 (1.18)
+  ~ one i more or less        20 /   21.9 (0.92)    29 /   25.0 (1.16)    17 /   16.0 (1.06)    12 /   14.2 (0.85)
+  ~ q or none                 82 /   46.8 (1.75)    49 /   42.3 (1.16)    49 /   38.5 (1.27)    34 /   27.3 (1.25)
+  joints                   20662                 18199                 15750                 13337                
+  next word, strongest exchanges: +→q [sign added, front] 40/20 z+4.6, q→- [sign dropped, front] 42/27 z+2.9, o→- [sign dropped, front] 14/7 z+2.4, ch→- [sign dropped, front] 13/8 z+1.9, d→- [sign dropped, front] 15/9 z+1.8, +→e [sign added, inside] 37/29 z+1.6, sh→ch [first sign changed] 12/9 z+1.2, k→t [inner sign changed] 24/19 z+1.2, +→l [sign added, front] 13/9 z+1.2, d→- [sign dropped, inside] 30/25 z+0.9, t→k [inner sign changed] 23/20 z+0.7, e→- [sign dropped, inside] 37/33 z+0.7, +→d [sign added, inside] 20/19 z+0.3, d→e [inner sign changed] 7/13 z-1.6
+
+Timm, text made by a rule: found / expected (ratio), by how many words apart
+  ALL CHANGED COPIES         636 /  554.1 (1.15)   355 /  365.8 (0.97)   315 /  295.1 (1.07)   261 /  260.0 (1.00)
+  first sign changed          50 /   61.2 (0.82)    57 /   50.0 (1.14)    40 /   35.7 (1.12)    36 /   35.9 (1.00)
+  inner sign changed          40 /   44.4 (0.90)    42 /   43.7 (0.96)    28 /   30.8 (0.91)    29 /   27.4 (1.06)
+  last sign changed           56 /   50.6 (1.11)    59 /   53.7 (1.10)    38 /   40.3 (0.94)    27 /   32.5 (0.83)
+  same word                   98 /  124.8 (0.79)   129 /  115.2 (1.12)    88 /   87.9 (1.00)    93 /   78.4 (1.19)
+  sign added, end             18 /   18.4 (0.98)     7 /    8.8 (0.80)     6 /    5.3 (1.13)     8 /    7.0 (1.14)
+  sign added, front           54 /   60.3 (0.90)    42 /   44.7 (0.94)    53 /   46.3 (1.14)    36 /   33.6 (1.07)
+  sign added, inside          56 /   51.5 (1.09)    42 /   40.6 (1.04)    40 /   38.0 (1.05)    29 /   32.1 (0.90)
+  sign dropped, end           18 /   17.4 (1.03)    11 /   11.2 (0.98)    14 /   12.7 (1.10)     8 /    9.3 (0.86)
+  sign dropped, front        286 /  201.1 (1.42)    58 /   63.1 (0.92)    48 /   48.8 (0.98)    49 /   44.5 (1.10)
+  sign dropped, inside        58 /   49.3 (1.18)    37 /   50.1 (0.74)    48 /   37.2 (1.29)    39 /   37.8 (1.03)
+  ~ ch and sh                  9 /   11.8 (0.76)    14 /   11.2 (1.25)     5 /    7.2 (0.69)     8 /    7.8 (1.03)
+  ~ d or none                 67 /   54.6 (1.23)    24 /   26.2 (0.92)    33 /   27.3 (1.21)    17 /   18.4 (0.92)
+  ~ k and t                    4 /    3.2 (1.25)     1 /    2.3 (0.44)     3 /    4.0 (0.75)     0 /    0.7 (0.00)
+  ~ l and r                   19 /   19.6 (0.97)    23 /   21.0 (1.10)    19 /   17.2 (1.11)    12 /   12.8 (0.94)
+  ~ o or none                 37 /   26.0 (1.42)    15 /   11.7 (1.28)    16 /   12.3 (1.30)     8 /   10.8 (0.74)
+  ~ one e more or less        52 /   40.4 (1.29)    41 /   44.4 (0.92)    52 /   37.3 (1.40)    28 /   32.6 (0.86)
+  ~ one i more or less        37 /   42.3 (0.87)    31 /   35.1 (0.88)    30 /   31.1 (0.96)    29 /   28.0 (1.04)
+  ~ q or none                  6 /    7.7 (0.78)     2 /    3.9 (0.51)     5 /    4.7 (1.06)     2 /    2.2 (0.93)
+  joints                    9632                  8432                  7243                  6104                
+  next word, strongest exchanges: ch→- [sign dropped, front] 117/88 z+3.1, d→- [sign dropped, front] 55/37 z+3.0, o→- [sign dropped, front] 24/14 z+2.6, r→n [last sign changed] 12/7 z+2.0, sh→- [sign dropped, front] 17/11 z+1.8, k→- [sign dropped, front] 19/13 z+1.8, s→- [sign dropped, front] 16/10 z+1.8, +→e [sign added, inside] 31/24 z+1.4, a→o [inner sign changed] 14/10 z+1.3, e→- [sign dropped, inside] 21/16 z+1.1, l→r [last sign changed] 13/11 z+0.8, +→ch [sign added, front] 14/15 z-0.2, i→- [sign dropped, inside] 20/23 z-0.6, +→i [sign added, inside] 17/20 z-0.6, +→d [sign added, front] 7/16 z-2.2
+
+names and litanies, Juratus: found / expected (ratio), by how many words apart
+  ALL CHANGED COPIES          63 /   29.6 (2.13)    36 /   16.4 (2.19)    18 /   11.2 (1.60)    16 /   10.9 (1.46)
+  first sign changed          13 /    6.0 (2.18)     8 /    2.9 (2.73)     4 /    2.0 (2.05)     4 /    2.7 (1.51)
+  inner sign changed          17 /   12.2 (1.39)    16 /    7.9 (2.03)     9 /    6.1 (1.47)     7 /    4.2 (1.67)
+  last sign changed            4 /    1.6 (2.44)     2 /    1.1 (1.78)     2 /    0.9 (2.26)     3 /    2.0 (1.50)
+  same word                    0 /   13.8 (0.00)     6 /    7.5 (0.80)     3 /    4.1 (0.72)     5 /    5.0 (1.00)
+  sign added, end              5 /    5.2 (0.96)     1 /    0.1 (15.00)     1 /    1.0 (0.95)     1 /    1.1 (0.89)
+  sign added, front            0 /    0.1 (0.00)     0 /    0.0 (0.00)     2 /    0.2 (11.00)     0 /    0.0 (0.00)
+  sign added, inside          12 /    1.6 (7.46)     6 /    3.2 (1.87)     0 /    0.6 (0.00)     0 /    0.4 (0.00)
+  sign dropped, end            0 /    0.0 (0.00)     1 /    0.1 (10.85)     0 /    0.0 (0.00)     0 /    0.0 (0.00)
+  sign dropped, front          0 /    0.2 (0.00)     2 /    0.2 (8.00)     0 /    0.1 (0.00)     0 /    0.1 (0.00)
+  sign dropped, inside        12 /    2.6 (4.55)     0 /    0.9 (0.00)     0 /    0.3 (0.00)     1 /    0.5 (2.07)
+  joints                    5066                  4896                  4726                  4556                
+  next word, strongest exchanges: 
+
+黃帝內經 by ear: found / expected (ratio), by how many words apart
+  ALL CHANGED COPIES        1135 / 1068.5 (1.06)  1055 / 1008.3 (1.05)   776 /  788.6 (0.98)   699 /  716.8 (0.98)
+  first sign changed         551 /  526.2 (1.05)   547 /  542.4 (1.01)   351 /  381.8 (0.92)   351 /  361.5 (0.97)
+  inner sign changed          77 /   68.8 (1.12)    80 /   67.1 (1.19)    44 /   50.6 (0.87)    51 /   47.6 (1.07)
+  last sign changed          282 /  278.6 (1.01)   224 /  208.8 (1.07)   191 /  173.5 (1.10)   144 /  153.4 (0.94)
+  same word                  308 /  353.7 (0.87)   479 /  484.4 (0.99)   476 /  466.7 (1.02)   695 /  615.5 (1.13)
+  sign added, end             84 /   69.8 (1.20)    66 /   59.9 (1.10)    82 /   75.0 (1.09)    65 /   59.5 (1.09)
+  sign added, front            5 /    2.9 (1.71)     8 /    6.3 (1.27)     1 /    1.3 (0.75)     4 /    4.5 (0.89)
+  sign added, inside          32 /   22.1 (1.45)    28 /   23.7 (1.18)    14 /   17.0 (0.82)    24 /   21.9 (1.10)
+  sign dropped, end           67 /   73.3 (0.91)    84 /   79.8 (1.05)    69 /   66.4 (1.04)    50 /   55.6 (0.90)
+  sign dropped, front          1 /    1.5 (0.67)     3 /    3.5 (0.86)     3 /    3.3 (0.90)     2 /    2.0 (1.00)
+  sign dropped, inside        36 /   25.3 (1.43)    15 /   16.8 (0.89)    21 /   19.7 (1.07)     8 /   10.8 (0.74)
+  joints                   31072                 27188                 23304                 19420                
+  next word, strongest exchanges: a→y [inner sign changed] 37/17 z+4.7, e→- [sign dropped, inside] 25/11 z+4.2, h→z [first sign changed] 12/4 z+3.9, j→s [first sign changed] 37/22 z+3.2, c→j [first sign changed] 20/11 z+2.7, k→h [first sign changed] 27/17 z+2.5, d→h [first sign changed] 31/21 z+2.3, t→n [last sign changed] 21/13 z+2.3, +→t [sign added, end] 20/12 z+2.2, +→a [sign added, inside] 14/8 z+2.1, n→u [last sign changed] 12/7 z+1.9, t→- [sign dropped, end] 23/16 z+1.9, +→n [sign added, end] 16/11 z+1.5, t→u [last sign changed] 48/39 z+1.5, +→ŋ [sign added, end] 25/19 z+1.4, u→n [last sign changed] 12/9 z+1.0, +→o [sign added, inside] 15/13 z+0.7, s→t [first sign changed] 13/12 z+0.4, k→m [first sign changed] 13/12 z+0.2, j→k [first sign changed] 15/15 z-0.1, t→a [last sign changed] 17/18 z-0.3, a→i [inner sign changed] 10/12 z-0.7, ŋ→k [last sign changed] 15/18 z-0.7, +→k [sign added, end] 10/13 z-0.9, u→m [last sign changed] 8/12 z-1.2, ŋ→- [sign dropped, end] 24/31 z-1.2, h→k [first sign changed] 15/21 z-1.4, s→j [first sign changed] 13/20 z-1.5
+
+傷寒論 by ear: found / expected (ratio), by how many words apart
+  ALL CHANGED COPIES        1171 / 1115.8 (1.05)   800 /  828.3 (0.97)   768 /  720.9 (1.07)   608 /  608.3 (1.00)
+  first sign changed         751 /  699.1 (1.07)   423 /  444.6 (0.95)   408 /  377.0 (1.08)   308 /  312.3 (0.99)
+  inner sign changed          65 /   76.5 (0.85)    54 /   51.2 (1.05)    43 /   40.5 (1.06)    60 /   56.7 (1.06)
+  last sign changed          206 /  193.5 (1.06)   185 /  185.3 (1.00)   165 /  172.2 (0.96)   134 /  138.1 (0.97)
+  same word                  332 /  350.5 (0.95)   336 /  358.2 (0.94)   269 /  284.4 (0.95)   488 /  433.6 (1.13)
+  sign added, end             38 /   43.0 (0.88)    72 /   64.5 (1.12)    43 /   41.4 (1.04)    46 /   45.0 (1.02)
+  sign added, front            2 /    1.8 (1.14)     2 /    3.1 (0.64)     6 /    4.5 (1.33)     3 /    2.0 (1.50)
+  sign added, inside          24 /   19.0 (1.27)    12 /   17.9 (0.67)    43 /   25.8 (1.67)    19 /   17.0 (1.12)
+  sign dropped, end           65 /   63.7 (1.02)    42 /   45.2 (0.93)    42 /   42.6 (0.99)    22 /   24.1 (0.91)
+  sign dropped, front          1 /    1.3 (0.75)     1 /    1.0 (1.00)     4 /    3.5 (1.14)     3 /    2.8 (1.09)
+  sign dropped, inside        19 /   17.8 (1.07)     9 /   15.6 (0.58)    14 /   13.3 (1.06)    13 /   10.4 (1.25)
+  joints                   29535                 25843                 22151                 18459                
+  next word, strongest exchanges: z→j [first sign changed] 75/42 z+5.0, c→j [first sign changed] 35/16 z+4.9, ŋ→n [last sign changed] 19/8 z+4.0, h→z [first sign changed] 15/6 z+3.6, t→f [first sign changed] 128/95 z+3.3, l→s [first sign changed] 32/18 z+3.2, i→n [last sign changed] 15/8 z+2.6, +→n [sign added, end] 19/12 z+2.2, z→f [first sign changed] 19/12 z+2.1, s→m [first sign changed] 29/20 z+1.9, m→b [first sign changed] 37/28 z+1.8, b→z [first sign changed] 12/7 z+1.7, n→- [sign dropped, end] 14/10 z+1.3, w→t [first sign changed] 13/10 z+0.9, +→o [sign added, inside] 16/13 z+0.9, t→- [sign dropped, end] 18/15 z+0.7, j→c [first sign changed] 18/15 z+0.6, m→a [last sign changed] 13/11 z+0.6, z→t [first sign changed] 17/15 z+0.5, f→w [first sign changed] 31/29 z+0.4, a→t [last sign changed] 14/13 z+0.3, a→u [last sign changed] 14/14 z+0.0, n→t [last sign changed] 13/13 z-0.1, l→k [first sign changed] 14/15 z-0.3, j→b [first sign changed] 17/19 z-0.4, j→k [first sign changed] 12/14 z-0.4, k→- [sign dropped, end] 11/13 z-0.7, a→i [inner sign changed] 16/20 z-0.8
+
+本草 by ear: found / expected (ratio), by how many words apart
+  ALL CHANGED COPIES         576 /  488.0 (1.18)   392 /  386.7 (1.01)   293 /  280.3 (1.05)   307 /  320.1 (0.96)
+  first sign changed         315 /  293.8 (1.07)   265 /  260.2 (1.02)   180 /  181.6 (0.99)   198 /  208.5 (0.95)
+  inner sign changed          49 /   41.3 (1.19)    21 /   20.6 (1.02)    20 /   17.6 (1.13)    23 /   25.5 (0.90)
+  last sign changed          174 /  112.9 (1.54)    72 /   62.4 (1.15)    55 /   49.8 (1.10)    54 /   56.1 (0.96)
+  same word                   69 /   86.7 (0.80)    93 /  113.4 (0.82)    65 /   84.0 (0.77)   169 /  162.6 (1.04)
+  sign added, end             18 /   16.3 (1.11)    10 /   13.7 (0.73)    12 /    7.3 (1.64)    11 /   10.7 (1.02)
+  sign added, front            1 /    1.0 (1.00)     0 /    0.0 (0.00)     0 /    0.9 (0.00)     0 /    0.2 (0.00)
+  sign added, inside           6 /    6.4 (0.94)     7 /    8.9 (0.79)     5 /    4.6 (1.09)    10 /    8.1 (1.24)
+  sign dropped, end            7 /   11.6 (0.61)     7 /   11.5 (0.61)    14 /   12.6 (1.11)     3 /    6.1 (0.49)
+  sign dropped, front          1 /    1.2 (0.80)     1 /    1.0 (1.00)     1 /    1.0 (1.00)     1 /    0.5 (2.00)
+  sign dropped, inside         5 /    3.5 (1.42)     9 /    8.3 (1.08)     6 /    4.8 (1.26)     7 /    4.4 (1.58)
+  joints                   12330                 10788                  9246                  7705                
+  next word, strongest exchanges: ŋ→n [last sign changed] 110/41 z+10.6, j→z [first sign changed] 24/8 z+5.7, s→k [first sign changed] 16/5 z+5.1, a→i [inner sign changed] 13/6 z+2.9, h→l [first sign changed] 13/8 z+1.7, z→f [first sign changed] 15/10 z+1.7, j→n [first sign changed] 36/28 z+1.5, z→t [first sign changed] 12/9 z+1.0, s→w [first sign changed] 33/30 z+0.5
+
+Bible: found / expected (ratio), by how many words apart
+  ALL CHANGED COPIES          64 /   74.2 (0.86)   144 /  110.6 (1.30)   112 /  113.2 (0.99)    93 /   94.2 (0.99)
+  first sign changed          18 /   19.0 (0.95)    17 /   13.2 (1.28)     8 /    5.1 (1.57)     8 /    8.7 (0.92)
+  inner sign changed           0 /    5.6 (0.00)     6 /    5.1 (1.17)    11 /    9.7 (1.14)     6 /    5.8 (1.04)
+  last sign changed           11 /   10.4 (1.06)     9 /    8.5 (1.06)    15 /   15.6 (0.96)    12 /   11.5 (1.04)
+  same word                   53 /  128.7 (0.41)   250 /  300.8 (0.83)   394 /  373.6 (1.05)   414 /  399.1 (1.04)
+  sign added, end              0 /    1.1 (0.00)    10 /    6.9 (1.45)    13 /   11.3 (1.15)     6 /    5.8 (1.03)
+  sign added, front            0 /    2.5 (0.00)     0 /    0.1 (0.00)     2 /    2.0 (1.02)     3 /    3.6 (0.83)
+  sign added, inside           1 /    2.4 (0.42)    67 /   41.5 (1.61)    20 /   20.0 (1.00)    21 /   22.8 (0.92)
+  sign dropped, end            8 /    6.8 (1.18)     9 /    7.5 (1.19)    11 /   11.7 (0.94)     6 /    6.1 (0.98)
+  sign dropped, front          0 /    0.7 (0.00)     3 /    2.2 (1.34)     0 /    1.6 (0.00)     3 /    2.4 (1.23)
+  sign dropped, inside        26 /   25.8 (1.01)    23 /   25.4 (0.90)    32 /   36.3 (0.88)    28 /   27.5 (1.02)
+  joints                   31072                 27188                 23304                 19420                
+  next word, strongest exchanges: s→- [sign dropped, inside] 26/25 z+0.3

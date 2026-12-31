@@ -28,6 +28,9 @@ FREEDOM_OUT = Path(__file__).with_name("pair_attraction_freedom.out")  # written
 LISTS_OUT = Path(__file__).with_name("pair_attraction_lists.out")  # written by --lists
 WHOLE_OUT = Path(__file__).with_name("pair_attraction_whole_words.out")  # written by --whole-words
 WHOLE_ROUNDS, WHOLE_SPELLINGS = 3, (1, 2, 3, 4, 6)  # joining again gives words of up to 2, 4, 8 syllables
+COPIES_OUT = Path(__file__).with_name("pair_attraction_changed_copies.out")  # written by --changed-copies
+COPY_REACH, COPY_LEAST_SIGNS, COPY_LEAST_PLACES, COPY_SHOWN = 4, 3, 12, 28  # words apart, signs in the longer word, places an exchange needs, exchanges listed
+BOTH_WAYS = {"k and t": "kt", "q or none": ("q", ""), "o or none": ("o", ""), "d or none": ("d", ""), "l and r": "lr", "ch and sh": ("ch", "sh"), "one e more or less": ("e", ""), "one i more or less": ("i", "")}
 RECIPE_BOOKS = {"cookery book 1460": "bs1", "cookery book, 16th c.": "wo7"}
 MIXED_BOOK_LEAST, MIXED_BOOK_WORDS, VOYNICH_STRETCHES = 3000, 1500, 5  # mixed recipes: the start of every book long enough
 BEYOND_OUT = Path(__file__).with_name("pair_attraction_beyond_rules.out")  # written by --beyond-rules
@@ -216,6 +219,87 @@ def lists():
     LISTS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
+def change(first, second, cut):
+    """what turns the first word into the second when one sign does it: (kind of change, sign before, sign after)"""
+    if first == second:
+        return "same word", "", ""
+    a, b = cut(first), cut(second)
+    if max(len(a), len(b)) < COPY_LEAST_SIGNS or abs(len(a) - len(b)) > 1:
+        return None
+    front = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+    if len(a) == len(b):
+        if a[front + 1:] != b[front + 1:]:
+            return None
+        return ("first" if not front else "last" if front == len(a) - 1 else "inner") + " sign changed", a[front], b[front]
+    longer, shorter = (a, b) if len(a) > len(b) else (b, a)
+    if longer[front + 1:] != shorter[front:]:
+        return None
+    place = "front" if not front else "end" if front == len(longer) - 1 else "inside"
+    return (f"sign dropped, {place}", a[front], "") if longer is a else (f"sign added, {place}", "", b[front])
+
+
+def changed_copies():
+    """a word and the next ones: the same but for one sign? Expected: any first word of the same page with the same last sign before the same opening, so joining rules and the page's lean stay"""
+    from functools import lru_cache
+    from litany_twins import litanies
+    from repeat_pool import TIMM_LINES_PER_PAGE, timm_sample
+    from ring_syllables import LATIN_WORDS
+    from seed_words import SIGN
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.locus == "P" and t.word.isalpha():
+            lines[t.L, t.folio, t.line].append(t.word)
+
+    def paged(rows, lines_per_page):
+        return [(i // lines_per_page, row) for i, row in enumerate(rows)]
+
+    def cut_lines(words):
+        return paged([words[i:i + CONTROL_LINE] for i in range(0, len(words), CONTROL_LINE)], CONTROL_PAGE // CONTROL_LINE)
+    texts = {f"Voynich {language}": ([(page, row) for (kind, page, _), row in lines.items() if kind == language], SIGN.findall) for language in "AB"}
+    texts["Timm, text made by a rule"] = (paged(timm_sample()[1], TIMM_LINES_PER_PAGE), SIGN.findall)
+    texts["names and litanies, Juratus"] = (paged(litanies("juratus.txt"), CONTROL_PAGE // CONTROL_LINE), list)
+    texts |= {f"{book} by ear": (cut_lines(by_ear(book, sum(map(len, lines.values())))), list) for book in CONTROL_TEXTS}
+    texts["Bible"] = (cut_lines([w.lower() for w in LATIN_WORDS][:sum(map(len, lines.values()))]), list)
+    out = []
+    for name, (rows, cut) in texts.items():
+        changed = lru_cache(None)(lambda a, b, cut=cut: change(a, b, cut))
+        out.append(f"\n{name}: found / expected (ratio), by how many words apart")
+        table, joints_at = defaultdict(list), {}
+        for apart in range(1, COPY_REACH + 1):
+            groups, place = defaultdict(list), 0
+            for page, row in rows:
+                for i, (a, b) in enumerate(zip(row, row[apart:]), place):
+                    groups[page, (cut(a) or a)[-1], OPENING.match(b)[0]].append((a, i, b, i + apart))
+                place += len(row)
+            found = Counter(c for joints in groups.values() for a, _, b, _ in joints if (c := changed(a, b)))
+            expected = Counter()
+            for joints in groups.values():
+                for _, _, b, own in joints:
+                    others = [a for a, i, _, _ in joints if i != own]  # a word can't stand before itself
+                    for a in others:
+                        if c := changed(a, b):
+                            expected[c] += 1 / len(others)
+            for kind in sorted({c[0] for c in found | expected}):
+                table[kind].append((apart, *(sum(v for c, v in counts.items() if c[0] == kind) for counts in (found, expected))))
+            changes = [sum(v for c, v in counts.items() if c[0] != "same word") for counts in (found, expected)]
+            table["ALL CHANGED COPIES"].append((apart, *changes))
+            joints_at[apart] = sum(map(len, groups.values()))
+            if cut == SIGN.findall:
+                for label, signs in BOTH_WAYS.items():
+                    table[f"~ {label}"].append((apart, *(sum(v for c, v in counts.items() if c[0] != "same word" and set(c[1:]) == set(signs)) for counts in (found, expected))))
+            if apart == 1:
+                exchanges = []
+                for c in {c for c in found | expected if c[0] != "same word" and max(found[c], expected[c]) >= COPY_LEAST_PLACES}:
+                    exchanges.append(((found[c] - expected[c]) / max(expected[c], 1) ** .5, c, found[c], expected[c]))
+        for kind, cells in sorted(table.items()):
+            by_reach = {apart: (n, e) for apart, n, e in cells}
+            out.append(f"  {kind:24}" + "".join(f"{n:6} / {e:6.1f} ({n / e if e else 0:4.2f})" for n, e in (by_reach.get(k, (0, 0)) for k in range(1, COPY_REACH + 1))))
+        out.append("  joints                  " + "".join(f"{joints_at[k]:6}{'':16}" for k in joints_at))
+        out.append("  next word, strongest exchanges: " + ", ".join(f"{a or '+'}→{b or '-'} [{kind}] {n}/{e:.0f} z{z:+.1f}" for z, (kind, a, b), n, e in sorted(exchanges, reverse=True)[:COPY_SHOWN]))
+        print("\n".join(out[-len(table) - 3:]), flush=True)
+    COPIES_OUT.write_text("\n".join(out).lstrip() + "\n", encoding="utf8")
+
+
 def freedom():
     """how many spellings must every word or syllable have before its fixed pairs vanish, and what do the word counts look like then?"""
     from ring_dot_vowels import german_words
@@ -280,6 +364,8 @@ def beyond_rules():
 
 
 if __name__ == "__main__":
+    if "--changed-copies" in sys.argv:
+        sys.exit(changed_copies())
     if "--whole-words" in sys.argv:
         sys.exit(whole_words())
     if "--lists" in sys.argv:

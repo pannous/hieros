@@ -107,7 +107,7 @@ User's choice "Where the 10 pairs stand".
 | **chey okaiin** 󿐌󿐏󿐆󿐗 󿐔󿐢󿐐󿐀󿐀󿐁 | 5 | two different words, on five different pages; the sister of shey qokain |  
 
 - (C) Seven of ten are one word: said again with a change, begun again, or cut by a gap. Only three join two different words, and one or two of ten are expected by chance.  
-- (C) So the book has one kind of tie between neighbours besides the joining rules: **the next word is a changed copy of the last one.**  
+- (C) So the few bound pairs are mostly changed copies. Over the whole text such copies are only a small surplus, see "The next word as a changed copy" below.  
 
 ### Lists, recipes, names and rule-made text (2026-12-31, probes/pair_attraction.py --lists → pair_attraction_lists.out)  
 User's choice "Do lists have pairs?". Same test; beside each text five Voynich stretches with as many joints.  
@@ -146,3 +146,23 @@ The syllables that form fixed pairs are written as one word (黃帝 woŋdai, 三
 - (C) Better than single syllables (twelve spellings, 34 pairs): whole words with three spellings are as free as the Voynich and nearly as rich in different words.  
 - Mind the circle: the pairs were joined because they are pairs, so fewer of them must be left. Only the other columns are evidence.  
 - (C) What does not fit: the Voynich has more words that occur once (68 against 38 to 43 %) and at the same time fewer bits, so a few very common words beside a great many single ones. An equal number of spellings for every word cannot give that; spelling that is fixed for common words and open for rare ones was not tried.  
+
+### The next word as a changed copy (2026-12-31, probes/pair_attraction.py --changed-copies → pair_attraction_changed_copies.out)  
+User's choice "Changed copies". Copy = the next word is the same but for one sign. Expected = any first word of the same page with the same last sign before the same opening, so joining rules and the page's lean are taken out.  
+
+| next word | Voynich A | Voynich B | Timm's rule-made text | Chinese by ear (three books) |  
+|---|---|---|---|---|  
+| any one sign changed | 396 / 356 | 669 / 562 | 636 / 554 | 1.05, 1.05, 1.18 times |  
+| **q 󿐝 put on or taken off** | 9 / 5 | **82 / 47** | 6 / 8 | |  
+| o 󿐔 put on or taken off | 14 / 9 | 30 / 23 | 37 / 26 | |  
+| k 󿐢 and t 󿐣 | 16 / 11 | 50 / 41 | 4 / 3 | |  
+| l 󿐚 and r 󿐃 | 33 / 24 | 15 / 11 | 19 / 20 | |  
+| ch 󿐌󿐏 and sh 󿐊󿐏 | 23 / 22 | 17 / 16 | 9 / 12 | |  
+| the same word | 95 / 89 | 190 / 149 | 98 / 125 | 0.80 to 0.95 times |  
+
+- (C) Changed copies are real but few: some 150 more than expected in 30,000 joints, one joint in 200. They do not carry the text.  
+- (C) **One change stands out: q.** In Currier B a word comes again with or without its q 1.75 times as often as expected, also after the rule "qo- follows -y" is taken out: qokeey okeey 7, okeey qokeey 6, okeedy qokeedy 7, okedy qokedy 6, qokar okar 6, qokain okain 5. Put on 40 times, taken off 42: no order. Two or more words apart the effect is nearly gone (1.16 to 1.27).  
+- (C) So q changes nothing that would hinder saying the same word again; it looks like a mark on the word, not a part of it. (Condition: that such neighbours are one word.)  
+- k and t shrink to 66 against 53 once the joining rules are held (t_or_k.md had 72 against 51 in stirred lines).  
+- The same word twice is above chance in B at every distance from 1 to 4 (1.20 to 1.27): a lean of the line, not a doubling. Chinese by ear does not show this.  
+- Timm's rule does not show the q effect; there d, ch and o fall off the front (286 against 201), hardly ever put on.  
