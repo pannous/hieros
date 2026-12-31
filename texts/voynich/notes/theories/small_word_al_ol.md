@@ -76,3 +76,10 @@ Places in the paragraph, found / expected when the paragraph's own words are sti
 - (C) 而 never closes one either, as a word that joins two parts must not. That fits ol and or, and not every short word does this (chey, shey close as often as chance).  
 - (C) Against 而: ol ol and or or occur (13 times), 而而 never. And paragraphs open with a tall sign in 83 %, so "first" says nothing.  
 - (U) al and ar have the same places, so it may only mean that these words need a word after them. Any joining word would fit as well: 而, 以, 與, 及.  
+
+## Which joining word? (user's choice, 2026-12-31): 而 weakened  
+A joining word should have the same kinds of words on both sides.  
+- (C) 而 does: of all characters as common as it, its two sides are the most alike (黃帝內經 first of 10, 傷寒論 first of 23). 以, 與 and 及 are in the middle, so the test can see 而 only.  
+- (C) ol and or do not: ol is alike in the lowest fifth, or in the lower half.  
+- (C) By eye ol looked like a joining word, with the same word on both sides: f75v.41 shey ol shey 󿐊󿐏󿐆󿐗 󿐔󿐚 󿐊󿐏󿐆󿐗, f80v.20 qokaiin ol okaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 󿐔󿐚 󿐔󿐢󿐐󿐀󿐀󿐁, f84r.44 chcthy ol chcthy, f33r.7 aiin or aiin. But the baths repeat themselves around every word: ol, or 9.6 %, all other words 8.6 %; stars 5.0 against 5.3; other B 3.1 against 3.9.  
+- (U) So 而 is weakened. 以, 與, 及 are neither supported nor excluded. What stays about ol and or: they never close a paragraph, their first sign follows the word before and their last sign the word after.  

@@ -1,0 +1,176 @@
+50000 characters of 西遊記
+
+## onsets (% of syllables / words); last column: distance to EVA (half L1, 0 = same, 1 = disjoint)
+                              P      T      K      F      N     NG      L      R     TS      S      0   dist
+  EVA (candidate map)       3.3   13.3   18.6    0.7   10.4    5.2    8.5    3.0   16.0   12.1    8.9   0.00
+  Mandarin                  6.1   12.3   10.3    2.4    5.9    0.0    5.7    2.2   24.5   15.6   14.9   0.23
+  Cantonese                 6.1   12.3   16.7    3.5    7.2    2.5    5.8    0.0   17.7   13.2   15.0   0.15
+  Sino-Korean               8.6    8.7   19.7    0.0    6.0    0.0    2.6    0.0   20.4   14.1   19.9   0.24
+  Sino-Vietnamese           5.2   33.0   18.8    6.1   10.2    3.5    6.0    0.2   11.3    3.6    2.0   0.27
+  Tang (Late MC)            8.4   19.0   22.5    0.0    9.4    4.0    6.0    0.0   10.6   13.9    6.1   0.16
+  cluster mean              6.9   17.1   17.6    2.4    7.7    2.0    5.2    0.5   16.9   12.1   11.6   0.13
+
+## codas (% of syllables / words); last column: distance to EVA (half L1, 0 = same, 1 = disjoint)
+                           open      N     NG      M      P  T/L/R      K   dist
+  EVA (candidate map)      33.8   15.3   17.8    2.6    0.0   30.4    0.0   0.00
+  Mandarin                 63.7   18.5   17.1    0.0    0.0    0.7    0.0   0.33
+  Cantonese                50.9   15.3   17.2    3.2    1.2    6.2    5.9   0.25
+  Sino-Korean              50.6   15.6   17.4    3.2    1.4    6.2    5.6   0.25
+  Sino-Vietnamese          49.8   15.5   17.7    3.7    1.5    6.3    5.6   0.24
+  Tang (Late MC)           49.7   15.8   17.7    3.4    1.5    5.9    6.0   0.25
+  cluster mean             52.9   16.2   17.4    2.7    1.1    5.0    4.6   0.26
+
+## best many-to-one EVA onset map against the cluster mean: distance 0.13 → 0.07
+  k      17.8 %  → K
+  ch     16.0 %  → TS
+  t      11.9 %  → T
+  d      10.4 %  → N
+  zero    8.9 %  → 0
+  l       8.5 %  → L
+  sh      8.4 %  → S
+  y       5.2 %  → T   (candidate NG)
+  s       3.7 %  → S
+  r       3.0 %  → 0   (candidate R)
+  p       2.8 %  → P
+  cth     1.4 %  → P   (candidate T)
+  ckh     0.8 %  → P   (candidate K)
+  f       0.7 %  → F
+  cph     0.5 %  → P
+
+## vowel before coda NG (% of syllables with that coda, top 7)
+  EVA              (11.4 % of syllables) e 53  ∅ 13  ee 9  o 8  eeo 6  eo 4  eee 3
+  Mandarin         (17.1 % of syllables) o 20  e 19  a 15  i 12  ia 11  ua 11  ɿ 10
+  Cantonese        (17.2 % of syllables) i 29  u 24  oe 18  o 12  a 8  wo 6  aa 1
+  Sino-Korean      (17.4 % of syllables) a 23  o 15  eo 14  yeo 13  wa 9  u 7  eu 7
+  Sino-Vietnamese  (17.7 % of syllables) ươ 26  a 19  i 17  ô 11  u 9  o 7  ă 6
+  Tang (Late MC)   (17.7 % of syllables) iɑ 22  iɛ 12  u 11  e 9  iæ 7  io 6  iuɑ 6
+
+## vowel before coda N (% of syllables with that coda, top 7)
+  EVA              ( 1.7 % of syllables) a 50  o 18  oa 12  ea 5  ∅ 5  eea 5  oo 1
+  Mandarin         (18.5 % of syllables) ia 28  a 20  e 18  ua 10  ɿ 8  u 6  i 3
+  Cantonese        (15.3 % of syllables) i 31  a 24  aa 12  yu 11  u 10  o 4  eo 3
+  Sino-Korean      (15.6 % of syllables) eo 22  a 20  i 17  yeo 14  u 11  wa 6  o 5
+  Sino-Vietnamese  (15.5 % of syllables) iê 31  â 24  a 15  ô 7  ơ 6  uyê 6  oa 5
+  Tang (Late MC)   (15.8 % of syllables) e 19  i 17  ɑ 10  iɛ 9  uɑ 6  ɛ 6  iæ 5
+
+## vowel before coda M (% of syllables with that coda, top 7)
+  EVA              ( 4.5 % of syllables) a 69  o 10  ∅ 6  ai 5  eo 3  ea 2  aii 1
+  Mandarin         ( 0.0 % of syllables) 
+  Cantonese        ( 3.2 % of syllables) a 62  aa 22  i 16
+  Sino-Korean      ( 3.2 % of syllables) i 34  a 31  eu 16  eo 12  yeo 6  u 1
+  Sino-Vietnamese  ( 3.7 % of syllables) â 32  a 31  i 17  iê 10  ă 5  e 2  o 1
+  Tang (Late MC)   ( 3.4 % of syllables) i 28  yi 25  ɑ 17  o 10  e 6  iɛ 6  a 2
+
+## vowel before coda T/L/R (% of syllables with that coda, top 7)
+  EVA              (24.3 % of syllables) a 43  o 37  eo 7  ea 3  eeo 2  ∅ 2  aii 1
+  Mandarin         ( 0.7 % of syllables) e 100
+  Cantonese        ( 6.2 % of syllables) a 60  aa 12  yu 9  i 8  eo 7  u 2  o 1
+  Sino-Korean      ( 6.2 % of syllables) i 34  u 32  a 10  yeo 8  eo 5  o 3  wa 3
+  Sino-Vietnamese  ( 6.3 % of syllables) â 66  iê 8  uâ 8  a 7  ô 3  uyê 2  ê 2
+  Tang (Late MC)   ( 5.9 % of syllables) i 38  iə 29  ui 8  iuæ 5  e 4  iɛ 3  a 3
+
+## vowel before coda y (% of syllables with that coda, top 7)
+  EVA              (31.0 % of syllables) ∅ 38  ee 30  e 27  eee 3  o 1  oee 0  eo 0
+  Mandarin         ( 0.0 % of syllables) 
+  Cantonese        ( 0.0 % of syllables) 
+  Sino-Korean      ( 0.0 % of syllables) 
+  Sino-Vietnamese  ( 0.0 % of syllables) 
+  Tang (Late MC)   ( 0.0 % of syllables) 
+
+## vowel before coda open (% of syllables with that coda, top 7)
+  EVA              (27.1 % of syllables) ∅ 77  o 10  eo 6  eeo 3  a 1  e 1  ee 0
+  Mandarin         (63.7 % of syllables) ɿ 15  u 15  e 9  i 8  a 7  ao 7  ai 6
+  Cantonese        (50.9 % of syllables) i 13  ou 12  au 11  aa 9  o 8  ei 6  iu 6
+  Sino-Korean      (50.6 % of syllables) a 18  o 16  u 13  i 13  ae 12  eo 5  yo 5
+  Sino-Vietnamese  (49.8 % of syllables) a 17  i 12  ai 11  ư 10  ao 9  âu 5  iêu 5
+  Tang (Late MC)   (49.7 % of syllables) iə 9  ɑu 8  ɑ 8  iou 8  əi 6  iu 5  iɛ 5
+
+## systematic vowel map: Chinese nucleus → EVA vowel sign, fitting (vowel, coda) shares; codas grouped ['NG', 'N', 'M', 'other']; null = same search with codas shuffled against vowels
+
+  Mandarin: distance 0.230 (null 0.262–0.268)
+    ∅      ← a 11.1, ao 4.5, ai 3.8, uo 3.4, ou 2.7, iao 2.3, ie 1.9, ui 1.8, iou 1.5, iu 1.4, ei 0.9, uei 0.6
+    e      ← ia 8.3, ua 4.4, o 3.9
+    ee     ← e 12.8
+    o      ← ɿ 12.4
+    a      ← u 10.5, ue 0.9
+    other  ← i 7.8
+    eo     ← ü 1.6
+
+  Cantonese: distance 0.226 (null 0.247–0.248)
+    ∅      ← ou 6.1, au 5.4, oe 3.8, ei 3.3, iu 3.2, eoi 2.8, aai 2.5, ai 1.8, eo 1.0, ∅ 0.6, aau 0.6, wai 0.5
+    ee     ← i 19.5
+    o      ← aa 8.7, o 7.8
+    a      ← a 12.2, oi 2.8
+    e      ← u 8.0, e 1.7, wo 1.2
+    other  ← yu 4.6
+    eo     ← 
+
+  Sino-Korean: distance 0.222 (null 0.252–0.256)
+    ∅      ← a 19.6, o 12.6, e 1.1, wi 0.9, ye 0.8, ui 0.6
+    e      ← yeo 6.5, wa 4.0, eu 3.3, ya 1.4, oe 1.1
+    a      ← i 13.1
+    o      ← u 12.0
+    other  ← eo 10.5, wo 0.7
+    ee     ← ae 6.9, yo 2.7
+    eo     ← yu 1.9
+
+  Sino-Vietnamese: distance 0.214 (null 0.254–0.257)
+    ∅      ← ư 6.1, ai 5.6, ao 4.6, o 2.6, âu 2.6, iêu 2.5, ưu 1.6, ôi 0.9, oai 0.6, ơi 0.5
+    a      ← â 9.9, iê 6.0, oa 1.8, ơ 1.4, y 0.5
+    o      ← a 16.8, uâ 0.6
+    e      ← ô 5.7, ươ 5.3
+    ee     ← i 10.6
+    other  ← ê 2.2, ă 2.2, uyê 1.0, uy 0.8
+    eo     ← u 4.5
+
+  Tang (Late MC): distance 0.205 (null 0.256–0.257)
+    ∅      ← e 6.0, ɑu 4.2, iou 3.8, əi 3.0, a 2.7, ou 2.1, ɑi 1.5, eu 1.5, iɛu 1.4, ei 1.4, uəi 0.7, iəi 0.6, æi 0.5, uɑi 0.5
+    a      ← i 8.8, iɛ 7.3, iæ 2.4, yi 1.3, ia 1.1, iuɛ 0.8
+    e      ← iɑ 4.8, uɑ 2.5, ə 2.3, u 2.2, ɛ 1.0, uə 0.8, ua 0.6
+    ee     ← iə 7.7, io 3.7
+    other  ← ɑ 7.5, æ 0.9
+    o      ← o 2.8, ui 1.3, iuɑ 1.0, iuæ 0.8, yɛ 0.6
+    eo     ← iu 4.2, iuə 0.5
+
+## consensus over the varieties that beat their null: broad vowel classes per EVA sign (summed shares)
+  ∅      o 21%  a 21%  e 15%  au 15%
+  a      a 34%  i 29%  e 19%  u 13%
+  e      a 37%  ə 26%  o 16%  u 15%
+  o      a 43%  u 20%  apical 19%  o 16%
+  ee     i 47%  e 20%  ə 12%  a 11%
+  other  a 29%  ə 27%  i 20%  u 14%
+  eo     u 91%  ə 4%  a 3%  o 2%
+
+## EVA spellings of -ng against Chinese rhymes: onset leaning, cosine (Mandarin, Cantonese, Sino-Vietnamese, Tang (Late MC))
+  EVA         share   uang   iang    ang    eng    ong    ing   best
+  edy         46.7%  -0.49   0.26   0.02   0.46  -0.49   0.02   eng
+  eedy        23.3%   0.53  -0.33   0.15  -0.43   0.39  -0.08   uang
+  eody         8.4%  -0.31  -0.37   0.14   0.12   0.29  -0.24   ong
+  ∅dy          7.7%  -0.38   0.40  -0.22   0.23  -0.19   0.05   iang
+  ody          7.5%  -0.63   0.15  -0.11   0.49  -0.32   0.15   eng
+  eeody        2.6%   0.52  -0.40   0.07  -0.44   0.51  -0.13   uang
+  eeedy        1.3%   0.56  -0.17  -0.14  -0.38   0.26   0.09   uang
+  ∅g           0.6%   0.35   0.13  -0.36  -0.13  -0.07   0.17   uang
+  ag           0.3%   0.17   0.11  -0.16  -0.18   0.03   0.28   ing
+  Mandarin         rhyme shares: uang 12%  iang 12%  ang 17%  eng 22%  ong 24%  ing 13%
+  Cantonese        rhyme shares: uang 0%  iang 0%  ang 10%  eng 18%  ong 42%  ing 30%
+  Sino-Vietnamese  rhyme shares: uang 1%  iang 0%  ang 25%  eng 28%  ong 30%  ing 17%
+  Tang (Late MC)   rhyme shares: uang 2%  iang 48%  ang 9%  eng 18%  ong 23%  ing 0%
+
+## EVA spellings of -n against Chinese rhymes: onset leaning, cosine (Mandarin, Cantonese, Sino-Vietnamese, Tang (Late MC))
+  EVA         share    uan    ian     an     en     on     in   best
+  aiin        64.0%  -0.44   0.14   0.05  -0.06   0.11   0.13   ian
+  ain         26.9%   0.45  -0.12  -0.04   0.04  -0.15  -0.17   uan
+  aiiin        2.3%   0.07  -0.09   0.14  -0.13   0.16   0.10   on
+  oiin         2.2%  -0.21   0.08  -0.13   0.24  -0.00  -0.03   en
+  ∅iin         1.1%   0.20  -0.11   0.10  -0.13   0.09   0.10   uan
+  oaiin        0.8%  -0.30   0.18  -0.26   0.13  -0.08   0.12   ian
+  eaiin        0.5%  -0.20   0.05  -0.18   0.18  -0.05   0.07   en
+  ∅iiin        0.5%   0.13  -0.06   0.08  -0.15   0.08   0.15   in
+  oiiin        0.3%  -0.24   0.04   0.02   0.29   0.05  -0.05   en
+  eain         0.3%  -0.17   0.08  -0.27   0.13  -0.06   0.12   en
+  ∅in          0.3%   0.16  -0.09   0.09  -0.14   0.09   0.12   uan
+  Mandarin         rhyme shares: uan 11%  ian 31%  an 25%  en 22%  on 8%  in 3%
+  Cantonese        rhyme shares: uan 4%  ian 0%  an 35%  en 3%  on 26%  in 31%
+  Sino-Vietnamese  rhyme shares: uan 5%  ian 32%  an 40%  en 13%  on 9%  in 0%
+  Tang (Late MC)   rhyme shares: uan 8%  ian 22%  an 11%  en 42%  on 1%  in 17%

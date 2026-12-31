@@ -121,3 +121,40 @@ places in the paragraph, Currier B and Chinese books: found / expected
 chckhy words in one line, stars and baths (1829 lines): found / expected when the page is dealt again: 0: 1497 / 1499, 1: 290 / 286, 2: 36 / 39, 3: 6 / 5, 4: 0 / 1
   before chckhy (380): okain 79 (3.7x), dain 18 (2.7x), okedy 17 (0.8x), okey 12 (0.8x), okar 10 (1.7x), okal 10 (1.4x), ol 9 (1.2x), sain 7 (2.8x), chedy 7 (0.7x), ain 7 (0.9x), shedy 5 (0.6x), olkain 4 (3.3x)
   after chckhy (380): okain 34 (1.6x), okedy 26 (1.2x), okey 21 (1.5x), okal 20 (2.8x), (line end) 16, oky 10 (2.3x), okar 8 (1.3x), dain 7 (1.1x), or 7 (2.3x), lkedy 6 (4.0x), lchedy 6 (2.4x), qol 5 (1.7x)
+
+both sides of a word, Currier B, word families
+           places     alike            rank  same on both sides / expected
+  ol          367    -0.035      21% of  14      34 / 14.7
+  or          235    -0.025      36% of  22       4 / 3.9
+  al          163    +0.013      83% of  42       8 / 2.2
+  ar          247    -0.021      45% of  22       4 / 4.0
+  qol         110    +0.074      98% of  43      19 / 18.6
+  aiin        348    -0.012      57% of  14       7 / 2.9
+  daiin       188    -0.009      55% of  31      10 / 6.4
+  dal         101    +0.019      90% of  42       7 / 3.9
+  dar         145    -0.035       9% of  47       6 / 4.2
+  chedy       451    +0.013      82% of  11      37 / 20.0
+  shedy       395    -0.058       8% of  12      27 / 16.9
+  qokain      241    +0.050     100% of  22      26 / 18.8
+
+same family on both sides, inside one section: ol, or against all other words
+  baths     ol, or 9.6% (24 of 249), others 8.6% (387 of 4522)
+  stars     ol, or 5.0% (8 of 161), others 5.3% (449 of 8547)
+  other B   ol, or 3.1% (6 of 192), others 3.9% (178 of 4528)
+
+both sides of a character, 黃帝內經, inside a phrase
+           places     alike            rank  same on both sides / expected
+  而          2042    +0.088     100% of  10      16 / 6.2
+  以          1071    -0.017      64% of  22       5 / 2.8
+  與           309    -0.009      44% of  89       1 / 2.6
+  及           107    -0.001      47% of 196       0 / 1.0
+  之          4102    -0.025     100% of   3      11 / 23.2
+  者           944    -0.072      17% of  23       9 / 2.9
+
+both sides of a character, 傷寒論, inside a phrase
+           places     alike            rank  same on both sides / expected
+  而           297    +0.184     100% of  23       1 / 2.2
+  以           109    -0.024      65% of  62       0 / 0.2
+  與            65    -0.017      69% of  42       3 / 0.6
+  之           211    -0.041      41% of  39       0 / 0.4
+  者           101    -0.037      42% of  60       0 / 0.2

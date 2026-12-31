@@ -108,6 +108,12 @@ Bath words = at least 1.7 times as common in the baths as on the other five star
 - Not shared: dal/dar/dol 9, 25, 7 · olkeedy 4, 13, 6 · olkain 1, 6, 3 · dy 1, 8, 1 · solchedy, oldy, olky 0 against 2 to 3 in the baths.  
 - (U) A shared subject would bring names of things; what is shared are the commonest word families. So it may be the same way of writing rather than the same treatment.  
 
+### Whole sheet or some paragraphs? And the bath words that are missing (user's choices, 2026-12-31)  
+- (C) **The whole sheet.** Bath words against the star pages outside it: f103r 1.73, f103v 1.99, f116r 1.91; the other twenty pages 0.63 to 1.45 (highest f111v), the baths 2.40. 36 of 38 paragraphs of f103 and f116 are above 1. No group of paragraphs stands out.  
+- (U) A subject would come and go with the recipes. So this is a way of writing, held through a whole sheet, and not a treatment described there.  
+- (C) **dal, dar, dol, dy are no bath words.** They are as common in the herbal and pharma pages (23 to 31, dy 6 to 13 in 1,000) as in the baths (25, 8); only the star pages lack them (8, 1). So the stars avoid d- words, 103/116 included.  
+- (C) **Real bath words, rare everywhere else:** sol, sar, sal, sor 󿐊󿐔󿐚 󿐊󿐐󿐃 󿐊󿐐󿐚 󿐊󿐔󿐃 14 in 1,000 (elsewhere 3 to 8), olkeedy 󿐔󿐚󿐢󿐆󿐆󿐉󿐗 13 (0 to 7), olkain 󿐔󿐚󿐢󿐐󿐀󿐁 6 (0 to 3), solchedy 󿐊󿐔󿐚󿐌󿐏󿐆󿐉󿐗 3 (0 to 1). They are the ones 103/116 does not share. sol is one of the candidates for 水 "water" in f75r_page.md, which this fits; the olk- words are in ol_bathe.md.  
+
 ### The paragraphs with the frame, by eye, and the third word (user's choices, 2026-12-31; probes/gallows_frames.py --words)  
 - (C) On both sheets the frame stands inside runs of lines that nearly all have a chckhy word: f116r.40–44 qokain shckhy · qokchy chckhy · qokain sheckhy · teey chcphy · qokain shckhy; f80r.41–44 shedy checkhy · qokain checthy · qokar checkhy · qokain shckhy. Nearest to each other: f116r.42 **qokain sheckhy qokain** and f80r.42 **qokain checthy qokain**.  
 - (C) By eye they seemed to come once in a line, as a step or a dose would. Counted, they do not: lines with 0, 1, 2 of them 1497, 290, 36, by chance 1500, 285, 39.  

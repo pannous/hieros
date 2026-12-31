@@ -8,7 +8,7 @@
 - 2,728 Cantonese characters had two readings glued together (sing1(seng1) → siŋseŋ) in chinese_varieties.py; fixed 2026-12-22. bath_*.py rerun (no change that matters); still to rerun: chedy, coda_classes, dialect_statistics, final_liquids, key_fit, key_fit_repeat, silk_road_scripts  
 - About 220 dialect tables lost or split the first consonant in chinese_varieties.py (武汉 三 san → an); fixed 2026-12-22. Rerun: year_spellings, three_endings, weak_nasal, ring_numbers (no conclusion changes); TODO rerun the other probes that go through all tables, together with the Cantonese ones above  
 - read_aloud: final g still reads uang and keeps the vowel before it (cheg = Həuang); with eedy = Eng, g needs its own value (2026-12-23)  
-- test: -ang is nearly missing (a + dy 12 tokens vs 9–25 % of Chinese -ng syllables): where does -ang hide? (2026-12-23)  
+- DONE (notes/theories/ang_gap.md) test: -ang is nearly missing (a + dy 12 tokens vs 9–25 % of Chinese -ng syllables): where does -ang hide? (2026-12-23)  
 - homonyms.glyphs has no glyph for the rare signs @140 @169 @170 @171 @172 @192 @240 @243 (rare.tsv shows ? for them; freq_candidates.py lists them on every run)  
 - DONE (6ba8170c, under 0.5% left) sound_similarity: readings with symbols no table knows (h j p r w ŋ η left inside the rhyme) are scored as mismatches: parse or clean them (probes/sound_similarity.py report_unknown)  
 - probes/chinese_varieties.py: ruff E741 (ambiguous variable name l) on old lines; rename (found 2026-12-23)  

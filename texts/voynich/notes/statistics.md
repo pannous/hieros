@@ -302,3 +302,5 @@ Per 1,000 words all four together: baths 50.9, stars 42.7, other B 56.7, Currier
 - chckhy words per 1,000 along the star order 103/116 to 104/115: 37, 23, 11, 8, 2, 6; baths 20 to 38. Frame shey + qokain + chckhy: theories/original_order.md.  
 - ol, or close 1 of 476 paragraphs (12 expected), 而 0, 也 twelve times chance. theories/small_word_al_ol.md.  
 - chckhy words fall into the lines by chance; before them -ain words 2.7 to 3.7 times chance. theories/original_order.md.  
+- Same word family on both sides, ol and or against other words: baths 9.6 / 8.6 %, stars 5.0 / 5.3 %, other B 3.1 / 3.9 %. theories/small_word_al_ol.md.  
+- Bath words by star page and by section: theories/original_order.md.  

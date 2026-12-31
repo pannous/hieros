@@ -329,9 +329,67 @@ def paragraph_places():
     return out
 
 
+JOINING = "而以與及"
+JOIN_LEAST = 60        # places a word needs to be compared
+
+
+def family(word):
+    """front mark, k/t, vowel length and strokes ignored"""
+    return re.sub("^(qo|o|y|l|ol|qol)(?=[ktcs])", "", re.sub("e+", "e", re.sub("i+", "i", word)).replace("t", "k").replace("sh", "ch")).replace("edy", "ey")
+
+
+def sides(lines, wanted, unit=lambda w: w):
+    """do the same kinds of words stand on both sides of a word? likeness of the two sides (1 = the same mixture), its rank among all words as common, and how often the very same word stands on both"""
+    before, after, twice, seen = defaultdict(Counter), defaultdict(Counter), Counter(), Counter()
+    every = Counter(unit(w) for line in lines for w in line)
+    size = every.total()
+    for line in lines:
+        for a, w, b in zip(line, line[1:], line[2:]):
+            seen[w] += 1
+            before[w][unit(a)] += 1
+            after[w][unit(b)] += 1
+            twice[w] += unit(a) == unit(b)
+
+    def alike(w):
+        x, y, n = before[w], after[w], seen[w]
+        lean = [(x[u] / n - every[u] / size, y[u] / n - every[u] / size, every[u] / size) for u in x.keys() | y.keys()]
+        top = sum(p * q / e for p, q, e in lean)
+        return top / (sum(p * p / e for p, _, e in lean) * sum(q * q / e for _, q, e in lean)) ** .5
+    table = {w: alike(w) for w, n in seen.items() if n >= JOIN_LEAST}
+    chance = {w: sum(before[w][u] * after[w][u] for u in before[w]) / seen[w] for w in table}
+    out = []
+    for w in wanted:
+        if w in table:
+            near = [v for v in table if seen[w] / 2 <= seen[v] <= 2 * seen[w]]
+            out.append(f"  {w:8}{seen[w]:7}{table[w]:+10.3f}{sum(table[v] <= table[w] for v in near) / len(near):9.0%} of {len(near):3}{twice[w]:8} / {chance[w]:.1f}")
+    return out
+
+
+def joining_lines():
+    """ol, or beside 而 以 與 及: do they join like with like?"""
+    head = f"  {'':8}{'places':>7}{'alike':>10}{'rank':>16}{'same on both sides / expected':>31}"
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha():
+            lines[t.folio, t.line].append(t.word)
+    out = ["", "both sides of a word, Currier B, word families", head] + sides(list(lines.values()), ("ol", "or", "al", "ar", "qol", "aiin", "daiin", "dal", "dar", "chedy", "shedy", "qokain"), family)
+    out += ["", "same family on both sides, inside one section: ol, or against all other words"]
+    section = {(t.folio, t.line): {"S": "stars", "B": "baths"}.get(t.I, "other B") for t in tokens()}
+    for name in ("baths", "stars", "other B"):
+        found = {True: [], False: []}
+        for place, w in lines.items():
+            if section[place] == name:
+                for a, b, c in zip(w, w[1:], w[2:]):
+                    found[b in ("ol", "or")].append(family(a) == family(c))
+        out.append(f"  {name:10}" + ", ".join(f"{label} {sum(v) / len(v):.1%} ({sum(v)} of {len(v)})" for label, v in (("ol, or", found[True]), ("others", found[False]))))
+    for book in SMALL_BOOKS[:2]:
+        out += ["", f"both sides of a character, {book}, inside a phrase", head] + sides(HAN.findall(body(TEXTS[book])), JOINING + "之也者")
+    return out
+
+
 def main():
     if "--words" in sys.argv:
-        text = "\n".join(whole_words() + small_words() + q_before_small_word() + small_characters() + paragraph_places())
+        text = "\n".join(whole_words() + small_words() + q_before_small_word() + small_characters() + paragraph_places() + joining_lines())
         WORDS_OUT.write_text(text + "\n", encoding="utf8")
         print(text)
         return

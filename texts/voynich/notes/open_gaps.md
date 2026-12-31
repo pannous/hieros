@@ -15,7 +15,7 @@ Ordered by how much each would complete the system. Readings: read_aloud.py; agr
 8. **Diphthong endings -i and -u** (ai, ei, ao, ou) are not separated. Candidates: 󿐔ᶥ (o) and final y as an open glide.  
 
 ## Vowels  
-9. **ü** has no sign. **i** is only ee/eee. **a before -ŋ is missing**: EVA has almost no a + dy, the -ang gap, only partly filled by iang/uang.  
+9. **ü** has no sign. **i** is only ee/eee. **a before -ŋ is missing**: EVA has almost no a + dy, the -ang gap, only partly filled by iang/uang. In Hakka and Cantonese there is hardly a gap (theories/ang_gap.md).  
 
 ## Signs still unread  
 10. v 󿐛 (weakly s) and z 󿐞.  

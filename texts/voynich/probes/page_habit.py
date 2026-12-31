@@ -704,9 +704,36 @@ def bath_word_lines():
     return out + [f"  {w:12}{times:6.1f}x {a:7.1f}{b:7.1f}{c:7.1f}   {', '.join(f for f, _ in forms[w].most_common(4)):44} " + "; ".join(places[JOINT[0], w][:BATH_EXAMPLES]) for times, w, a, b, c in listed]
 
 
+def bath_word_pages():
+    """the bath words on every star page and in every paragraph of the joint sheet, against the star pages outside it (1.0)"""
+    pages, baths, paragraphs, page = defaultdict(Counter), Counter(), [], None
+    for t in tokens():
+        if t.I in "SB" and t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha():
+            if t.I == "B":
+                baths[joined(t.word)] += 1
+                continue
+            if t.para_start and t.line_pos in ("first", "only") or t.folio != page:
+                paragraphs.append((t.folio, t.line, []))
+            page = t.folio
+            pages[page][joined(t.word)] += 1
+            paragraphs[-1][2].append(joined(t.word))
+    sheet = [f"f{leaf}{side}" for leaf in (JOINT[0], 219 - JOINT[0]) for side in "rv"]
+    others = sum((c for p, c in pages.items() if p not in sheet), Counter())
+
+    def rate(counts, w):
+        return (counts[w] + 0.5) / counts.total()
+    chosen = {w for w, n in baths.items() if n >= BATH_LEAST and rate(baths, w) >= BATH_TIMES * rate(others, w)}
+    usual = sum(rate(others, w) for w in chosen)
+
+    def times(words):
+        return sum(w in chosen for w in words) / len(words) / usual
+    out = ["", "bath words by star page (1.0 = star pages outside the joint sheet; baths " + f"{times(list(baths.elements())):.2f})", "  " + ", ".join(f"{p} {times(list(c.elements())):.2f}" for p, c in pages.items() if c.total() > 100)]
+    return out + [f"  {p}, by paragraph (first line): " + ", ".join(f"{line} {times(w):.1f}" for q, line, w in paragraphs if q == p and len(w) >= 15) for p in sheet if p in pages]
+
+
 def main():
     if "--joint" in sys.argv:
-        text = "\n".join(joint_lines(random.Random(SEED)) + frame_lines(random.Random(SEED)) + bath_word_lines())
+        text = "\n".join(joint_lines(random.Random(SEED)) + frame_lines(random.Random(SEED)) + bath_word_lines() + bath_word_pages())
         OUT.with_name("page_habit_joint.out").write_text(text + "\n", encoding="utf8")
         print(text)
         return

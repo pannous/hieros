@@ -1299,3 +1299,6 @@ As common as in the medical classics, but they stand side by side as often as ch
 
 ## ol, or = 也 (2026-12-31)  
 也 closes a paragraph twelve times as often as chance, ol and or once in 476 paragraphs (12 expected). A joining word such as 而 stays possible. Details: small_word_al_ol.md.  
+
+## ol, or = 而 (2026-12-31)  
+而 has the same kinds of words on both sides, more than any character as common; ol and or do not. "shey ol shey" is no more frequent than the same word around any other word of the baths. Details: small_word_al_ol.md.  

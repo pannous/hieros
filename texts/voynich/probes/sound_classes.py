@@ -10,8 +10,10 @@ classed by the candidate mapping below (beliefs.md, 2026-12-21).
 Classes: P p/b · T t/d · K k/g · F f/v · M · N · NG · L · R r/ʐ · TS affricates · S sibilants · H h/x · 0 zero."""
 import random
 import re
+import sys
 import unicodedata
 from collections import Counter, defaultdict
+from pathlib import Path
 
 from voynich_corpus import tokens
 from entropy_languages import CHINESE, han, unihan
@@ -253,7 +255,8 @@ def coda_rhymes(eva_counts, by_variety, coda):
     -n set) follows the same onsets? Both sides as deviation from their own coda average, cosine (+1 same leaning),
     averaged over the varieties that fit. Glide rhymes (u-, i-) are invisible in Cantonese (folded into gw-/kw-)."""
     rhymes = [r + CODA_SPELLING[coda] for r in RHYME_ORDER]
-    has = lambda rest: rest[1] == coda
+    def has(rest):
+        return rest[1] == coda
     eva_mean, eva_total = onset_profile(eva_counts, has)
     chinese = {}
     for name in RHYME_VARIETIES:
@@ -312,10 +315,12 @@ def best_vowel_map(eva_joint, chinese):
     (local search from each nucleus's nearest sign by coda profile). Returns distance and map."""
     signs = sorted({v for v, _ in eva_joint})
     nuclei_ = sorted({v for v, _ in chinese})
-    profile = lambda j, v: {c: j[(v, c)] / (sum(j[(v, g)] for g in CODA_GROUP_NAMES) or 1) for c in CODA_GROUP_NAMES}
+    def profile(j, v):
+        return {c: j[(v, c)] / (sum(j[(v, g)] for g in CODA_GROUP_NAMES) or 1) for c in CODA_GROUP_NAMES}
     pooled = joint(chinese)
     mapping = {n: min(signs, key=lambda s: half_l1(profile(pooled, n), profile(eva_joint, s))) for n in nuclei_}
-    distance = lambda m: half_l1(joint(chinese, lambda v: m[v]), eva_joint)
+    def distance(m):
+        return half_l1(joint(chinese, lambda v: m[v]), eva_joint)
     best, improved, rounds = distance(mapping), True, SEARCH_ROUNDS
     while improved and rounds:
         improved, rounds = False, rounds - 1
@@ -370,7 +375,30 @@ def vowel_class(nucleus):
     return next(c for pattern, c in VOWEL_CLASS_RULES if re.search(pattern, nucleus))
 
 
+NASAL_RHYMES = {"-ang": "[aɑæɐʌ]ŋ$", "-ong -ung": "[oɔuʊ]ŋ$", "-eng -ing": "[eɛəiɪyɨ]ŋ$", "all -ng": "ŋ$", "-an": "[aɑæɐʌ]n$", "other -n": "[^aɑæɐʌ]n$", "-m": "m$"}
+CORE_VARIETIES = {"K": "Hakka", "C": "Cantonese", "D": "Dunhuang", "T": "Tang", "N": "Min", "W": "Wu"}
+VOYNICH_NASALS = {"-ady": "ady$", "-edy": "(?<!e)edy$", "-eedy": "ee+dy$", "-ody": "ody$", "-chdy, -kdy": "[^eoa]dy$", "-aiin": "aii+n$", "-ain": "ain$", "-m": "m$"}
+
+
+def nasal_rhymes():
+    """share of each nasal rhyme among the syllables of the old Chinese texts, by variety, beside the Voynich endings: where is -ang?"""
+    from freq_candidates import setup  # loads every dialect table, so only for this option
+    _, sounds, _, _, _, old = setup()
+    out = ["nasal rhymes, % of all syllables in the old texts", f"  {'':12}" + "".join(f"{r:>11}" for r in NASAL_RHYMES)]
+    for v, name in CORE_VARIETIES.items():
+        known = {c: sounds[c][v][0] for c in old if v in sounds.get(c, {})}
+        total = sum(old[c] for c in known)
+        out.append(f"  {name:12}" + "".join(f"{100 * sum(old[c] for c, s in known.items() if re.search(p, s)) / total:11.1f}" for p in NASAL_RHYMES.values()))
+    words = [t.word for t in tokens() if t.locus_type[0] == "P" and t.word.isalpha()]
+    return out + ["", "Voynich endings, % of all words: " + ", ".join(f"{name} {100 * sum(bool(re.search(p, w)) for w in words) / len(words):.1f}" for name, p in VOYNICH_NASALS.items())]
+
+
 def main():
+    if "--ang" in sys.argv:
+        text = "\n".join(nasal_rhymes())
+        Path(__file__).with_name("sound_classes_ang.out").write_text(text + "\n", encoding="utf8")
+        print(text)
+        return
     text = "".join(han(CHINESE["西遊記"]) for _ in [0])[:SAMPLE_CHARACTERS]
     eva_onsets, eva_codas = eva()
     onset_rows, coda_rows = [("EVA (candidate map)", shares(eva_onsets, ONSET_CLASSES))], [
@@ -380,7 +408,8 @@ def main():
         onsets, codas, syllables[name] = variety(text, field, parse)
         onset_rows.append((name, shares(onsets, ONSET_CLASSES)))
         coda_rows.append((name, shares(codas, CODA_CLASSES)))
-    cluster = lambda rows: [sum(col) / (len(rows) - 1) for col in zip(*[v for _, v in rows[1:]])]
+    def cluster(rows):
+        return [sum(col) / (len(rows) - 1) for col in zip(*[v for _, v in rows[1:]])]
     onset_rows.append(("cluster mean", cluster(onset_rows)))
     coda_rows.append(("cluster mean", cluster(coda_rows)))
     print(f"{len(text)} characters of 西遊記")
