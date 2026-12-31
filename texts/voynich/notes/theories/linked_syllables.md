@@ -117,6 +117,22 @@ Every ending and start of the Voynich was given a place in the mouth so that its
 - (C) What every best way has in common needs no sounds: **the Voynich has two camps.** Endings -y 󿐗 and -o 󿐔 on one side, -n 󿐁, -r 󿐃 and -s 󿐊 on the other, -l 󿐚 by itself; starts q, k, t, l, r go with the first, ch 󿐌󿐏 and sh 󿐊󿐏 with the second.  
 - (U) The spells have a rule of four places (ŋk, nt, mp, tl), the Voynich more a rule of two. That weakens the likeness in kind; the likeness in size stays. Two camps would suit "ends in a vowel or not", as in the reading of -y and -o as vowels (o_joins_words.md).  
 
+## One word, several spellings inside one spell (night shift, 2026-12-31; 大悲咒 with its Sanskrit, probes/data/buddhist/dabei.raw, 84 lines, read by eye)  
+| Sanskrit | line | written | Tang | in Tibetan letters (Dunhuang) |  
+|---|---|---|---|---|  
+| śvarāya | 3 | 爍缽囉耶 | ɕɑk ? lɑ ja | ɕag ? la ja |  
+| | 11, 32 | 室佛囉(耶) | ɕit vut lɑ ja | ɕir bur la ja |  
+| | 58 | 室皤囉夜 | ɕit bɑ lɑ ja | ɕir ba la ja |  
+| | 79 | 爍皤囉夜 | ɕɑk bɑ lɑ ja | ɕag ba la ja |  
+| (a)valokite | 3 | 婆盧羯帝 | bɑ lu kˠət tej | ba lo kar te |  
+| | 11, 78 | 婆盧吉帝 | bɑ lu kʲit tej | ba lo kjir te |  
+
+- (C) **The start of each syllable stays, the ending and the vowel change:** ɕak / ɕit for ś, vut / bɑ for va, kət / kit for ki. 耶 and 夜 for ya are the same sound with two characters.  
+- (C) Why the joints fit: 漫哆囉 man-t.. = mantra, 勝羯囉 ɕiŋ-kat-la = śaṅkara, 悉殿都 sit-den-tu = sidhyantu, 謹墀 kin-ɖi = (nara)kindi, 者吉囉 tɕa-kit-la = cakra, 薩婆 in Tibetan letters sar-ba = sarva.  
+- (U) So foreign words in Chinese syllables bring both things the Voynich has: endings that suit the next start, and one word with changing endings (qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁, qokain 󿐝󿐔󿐢󿐐󿐀󿐁, qokal 󿐝󿐔󿐢󿐐󿐚, qokar 󿐝󿐔󿐢󿐐󿐃). Likely only if the text is Chinese.  
+- Against: two words out of about fifty vary; most words are written the same way each time (娑婆訶 14 times, 摩訶, 悉陀夜). A pattern seen by eye, not counted against chance.  
+- For the counts above: the spell texts hold some lines of plain Chinese (the translation beside 大悲咒, the opening verses of 楞嚴咒). That can only make the spells' link look weaker.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

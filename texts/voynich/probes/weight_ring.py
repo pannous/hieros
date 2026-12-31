@@ -510,6 +510,26 @@ def refrains():
     chance = [len(returning(dealt_again(rng))) for _ in range(DEALS)]
     print(f"{len(found)} strings of four return with other endings; words dealt inside the page, first and last sign kept: "
           f"mean {sum(chance) / DEALS:.1f}, highest {max(chance)}")
+    hand = {(t.folio, t.line): t.L for t in tokens()}
+
+    def tails_crossed(rng):
+        """lines change their tails where they hold the same stem: every pair of neighbouring stems stays, longer phrases break"""
+        rows, places = {k: list(v) for k, v in lines.items()}, defaultdict(list)
+        for key, row in rows.items():
+            for i, word in enumerate(row):
+                places[hand[key], stem(word)].append(key)
+        for (_, shared), keys in places.items():
+            for one in keys:
+                other = rng.choice(keys)
+                if one != other:
+                    here, there = ([i for i, w in enumerate(rows[k]) if stem(w) == shared] for k in (one, other))
+                    if here and there:
+                        i, j = rng.choice(here), rng.choice(there)
+                        rows[one], rows[other] = rows[one][:i] + rows[other][j:], rows[other][:j] + rows[one][i:]
+        return rows
+    chance = [len(returning(tails_crossed(rng))) for _ in range(DEALS)]
+    print(f"with every pair of neighbouring stems kept: mean {sum(chance) / DEALS:.1f}, {min(chance)} to {max(chance)}, "
+          f"as many in {sum(c >= len(found) for c in chance)} of {DEALS}")
     for places in sorted(found.values(), key=lambda v: -min(sum(map(len, four)) for _, four in v)):
         print("  " + "; ".join(f"{folio}.{line} {' '.join(four)}" for (folio, line), four in places))
 

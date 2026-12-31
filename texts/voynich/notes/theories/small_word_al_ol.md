@@ -152,6 +152,7 @@ Share of -l 󿐚 (against -r 󿐃) after a or o, by the next sign (probes/gallow
 
 ## Four words that return with other endings (night shift, 2026-12-31, probes/weight_ring.py refrains)  
 - (C) 146 strings of four words come back with the same stems and other endings; with the words dealt again inside their page (first and last sign kept, so the joining rules stay) 89, at most 114 in 40 deals. Exact strings of four return only once in the whole book.  
+- **Corrected the same night:** with every pair of neighbouring stems kept (lines change their tails at the same stem) chance is 131, 114 to 149, 2 of 40 as good. So most of the surplus is the habit of pairs; whole phrases add little, if anything.  
 - By eye the best, each from two places:  
 
   | | | |  
@@ -163,5 +164,5 @@ Share of -l 󿐚 (against -r 󿐃) after a or o, by the next sign (probes/gallow
   | f35r.14 | otchor daiin shol qotaiin | 󿐔󿐣󿐌󿐏󿐔󿐃 󿐉󿐐󿐀󿐀󿐁 󿐊󿐏󿐔󿐚 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 |  
   | f44v.2 | otchol daiin shol qotor | 󿐔󿐣󿐌󿐏󿐔󿐚 󿐉󿐐󿐀󿐀󿐁 󿐊󿐏󿐔󿐚 󿐝󿐔󿐣󿐔󿐃 |  
 
-- (U) So phrases do return, only written or spoken with other endings. That is one half of an answer to "no fixed phrases": the stem carries the phrase, the ending is free.  
+- (U, weak after the correction) Phrases may return, written or spoken with other endings. That is one half of an answer to "no fixed phrases": the stem carries the phrase, the ending is free.  
 - Against: the stems are few (qok-, ch-, sh-, ok-), and neighbours in the book resemble each other, which the dealing breaks; part of the surplus may come from that.  
