@@ -1,0 +1,88 @@
+
+Currier A: 9257 joints, 53 break a rule: -r k- 15/76, -y a- 15/84, -n k- 15/60, -r t- 8/38
+  first joint of the line       15% of them,  21% of all joints
+  last joint                    21% of them,  21% of all joints
+  first line of a paragraph     17% of them,  17% of all joints
+  word before has 1-2 signs     11% of them,  14% of all joints
+  word after has 1-2 signs      13% of them,  16% of all joints
+  each place against its own endings and starts, found/expected:
+    first joint                        8/51   -r k- 3/19, -y a- 3/10, -n k- 2/14, -r t- 0/8
+    in between                        34/151   -r k- 9/44, -y a- 10/51, -n k- 7/33, -r t- 8/22
+    last joint                        11/57   -r k- 3/13, -y a- 2/23, -n k- 6/13, -r t- 0/8
+    last joint without am, ary, aly …  11/53   -r k- 3/13, -y a- 2/18, -n k- 6/14, -r t- 0/8
+    pages stars                       10/36   -r k- 1/3, -y a- 6/27, -n k- 0/1, -r t- 3/4
+    pages herbal                      30/173   -r k- 10/60, -y a- 4/31, -n k- 12/49, -r t- 4/33
+  words before: chor 4 (of 169), daiin 3 (of 373), shor 3 (of 66), qodaiin 2 (of 13), shodan 1 (of 1), shear 1 (of 6), cheor 1 (of 48), tchor 1 (of 17), pchooiin 1 (of 1), foeear 1 (of 1), odaiiin 1 (of 1), ychear 1 (of 2), chokain 1 (of 2), shy 1 (of 52)
+  words after: kol 4 (of 26), ar 4 (of 51), kchey 3 (of 10), kar 2 (of 7), kos 1 (of 2), kshy 1 (of 6), kaiin 1 (of 18), kor 1 (of 16), kcham 1 (of 1), ksheo 1 (of 3), kshor 1 (of 1), kchdy 1 (of 1), keoky 1 (of 1), arg 1 (of 1)
+  pages: f58r 6 (expected 1.9), f58v 4 (expected 1.9), f1r 3 (expected 1.1), f11v 2 (expected 0.2), f6r 2 (expected 0.4), f3v 2 (expected 0.4), f51r 2 (expected 0.4), f6v 2 (expected 0.5), f89r1 2 (expected 0.6), f89v2 2 (expected 0.9)
+    f1r.8: yshey shody okchoy otchol chocthy os chy dain chor | kos
+    f1r.23: ydoin chol dain cthal dar shear | kaiin dar shey cthar
+    f3v.12: osh chodair ytchy tchor | kcham s
+    f6r.2: daiin chckhy chor chor | kar cthy
+    f6v.2: oees chor chckhy qoekchar cheas odaiiin | kchey chor chaiin
+    f8v.13: chokain | keoky otorchy satar
+    f11v.7: ycheor | ksho dor cthey s chold
+    f14v.1: pdychoiin yfodain otyshy dy ypchor daiin | kol ydain
+    f15v.2: @138;chor or oro r aiin cthy | ain dar
+    f28v.2: ykcholy qoty chy dy qokchol chor | tchy qokchody cheor o
+    f35r.12: olor chy chaiin chy taiin | kchey koldy
+    f45r.5: kol sho pchor | kchey ty opchaldy otshy qokchy dol daiin
+    f49r.1: pychol dy shor shol shtchy shorpchor opchor shor | kchy
+    f51r.11: tchodaiin opheody qokol oteodaiin | kol otag
+    f51v.9: daiin ckhol shain | kcholol
+    f52v.1: pchor chcphol cphaiiin otcheor ytor | kol chocphar
+    f58r.2: dshodal or ckhy olchear char | tal ytal ytar olchokal
+    f58r.16: typchey | ar air ytashy qotyshey pchdy dshaly pydaly choky opy
+    f58r.40: yroleeey | ar airaly pchody tshaly alols ykaly kar aram
+    f58v.3: todal qotain sho@246;k@191;@191;hy qokeol okey qokalchal daly | ar aim
+    f58v.25: qotain okeor sheey qokeol okeoly qokaly qokair or | tas ykal
+    f88v.25: ykeey sheor | tos checkhy dain cheos cheockhy saldy
+    f89r1.20: daim cheom qoaithy | air cheody ldain dal chom chtaii@197;
+    f89v2.7: kosar sheol s aiin | koiin chtodaiin pdiin choty qofoiin dy qopdal doiir ofaiin ol cfheol dam
+    f96v.5: tockhy cthey ckheeody | ar eeeykey
+    f100v.21: soral okor ol choy ly | araroy okar cheeeal cheokeol orey
+    f101v.27: sal chol choly okeey dal qol shckheol chol cthear | keeol cheeo ol chs oraiin qokeeey soiin qodaiin cheol qokeey daiin cheodam
+
+Currier B: 20486 joints, 182 break a rule: -y a- 93/664, -n l- 38/223, -s q- 20/91, -n k- 12/121, -o S- 10/45, -n r- 6/68, -s d- 3/27
+  first joint of the line       16% of them,  13% of all joints
+  last joint                    24% of them,  13% of all joints
+  first line of a paragraph     21% of them,  21% of all joints
+  word before has 1-2 signs      4% of them,  10% of all joints
+  word after has 1-2 signs      26% of them,  11% of all joints
+  each place against its own endings and starts, found/expected:
+    first joint                       28/166   -y a- 13/80, -n l- 1/29, -s q- 3/15, -n k- 4/18
+    in between                       111/849   -y a- 56/450, -n l- 27/148, -s q- 13/69, -n k- 7/89
+    last joint                        43/223   -y a- 24/131, -n l- 10/47, -s q- 4/6, -n k- 1/13
+    last joint without am, ary, aly …  36/192   -y a- 17/102, -n l- 10/47, -s q- 4/6, -n k- 1/13
+    pages stars                      114/721   -y a- 55/366, -n l- 31/163, -s q- 10/41, -n k- 8/72
+    pages bath                        26/189   -y a- 12/74, -n l- 4/46, -s q- 3/21, -n k- 2/17
+    pages herbal                      24/168   -y a- 12/109, -n l- 3/7, -s q- 6/13, -n k- 1/23
+  words before: chedy 6 (of 452), lkain 5 (of 31), chey 3 (of 230), ain 3 (of 86), kaiin 3 (of 58), okaiin 3 (of 158), otain 3 (of 83), aiin 3 (of 345), o 3 (of 78), cheos 3 (of 18), lkaiin 3 (of 45), qoky 3 (of 84), shedy 2 (of 402), cheody 2 (of 45)
+  words after: ar 21 (of 260), aiin 19 (of 366), al 9 (of 185), am 5 (of 54), r 4 (of 82), l 4 (of 135), lkar 3 (of 31), lkl 3 (of 6), arain 3 (of 4), ain 2 (of 97), qokar 2 (of 134), sheor 2 (of 21), qokeey 2 (of 236), ary 2 (of 14)
+  pages: f115v 11 (expected 3.2), f112r 9 (expected 3.2), f105v 8 (expected 3.2), f113v 7 (expected 4.0), f105r 6 (expected 3.0), f112v 6 (expected 3.3), f106v 6 (expected 3.5), f104r 6 (expected 3.6), f107v 6 (expected 3.7), f95r1 3 (expected 0.8)
+    f26r.1: ofshod chypchey ypchedy | ain
+    f40v.17: tochey qokeedy qokaiin okeos | qokar
+    f50v.6: daiin | kedair okal chody qokedy okar okchey okedy otar chkeey
+    f76r.2: dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals | qokeey
+    f77r.22: qoteedy | al lchedy r oin chy chedaiin cheey okedy qoky
+    f79v.32: olkeey ol or ocheey ol ol o keeedy checkhy | aror
+    f81v.10: polshy | ashyteed qop okeedy otedy okshedy qoty dairam
+    f84v.34: qokain ol chedy | alchey s al or chdy dchey okey lchy
+    f86v5.31: tol kaiin ytchdy chol ytedy ytain qodaiin ytody ykeshy | ar
+    f95r1.10: daiin chckhy okaiin chckhy daiin ykedy epiin okaraiin | ls
+    f103v.27: fcheody | arar okeey okeey lchedy oteal lpar otedy qotar otaryly
+    f104r.44: okcheochy cheey qoeedaiin qokeey | ar cheol olkair qokaiin otaiin okam
+    f105r.20: s aiin chey teol ykair paiir olkaiin olfaiin odar al airody | al teedar dam
+    f105v.19: ycheey | aiin otleey lkaiir cheeo taiin okeed ail kchey rokaix am
+    f106v.18: pshodalos | qokshdy qokshy opchdy qokshd ar shdar oeedy qotaly dairy
+    f107r.42: pcholky sokeey | aiin oteey ykchey paichy okeey tain ar arodl kairam
+    f107v.48: oteedy qokey qokeedy chody chey qoky oteey otain chey | aiinal
+    f108v.12: tshedky sheckhy | akey sheey teeody qokedy qokeedy shok ar aiin okeey tedam
+    f111r.45: oain ain | keeey teed checkhed iir okeey lkeeey okeeo lkeey lkeey lkeedy qoky
+    f111v.35: oain okaiin chcthy lkain | lchey lshekain qotal shedy chkeey lkeeed lkain y
+    f112r.42: pol ar shedy qokaiin y okeedy qotal chody oteody | araryteop
+    f112v.45: ycheey chokeey okasal tchdy oteol chcthy | alaiin char al kamdam
+    f113v.18: pychdar chckhedy otshedy tcheepchey lky lkches | qokody lkeshdy fchocthor opam
+    f114r.30: y chedar okeedy lkeedy | aiin oeedaiin qoaiin ykedy okair olkeedy qoain ain okeey ram
+    f115v.4: ykcheodain | lkchedy otechdy qotar or al ytchedy lched otchd chokeedy
+    f115v.39: dairal chain ykeedy qokedy qokain lkaiin | lkchey lkain lror

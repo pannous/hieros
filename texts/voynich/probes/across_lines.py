@@ -12,7 +12,8 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--spelling": when a word is exchanged in the same frame (爍皤囉 / 室皤囉), does the start of the syllable stay or its ending?
 "--groups": is the link of the spells only inside a group of Indian words or also across the 。 between two groups?
 "--breaks": could a Voynich line hide breaks where the next word starts freely, and is the link even along the line?
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks] > across_lines[_verse|_once|...].out"""
+"--strays": the few joints that break the rules, with their words, places and pages, to be read by eye.
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks|--strays] > across_lines[_verse|_once|...].out"""
 import html
 import random
 import re
@@ -46,6 +47,8 @@ PLACES = {  # endings, and starts by place in the mouth; Voynich signs as one_si
     "Voynich": ("ynlr", {"q": "q", "k t": "kt", "ch": "C", "sh s": "Ss", "d": "d", "l r": "lr", "o a y": "oay"})}
 SPELL_JOINTS = {"inside": r"(?=([㐀-鿿])([㐀-鿿]))", "across": r"([㐀-鿿])[。，、]\s*(?=([㐀-鿿]))"}
 CLOSING_SOUNDS = "ŋnmtkpʔh"
+LINE_END_WORDS = {"am", "ary", "aly", "dam", "arom"}
+STRAY = 0.25  # a joint found this seldom against chance breaks a rule
 BREAK_FLOOR, PLACES_SHOWN = 25, 7  # expected joints an avoided start needs; joints of the line measured one by one
 BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
 VERSE_DEALS, SAMPLES = 50, 20
@@ -409,12 +412,61 @@ def most_free(found, expected_count):
     return share_free
 
 
+def stretches(language):
+    """the lines of running text, cut at the drawings"""
+    out = []
+    for line in lines_of(language).values():
+        for i, t in enumerate(line):
+            if not i or t.after_gap:
+                out.append([])
+            out[-1].append(t)
+    return out
+
+
+def strays():
+    """the joints that break the rules (at most STRAY of what is expected): with which words, at which place of the line, on which pages?"""
+    from free_spellings import one_sign
+    for language in LANGUAGES:
+        joints = [(a, b, i, len(line) - 1, line) for line in stretches(language) for i, (a, b) in enumerate(zip(line, line[1:]))]
+        touch = [(one_sign(a.word)[-1], one_sign(b.word)[0]) for a, b, *_ in joints]
+        found, ends, starts = Counter(touch), Counter(e for e, _ in touch), Counter(s for _, s in touch)
+        avoided = {pair for pair in product(ends, starts) if ends[pair[0]] * starts[pair[1]] / len(touch) >= BREAK_FLOOR
+                   and found[pair] <= STRAY * ends[pair[0]] * starts[pair[1]] / len(touch)}
+        odd = [joint for joint, pair in zip(joints, touch) if pair in avoided]
+        print(f"\nCurrier {language}: {len(joints)} joints, {len(odd)} break a rule: "
+              + ", ".join(f"-{e} {s}- {found[e, s]}/{ends[e] * starts[s] / len(touch):.0f}" for e, s in sorted(avoided, key=found.get, reverse=True)))
+        kinds = {"first joint of the line": lambda j: j[2] == 0, "last joint": lambda j: j[2] == j[3] - 1,
+                 "first line of a paragraph": lambda j: j[0].para_start, "word before has 1-2 signs": lambda j: len(one_sign(j[0].word)) <= 2,
+                 "word after has 1-2 signs": lambda j: len(one_sign(j[1].word)) <= 2}
+        for title, kind in kinds.items():
+            print(f"  {title:28} {sum(map(kind, odd)) / len(odd):4.0%} of them, {sum(map(kind, joints)) / len(joints):4.0%} of all joints")
+        groups_of_joints = {"first joint": lambda j: j[2] == 0 < j[3] - 1, "in between": lambda j: 0 < j[2] < j[3] - 1, "last joint": lambda j: j[2] == j[3] - 1,
+                            "last joint without am, ary, aly …": lambda j: j[2] == j[3] - 1 and j[1].word not in LINE_END_WORDS,
+                            **{f"pages {title}": lambda j, sign=sign: j[0].I == sign for title, sign in (("stars", "S"), ("bath", "B"), ("herbal", "H"))}}
+        print("  each place against its own endings and starts, found/expected:")
+        for title, kind in groups_of_joints.items():
+            here = [pair for joint, pair in zip(joints, touch) if kind(joint)]
+            e_here, s_here = Counter(e for e, _ in here), Counter(s for _, s in here)
+            if here:
+                print(f"    {title:32} {sum(pair in avoided for pair in here):3}/{sum(e_here[e] * s_here[s] / len(here) for e, s in avoided):.0f}   "
+                      + ", ".join(f"-{e} {s}- {here.count((e, s))}/{e_here[e] * s_here[s] / len(here):.0f}" for e, s in sorted(avoided, key=found.get, reverse=True)[:4]))
+        for title, side in (("before", 0), ("after", 1)):
+            everywhere = Counter(j[side].word for j in joints)
+            print(f"  words {title}: " + ", ".join(f"{w} {n} (of {everywhere[w]})" for w, n in Counter(j[side].word for j in odd).most_common(14)))
+        pages = Counter(j[0].folio for j in joints)
+        crowded = sorted(((n, len(odd) * pages[f] / len(joints), f) for f, n in Counter(j[0].folio for j in odd).items()), key=lambda x: x[1] - x[0])
+        print("  pages: " + ", ".join(f"{f} {n} (expected {e:.1f})" for n, e, f in crowded[:10]))
+        for a, b, i, _, line in odd[::max(len(odd) // 25, 1)]:
+            print(f"    {a.folio}.{a.line}: " + " ".join(t.word for t in line[:i + 1]) + " | " + " ".join(t.word for t in line[i + 1:]))
+
+
 def breaks():
     """could the line hide breaks, as the 。 of the spells? After a break the next word starts freely, so the start that an ending avoids most
     limits the share of its words that can stand before a break. And: is the link equally strong at every place in the line?"""
-    from word_edges import voynich
+    from free_spellings import one_sign
     rng = random.Random(SEED)
-    for name, lines in voynich().items():
+    for language in LANGUAGES:
+        name, lines = f"Currier {language}", [[one_sign(t.word) for t in line] for line in stretches(language)]
         joints = [(a[-1], b[0]) for line in lines for a, b in zip(line, line[1:])]
         found, ends, starts = Counter(joints), Counter(a for a, _ in joints), Counter(b for _, b in joints)
         openers = Counter(line[0][0] for line in lines if line[0][0] not in "pf")  # p and f open paragraphs, not lines
@@ -442,6 +494,8 @@ def breaks():
 
 
 def main():
+    if "--strays" in sys.argv:
+        return strays()
     if "--breaks" in sys.argv:
         return breaks()
     if "--groups" in sys.argv:

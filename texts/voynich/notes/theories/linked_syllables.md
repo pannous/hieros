@@ -172,18 +172,31 @@ At a break the next word starts freely, so all starts turn up there, also those 
 
 | Currier B, ending | share of the joints | most avoided start | limit | limit if the next word starts as at a line start |  
 |---|---|---|---|---|  
-| -y 󿐗 | 45 % | a 󿐐 101/662 | 18 % | 16 % |  
-| -n 󿐁 | 18 % | k 󿐢 12/119 | 17 % | 6 % |  
-| -r 󿐃 | 15 % | q 󿐝 160/562 | 32 % | 5 % |  
-| -l 󿐚 | 14 % | q 󿐝 265/556 | 53 % | 15 % |  
-| all words, Currier B | | | **25 %** | **12 %** |  
-| all words, Currier A | | | 39 % | 19 % |  
+| -y 󿐗 | 45 % | a 󿐐 93/664 | 17 % | 15 % |  
+| -n 󿐁 | 18 % | k 󿐢 12/121 | 16 % | 7 % |  
+| -r 󿐃 | 15 % | q 󿐝 157/566 | 32 % | 6 % |  
+| -l 󿐚 | 14 % | q 󿐝 262/552 | 53 % | 14 % |  
+| all words, Currier B | | | **24 %** | **11 %** |  
+| all words, Currier A | | | 38 % | 21 % |  
 
-- (C) The link is even along the line. Currier B, 1st to 7th joint: 274 239 200 220 217 222 257; Currier A: 127 131 122 111 116 116 122 (millibits). No place where it regularly stops.  
-- (C) Breaks inside the line that work like the line end: in Currier B at most one word in eight, about one a line.  
-- (C) Breaks after which the next word starts like any word inside the line: at most one in four (B). The spells break after about 22 % of their characters (445 pairs across the 。 against 1514 inside, each once), so this kind is **not excluded**, only pushed to the edge: it would need every avoided joint to be a break. For -y and -n, 63 % of the words, the limit is 17 to 18 %.  
+- (C) The link is even along the line. Currier B, 1st to 7th joint: 284 245 200 233 227 233 264; Currier A: 132 117 135 118 150 117 125 (millibits). No place where it regularly stops.  
+- (C) Breaks inside the line that work like the line end: in Currier B at most one word in nine, about one a line.  
+- (C) Breaks after which the next word starts like any word inside the line: at most one in four (B). The spells break after about 22 % of their characters (445 pairs across the 。 against 1514 inside, each once), so this kind is **not excluded**, only pushed to the edge: it would need every avoided joint to be a break. For -y and -n, 63 % of the words, the limit is 16 to 17 %.  
 - (U) So, only if the text is Chinese: the line is probably said in one go, which suits linked speech or chant better than short groups as in the spells.  
+- Lines are cut at the drawings (known breaks).  
 - Limits: these are upper limits, not a count of breaks. Currier A has fewer words and leaves more room. If words before a break had an ending of their own, the limit per ending still holds. p and f are left out of the line starts (they open paragraphs).  
+
+## Where the rules are broken: everywhere alike, no place of a pause (night shift, 2027-01-01, probes/across_lines.py --strays, 25 lines written out per hand)  
+Joints found at most a quarter as often as expected: in Currier B -y a-, -n l-, -s q-, -n k-, -o sh-, -n r-, -s d- (182 of 20,486 joints), in Currier A -n k-, -y a-, -r k-, -r t- (53 of 9,257). If they were pauses, they would gather somewhere. Found/expected from the endings and starts of the same place:  
+
+| | first joint | in between | last joint | star pages | bath | herbal |  
+|---|---|---|---|---|---|---|  
+| Currier B | 28/166 | 111/849 | 43/223 | 114/721 | 26/189 | 24/168 |  
+| Currier A | 8/51 | 34/151 | 11/57 | 10/36 | – | 30/173 |  
+
+- (C) About one in five to one in eight of what chance would give, at every place and on every kind of page. The surplus before the last word in B (24 % of them, 13 % of all joints) comes mostly from words in a- (am, ar, al), which like the line end; what is left (43 against about 32) is weak.  
+- (C) No word is behind them: -y a- is ar 21 of 260, aiin 19 of 366, al 9 of 185.  
+- (U) So the exceptions look like slips or free choices, not like pauses. A few pages have more: f115v 11 (3 expected), f112r 9 (3), f105v 8 (3).  
 
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
