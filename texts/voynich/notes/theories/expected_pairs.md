@@ -108,3 +108,22 @@ User's choice "Where the 10 pairs stand".
 
 - (C) Seven of ten are one word: said again with a change, begun again, or cut by a gap. Only three join two different words, and one or two of ten are expected by chance.  
 - (C) So the book has one kind of tie between neighbours besides the joining rules: **the next word is a changed copy of the last one.**  
+
+### Lists, recipes, names and rule-made text (2026-12-31, probes/pair_attraction.py --lists → pair_attraction_lists.out)  
+User's choice "Do lists have pairs?". Same test; beside each text five Voynich stretches with as many joints.  
+
+| text | joints | bound pairs | Voynich, as long | different words, once |  
+|---|---|---|---|---|  
+| cookery book, 1460 | 22,817 | 217 | 4 to 8 | 2,247, 52 % |  
+| cookery book, 16th c. | 30,076 | 189 | 8 | 4,417, 57 % |  
+| recipes from many books, mixed spelling | 30,076 | 159 | 11 | 4,732, 58 % |  
+| Latin Bible | 30,076 | 139 | 14 | 7,262, 62 % |  
+| Caesar | 27,448 | 69 | 6 to 10 | 7,730, 61 % |  
+| Macer, herbs in verse | 13,047 | 45 | 1 to 3 | 3,830, 56 % |  
+| names and litanies, Liber Juratus | 5,066 | 10 | 0 to 2 | 3,774, 74 % |  
+| **Timm, text made by a rule** | 9,632 | 12 | 0 to 4 | 2,082, 55 % |  
+| invented names, Ars notoria | 1,239 | 0 | 0 | 1,180, 96 % |  
+
+- (C) Nothing long enough to judge is as free as the Voynich. Recipes, the nearest kind of list, are far away; even many books in mixed spelling keep 159.  
+- (C) Closest by ratio: Timm's copying rule and the magic names, both without meaning in the words. Timm's pairs are changed copies as well (cheedy eedy, chedy edy), like seven of the Voynich ten.  
+- Too short to say anything: Ars notoria. Not on disk: a star table or any table of numbers.  

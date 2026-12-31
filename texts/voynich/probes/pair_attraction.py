@@ -25,6 +25,11 @@ CONTROL_SECTION = 20  # pages
 SPELLINGS = (1, 2, 3, 4, 6, 8, 12)  # so many spellings of every unit, the n-th used 1/n as often as the first
 FREEDOM_DEALS = 60
 FREEDOM_OUT = Path(__file__).with_name("pair_attraction_freedom.out")  # written by --freedom
+LISTS_OUT = Path(__file__).with_name("pair_attraction_lists.out")  # written by --lists
+WHOLE_OUT = Path(__file__).with_name("pair_attraction_whole_words.out")  # written by --whole-words
+WHOLE_ROUNDS, WHOLE_SPELLINGS = 3, (1, 2, 3, 4, 6)  # joining again gives words of up to 2, 4, 8 syllables
+RECIPE_BOOKS = {"cookery book 1460": "bs1", "cookery book, 16th c.": "wo7"}
+MIXED_BOOK_LEAST, MIXED_BOOK_WORDS, VOYNICH_STRETCHES = 3000, 1500, 5  # mixed recipes: the start of every book long enough
 BEYOND_OUT = Path(__file__).with_name("pair_attraction_beyond_rules.out")  # written by --beyond-rules
 
 
@@ -134,13 +139,90 @@ def group_of(first, second, strictness):
     return (first[-1], OPENING.match(second)[0], ENDING.search(second)[0])[:strictness]
 
 
+def voynich_joints():
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    beside = [(a, b) for a, b in zip(toks, toks[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap]
+    return toks, [(a.word, b.word, (a.I + a.L, *group_of(a.word, b.word, 2))) for a, b in beside]
+
+
+def joined_words(units, rng):
+    """neighbouring syllables that form a fixed pair written as one word, the strongest first: as kind to Chinese as can be, since its pairs then sit inside the words"""
+    bound, _ = joints_beyond([(a, b, i // (CONTROL_PAGE * CONTROL_SECTION)) for i, (a, b) in enumerate(zip(units, units[1:]))], rng, FREEDOM_DEALS)
+    strength = {pair: z for z, pair, _, _ in bound}
+    taken, start = [False] * len(units), {}
+    for i in sorted((i for i in range(len(units) - 1) if (units[i], units[i + 1]) in strength), key=lambda i: -strength[units[i], units[i + 1]]):
+        if not taken[i] and not taken[i + 1]:
+            taken[i] = taken[i + 1] = start[i] = True
+    return [units[i] + (units[i + 1] if i in start else "") for i in range(len(units)) if i in start or i - 1 not in start]
+
+
+def whole_words():
+    """Chinese by ear cut into words instead of syllables: pairs between the words, word counts, and the same with free spelling"""
+    rng = random.Random(SEED)
+    toks, real = voynich_joints()
+    out = [f"{'text':34}{'joined':>7}{'spellings':>10}{'joints':>8}{'bound':>7}{'share':>8}{'kinds':>8}{'bits':>7}{'once':>6}"]
+
+    def row(name, rounds, spellings, units, joints):
+        bound, _ = joints_beyond(joints, rng, FREEDOM_DEALS)
+        counts = Counter(units)
+        bits = -sum(c / len(units) * math.log2(c / len(units)) for c in counts.values())
+        out.append(f"{name:34}{rounds:>7}{spellings:>10}{len(joints):8}{len(bound):7}{sum(r[2] - r[3] for r in bound) / len(joints):8.1%}{len(counts):8}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}")
+        print(out[-1], flush=True)
+    row("Voynich", "-", "-", [t.word for t in toks], real)
+    for book in CONTROL_TEXTS:
+        units = by_ear(book)
+        for rounds in range(WHOLE_ROUNDS + 1):
+            words = units[:len(toks)]
+            for amount in WHOLE_SPELLINGS if rounds else (1,):
+                written = [f"{u}{k}" for u, k in zip(words, rng.choices(range(amount), [1 / (k + 1) for k in range(amount)], k=len(words)))]
+                row(f"{book} by ear", rounds, amount, written, [(written[i], written[i + 1], (i // (CONTROL_PAGE * CONTROL_SECTION), words[i][-1], words[i + 1][0])) for i in range(len(words) - 1) if (i + 1) % CONTROL_LINE])
+            print("   ", " ".join(words[:18]))
+            units = joined_words(units, rng)
+    WHOLE_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def lists():
+    """lists, recipes, magic names and Timm's rule-made text: their fixed pairs beside Voynich stretches with as many joints"""
+    from litany_twins import litanies, prayers
+    from recipe_repetition import RECIPES, plain_words, recipe_book
+    from repeat_pool import timm_sample
+    from ring_syllables import LATIN_WORDS
+    rng = random.Random(SEED)
+    prayers()
+    made_names = (Path(__file__).parent / "data/litanies/ars_notoria_prayers.txt").read_text().splitlines()
+    caesar = plain_words(re.split(r"\*\*\*[^*]*\*\*\*", (Path(__file__).parent / "data/pg18837.txt").read_text())[1])
+    macer = plain_words((Path(__file__).parent / "data/litanies/macer.txt").read_text())
+    books = [recipe_book(path)[1] for path in sorted(RECIPES.glob("*.xml"))]
+
+    def rows_of(words):
+        return [words[i:i + CONTROL_LINE] for i in range(0, len(words), CONTROL_LINE)]
+    texts = {name: rows_of(recipe_book(RECIPES / f"{stem}.xml")[1]) for name, stem in RECIPE_BOOKS.items()}
+    texts |= {"recipes, many books and spellings": rows_of([w for b in books if len(b) >= MIXED_BOOK_LEAST for w in b[:MIXED_BOOK_WORDS]]),
+              "Macer, herbs in verse": rows_of(macer), "Caesar": rows_of(caesar), "Bible": rows_of([w.lower() for w in LATIN_WORDS]),
+              "invented names, Ars notoria": [row.split() for row in made_names], "names and litanies, Juratus": litanies("juratus.txt"),
+              "Timm, text made by a rule": timm_sample()[1]}
+    toks, real = voynich_joints()
+    out = [f"{'text':36}{'joints':>8}{'bound':>7}{'chance':>7}{'share':>8}{'kinds':>8}{'once':>6}   Voynich, as many joints: bound (stretches)   strongest pairs"]
+    for name, rows in texts.items():
+        words = [w for row in rows for w in row]
+        joints = [(a, b, (k * CONTROL_LINE // (CONTROL_PAGE * CONTROL_SECTION), a[-1], b[0])) for k, row in enumerate(rows) for a, b in zip(row, row[1:])][:len(real)]
+        bound, chance = joints_beyond(joints, rng, FREEDOM_DEALS)
+        starts = [int((len(real) - len(joints)) * k / (VOYNICH_STRETCHES - 1)) for k in range(VOYNICH_STRETCHES)] if len(joints) < len(real) else [0]
+        beside = [len(joints_beyond(real[s:s + len(joints)], rng, FREEDOM_DEALS)[0]) for s in starts]
+        counts = Counter(words[:len(joints)])
+        out.append(f"{name:36}{len(joints):8}{len(bound):7}{chance:7.1f}{sum(r[2] - r[3] for r in bound) / len(joints):8.1%}{len(counts):8}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}   "
+                   f"{' '.join(map(str, beside)):24}   " + ", ".join(f"{a} {b} {n}/{e:.0f}" for _, (a, b), n, e in bound[:8]))
+        print(out[-1], flush=True)
+    LISTS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
 def freedom():
     """how many spellings must every word or syllable have before its fixed pairs vanish, and what do the word counts look like then?"""
     from ring_dot_vowels import german_words
     from ring_syllables import LATIN_WORDS
     from scribal_ties import GERMAN_SYLLABLE, INITIAL_V_AS_U, SYLLABLE, syllabified
     rng = random.Random(SEED)
-    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    toks, _ = voynich_joints()
     beside = [(a, b) for a, b in zip(toks, toks[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap]
     out = [f"{'text':38}{'spellings':>10}{'joints':>8}{'bound':>7}{'chance':>7}{'share':>8}{'kinds':>8}{'bits':>7}{'once':>7}"]
 
@@ -198,6 +280,10 @@ def beyond_rules():
 
 
 if __name__ == "__main__":
+    if "--whole-words" in sys.argv:
+        sys.exit(whole_words())
+    if "--lists" in sys.argv:
+        sys.exit(lists())
     if "--freedom" in sys.argv:
         sys.exit(freedom())
     if "--beyond-rules" in sys.argv:
