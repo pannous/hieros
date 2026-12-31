@@ -48,3 +48,21 @@ Source: probes/gallows_frames.py --endings → front_by_ending_before. The table
 
 ### What the vowel reading rests on (user's question, 2026-12-31)  
 Counted: which front mark follows which ending. Assumed: (1) the signs write sounds; (2) o 󿐔 is a vowel; (3) the language avoids two vowels or two consonants at a joint. Only with all three are -y, -o vowels and -n, -r consonants. If (1) is wrong, the table shows just two classes of endings. (2) was not derived here, so -o as a vowel is an assumption that fits, not a result. ch- and sh- never take an o after a consonant, which speaks against (3) as a general rule.  
+
+## Counter theory (user, 2026-12-31): -y 󿐗 = ñ, -dy 󿐉󿐗 = gñ, two nasals instead of two vowels  
+The user gave it only as a rival to the vowels, without a reason of its own; voynich.md already lists 󿐗 as /ŋ/ /ɲ/. Counts: running text, one-off, no probe; Chinese = the three medical books.  
+
+| ending, % of all words | Currier A | Currier B |  
+|---|---|---|  
+| after a 󿐐: -n 󿐁 | 14.3 | 16.5 |  
+| after a: -y, -dy | under 0.1 | under 0.1 |  
+| after e 󿐆: -n | under 0.1 | under 0.1 |  
+| after e: -y | 8.6 | 11.4 |  
+| after e: -dy | 0.2 | 17.2 |  
+| after e: nothing | 0.3 | 0.2 |  
+
+- (C) **For:** -n stands after a, -y after e or a consonant, hardly ever the other way round. That is what one nasal in two colours would do: an, but eñ. It also explains why -y and -dy go together.  
+- (C) **Against, 1: too many nasals.** With -n, -m, -y and -dy all nasal about 50 % of the words in A and 64 % in B would end in a nasal; Min, Hakka, Cantonese 33 %, Tang 32 %, Wu 24 %.  
+- (C) **Against, 2: no open e or i left.** Hardly any word ends in a bare e. Syllables ending in an open front vowel are 26 % in Min and Hakka, 28 % in Cantonese, 35 % in Wu, 17 % in Tang. If every e + y is a nasal, they have no spelling.  
+- (U) It does not explain the o- and qo- rule by itself: -n and -ñ, both nasals, would call different front marks, and -o 󿐔 would side with ñ.  
+- (U) A middle way: only -dy is the nasal, -y the open vowel. Nasals are then about 25 % in A (fits) and 43 % in B (too many).  
