@@ -8,6 +8,11 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from bath_homophones import TEXTS
+from entropy_languages import body
+from freq_candidates import setup
+from isomorph_cribs import FUZZY_VARIETIES
+from sequence_fit import HAN
 from voynich_corpus import tokens
 
 UNIT = re.compile(r"ch|sh|e+|i+n|i+|.")  # the signs a pen group forms; cfh stays c f h, so that f/p and k/t are found there too
@@ -217,9 +222,58 @@ def q_before_small_word():
                   for kind in kinds for key in ("y", "line start", "other sign", "all")]
 
 
+SMALL_WORDS = ("al", "ar", "ol", "or")
+SMALL_CHARACTERS = {"之": "之", "而": "而", "也": "也", "者": "者", "all four": "之而也者", "而 + 也": "而也"}
+SMALL_BOOKS = ("黃帝內經", "傷寒論", "本草")
+LINE_CHARACTERS = 9  # a Chinese text without marks cut into lines as long as the Voynich's
+LEAN_ROUNDS = 100
+
+
+def beside_each_other(lines, chosen, rng):
+    """rate per 1,000 and how often two of the chosen stand 1, 2, 3 places apart, against the same line stirred; opens and closes the line likewise"""
+    marks = [[w in chosen for w in line] for line in lines]
+
+    def counted(rows):
+        return [sum(a and b for r in rows for a, b in zip(r, r[gap:])) for gap in (1, 2, 3)] + [sum(r[0] for r in rows), sum(r[-1] for r in rows)]
+    real, stirred = counted(marks), []
+    for _ in range(LEAN_ROUNDS):
+        stirred.append(counted([rng.sample(r, len(r)) for r in marks]))
+    means = [sum(column) / LEAN_ROUNDS for column in zip(*stirred)]
+    rate = 1000 * sum(map(sum, marks)) / sum(map(len, marks))
+    return f"{rate:8.1f}" + "".join(f"{f'{a / m:.2f} ({a})' if m else '-':>14}" for a, m in zip(real, means))
+
+
+def small_characters():
+    """之 而 也 者 taken as one word beside al, ar, ol, or: how common, and do they stand next to each other?"""
+    rng = random.Random(SEED)
+    groups = defaultdict(lambda: defaultdict(list))
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.word.isalpha():
+            groups["A" if t.L == "A" else {"S": "stars", "B": "baths"}.get(t.I, "other B")][t.folio, t.line].append(t.word)
+    out = ["", "small words: per 1,000; two of them 1, 2, 3 places apart, first and last in the line, against the same line stirred (cases)",
+           f"  {'':28}{'rate':>8}" + "".join(f"{h:>14}" for h in ("1 apart", "2 apart", "3 apart", "opens", "closes"))]
+    for name, lines in groups.items():
+        for label, chosen in (("al ar ol or", SMALL_WORDS), ("al ar", SMALL_WORDS[:2]), ("ol or", SMALL_WORDS[2:])):
+            out.append(f"  {name + ', ' + label:28}" + beside_each_other(list(lines.values()), chosen, rng))
+    for book in SMALL_BOOKS:
+        text = "".join(HAN.findall(body(TEXTS[book])))
+        lines = [text[i:i + LINE_CHARACTERS] for i in range(0, len(text) - LINE_CHARACTERS, LINE_CHARACTERS)]
+        out += [f"  {book + ', ' + label:24}" + beside_each_other(lines, chosen, rng) for label, chosen in SMALL_CHARACTERS.items()]
+    before = Counter()
+    for t_lines in groups.values():
+        for w in t_lines.values():
+            for a, b in zip(w, w[1:]):
+                if b in SMALL_WORDS:
+                    before[b, UNIT.findall(a)[-1]] += 1
+    out += ["", "sign at the end of the word before (all texts)"] + [f"  {w}: " + ", ".join(f"{sign} {n / total:.0%}" for (_, sign), n in rows[:8]) for w in SMALL_WORDS
+            for rows in [sorted(((k, n) for k, n in before.items() if k[0] == w), key=lambda x: -x[1])] for total in [sum(n for _, n in rows)]]
+    out += ["", "their sounds: " + "; ".join(f"{c} " + " ".join(f"{v}:{s}" for v, (s, _) in setup()[1][c].items() if v in FUZZY_VARIETIES) for c in "之而也者")]
+    return out
+
+
 def main():
     if "--words" in sys.argv:
-        text = "\n".join(whole_words() + small_words() + q_before_small_word())
+        text = "\n".join(whole_words() + small_words() + q_before_small_word() + small_characters())
         WORDS_OUT.write_text(text + "\n", encoding="utf8")
         print(text)
         return

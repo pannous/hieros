@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/me/Documents/uruk_egypt.nosync/texts/voynich/probes/genre_patterns.py", line 88, in <module>
+    main()
+    ~~~~^^
+  File "/Users/me/Documents/uruk_egypt.nosync/texts/voynich/probes/genre_patterns.py", line 72, in main
+    genres = {genre: genre_lines(genre) for genre in [DEFAULT_GENRE, *GENRES]}
+                     ~~~~~~~~~~~^^^^^^^
+  File "/Users/me/Documents/uruk_egypt.nosync/texts/voynich/probes/genre_patterns.py", line 66, in genre_lines
+    return random.sample(lines, MEDICAL_LINES) if genre == DEFAULT_GENRE else lines
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/random.py", line 436, in sample
+    raise ValueError("Sample larger than population or is negative")
+ValueError: Sample larger than population or is negative

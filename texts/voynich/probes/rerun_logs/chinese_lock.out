@@ -1,0 +1,62 @@
+## 1 Link: how many times more often a pair comes back than with the page stirred (35070 words)
+                                            neighbours   one word between   neighbours, edges kept
+  Voynich                                    2.46 ±0.03    1.30           1.35
+  Voynich, o-/qo-/y- left out                2.00 ±0.02    1.33           1.26
+  Voynich, look-alike signs merged           2.22 ±0.02    1.40           1.31
+  Voynich A                                  1.88 ±0.11    1.24           1.26
+  Voynich B                                  2.62 ±0.02    1.36           1.38
+  Latin, words                               0.75          0.96           1.25
+  Latin, syllables                           4.11          1.69           1.07
+  German recipes, words                      1.39          2.01           1.31
+  German recipes, syllables                  5.55          1.63           1.07
+  medical, Min (Taiwan)                      3.32          2.00           1.57
+  medical, Wu (Shanghai)                     2.73          1.70           1.48
+  medical, Hakka (Meixian, 1900s)            2.82          1.75           1.50
+  medical, Cantonese                         2.70          1.66           1.34
+  medical, Tang                              4.90          2.72           1.30
+  medical, Dunhuang                          2.87          1.76           1.33
+
+real Chinese, with a share of the syllables misspelled at random:
+                                                 0%    30%    50%    70%    80%    90%    95%
+  novel, Min (Taiwan)                          4.84   1.94   1.23   1.03   1.00   1.00   1.02
+  novel, Wu (Shanghai)                         3.70   1.68   1.18   1.03   1.02   1.01   1.01
+  novel, Hakka (Meixian, 1900s)                5.38   2.16   1.29   1.05   1.03   1.00   1.00
+  novel, Cantonese                             4.30   1.83   1.15   1.02   1.03   1.03   0.98
+  novel, Tang                                  9.84   3.05   1.59   1.08   0.98   1.01   1.00
+  novel, Dunhuang                              4.71   1.96   1.23   1.03   1.01   1.00   1.00
+  medical, Min (Taiwan)                        3.32   1.53   1.12   1.02   0.99   1.01   1.01
+  medical, Wu (Shanghai)                       2.73   1.42   1.10   1.00   0.99   0.98   1.02
+  medical, Hakka (Meixian, 1900s)              2.82   1.40   1.07   0.99   0.99   1.00   1.03
+  medical, Cantonese                           2.70   1.46   1.12   1.02   1.01   1.00   1.00
+  medical, Tang                                4.90   1.96   1.21   1.05   1.00   1.04   1.03
+  medical, Dunhuang                            2.87   1.47   1.09   1.00   1.01   1.00   1.00
+  buddhist, Min (Taiwan)                      12.66   3.91   1.78   1.05   1.03   1.00   1.01   only 7700 syllables
+  buddhist, Wu (Shanghai)                      7.23   2.70   1.39   1.07   0.98   1.02   0.97   only 7785 syllables
+  buddhist, Hakka (Meixian, 1900s)            11.02   3.57   1.83   1.07   1.00   0.98   1.06   only 7776 syllables
+  buddhist, Cantonese                         10.92   3.71   1.79   1.08   1.02   0.97   1.02   only 7881 syllables
+  buddhist, Tang                              14.27   4.34   2.03   1.14   1.01   0.97   0.99   only 7879 syllables
+  buddhist, Dunhuang                          13.24   4.28   1.84   1.12   1.01   1.05   1.01   only 7666 syllables
+  verse, Min (Taiwan)                          1.93   1.17   1.03   0.99   0.97   0.99   1.01   only 31580 syllables
+  verse, Wu (Shanghai)                         1.44   1.09   1.01   1.01   1.00   0.99   0.97   only 34156 syllables
+  verse, Hakka (Meixian, 1900s)                1.52   1.13   0.98   1.02   0.98   0.99   0.98
+  verse, Cantonese                             1.44   1.09   0.99   0.98   1.03   1.00   1.01
+  verse, Tang                                  3.22   1.51   1.11   1.02   0.95   1.05   1.00
+  verse, Dunhuang                              1.96   1.24   1.03   1.01   0.97   0.98   0.99   only 24699 syllables
+
+## 2 Pairs: which first sound goes with which ending, plain EVA sounds (1 = same, 0 = unrelated, below 0 = opposite)
+  Chinese varieties with each other: Mandarin/Cantonese 0.40, Mandarin/Sino-Korean 0.44, Mandarin/Sino-Vietnamese 0.10, Mandarin/Tang (Late MC) 0.46, Cantonese/Sino-Korean 0.81, Cantonese/Sino-Vietnamese 0.58, Cantonese/Tang (Late MC) 0.80, Sino-Korean/Sino-Vietnamese 0.44, Sino-Korean/Tang (Late MC) 0.82, Sino-Vietnamese/Tang (Late MC) 0.46
+  Mandarin                       -0.11   dealt at random: mean  0.02, as good or better 81%
+  Cantonese                       0.00   dealt at random: mean  0.01, as good or better 48%
+  Sino-Korean                    -0.14   dealt at random: mean  0.00, as good or better 82%
+  Sino-Vietnamese                 0.05   dealt at random: mean  0.01, as good or better 32%
+  Tang (Late MC)                 -0.02   dealt at random: mean  0.01, as good or better 56%
+  Latin, words                   -0.04   dealt at random: mean  0.02, as good or better 65%
+  Latin, syllables               -0.07   dealt at random: mean  0.02, as good or better 72%
+  German recipes, words           0.17   dealt at random: mean  0.02, as good or better 16%
+  German recipes, syllables       0.07   dealt at random: mean -0.01, as good or better 23%
+  Basque, words                  -0.30   dealt at random: mean -0.02, as good or better 99%
+  Basque, syllables              -0.22   dealt at random: mean  0.02, as good or better 95%
+  Finnish, words                 -0.09   dealt at random: mean -0.04, as good or better 66%
+  Finnish, syllables             -0.06   dealt at random: mean  0.02, as good or better 69%
+  Turkish, words                  0.02   dealt at random: mean  0.00, as good or better 43%
+  Turkish, syllables             -0.25   dealt at random: mean -0.04, as good or better 96%

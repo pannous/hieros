@@ -296,3 +296,7 @@ Currier B, spellings joined: 745 of 1,870 rare words (40 %; made-up words 25 %; 
 ## al, ar, ol, or as separate words (2026-12-30, probes/gallows_frames.py --words)  
 Per 1,000 words all four together: baths 50.9, stars 42.7, other B 56.7, Currier A 25.7. a/o goes with the sign before (2.4 and 4.1 times the chance spread), l/r with the sign after (6.4 and 5.6), not the other way round. Tables: theories/small_word_al_ol.md.  
 - ol written qol: after -y 43 % (stars), 57 % (baths), after other signs 4 and 8 %; same rhythm as ok-, ot- words (64, 78 against 30, 35 %).  
+
+## Small words side by side; chckhy words by sheet (2026-12-31)  
+- al ar ol or next to each other, against stirred lines: baths 1.05, stars 1.68, other B 1.11, A 1.11; 之 而 也 者 0.17 (黃帝內經), 0.13 (傷寒論). theories/small_word_al_ol.md.  
+- chckhy words per 1,000 along the star order 103/116 to 104/115: 37, 23, 11, 8, 2, 6; baths 20 to 38. Frame shey + qokain + chckhy: theories/original_order.md.  

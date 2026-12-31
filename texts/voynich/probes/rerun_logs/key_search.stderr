@@ -1,0 +1,202 @@
+  Dunhuang, Tibetan letters: coda ∅ → ŋ fit -1.6700 test -1.6331
+  Dunhuang, Tibetan letters: coda m → ∅ fit -1.1622 test -1.1591
+  Dunhuang, Tibetan letters: vowel a → ə fit -0.9512 test -0.9292
+  Dunhuang, Tibetan letters: vowel o → a fit -0.7646 test -0.7538
+  Dunhuang, Tibetan letters: ending ∅ → stop fit -0.5438 test -0.5649
+  Dunhuang, Tibetan letters: ending nasal → stop fit -0.3117 test -0.3169
+  Dunhuang, Tibetan letters: onset H → L fit -0.2716 test -0.2833
+  Dunhuang, Tibetan letters: onset ∅ → t fit -0.2535 test -0.2760
+  Dunhuang, Tibetan letters: onset fʰ → ŋ fit -0.2227 test -0.2386
+  Dunhuang, Tibetan letters: vowel i → ᵊ fit -0.2075 test -0.2193
+  D shuffled 0: ending ∅ → stop fit -1.6566 test -1.6581
+  D shuffled 0: ending open → stop fit -1.4548 test -1.4448
+  D shuffled 0: vowel i → ə fit -1.2862 test -1.2811
+  D shuffled 0: onset H → ŋ fit -1.1238 test -1.1157
+  D shuffled 0: onset l → ŋ fit -0.9841 test -0.9850
+  D shuffled 0: onset S → Nʰ fit -0.8637 test -0.8869
+  D shuffled 0: onset Š → ŋ fit -0.7585 test -0.7915
+  D shuffled 0: onset t → K fit -0.6581 test -0.6813
+  D shuffled 0: onset K → ŋ fit -0.5597 test -0.5565
+  D shuffled 0: onset p → ŋ fit -0.5151 test -0.5191
+  D shuffled 1: coda ∅ → m fit -1.6739 test -1.6725
+  D shuffled 1: vowel a → o fit -1.5176 test -1.4922
+  D shuffled 1: vowel o → a fit -1.4104 test -1.3888
+  D shuffled 1: ending nasal → stop fit -1.3372 test -1.3148
+  D shuffled 1: coda ŋ → ∅ fit -1.2443 test -1.2388
+  D shuffled 1: coda ∅ → ŋ fit -0.9209 test -0.8961
+  D shuffled 1: onset H → ŋ fit -0.7742 test -0.7627
+  D shuffled 1: vowel a → y fit -0.6830 test -0.6544
+  D shuffled 1: onset Š → ŋ fit -0.6128 test -0.5903
+  D shuffled 1: onset K → tʰ fit -0.5510 test -0.5352
+  D shuffled 2: coda ∅ → m fit -1.6557 test -1.6952
+  D shuffled 2: onset K → lʰ fit -1.5029 test -1.5395
+  D shuffled 2: onset N → rʰ fit -1.4105 test -1.4390
+  D shuffled 2: vowel a → ᵊ fit -1.3312 test -1.3498
+  D shuffled 2: coda m → ∅ fit -1.2426 test -1.2558
+  D shuffled 2: coda ∅ → ŋ fit -0.8816 test -0.8389
+  D shuffled 2: ending nasal → stop fit -0.7257 test -0.6833
+  D shuffled 2: ending ∅ → stop fit -0.5899 test -0.5919
+  D shuffled 2: vowel o → a fit -0.4523 test -0.4477
+  D shuffled 2: vowel i → ᵊ fit -0.3605 test -0.3602
+  D shuffled 3: coda ∅ → m fit -1.6868 test -1.6934
+  D shuffled 3: vowel a → o fit -1.5218 test -1.5327
+  D shuffled 3: vowel o → a fit -1.4150 test -1.4112
+  D shuffled 3: coda m → ∅ fit -1.3475 test -1.3487
+  D shuffled 3: coda ∅ → ŋ fit -0.9286 test -0.9184
+  D shuffled 3: vowel U → ᵊ fit -0.7458 test -0.7795
+  D shuffled 3: ending nasal → stop fit -0.6136 test -0.6347
+  D shuffled 3: ending ∅ → stop fit -0.5048 test -0.5307
+  D shuffled 3: vowel a → y fit -0.3877 test -0.4061
+  D shuffled 3: onset ∅ → lʰ fit -0.3088 test -0.3277
+  Hakka (IPA): coda ∅ → m fit -1.9471 test -1.9952
+  Hakka (IPA): onset ∅ → t fit -1.8033 test -1.8555
+  Hakka (IPA): onset N → rʰ fit -1.7155 test -1.7703
+  Hakka (IPA): onset K → rʰ fit -1.6418 test -1.6749
+  Hakka (IPA): coda n → ∅ fit -1.5540 test -1.5802
+  Hakka (IPA): coda ∅ → ŋ fit -1.1721 test -1.1791
+  Hakka (IPA): ending ∅ → stop fit -0.9069 test -0.9367
+  Hakka (IPA): vowel i → ᵊ fit -0.7006 test -0.7430
+  Hakka (IPA): ending open → stop fit -0.6098 test -0.6508
+  Hakka (IPA): onset S → L fit -0.5587 test -0.6023
+  K shuffled 0: coda ∅ → m fit -1.8836 test -1.9002
+  K shuffled 0: onset ∅ → K fit -1.7345 test -1.7477
+  K shuffled 0: onset K → rʰ fit -1.6324 test -1.6517
+  K shuffled 0: onset N → rʰ fit -1.5456 test -1.5697
+  K shuffled 0: coda n → ∅ fit -1.4890 test -1.5230
+  K shuffled 0: coda ∅ → ŋ fit -1.1866 test -1.1974
+  K shuffled 0: ending ∅ → stop fit -0.9833 test -1.0156
+  K shuffled 0: vowel i → ᵊ fit -0.7999 test -0.8572
+  K shuffled 0: onset ∅ → rʰ fit -0.6540 test -0.7054
+  K shuffled 0: onset t → rʰ fit -0.5434 test -0.5845
+  K shuffled 1: coda ∅ → m fit -1.9102 test -1.9008
+  K shuffled 1: onset ∅ → K fit -1.7555 test -1.7429
+  K shuffled 1: onset K → rʰ fit -1.6565 test -1.6322
+  K shuffled 1: onset N → rʰ fit -1.5598 test -1.5570
+  K shuffled 1: coda n → ∅ fit -1.4973 test -1.4992
+  K shuffled 1: coda ∅ → ŋ fit -1.1965 test -1.2145
+  K shuffled 1: ending ∅ → stop fit -0.9723 test -1.0163
+  K shuffled 1: vowel i → ᵊ fit -0.7951 test -0.8559
+  K shuffled 1: onset ∅ → rʰ fit -0.6559 test -0.6942
+  K shuffled 1: onset t → rʰ fit -0.5428 test -0.5827
+  K shuffled 2: coda ∅ → m fit -1.8940 test -1.9339
+  K shuffled 2: onset ∅ → kʰ fit -1.7428 test -1.7820
+  K shuffled 2: onset K → rʰ fit -1.6292 test -1.6535
+  K shuffled 2: onset N → rʰ fit -1.5433 test -1.5593
+  K shuffled 2: onset Nʰ → K fit -1.4870 test -1.5012
+  K shuffled 2: onset t → rʰ fit -1.4341 test -1.4476
+  K shuffled 2: coda n → ∅ fit -1.3711 test -1.4074
+  K shuffled 2: coda ∅ → ŋ fit -1.0732 test -1.0760
+  K shuffled 2: ending ∅ → stop fit -0.8385 test -0.8675
+  K shuffled 2: vowel i → y fit -0.6491 test -0.6979
+  K shuffled 3: coda ∅ → m fit -1.8996 test -1.9176
+  K shuffled 3: onset ∅ → kʰ fit -1.7521 test -1.7665
+  K shuffled 3: onset K → rʰ fit -1.6511 test -1.6376
+  K shuffled 3: onset N → rʰ fit -1.5542 test -1.5612
+  K shuffled 3: onset Nʰ → K fit -1.4978 test -1.5064
+  K shuffled 3: coda n → ∅ fit -1.4448 test -1.4733
+  K shuffled 3: coda ∅ → ŋ fit -1.1543 test -1.1583
+  K shuffled 3: ending ∅ → stop fit -0.9322 test -0.9535
+  K shuffled 3: ending nasal → stop fit -0.7504 test -0.7785
+  K shuffled 3: vowel a → ə fit -0.6247 test -0.6401
+  Min today (Tâi-lô): onset K → rʰ fit -1.9323 test -1.9248
+  Min today (Tâi-lô): onset H → rʰ fit -1.7460 test -1.7433
+  Min today (Tâi-lô): onset l → rʰ fit -1.5307 test -1.5211
+  Min today (Tâi-lô): onset t → rʰ fit -1.3922 test -1.3652
+  Min today (Tâi-lô): onset Š → rʰ fit -1.2580 test -1.2368
+  Min today (Tâi-lô): onset ∅ → rʰ fit -1.1361 test -1.1271
+  Min today (Tâi-lô): coda ∅ → ŋ fit -1.0246 test -1.0111
+  Min today (Tâi-lô): vowel i → ᵊ fit -0.7913 test -0.8031
+  Min today (Tâi-lô): coda m → ∅ fit -0.6175 test -0.6349
+  Min today (Tâi-lô): ending ∅ → stop fit -0.5075 test -0.5563
+  n shuffled 0: coda ∅ → m fit -1.9050 test -1.9307
+  n shuffled 0: onset K → r fit -1.7512 test -1.7946
+  n shuffled 0: onset ∅ → H fit -1.6109 test -1.6448
+  n shuffled 0: onset t → rʰ fit -1.5363 test -1.5451
+  n shuffled 0: ending nasal → stop fit -1.4579 test -1.4726
+  n shuffled 0: coda ŋ → ∅ fit -1.3441 test -1.3466
+  n shuffled 0: onset ∅ → rʰ fit -1.2563 test -1.2595
+  n shuffled 0: coda ∅ → ŋ fit -1.1407 test -1.1494
+  n shuffled 0: onset H → Š fit -0.8978 test -0.8942
+  n shuffled 0: vowel U → ᵊ fit -0.7307 test -0.7743
+  n shuffled 1: coda ∅ → m fit -1.9197 test -1.9311
+  n shuffled 1: onset K → r fit -1.7488 test -1.7740
+  n shuffled 1: onset ∅ → tʰ fit -1.6028 test -1.6483
+  n shuffled 1: ending nasal → stop fit -1.5116 test -1.5647
+  n shuffled 1: coda ŋ → ∅ fit -1.3947 test -1.4305
+  n shuffled 1: onset H → lʰ fit -1.3365 test -1.3769
+  n shuffled 1: coda ∅ → ŋ fit -1.2653 test -1.2921
+  n shuffled 1: vowel U → ᵊ fit -1.0340 test -1.0724
+  n shuffled 1: onset ∅ → r fit -0.9233 test -0.9500
+  n shuffled 1: onset t → rʰ fit -0.7651 test -0.7882
+  n shuffled 2: coda ∅ → m fit -1.9180 test -1.9473
+  n shuffled 2: onset K → r fit -1.7550 test -1.7970
+  n shuffled 2: onset ∅ → tʰ fit -1.6108 test -1.6434
+  n shuffled 2: ending nasal → stop fit -1.5288 test -1.5590
+  n shuffled 2: coda ŋ → ∅ fit -1.3942 test -1.4266
+  n shuffled 2: onset ∅ → rʰ fit -1.3351 test -1.3622
+  n shuffled 2: onset t → rʰ fit -1.2490 test -1.2733
+  n shuffled 2: coda ∅ → ŋ fit -1.1554 test -1.1395
+  n shuffled 2: onset H → Š fit -0.9056 test -0.8961
+  n shuffled 2: vowel U → ᵊ fit -0.7476 test -0.7695
+  n shuffled 3: coda ∅ → m fit -1.8901 test -1.9522
+  n shuffled 3: onset ∅ → kʰ fit -1.7467 test -1.8017
+  n shuffled 3: onset K → rʰ fit -1.6569 test -1.6975
+  n shuffled 3: onset Nʰ → K fit -1.5536 test -1.5919
+  n shuffled 3: onset t → rʰ fit -1.4790 test -1.5067
+  n shuffled 3: onset tʰ → kʰ fit -1.4248 test -1.4674
+  n shuffled 3: onset Š → r fit -1.3773 test -1.4162
+  n shuffled 3: coda ŋ → ∅ fit -1.3355 test -1.3673
+  n shuffled 3: ending nasal → stop fit -1.2525 test -1.2927
+  n shuffled 3: onset H → lʰ fit -1.1969 test -1.2275
+  Tang (IPA): coda ∅ → m fit -1.7537 test -1.7668
+  Tang (IPA): vowel e → o fit -1.6732 test -1.6921
+  Tang (IPA): onset K → t fit -1.5912 test -1.5863
+  Tang (IPA): ending nasal → stop fit -1.5282 test -1.5391
+  Tang (IPA): coda m → ∅ fit -1.4360 test -1.4506
+  Tang (IPA): coda ∅ → ŋ fit -0.9011 test -0.8946
+  Tang (IPA): onset H → pʰ fit -0.6885 test -0.7057
+  Tang (IPA): ending open → stop fit -0.5973 test -0.6045
+  Tang (IPA): onset Š → pʰ fit -0.5277 test -0.5372
+  Tang (IPA): vowel a → ᵊ fit -0.4645 test -0.4756
+  T shuffled 0: coda ∅ → m fit -1.7440 test -1.7410
+  T shuffled 0: ending nasal → stop fit -1.6484 test -1.6482
+  T shuffled 0: vowel e → o fit -1.5455 test -1.5221
+  T shuffled 0: onset K → pʰ fit -1.4455 test -1.4180
+  T shuffled 0: coda m → ∅ fit -1.3665 test -1.3454
+  T shuffled 0: coda ∅ → ŋ fit -0.8996 test -0.8906
+  T shuffled 0: onset H → pʰ fit -0.7247 test -0.7279
+  T shuffled 0: ending open → stop fit -0.6296 test -0.6216
+  T shuffled 0: vowel a → ᵊ fit -0.5680 test -0.5621
+  T shuffled 0: onset N → pʰ fit -0.5012 test -0.4833
+  T shuffled 1: coda ∅ → m fit -1.7590 test -1.7425
+  T shuffled 1: vowel e → o fit -1.6534 test -1.6425
+  T shuffled 1: ending nasal → stop fit -1.5442 test -1.5307
+  T shuffled 1: onset K → pʰ fit -1.4490 test -1.4329
+  T shuffled 1: coda m → ∅ fit -1.3839 test -1.3729
+  T shuffled 1: coda ∅ → ŋ fit -0.9091 test -0.9110
+  T shuffled 1: onset H → pʰ fit -0.7318 test -0.7449
+  T shuffled 1: ending open → stop fit -0.6369 test -0.6249
+  T shuffled 1: onset Š → pʰ fit -0.5746 test -0.5611
+  T shuffled 1: vowel a → ᵊ fit -0.5194 test -0.5016
+  T shuffled 2: coda ∅ → m fit -1.7465 test -1.7645
+  T shuffled 2: vowel e → o fit -1.6315 test -1.6638
+  T shuffled 2: ending nasal → stop fit -1.5195 test -1.5488
+  T shuffled 2: onset K → pʰ fit -1.4298 test -1.4484
+  T shuffled 2: coda m → ∅ fit -1.3590 test -1.3739
+  T shuffled 2: coda ∅ → ŋ fit -0.9067 test -0.8899
+  T shuffled 2: onset H → pʰ fit -0.7293 test -0.7249
+  T shuffled 2: ending open → stop fit -0.6318 test -0.6191
+  T shuffled 2: onset Š → pʰ fit -0.5713 test -0.5598
+  T shuffled 2: vowel a → ᵊ fit -0.5149 test -0.5028
+  T shuffled 3: coda ∅ → m fit -1.7613 test -1.7838
+  T shuffled 3: vowel e → o fit -1.6638 test -1.6746
+  T shuffled 3: ending nasal → stop fit -1.5569 test -1.5491
+  T shuffled 3: onset K → pʰ fit -1.4719 test -1.4519
+  T shuffled 3: coda m → ∅ fit -1.3968 test -1.3855
+  T shuffled 3: coda ∅ → ŋ fit -0.8981 test -0.8999
+  T shuffled 3: onset H → pʰ fit -0.7238 test -0.7302
+  T shuffled 3: ending open → stop fit -0.6268 test -0.6285
+  T shuffled 3: vowel a → ᵊ fit -0.5683 test -0.5642
+  T shuffled 3: ending ∅ → nasal fit -0.5000 test -0.4943
+  calibration: onset tʰ → r fit +0.3330 test +0.3142
+  calibration: onset lʰ → l fit +0.3371 test +0.3158

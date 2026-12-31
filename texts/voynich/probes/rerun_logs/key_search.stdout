@@ -1,0 +1,90 @@
+Free fit of our key against the sequence test (user 2026-12-23: "Free-fit the key", after the Dunhuang letter spellings
+vocabulary 507 syllables, 524 single part changes; Voynich bigrams: fit half 19003, test half 18905
+
+gain = bits per syllable saved by the previous syllable under the variety's bigram model; Δ = after search − before (identity key)
+
+stream                                   | fit before | fit after | test before | test after |  test Δ
+Dunhuang, Tibetan letters                |    -1.9622 |   -0.2075 |     -1.9418 |    -0.2193 | +1.7225
+  shuffled within lines 1                |    -1.9491 |   -0.5151 |     -1.9240 |    -0.5191 | +1.4049
+  shuffled within lines 2                |    -1.9729 |   -0.5510 |     -1.9396 |    -0.5352 | +1.4045
+  shuffled within lines 3                |    -1.9426 |   -0.3605 |     -1.9512 |    -0.3602 | +1.5909
+  shuffled within lines 4                |    -1.9767 |   -0.3088 |     -1.9608 |    -0.3277 | +1.6331
+  z of test Δ against the shuffled       | +2.0
+Hakka (IPA)                              |    -2.2950 |   -0.5587 |     -2.2833 |    -0.6023 | +1.6811
+  shuffled within lines 1                |    -2.2507 |   -0.5434 |     -2.2376 |    -0.5845 | +1.6531
+  shuffled within lines 2                |    -2.2541 |   -0.5428 |     -2.2584 |    -0.5827 | +1.6757
+  shuffled within lines 3                |    -2.2503 |   -0.6491 |     -2.2806 |    -0.6979 | +1.5827
+  shuffled within lines 4                |    -2.2556 |   -0.6247 |     -2.2583 |    -0.6401 | +1.6182
+  z of test Δ against the shuffled       | +1.4
+Min today (Tâi-lô)                       |    -2.1539 |   -0.5075 |     -2.1510 |    -0.5563 | +1.5947
+  shuffled within lines 1                |    -2.1348 |   -0.7307 |     -2.1384 |    -0.7743 | +1.3642
+  shuffled within lines 2                |    -2.1335 |   -0.7651 |     -2.1543 |    -0.7882 | +1.3660
+  shuffled within lines 3                |    -2.1362 |   -0.7476 |     -2.1551 |    -0.7695 | +1.3856
+  shuffled within lines 4                |    -2.1238 |   -1.1969 |     -2.1416 |    -1.2275 | +0.9141
+  z of test Δ against the shuffled       | +1.7
+Tang (IPA)                               |    -2.0418 |   -0.4645 |     -2.0267 |    -0.4756 | +1.5511
+  shuffled within lines 1                |    -2.0819 |   -0.5012 |     -2.0732 |    -0.4833 | +1.5899
+  shuffled within lines 2                |    -2.0722 |   -0.5194 |     -2.0576 |    -0.5016 | +1.5560
+  shuffled within lines 3                |    -2.0619 |   -0.5149 |     -2.0641 |    -0.5028 | +1.5613
+  shuffled within lines 4                |    -2.0983 |   -0.5000 |     -2.0954 |    -0.4943 | +1.6011
+  z of test Δ against the shuffled       | -1.4
+calibration: Hakka text, wrong key       |    +0.0539 |   +0.3371 |     +0.0359 |    +0.3158 | +0.2800
+  under the true key                     |    +0.3858 |           |     +0.3624 |
+
+## Dunhuang, Tibetan letters: changes found (fit gain, test gain)
+  start: -1.9622 -1.9418
+  coda ∅ → ŋ: -1.6700 -1.6331
+  coda m → ∅: -1.1622 -1.1591
+  vowel a → ə: -0.9512 -0.9292
+  vowel o → a: -0.7646 -0.7538
+  ending ∅ → stop: -0.5438 -0.5649
+  ending nasal → stop: -0.3117 -0.3169
+  onset H → L: -0.2716 -0.2833
+  onset ∅ → t: -0.2535 -0.2760
+  onset fʰ → ŋ: -0.2227 -0.2386
+  vowel i → ᵊ: -0.2075 -0.2193
+
+## Hakka (IPA): changes found (fit gain, test gain)
+  start: -2.2950 -2.2833
+  coda ∅ → m: -1.9471 -1.9952
+  onset ∅ → t: -1.8033 -1.8555
+  onset N → rʰ: -1.7155 -1.7703
+  onset K → rʰ: -1.6418 -1.6749
+  coda n → ∅: -1.5540 -1.5802
+  coda ∅ → ŋ: -1.1721 -1.1791
+  ending ∅ → stop: -0.9069 -0.9367
+  vowel i → ᵊ: -0.7006 -0.7430
+  ending open → stop: -0.6098 -0.6508
+  onset S → L: -0.5587 -0.6023
+
+## Min today (Tâi-lô): changes found (fit gain, test gain)
+  start: -2.1539 -2.1510
+  onset K → rʰ: -1.9323 -1.9248
+  onset H → rʰ: -1.7460 -1.7433
+  onset l → rʰ: -1.5307 -1.5211
+  onset t → rʰ: -1.3922 -1.3652
+  onset Š → rʰ: -1.2580 -1.2368
+  onset ∅ → rʰ: -1.1361 -1.1271
+  coda ∅ → ŋ: -1.0246 -1.0111
+  vowel i → ᵊ: -0.7913 -0.8031
+  coda m → ∅: -0.6175 -0.6349
+  ending ∅ → stop: -0.5075 -0.5563
+
+## Tang (IPA): changes found (fit gain, test gain)
+  start: -2.0418 -2.0267
+  coda ∅ → m: -1.7537 -1.7668
+  vowel e → o: -1.6732 -1.6921
+  onset K → t: -1.5912 -1.5863
+  ending nasal → stop: -1.5282 -1.5391
+  coda m → ∅: -1.4360 -1.4506
+  coda ∅ → ŋ: -0.9011 -0.8946
+  onset H → pʰ: -0.6885 -0.7057
+  ending open → stop: -0.5973 -0.6045
+  onset Š → pʰ: -0.5277 -0.5372
+  vowel a → ᵊ: -0.4645 -0.4756
+
+## calibration: wrong key onset pʰ → fʰ, onset lʰ → tʰ, onset tʰ → p
+  start: +0.0539 +0.0359
+  onset tʰ → r: +0.3330 +0.3142
+  onset lʰ → l: +0.3371 +0.3158
+

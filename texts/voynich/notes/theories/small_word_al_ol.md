@@ -42,4 +42,20 @@ Share written with q-, by the sign before:
 - With q- counted, the small word has 69 in 1,000 in the baths, 58 in other B, 46 in the stars. This rest, 1.2 to 1.5 times, is all that is left for 浴.  
 
 ## What kind of word it could be (U)  
-A small word, one in twenty in Currier B, that takes its vowel from the word before and its last sound from the word after. In a sound script that is a weak, unstressed word leaning on both neighbours. Chinese small words of that weight are 之, 而, 也, 者. Not tested, for the user to choose.  
+A small word, one in twenty in Currier B, that takes its vowel from the word before and its last sound from the word after. In a sound script that is a weak, unstressed word leaning on both neighbours. Chinese small words of that weight are 之, 而, 也, 者. Tested next.  
+
+## 之, 而, 也, 者 in one spelling (user's choice "all four, overlapping", 2026-12-31): weakened  
+The Chinese books without punctuation, cut into lines of nine characters. "Side by side" = two of the four next to each other, against the same line stirred (1.0 = as often as by chance).  
+| | per 1,000 | side by side |  
+|---|---|---|  
+| al ar ol or: baths, stars, other B, A | 51, 43, 57, 26 | 1.05, **1.68**, 1.11, 1.11 |  
+| only ol or: baths, stars | 46, 17 | 0.88, 0.53 |  
+| 之 而 也 者, 黃帝內經 | 89 | **0.17** |  
+| 之 而 也 者, 傷寒論 | 64 | **0.13** |  
+| 之 而 也 者, 本草 | 5 | 0.00 |  
+| 而 也, 黃帝內經 | 33 | 0.04 |  
+- (C) **How common:** fits the medical classics, not the herbal book 本草, which hardly uses them.  
+- (C) **Side by side:** does not fit. Chinese small words avoid each other, the Voynich ones do not: f79r.37 lcheol ol ol sheey 󿐚󿐌󿐏󿐆󿐔󿐚 󿐔󿐚 󿐔󿐚 󿐊󿐏󿐆󿐆󿐗, f79r.41 chkain ol ol chedy, f80v.4 chedy qol qol, f79v.39 sheey or or.  
+- (C) **Sound:** 而 (Wu ər, Cantonese ji, Hakka i, Dunhuang ri) and 也 (Tang, Cantonese, Dunhuang ja, Hakka ia) can fit a weak vowel with l or r. 之 (tsi) and 者 (tsia, tse, tsa) begin with ts in every dialect we use, and al, ar, ol, or have nothing for it.  
+- (C) **An older count of ours speaks against one word:** al and ar never open a line and often are tails cut off from the word before (small_words.md: ar al apart 16, aral joined 16). They stand after -r, -s, -l, -n in 80 to 84 %. ol and or are different: they stand after -y in 22 to 24 % and can open a line. The night note above had overlooked this.  
+- (U) What is left: ol and or as a real word (而 or 也 by sound), al and ar mostly as tails.  

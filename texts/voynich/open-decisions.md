@@ -2,8 +2,6 @@
 - y- before a stem (ykaiin, ychedy) as a prefix in our reading (2026-12-24): the word statistics now count y- as a form of the same prefix as o- and qo- (statistics.md → The prefix follows the ending before it), but read_aloud.py still reads it as the sound ŋ. Reading it as a prefix would change the readings in dictionary.tsv, so it is left as it is until decided.  
 - Night-shift cipher loop (2026-12-28): the ring + Isidore shift + backwards variants are close to used up. Weakened so far: shifts carried from word to word (ring, small wheels, sums, autokey), a key per page / line / word, a joint that changes per page, the front mark as the joint, sticky choices, pairs of words, o as Alberti's index. Still open: a shift combined with several signs for one letter, a long key that never repeats (a psalm said along), a key that steps with every letter while letters are written with pieces of different length. Recommended next: stop the loop or turn it to the Chinese reading (eyeball pages), since the cipher side gives only weakenings.  
 
-## Next step after the label starts and the line through the book (2026-12-30, ask after 10:00)  
-- o- before women = 阿 before names? Write out all women's labels without the o- and see whether names or star names are left (recommended)  
-- al, ar, ol, or behave like one small word (small_word_al_ol.md): accept them as one word? Which Chinese small word: 之, 而, 也, 者? (qol is the same word with q-, measured.)  
-- the joint 103/116 and 79/80: read the two sheets side by side  
-- (measured: herbal B sheets lie partly by the stars, partly by the baths; f76r near the joint: original_order.md)  
+## Next step after the two sheets side by side (2026-12-31)  
+- the water frame on the star sheet 103/116: read its six lines with their paragraphs, or see which other bath words come with it?  
+- ol, or alone as 而 or 也?  

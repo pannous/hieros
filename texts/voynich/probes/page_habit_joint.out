@@ -1,0 +1,136 @@
+
+runs of 1 shared by a star sheet and a bath sheet, per 100 words of the smaller sheet
+                   75/84         76/83         77/82         78/81         79/80
+  103/116             68            74            75            74            62
+  104/115             56            69            65            69            58
+  105/114             49            57            53            61            47
+  106/113             56            69            66            70            65
+  107/112             64            71            70            74            65
+  108/111             72            79            76            75            66
+
+runs of 2 shared by a star sheet and a bath sheet, times the number when each line is stirred (cases)
+                   75/84         76/83         77/82         78/81         79/80
+  103/116     1.14 (417)    1.13 (294)    1.19 (411)    1.10 (313)    1.17 (405)
+  104/115     1.23 (246)    1.15 (193)    1.23 (242)    1.14 (199)    1.23 (272)
+  105/114     1.06 (168)    1.10 (137)    1.13 (168)    1.04 (149)    1.15 (196)
+  106/113     1.08 (235)    1.19 (209)    1.15 (258)    1.08 (207)    1.19 (326)
+  107/112     1.07 (312)    1.05 (229)    1.07 (294)    1.04 (250)    1.13 (358)
+  108/111     1.06 (400)    1.11 (314)    1.14 (410)    0.98 (274)    1.09 (372)
+
+runs of 3 shared by a star sheet and a bath sheet, times the number when each line is stirred (cases)
+                   75/84         76/83         77/82         78/81         79/80
+  103/116     1.79 (107)     1.56 (60)    1.97 (108)     1.85 (76)     1.97 (90)
+  104/115      1.88 (33)     1.92 (25)     1.92 (32)     1.70 (23)     2.51 (43)
+  105/114      1.37 (18)     1.41 (13)     1.83 (22)     1.43 (15)     1.84 (23)
+  106/113      1.59 (36)     2.51 (37)     2.29 (53)     2.14 (37)     2.43 (63)
+  107/112      1.75 (67)     1.59 (39)     1.93 (66)     1.86 (52)     1.75 (58)
+  108/111     1.77 (115)     1.77 (73)    1.71 (105)     1.38 (57)     1.90 (84)
+
+runs of three words in both sheets of the joint, spellings joined
+  oKey LCey oKey: f103r.1 otey lshey qoteey; f116r.9 qokeey lchey qokeedy  |  f79v.18 oteey lcheey qokeey
+  oKey oKaL Cey: f103r.1 qoteey qotal shedy  |  f79v.14 okeey qokol sheedy
+  Cey CcKhy aL: f103r.3 chedy chckhy or  |  f79r.5 shedy chcthy or
+  aL aLaL oKain: f103r.3 or orol okaiin  |  f79r.17 or aror otaiin
+  yCey oKey oKey: f103r.4 ychedy qokedy okedy  |  f79v.8 ychedy qotey okedy; f80v.24 yshedy qokeey qokey
+  oKey oKey oKey: f103r.4 qokedy okedy qokeey; f103r.4 okedy qokeey okey; f103r.36 okeedy qokeedy qokeey  |  f79v.12 qokedy qoteedy qokedy; f79v.14 qokeey qokedy okeey; f79v.19 qokedy qokedy qokedy; f79v.24 qokeey oteey qokeey
+  Cey oKey oKey: f103r.5 shedy oteey qokey; f103r.36 chedy okeedy qokeedy; f103r.45 chedy qoteedy oteedy; f103r.46 shedy qokeey qokeey; f103r.50 chey qokeey okeey; f103r.53 chedy qokeey qokeey; f103v.4 cheey qokeey okeey; f103v.12 shedy okeedy qokeey; f103v.17 chedy qoteey oteedy; f116r.17 chey qokeey okeey; f116r.25 shedy qokeey qokeedy  |  f79v.8 sheedy qokeey qoteedy; f79v.19 shey qokedy qokedy; f79v.24 chedy qokeey oteey
+  oKey oKey Cey: f103r.6 okeedy okey shedy  |  f79r.33 oteeedy oteedy chey; f79v.38 qokeey okeedy shedy; f80v.6 otey qokedy chedy
+  aLCey oKey oKey: f103r.7 olshedy qokeey okeeody  |  f80v.33 olshedy qokey qokeey
+  oKey Cey oKey: f103r.8 okey chedy okey; f103r.32 okeey shedy qokedy; f103r.53 qokeey chedy qokeey; f103v.14 qokeedy shedy qokey; f103v.17 qokeedy chedy qoteey; f103v.32 qokeeey chey qotey; f116r.13 okey chedy qoteedy  |  f79v.38 okeedy shedy qokeey
+  CeaL oKey Cey: f103r.9 cheal okeey shey; f103r.49 sheol qokeedy shedy  |  f80r.35 sheol qokeey shedy
+  oKain Cey oKey: f103r.9 otaiin shedy otey; f103r.28 okaiin chedy qokeey; f103v.22 qokain shedy qokey; f103v.28 okain chey oteedy; f103v.33 okaiin cheody otey; f116r.38 okaiin chedy qokeedy  |  f79v.18 qokain sheey qokeey; f79v.24 qotain chedy qokeey
+  Cey oKain Cey: f103r.10 shedy otaiin shedy; f103r.19 shey qokaiin chedy; f103r.20 shey qokaiin shedy; f103v.6 shedy qokaiin chedy; f116r.38 shey okaiin chedy  |  f79r.7 cheey qokain chey; f79r.16 sheey qokain shey; f79v.6 chedy qokain chedy; f80r.29 chedy qokain shedy; f80r.30 shedy okaiin shey; f80r.35 shedy qokain shey; f80v.12 shey qokain chedy
+  oKey oKey oKaL: f103r.13 qotedy okeey qokar  |  f79v.14 qokedy okeey qokol
+  oKaL CecKhy oKain: f103r.13 qokar checkhy qokain  |  f80r.18 qotol shecthy qokain; f80r.43 qokar checkhy okain
+  CecKhy oKain Cey: f103r.13 checkhy qokain chedy  |  f80v.11 sheckhy qotain chedy
+  saL Cey oKey: f103r.17 sar shey qokey  |  f79r.32 sol cheedy qoteedy
+  Cey oKey Key: f103r.17 shey qokey keedy  |  f79v.18 sheey qokeey teey
+  oKey Key oKey: f103r.17 qokey keedy qokeey  |  f79v.18 qokeey teey oteey
+  oKain Cey oKain: f103r.19 qokaiin chedy qokain; f103r.20 qokaiin shey qokaiin; f103r.50 qokain cheey qotain  |  f79r.18 qokaiin chey qokain; f79r.41 qokain shedy qotain; f80r.30 qokain shedy okaiin; f80v.8 qokaiin shedy qokain
+  CcKhy oKain Cey: f103r.20 shckhy qokaiin shey  |  f80r.30 chcthy qokain shedy
+  oKain CcKhy oKey: f103r.24 qotain shcthy otey  |  f80r.40 qotain shcthy qokedy
+  dain oKey oKy: f103r.24 dain oteey oky; f116r.15 daiin okeedy qoky  |  f79v.29 dain oteey oty
+  Cey oKey oKain: f103r.28 chedy qokeey otain; f116r.8 chedy qokeey qokain; f116r.12 cheey okeey otain; f116r.13 chedy qoteedy qokain; f116r.35 shedy qokeey qokain  |  f79r.32 cheedy qoteedy okaiin; f79r.35 shedy qoteedy qotain; f79v.38 shedy qokeey okain
+  oKey oKain Cey: f103r.30 qokey okaiin shedy; f103r.50 okeey qokain cheey; f103v.33 okey okaiin cheody  |  f80r.39 oteey otain shedy
+  oKain CcKhy oKaL: f103r.31 okaiin shckhy qokal; f116r.30 qokain chcthy okar  |  f79v.11 qokain chckhy otar; f80v.41 qokain chckhy qokal
+  Cey oKey oKaL: f103r.32 shedy qokedy qokal; f103r.41 shey qokeedy qokal; f116r.4 chedy oteedy qotar  |  f80v.15 chey qoteedy otal
+  yKey oKey LCey: f103r.39 ykeedy qokeey lsheey; f103v.35 ykeey okeey lshey  |  f79v.34 ykeeey qokeey lshey
+  oKaL Cey oKey: f103r.39 qotal shedy oteey; f103v.2 qokal shedy qokeedy; f103v.20 qotal shedy qokeey; f116r.23 qokal shedy qoteedy  |  f79r.25 qokar shedy oteey; f79v.14 qokol sheedy qokeedy
+  CeaL aL Cey: f103r.43 cheal ol sheey  |  f79r.36 sheeol ol cheey; f80v.36 sheor ol shey
+  aL Cey oKaL: f103r.43 ol sheey qotal; f116r.46 al shey qokar  |  f79r.25 qol shey qokar; f80r.29 qol sheey qokal; f80r.37 ol shey qotor; f80v.40 ol chedy qotal
+  Cey aL Cey: f103r.50 shey qol cheey; f103v.34 sheey ol chey  |  f79v.6 chedy ol shedy; f80r.29 shedy qol sheey; f80r.35 shedy qol shedy
+  aL Cey Cey: f103r.50 qol cheey chey; f103v.38 ol chey chey  |  f79r.14 qol cheey chey
+  oKey oKey oKain: f103r.50 qokeey okeey qokain; f103v.3 okeedy qokeey qokain  |  f79v.4 qokeedy qokeedy qotain
+  oKey aL Key: f103r.52 oteey qol keedy  |  f79v.7 qokeedy qol kedy
+  aL Key oKey: f103r.52 qol keedy qokeey  |  f79v.7 qol kedy qokeedy
+  Cey oKaL Cey: f103v.2 shey qokal shedy; f116r.23 shedy qokal shedy  |  f79r.15 shey qokal chedy; f79r.25 shey qokar shedy
+  aL Cey oKey: f103v.3 or chedy qokey  |  f79r.2 qol sheey qoteey; f79v.9 ol sheey qokeedy
+  oKy Cey oKain: f103v.6 qoky shedy qokaiin  |  f80r.29 qoky chedy qokain
+  oKain Cey oKam: f103v.6 qokaiin chedy qokam  |  f79r.16 qokain shey qokam; f80r.13 qokain chedy qokam
+  Cey oKain aL: f103v.7 shedy qokaiin ol; f103v.16 shedy otain ol  |  f79r.33 chey qokain ol; f80v.20 shey qokaiin ol
+  aL Cey oKain: f103v.16 qol shedy otain; f116r.26 ol cheedy otain  |  f79r.7 ol cheey qokain; f80r.16 ol chedy qokain; f80r.35 qol shedy qokain; f80v.31 ol chedy qokain
+  oKain aL Key: f103v.16 otain ol kedy  |  f79v.41 okain ol keey
+  Cey oKaL aL: f103v.17 shedy qokal ol; f116r.16 sheedy otal al  |  f80r.41 chedy qokar ol
+  oKain oKaL Cey: f103v.20 okain qotal shedy  |  f80v.30 okain okar shey
+  Cey aL ain: f103v.23 cheey or aiiin; f116r.32 shey qor aiin  |  f79v.42 chedy ol ain
+  oKain oKain aL: f103v.24 otain otain ar  |  f80r.32 qokain okain ol
+  dain Cey aL: f103v.34 daiin sheey ol  |  f79r.14 dain chedy qol
+  Cey oKain CecKhy: f103v.34 shey qokaiin checkhy  |  f80r.16 chedy qokain shecthy; f80r.44 chedy qokain checthy
+  oKain CecKhy oKey: f103v.34 qokaiin checkhy otedy  |  f79v.13 qokain checthy okeedy; f80r.16 qokain shecthy qokeedy; f80r.43 okain sheckhy qokeey
+  aLCey oKain aL: f103v.37 olshey qokain ol  |  f80r.36 qolshey qokain ol
+  oKain aL Cey: f103v.37 qokain ol shey  |  f80r.37 qokaiin ol shey; f80v.24 otaiin ol chedy
+  Key oKain CcKhy: f103v.40 keey qokaiin shckhy  |  f80r.20 keey qokain chckhy
+  Cey aL aL: f103v.44 shey ar ar; f116r.49 chey qol or  |  f79v.39 sheey or or; f80v.4 chedy qol qol
+  aL Cey LCey: f103v.45 ol cheey lcheey  |  f80v.22 or shedy lshedy
+  y Cey oKaL: f116r.20 y chedy otar  |  f79r.30 y shedy qotal
+  oKain Cey oKaL: f116r.22 qokain chedy otar  |  f80v.12 qokain chedy qokol
+  oKain CcKhy oKy: f116r.24 okain chcthy oty  |  f80r.20 qokain chckhy qoty
+  oKy Cey oKey: f116r.24 oty shedy qokeey  |  f79v.33 qoky chey okeey
+  Cey oKain oKey: f116r.26 cheedy otain okedy  |  f79r.41 shedy qotain oteedy; f80v.6 shedy qokaiin otey
+  Cey oKain CcKhy: f116r.30 shey qokain chcthy; f116r.40 shey qokain shckhy  |  f80v.10 sheey qokaiin shcthy; f80v.41 chedy qokain chckhy
+  oKain Cey aL: f116r.33 qokain sheey qol  |  f79v.6 qokain chedy ol; f80r.29 qokain shedy qol; f80v.4 qokain chedy qol
+  aLCey oKain CcKhy: f116r.34 qolchey okaiin shckhy  |  f80v.3 qolchedy qokaiin chcthy
+  LCey oKy LCey: f116r.37 lchey qoky lshedy  |  f79v.4 rchey qoky lchedy
+  ain Cey oKain: f116r.39 ain shey qokain  |  f79v.6 ain chedy qokain; f80v.39 aiin chey qokain
+  oKey Cey oKain: f116r.40 qokey shey qokain  |  f79r.33 oteedy chey qokain
+  oKain CecKhy oKain: f116r.42 qokain sheckhy qokain  |  f80r.42 qokain checthy qokain
+  aL aL Cey: f116r.49 qol or cheey  |  f79r.37 ol ol sheey; f79r.41 ol ol chedy
+
+shey + qokain + chckhy: parts per 1,000 words, whole frame, expected when each line is stirred, as many by chance
+              words   shey  qokain  chckhy  frame  stirred  chance
+  75/84        1435    155      95      30      4      0.6   0.004
+      f75r.10 shey qokain chckhy
+      f75r.14 olshedy qokain chckhy
+      f84r.24 shey qokar chckhy
+      f84r.40 olshedy qokal shckhy
+  76/83         996    180      87      31      2      0.5   0.091
+      f83r.14 lchedy qokaiin shcthy
+      f83r.16 chedy qokain checthy
+  77/82        1225    186     134      20      2      0.6   0.143
+      f77v.31 shedy qokaiin shcthy
+      f82r.22 sheey qokaiin shckhey
+  78/81        1043    143      82      21      4      0.4   0.000
+      f78v.11 chdy qokain chcthy
+      f81r.23 chey okain sheckhy
+      f81v.17 qolchedy qokain chckhy
+      f81v.19 shedy qokar shckhy
+  79/80        1549    127     157      38      5      1.4   0.011
+      f80r.16 chedy qokain shecthy
+      f80r.44 chedy qokain checthy
+      f80v.3 qolchedy qokaiin chcthy
+      f80v.10 sheey qokaiin shcthy
+      f80v.41 chedy qokain chckhy
+  103/116      1538    158     114      37      6      1.1   0.000
+      f103r.22 shedy qotar chcthy
+      f103r.25 shey qokain chckhey
+      f103v.34 shey qokaiin checkhy
+      f116r.30 shey qokain chcthy
+      f116r.34 qolchey okaiin shckhy
+      f116r.40 shey qokain shckhy
+  104/115      1792     77      84       6      1      0.0   0.030
+      f115v.34 shedy qokar chckhy
+  105/114      1610     53      91       2      0      0.0   1.000
+  106/113      1904     66     121       8      0      0.1   1.000
+  107/112      1767     71     131      11      0      0.1   1.000
+  108/111      2264    108      81      23      1      0.6   0.493
+      f111v.20 chedy qotain shcthy

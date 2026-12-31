@@ -600,7 +600,81 @@ def neighbour_lines(rng):
     return lines
 
 
+JOINT = (103, 79)      # first leaves of the star sheet and the bath sheet that lie nearest by spelling
+JOINT_ROUNDS = 100
+
+
+def joint_lines(rng):
+    """wording that each star sheet shares with each bath sheet: runs of 2 and 3 words, spellings joined, against the same lines stirred; then the shared runs of the joint"""
+    sheets = {"S": defaultdict(lambda: defaultdict(list)), "B": defaultdict(lambda: defaultdict(list))}
+    for t in tokens():
+        if t.I in sheets and t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha():
+            leaf = int(re.match(r"f(\d+)", t.folio)[1])
+            sheets[t.I][min(leaf, (219 if t.I == "S" else 159) - leaf)][t.folio, t.line].append(t.word)
+    stars, baths = ({k: v for k, v in sorted(sheets[i].items()) if sum(map(len, v.values())) > 300} for i in "SB")
+
+    def runs(lines, n, stir=False):
+        found = Counter()
+        for w in lines.values():
+            w = [joined(x) for x in (rng.sample(w, len(w)) if stir else w)]
+            found.update(tuple(w[i:i + n]) for i in range(len(w) - n + 1))
+        return found
+
+    def shared(a, b):
+        return sum(min(n, b[r]) for r, n in a.items())
+    lines = []
+    for n in (1, 2, 3):
+        real = {k: runs(v, n) for group in (stars, baths) for k, v in group.items()}
+        stirred = [{k: runs(v, n, True) for group in (stars, baths) for k, v in group.items()} for _ in range(JOINT_ROUNDS if n > 1 else 0)]
+        lines += ["", f"runs of {n} shared by a star sheet and a bath sheet" + (", times the number when each line is stirred (cases)" if n > 1 else ", per 100 words of the smaller sheet"),
+                  "  " + " " * 8 + "".join(f"{f'{b}/{159 - b}':>14}" for b in baths)]
+        for a in stars:
+            cells = []
+            for b in baths:
+                k = shared(real[a], real[b])
+                cells.append(f"{k / (sum(shared(r[a], r[b]) for r in stirred) / len(stirred)):.2f} ({k})" if stirred else f"{100 * k / min(real[a].total(), real[b].total()):.0f}")
+            lines.append(f"  {f'{a}/{219 - a}':8}" + "".join(f"{c:>14}" for c in cells))
+    a, b = (defaultdict(list), defaultdict(list))
+    for where, group in ((a, stars[JOINT[0]]), (b, baths[JOINT[1]])):
+        for (page, line), w in group.items():
+            for i in range(len(w) - 2):
+                where[tuple(map(joined, w[i:i + 3]))].append(f"{page}.{line} {' '.join(w[i:i + 3])}")
+    lines += ["", "runs of three words in both sheets of the joint, spellings joined"]
+    return lines + [f"  {' '.join(r)}: " + "; ".join(a[r]) + "  |  " + "; ".join(b[r]) for r in a if r in b]
+
+
+FRAME_PARTS = (re.compile("(ol|qol|o|l)?[cs]he*d?y"), re.compile("q?o[kt]a.*"), re.compile("[cs]he?c[kt]he*y"))   # shey qokain chckhy
+FRAME_ROUNDS = 1000
+
+
+def frame_lines(rng):
+    """the frame shey + qokain + chckhy on every sheet of stars and baths: its parts, the whole, and the whole when each line is stirred"""
+    sheets = defaultdict(lambda: defaultdict(list))
+    for t in tokens():
+        if t.I in "SB" and t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha():
+            leaf, total = int(re.match(r"f(\d+)", t.folio)[1]), 219 if t.I == "S" else 159
+            sheets[f"{min(leaf, total - leaf)}/{max(leaf, total - leaf)}"][t.folio, t.line].append(t.word)
+
+    def whole(w):
+        return [i for i in range(len(w) - 2) if all(part.fullmatch(x) for part, x in zip(FRAME_PARTS, w[i:]))]
+    out = ["", "shey + qokain + chckhy: parts per 1,000 words, whole frame, expected when each line is stirred, as many by chance",
+           f"  {'':10}{'words':>7}{'shey':>7}{'qokain':>8}{'chckhy':>8}{'frame':>7}{'stirred':>9}{'chance':>8}"]
+    for name, group in sorted(sheets.items(), key=lambda x: int(x[0].split("/")[0])):
+        words = [x for w in group.values() for x in w]
+        real = sum(len(whole(w)) for w in group.values())
+        stirred = [sum(len(whole(rng.sample(w, len(w)))) for w in group.values()) for _ in range(FRAME_ROUNDS)]
+        out.append(f"  {name:10}{len(words):7}" + "".join(f"{1000 * sum(bool(part.fullmatch(x)) for x in words) / len(words):{n}.0f}" for part, n in zip(FRAME_PARTS, (7, 8, 8)))
+                   + f"{real:7}{sum(stirred) / FRAME_ROUNDS:9.1f}{sum(s >= real for s in stirred) / FRAME_ROUNDS:8.3f}")
+        out += [f"      {page}.{line} {' '.join(w[i:i + 3])}" for (page, line), w in group.items() for i in whole(w)]
+    return out
+
+
 def main():
+    if "--joint" in sys.argv:
+        text = "\n".join(joint_lines(random.Random(SEED)) + frame_lines(random.Random(SEED)))
+        OUT.with_name("page_habit_joint.out").write_text(text + "\n", encoding="utf8")
+        print(text)
+        return
     if "--sheets" in sys.argv:
         text = "\n".join(other_sheet_lines(random.Random(SEED)))
         OUT.with_name("page_habit_sheets.out").write_text(text + "\n", encoding="utf8")

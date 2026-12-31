@@ -78,6 +78,24 @@ Which sheet of baths or stars has the most similar spelling, and how often it st
 - (U) So the line is a likeness, not a proved order in time: herbal sheets may have been written at different times beside the stars and the baths.  
 - Against sheets as one piece: f76r is nearest to 103/116, but the rest of its own sheet (f76v, f83) is 1.14 to 1.31 away from it, farther than five other sheets.  
 
+### 103/116 and 79/80 side by side (user's choice, 2026-12-31, probes/page_habit.py --joint → page_habit_joint.out)  
+- (C) **No common wording in general.** Of all pairs of a star sheet and a bath sheet these two share runs of three words neither more nor less than others (2.0 times chance; all pairs 1.4 to 2.5), and single words rather less (62 per 100; 103/116 with the other baths 68 to 75). No line runs on from one to the other. The longest run in both is five words: f103r.20 shckhy qokaiin shey qokaiin shedy, f80r.30 chcthy qokain shedy okaiin shey.  
+- (C) **But the water frame of the baths is on 103/116, and almost only there among the stars.** Frame: shey 󿐊󿐏󿐆󿐗 (or chedy, olshedy …) + qokain 󿐝󿐔󿐢󿐐󿐀󿐁 (or another ok-, ot- word with a) + chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 (or shckhy, chcthy …).  
+
+| sheet | words | frame | expected in stirred lines | chckhy words per 1,000 |  
+|---|---|---|---|---|  
+| **stars 103/116** | 1,538 | **6** | 1.1 | **37** |  
+| stars 108/111 | 2,264 | 1 | 0.6 | 23 |  
+| stars 107/112, 106/113, 105/114 | 5,281 | 0 | 0.2 | 11, 8, 2 |  
+| stars 104/115 | 1,792 | 1 | 0.0 | 6 |  
+| baths 79/80 | 1,549 | 5 | 1.4 | 38 |  
+| baths 75/84, 76/83, 77/82, 78/81 | 4,699 | 12 | 2.1 | 30, 31, 20, 21 |  
+
+- (C) The chckhy words fall along the star order, step by step: 37, 23, 11, 8, 2, 6. The baths have 20 to 38. That is a second sign, by a word and not by a spelling, that 103/116 is the end of the stars next to the baths. It comes from the same text, so it is no independent witness.  
+- Caution: the frame was known from the baths before, but its loose form was set while looking at these sheets.  
+- The six places: f103r.22 shedy qotar chcthy · f103r.25 shey qokain chckhey · f103v.34 shey qokaiin checkhy · f116r.30 shey qokain chcthy · f116r.34 qolchey okaiin shckhy · f116r.40 shey qokain shckhy.  
+- (U) So the last star pages may speak of the same treatment as the baths.  
+
 ## Own negative  
 - Davis & Layfield's "inner faces of a bifolio are closest" is not reproduced with tf-idf cosine (z +0.2); even recto/verso of one leaf are not closer than random same-section pages (z −1.3): single herbal pages are dominated by their plant, so page-level adjacency is invisible to vocabulary (probe §2)  
 

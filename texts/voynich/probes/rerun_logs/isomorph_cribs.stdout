@@ -1,0 +1,20 @@
+Dialect-free crib search: does a stretch of Voynich words repeat in the same pattern as a stretch of a known Chinese text?
+
+windows of 8–16 words with ≥3 repeats; counts are Voynich window starts whose pattern occurs, at ≥ each length
+
+genre | test | ≥8 | ≥9 | ≥10 | ≥11 | ≥12 | ≥13 | ≥14 | ≥15 | ≥16
+---|---|---|---|---|---|---|---|---|---|---
+medical | real | 456 | 449 | 436 | 411 | 386 | 358 | 313 | 266 | 201
+medical | words shuffled | 322 (z +4.3) | 318 (z +4.3) | 309 (z +4.3) | 294 (z +4.0) | 276 (z +3.8) | 251 (z +3.8) | 218 (z +3.6) | 178 (z +3.7) | 134 (z +3.2)
+medical | lines shuffled | 409 (z +1.6) | 403 (z +1.6) | 391 (z +1.5) | 370 (z +1.4) | 349 (z +1.2) | 318 (z +1.4) | 278 (z +1.4) | 236 (z +1.4) | 183 (z +0.9)
+medical | Chinese shuffled | 122 (z +10.0) | 121 (z +10.0) | 117 (z +9.9) | 112 (z +9.6) | 105 (z +9.4) | 98 (z +8.9) | 89 (z +8.4) | 78 (z +8.0) | 64 (z +6.8)
+buddhist | real | 33 | 33 | 33 | 32 | 30 | 26 | 21 | 17 | 13
+buddhist | words shuffled | 27 (z +0.6) | 27 (z +0.7) | 25 (z +0.8) | 23 (z +1.0) | 20 (z +1.2) | 18 (z +1.1) | 15 (z +1.1) | 12 (z +1.3) | 8 (z +1.5)
+buddhist | lines shuffled | 33 (z -0.0) | 33 (z -0.0) | 32 (z +0.1) | 31 (z +0.2) | 29 (z +0.1) | 26 (z +0.1) | 21 (z -0.1) | 17 (z +0.0) | 13 (z -0.0)
+buddhist | Chinese shuffled | 9 (z +3.6) | 9 (z +3.6) | 8 (z +3.7) | 7 (z +3.8) | 7 (z +3.8) | 6 (z +3.4) | 5 (z +2.9) | 4 (z +2.7) | 3 (z +2.4)
+dharani | real | 74 | 73 | 72 | 65 | 54 | 43 | 31 | 21 | 12
+dharani | words shuffled | 28 (z +5.3) | 26 (z +5.5) | 24 (z +5.9) | 22 (z +5.8) | 19 (z +4.8) | 16 (z +4.5) | 12 (z +3.6) | 9 (z +3.0) | 5 (z +1.9)
+dharani | lines shuffled | 60 (z +1.4) | 59 (z +1.4) | 56 (z +1.6) | 48 (z +1.7) | 38 (z +1.9) | 29 (z +1.9) | 22 (z +1.5) | 15 (z +1.3) | 9 (z +0.9)
+dharani | Chinese shuffled | 37 (z +3.3) | 36 (z +3.2) | 35 (z +3.3) | 33 (z +3.1) | 30 (z +2.4) | 26 (z +2.0) | 22 (z +1.2) | 17 (z +0.6) | 12 (z -0.1)
+verse | real | 132 | 128 | 126 | 120 | 112 | 101 | 86 | 70 | 49
+verse | words shuffled | 91 (z +2.1) | 90 (z +2.0) | 88 (z +2.1) | 83 (z +2.1) | 78 (z +2.2) | 71 (z +2.1) | 62 (z +1.9) | 51 (z +1.6) | 38 (z +0.9)

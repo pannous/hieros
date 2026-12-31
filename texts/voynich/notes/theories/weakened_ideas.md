@@ -1293,3 +1293,6 @@ d- is as common on labels of stars, plants, jars and rosettes (9 to 12 %), it on
 
 ## ol = 浴 "bathe" (2026-12-30)  
 ol is common in the baths because the baths write ol where the stars write al, ar, or: all four together 51 in 1,000 there, 43 in the stars, 57 in the rest of Currier B. qol gathers there because all o- words take q- more often in the baths. Details: small_word_al_ol.md.  
+
+## al, ar, ol, or = 之, 而, 也, 者 in one spelling (2026-12-31)  
+As common as in the medical classics, but they stand side by side as often as chance or more (1.05 to 1.68), Chinese ones hardly ever (0.13 to 0.17). 之 and 者 do not fit by sound either. Left: ol, or alone as 而 or 也; al, ar mostly tails of the word before. Details: small_word_al_ol.md.  
