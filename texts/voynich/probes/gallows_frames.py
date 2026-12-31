@@ -6,6 +6,7 @@ import random
 import re
 import sys
 from collections import Counter, defaultdict
+from itertools import combinations
 from pathlib import Path
 
 from bath_homophones import TEXTS
@@ -400,6 +401,8 @@ SECTION_NAMES = {"B": "baths", "S": "stars", "P": "pharma", "A": "sky", "C": "co
 DY_ENDINGS = ("dy", "edy", "eedy", "ody", "eody", "eeody")
 CONTROL_SAMPLES = 20
 O_BEFORE = ("l", "lk", "lch", "lsh", "k", "t", "ch", "sh", "a", "r", "e")
+LAST_SIGNS = ("l", "r", "iin", "in", "ir", "iir", "m", "s", "d", "y", "dy", "o")
+LEAST_IN_PLAY = 60
 ENDINGS_OUT = Path(__file__).with_name("gallows_frames_endings.out")  # written by --endings
 
 
@@ -555,6 +558,33 @@ def last_l_or_r(lines):
         f"  {title:32}" + "".join(f"{f'{sum(v) / len(v):.0%} ({len(v)})' if (v := found[x]) else '-':>11}" for x in starts) for title, found in shares.items()]
 
 
+def split_last_unit(word, a, b):
+    m = re.fullmatch(r"(.+?)(dy|i+n|i+r|.)", word)
+    return (m[1], m[2]) if m else (word, None)
+
+
+def every_last_sign(lines):
+    """which last signs are forms of one ending, chosen by the next word? every pair on the same stem and page; joints also written as one word left out"""
+    known = {w for words in lines.values() for w in words}
+    out = []
+    for part, wanted in {"A": lambda s: s in ("herbal A", "pharma"), "B": lambda s: s in ("herbal B", "baths", "stars")}.items():
+        own = {key: [w[k] + ("|" if k + 1 < len(w) and w[k] + w[k + 1] in known else "") for k in range(len(w))] for key, w in lines.items() if wanted(key[2])}
+        out += ["", f"{part}: two last signs on the same stem and page, joints never written as one word: spread over the neighbours (chance), and share of the first before vowel signs a o y / other signs / at the line end",
+                f"  {'':12}{'in play':>9}" + "".join(f"{n:>18}" for n in NEAR) + f"{'vowel':>9}{'other':>7}{'end':>6}"]
+        rng = random.Random(SEED)
+        for a, b in combinations(LAST_SIGNS, 2):
+            in_play = choice_rows(a, b, split_last_unit, own)[1]
+            if len(in_play) < LEAST_IN_PLAY:
+                continue
+            sides_of = defaultdict(list)
+            for _, mark, near in in_play:
+                sides_of["end" if near["start after"] == "line end" else "vowel" if near["start after"] in ("a", "o", "y") else "other"].append(mark)
+            cells = [choice_spread(in_play, n, rng) for n in NEAR]
+            out.append(f"  {a + ' / ' + b:12}{len(in_play):9}" + "".join(f"{f'{ratio:.2f} ({chance:.3f})':>18}" for ratio, chance in cells)
+                       + "".join(f"{f'{sum(v) / len(v):.0%}' if (v := sides_of[x]) else '-':>{w}}" for x, w in (("vowel", 9), ("other", 7), ("end", 6))))
+    return out
+
+
 def endings_and_o():
     lines = text_lines()
     out = by_section("endings with d, per 1,000 words", ending_rates, lines)
@@ -564,7 +594,7 @@ def endings_and_o():
     for sign in O_BEFORE:
         table = choice_table("the same for o or no o at the word start", [("o", "")], lambda w, a, b, sign=sign: split_o(w, a, sign + ("(?![kct]|sh)" if sign == "l" else "")), lines)
         out += (table[:3] if sign == O_BEFORE[0] else []) + [f"  o before {sign:7}" + table[3][18:]]
-    return out + o_by_ending_before(lines) + o_by_section_and_ending(lines) + last_l_or_r(lines)
+    return out + o_by_ending_before(lines) + o_by_section_and_ending(lines) + last_l_or_r(lines) + every_last_sign(lines)
 
 
 def main():

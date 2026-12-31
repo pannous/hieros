@@ -94,3 +94,26 @@ A joining word should have the same kinds of words on both sides.
 - (C) ol and or do not: ol is alike in the lowest fifth, or in the lower half.  
 - (C) By eye ol looked like a joining word, with the same word on both sides: f75v.41 shey ol shey 󿐊󿐏󿐆󿐗 󿐔󿐚 󿐊󿐏󿐆󿐗, f80v.20 qokaiin ol okaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 󿐔󿐚 󿐔󿐢󿐐󿐀󿐀󿐁, f84r.44 chcthy ol chcthy, f33r.7 aiin or aiin. But the baths repeat themselves around every word: ol, or 9.6 %, all other words 8.6 %; stars 5.0 against 5.3; other B 3.1 against 3.9.  
 - (U) So 而 is weakened. 以, 與, 及 are neither supported nor excluded. What stays about ol and or: they never close a paragraph, their first sign follows the word before and their last sign the word after.  
+
+## Do the other endings follow the next word too? (user's choice, 2026-12-31): nearly all of them do  
+Two words that differ only in the last sign, on the same page: does the next word's first sign go with the choice? 1.0 = no, chance in brackets where it is not tiny. Currier B, joints that are also written as one word left out (gallows_frames.py --endings).  
+| pair | ratio | which stands where |  
+|---|---|---|  
+| -l 󿐚 / -r 󿐃 | 9.98 | -r before a, o, y, -l before the rest |  
+| -l / -iin 󿐀󿐀󿐁 | 11.3 | -l 27 % before a, o, y, 42 % before the rest, 64 % at the line end |  
+| -r / -iin | 7.7 | -r before a, o, y |  
+| -s / -y 󿐗 | 6.9 | -s 55 to 60 % before a, o, y, 13 % before the rest |  
+| -s / -dy | 8.8 | the same |  
+| -m / -iin, -r, -in, -l | 25, 19, 11, 9 | -m 75 to 96 % at the line end, 7 to 27 % elsewhere |  
+| **-r / -s** | **0.67** (0.90) | no difference |  
+| **-r / -ir** 󿐀󿐃 | **1.21** (0.23) | no difference |  
+| **-r / -iir** | **1.14** (0.30) | no difference |  
+| **-d / -y** | **1.08** (0.37) | no difference |  
+| **-l / -y** | **1.32** (0.15) | no difference |  
+| -iin / -in 󿐀󿐁 | 1.80 (0.008) | small difference |  
+
+- (C) Currier A goes the same way, but weaker (l/m 2.7, r/m 3.6, s/dy 2.1).  
+- (C) -r and -s behave alike: both like a vowel sign after them. -m is the form for the line end.  
+- (C) -y / -dy differ too (4.9), but mostly by place in the line (10.1) and not by the next sign's kind (40, 42, 35 %).  
+- (U) A ratio far above 1 does not show that two signs are one ending. The next word goes with nearly every ending here, so any two endings differ. Only the low ratios say something: the next word does not tell -r from -s, -ir or -iir.  
+- (U) So the choice of -l or -r is no special rule. It is the strongest clear case of one general link.  
