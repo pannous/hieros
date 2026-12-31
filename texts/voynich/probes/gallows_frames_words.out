@@ -101,3 +101,23 @@ sign at the end of the word before (all texts)
   or: r 29%, y 24%, l 17%, iin 12%, s 8%, in 4%, o 3%, d 1%
 
 their sounds: 之 N:tsi W:tsɿ T:tsi C:tsi K:tsi D:tsi; 而 N:dzi W:ər T:ni C:ji K:i D:ri; 也 W:hɑ T:ja C:ja K:ia D:ja; 者 N:tsia W:tse T:tsa C:tse K:tsa D:dza
+
+places in the paragraph, Currier B and Chinese books: found / expected
+                             texts  places           first            last         doubled
+  ol                           476     424         0 / 7.4         0 / 7.3        7 / 13.3
+  or                           476     259         0 / 4.9         1 / 4.6         6 / 5.4
+  ol or qol qor                476     832        0 / 14.1        2 / 14.6       37 / 46.8
+  al ar                        476     450         0 / 9.7         0 / 9.4       31 / 13.0
+  aiin ain                     476     465        0 / 10.3        7 / 10.1        2 / 12.1
+  chey shey                    476     448         1 / 7.9        10 / 8.2        2 / 14.2
+  dal dar                      476     312         1 / 5.6         3 / 5.5         6 / 7.2
+  chedy                        476     492         0 / 8.8        10 / 8.6        9 / 12.3
+  oly aly ory ary              476      88         0 / 1.5         4 / 1.7         0 / 0.5
+  黃帝內經 而                  4411    2289        0 / 59.2        0 / 60.4        0 / 57.6
+  黃帝內經 也                  4411    2809        0 / 87.8     1113 / 88.7        0 / 68.7
+  傷寒論 而                    999     346         0 / 8.2         0 / 7.9         0 / 5.5
+  傷寒論 也                    999     381         0 / 8.8       136 / 8.9         0 / 6.2
+
+chckhy words in one line, stars and baths (1829 lines): found / expected when the page is dealt again: 0: 1497 / 1499, 1: 290 / 286, 2: 36 / 39, 3: 6 / 5, 4: 0 / 1
+  before chckhy (380): okain 79 (3.7x), dain 18 (2.7x), okedy 17 (0.8x), okey 12 (0.8x), okar 10 (1.7x), okal 10 (1.4x), ol 9 (1.2x), sain 7 (2.8x), chedy 7 (0.7x), ain 7 (0.9x), shedy 5 (0.6x), olkain 4 (3.3x)
+  after chckhy (380): okain 34 (1.6x), okedy 26 (1.2x), okey 21 (1.5x), okal 20 (2.8x), (line end) 16, oky 10 (2.3x), okar 8 (1.3x), dain 7 (1.1x), or 7 (2.3x), lkedy 6 (4.0x), lchedy 6 (2.4x), qol 5 (1.7x)

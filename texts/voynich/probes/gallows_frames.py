@@ -271,9 +271,67 @@ def small_characters():
     return out
 
 
+BENCH_TALL = re.compile("[cs]he?c[kt]he*d?y")   # chckhy, shecthy ...
+PLACE_ROUNDS = 300
+
+
+def paragraph_places():
+    """ol, or and 而, 也: how often first and last in a paragraph, and how often doubled, against the paragraph's own words stirred; then chckhy words: how many in one line, and what stands before them"""
+    rng = random.Random(SEED)
+    paragraphs, lines, current, page = [], defaultdict(list), None, None
+    for t in tokens():
+        if t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha():
+            if t.para_start and t.line_pos in ("first", "only") or current is None or t.folio != page:
+                current = []
+                paragraphs.append(current)
+            page = t.folio
+            current.append(t.word)
+            if t.I in "SB":
+                lines[t.folio, t.line].append(t.word)
+
+    def places(texts, chosen):
+        marks = [[w in chosen for w in text] for text in texts if len(text) > 3]
+
+        def counted(rows):
+            return sum(r[0] for r in rows), sum(r[-1] for r in rows), sum(a and b for r in rows for a, b in zip(r, r[1:]))
+        real, stirred = counted(marks), [counted([rng.sample(r, len(r)) for r in marks]) for _ in range(PLACE_ROUNDS)]
+        return f"{len(marks):8}{sum(map(sum, marks)):8}" + "".join(f"{f'{a} / {sum(v) / PLACE_ROUNDS:.1f}':>16}" for a, v in zip(real, zip(*stirred)))
+    out = ["", "places in the paragraph, Currier B and Chinese books: found / expected", f"  {'':24}{'texts':>8}{'places':>8}{'first':>16}{'last':>16}{'doubled':>16}"]
+    for chosen in (("ol",), ("or",), ("ol", "or", "qol", "qor"), ("al", "ar"), ("aiin", "ain"), ("chey", "shey"), ("dal", "dar"), ("chedy",), ("oly", "aly", "ory", "ary")):
+        out.append(f"  {' '.join(chosen):24}" + places(paragraphs, chosen))
+    for book in SMALL_BOOKS[:2]:
+        texts = ["".join(HAN.findall(row)) for row in body(TEXTS[book]).splitlines()]
+        out += [f"  {book + ' ' + c:20}" + places(texts, c) for c in "而也"]
+    marks = [[bool(BENCH_TALL.fullmatch(w)) for w in line] for line in lines.values()]
+    seen, sizes = Counter(sum(r) for r in marks), [len(r) for r in marks]
+    dealt = Counter()
+    by_page = defaultdict(list)
+    for (page, _), r in zip(lines, marks):
+        by_page[page].append(r)
+    for _ in range(PLACE_ROUNDS):
+        for rows in by_page.values():
+            pool = [m for r in rows for m in r]
+            rng.shuffle(pool)
+            for r in rows:
+                dealt[sum(pool.pop() for _ in r)] += 1
+    out += ["", f"chckhy words in one line, stars and baths ({len(sizes)} lines): found / expected when the page is dealt again: " + ", ".join(f"{k}: {seen[k]} / {dealt[k] / PLACE_ROUNDS:.0f}" for k in range(5))]
+    before, every, after = Counter(), Counter(), Counter()
+    for w in lines.values():
+        family = [re.sub("^q?o(?=[kt])", "o", re.sub("e+", "e", re.sub("i+", "i", x))).replace("t", "k") for x in w]
+        every.update(family)
+        for k, x in enumerate(w):
+            if BENCH_TALL.fullmatch(x):
+                before[family[k - 1] if k else "(line start)"] += 1
+                after[family[k + 1] if k + 1 < len(w) else "(line end)"] += 1
+    total = before.total()
+    for label, c in (("before", before), ("after", after)):
+        out.append(f"  {label} chckhy ({total}): " + ", ".join(f"{w} {n}" + (f" ({n / (total * every[w] / every.total()):.1f}x)" if every[w] else "") for w, n in c.most_common(12)))
+    return out
+
+
 def main():
     if "--words" in sys.argv:
-        text = "\n".join(whole_words() + small_words() + q_before_small_word() + small_characters())
+        text = "\n".join(whole_words() + small_words() + q_before_small_word() + small_characters() + paragraph_places())
         WORDS_OUT.write_text(text + "\n", encoding="utf8")
         print(text)
         return

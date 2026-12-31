@@ -59,3 +59,20 @@ The Chinese books without punctuation, cut into lines of nine characters. "Side 
 - (C) **Sound:** 而 (Wu ər, Cantonese ji, Hakka i, Dunhuang ri) and 也 (Tang, Cantonese, Dunhuang ja, Hakka ia) can fit a weak vowel with l or r. 之 (tsi) and 者 (tsia, tse, tsa) begin with ts in every dialect we use, and al, ar, ol, or have nothing for it.  
 - (C) **An older count of ours speaks against one word:** al and ar never open a line and often are tails cut off from the word before (small_words.md: ar al apart 16, aral joined 16). They stand after -r, -s, -l, -n in 80 to 84 %. ol and or are different: they stand after -y in 22 to 24 % and can open a line. The night note above had overlooked this.  
 - (U) What is left: ol and or as a real word (而 or 也 by sound), al and ar mostly as tails.  
+
+## ol, or as 而 or 也 (user's choice, 2026-12-31): 也 weakened, 而 fits by place but not by doubling  
+Places in the paragraph, found / expected when the paragraph's own words are stirred. Currier B, 476 paragraphs.  
+| | first | last | doubled |  
+|---|---|---|---|  
+| ol 󿐔󿐚 | 0 / 7.4 | 0 / 7.3 | 7 / 13.3 |  
+| or 󿐔󿐃 | 0 / 4.9 | 1 / 4.6 | 6 / 5.4 |  
+| al, ar | 0 / 9.7 | 0 / 9.4 | 31 / 13.0 (mostly ar al, ar ar) |  
+| controls: chey, shey | 1 / 7.9 | 10 / 8.2 | 2 / 14.2 |  
+| dal, dar | 1 / 5.6 | 3 / 5.5 | 6 / 7.2 |  
+| 而, 黃帝內經 | 0 / 59 | **0 / 60** | 0 / 58 |  
+| 也, 黃帝內經 | 0 / 88 | **1113 / 89** | 0 / 69 |  
+
+- (C) 也 closes a paragraph twelve times as often as chance, ol and or close one of 476. 也 is weakened.  
+- (C) 而 never closes one either, as a word that joins two parts must not. That fits ol and or, and not every short word does this (chey, shey close as often as chance).  
+- (C) Against 而: ol ol and or or occur (13 times), 而而 never. And no word but p- and t- words opens a paragraph, so "first" says nothing.  
+- (U) al and ar have the same places, so it may only mean that these words need a word after them. Any joining word would fit as well: 而, 以, 與, 及.  

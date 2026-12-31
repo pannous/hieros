@@ -108,6 +108,12 @@ Bath words = at least 1.7 times as common in the baths as on the other five star
 - Not shared: dal/dar/dol 9, 25, 7 · olkeedy 4, 13, 6 · olkain 1, 6, 3 · dy 1, 8, 1 · solchedy, oldy, olky 0 against 2 to 3 in the baths.  
 - (U) A shared subject would bring names of things; what is shared are the commonest word families. So it may be the same way of writing rather than the same treatment.  
 
+### The paragraphs with the frame, by eye, and the third word (user's choices, 2026-12-31; probes/gallows_frames.py --words)  
+- (C) On both sheets the frame stands inside runs of lines that nearly all have a chckhy word: f116r.40–44 qokain shckhy · qokchy chckhy · qokain sheckhy · teey chcphy · qokain shckhy; f80r.41–44 shedy checkhy · qokain checthy · qokar checkhy · qokain shckhy. Nearest to each other: f116r.42 **qokain sheckhy qokain** and f80r.42 **qokain checthy qokain**.  
+- (C) By eye they seemed to come once in a line, as a step or a dose would. Counted, they do not: lines with 0, 1, 2 of them 1497, 290, 36, by chance 1500, 285, 39.  
+- (C) What stands before chckhy (380 places in stars and baths): qokain, okain 79 times, 3.7 times chance; dain 2.7, sain 2.8, olkain 3.3 times. So it follows the ending -ain, not the word qokain. After it nothing stands out (okal 2.8, oky 2.3 times).  
+- (U) So chckhy is not tied to "pour" by meaning. No new Chinese word for it comes out of this; 去 and 氣 stay weakened.  
+
 ## Own negative  
 - Davis & Layfield's "inner faces of a bifolio are closest" is not reproduced with tf-idf cosine (z +0.2); even recto/verso of one leaf are not closer than random same-section pages (z −1.3): single herbal pages are dominated by their plant, so page-level adjacency is invisible to vocabulary (probe §2)  
 
