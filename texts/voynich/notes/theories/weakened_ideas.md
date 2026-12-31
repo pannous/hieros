@@ -1304,5 +1304,5 @@ As common as in the medical classics, but they stand side by side as often as ch
 而 has the same kinds of words on both sides, more than any character as common; ol and or do not. "shey ol shey" is no more frequent than the same word around any other word of the baths. Details: small_word_al_ol.md.  
 
 ## -edy as -ung, -ong; sol = 水; olk- words as bath words (2026-12-31)  
-- -edy has not the first sounds of -ung or -ong in Hakka and Cantonese (+0.05 to +0.40), but those of 行 生 更. Details: ang_gap.md.  
+- -edy has not the first sounds of -ung or -ong in Hakka and Cantonese (+0.06 to +0.28 in the medical books). -edy as the -ang/-eng of 行 生 更 is weakened too: +0.90 with the novel 西遊記 in the counts (hero 行者), +0.54 (chance 0.15) without it. Details: ang_gap.md.  
 - sol is mostly ol with the s- of the line start. olkain and olkeedy are lkain and lkeedy of the star pages with an o. Details: original_order.md.  

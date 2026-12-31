@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from voynich_corpus import tokens
-from entropy_languages import CHINESE, han, unihan
+from entropy_languages import CHINESE, HAN, han, unihan
 from read_aloud import is_foreign
 
 SAMPLE_CHARACTERS = 200_000
@@ -380,11 +380,17 @@ CORE_VARIETIES = {"K": "Hakka", "C": "Cantonese", "D": "Dunhuang", "T": "Tang", 
 VOYNICH_NASALS = {"-ady": "ady$", "-edy": "(?<!e)edy$", "-eedy": "ee+dy$", "-ody": "ody$", "-chdy, -kdy": "[^eoa]dy$", "-aiin": "aii+n$", "-ain": "ain$", "-m": "m$"}
 
 
+def medical_sounds():
+    """readings, and character counts of the medical books only: in the novel 西遊記 the hero's name 行者 alone would decide the rhyme of 行"""
+    from freq_candidates import setup  # loads every dialect table, so only for this option
+    from sequence_fit import DEFAULT_GENRE, genre_text
+    return setup()[1], Counter("".join(HAN.findall(genre_text(DEFAULT_GENRE))))
+
+
 def nasal_rhymes():
     """share of each nasal rhyme among the syllables of the old Chinese texts, by variety, beside the Voynich endings: where is -ang?"""
-    from freq_candidates import setup  # loads every dialect table, so only for this option
-    _, sounds, _, _, _, old = setup()
-    out = ["nasal rhymes, % of all syllables in the old texts", f"  {'':12}" + "".join(f"{r:>11}" for r in NASAL_RHYMES)]
+    sounds, old = medical_sounds()
+    out = ["nasal rhymes, % of all syllables in the medical books", f"  {'':12}" + "".join(f"{r:>11}" for r in NASAL_RHYMES)]
     for v, name in CORE_VARIETIES.items():
         known = {c: sounds[c][v][0] for c in old if v in sounds.get(c, {})}
         total = sum(old[c] for c in known)
@@ -404,8 +410,7 @@ RHYME_ROUNDS = 1000
 
 def ng_onsets():
     """which first sounds stand before -edy, -eedy, -ody, and before which Chinese -ng rhyme do the same ones stand? likeness of the leanings (+1 = the same), and how often as many characters picked at random are as like"""
-    from freq_candidates import setup
-    _, sounds, _, _, _, old = setup()
+    sounds, old = medical_sounds()
     rng = random.Random(1)
     endings, every = {n: Counter() for n in NG_SPELLINGS}, Counter()
     for t in tokens():

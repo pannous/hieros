@@ -2,7 +2,7 @@
 - y- before a stem (ykaiin, ychedy) as a prefix in our reading (2026-12-24): the word statistics now count y- as a form of the same prefix as o- and qo- (statistics.md → The prefix follows the ending before it), but read_aloud.py still reads it as the sound ŋ. Reading it as a prefix would change the readings in dictionary.tsv, so it is left as it is until decided.  
 - Night-shift cipher loop (2026-12-28): the ring + Isidore shift + backwards variants are close to used up. Weakened so far: shifts carried from word to word (ring, small wheels, sums, autokey), a key per page / line / word, a joint that changes per page, the front mark as the joint, sticky choices, pairs of words, o as Alberti's index. Still open: a shift combined with several signs for one letter, a long key that never repeats (a psalm said along), a key that steps with every letter while letters are written with pieces of different length. Recommended next: stop the loop or turn it to the Chinese reading (eyeball pages), since the cipher side gives only weakenings.  
 
-## Next step after -edy = 行 生 更 (2026-12-31)  
-- chedy = 行, shedy = 生, qokedy = 更, otedy = 等: homonym tables and what stands beside them in the text?  
+## Next step after the -edy test (2026-12-31; its match with 行 生 更 fell away without the novel)  
+- the novel 西遊記 is in the character counts of the other dialect fits too: repeat them on the medical books alone?  
 - the baths write o before l, the stars leave it out: does o before l have a sound at all?  
 - -eedy = -ung?  
