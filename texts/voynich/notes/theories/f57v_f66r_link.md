@@ -214,6 +214,7 @@ Only if the text is Chinese, with our reading (saly = sa·li, r and l as one sou
 ## Sign 17 again: the circled sign of line 26 is @172 󿑀 (settled by the user, 2026-12-31)  
 User: "it's the same sign as four lines above, letter 17 in the alphabet". So @195 = @172 = 17; this replaces "leans to r" in section 3 and "o ? l r = 1 5 2 4" above. The v101 transcription had the same.  
 - Column: … c 16, **17**, x 6, t 11, o 1, **17**, l 2, r 4, t 11, o 1, x 6, p 9, d 3.  
+- **Settled by the user, 2026-12-31: the inner ring sign is 17 too.**  
 - (C, by eye) The same shape stands in the inner ring of f57v at 106°, where the transcriptions read r: a slanting stem and a short arm to the right, ink dark only at the tip. Four side by side: https://pannous.com/files/voynich/seventeen_four.png (f66r line 22, f66r line 26, outer ring place 17, inner ring 106°).  
 - **Then both places run alike:** f57v inner ring o 17 (y or a) t l r d · 󿐔 󿑀 󿐗 󿐣 󿐚 󿐃 󿐉; f66r o 17 l r t · 󿐔 󿑀 󿐚 󿐃 󿐣. After o 17 the same three signs l r t, in another order. Seen after looking; no chance worked out.  
 - Sign 17 then stands on f57v and f66r only, twice in the column.  
