@@ -356,3 +356,4 @@ Pages of the same length written with the baths' own pair habit, f78v and f76r l
   | qoekeey sar 󿐝󿐔󿐆󿐢󿐆󿐆󿐗 󿐊󿐐󿐃 | chekeey s ar 󿐌󿐏󿐆󿐢󿐆󿐆󿐗 󿐊 󿐐󿐃 |  
 
   9 of 20,000 stirred pages do as well; with 207 pages of text, one such page turns up by chance in about one book in ten. f22r (33 signs, 4 of 4,000) and f27v (113 signs, 3 of 8,000, no long pieces) are alike in strength. So: worth looking at, not proved.  
+- (C) **f67r1 on the scan (2026-12-31, probes/data/f67r_full.jpg):** four plain lines above the wheel, no gap, mark or change of ink between lines 2 and 3, and the matching pieces do not stand under one another. By eye lines 1 and 4 also begin alike (teeodaiin 󿐣󿐆󿐆󿐔󿐉󿐐󿐀󿐀󿐁, cheodaiin 󿐌󿐏󿐆󿐔󿐉󿐐󿐀󿐀󿐁), which breaks the pairing 1–3, 2–4. The search had gone over all pages, so no other page is built the same way. The candidate is weakened: likeness of neighbouring lines, as elsewhere.  

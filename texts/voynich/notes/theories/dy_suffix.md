@@ -47,3 +47,20 @@ Same pages, the two forms exchanged at random as control. Strength of the differ
 - (C) qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 and qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 differ hardly at all, with about as many words, so there -dy and -y may be one ending.  
 - (C) The place in the line is the same for every pair.  
 - So "-dy = -y in B" is weakened as a rule for all words. Currier A has too few such pairs on one page to tell (only chdy / chy, dy / y: 127 words, no difference).  
+
+## A lone dy 󿐉󿐗 stands where the writing stops (2026-12-31, one-off count, running text, lines of three words or more)  
+| Currier A | words | last in the line | right before a drawing | inside |  
+|---|---|---|---|---|  
+| **dy alone** | 124 | **39 %** | **23 %** | 39 % |  
+| other words of two signs: ol, or, ar | 263 | 5 to 15 % | 2 to 5 % | 83 to 91 % |  
+| y alone | 89 | 13 % | 3 % | 83 % |  
+| words in -m | 326 | 52 % | 4 % | 44 % |  
+| all words | 11,190 | 14 % | 5 % | 82 % |  
+
+Currier B: dy alone 29 % and 11 %, all words 11 % and 1 %.  
+- (C) 62 % of the lone dy in A close a stretch of writing, against 19 % of all words. Not because it is short: ol 󿐔󿐚, or 󿐔󿐃, ar 󿐐󿐃 do not do it.  
+- (C) -m 󿐄 belongs to the line end only. dy also stands before a drawing in the middle of a line, so it goes with the stop, not with the margin.  
+- (C) It follows words of every kind: chol dy, daiin dy, shol dy, chor dy, okal dy, even dy dy. In half of the cases (59 of 120) the joined word exists too (choldy).  
+- (C) Not a filler for short lines: the lines it closes are as full as the others (0.93 of the page's usual line before it, 1.00 with it).  
+- (U) So in A the lone dy looks like a sign for a stop: a closing word, or a spelling habit at a stop as after l and r (ping_pong.md, "forms at a stop"). It hardly closes paragraphs more than other line ends do, so 也 or 者 as a full stop fits badly.  
+- (U) For the key: in A a dy at the end of a stretch should not be counted as the sound ng.  

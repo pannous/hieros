@@ -107,6 +107,8 @@ Sources: affricate_slots.out, onset_permutations.out, coda_variants.out, sound_c
 | Sino-Korean, the same | 0.214 | 0.266 |  
 
 - (C) **The first sounds fit clearly worse.** t 󿐣 opens 13.2 % of the words; t and tʰ open 12.3 % of the syllables in the novel (的 他 道 大 頭), 6.4 % in the medical books (Mandarin and Cantonese alike). Words without a first sound are too rare instead: 12.9 % against 19 to 22 %.  
+- (C) **Why t 󿐣 is too frequent (2026-12-31, one-off count, front marks o, qo, y taken off, cth with t):** its share is no fixed number. Zodiac 27 %, circles 18 %, herbs 16 %, stars 14 %, baths 12 %, pharma 9 % of the words; k 󿐢 goes 19, 16, 18, 22, 24, 24 %. The Chinese share also doubles with the subject (12.3 % with the novel, 6.4 % medical). So 13 against 6 % does not speak against t = t/tʰ; it does not speak for it either.  
+- (C) What does speak against two separate consonants k and t: okaiin / otaiin, okal / otal and so on have the same neighbours and places (4,885 words, 0.05, 0.03, 0.00; minimal_pairs.out). Swap search: with t free, the best maps make it s in Cantonese, Sino-Korean and Tang, ts in Sino-Vietnamese, k in Mandarin; no agreement (onset_permutations.out).  
 - (C) The order of the maps stays: ch as h + aspirated affricates still beats the two others.  
 - (C) All 3.6 million swaps: our map falls from rank 17,106 to 158,159 (Mandarin), 1,746 to 13,197 (Cantonese), 485 to 1,598 (Tang, still the best). Its joint distance is 0.32 to 0.39 (before 0.24 to 0.35).  
 - (C) Endings: best variant still one of l, r = stop -t/-k and the other open, mean distance 0.137 (0.114). Stops are 20 % in Cantonese medical text, 12 to 13 % in the novel, which suits -l 󿐚 = stop (15 %).  
