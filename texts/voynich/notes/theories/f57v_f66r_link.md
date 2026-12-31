@@ -161,3 +161,22 @@ The user: it recalls the Hebrew Bereshit "in the beginning", which would do the 
 - **o ? l r 󿐔 ? 󿐚 󿐃 = 1 ? 2 4 stands as at the start of the inner ring, o v l r = 1 5 2 4.** l and r occur only here in the column. Stirred: 1 in 220, but seen after looking.  
 - Against: the sign in between is @195, by eye a slanting stem with a comma, close to r 󿐃 and not a turned v 󿐛. And no m 8 follows but t 11. Three of four places agree.  
 - No other row, step or sum seen by eye.  
+
+## The 15 side words by eye: one pattern (C, 2026-12-31, user's question "what do they express, numbers?")  
+rary 󿐃󿐐󿐃󿐗 · rals 󿐃󿐐󿐚󿐊 · qor 󿐝󿐔󿐃 · dary 󿐉󿐐󿐃󿐗 · ykeol 󿐗󿐢󿐆󿐔󿐚 · saly 󿐊󿐐󿐚󿐗 · salf 󿐊󿐐󿐚󿐠 · fary 󿐠󿐐󿐃󿐗 · qotesy 󿐝󿐔󿐣󿐆󿐊󿐗 · ykaly 󿐗󿐢󿐐󿐚󿐗 · doly 󿐉󿐔󿐚󿐗 · saiin 󿐊󿐐󿐀󿐀󿐁 · qokal 󿐝󿐔󿐢󿐐󿐚 · qolsa 󿐝󿐔󿐚󿐊󿐐 · raral 󿐃󿐐󿐃󿐐󿐚  
+
+| start | -ar- | -al- | -ol, -or- |  
+|---|---|---|---|  
+| r 󿐃 | rary, raral | rals | |  
+| d 󿐉 | dary | | doly |  
+| s 󿐊 | | saly, salf | |  
+| f 󿐠 | fary | | |  
+| yk 󿐗󿐢 | | ykaly | ykeol |  
+| q 󿐝 | | qokal | qor, qolsa |  
+
+- **13 of 15 are built on ar, al, or, ol** (text 36 %, other labels 56 %). In 9 of 15 a closing sign comes after it (rary, saly, doly …): text 2 %, other labels 12 %. The pattern was picked after looking.  
+- **None has ch 󿐌󿐏 or sh 󿐊󿐏** (text 41 %, labels 25 %), none starts with o 󿐔 (text 21 %, labels 58 %).  
+- So they are neither cut from the text nor ordinary labels. They look like one start sign tried with one body after another.  
+- **Numbers: no.** Ring numbers added up: 25 20 22 24 25 31 25 30 56 28 21 44 29 34 14, no order. As number words 1 to 15: 11 to 15 should share a part with 10 or with 1 to 5, and they do not.  
+- (U) What else has this look: a syllable or spelling table, or the syllables of a spell. In our Chinese reading rary = ra·riᵝ, dary = nᵈa·riᵝ, saly = sa·liᵝ: like the ra-ri, sa-li strings of a dhāraṇī, likely only if the text is Chinese. Not tested.  
+- The unclear sign @195 again on the page photo: a short stem and a dot at the upper right; the r two signs below has the same stem. Picture: https://pannous.com/files/voynich/f66r_column.png  
