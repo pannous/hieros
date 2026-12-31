@@ -14,6 +14,7 @@ only last word ends with m
 - neighbouring lines avoid the same first sign, lines two apart like it  
 - f78v: every third line opens with qo- 󿐝󿐔, eight times running (lines 5 to 26), across a paragraph break; f76r does it six times (lines 16 to 31)  
 - the link from an ending to the next word stops at the line end, and at a drawing inside the line  
+- a dy standing alone 󿐉󿐗 marks a stop in Currier A: 39 % at the line end, 23 % right before a drawing (all words 14 and 5 %); ol, or, ar do not  
 - no rhyme at the line ends, no phrase that runs on over the line break  
 
 # page is a unit  
