@@ -14,10 +14,13 @@ from voynich_corpus import glyphs
 
 NULL_SETS = 2000
 LENGTHS_OUT = Path(__file__).with_name("month_lengths.out")  # written by --lengths
-LENGTHS_NULLS = 100_000
+LENGTHS_NULLS = 10_000
 MONTH_LENGTHS = dict(zip("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), (31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)))
 RIM_LABELS = {"f67v1": "damamm dairkal okalary darechkalal okolaldy dchesykchy ykeodar deeeoskol ockhosam kochardy ochodare olsaiiny".split(),
-              "f67r1": "otaldy otoky seeaiir ykeesary sosaiir oteeydar ytodaiir sheosam ykeeody okeolsal okeeysar dalary".split()}
+              "f67r1": "otaldy otoky seeaiir ykeesary sosaiir oteeydar ytodaiir sheosam ykeeody okeolsal okeeysar dalary".split(),
+              "f67r2 rim, red": "ykshysaram ykecholseesydy cheyshsokar shekchysykos ykeodyokchy dchetay ykchykcheyykchys chkchdar ykarykaly lkshykchyokar chkychykchschy ykeesykchos".split(),
+              "f67r2 faces": "qotoear dchdar ysaldal ytodal toldaiin otardy chodalg ytchodly octhys ytokar otolor okodar".split(),
+              "f68v2": "oteydalar otoseysary yshesasarshy socthschety oteoysorasaly yteodychetey oteeosalamchy otchdychetal adairchdyaiin dchedaldaiin ykeeepolypchy choteeydary".split()}
 CALENDARS = {
     "Chinese numeral": "zheng yue|er yue|san yue|si yue|wu yue|liu yue|qi yue|ba yue|jiu yue|shi yue|shi yi yue|shi er yue",
     "Chinese numeral bare": "zheng|er|san|si|wu|liu|qi|ba|jiu|shi|shi yi|shi er",

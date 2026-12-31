@@ -56,5 +56,6 @@ The user: labels 2 to 9 begin d o d o d y d o; is y 󿐗 February? Clockwise it 
 - (C) The y of label 7 is small and has a short tail on the scan, but both transcriptions (ZL, v101) read it so.  
 - (C) Against: it fails for October to December; the other wheel of 12, f67r1, does not follow the rule (13 of 24, the f67v1 wheel has 20). A second turn is not far behind (label 1 = July, clockwise: 18).  
 - (C) Against: d- and o- are common first signs and -y the most common last sign of the whole book, with no months near.  
-- (U) Possible, only if the 12 labels are months: d- marks 31 days, o- with -y 30 days, y- February; what stands between would be the name. Standing: candidate.  
+- (U) Possible, only if the 12 labels are months: d- marks 31 days, o- with -y 30 days, y- February; what stands between would be the name. Standing: candidate for this wheel only, weakened as a general rule (next lines).  
+- (C) **The other wheels of twelve do not follow it** (2026-12-31, month_lengths.out). Best turn, starts + ends of 24, and how often shuffled labels do as well: f67v1 20 (0.7 %) | f67r1 13 (46 %) | f67r2 red rim 11 (48 %) | f67r2 faces 14 (35 %) | f68v2 13 (9 %). With five wheels looked at, one as good as f67v1 turns up by luck in about 3 of 100 cases.  
 - A year that runs the other way round is how the zodiac runs in a horoscope drawing (general knowledge, not looked up).  
