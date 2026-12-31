@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The loop of eight on f49v</title>
+<style>
+:root{--ground:#ece4d3;--ink:#2d2419;--soft:#7a6a52;--line:#c9bb9f;--leaf:#1f6f5c;--break:#a8432b}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.5 Georgia,serif;padding:28px 20px 60px}
+main{max-width:1120px;margin:auto;display:grid;grid-template-columns:210px 1fr;gap:36px}
+h1,.lead{grid-column:1/-1;margin:0}h1{font-size:34px;font-weight:normal}
+.lead{max-width:62ch;margin-top:-22px}
+h2{font-size:20px;font-weight:normal;margin:34px 0 8px}
+svg{display:block}.strip{width:210px;height:auto}
+.strip rect{fill:none;stroke:var(--leaf);stroke-width:1;opacity:.55}.strip .off{stroke:var(--break)}
+.strip .on,.cell.on{outline:none}.strip rect.on{stroke-width:3;opacity:1}
+.wheel{width:min(100%,560px);height:auto}
+.wheel circle{fill:#f6f0e2;stroke:var(--line)}.wheel .on circle{stroke:var(--leaf);stroke-width:4}
+.wheel text{font:16px Georgia,serif;text-anchor:middle;fill:var(--ink)}.wheel path{fill:none;stroke:var(--soft);stroke-width:1.5}
+table{border-collapse:collapse}th{font-weight:normal;color:var(--soft);padding:4px 6px;text-align:center}
+td{padding:3px;text-align:center}.cell{width:66px;height:66px;border:2px solid transparent}.cell.on{border-color:var(--leaf)}
+.gap{color:var(--break);font-size:14px}.scroll{overflow-x:auto}
+button{font:inherit;color:#fff;background:var(--leaf);border:0;padding:8px 18px;cursor:pointer}button:focus-visible{outline:3px solid var(--ink)}
+@media(max-width:760px){main{grid-template-columns:1fr}.strip{width:150px}}
+</style></head><body><main>
+<h1>The loop of eight on f49v</h1>
+<p class="lead">Beside the text of this page runs a column of 26 single signs, one for each line. Read from the top, the same eight signs come round again and again in one order.</p>
+<div><svg class="strip" viewBox="0 0 200 930" role="img" aria-label="The column on the scan"><image href="f49v_loop.jpg" width="200" height="930" preserveAspectRatio="none"/></svg></div>
+<div>
+<svg class="wheel" viewBox="0 0 560 560" role="img" aria-label="The eight signs as a wheel"></svg>
+<p><button>Walk down the column</button> <span id="where"></span></p>
+<h2>The rounds, cut out of the scan</h2>
+<div class="scroll"><table></table></div>
+<h2>Where it breaks</h2>
+<p>20 of the 25 steps keep the order. In the second round k is missing. After the third ɔ the column leaves the loop and ends with d y c k y.</p>
+<p>The first sign is read as f, the others in its place as p. The ring of 17 signs on f57v swaps the same two signs.</p>
+<p>The digits 1 to 5 stand beside the first o r y c ɔ. They are probably by a later hand.</p>
+<p>That o r y c ɔ comes three times was already published by the project <a href="https://github.com/d2kx/voynich-research">voynich-research</a> (Attack 170). Reading p, k and s as part of the same loop is our addition. Scan: Beinecke Library, Yale.</p>
+</div></main>
+<script>
+const LOOP = ["p", "o", "r", "y", "c", "ɔ", "k", "s"]
+const STEP_MS = 700, OFFSET = [215, 115], SHORT = 34, TALL = 46
+// sign, x, y on the page (1087 px wide), place in the loop (-1 = outside it), round
+const SIGNS = [["f",333,170,0,1],["o",327,236,1,1],["r",328,260,2,1],["y",332,297,3,1],["c",328,328,4,1],["ɔ",333,356,5,1],["k",332,384,6,1],["s",328,417,7,1],
+  ["p",325,446,0,2],["o",318,490,1,2],["r",317,525,2,2],["y",319,567,3,2],["c",311,589,4,2],["ɔ",307,639,5,2],["s",310,679,7,2],
+  ["p",301,711,0,3],["o",300,738,1,3],["r",297,767,2,3],["y",295,799,3,3],["c",294,823,4,3],["ɔ",295,846,5,3],
+  ["d",285,873,-1],["y",284,910,-1],["c",277,938,-1],["k",283,962,-1],["y",282,996,-1]]
+const size = sign => "fpk".includes(sign) ? TALL : SHORT
+const cut = ([sign, x, y], at = "") => { const s = size(sign)
+  return `<svg ${at} viewBox="${x - OFFSET[0] - s / 2} ${y - OFFSET[1] - s / 2} ${s} ${s}"><image href="f49v_loop.jpg" width="200" height="930" preserveAspectRatio="none"/></svg>` }
+const find = selector => document.querySelector(selector)
+
+find(".strip").innerHTML += SIGNS.map(([sign, x, y, place], i) => { const s = size(sign)
+  return `<rect data-i="${i}" class="${place < 0 ? "off" : ""}" x="${x - OFFSET[0] - s / 2}" y="${y - OFFSET[1] - s / 2}" width="${s}" height="${s}"/>` }).join("")
+
+const spot = (place, radius) => { const a = place / 8 * 2 * Math.PI - Math.PI / 2; return [280 + radius * Math.cos(a), 280 + radius * Math.sin(a)] }
+find(".wheel").innerHTML = `<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L8 4L0 8Z" style="fill:var(--soft);stroke:none"/></marker></defs>` +
+  LOOP.map((_, p) => `<path marker-end="url(#tip)" d="M${spot(p + .27, 205)} A205 205 0 0 1 ${spot(p + .73, 205)}"/>`).join("") +
+  LOOP.map((name, p) => { const [x, y] = spot(p, 205), [tx, ty] = spot(p, 128), sample = SIGNS.find(s => s[3] === p && s[4] === 2) || SIGNS.find(s => s[3] === p)
+    return `<g data-place="${p}"><circle cx="${x}" cy="${y}" r="50"/>${cut(sample, `x="${x - 32}" y="${y - 32}" width="64" height="64"`)}<text x="${tx}" y="${ty + 6}">${name}</text></g>` }).join("")
+
+const cell = i => `<td>${cut(SIGNS[i], `class="cell" data-i="${i}"`)}</td>`
+find("table").innerHTML = `<tr><th></th>${LOOP.map(n => `<th>${n}</th>`).join("")}</tr>` + [1, 2, 3].map(round => `<tr><th>round ${round}</th>` +
+  LOOP.map((_, p) => { const i = SIGNS.findIndex(s => s[3] === p && s[4] === round); return i < 0 ? `<td class="gap">missing</td>` : cell(i) }).join("") + "</tr>").join("") +
+  `<tr><th>the end</th>${SIGNS.map((s, i) => s[3] < 0 ? cell(i) : "").join("")}</tr>`
+
+let timer
+const show = i => { document.querySelectorAll(".on").forEach(e => e.classList.remove("on"))
+  if (i >= SIGNS.length) { clearInterval(timer); find("#where").textContent = ""; return }
+  document.querySelectorAll(`[data-i="${i}"],[data-place="${SIGNS[i][3]}"]`).forEach(e => e.classList.add("on"))
+  find("#where").textContent = `line ${i + 1}: ${SIGNS[i][0]}` + (SIGNS[i][3] < 0 ? ", outside the loop" : `, round ${SIGNS[i][4]}`) }
+find("button").onclick = () => { clearInterval(timer); let i = 0; show(i); timer = setInterval(() => show(++i), STEP_MS) }
+</script></body></html>
