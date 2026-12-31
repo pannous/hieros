@@ -66,7 +66,7 @@ Places in the paragraph, found / expected when the paragraph's own words are sti
 |---|---|---|---|  
 | ol 󿐔󿐚 | 0 / 7.4 | 0 / 7.3 | 7 / 13.3 |  
 | or 󿐔󿐃 | 0 / 4.9 | 1 / 4.6 | 6 / 5.4 |  
-| al, ar | 0 / 9.7 | 0 / 9.4 | 31 / 13.0 (mostly ar al, ar ar) |  
+| al, ar | 0 / 9.7 | 0 / 9.4 | 31 / 13.0 (ar al 14, al ar 8, ar ar 7, al al 2 inside a line) |  
 | controls: chey, shey | 1 / 7.9 | 10 / 8.2 | 2 / 14.2 |  
 | dal, dar | 1 / 5.6 | 3 / 5.5 | 6 / 7.2 |  
 | 而, 黃帝內經 | 0 / 59 | **0 / 60** | 0 / 58 |  
@@ -74,5 +74,5 @@ Places in the paragraph, found / expected when the paragraph's own words are sti
 
 - (C) 也 closes a paragraph twelve times as often as chance, ol and or close one of 476. 也 is weakened.  
 - (C) 而 never closes one either, as a word that joins two parts must not. That fits ol and or, and not every short word does this (chey, shey close as often as chance).  
-- (C) Against 而: ol ol and or or occur (13 times), 而而 never. And no word but p- and t- words opens a paragraph, so "first" says nothing.  
+- (C) Against 而: ol ol and or or occur (13 times), 而而 never. And paragraphs open with a tall sign in 83 %, so "first" says nothing.  
 - (U) al and ar have the same places, so it may only mean that these words need a word after them. Any joining word would fit as well: 而, 以, 與, 及.  
