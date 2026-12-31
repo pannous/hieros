@@ -120,6 +120,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 
 - (U) v101 8 (EVA d, 󿐉) = n? (2026-12-21)  
 - (U) -dy (󿐉󿐗) is simply the orthography ng (n + g), as a European would write ŋ; lone 9 = ŋ is then the scribe's uncertainty between n and g (2026-12-21)  
+- (U, agreed with the user 2026-12-31) Likely only if the text is Chinese: -dy 󿐉󿐗 is ng in Currier A and another spelling of -y 󿐗 in Currier B (theories/o_joins_words.md). Checked the same day without Chinese: in B it holds for qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 / qokeey 󿐝󿐔󿐢󿐆󿐆󿐗, but chedy 󿐌󿐏󿐆󿐉󿐗 / chey 󿐌󿐏󿐆󿐗 and shedy / shey have different neighbours (theories/dy_suffix.md).  
 - (C) Supported, and my 'no syllable has -nŋ' objection was wrong. dy is a unit: 96 % of all dy are word-final (6,679 of 6,963). The three nasal codas come out in Chinese proportions: -dy (ng) 17.5 % of words, -iin/-in (n) 15.4 %, -m (am) 2.6 %; Chinese running text roughly -ng ≈ 20 %, -n ≈ 20 %, -m ≈ 3 % in Old Mandarin (from memory). The remaining ≈ 61 % (-y alone 22.8 %, -l 15.4 %, -r 15.2 %, -o, -s) would be open syllables, as in Chinese (≈ 55–60 %). Lone final -y is too frequent to be only ŋ; more likely mostly an open ending, with some ŋ. d = n also as onset: 26 % word-initial (daiin, dar, dal)  
 
 - (U) Phonetically b ≈ p, t ≈ d, r ≈ l: the script has no room to write them apart (2026-12-21)  

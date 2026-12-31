@@ -30,3 +30,20 @@ Currier B: dy alone 29 % last in the line, word + dy 10 %, bare 9 %, all 11 %.
 - (C) 兒 is as good as absent from the medical books (5 and 1 times); the novel has it. It can be judged only as speech.  
 - "of" for -dy: weakened, in A by its place, in B by its number.  
 - (C) What stands against dropping "ng": without it Chinese -ng (17 to 19 % of syllables) has no sign at all. But the match of 17.8 % is a mean of two unlike halves, A 7.2 %, B 23.8 % (chinese_facts.md → First sounds and endings on the medical books only).  
+
+## Are chedy and chey one word in Currier B? (2026-12-31, probes/minimal_pairs.py --currier → minimal_pairs_currier.out)  
+Same pages, the two forms exchanged at random as control. Strength of the difference (0 = same use), z in brackets.  
+
+| Currier B | words | word before | word after | place in line |  
+|---|---|---|---|---|  
+| yardstick, two spellings: cheey / chey | 305 | 0.10 (+1.0) | 0.05 (+0.2) | 0.00 |  
+| yardstick, two spellings: qokeedy / qokedy | 535 | 0.09 (+1.4) | 0.00 (-0.9) | 0.07 (+1.2) |  
+| **chedy / chey** | 664 | **0.18 (+5.9)** | **0.25 (+7.5)** | 0.01 |  
+| **shedy / shey** | 534 | **0.18 (+4.6)** | **0.25 (+6.1)** | 0.00 |  
+| qokeedy / qokeey | 544 | 0.07 (+0.8) | 0.13 (+2.3) | 0.00 |  
+| okeedy / okeey | 185 | 0.00 (-0.5) | 0.13 (+0.7) | 0.05 |  
+
+- (C) chedy 󿐌󿐏󿐆󿐉󿐗 and chey 󿐌󿐏󿐆󿐗 are not used alike. chedy comes more after -l (121, expected 103) and before ch- (42, expected 34); chey more after -n (97, expected 74) and before k- (24, expected 12) and l- (35, expected 25). shedy / shey lean the same way.  
+- (C) qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 and qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 differ hardly at all, with about as many words, so there -dy and -y may be one ending.  
+- (C) The place in the line is the same for every pair.  
+- So "-dy = -y in B" is weakened as a rule for all words. Currier A has too few such pairs on one page to tell (only chdy / chy, dy / y: 127 words, no difference).  

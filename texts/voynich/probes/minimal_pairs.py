@@ -7,7 +7,9 @@ The number is the strength of the difference: Cramér's V less its null mean, z 
 --slots: which opening a word takes after each ending, separately for Currier A and B: the openings put before a gallows stem (k, t),
 first signs in general as a multiple of what the pages' own frequencies give, the same stem after different endings,
 the rule inside the line against across the line break, and the commonest pairs with their reverse order.
-usage: PYTHONPATH=. python3 minimal_pairs.py [--slots] > minimal_pairs[_slots].out"""
+--currier: is -dy another spelling of -y? A and B apart, with -eey/-ey and -eedy/-edy (one word in two spellings) as the yardstick,
+then the commonest pairs one by one.
+usage: PYTHONPATH=. python3 minimal_pairs.py [--slots|--currier] > minimal_pairs[_slots|_currier].out"""
 import re
 import sys
 from collections import Counter, defaultdict
@@ -26,14 +28,16 @@ CONTRASTS = {"ch / sh": ("ch", "sh"), "k / t": ("k", "t"), "k / p": ("k", "p"), 
              "s- / none": ("^s(?=[ao])", ""), "-iin / -in": ("iin$", "in"), "-ar / -al": ("ar$", "al"), "-or / -ol": ("or$", "ol"), "-ar / -aiin": ("ar$", "aiin"), "-al / -aiin": ("al$", "aiin"),
              "-al / -am": ("al$", "am"), "a / o before l, r": ("a(?=[lr]$)", "o"), "-dy / -y": ("dy$", "y"), "-ey / -edy": ("ey$", "edy"), "-ol / -edy": ("ol$", "edy"), "-ey / -ol": ("ey$", "ol"),
              "-eey / -ey": ("eey$", "ey"), "-eedy / -edy": ("eedy$", "edy"), "-y / none": ("y$", "")}
+SPELLING_CONTRASTS = {name: CONTRASTS[name] for name in ("-dy / -y", "-ey / -edy", "-eey / -ey", "-eedy / -edy", "ch / sh")} | {"-dy / none": ("dy$", "")}
+SINGLE_PAIRS = ("chedy/chey", "shedy/shey", "qokeedy/qokeey", "qokedy/qokey", "okeedy/okeey", "lchedy/lchey", "cheedy/cheey", "cheey/chey", "qokeedy/qokedy", "chedy/shedy", "chody/cho")
 CONTEXTS = ("sign before", "sign after", "place in line")
 
 
-def occurrences(joined=True):
+def occurrences(joined=True, language=None):
     """word → [(page, sign before, sign after, place in line)]"""
     lines, found = defaultdict(list), defaultdict(list)
     for t in tokens():
-        if t.locus == "P" and not is_foreign(t.word) and t.word.isascii() and t.word.isalpha():
+        if t.locus == "P" and language in (None, t.L) and not is_foreign(t.word) and t.word.isascii() and t.word.isalpha():
             lines[t.folio, t.line].append(t.word)
     for (page, _), line in lines.items():
         line = rejoined(line) if joined else line
@@ -155,9 +159,19 @@ def main():
     if "--slots" in sys.argv:
         return [slots(language) for language in "BA"]
     rng = np.random.default_rng(SEED)
-    found = occurrences()
+    if "--currier" not in sys.argv:
+        return table(CONTRASTS, occurrences(), rng)
+    for language in "BA":
+        print(f"\n## Currier {language}\n")
+        found = occurrences(language=language)
+        table(SPELLING_CONTRASTS, found, rng)
+        print()
+        table({pair: (f"^{pair.split('/')[0]}$", pair.split("/")[1]) for pair in SINGLE_PAIRS}, found, rng)
+
+
+def table(contrasts, found, rng):
     print("first form seen (expected) : second form seen (expected)\n\ncontrast | commonest pairs | tokens | " + " | ".join(CONTEXTS) + "\n---|---|---|---|---|---")
-    for name, (pattern, other) in CONTRASTS.items():
+    for name, (pattern, other) in contrasts.items():
         rows, pairs = [], Counter()
         for w in found:
             for v in variants(w, pattern, other):
