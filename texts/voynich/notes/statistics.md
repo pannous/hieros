@@ -342,3 +342,17 @@ Pages of the same length written with the baths' own pair habit, f78v and f76r l
 - (C) Caution: the pattern was picked after searching the whole book; there a run like f78v's comes by chance in about 4 of 100 books.  
 - (C) **The groups of three lines do not hold together on f78v:** neighbouring lines share fewer words inside a group (0.11) than across its border (0.19), and shared pieces of three signs do not differ (0.34 / 0.38). On f76r the pieces do (0.44 inside, 0.30 across), but that is 18 lines. No difference in length or last words that stands out. First words left out.  
 - (U) So the beat stays unexplained. It sits in the openings only, it is not a stanza that shows in the rest of the text.  
+
+## Ring sizes, fixed distances, star paragraphs (user's choice "more hidden structure", 2026-12-31, probes/weight_ring.py sizes → weight_ring_sizes.out)  
+- (C) **Star pages:** opening sign, number of lines and number of words of the 290 paragraphs go round with no period from 3 to 17, neither page by page nor through the whole section (15 to 19 % by chance).  
+- (C) **Rings:** the numbers of words and signs of 80 rings show no common measure. f68r3 and f68v3, the two sides of one leaf, both have an outer ring of 216 signs (ch and sh counted as one); with 80 rings two equal numbers are common, so nothing follows from it.  
+- (C) **The same sign again at one fixed distance:** only f57v is sure (the known ring of 17). With words stirred over the page 13 of 275 texts lie below 1 %, but most of that is the known likeness of neighbouring lines and words.  
+- (U) **Candidate f67r1, two pairs of lines run side by side.** At 84 signs, two lines on, the same pieces stand at the same places; 27 of 87 signs agree:  
+
+  | lines 1 and 2 | lines 3 and 4 |  
+  |---|---|  
+  | osaiin 󿐔󿐊󿐐󿐀󿐀󿐁 | cheos aiin 󿐌󿐏󿐆󿐔󿐊 󿐐󿐀󿐀󿐁 |  
+  | …aiin daiir 󿐐󿐀󿐀󿐁 󿐉󿐐󿐀󿐀󿐃 | dalaiin dam 󿐉󿐐󿐚󿐐󿐀󿐀󿐁 󿐉󿐐󿐄 |  
+  | qoekeey sar 󿐝󿐔󿐆󿐢󿐆󿐆󿐗 󿐊󿐐󿐃 | chekeey s ar 󿐌󿐏󿐆󿐢󿐆󿐆󿐗 󿐊 󿐐󿐃 |  
+
+  9 of 20,000 stirred pages do as well; with 207 pages of text, one such page turns up by chance in about one book in ten. f22r (33 signs, 4 of 4,000) and f27v (113 signs, 3 of 8,000, no long pieces) are alike in strength. So: worth looking at, not proved.  

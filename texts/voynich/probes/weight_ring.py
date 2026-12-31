@@ -287,12 +287,12 @@ def chance_of(value, row, measure, rounds):
 
 
 def sizes():
-    rings, pages, paragraphs = defaultdict(list), defaultdict(list), defaultdict(list)
+    rings, pages, paragraphs = defaultdict(list), defaultdict(lambda: defaultdict(list)), defaultdict(list)
     for t in tokens():
         if t.locus_type[0] == "C":
             rings[t.folio, t.line].append(t.word)
         elif t.locus_type[0] == "P" and t.word.isalpha():
-            pages[t.folio].append(t.word)
+            pages[t.folio][t.line].append(t.word)
             if t.I == "S":
                 if t.para_start and t.line_pos in ("first", "only"):
                     paragraphs[t.folio].append([])
@@ -302,15 +302,16 @@ def sizes():
     for (folio, line), words in rings.items():
         print(f"  {folio:7} ring line {line:3}: {len(words):3} words {len(SIGN.findall(''.join(words))):4} signs {sum(map(len, words)):4} letters")
 
-    def spelled(words):
-        return UNIT.findall("".join(words))
-    texts = {f"{folio} ring {line}": words for (folio, line), words in rings.items()} | dict(pages)
-    found = []
-    for name, words in texts.items():
-        if len(spelled(words)) >= 60:
-            excess, distance = fixed_distance(spelled(words))
-            found.append((chance_of(excess, words, lambda w: fixed_distance(spelled(w))[0], DISTANCE_SHUFFLES), -excess, distance, name))
-    print(f"\n## the same sign again at one fixed distance (8 to {LONGEST_DISTANCE} signs), words stirred as control: {len(found)} texts, "
+    def spelled(lines):
+        return UNIT.findall("".join(word for line in lines for word in line))
+    texts = {f"{folio} ring {line}": [words] for (folio, line), words in rings.items()} | {folio: list(lines.values()) for folio, lines in pages.items()}
+    found, rng = [], random.Random(SEED)
+    for name, lines in texts.items():
+        if len(spelled(lines)) >= 60:
+            excess, distance = fixed_distance(spelled(lines))
+            as_good = sum(fixed_distance(spelled([rng.sample(line, len(line)) for line in lines]))[0] >= excess for _ in range(DISTANCE_SHUFFLES))
+            found.append((as_good / DISTANCE_SHUFFLES, -excess, distance, name))
+    print(f"\n## the same sign again at one fixed distance (8 to {LONGEST_DISTANCE} signs), words stirred inside their line as control: {len(found)} texts, "
           f"chance below 1 %: {sum(f[0] < .01 for f in found)} ({len(found) / 100:.1f} expected)")
     for chance, excess, distance, name in sorted(found)[:15]:
         print(f"  {chance:.3f} {name:16} distance {distance:3}, excess {-excess:.1f}")
