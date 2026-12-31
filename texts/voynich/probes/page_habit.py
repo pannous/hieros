@@ -669,9 +669,44 @@ def frame_lines(rng):
     return out
 
 
+BATH_LEAST = 12      # places in the baths a bath word needs
+BATH_TIMES = 1.7     # and so many times as common there as on the other star sheets
+BATH_EXAMPLES = 5
+
+
+def bath_word_lines():
+    """words of the baths, spellings joined, that the other star sheets hardly have: how common are they on each star sheet?"""
+    stars, baths, forms = defaultdict(Counter), Counter(), defaultdict(Counter)
+    places = defaultdict(list)
+    for t in tokens():
+        if t.I in "SB" and t.L == "B" and t.locus_type[0] == "P" and t.word.isalpha():
+            leaf, unit = int(re.match(r"f(\d+)", t.folio)[1]), joined(t.word)
+            forms[unit][t.word] += 1
+            if t.I == "B":
+                baths[unit] += 1
+            else:
+                stars[min(leaf, 219 - leaf)][unit] += 1
+                places[min(leaf, 219 - leaf), unit].append(f"{t.folio}.{t.line} {t.word}")
+    out = ["", f"bath words on each star sheet: words {BATH_TIMES}+ times as common in the baths as on the other five star sheets; times their rate on those five", f"  {'':10}{'bath words':>12}{'found':>8}{'expected':>10}{'times':>7}{'without chckhy':>16}"]
+    listed = []
+    for sheet, words in sorted(stars.items()):
+        others = sum((c for k, c in stars.items() if k != sheet), Counter())
+
+        def rate(counts, w, more=0.5):
+            return (counts[w] + more) / counts.total()
+        chosen = [w for w, n in baths.items() if n >= BATH_LEAST and rate(baths, w) >= BATH_TIMES * rate(others, w)]
+        plain = [w for w in chosen if "cK" not in w and "CK" not in w and "Kh" not in w]
+        cells = [(sum(words[w] for w in some), sum(rate(others, w) for w in some) * words.total()) for some in (chosen, plain)]
+        out.append(f"  {f'{sheet}/{219 - sheet}':10}{len(chosen):12}{cells[0][0]:8}{cells[0][1]:10.1f}{cells[0][0] / cells[0][1]:7.2f}{cells[1][0] / cells[1][1]:16.2f}")
+        if sheet == JOINT[0]:
+            listed = sorted(((words[w] / (rate(others, w) * words.total()), w, 1000 * words[w] / words.total(), 1000 * baths[w] / baths.total(), 1000 * others[w] / others.total()) for w in chosen), reverse=True)
+    out += ["", f"bath words, on {JOINT[0]}/{219 - JOINT[0]} against the other star sheets (per 1,000: this sheet, baths, other stars)"]
+    return out + [f"  {w:12}{times:6.1f}x {a:7.1f}{b:7.1f}{c:7.1f}   {', '.join(f for f, _ in forms[w].most_common(4)):44} " + "; ".join(places[JOINT[0], w][:BATH_EXAMPLES]) for times, w, a, b, c in listed]
+
+
 def main():
     if "--joint" in sys.argv:
-        text = "\n".join(joint_lines(random.Random(SEED)) + frame_lines(random.Random(SEED)))
+        text = "\n".join(joint_lines(random.Random(SEED)) + frame_lines(random.Random(SEED)) + bath_word_lines())
         OUT.with_name("page_habit_joint.out").write_text(text + "\n", encoding="utf8")
         print(text)
         return

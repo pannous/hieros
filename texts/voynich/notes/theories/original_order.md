@@ -97,6 +97,17 @@ Which sheet of baths or stars has the most similar spelling, and how often it st
 - The six places: f103r.22 shedy qotar chcthy · f103r.25 shey qokain chckhey · f103v.34 shey qokaiin checkhy · f116r.30 shey qokain chcthy · f116r.34 qolchey okaiin shckhy · f116r.40 shey qokain shckhy.  
 - (U) So the last star pages may speak of the same treatment as the baths.  
 
+### Other bath words on 103/116 (user's choice, 2026-12-31, same probe)  
+Bath words = at least 1.7 times as common in the baths as on the other five star sheets, spellings joined (e/ee, k/t, ch/sh, l/r, ain/aiin, q-), so a likeness in spelling hardly counts. How common they are on each star sheet, against the other five:  
+| 103/116 | 108/111 | 107/112 | 106/113 | 105/114 | 104/115 |  
+|---|---|---|---|---|---|  
+| **1.87** | 1.03 | 1.11 | 1.03 | 0.86 | 0.91 |  
+
+- (C) Without the chckhy words still 1.73. So the water frame is not alone: 103/116 shares part of the bath vocabulary, and it is a jump, not a slow drift: the next sheet, 108/111, has nothing of it.  
+- Shared (per 1,000: 103/116, baths, other stars): chedy/shey words 113, 112, 64 · chckhy 27, 15, 5 · lchedy, lshey 23, 22, 9 · qoky, oty 18, 18, 6 · oly, aly 6, 8, 1 · olshedy, olchey 7, 16, 3.  
+- Not shared: dal/dar/dol 9, 25, 7 · olkeedy 4, 13, 6 · olkain 1, 6, 3 · dy 1, 8, 1 · solchedy, oldy, olky 0 against 2 to 3 in the baths.  
+- (U) A shared subject would bring names of things; what is shared are the commonest word families. So it may be the same way of writing rather than the same treatment.  
+
 ## Own negative  
 - Davis & Layfield's "inner faces of a bifolio are closest" is not reproduced with tf-idf cosine (z +0.2); even recto/verso of one leaf are not closer than random same-section pages (z −1.3): single herbal pages are dominated by their plant, so page-level adjacency is invisible to vocabulary (probe §2)  
 

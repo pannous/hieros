@@ -134,3 +134,37 @@ shey + qokain + chckhy: parts per 1,000 words, whole frame, expected when each l
   107/112      1767     71     131      11      0      0.1   1.000
   108/111      2264    108      81      23      1      0.6   0.493
       f111v.20 chedy qotain shcthy
+
+bath words on each star sheet: words 1.7+ times as common in the baths as on the other five star sheets; times their rate on those five
+              bath words   found  expected  times  without chckhy
+  103/116             23     369     197.1   1.87            1.73
+  104/115             21     117     128.1   0.91            0.97
+  105/114             19      74      86.5   0.86            0.97
+  106/113             21     133     128.7   1.03            1.07
+  107/112             20     132     118.9   1.11            1.18
+  108/111             21     174     169.2   1.03            0.86
+
+bath words, on 103/116 against the other star sheets (per 1,000: this sheet, baths, other stars)
+  sCey           7.3x     2.0    2.1    0.2   schedy, sshedy, sshey, ssheey                f103r.47 ssheey; f103r.50 ssheey; f103r.53 sshey
+  CcKhy          4.9x    26.7   14.6    5.4   chckhy, chcthy, shckhy, shcthy               f103r.3 chckhy; f103r.6 shcthy; f103r.12 shckhy; f103r.14 chcthy; f103r.17 chckhy
+  aLy            4.4x     5.9    8.2    1.3   oly, aly, ary, ory                           f103v.5 oly; f103v.33 oly; f103v.45 oly; f116r.5 oly; f116r.23 aly
+  oKy            2.9x    17.6   18.2    6.1   qoky, qoty, oty, oky                         f103r.14 qoky; f103r.14 qoky; f103r.17 oty; f103r.21 qoky; f103r.24 oty
+  CecKhy         2.6x     7.8   11.2    2.9   checkhy, sheckhy, checthy, shecthy           f103r.13 checkhy; f103r.18 checthy; f103r.23 sheckhy; f103r.30 sheckhy; f103r.38 checkhy
+  LCey           2.5x    23.4   21.8    9.3   lchedy, lchey, lshedy, lshey                 f103r.1 lshey; f103r.23 lchedy; f103r.39 lsheey; f103r.47 lchey; f103r.47 lcheedy
+  oKaLy          2.4x     3.3    2.4    1.3   qokaly, okaly, otaly, otary                  f103r.21 okaly; f103r.27 qokaly; f103r.47 qokaly; f103v.35 otaly; f116r.30 okaly
+  aLCey          2.1x     7.2   16.2    3.4   olchedy, olshedy, olchey, olshey             f103r.7 olshedy; f103v.8 olsheey; f103v.13 olshedy; f103v.13 olshey; f103v.15 olchey
+  Cy             2.0x     3.3    2.9    1.6   chy, shy                                     f116r.2 shy; f116r.27 chy; f116r.38 shy; f116r.45 shy; f116r.45 chy
+  Cey            1.8x   113.1  111.7   63.7   chedy, shedy, chey, shey                     f103r.1 shedy; f103r.2 chedy; f103r.3 chedy; f103r.5 shedy; f103r.5 shedy
+  CeKy           1.8x     5.2    9.3    2.9   cheky, sheky, cheeky, sheeky                 f103r.5 sheeky; f103r.10 chety; f103r.32 shety; f103v.5 cheky; f103v.26 sheety
+  CeKey          1.6x     1.3    2.1    0.7   chekeedy, shekeey, chetey, shekedy           f103r.51 cheteey; f116r.23 cheeteey
+  saL            1.4x     5.2   14.1    3.5   sol, sar, sor, sal                           f103r.2 sal; f103r.2 sar; f103r.10 sor; f103r.17 sar; f103v.12 sal
+  daL            1.2x     8.5   24.8    7.0   dar, dal, dol, dor                           f103r.11 dar; f103r.13 dal; f103r.25 dar; f103r.41 dal; f103v.1 dar
+  dy             1.2x     1.3    8.0    1.1   dy                                           f103r.9 dy; f103v.1 dy
+  CcKhey         1.0x     2.6    4.8    2.5   chckhey, shckhey, chckhedy, shckhedy         f103r.25 chckhey; f103v.18 chckhey; f103v.43 chckhey; f116r.47 chckhey
+  aLKey          0.7x     3.9   12.6    5.6   olkeedy, olkeey, olkedy, olkeeey             f103v.5 olkeey; f103v.25 olkeeey; f116r.32 olkeey; f116r.35 olkey; f116r.37 olkeey
+  dCey           0.4x     1.3    5.8    3.3   dshedy, dchedy, dsheey, dsheedy              f103r.54 dsheey; f116r.40 dsheey
+  aLKain         0.2x     0.7    6.4    3.0   olkain, olkaiin, alkain, qolkain             f116r.11 olkain
+  saLCey         0.0x     0.0    2.6    0.2   solchedy, salchedy, solchey, solshedy        
+  aLdy           0.0x     0.0    2.2    0.4   oldy, aldy, qoldy                            
+  aLKy           0.0x     0.0    2.6    0.3   olky, qolky, alky                            
+  aLKaL          0.0x     0.0    2.6    1.2   olkal, olkar, alkar, olkol                   
