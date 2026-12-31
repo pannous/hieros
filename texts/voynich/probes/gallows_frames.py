@@ -404,6 +404,8 @@ CONTROL_SAMPLES = 20
 O_BEFORE = ("l", "lk", "lch", "lsh", "k", "t", "ch", "sh", "a", "r", "e")
 LAST_SIGNS = ("l", "r", "iin", "in", "ir", "iir", "m", "s", "d", "y", "dy", "o")
 LEAST_IN_PLAY = 60
+FRONT_BEFORE = ("l", "lk", "lch", "k", "t", "r", "p", "ch", "sh", "d", "a", "e")
+ENDING_KINDS = {"-dy": "dy$", "other -y": "y$", "-n": "n$", "-r": "r$", "-l": "l$", "-o": "o$"}
 ENDINGS_OUT = Path(__file__).with_name("gallows_frames_endings.out")  # written by --endings
 
 
@@ -469,6 +471,22 @@ def o_by_ending_before(lines):
         for _, mark, near in rows:
             found[near["ending before"]].append(mark)
         out.append(f"  before {sign:5}" + "".join(f"{f'{sum(v) / len(v):.0%} ({len(v)})' if (v := found[e]) else '-':>12}" for e in endings))
+    return out
+
+
+def front_by_ending_before(lines):
+    """qo-, o- or neither in front of the same sign, by the kind of ending before: does o drop out after -y, or does qo- take its place?"""
+    out = ["", "front mark by the ending of the word before: qo- / o- / neither (words)", " " * 14 + "".join(f"{name:>26}" for name in ENDING_KINDS)]
+    for sign in FRONT_BEFORE:
+        shape = re.compile(f"(qo|o|){sign}" + ("(?![kct]|sh)" if sign == "l" else ""))
+        found = defaultdict(Counter)
+        for words in lines.values():
+            for before, word in zip(words, words[1:]):
+                kind = next((name for name, last in ENDING_KINDS.items() if re.search(last, before)), None)
+                if kind and (hit := shape.match(word)):
+                    found[kind][hit[1]] += 1
+        out.append(f"  before {sign:5}" + "".join(
+            f"{' / '.join(f'{found[kind][front] / max(1, found[kind].total()):.0%}' for front in ('qo', 'o', '')) + f' ({found[kind].total()})':>26}" for kind in ENDING_KINDS))
     return out
 
 
@@ -617,7 +635,7 @@ def endings_and_o():
     for sign in O_BEFORE:
         table = choice_table("the same for o or no o at the word start", [("o", "")], lambda w, a, b, sign=sign: split_o(w, a, sign + ("(?![kct]|sh)" if sign == "l" else "")), lines)
         out += (table[:3] if sign == O_BEFORE[0] else []) + [f"  o before {sign:7}" + table[3][18:]]
-    return out + o_by_ending_before(lines) + o_by_section_and_ending(lines) + last_l_or_r(lines) + l_or_r_by_next_sign(lines) + every_last_sign(lines)
+    return out + o_by_ending_before(lines) + front_by_ending_before(lines) + o_by_section_and_ending(lines) + last_l_or_r(lines) + l_or_r_by_next_sign(lines) + every_last_sign(lines)
 
 
 def main():

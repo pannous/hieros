@@ -55,7 +55,11 @@ KEYS = {CANONICAL: {},
         "tang": {"rhymes": {("a", "iin"): "en"}},  # Tang nen ken, Cantonese nin gin: no i medial
         "south": {"codas": FINAL_LR["south"]},
         # the next word chooses -l or -r, so they may be one sound (user's choice 2026-12-31): one old stop, or one open ending as the control
-        "l and r one stop": {"codas": {"l": "ˡ", "r": "ˡ"}}, "l and r both open": {"codas": {"l": "ʳ", "r": "ʳ"}}}
+        "l and r one stop": {"codas": {"l": "ˡ", "r": "ˡ"}}, "l and r both open": {"codas": {"l": "ʳ", "r": "ʳ"}},
+        # o before l, k, t is dropped after -y, so -y ends in a vowel (user's choice 2026-12-31, notes/theories/o_joins_words.md): it is said
+        # as i, or it only marks an open syllable; the o in front is a helping vowel, which the dialect test leaves out under every key
+        "y is the vowel i": {"codas": {"y": FINAL_Y_VOWEL}, "onsets": {"y": FINAL_Y_VOWEL}},
+        "y is an open ending": {"codas": {"y": FINAL_LR["normal"]["r"]}, "onsets": {"y": FINAL_Y_VOWEL}}}
 _CANONICAL_TABLES = {"vowels": dict(VOWELS), "rhymes": list(RHYME_ENDINGS), "onsets": dict(ONSETS), "codas": dict(CODAS), "zero": dict(ZERO_ONSET)}
 
 
@@ -196,7 +200,7 @@ def read(word, keep_pieces=None):
         elif i == start and unit in ONSETS:
             sounds.append(ONSETS[unit] + inherent)
         elif last and unit in CODAS:
-            vowel = FINAL_Y_VOWEL if unit == "y" and i > start and units[i - 1] not in VOWELS else ""
+            vowel = FINAL_Y_VOWEL if unit == "y" and CODAS[unit] != FINAL_Y_VOWEL and i > start and units[i - 1] not in VOWELS else ""
             sounds.append(vowel + CODAS[unit])
         elif unit == ASPIRATION and i > start and units[i - 1] in ONSETS:  # pch kch tch: the consonant is aspirated
             sounds[-1] = sounds[-1].removesuffix(INHERENT_VOWEL.get(units[i - 1], "")) + ASPIRATION_MARK

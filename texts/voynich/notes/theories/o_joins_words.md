@@ -16,3 +16,22 @@ Source: probes/gallows_frames.py --endings → gallows_frames_endings.out. Share
 - (C) The gap between baths and stars stays when the word before is the same kind: olk- after -y 58 against 14 %. So it is a habit of the sheets on top of the rule. Before k and t the two sections agree.  
 - (U) This looks like sound: a vowel written where two consonants would meet across the space (…n + lk…), and dropped after a vowel (…y + lk…). Then -y 󿐗 would be a vowel or silent there, not a nasal, and o a small helping vowel.  
 - (U) Against a plain Chinese syllable per word: Chinese does not put in vowels between words. For 阿 (beliefs.md) this counts only in running text; the labels of the women have no word before them.  
+
+## qo-, o- or neither: the full picture (user's choice "o and y as vowels", 2026-12-31)  
+Source: probes/gallows_frames.py --endings → front_by_ending_before. The table above leaves out qo- 󿐝󿐔; here all three forms are counted, "qo- / o- / neither" in percent, running text, inside the line.  
+
+| next sign | after -n 󿐁 | after -r 󿐃 | after -l 󿐚 | after -y 󿐗 (not -dy) | after -dy 󿐉󿐗 | after -o 󿐔 |  
+|---|---|---|---|---|---|---|  
+| l 󿐚 | 2 / 90 / 8 | 1 / 89 / 11 | 6 / 65 / 29 | 18 / 35 / 46 | 24 / 36 / 40 | 2 / 8 / 90 |  
+| lch 󿐚󿐌󿐏 | 0 / 93 / 7 | 7 / 79 / 14 | 6 / 41 / 54 | 8 / 18 / 74 | 10 / 12 / 78 | 0 / 7 / 93 |  
+| r 󿐃 | 1 / 89 / 10 | 1 / 88 / 11 | 1 / 56 / 44 | 4 / 32 / 64 | 3 / 31 / 67 | 0 / 9 / 91 |  
+| k 󿐢 | 31 / 65 / 4 | 24 / 65 / 11 | 28 / 31 / 41 | 52 / 25 / 24 | 71 / 21 / 7 | 24 / 9 / 66 |  
+| t 󿐣 | 17 / 78 / 5 | 18 / 75 / 7 | 20 / 52 / 28 | 33 / 40 / 27 | 45 / 42 / 13 | 16 / 28 / 56 |  
+| ch, sh | none | none | none | none | none | none |  
+
+- (C) **Correction:** before k and t the o does not drop out after -y, it mostly comes as qo- 󿐝󿐔. It really drops out only before l and r.  
+- (C) The endings stand in one order before l and r: -n, -r (o nearly always), -l, -y and -dy, -o (o nearly never). After an o no second o is written; part of these are words cut in two (o l = ol).  
+- (C) Share of qo- among qo- and o- (before k, t, p, l, r): after -n and -r 10 to 21 %, after -y 48 to 65 %, after -dy 57 to 73 % in the stars, baths and text pages. Herbal B has the same order with a smaller gap (10, 30, 46 %); in herbal A -n breaks it (40 %, -r 19 %, -y 52 %). After -o there are few words (stars 58 % of 43).  
+- (U) As sounds: -n and -r end in a consonant, -y and -o in a vowel. The o is a helping vowel after a consonant; after a vowel it falls away, or a q comes between the two vowels: …y + q + o…  
+- (C) **-dy goes with -y, not with -n.** Whatever -y is, -dy ends in the same way. Our value ng for -dy (chedy 󿐌󿐏󿐆󿐉󿐗 = Heng) does not fit a rule in which -n (aiin) calls the o; with -y as a vowel -dy would be ni or mi, or one open rhyme.  
+- (U) Against: this rule is about classes of signs. A pure writing habit with two classes of endings would give the same table, and before ch and sh, also consonants, no o is ever written.  
