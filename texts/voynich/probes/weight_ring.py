@@ -10,7 +10,7 @@ anything about its text line (word count, signs, first sign, likeness of lines w
 "loops": does any other row (first or last signs of lines, words, labels) go round with a fixed period?
 "sizes": how many words and signs has every ring; does a long text (ring, page) repeat its signs at one fixed distance; do the paragraphs of
 the star pages (opening sign, lines, words) go round?
-"endings": the row opens o v/a l r m aiin, and l r m aiin are the four endings after a and o in the text; how often does a stirred row do that?
+"endings": the row opens o v l r m aiin, and l r m aiin are the four endings after a and o in the text; how often does a stirred row do that?
 "wheels": the labels of the month and sky wheels with the ring numbers put in, printed for reading by eye.
 usage: PYTHONPATH=. python3 weight_ring.py [rows|end|loops|sizes|endings|wheels] > weight_ring[_rows].out"""
 import random
@@ -23,7 +23,7 @@ from voynich_corpus import tokens
 RING = [1, 5, 2, 4, 8, 3, 13, 16, 9, 12, 15, 2, 7, 6, 2, 4, 14]   # aiin left out
 DOUBLING, TRIPLING, PARTIAL_SUMS = (1, 2, 4, 8, 16), (1, 3, 9), (1, 3, 7, 15)
 SHUFFLES, SEED = 200_000, 17
-INNER_SIGNS, TEXT_ENDINGS = "o a l r m aiin d @170 c f s y l k x l r @171".split(), {"l", "r", "m", "aiin"}
+INNER_SIGNS, TEXT_ENDINGS = "o v l r m aiin d @170 c f s y l k x l r @171".split(), {"l", "r", "m", "aiin"}
 WEIGHED_PAGES = ("f103r", "f99r", "f88r")  # recipes and jars, printed for reading by eye
 WHEELS = ("f67r1", "f67r2", "f67v1", "f67v2", "f68r3", "f68v1", "f68v2", "f68v3")
 PLACE = dict(o=1, l=2, d=3, r=4, v=5, x=6, k=7, m=8, f=9, p=9, i=10, n=10, t=11, s=12, y=15, c=16, q=17)  # numbers.md, i and n = 10
@@ -347,7 +347,6 @@ def endings():
         at = [i for i in range(len(row) - 3) if set(row[i:i + 4]) == TEXT_ENDINGS]
         found["side by side anywhere"] += bool(at)
         found["at places 3 to 6, as in the ring"] += 2 in at
-        found["side by side with o and a just before (only if place 2 is a, not v)"] += any(i > 1 and set(row[i - 2:i]) == {"o", "a"} for i in at)
     for name, n in found.items():
         print(f"{name}: {n} of {SHUFFLES} stirred rows")
     words = [t.word for t in tokens() if t.locus == "P" and t.word.isalpha()]

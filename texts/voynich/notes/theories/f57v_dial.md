@@ -438,9 +438,8 @@ User's question: put the ring numbers into the text, for example on the month pa
 - (C) **l 󿐚 r 󿐃 m 󿐄 aiin 󿐐󿐀󿐀󿐁, the weights 2 4 8 (32) of the inner row, are the four signs that close a word after a 󿐐 or o 󿐔.** 91 % of all a 󿐐 inside words go on with l, r, m or strokes with n; 46 % of all words end this way (aiin, ol, ar, or, al, ain, am …).  
   - The four stand side by side in 1 of 36 stirred rows, right at places 3 to 6 in 1 of 500. Seen after looking, so the true chance is higher.  
   - So the start of the inner row has a second explanation without weights: a table of endings.  
-- (C) **Place 2 decides: v 󿐛 or a 󿐐?** ZL gives [v:a], the v101 transcription a. If it is a, the row opens o a · l r m aiin: the two openers, then their four endings (1 in 5,000 stirred rows).  
-  - By eye undecided (picture with labels: https://pannous.com/files/voynich/f57v_v_or_a.png). For a: a round top and a curled left foot, and a's on this page are open below too. For v: the legs spread wide and the right leg is thick, as in the outer v's.  
-  - What a would cost: the 5 disappears, so 1 2 4 8 stand closer together, but the sum 153 is lost (148 + a with aiin = 30; 150 + a with aiin = 32).  
+- (U, 2026-12-31) **Place 2 is a turned v 󿐛 = 5**, not the a 󿐐 of the v101 transcription (ZL gives [v:a]; picture: https://pannous.com/files/voynich/f57v_v_or_a.png). So the row stays 1 5 2 4 8, and the sum 153 stays possible (with aiin = 30).  
+  - (C) This weakens the plain "table of endings": the v stands between o and the endings, and v is hardly ever used in the text. The four endings side by side remain.  
 - (C) **Month page f67r1 with the numbers put in: nothing to see.** Sums (a = 2, e left out) in ring order 34 35 38 55 51 36 56 39 41 27 41 28; other values for a and e do not help. No steps, no month lengths, no common total. The same for f67r2, f67v1, f67v2 and the star wheels.  
   - f67v1 starts 31 30 (damamm, dairkal) and goes on 33 40 33 84: luck.  
 - Zodiac labels as numbers failed before (weakened_ideas.md).  
@@ -448,6 +447,6 @@ User's question: put the ring numbers into the text, for example on the month pa
 ### Four looks by eye after that (C, 2026-12-31, user's choice)  
 - **Recipe lines with the endings as weights** (-l 2, -r 4, -m 8, -aiin 32; f103r, f99r, f88r in weight_ring_endings.out): weakened. About half of the words carry no weight, the sums of the lines jump from 2 to 138, and a weight is followed by a larger one 4,745 times, a smaller one 4,567 times, the same again 4,002 times. A weighing would go from large to small and use each weight once.  
   - The jar pages f88r and f99r have rows of one weight (2 2 2 2 2): the known habit of a line to keep its ending.  
-- **Rest of the inner row.** After the endings come d @170 c f s, all signs that often open a word (d 28 %, c 53 %, f 26 %, s 65 % of their uses), then y, which closes one (88 %). The tail l k x l r @171 has no such order. So: openers o (a) · endings l r m aiin · word starts d c f s · y. Weak beyond the endings.  
+- **Rest of the inner row.** After the endings come d @170 c f s, all signs that often open a word (d 28 %, c 53 %, f 26 %, s 65 % of their uses), then y, which closes one (88 %). The tail l k x l r @171 has no such order. So: o v · endings l r m aiin · word starts d c f s · y. Weak beyond the endings.  
 - **Rings 2 and 4.** In ring 4 two words repeat the lone signs before them: o d · okeeod 󿐔󿐢󿐆󿐆󿐔󿐉 (opens with o, closes with d), l o · lkeeol 󿐚󿐢󿐆󿐆󿐔󿐚 (opens with l, closes with ol). The others do not (s y · chedaiin, k · eeety, x · deeodal), nor does ring 2. A candidate, two cases only.  
 - **17 endings and 17 ring signs:** no match. Only y l r m s o stand in both, and the 17 depends on where one cuts (95 % of the words; 14 when loosely spelled, 18 with the line edges).  
