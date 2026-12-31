@@ -139,6 +139,9 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
   Weakest points: k too frequent and l, n too frequent for Mandarin onsets; the shares fit better if k also covers h/x and d/l cover a merged n/l (southern).  
 
 - (C) The coda shares are the strongest Chinese match so far: with -dy = ng, -in = n, -m = m, the EVA shares (17.5 / 15.4 / 2.6 %) fall within the range of Mandarin, Cantonese, Sino-Korean, Sino-Vietnamese and Tang readings of one text (ng 17.1–17.8, n 15.3–18.5, m 3.2–3.7 %); -l/-r fits the merged stop coda plus some open syllables (theories/chinese_sino_tibetan.md, probes/sound_classes.py)  
+- (B, user 2026-12-31) If the text is Chinese, o- 󿐔 before the names of women is likely 阿 a-, the small word set before names of persons (Min, Wu, Hakka, Cantonese, and since the Tang or earlier).  
+  - For: labels of women start with o- in 79 % (baths) and 77 % (zodiac), labels of plants, jars and bath water in 50 to 53 %.  
+  - Against: that half of the things start with o- too is not explained by 阿, and 阿 is a, while we read o- as i so far. Numbers: theories/label_starts.md  
 
 ## Calendar and astronomy  
 - (B) The zodiac year started in March (computus, Paschal tables): "mars" sits on Pisces regardless of binding, and the lost f74 right after Sagittarius is where Capricorn and Aquarius (Jan, Feb) would close a March-to-February cycle. Not certain: the start position depends on the f70–f73 bifolia not having moved, and the month names may postdate the rebinding.  
