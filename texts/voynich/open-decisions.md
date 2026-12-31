@@ -4,5 +4,5 @@
 
 ## Next step after the -edy test (2026-12-31; its match with 行 生 更 fell away without the novel)  
 - the novel 西遊記 is in the character counts of the other dialect fits too: repeat them on the medical books alone?  
-- the baths write o before l, the stars leave it out: does o before l have a sound at all?  
+- o before l follows the word before (after -n, -r written, after -y dropped): is o a helping vowel, and is -y then a vowel? (notes/theories/o_joins_words.md)  
 - are -edy, -eedy and -ody one ending in several spellings? (after k, t: e or ee; after ch, sh: e; -ody instead of -edy in pharma and herbal)  

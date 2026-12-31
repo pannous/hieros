@@ -475,7 +475,59 @@ def ng_onsets(readings_of=core_sounds, spellings=NG_SPELLINGS):
     return out
 
 
+# natural groups of Chinese endings, for "one spelling, several rhymes"; the last ones are controls that should fit worse if -dy is a nasal
+RHYME_GROUPS = {"all -ŋ": "ŋ$", "-ŋ after a o u": "[aɑæɐʌoɔɒuʊw]ŋ$", "-ŋ after e i y": "[eɛəiɪyɨœøᴇ]ŋ$", "all -n": "n$", "all -n -ŋ -m": "[nŋm]$", "all -m": "m$", "open": "[^nŋmptkʔˀ]$"}
+D_ENDINGS = {"-edy -eedy": "e+dy$", "all -dy": "dy$", "-ain -aiin": "ai+n$", "-ey -eey": "e+y$", "-al -ar": "a[lr]$", "-ol -or": "o[lr]$"}
+
+
+def rhyme_groups():
+    """size and first sounds of whole groups of rhymes beside the Voynich endings; each value also without the group's most frequent character"""
+    readings_of, old = core_sounds()
+    rng = random.Random(1)
+    endings, every = {n: Counter() for n in D_ENDINGS}, Counter()
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.word.isalpha():
+            stem = EVA_ENDING.fullmatch(t.word)[1]
+            first = next((c for sign, c in EVA_FIRST if re.search(f"({sign})$", stem)), "none")
+            every[first] += 1
+            for n, pattern in D_ENDINGS.items():
+                endings[n][first] += bool(re.search(pattern, t.word))
+
+    def lean(part, whole):
+        return [part[c] / part.total() - whole[c] / whole.total() for c in FIRST_CLASSES]
+
+    def alike(a, b):
+        return sum(x * y for x, y in zip(a, b)) / (sum(x * x for x in a) * sum(y * y for y in b)) ** .5
+    wanted = {n: lean(c, every) for n, c in endings.items()}
+    out = ["groups of rhymes: % of syllables, likeness of the first sounds (chance) [without the most frequent character]",
+           f"  {'Voynich %':34}" + "".join(f"{100 * c.total() / every.total():>24.1f}" for c in endings.values()), " " * 36 + "".join(f"{n:>24}" for n in wanted)]
+    for name, known in readings_of.items():
+        first = {c: next((k for sign, k in CHINESE_FIRST if re.match(sign, s)), "none") for c, s in known.items()}
+
+        def profile(characters):
+            part = Counter()
+            for c in characters:
+                part[first[c]] += old[c]
+            return part
+        whole = profile(known)
+        for group, pattern in RHYME_GROUPS.items():
+            members = [c for c, s in known.items() if re.search(pattern, s)]
+            if profile(members).total() < RHYME_LEAST * whole.total():
+                continue
+            top = max(members, key=lambda c: old[c])
+            real, without = lean(profile(members), whole), lean(profile([c for c in members if c != top]), whole)
+            drawn = [lean(profile(rng.sample(list(known), len(members))), whole) for _ in range(RHYME_ROUNDS)]
+            cells = [f"{alike(real, w):+.2f} ({sum(alike(d, w) >= alike(real, w) for d in drawn) / RHYME_ROUNDS:.3f}) [{alike(without, w):+.2f}]" for w in wanted.values()]
+            out.append(f"  {name:10}{group:16}{top}{100 * profile(members).total() / whole.total():6.1f}" + "".join(f"{c:>24}" for c in cells))
+    return out
+
+
 def main():
+    if "--groups" in sys.argv:
+        text = "\n".join(rhyme_groups())
+        Path(__file__).with_name("sound_classes_groups.out").write_text(text + "\n", encoding="utf8")
+        print(text)
+        return
     if "--ang" in sys.argv:
         text = "\n".join(nasal_rhymes() + ng_onsets())
         Path(__file__).with_name("sound_classes_ang.out").write_text(text + "\n", encoding="utf8")

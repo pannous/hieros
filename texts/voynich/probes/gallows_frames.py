@@ -138,6 +138,30 @@ PLACES = {"ending before": lambda w, k: UNIT.findall(w[k - 1])[-1] if k else "li
           "place in line": lambda w, k: min(4, 5 * k // len(w))}
 
 
+def choice_spread(rows, name, rng):
+    """rows (group, first of the two?, {place: key}): spread of the choice over the keys of one place, against the same choices dealt again inside each group: (ratio, chance)"""
+    keys, marks, groups = [r[2][name] for r in rows], [r[1] for r in rows], defaultdict(list)
+    for i, r in enumerate(rows):
+        groups[r[0]].append(i)
+    share = sum(marks) / len(marks)
+
+    def unrest(values):
+        found = defaultdict(list)
+        for key, v in zip(keys, values):
+            found[key].append(v)
+        return sum((sum(v) - len(v) * share) ** 2 / (len(v) * share * (1 - share)) for v in found.values())
+    real, dealt = unrest(marks), []
+    for _ in range(ROUNDS):
+        moved = marks[:]
+        for group in groups.values():
+            values = [marks[i] for i in group]
+            rng.shuffle(values)
+            for i, v in zip(group, values):
+                moved[i] = v
+        dealt.append(unrest(moved))
+    return real / (sum(dealt) / ROUNDS), sum(d >= real for d in dealt) / ROUNDS
+
+
 def whole_words():
     """are two whole words one word? inside one page the choice between them must then not follow the neighbours or the place in the line"""
     lines = defaultdict(list)
@@ -151,26 +175,8 @@ def whole_words():
         rows = [(page, w[k] == a, {name: place(w, k) for name, place in PLACES.items()}) for (page, _), w in lines.items() for k in range(len(w)) if w[k] in (a, b)]
         cells = []
         for name in PLACES:
-            keys, marks, pages = [r[2][name] for r in rows], [r[1] for r in rows], defaultdict(list)
-            for i, r in enumerate(rows):
-                pages[r[0]].append(i)
-            share = sum(marks) / len(marks)
-
-            def unrest(values):
-                found = defaultdict(list)
-                for key, v in zip(keys, values):
-                    found[key].append(v)
-                return sum((sum(v) - len(v) * share) ** 2 / (len(v) * share * (1 - share)) for v in found.values())
-            real, dealt = unrest(marks), []
-            for _ in range(ROUNDS):
-                moved = marks[:]
-                for group in pages.values():
-                    values = [marks[i] for i in group]
-                    rng.shuffle(values)
-                    for i, v in zip(group, values):
-                        moved[i] = v
-                dealt.append(unrest(moved))
-            cells.append(f"{real / (sum(dealt) / ROUNDS):12.2f} ({sum(d >= real for d in dealt) / ROUNDS:.3f})")
+            ratio, chance = choice_spread(rows, name, rng)
+            cells.append(f"{ratio:12.2f} ({chance:.3f})")
         out.append(f"  {a + ' / ' + b:22}{sum(r[1] for r in rows):6} + {sum(not r[1] for r in rows):5}" + "".join(f"{c:>20}" for c in cells))
         if {a, b} <= {"al", "ol", "ar", "or"}:
             for name in ("ending before", "start after"):
@@ -387,7 +393,161 @@ def joining_lines():
     return out
 
 
+ENDING = re.compile(r"(.*?)(e*o?dy|e*o[lr]?|a?i*[nrlm]|a[lrm]|e*y|)")
+# the last four are controls: certainly two endings
+ENDING_PAIRS = (("edy", "eedy"), ("edy", "eody"), ("edy", "ody"), ("eedy", "eeody"), ("eody", "ody"), ("ain", "aiin"), ("ey", "eey"), ("edy", "ey"), ("eedy", "eey"), ("edy", "ain"), ("edy", "al"))
+SECTION_NAMES = {"B": "baths", "S": "stars", "P": "pharma", "A": "sky", "C": "cosmos", "Z": "zodiac", "T": "text"}
+DY_ENDINGS = ("dy", "edy", "eedy", "ody", "eody", "eeody")
+CONTROL_SAMPLES = 20
+O_BEFORE = ("l", "lk", "lch", "lsh", "k", "t", "ch", "sh", "a", "r", "e")
+ENDINGS_OUT = Path(__file__).with_name("gallows_frames_endings.out")  # written by --endings
+
+
+def ending_of(word):
+    return ENDING.fullmatch(word)[2]
+
+
+def section_of(t):
+    return f"herbal {t.L}" if t.I == "H" else SECTION_NAMES.get(t.I, t.I)
+
+
+def text_lines():
+    lines = defaultdict(list)
+    for t in tokens():
+        if t.locus_type[0] == "P" and t.word.isalpha():
+            lines[t.folio, t.line, section_of(t)].append(t.word)
+    return lines
+
+
+NEAR = {"ending before": lambda w, k: ending_of(w[k - 1]) if k else "line start", "start after": PLACES["start after"], "place in line": PLACES["place in line"]}
+
+
+def choice_rows(a, b, split, lines):
+    """the words that differ only in a or b, on pages where the same rest of the word has both"""
+    rows = [((page, rest), form == a, {n: place(w, k) for n, place in NEAR.items()})
+            for (page, _, _), w in lines.items() for k, word in enumerate(w) for rest, form in [split(word, a, b)] if form in (a, b)]
+    seen = defaultdict(set)
+    for group, mark, _ in rows:
+        seen[group].add(mark)
+    return rows, [r for r in rows if len(seen[r[0]]) == 2]
+
+
+def small_controls(lines):
+    """would so few words show two different endings at all? the controls cut down to the words in play of -edy / -eody: in how many samples is the chance below .05"""
+    rng = random.Random(SEED)
+    size = len(choice_rows("edy", "eody", split_ending, lines)[1])
+    out = ["", f"controls cut down to {size} words in play: samples of {CONTROL_SAMPLES} with chance below .05, middle ratio"]
+    for a, b in ENDING_PAIRS[-4:]:
+        in_play = choice_rows(a, b, split_ending, lines)[1]
+        groups = defaultdict(list)
+        for row in in_play:
+            groups[row[0]].append(row)
+        cells = []
+        for name in NEAR:
+            results = []
+            for _ in range(CONTROL_SAMPLES):
+                order, taken = rng.sample(list(groups), len(groups)), []
+                while order and len(taken) < size:
+                    taken += groups[order.pop()]
+                results.append(choice_spread(taken, name, rng))
+            cells.append(f"{name} {sum(c < .05 for _, c in results)}, {sorted(x for x, _ in results)[CONTROL_SAMPLES // 2]:.2f}")
+        out.append(f"  {a} / {b}: " + "; ".join(cells))
+    return out
+
+
+def o_by_ending_before(lines):
+    """share with o by the ending of the word before"""
+    endings = ("line start", "edy", "eedy", "ey", "eey", "y", "dy", "ain", "aiin", "al", "ar", "ol", "or")
+    out = ["", "share with o by the ending of the word before (words)", " " * 14 + "".join(f"{e:>12}" for e in endings)]
+    for sign in ("l", "lk", "lch", "k", "t", "r"):
+        rows = choice_rows("o", "", lambda w, a, b, sign=sign: split_o(w, a, sign + ("(?![kct]|sh)" if sign == "l" else "")), lines)[0]
+        found = defaultdict(list)
+        for _, mark, near in rows:
+            found[near["ending before"]].append(mark)
+        out.append(f"  before {sign:5}" + "".join(f"{f'{sum(v) / len(v):.0%} ({len(v)})' if (v := found[e]) else '-':>12}" for e in endings))
+    return out
+
+
+def o_by_section_and_ending(lines):
+    """is o before l rarer in the stars only because other endings stand before it?"""
+    out = ["", "share with o after -n, -r / after -y, by section (words)", " " * 14 + "".join(f"{n:>24}" for n in ("stars", "baths", "herbal B", "herbal A", "pharma"))]
+    for sign in ("l", "lk", "lch", "k", "t", "r"):
+        cells = []
+        for section in ("stars", "baths", "herbal B", "herbal A", "pharma"):
+            own = {key: w for key, w in lines.items() if key[2] == section}
+            rows = choice_rows("o", "", lambda w, a, b, sign=sign: split_o(w, a, sign + ("(?![kct]|sh)" if sign == "l" else "")), own)[0]
+            halves = [[mark for _, mark, near in rows if near["ending before"] != "line start" and near["ending before"][-1:] in last] for last in (("n", "r"), ("y",))]
+            cells.append(" / ".join(f"{sum(v) / len(v):.0%} ({len(v)})" if v else "-" for v in halves))
+        out.append(f"  before {sign:5}" + "".join(f"{c:>24}" for c in cells))
+    return out
+
+
+def choice_table(title, pairs, split, lines):
+    """for every pair (a, b): words that differ only in a or b, the choice dealt again inside the same page and the same rest of the word"""
+    rng = random.Random(SEED)
+    out = ["", title, f"  {'':16}{'words':>14}{'in play':>9}" + "".join(f"{n:>18}" for n in NEAR)]
+    for a, b in pairs:
+        rows, in_play = choice_rows(a, b, split, lines)
+        counts = f"{sum(r[1] for r in rows)} + {sum(not r[1] for r in rows)}"
+        cells = [choice_spread(in_play, n, rng) for n in NEAR] if len(in_play) >= MIN_FRAME else []
+        out.append(f"  {(a or 'bare') + ' / ' + (b or 'bare'):16}{counts:>14}{len(in_play):9}" + "".join(f"{f'{ratio:.2f} ({chance:.3f})':>18}" for ratio, chance in cells))
+    return out
+
+
+def by_section(title, counted, lines):
+    """counted: section words → {label: text}"""
+    sections = defaultdict(list)
+    for (_, _, section), w in lines.items():
+        sections[section] += w
+    names = sorted(sections, key=lambda n: -len(sections[n]))
+    cells = {n: counted(sections[n]) for n in names}
+    return ["", title, " " * 14 + "".join(f"{n:>13}" for n in names)] + [f"  {label:12}" + "".join(f"{cells[n][label]:>13}" for n in names) for label in cells[names[0]]]
+
+
+def ending_rates(words):
+    found = Counter(map(ending_of, words))
+    rate = {e: 1000 * found[e] / len(words) for e in DY_ENDINGS}
+    sums = {"e: edy+eody": rate["edy"] + rate["eody"], "ee: +o": rate["eedy"] + rate["eeody"], "none: dy+ody": rate["dy"] + rate["ody"], "all": sum(rate.values())}
+    return {k: f"{v:.0f}" for k, v in (rate | sums).items()}
+
+
+def o_shares(words):
+    found = {}
+    for sign in O_BEFORE:
+        rest = sign + ("(?![kct]|sh)" if sign == "l" else "")
+        with_o, bare = (sum(bool(re.match(f"{o}{rest}", w)) for w in words) for o in ("o", ""))
+        found["o before " + sign] = f"{with_o / (with_o + bare):.0%} ({with_o + bare})" if with_o + bare else "-"
+    return found
+
+
+def split_ending(word, a, b):
+    m = ENDING.fullmatch(word)
+    return m[1], m[2]
+
+
+def split_o(word, a, b):
+    rest = word[1:] if word[0] == "o" else word
+    return rest, ("o" if word[0] == "o" else "") if re.match(b, rest) else None
+
+
+def endings_and_o():
+    lines = text_lines()
+    out = by_section("endings with d, per 1,000 words", ending_rates, lines)
+    out += choice_table("two endings on the same stem and page: spread over the neighbours against the choice dealt again (1.0 = free choice, one ending in two spellings), chance", ENDING_PAIRS, split_ending, lines)
+    out += small_controls(lines)
+    out += by_section("share written with o at the word start, of o and bare together (words)", o_shares, lines)
+    for sign in O_BEFORE:
+        table = choice_table("the same for o or no o at the word start", [("o", "")], lambda w, a, b, sign=sign: split_o(w, a, sign + ("(?![kct]|sh)" if sign == "l" else "")), lines)
+        out += (table[:3] if sign == O_BEFORE[0] else []) + [f"  o before {sign:7}" + table[3][18:]]
+    return out + o_by_ending_before(lines) + o_by_section_and_ending(lines)
+
+
 def main():
+    if "--endings" in sys.argv:
+        text = "\n".join(endings_and_o())
+        ENDINGS_OUT.write_text(text + "\n", encoding="utf8")
+        print(text)
+        return
     if "--words" in sys.argv:
         text = "\n".join(whole_words() + small_words() + q_before_small_word() + small_characters() + paragraph_places() + joining_lines())
         WORDS_OUT.write_text(text + "\n", encoding="utf8")
