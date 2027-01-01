@@ -272,11 +272,25 @@ The first running Chinese text found in which the writer notes the first sounds 
 | Currier A | **129** (103 to 158) | 2.3 |  
 | Currier B | **226** (185 to 293) | 2.1 |  
 
-- (C) The change of sound alone makes the link: the same sentences have none without it. It runs through the phrase (joints 1 to 5: 390 125 116 100 223) and stands between ordinary syllables, not inside double sounds as in the spells.  
+- (C) The change of sound alone makes the link: the same sentences have none without it. It stands between ordinary syllables, not inside double sounds as in the spells.  
 - (C) The returning pairs are not touched by it: 18 or 19, as in any Chinese, against 2 in the Voynich.  
 - (U) Only if the text is Chinese: speech written as it is heard explains the joints of Currier A in strength, about half of Currier B. It does not explain why no pair returns; that is step 4.  
 - Against it, from before (theories/fuzhou_first_sounds.md): with the line start as the plain form, three kinds of ending hold only 56 % (A) and 72 % (B) of the Voynich joints.  
 - Limits: a modern primer, small, one dialect; the primer repeats its phrases because it teaches them; whether an old writer would note such changes is open.  
+
+### A second writer of the same dialect does not link (user's choice "more spoken Min texts", 2027-01-01, same probe and .out)  
+Five pieces on the seasons and a farewell on 攀講馬祖 (https://voiceofmatsu.com/dong-zhi/ and 霜降, 寒露, 秋分, 老艄你去點所囉？), prose and sayings in the same Latin spelling: 1,549 syllables, 1,294 joints.  
+
+| | link (pairs once) | returning pairs |  
+|---|---|---|  
+| everyday sentences (primer) | 109 | 18 |  
+| essays on the seasons | **8** | 10 |  
+| the same in dictionary sounds | -9 | 16 |  
+
+- 霜降無降霜: Soung **k**ǒung mò **k**ǒung soung. By the rule of the primer k after a vowel falls away (mò **ǒ**ung); this writer puts the plain sound. Changed sounds stand only in some set words: 儂家 nǔng **ng**a (家 alone **k**a).  
+- (C) So the link is not in the dialect but in the writer: who writes down speech by ear links, who spells syllable by syllable does not. A linked text would be one written down from speaking.  
+- No longer text was found: the school books (http://www.matsudialect.org/pocket/table.html, https://majuua.net/article) give sound files or Chinese signs only; the newer school books are large picture PDFs with few sentences.  
+- The links of joint 1 to 5 above count every return of a pair and are too high at these sizes (the essays give 173 for joint 1, 8 over all); use only the links with pairs once.  
 
 ## What kind of writing removes the returning pairs but keeps the link? Gaps set by feeling and two to four spellings (user's choice "why no returning pairs", 2027-01-01, probes/pair_attraction.py --cuts → pair_attraction_cuts.out)  
 

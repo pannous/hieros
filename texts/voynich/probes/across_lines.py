@@ -18,12 +18,13 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--spoken": Min of Matsu written as it is spoken, with the changed first sounds: how strong is the link, do pairs return?
 usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks|--strays|--canon|--fillers|--spoken] > across_lines[_verse|_once|...].out"""
 import html
+import json
 import random
 import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
-from itertools import combinations, product
+from itertools import combinations, groupby, product
 from math import exp, lgamma, log, log2
 from pathlib import Path
 
@@ -57,6 +58,8 @@ CANON, CANON_SIZE = Path(__file__).parent / "data" / "dharani_cbeta" / "spells.t
 CANON_TWINS = dict(zip("嚩嚕儞抳隷曩鉢吒誐拏毘謨弭哆攞覩訶㘑㗚囕娜埵唎囉蘖抧", "縛魯你尼隸囊缽咤我拿毗模米多羅睹呵隸栗覽那朵利羅糵支"))  # spell characters = a plain one with a mark
 SONGS = Path(__file__).parent / "data" / "chant" / "china_songs"  # 樂府詩集 54 and 19, zh.wikisource raw pages, fetched 2027-01-01
 PRIMER = Path(__file__).parent / "data" / "matsu" / "primer.txt"  # 馬祖福州話口語速成, 2013, www.matsu.idv.tw, pdftotext -layout
+ESSAYS = Path(__file__).parent / "data" / "matsu" / "voice" / "posts.json"  # voiceofmatsu.com, its own posts interface, fetched 2027-01-01
+ESSAY_TITLES = ("冬至", "霜降", "寒露", "秋分", "老艄你去點所囉？")
 PRIMER_LETTERS = {"tsh": "C", "ts": "Z", "ph": "P", "th": "T", "kh": "K", "ng": "ŋ"}
 BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
 VERSE_DEALS, SAMPLES = 50, 20
@@ -593,45 +596,64 @@ def primer_sentences():
     for number, entry in re.findall(r"\n *(\d+)\. ((?:.*\n)+?) *-{20}", text):
         rows = [row.strip() for row in entry.splitlines() if row.strip()]
         spoken = " ".join(row for row in rows[1:] if not re.search("[㐀-鿿]", row))
-        phrases = re.split(r"[,.?!;:，。？！、﹑]+", unicodedata.normalize("NFD", spoken.lower()))
-        yield rows[0], spoken, [[spelled for word in phrase.split() if (spelled := one_letter_edges(word))] for phrase in phrases if phrase.strip()]
+        yield rows[0], spoken, spoken_phrases(spoken)
+
+
+def spoken_phrases(text):
+    """phrases between the stops, each a list of syllables"""
+    phrases = re.split(r"[,.．?!;:；：，。？！、﹑·~()（）【】《》…–]+", unicodedata.normalize("NFD", text.lower()))
+    return [[spelled for word in re.split(r"[\s-]+", phrase) if word and (spelled := one_letter_edges(word))] for phrase in phrases if phrase.strip()]
 
 
 def one_letter_edges(syllable):
     plain = re.sub(r"[^a-z]", "", syllable)
-    parts = re.fullmatch(r"(tsh|ts|ph|th|kh|ng|[ptkhbmnljsw]|)([aeiouy]+)(ng|h|)", plain)
+    parts = re.fullmatch(r"(tsh|ts|ph|th|kh|ng|[ptkhbmnljsw]|)([aeiouy]+)(ng|h|k|)", plain)
     if not parts:
         return print("not a syllable:", syllable) if plain else None
     first, vowels, last = parts.groups()
     return PRIMER_LETTERS.get(first, first or "0") + vowels + PRIMER_LETTERS.get(last, last)
 
 
+def essay_sentences():
+    """the essays on the seasons of the site 攀講馬祖: runs of Latin lines as spoken syllables, with the Chinese lines above them"""
+    for post in json.loads(ESSAYS.read_text(encoding="utf8")):
+        if post["title"]["rendered"] in ESSAY_TITLES:
+            lines = [line.strip() for line in re.sub(r"<[^>]+>", "\n", html.unescape(post["content"]["rendered"])).splitlines() if line.strip()]
+            above = ""
+            for latin, run in groupby(lines, lambda line: not re.search("[㐀-鿿]", line)):
+                text = " ".join(run)
+                if latin:
+                    yield above, text, spoken_phrases(text)
+                above = text
+
+
 def spoken():
-    """Min as it is spoken on Matsu, written with the changed first sounds: link, returning pairs, and place in the phrase, beside Voynich pieces of the same size"""
+    """Min of Matsu, written with the changed first sounds by two writers: link, returning pairs, and place in the phrase, beside Voynich pieces of the same size"""
     from word_edges import FUZHOU, one_letter_initial, voynich
     rng = random.Random(SEED)
-    sentences = list(primer_sentences())
-    phrases = [phrase for _, _, parts in sentences for phrase in parts]
-    joints = [pair for phrase in phrases for pair in zip(phrase, phrase[1:])]
-    print(f"{len(sentences)} sentences, {len(phrases)} phrases, {sum(map(len, phrases))} syllables, {len({w for p in phrases for w in p})} different, {len(joints)} joints")
-    print("returning pairs: " + ", ".join(f"{a} {b} {n}" for (a, b), n in Counter(joints).most_common(20)))
-    print(f"{'Matsu, spoken':24} {pieces(phrases, len(joints), rng)}")
     sound = sound_of(FUZHOU)
-    plain = [[one_letter_initial(sound(c)) for c in run] for text, _, _ in sentences for part in re.findall("[㐀-鿿]+", text) for run in re.findall(r"[^ ]+", "".join(c if sound(c) else " " for c in part))]
-    print(f"{'same, dictionary sounds':24} {pieces(plain, len(joints), rng)}   ({sum(map(len, plain))} characters with a reading)")
-    for name, lines in voynich().items():
-        print(f"{name:24} {pieces(lines, len(joints), rng)}")
-    for place in range(5):
-        block = [(p[place][-1], p[place + 1][0]) for p in phrases if len(p) > place + 1]
-        print(f"joint {place + 1} of the phrase: {len(block)} joints, link {tie([block], rng):.0f}")
-    kinds = {"vowel": "aeiouy", "ŋ": "ŋ", "h": "h"}
-    starts = [c for c, _ in Counter(b[0] for _, b in joints).most_common()]
-    totals = Counter(b[0] for _, b in joints)
-    print("found / chance, by ending and next start\n" + " " * 8 + "".join(f"{c:>6}" for c in starts))
-    for kind, letters in kinds.items():
-        found = Counter(b[0] for a, b in joints if a[-1] in letters)
-        print(f"{kind:8}" + "".join(f"{found[c] * len(joints) / totals[c] / found.total():6.2f}" for c in starts))
-    print("\nsentences\n" + "\n".join(f"{chinese_text}\n    {latin}" for chinese_text, latin, _ in sentences[:20]))
+    kinds = {"vowel": "aeiouy", "ŋ": "ŋ", "h": "h", "k": "k"}
+    for source, sentences in {"primer, everyday sentences": list(primer_sentences()), "essays on the seasons": list(essay_sentences())}.items():
+        phrases = [phrase for _, _, parts in sentences for phrase in parts if phrase]
+        joints = [pair for phrase in phrases for pair in zip(phrase, phrase[1:])]
+        print(f"\n{source}: {len(sentences)} sentences, {len(phrases)} phrases, {sum(map(len, phrases))} syllables, {len({w for p in phrases for w in p})} different, {len(joints)} joints")
+        print("returning pairs: " + ", ".join(f"{a} {b} {n}" for (a, b), n in Counter(joints).most_common(20)))
+        print(f"{'as spoken':24} {pieces(phrases, len(joints), rng)}")
+        plain = [[one_letter_initial(sound(c)) for c in run] for text, _, _ in sentences for part in re.findall("[㐀-鿿]+", text) for run in re.findall(r"[^ ]+", "".join(c if sound(c) else " " for c in part))]
+        print(f"{'same, dictionary sounds':24} {pieces(plain, len(joints), rng)}   ({sum(map(len, plain))} characters with a reading)")
+        for name, lines in voynich().items():
+            print(f"{name:24} {pieces(lines, len(joints), rng)}")
+        for place in range(5):
+            block = [(p[place][-1], p[place + 1][0]) for p in phrases if len(p) > place + 1]
+            print(f"joint {place + 1} of the phrase: {len(block)} joints, link {tie([block], rng):.0f}")
+        totals = Counter(b[0] for _, b in joints)
+        starts = [c for c, _ in totals.most_common()]
+        print("found / chance, by ending and next start\n" + " " * 8 + "".join(f"{c:>6}" for c in starts))
+        for kind, letters in kinds.items():
+            found = Counter(b[0] for a, b in joints if a[-1] in letters)
+            if found:
+                print(f"{kind:8}" + "".join(f"{found[c] * len(joints) / totals[c] / found.total():6.2f}" for c in starts))
+        print("\n".join(f"{chinese_text}\n    {latin}" for chinese_text, latin, _ in sentences[:12]))
 
 
 def main():

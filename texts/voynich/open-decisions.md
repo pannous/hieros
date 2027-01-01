@@ -24,4 +24,4 @@ Answered 2027-01-01: the belief 'foreign words in Chinese syllables or linked sp
 User's choice 2027-01-01, 11:00, in this order:  
 1. look inside the words: the made-up Chinese words cut like the Voynich words: done, with four spellings a syllable the halves hide as well  
 2. the link as loose as in real Matsu speech, close sounds with one sign: done, one setting fits link, pairs and word counts; the inside of the word is still too hard to guess  
-3. more spoken Min texts with the changed sounds written  
+3. more spoken Min texts with the changed sounds written: done, one more writer (essays, 1,549 syllables) who does not link, 8 against 109; no longer text found  
