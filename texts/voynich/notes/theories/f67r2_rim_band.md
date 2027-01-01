@@ -104,3 +104,10 @@ Side by side: https://pannous.com/files/voynich/moon_wheels.jpg . Both found by 
 - Biblioteca de Catalunya Ms 1452 f. 45r, 1400 to 1450: 12 fields, 12 moons, the zodiac names round the rim, lines to the middle.  
 - Not alike: both show the phases of one month, crescent to full and back; all moons of f67r2 are crescents with a face. Their colours do not take turns. Neither has a band of strokes on the rim, nor text blocks in the fields.  
 - So the plan of f67r2 (12 fields, a moon in each, 12 names outside) is a known European one, Bavaria included; the rim band has no near relative there yet, and only a distant one in China (名圖).  
+
+### More books looked through by eye (small pictures first, wheels enlarged)  
+- 六經圖 vol. 1 to 9 and 事林廣記 parts 1 to 6, all pages: many wheels of 12 months, 24 節氣, 28 stations, but no drawn moons in the fields and no band of strokes besides 名圖. Examples: https://pannous.com/files/voynich/vol8_wheels.jpg . 日月會次舍圖 (六經圖 vol. 2, picture 19) has 12 meetings of sun and moon inside the 28 stations.  
+- Freiburg Hs. 57 f. 112v (catalogue: 1409): year wheel with zodiac, months and seasons, no moons, plain rim. The same page has a table of the months in red and brown.  
+- Heidelberg Cpg 691 f. 42r, 15th century: table of eclipses, each a disc marked sol or luna, all black when total, red with a black part when partial. https://pannous.com/files/voynich/eclipse_compare.jpg (Freiburg, Heidelberg, our 12 moons)  
+- Idea (C, weak): only if the crescents of f67r2 show something covering the face, they may be twelve eclipses. Against: sun and moon both stand in red there, the order does not take turns (long runs of luna), and the shares covered differ, ours are all much alike. Long and short months stay the simpler reading of the two colours.  
+- No European rim with such strokes found. Still not searched: astrolabe and volvelle scales, where short and long marks count degrees.  
