@@ -13,7 +13,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from pair_attraction import CONTROL_TEXTS, by_ear, joints_beyond
+from pair_attraction import CONTROL_TEXTS, by_ear, joints_beyond, linked_speech, spelled_units
 from voynich_corpus import split_prefix, tokens
 
 UNIT = re.compile(r"ch|sh|e+|i*n|i+|.")
@@ -23,6 +23,8 @@ VOWEL_GROUP = re.compile(r"[aeiouyæœ]+")
 ROUNDS = 50
 SEED = 17
 CUT_SAMPLE, CUT_DEALS = 10000, 60
+LINKED_SIZE, LINKED_SPELLINGS, CUT_SIGNS = 33000, (1, 2, 4), 8
+LINKED_CUTS = {"two syllables in every third word": (1, 1, 2), "two syllables in every second word": (1, 2)}
 LATIN_ENDINGS = sorted("a ae am arum as is us i o um orum os em e es ibus it at et unt ant ent".split(), key=len, reverse=True)
 COMMON_STEMS = 15
 FREE_PIECES = ("al", "dal", "kal", "ar", "chol", "tal", "tol", "pol")
@@ -179,17 +181,44 @@ def every_cut():
     rules |= {f"after the first {name}": lambda w, signs=signs: next((i + 1 for i, u in enumerate(w) if u[0] in signs), 0)
               for name, signs in (("l r y", "lry"), ("tall sign", "ktpf"), ("ch sh", "cs"), ("e", "e"), ("o a", "oa"), ("d", "d"), ("l", "l"), ("r", "r"), ("y", "y"), ("o", "o"), ("s", "s"))}
     for source, real in (("front mark off", words), ("whole word", whole)):
-        made = sign_chain(real, rng)
-        print(f"\n{source}: bound pairs of halves, join kept: real words / made-up words (share of the words cut)")
-        for name, rule in rules.items():
-            cells = []
-            for material in (real, made):
-                halves = [("".join(w[:i]), "".join(w[i:])) for w in material if 0 < (i := rule(w)) < len(w)]
-                sample = rng.sample(halves, min(len(halves), CUT_SAMPLE))
-                bound, chance = joints_beyond([(a, b, (UNIT.findall(a)[-1], UNIT.match(b)[0])) for a, b in sample], rng, CUT_DEALS)
-                cells.append((len(sample), len(bound), sum(r[2] - r[3] for r in bound) / len(sample), bound))
+        cut_by(rules, source, real, sign_chain(real, rng), rng)
+
+
+def cut_by(rules, source, real, made, rng):
+    """words as lists of units, cut by every rule: bound pairs of halves in the real words beside made-up ones"""
+    print(f"\n{source}: bound pairs of halves, join kept: real words / made-up words (share of the words cut)")
+    for name, rule in rules.items():
+        cells = []
+        for material in (real, made):
+            halves = [(w[:i], w[i:]) for w in material if 0 < (i := rule(w)) < len(w)]
+            sample = rng.sample(halves, min(len(halves), CUT_SAMPLE))
+            if not sample:
+                break
+            bound, chance = joints_beyond([("".join(a), "".join(b), (a[-1], b[0])) for a, b in sample], rng, CUT_DEALS)
+            cells.append((len(sample), len(bound), sum(r[2] - r[3] for r in bound) / len(sample), bound))
+        else:
             (n, r, share, bound), (_, m, made_share, _) = cells
             print(f"  {name:24}{n:6} words  {r:4} / {m:4}   ({share:5.1%} / {made_share:5.1%})   " + "  ".join(f"{a}+{b} {c}/{e:.0f}" for _, (a, b), c, e in bound[:6]))
+
+
+def linked_cuts():
+    """Chinese speech with changed first sounds, two syllables in some words by chance, every syllable in a few spellings: cut by the same kinds of rules, do its halves bind more than the Voynich's?"""
+    rng = random.Random(SEED)
+    for cut_as, lengths in LINKED_CUTS.items():
+        rows = linked_speech("黃帝內經", LINKED_SIZE, lengths, rng)
+        for amount in LINKED_SPELLINGS:
+            words, joints = [], {}
+            for word in (word for row in rows for word in row):
+                units = [spelled_units(syllable, amount, rng) for syllable in word]
+                words.append([u for syllable in units for u in syllable])
+                joints[id(words[-1])] = len(units[0]) if len(units) == 2 else 0
+            common = [u for u, _ in Counter(u[0] for w in words for u in w).most_common(CUT_SIGNS)]
+            rules = {"between the syllables": lambda w, joints=joints: joints.get(id(w), 0)}
+            rules |= {f"after unit {k}": lambda w, k=k: k for k in (1, 2, 3)} | {f"before the last {k}": lambda w, k=k: len(w) - k for k in (1, 2, 3)}
+            rules |= {f"after the first {sign}": lambda w, sign=sign: next((i + 1 for i, u in enumerate(w) if u[0] == sign), 0) for sign in common}
+            made = sign_chain(words, rng)
+            cut_by({"between the syllables": rules.pop("between the syllables")}, f"{cut_as}, {amount} spellings a syllable, known syllables", words, words, rng)
+            cut_by(rules, f"{cut_as}, {amount} spellings a syllable", words, made, rng)
 
 
 def against_chinese():
@@ -206,6 +235,9 @@ def against_chinese():
 
 
 def main():
+    if "--linked" in sys.argv:
+        linked_cuts()
+        return
     if "--cuts" in sys.argv:
         every_cut()
         return

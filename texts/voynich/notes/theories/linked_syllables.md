@@ -288,13 +288,13 @@ The first running Chinese text found in which the writer notes the first sounds 
 | words of two syllables | spellings | returning pairs | different words | bits a word | occur once |  
 |---|---|---|---|---|---|  
 | **Voynich** | | **10** | **6,941** | **10.2** | **68 %** |  
-| none | 1 | 333 | 579 | 7.8 | 12 % |  
-| none | 4 | 74 | 1,847 | 9.5 | 19 % |  
-| every fourth | 1 | 140 | 5,758 | 9.7 | 67 % |  
-| every fourth | 2 | 55 | **6,990** | **10.4** | **70 %** |  
-| every fourth | 4 | 20 | 8,351 | 11.1 | 72 % |  
-| every third | 1 | 99 | **7,068** | **10.2** | **65 %** |  
-| every second | 2 | **10** | 11,507 | 11.8 | **69 %** |  
+| none | 1 | 328 | 579 | 7.8 | 12 % |  
+| none | 4 | 74 | 1,842 | 9.5 | 17 % |  
+| every fourth | 1 | 137 | 5,879 | 9.7 | 67 % |  
+| every fourth | 2 | 64 | 7,164 | 10.4 | 71 % |  
+| every fourth | 4 | 12 | 8,510 | 11.1 | 72 % |  
+| every third | 1 | 105 | 7,063 | 10.2 | 66 % |  
+| every second | 2 | 12 | 11,510 | 11.8 | 69 % |  
 
 傷寒論 goes the same way (13,336 joints).  
 
@@ -304,6 +304,37 @@ The first running Chinese text found in which the writer notes the first sounds 
 - (C) Against it stands the inside of the word: the two syllables of a written word should know each other, and no cut of the Voynich words gives halves that do (expected_pairs.md, "Every other cut inside the word").  
 - (U) Likely only if the text is Chinese: written by ear, the gaps set by feeling, every word in a few spellings.  
 - Limits: how often two syllables stand together and how many spellings there are were tried out, not known; three counts fitted with two free settings is not proof.  
+
+### The halves of such words hide as well, once every syllable has four spellings (user's choice "look inside the words", 2027-01-01, probes/piece_freedom.py --linked → piece_freedom_linked.out)  
+The made-up Chinese words are cut as the Voynich words were: after unit 1, 2, 3, before the last 1, 2, 3, after the first of each common sign. Two syllables in every third word:  
+
+| | bound pairs of halves, lowest to highest over all cuts | most words in them |  
+|---|---|---|  
+| **Voynich, 14 cuts, with and without front mark** | **0 to 16** | **3 %** |  
+| Chinese, 1 spelling a syllable | 0 to 52 | 11 % |  
+| Chinese, 2 spellings | 0 to 29 | 7 % |  
+| Chinese, 4 spellings | 0 to 20 | 5 % |  
+
+With two syllables in every second word: 78, 34, 13 pairs at most.  
+- (C) The objection "the halves should know each other" holds only against steady spelling. With four spellings a syllable they are nearly as well hidden as in the Voynich, even when cut exactly between the syllables (3 to 6 pairs).  
+
+### One setting brings link, pairs and word counts close together (user's choice "link as loose as real speech", 2027-01-01, probes/pair_attraction.py --loose, --best-loose → pair_attraction_loose.out, _best_loose.out)  
+Now only a third of the first sounds is written as changed, two syllables stand in every sixth word, every syllable has four spellings.  
+
+| | joints | returning pairs | link | different words | bits a word | occur once |  
+|---|---|---|---|---|---|---|  
+| **Voynich** | 29,632 | **10** | **156** | **6,941** | **10.2** | **68 %** |  
+| 黃帝內經 | 29,336 | 16 | 154 | 7,175 | 10.8 | 75 % |  
+| **Currier A / B** | 9,190 / 20,442 | **0 / 8** | **122 / 195** | **3,234 / 4,809** | **9.8** | **69 / 68 %** |  
+| 傷寒論, the same setting | 13,336 | 6 | 149 to 162 | 3,887 | 10.4 | 69 % |  
+
+Example (the number marks the spelling, Z = ts, C = tsh): sɛi2ʔ Zai0 uo0ŋta0 Ca0ŋ i3 si3ŋ li2ŋ yo0ʔ i0.  
+
+- (C) The first Chinese text of this search that has all five at once. The setting was chosen on 黃帝內經; the second book was not used for it and fits as well.  
+- (C) Close sounds written with one sign (p = ph, t = th …) do not help: link and bits go down, pairs up.  
+- (C) Still wrong: the inside of the word is harder to guess, 2.7 to 2.8 bits a sign after two known signs, Voynich 2.10 (A) and 1.89 (B). Part of it is length: 3.3 signs a word here, 4.1 and 4.6 in the Voynich.  
+- (U) Likely only if the text is Chinese: written by ear, syllable by syllable, mostly one syllable a word, each in about four spellings, the next first sound now and then written as it changes.  
+- Limits: four settings for five numbers, so a good fit alone proves little. The spellings are numbers put on the vowel, picked by chance; a real writer would need real letters for them, and the Voynich signs must still show such groups of four. The single-syllable reading with up to 12 spellings was weakened (weakened_ideas.md) for too few words that occur once; the sixth of double words mends that.  
 
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  

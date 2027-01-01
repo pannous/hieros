@@ -1,0 +1,40 @@
+text                    syllables a word spellings  joints  bound  link   kinds   bits  once
+Voynich AB                             -         -   29632     10   156    6941  10.20   68%
+Voynich A                              -         -    9190      0   122    3234   9.75   69%
+Voynich B                              -         -   20442      8   195    4809   9.80   68%
+30% changed               2, every third         1   29336     63   127    7993  10.32   73%
+30% changed               2, every third         2   29336     21   128   10230  11.09   80%
+30% changed               2, every third         4   29336     10   130   11922  11.72   82%
+30% changed, close = one    2, every third         1   29336    102    91    6868   9.89   68%
+30% changed, close = one    2, every third         2   29336     47    93    9358  10.73   79%
+30% changed, close = one    2, every third         4   29336     11    93   11089  11.39   83%
+50% changed               2, every third         1   29336     73   240    8242  10.41   74%
+50% changed               2, every third         2   29336     26   244   10426  11.17   82%
+50% changed               2, every third         4   29336      4   248   12070  11.79   83%
+50% changed, close = one    2, every third         1   29336     92   190    7019   9.94   69%
+50% changed, close = one    2, every third         2   29336     31   199    9420  10.77   79%
+50% changed, close = one    2, every third         4   29336      7   203   11111  11.43   84%
+30% changed              2, every fourth         1   29336    113   125    6592   9.81   74%
+30% changed              2, every fourth         2   29336     39   125    8304  10.60   80%
+30% changed              2, every fourth         4   29336     12   126    9717  11.27   80%
+30% changed, close = one   2, every fourth         1   29336    155    89    5679   9.32   71%
+30% changed, close = one   2, every fourth         2   29336     78    90    7468  10.16   80%
+30% changed, close = one   2, every fourth         4   29336     21    90    8793  10.87   82%
+50% changed              2, every fourth         1   29336     84   234    6560   9.84   74%
+50% changed              2, every fourth         2   29336     32   242    8252  10.63   81%
+50% changed              2, every fourth         4   29336     11   247    9635  11.30   80%
+50% changed, close = one   2, every fourth         1   29336    124   178    5693   9.39   70%
+50% changed, close = one   2, every fourth         2   29336     53   188    7556  10.23   80%
+50% changed, close = one   2, every fourth         4   29336     19   195    8863  10.93   82%
+30% changed               2, every sixth         1   29336    155   118    4894   9.18   75%
+30% changed               2, every sixth         2   29336     67   119    6068   9.99   78%
+30% changed               2, every sixth         4   29336     11   121    7213  10.72   76%
+30% changed, close = one    2, every sixth         1   29336    199    87    4228   8.71   73%
+30% changed, close = one    2, every sixth         2   29336    112    89    5398   9.55   80%
+30% changed, close = one    2, every sixth         4   29336     35    88    6379  10.30   79%
+50% changed               2, every sixth         1   29336    141   232    4813   9.25   75%
+50% changed               2, every sixth         2   29336     48   243    5971  10.06   77%
+50% changed               2, every sixth         4   29336     16   248    7140  10.78   76%
+50% changed, close = one    2, every sixth         1   29336    189   173    4241   8.77   72%
+50% changed, close = one    2, every sixth         2   29336     68   186    5461   9.62   80%
+50% changed, close = one    2, every sixth         4   29336     26   192    6461  10.36   80%

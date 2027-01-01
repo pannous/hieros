@@ -21,3 +21,7 @@
 3. Min or Fuzhou texts in Latin letters that write the changed sounds as spoken: done, 200 sentences of Matsu link like Currier A (107 against 129), but 18 pairs return (theories/linked_syllables.md)  
 4. what kind of writing removes the returning pairs but keeps one joining rule: done, gaps set by chance (two syllables in every third or fourth word) and a few spellings come closest (theories/linked_syllables.md)  
 Answered 2027-01-01: the belief 'foreign words in Chinese syllables or linked speech' keeps both halves, the new evidence is added.  
+User's choice 2027-01-01, 11:00, in this order:  
+1. look inside the words: the made-up Chinese words cut like the Voynich words: done, with four spellings a syllable the halves hide as well  
+2. the link as loose as in real Matsu speech, close sounds with one sign: done, one setting fits link, pairs and word counts; the inside of the word is still too hard to guess  
+3. more spoken Min texts with the changed sounds written  

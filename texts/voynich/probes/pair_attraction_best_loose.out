@@ -1,0 +1,14 @@
+text                    syllables a word spellings  joints  bound  link   kinds   bits  once
+Voynich AB                             -         -   29632     10   156    6941  10.20   68%
+Voynich A                              -         -    9190      0   122    3234   9.75   69%
+Voynich B                              -         -   20442      8   195    4809   9.80   68%
+黃帝內經                      2, every sixth         1   29336    157   147    4844   9.22   75%
+黃帝內經                      2, every sixth         4   29336     16   154    7175  10.76   75%
+傷寒論                       2, every sixth         1   13336     83   149    2476   8.92   70%
+傷寒論                       2, every sixth         4   13336      6   162    3887  10.40   69%
+Voynich A                   24 signs, 4.1 a word, bits a sign: 3.85 after 0  2.31 after 1  2.10 after 2
+Voynich B                   24 signs, 4.6 a word, bits a sign: 3.83 after 0  2.09 after 1  1.89 after 2
+黃帝內經, 1 spellings           27 signs, 3.3 a word, bits a sign: 3.84 after 0  2.67 after 1  2.34 after 2
+黃帝內經, 4 spellings           61 signs, 3.3 a word, bits a sign: 4.66 after 0  3.01 after 1  2.77 after 2
+傷寒論, 1 spellings            27 signs, 3.3 a word, bits a sign: 3.90 after 0  2.65 after 1  2.29 after 2
+傷寒論, 4 spellings            61 signs, 3.3 a word, bits a sign: 4.70 after 0  2.99 after 1  2.69 after 2

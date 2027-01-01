@@ -5,6 +5,7 @@ import random
 import re
 import sys
 from collections import Counter, defaultdict
+from functools import partial
 from itertools import combinations
 from pathlib import Path
 from voynich_corpus import stem, tokens
@@ -33,6 +34,13 @@ CUTS_OUT = Path(__file__).with_name("pair_attraction_cuts.out")  # written by --
 CUT_BOOKS = {"黃帝內經": 33000, "傷寒論": 15000}  # words, as many joints as the whole Voynich; the second book is shorter
 CUTS = {"1": (1,), "2": (2,), "2, every second": (1, 2), "2, every third": (1, 1, 2), "2, every fourth": (1, 1, 1, 2), "1 to 3": (1, 2, 3)}
 CUT_SPELLINGS = (1, 2, 3, 4)
+CUT_HEAD = f"{'text':22}{'syllables a word':>18}{'spellings':>10}{'joints':>8}{'bound':>7}{'link':>6}{'kinds':>8}{'bits':>7}{'once':>6}"
+LOOSE_OUT = Path(__file__).with_name("pair_attraction_loose.out")  # written by --loose
+LOOSE_CUTS = {"2, every third": (1, 1, 2), "2, every fourth": (1, 1, 1, 2), "2, every sixth": (1, 1, 1, 1, 1, 2)}
+CHANGED_SHARES = (0.3, 0.5)
+CLOSE_SOUNDS = str.maketrans("PTKCβʒɛøœɔy", "ptkZpZeooou")  # with and without breath, and close vowels, heard as one
+BEST_OUT = Path(__file__).with_name("pair_attraction_best_loose.out")  # written by --best-loose
+BEST_LOOSE = (1, 1, 1, 1, 1, 2), 0.35, 4  # syllables a word, share of changed first sounds, spellings a syllable
 WHOLE_LINE = 1000  # syllables: the sounds are linked without a pause
 WHOLE_OUT = Path(__file__).with_name("pair_attraction_whole_words.out")  # written by --whole-words
 WHOLE_ROUNDS, WHOLE_SPELLINGS = 3, (1, 2, 3, 4, 6)  # joining again gives words of up to 2, 4, 8 syllables
@@ -188,37 +196,58 @@ def joined_words(units, rng):
     return [units[i] + (units[i + 1] if i in start else "") for i in range(len(units)) if i in start or i - 1 not in start]
 
 
-def irregular_cuts():
-    """Fuzhou Min as it is spoken, the changed first sounds written, and the gaps set by chance after one, two or three syllables: do the pairs go while the link stays?"""
-    from across_lines import sound_of, tie
+def linked_speech(book, size, lengths, rng, changed=1.0):
+    """a Chinese book in Fuzhou Min, `size` words in lines; every word a list of syllables, as many as drawn from `lengths`; this share of the first sounds changed after the syllable before"""
+    from across_lines import sound_of
     from word_edges import FUZHOU, liaison, one_letter_initial
-    rng = random.Random(SEED)
-    toks, real = voynich_joints()
     sound = sound_of(FUZHOU)
-    out = [f"{'text':22}{'syllables a word':>18}{'spellings':>10}{'joints':>8}{'bound':>7}{'link':>6}{'kinds':>8}{'bits':>7}{'once':>6}"]
+    plain = [one_letter_initial(s) for c in body(TEXTS[book]) if (s := sound(c))]
+    rows, at = [], 0
+    while at < len(plain) and len(rows) * CONTROL_LINE < size:
+        sizes = rng.choices(lengths, k=CONTROL_LINE)
+        alone = plain[at:at + sum(sizes)]
+        linked = liaison([alone], (WHOLE_LINE,), rng)[0]
+        said = [b if rng.random() < changed else a for a, b in zip(alone, linked)]
+        rows.append([word for k in range(len(sizes)) if (word := said[sum(sizes[:k]):sum(sizes[:k + 1])])])
+        at += sum(sizes)
+    return rows
 
-    def row(name, cut_as, spellings, words, joints):
-        bound, _ = joints_beyond(joints, rng, FREEDOM_DEALS)
-        counts = Counter(words)
-        bits = -sum(c / len(words) * math.log2(c / len(words)) for c in counts.values())
-        link = tie([[(a, b) for _, _, a, b in sorted({(a, b, group[-2], group[-1]) for a, b, group in joints})]], rng)
-        out.append(f"{name:22}{cut_as:>18}{spellings:>10}{len(joints):8}{len(bound):7}{link:6.0f}{len(counts):8}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}")
-        print(out[-1], flush=True)
+
+def spelled_units(syllable, amount, rng):
+    """letters of a syllable; its last vowel carries the number of the spelling"""
+    from word_edges import FUZHOU_VOWELS
+    vowel = max((i for i, c in enumerate(syllable) if c in FUZHOU_VOWELS), default=len(syllable) - 1)
+    return [c + (str(rng.choices(range(amount), [1 / (k + 1) for k in range(amount)])[0]) if i == vowel and amount > 1 else "") for i, c in enumerate(syllable)]
+
+
+def cut_row(out, rng, name, cut_as, spellings, words, joints):
+    from across_lines import tie
+    bound, _ = joints_beyond(joints, rng, FREEDOM_DEALS)
+    counts = Counter(words)
+    bits = -sum(c / len(words) * math.log2(c / len(words)) for c in counts.values())
+    link = tie([[(a, b) for _, _, a, b in sorted({(a, b, group[-2], group[-1]) for a, b, group in joints})]], rng)
+    out.append(f"{name:22}{cut_as:>18}{spellings:>10}{len(joints):8}{len(bound):7}{link:6.0f}{len(counts):8}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}")
+    print(out[-1], flush=True)
+
+
+def voynich_rows(row):
+    toks, _ = voynich_joints()
     for language in ("AB", "A", "B"):
         part = [(a, b) for a, b in zip(toks, toks[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap and a.L in language]
         row(f"Voynich {language}", "-", "-", [t.word for t in toks if t.L in language], [(a.word, b.word, (a.I, a.word[-1], OPENING.match(b.word)[0])) for a, b in part])
+
+
+def irregular_cuts():
+    """Fuzhou Min as it is spoken, the changed first sounds written, and the gaps set by chance after one, two or three syllables: do the pairs go while the link stays?"""
+    rng = random.Random(SEED)
+    out = [CUT_HEAD]
+
+    row = partial(cut_row, out, rng)
+    voynich_rows(row)
     for book, size in CUT_BOOKS.items():
-        plain = [one_letter_initial(s) for c in body(TEXTS[book]) if (s := sound(c))]
         for cut_as, lengths in CUTS.items():
-            lines, at = [], 0
-            while at < len(plain) and len(lines) * CONTROL_LINE < size:
-                sizes = rng.choices(lengths, k=CONTROL_LINE)
-                lines.append((plain[at:at + sum(sizes)], sizes))
-                at += sum(sizes)
             for spoken in (False, True):
-                rows = [[("".join(said[sum(sizes[:k]):sum(sizes[:k + 1])])) for k in range(len(sizes))]
-                        for (syllables, sizes) in lines for said in (liaison([syllables], (WHOLE_LINE,), rng) if spoken else [syllables])]
-                rows = [[w for w in row if w] for row in rows]
+                rows = [["".join(word) for word in row] for row in linked_speech(book, size, lengths, rng, float(spoken))]
                 for amount in CUT_SPELLINGS if spoken else (1,):
                     def spelled(word):
                         return word[:-1] + str(rng.choices(range(amount), [1 / (k + 1) for k in range(amount)])[0]) + word[-1]
@@ -227,6 +256,56 @@ def irregular_cuts():
                         [(a, b, (k * CONTROL_LINE // (CONTROL_PAGE * CONTROL_SECTION), x[-1], y[0])) for k, (r, source) in enumerate(zip(written, rows)) for a, b, x, y in zip(r, r[1:], source, source[1:])])
                 print("    " + " ".join(rows[0]))
     CUTS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def loose_link():
+    """the same speech with the first sounds changed less often, close sounds written with one sign, and the spellings free syllable by syllable: link, counts and pairs at once?"""
+    rng, out = random.Random(SEED), [CUT_HEAD]
+    row = partial(cut_row, out, rng)
+    voynich_rows(row)
+    for name, lengths in LOOSE_CUTS.items():
+        for changed in CHANGED_SHARES:
+            for close in (False, True):
+                rows = [[[s.translate(CLOSE_SOUNDS) if close else s for s in word] for word in line] for line in linked_speech("黃帝內經", CUT_BOOKS["黃帝內經"], lengths, rng, changed)]
+                for amount in (1, 2, 4):
+                    written = [["".join(u for s in word for u in spelled_units(s, amount, rng)) for word in line] for line in rows]
+                    row(f"{changed:.0%} changed{', close = one' if close else ''}", name, amount, [w for line in written for w in line],
+                        [(a, b, (k * CONTROL_LINE // (CONTROL_PAGE * CONTROL_SECTION), x[-1][-1], y[0][0])) for k, (line, source) in enumerate(zip(written, rows)) for a, b, x, y in zip(line, line[1:], source, source[1:])])
+    LOOSE_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+
+
+def guessing(words, before):
+    """bits per sign when the signs before it in the word are known (the word gap counts as a sign)"""
+    seen, after = Counter(), Counter()
+    for word in words:
+        signs = ["^"] * before + list(word) + ["$"]
+        for k in range(before, len(signs)):
+            seen[tuple(signs[k - before:k + 1])] += 1
+            after[tuple(signs[k - before:k])] += 1
+    return -sum(n * math.log2(n / after[gram[:-1]]) for gram, n in seen.items()) / seen.total()
+
+
+def best_loose():
+    """the setting of --loose that comes closest, on a second book, and how easy its signs are to guess inside the word"""
+    from word_edges import voynich as sign_lines
+    rng, out = random.Random(SEED), [CUT_HEAD]
+    row = partial(cut_row, out, rng)
+    voynich_rows(row)
+    lengths, changed, amount = BEST_LOOSE
+    texts = {f"Voynich {name[-1]}": [w for line in lines for w in line] for name, lines in sign_lines().items()}
+    for book, size in CUT_BOOKS.items():
+        rows = linked_speech(book, size, lengths, rng, changed)
+        for spellings in (1, amount):
+            units = [[[u for s in word for u in spelled_units(s, spellings, rng)] for word in line] for line in rows]
+            written = [["".join(word) for word in line] for line in units]
+            row(book, "2, every sixth", spellings, [w for line in written for w in line],
+                [(a, b, (k * CONTROL_LINE // (CONTROL_PAGE * CONTROL_SECTION), x[-1][-1], y[0][0])) for k, (line, source) in enumerate(zip(written, rows)) for a, b, x, y in zip(line, line[1:], source, source[1:])])
+            texts[f"{book}, {spellings} spellings"] = [tuple(word) for line in units for word in line]
+        print("    " + " ".join("".join(word) for word in units[0]))
+    for name, words in texts.items():
+        out.append(f"{name:26}{len({u for w in words for u in w}):4} signs, {sum(map(len, words)) / len(words):.1f} a word, bits a sign: " + "  ".join(f"{guessing(words, k):.2f} after {k}" for k in (0, 1, 2)))
+        print(out[-1])
+    BEST_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
 def whole_words():
@@ -986,6 +1065,10 @@ if __name__ == "__main__":
         sys.exit(numbers())
     if "--changed-copies" in sys.argv:
         sys.exit(changed_copies())
+    if "--best-loose" in sys.argv:
+        sys.exit(best_loose())
+    if "--loose" in sys.argv:
+        sys.exit(loose_link())
     if "--cuts" in sys.argv:
         sys.exit(irregular_cuts())
     if "--whole-words" in sys.argv:
