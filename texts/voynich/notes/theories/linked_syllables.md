@@ -387,6 +387,58 @@ Odd and even leaves agree (Voynich 1.16 and 1.24).
 - (C) So the setting with four spellings hit the 10 pairs only because it splits them too finely to be seen. Its fit of link and word counts stays, its explanation of the pairs falls.  
 - Limits: two medical books, one dialect, the spelling picked by chance for every syllable. A text with little order between its words by nature is not ruled out.  
 
+With the place alone held, so that the joining rules count as well, free spelling changes as little (黃帝內經 3.76, 3.70, 3.71, 3.60); the Voynich has 2.43.  
+
+### No joining of signs brings the pairs back (user's choice "join the endings too", 2027-01-01, probes/piece_freedom.py --joinings → piece_freedom_joinings.out)  
+Two signs at a time are read as one, or one sign is dropped; 24 commonest signs, every pair tried, the best kept, learnt on the odd leaves and judged on the even ones. Control: 黃帝內經 with four spellings a syllable, made with two marks (' and :).  
+
+| | as written | the right marks undone | best joinings of the search |  
+|---|---|---|---|  
+| Chinese control, equal joints found / chance | 1.82 | 1.94 | 2.04 |  
+| **Voynich** | **1.24** | | **1.28** |  
+
+| Voynich, joined | found / chance |  
+|---|---|  
+| k 󿐢 = t 󿐣 | 1.21 |  
+| ch 󿐌󿐏 = sh 󿐊󿐏 | 1.24 |  
+| k = t, ch = sh, e = ee, in = iin | 1.20 |  
+| l 󿐚 = r 󿐃 | 1.19 |  
+| n 󿐁 = r 󿐃 = l 󿐚 | 1.13 |  
+| found by the search: k = t, o 󿐔 dropped, r = s 󿐊, iin = in | 1.28 |  
+| eight steps more (1,038 words left) | 1.10 |  
+
+- (C) The search finds the planted marks: the first ten steps in the control are all right. In the Voynich it finds nothing of the kind. So the scribe did not write one syllable with exchangeable signs, neither inside the word nor at the end, as long as one sign stands for the other everywhere.  
+- (C) The first step the search takes by itself is k = t, as supposed before; it brings no order back.  
+- Limits: step by step, so a rule that needs several joinings at once can be missed; joinings that hold only beside certain signs were not tried.  
+
+### No kind of Chinese text is as loose by nature; Tang poems come nearest (user's choice "Chinese without returning pairs", 2027-01-01, probes/piece_freedom.py --kinds → piece_freedom_kinds.out, probes/pair_attraction.py --poems → pair_attraction_poems.out)  
+Fuzhou Min, one syllable a word. New texts: 唐詩三百首 (18,025 characters) and the star song 步天歌 (2,705), zh.wikisource.  
+
+| equal joints, found / chance, section held | touching sounds held | place alone held | the same without the 30 commonest words |  
+|---|---|---|---|  
+| **Voynich** | **1.21** | **2.43** | **2.34** |  
+| **Tang poems** | 1.67 | **2.06** | **3.34** |  
+| 紅樓夢 | 1.75 | 3.26 | 6.45 |  
+| older verse (詩經, 離騷, 九歌, 千字文) | 1.76 | 2.60 | 11.92 |  
+| star song | 2.14 | 3.64 | 12.19 |  
+| 黃帝內經 | 1.97 | 4.21 | 13.58 |  
+| 8,545 spells | 1.39 | 3.56 | 10.58 |  
+| sutras | 1.77 | 16.42 | 33.55 |  
+| the same words dealt anew | 1.0 | 1.0 | 0.4 to 2 |  
+
+| 16,022 joints | fixed pairs |  
+|---|---|  
+| **Voynich stretches** | **0 to 5** |  
+| **Tang poems** | **56** |  
+| 紅樓夢 | 123 |  
+| older verse | 128 |  
+| 黃帝內經 | 220 |  
+
+- (C) Tang poems avoid returning phrases and have a quarter of the pairs of a medical book, but still ten times as many as the Voynich.  
+- (C) The low 1.39 of the spells is no likeness: a pair that returns often makes up most of its own group of touching sounds, and so hides in the chance. With the place alone held they have far more order than the Voynich.  
+- (C) For the same reason the first column is too low for every Chinese text; the real distance to the Voynich is larger than it shows.  
+- Limits: Min only; lines of verse run on into the next; 4 to 13 % of the characters have no reading and stand as themselves.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

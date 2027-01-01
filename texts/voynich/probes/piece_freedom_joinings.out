@@ -1,0 +1,36 @@
+
+Chinese, every syllable in four spellings (marks ' and :): 7182 different words, 14616 joints learnt, 14720 judged; surplus in deviations
+  as written         learnt   17.3   judged   14.9 (equal joints 603, 1.82 times chance)   7182 different words
+  planted, undone    learnt   70.7   judged   68.5 (equal joints 10335, 1.94 times chance)   4725 different words
+  + a = a:           learnt   26.6   judged   25.2 (equal joints 1210, 2.03 times chance)   6952 different words
+  + u = u:           learnt   29.1   judged   26.0 (equal joints 1378, 1.99 times chance)   6715 different words
+  + s' = s           learnt   32.1   judged   28.6 (equal joints 1543, 2.04 times chance)   6632 different words
+  + i = i:           learnt   36.6   judged   34.6 (equal joints 2366, 2.01 times chance)   6285 different words
+  + Z = Z'           learnt   38.5   judged   37.3 (equal joints 2851, 1.98 times chance)   6180 different words
+  + o = o:           learnt   40.3   judged   38.1 (equal joints 3093, 1.96 times chance)   6039 different words
+  + h' = h           learnt   42.0   judged   39.1 (equal joints 3230, 1.96 times chance)   5974 different words
+  + ŋ = ŋ'           learnt   43.3   judged   40.2 (equal joints 3400, 1.97 times chance)   5901 different words
+  + i = i'           learnt   44.4   judged   42.7 (equal joints 3971, 1.95 times chance)   5823 different words
+  + l' = l           learnt   45.2   judged   43.0 (equal joints 4178, 1.92 times chance)   5756 different words
+  + ŋ = h'           learnt   45.8   judged   42.5 (equal joints 4334, 1.89 times chance)   5681 different words
+  + s' = l'          learnt   46.9   judged   43.8 (equal joints 4868, 1.86 times chance)   5558 different words
+
+Voynich: 6865 different words, 14820 joints learnt, 14812 judged; surplus in deviations
+  as written         learnt    9.5   judged   13.7 (equal joints 3975, 1.24 times chance)   6865 different words
+  k t ch sh e i      learnt   17.0   judged   22.0 (equal joints 14219, 1.20 times chance)   5002 different words
+  k t only           learnt   12.9   judged   14.0 (equal joints 5126, 1.21 times chance)   6210 different words
+  ch sh only         learnt    9.6   judged   16.0 (equal joints 5649, 1.24 times chance)   6276 different words
+  l r                learnt   10.3   judged   13.1 (equal joints 5618, 1.19 times chance)   6323 different words
+  all n r l          learnt   13.8   judged   13.5 (equal joints 11687, 1.13 times chance)   5780 different words
+  + k = t            learnt   12.9   judged   14.0 (equal joints 5126, 1.21 times chance)   6210 different words
+  + nothing = o      learnt   14.8   judged   17.6 (equal joints 7292, 1.23 times chance)   4780 different words
+  + r = s            learnt   19.1   judged   21.1 (equal joints 8943, 1.25 times chance)   4540 different words
+  + iin = in         learnt   21.7   judged   26.9 (equal joints 11759, 1.28 times chance)   4433 different words
+  + y = l            learnt   23.9   judged   27.6 (equal joints 14297, 1.26 times chance)   3988 different words
+  + nothing = r      learnt   26.2   judged   28.5 (equal joints 19084, 1.23 times chance)   3299 different words
+  + nothing = y      learnt   28.7   judged   26.6 (equal joints 47975, 1.13 times chance)   2064 different words
+  + e = ee           learnt   34.1   judged   32.2 (equal joints 64262, 1.14 times chance)   1884 different words
+  + ch = sh          learnt   39.4   judged   35.4 (equal joints 90721, 1.12 times chance)   1634 different words
+  + nothing = a      learnt   42.0   judged   40.8 (equal joints 156300, 1.11 times chance)   1151 different words
+  + e = iin          learnt   50.0   judged   42.0 (equal joints 190878, 1.10 times chance)   1084 different words
+  + e = eee          learnt   52.9   judged   43.8 (equal joints 198635, 1.10 times chance)   1038 different words

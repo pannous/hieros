@@ -30,3 +30,4 @@ User's choice 2027-01-01, noon, in this order (belief 'written down by ear' adde
 2. real letters for the spellings instead of numbers: does the inside of the word become easy?  
 3. old Chinese written down from hearing: how many spellings does a syllable get?  
 Added 12:50: first join the endings too (every joining of signs, learnt on half the leaves, judged on the other half); last: a kind of Chinese text with few returning pairs by nature.  
+Both done: no joining of signs brings the pairs back; Tang poems come nearest but still have 56 fixed pairs against 0 to 5 (theories/linked_syllables.md). Points 2 and 3 are still open.  

@@ -39,6 +39,7 @@ DOWNLOADED = Path(__file__).parent / "data" / "buddhist"  # zh.wikisource raw pa
 GENRES = {"buddhist": ["heart", "diamond", "amitabha"], "dharani": ["dabei", "lengyan", "wangsheng", "zhunti", "xiaozai"],
           "verse": ["qianziwen", "shijing", "lisao", "jiuge"]}
 GENRES["all"] = [*GENRES["buddhist"], *GENRES["dharani"], *GENRES["verse"]]
+GENRES |= {"Tang poems": ["tangshi"], "star song": ["butiange"]}
 WIKI_MARKUP = re.compile(r"\{\{[^{}]*\}\}|<ref[^>]*/>|<ref[^>]*>.*?</ref>|<[^>]+>|\[\[(?:Category|File|Image|Author):[^\]]*\]\]", re.S)
 VARIANT = re.compile(r"\{\{另\|([^|{}]*)\|[^{}]*\}\}")  # {{另|逑|仇}}: keep the main reading
 SCRIPT_VARIANT = re.compile(r"-\{(?:[^{}]*zh-hant:([^;{}]*)[^{}]*|([^{}:;]*))\}-")  # -{zh-hans:后; zh-hant:後}- → 後

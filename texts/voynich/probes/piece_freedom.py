@@ -16,9 +16,11 @@ from pathlib import Path
 
 import numpy as np
 
-from pair_attraction import CONTROL_TEXTS, CUT_BOOKS, by_ear, joints_beyond, linked_speech, spelled_units
+from across_lines import CANON_TWINS, sound_of
+from bath_homophones import TEXTS
+from pair_attraction import CANON_KINDS, CONTROL_LINE, CONTROL_TEXTS, CUT_BOOKS, book_text, by_ear, joints_beyond, linked_speech, spelled_units
 from voynich_corpus import split_prefix, tokens
-from word_edges import FUZHOU_VOWELS
+from word_edges import FUZHOU, FUZHOU_VOWELS
 
 UNIT = re.compile(r"ch|sh|e+|i*n|i+|.")
 CUTS = {"l", "r", "y"}
@@ -34,6 +36,9 @@ KNOWN_JOININGS = {
                 "k t only": lambda u: {"t": "k"}.get(u, u), "ch sh only": lambda u: {"sh": "ch"}.get(u, u),
                 "l r": lambda u: {"r": "l"}.get(u, u), "all n r l": lambda u: "l" if u in ("r", "l") or u[-1] == "n" else u}}
 RETURN_SPELLINGS = (1, 2, 4, 8)
+LEFT_OUT = 30  # commonest words
+PLACES = (400, 20)  # lines in a section, lines on a page
+KINDS = (*TEXTS, "buddhist", "dharani", "verse", "Tang poems", "star song", *CANON_KINDS)
 PLANTED_CHANGED, PLANTED_SECTION, PLANTED_LEAF = 0.35, 1200, 40  # share of changed first sounds; lines
 LINKED_SIZE, LINKED_SPELLINGS, CUT_SIGNS = 33000, (1, 2, 4), 8
 LINKED_CUTS = {"two syllables in every third word": (1, 1, 2), "two syllables in every second word": (1, 2)}
@@ -266,11 +271,11 @@ def returning(kinds, joints, same):
     return (equal - chance) / chance ** .5, equal, chance
 
 
-def joints_for(material, half=None):
-    """words as numbers for `returning`; material = (first word, second word, place, half, last sound, first sound)"""
+def joints_for(material, half=None, touching=True):
+    """words as numbers for `returning`, dealt among joints of one place, and with the same touching sounds if `touching`; material = (first word, second word, place, half, last sound, first sound)"""
     kinds = sorted({tuple(w) for a, b, *_ in material for w in (a, b)})
     number, groups = {w: k for k, w in enumerate(kinds)}, {}
-    return kinds, np.array([(number[tuple(a)], number[tuple(b)], groups.setdefault((place, last, first), len(groups)))
+    return kinds, np.array([(number[tuple(a)], number[tuple(b)], groups.setdefault((place, last, first) if touching else place, len(groups)))
                             for a, b, place, part, last, first in material if half in (None, part)]).T
 
 
@@ -289,19 +294,28 @@ def spoken_material(rows, spell, lines_together):
     return out
 
 
+def returns_row(name, by_place):
+    """equal joints found / chance for every way of holding the place: with the touching sounds held (all leaves, odd, even), and with the place alone held (all words; without the commonest, which weigh most)"""
+    common = {w for w, _ in Counter(tuple(a) for a, *_ in by_place[0]).most_common(LEFT_OUT)}
+    cells = []
+    for material in by_place:
+        rarer = [joint for joint in material if not common & {tuple(joint[0]), tuple(joint[1])}]
+        parts = [returning(*joints_for(*how), {}) for how in ((material,), (material, 1), (material, 0), (material, None, False), (rarer, None, False))]
+        cells.append(" ".join(f"{equal / chance:5.2f}" for _, equal, chance in parts))
+    print(f"{name:44}{len(material):8}{len({tuple(a) for a, *_ in material}):7}   " + "  |  ".join(cells), flush=True)
+
+
+def voynich_returns():
+    print("equal joints found / chance, section held | page held; in each: touching sounds held (all leaves, odd, even), then the place alone held (all words, without the 30 commonest)")
+    print(f"{'text':44}{'joints':>8}{'words':>7}")
+    for languages in ("AB", "A", "B"):
+        returns_row(f"Voynich {languages}", [voynich_material(place, languages) for place in (lambda t: t.I, lambda t: t.folio)])
+
+
 def returns():
     """free spelling thins the fixed pairs out, but not the ratio of equal joints, found to chance: how high is it in the Voynich and in Chinese? Page or section held, with the sounds that touch"""
     rng = random.Random(SEED)
-    print(f"{'text':44}{'joints':>8}{'words':>7}   equal joints found / chance, by leaves (odd, even): section held, page held")
-
-    def row(name, by_place):
-        cells = []
-        for material in by_place:
-            parts = [returning(*joints_for(material, half), {}) for half in (None, 1, 0)]
-            cells.append(" ".join(f"{equal / chance:.2f}" for _, equal, chance in parts))
-        print(f"{name:44}{len(material):8}{len({tuple(a) for a, *_ in material}):7}   " + "     ".join(cells), flush=True)
-    for languages in ("AB", "A", "B"):
-        row(f"Voynich {languages}", [voynich_material(place, languages) for place in (lambda t: t.I, lambda t: t.folio)])
+    voynich_returns()
     for book, size in CUT_BOOKS.items():
         for lengths in ((1,), (1, 1, 1, 1, 1, 2)):
             rows = linked_speech(book, size, lengths, rng, PLANTED_CHANGED)
@@ -309,10 +323,25 @@ def returns():
                 fixed = random.Random(SEED)
                 made = [[[spelled_units(s, amount, fixed) for s in word] for word in line] for line in rows]
                 by_place = []
-                for together in (400, 20):
+                for together in PLACES:
                     spelled = iter([s for line in made for word in line for s in word])
                     by_place.append(spoken_material(rows, lambda _, spelled=spelled: next(spelled), together))
-                row(f"{book}, {'one syllable' if len(lengths) == 1 else 'every sixth word two'}, {amount} spellings", by_place)
+                returns_row(f"{book}, {'one syllable' if len(lengths) == 1 else 'every sixth word two'}, {amount} spellings", by_place)
+
+
+def kinds_of_text():
+    """which kind of Chinese text has as little order between its words as the Voynich? One syllable a word, one spelling (the number of spellings does not matter, see returns).
+    A character without a reading stays as itself, so that no false neighbours come about"""
+    rng = random.Random(SEED)
+    sound = sound_of(FUZHOU, CANON_TWINS)
+    voynich_returns()
+    for book in KINDS:
+        text = book_text(book)[:CUT_BOOKS["黃帝內經"]]
+        words = [[sound(c) or c] for c in text]
+        name = f"{book} ({sum(sound(c) is not None for c in text) / len(text):.0%} read)"
+        for label, order in ((name, words), ("   dealt anew (control)", rng.sample(words, len(words)))):
+            rows = [order[i:i + CONTROL_LINE] for i in range(0, len(order), CONTROL_LINE)]
+            returns_row(label, [spoken_material(rows, list, together) for together in PLACES])
 
 
 def joinings():
@@ -358,6 +387,9 @@ def twice_double(syllable, rng):
 def main():
     if "--returns" in sys.argv:
         returns()
+        return
+    if "--kinds" in sys.argv:
+        kinds_of_text()
         return
     if "--joinings" in sys.argv:
         joinings()

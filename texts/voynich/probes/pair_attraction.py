@@ -28,6 +28,8 @@ SPELLINGS = (1, 2, 3, 4, 6, 8, 12)  # so many spellings of every unit, the n-th 
 FREEDOM_DEALS = 60
 FREEDOM_OUT = Path(__file__).with_name("pair_attraction_freedom.out")  # written by --freedom
 SPELLS_OUT = Path(__file__).with_name("pair_attraction_spells.out")  # written by --spells
+POEMS_OUT, POEM_BOOKS = Path(__file__).with_name("pair_attraction_poems.out"), ("Tang poems", "verse", "star song", "紅樓夢", "黃帝內經")  # written by --poems
+CANON_KINDS = {"canon spells": "", "canon spells, 不空 alone": "不空"}  # and the author
 CANON_OUT = Path(__file__).with_name("pair_attraction_canon.out")  # written by --canon
 LISTS_OUT = Path(__file__).with_name("pair_attraction_lists.out")  # written by --lists
 CUTS_OUT = Path(__file__).with_name("pair_attraction_cuts.out")  # written by --cuts
@@ -196,12 +198,26 @@ def joined_words(units, rng):
     return [units[i] + (units[i + 1] if i in start else "") for i in range(len(units)) if i in start or i - 1 not in start]
 
 
+def canon_groups(author):
+    """groups of words in the spells of the canon, each once"""
+    from across_lines import canon_spells
+    return list(dict.fromkeys(group for by, spell in canon_spells() if author in by for group in re.split("[。□]", re.sub("[² ]", "", spell))))
+
+
+def book_text(book):
+    """characters of a book, of a kind of texts from zh.wikisource (sequence_fit.GENRES), or of the spells of the canon with every group once"""
+    from sequence_fit import GENRES, HAN, genre_text
+    if book in CANON_KINDS:
+        return "".join(canon_groups(CANON_KINDS[book]))
+    return "".join(HAN.findall(genre_text(book) if book in GENRES else body(TEXTS[book])))
+
+
 def linked_speech(book, size, lengths, rng, changed=1.0):
     """a Chinese book in Fuzhou Min, `size` words in lines; every word a list of syllables, as many as drawn from `lengths`; this share of the first sounds changed after the syllable before"""
     from across_lines import sound_of
     from word_edges import FUZHOU, liaison, one_letter_initial
     sound = sound_of(FUZHOU)
-    plain = [one_letter_initial(s) for c in body(TEXTS[book]) if (s := sound(c))]
+    plain = [one_letter_initial(s) for c in book_text(book) if (s := sound(c))]
     rows, at = [], 0
     while at < len(plain) and len(rows) * CONTROL_LINE < size:
         sizes = rng.choices(lengths, k=CONTROL_LINE)
@@ -378,16 +394,27 @@ def spells():
 
 def canon():
     """the spells of the Buddhist canon (spell_corpus.py), every group of words once: fixed pairs at the full size of the Voynich; Amoghavajra (不空) alone as one hand"""
-    from across_lines import CANON_TWINS, canon_spells, sound_of
+    from across_lines import CANON_TWINS, sound_of
     from chinese_varieties import CORE
     texts = {}
     for dialect, source in CORE.items():
         sound = sound_of(source, CANON_TWINS)
         for name, author in (("canon", ""), ("  不空 alone", "不空")):
-            groups = dict.fromkeys(group for by, spell in canon_spells() if author in by for group in re.split("[。□]", re.sub("[² ]", "", spell)))
-            rows = [[sound(c) for c in group] for group in groups]
+            rows = [[sound(c) for c in group] for group in canon_groups(author)]
             texts[f"{name} {dialect}"] = [row for row in rows if len(row) > 1 and all(row)]
     beside_voynich(texts, CANON_OUT, random.Random(SEED))
+
+
+def poems():
+    """Chinese verse as the text with the least order between its words: fixed pairs of the 300 Tang poems and older verse beside Voynich stretches, one syllable a word; a novel and a medical book cut to the size of the poems"""
+    from across_lines import sound_of
+    from word_edges import FUZHOU
+    sound, size = sound_of(FUZHOU), len(book_text("Tang poems"))
+    texts = {}
+    for book in POEM_BOOKS:
+        words = [sound(c) or c for c in book_text(book)[:size]]
+        texts[book] = [words[i:i + CONTROL_LINE] for i in range(0, len(words), CONTROL_LINE)]
+    beside_voynich(texts, POEMS_OUT, random.Random(SEED))
 
 
 def beside_voynich(texts, out_file, rng):
@@ -1073,6 +1100,8 @@ if __name__ == "__main__":
         sys.exit(irregular_cuts())
     if "--whole-words" in sys.argv:
         sys.exit(whole_words())
+    if "--poems" in sys.argv:
+        sys.exit(poems())
     if "--canon" in sys.argv:
         sys.exit(canon())
     if "--spells" in sys.argv:
