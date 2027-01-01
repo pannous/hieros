@@ -470,9 +470,17 @@ Ring numbers as before, s 󿐊 = 12 assumed (place 11/12).
 - (C) With the ring numbers they add up twice: **1 + 2 = 3** (o l d) and **3 + 12 = 15** (d s y). In the star y stands beside d, and d beside o l.  
 - (C) **Inner row, after the doublings: 3 13 16 | 9 12 15.** 3 + 13 = 16, and 9 12 15 (f s y) goes up by threes. So the row is 1 5 2 4 8 (aiin) by doubling, then 3 … 9 12 15 by threes. 3 12 15 come again at the end of the second run (s d y = 12 3 15).  
 - (C) The same signs run together in the column of f66r: y f f y o d s f = 15 9 9 15 · 1 · 3 12 9.  
-- The third sign of the second run is y 󿐗 by eye (ZL leaves it open, [a:?]): same shape and same long tail as the y after d in this ring (https://pannous.com/files/voynich/second_run.png). Then the run adds up to 63 = 1 + 2 + 4 + 8 + 16 + 32, and its first half o r y t to 31 = 1 + 2 + 4 + 8 + 16. (C) Nice, but found after looking; sums of small numbers hit something easily.  
+- The third sign of the second run is y 󿐗 (user and C, 2027-01-01; ZL leaves it open, [a:?]; https://pannous.com/files/voynich/second_run_sign.png): same shape and same long tail as the y after d in this ring (https://pannous.com/files/voynich/second_run.png). Then the run adds up to 63 = 1 + 2 + 4 + 8 + 16 + 32, and its first half o r y t to 31 = 1 + 2 + 4 + 8 + 16. (C) Nice, but found after looking; sums of small numbers hit something easily.  
 - Against: o l d s y are also the commonest signs at the edges of words, so they would meet in any group of lone signs. Among small numbers a sum such as 1 + 2 = 3 is cheap. It all hangs on s = 12.  
 - The other ring pages (f67r1, f67r2, f67v, f68r, f68v, f69v) have no such rows of lone signs in their rings.  
 
 ### A measuring strip on f69r (C, by eye, 2027-01-01)  
-One field of the wheel holds no words but a strip like a ruler: groups of four or five strokes, a dot between every two groups, the groups growing towards the rim; six groups, the last one very faint. Picture: https://pannous.com/files/voynich/f69r_strokes.png. The star in the middle has six arms with a few dark bands each, and six fields. The single strokes are too faint to count surely.  
+One field of the wheel holds no words but a strip like a ruler: groups of strokes, a dot between every two groups, the groups growing wider towards the rim. Picture: https://pannous.com/files/voynich/f69r_strokes.png. The star in the middle has six arms with a few dark bands each, and six fields.  
+- Enlarged (https://pannous.com/files/voynich/f69r_strip_large.png, strip_g45.png), from the middle outwards: **4 · 4 · 4 · 5 · 5 · ?** strokes; the sixth group is too faint, and a dot stands after it as well. Five groups give 22.  
+- (U) Six groups, six star arms, six star fields: the strip may belong to the star. No number on the page says so.  
+
+### The other three looks (C, by eye, 2027-01-01, user's choice)  
+- **Sixth sign of the star:** a small c joined to a sign with a closed loop above and an open foot, e 󿐆 + d 󿐉 or g 󿐋, as the user has it in voynich.md. It is none of the special ring signs @169 󿑩, @170 󿑪, @171 󿑫, @172 󿑀, so it has no ring number.  
+- **Words:** nothing. Ring 4 has okeeod 󿐔󿐢󿐆󿐆󿐔󿐉 after o d; f69r has okeodar, okeeos, okeos, okeeo, but f69v has okeod three times as well: these words belong to all the sky wheels.  
+- **f66r column:** no doubling row, but many threes: y15 . s12 . y15 d3 . f9 . x6 . d3 . y15 f9 f9 y15 . d3 s12 f9 … x6 … x6 p9 d3: 18 of its about 33 numbers are 3, 6, 9, 12 or 15. Half of that is y, d and s, which are common anyway; f and x are rare in the text, so they count more.  
+- **f49v and f76r columns:** neither step. f76r s d q s o l k r s = 12 3 17 12 1 2 7 4 12.  
