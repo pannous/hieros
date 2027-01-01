@@ -31,7 +31,7 @@ Labels clockwise from half past nine. Tubes on one row stand opposite each other
 | 9 | grey | otody 󿐔󿐣󿐔󿐉󿐗 | 23 | okey d/g 󿐔󿐢󿐆󿐗 󿐉 |  
 | 10 | blue | okeal/okeol 󿐔󿐢󿐆󿐐󿐚 | 24 | okeod 󿐔󿐢󿐆󿐔󿐉 |  
 | 11 | grey | okeod 󿐔󿐢󿐆󿐔󿐉 | 25 | okodchy 󿐔󿐢󿐔󿐉󿐌󿐏󿐗 |  
-| 12 | blue | oteeys 󿐔󿐣󿐆󿐆󿐗󿐊 | 26 | okeod 󿐔󿐢󿐆󿐔󿐉y 󿐔󿐢󿐆󿐔󿐉󿐗 |  
+| 12 | blue | oteeys 󿐔󿐣󿐆󿐆󿐗󿐊 | 26 | okeody 󿐔󿐢󿐆󿐔󿐉󿐗 |  
 | 13 | grey | oteol 󿐔󿐣󿐆󿐔󿐚 | 27 | okcheys/r 󿐔󿐢󿐌󿐏󿐆󿐗󿐊 |  
 | 14 | blue | ykeydy 󿐗󿐢󿐆󿐗󿐉󿐗 | 28 | oar alys 󿐔󿐐󿐃 󿐐󿐚󿐗󿐊 |  
 
@@ -157,7 +157,7 @@ Clm 826 is read by us from the picture, doubtful ones with ?. Ibn Ezra is the pr
 ## Open leads  
 - Picture of Paris all. 106 fol. 175v: count the towers and see the colours. Gallica refuses our downloads.  
 - Michael Scot c. 1392, p. 99r: picture did not load at the Warburg site.  
-- Station names in Hartlieb's own text: [Cpg 6](https://digi.ub.uni-heidelberg.de/diglit/cpg6), Wolfenbüttel 29.14 fol. 1r.  
+- Station names in Hartlieb's own text: [Cpg 6](https://digi.ub.uni-heidelberg.de/diglit/cpg6), Wolfenbüttel 29.14 fol. 1r.   The Heidelberg site now asks scripts to prove they are human; open it by hand.  
 - Oxford Ashmole 1522 and Paris lat. 7443: drawings of the 28 (E).  
 - London Add. 25435: a turning wheel 1–28 in the cover of a lot book (KdiH).  
 - A Czech or Moravian book with stations marked mild, dry, wet, fol. 58v–59r (E, chapter on the Czech lands, Brepols, M.SA-EB.5.122640).  
