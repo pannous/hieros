@@ -278,6 +278,26 @@ The first running Chinese text found in which the writer notes the first sounds 
 - Against it, from before (theories/fuzhou_first_sounds.md): with the line start as the plain form, three kinds of ending hold only 56 % (A) and 72 % (B) of the Voynich joints.  
 - Limits: a modern primer, small, one dialect; the primer repeats its phrases because it teaches them; whether an old writer would note such changes is open.  
 
+### Groups of four spellings in the Voynich: there to see, but joining them brings no pairs back (user's choice "look for groups of four", 2027-01-01)  
+Two choices of two make four: k or t, ch or sh, one or two e, one or two i. None of them depends much on the neighbours (minimal_pairs.out).  
+
+| choice | words, running text |  
+|---|---|  
+| front mark off: k or t, one or two i | okaiin 󿐔󿐢󿐐󿐀󿐀󿐁 204 otaiin 󿐔󿐣󿐐󿐀󿐀󿐁 141 okain 󿐔󿐢󿐐󿐀󿐁 136 otain 󿐔󿐣󿐐󿐀󿐁 94 / qokain 󿐝󿐔󿐢󿐐󿐀󿐁 279 qokaiin 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 265 qotaiin 󿐝󿐔󿐣󿐐󿐀󿐀󿐁 79 qotain 󿐝󿐔󿐣󿐐󿐀󿐁 60 |  
+| ch or sh, one or two e | chedy 󿐌󿐏󿐆󿐉󿐗 494 shedy 󿐊󿐏󿐆󿐉󿐗 425 sheedy 󿐊󿐏󿐆󿐆󿐉󿐗 82 cheedy 󿐌󿐏󿐆󿐆󿐉󿐗 57 |  
+| the same | chey 󿐌󿐏󿐆󿐗 337 shey 󿐊󿐏󿐆󿐗 269 cheey 󿐌󿐏󿐆󿐆󿐗 176 sheey 󿐊󿐏󿐆󿐆󿐗 144 |  
+| the same | cheol 󿐌󿐏󿐆󿐔󿐚 165 sheol 󿐊󿐏󿐆󿐔󿐚 104 sheeol 󿐊󿐏󿐆󿐆󿐔󿐚 13 cheeol 󿐌󿐏󿐆󿐆󿐔󿐚 9 |  
+| ch or sh, k or t | chckhy 󿐌󿐏󿐌󿐢󿐏󿐗 136 chcthy 󿐌󿐏󿐌󿐣󿐏󿐗 79 shckhy 󿐊󿐏󿐌󿐢󿐏󿐗 59 shcthy 󿐊󿐏󿐌󿐣󿐏󿐗 32 |  
+| k or t, one or two e | qokeedy 󿐝󿐔󿐢󿐆󿐆󿐉󿐗 307 qokedy 󿐝󿐔󿐢󿐆󿐉󿐗 276 qotedy 󿐝󿐔󿐣󿐆󿐉󿐗 87 qoteedy 󿐝󿐔󿐣󿐆󿐆󿐉󿐗 76 / otedy 󿐔󿐣󿐆󿐉󿐗 140 okedy 󿐔󿐢󿐆󿐉󿐗 109 okeedy 󿐔󿐢󿐆󿐆󿐉󿐗 105 oteedy 󿐔󿐣󿐆󿐆󿐉󿐗 90 |  
+| k or t, one or two e | qokeey 󿐝󿐔󿐢󿐆󿐆󿐗 303 qokey 󿐝󿐔󿐢󿐆󿐗 108 qoteey 󿐝󿐔󿐣󿐆󿐆󿐗 43 qotey 󿐝󿐔󿐣󿐆󿐗 23 |  
+| only two | daiin 󿐉󿐐󿐀󿐀󿐁 817 dain 󿐉󿐐󿐀󿐁 211 / chol 󿐌󿐏󿐔󿐚 379 shol 󿐊󿐏󿐔󿐚 179 / chor 󿐌󿐏󿐔󿐃 208 shor 󿐊󿐏󿐔󿐃 95 |  
+| only one | ol 󿐔󿐚 532 / or 󿐔󿐃 366 / ar 󿐐󿐃 331 / dar 󿐉󿐐󿐃 286 / al 󿐐󿐚 216 / dal 󿐉󿐐󿐚 214 |  
+
+- (C) Words with a tall sign have 6 to 16 spellings in real use, counted by weight and with the front marks qo- o- y-; words without one have 1 to 4. Over all words 2.9. 34,956 words: 7,058 written forms, 4,572 after joining.  
+- (C) The model says: join the right spellings and the returning pairs come back, in 黃帝內經 from 16 to 157. In the Voynich the same joining (k t, ch sh, e ee, i ii, front marks) gives 12 instead of 10 (theories/expected_pairs.md, "spelled loosely"). So **these** groups are not the spellings of one syllable, or the text has no returning pairs at all.  
+- (C) The commonest short words (ol, or, ar, al, dar, dal) have no such group: one spelling only. In the model every syllable varies.  
+- (U) Left: groups made by other signs, above all the endings (-l -r -n -y), which decide the joining and were not joined in that test.  
+
 ### A second writer of the same dialect does not link (user's choice "more spoken Min texts", 2027-01-01, same probe and .out)  
 Five pieces on the seasons and a farewell on 攀講馬祖 (https://voiceofmatsu.com/dong-zhi/ and 霜降, 寒露, 秋分, 老艄你去點所囉？), prose and sayings in the same Latin spelling: 1,549 syllables, 1,294 joints.  
 

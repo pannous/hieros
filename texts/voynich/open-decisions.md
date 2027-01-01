@@ -26,6 +26,6 @@ User's choice 2027-01-01, 11:00, in this order:
 2. the link as loose as in real Matsu speech, close sounds with one sign: done, one setting fits link, pairs and word counts; the inside of the word is still too hard to guess  
 3. more spoken Min texts with the changed sounds written: done, one more writer (essays, 1,549 syllables) who does not link, 8 against 109; no longer text found  
 User's choice 2027-01-01, noon, in this order (belief 'written down by ear' added):  
-1. look for groups of about four Voynich words that could be spellings of one syllable, written out with glyphs before any test  
+1. look for groups of about four Voynich words that could be spellings of one syllable, written out with glyphs before any test: done, groups of four are there, but joining them brings no pairs back (12 instead of 10)  
 2. real letters for the spellings instead of numbers: does the inside of the word become easy?  
 3. old Chinese written down from hearing: how many spellings does a syllable get?  
