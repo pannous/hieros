@@ -257,6 +257,27 @@ Old songs whose singing sounds were written down among the words (聲辭合寫),
 - (U) Only if the text is Chinese: written filler sounds of this kind do not explain the Voynich. A filler that changes with its neighbour, as 啊 = ya, wa, na, is another matter (next section).  
 - Limits: very short, one small piece only; songs of Han to Song times read with much later sounds, so a link of their own day could be hidden. 玉音法事, the Taoist hymn book with filler sounds in its notation, is online only without the sung part.  
 
+## Min as it is spoken, written down with its changed sounds: linked nearly like Currier A, but the pairs return (user's choice "linked speech written down", 2027-01-01, probes/across_lines.py --spoken → across_lines_spoken.out)  
+
+The first running Chinese text found in which the writer notes the first sounds as they change after the syllable before: 200 everyday sentences of Matsu (Fuzhou Min) in Latin letters, 馬祖福州話口語速成, 2013 (https://www.matsu.idv.tw/attach/matsu-0f814d64e33fe2b91a8b09ca596a22d7.pdf). 1,778 syllables, 400 different, 1,513 joints. Tones left out.  
+
+- 好食其乇啦: hǒ **l**ieh **l**ǐ nóh la. Alone: hǒ **s**ieh **k**ǐ …; the vowel before turns s into l.  
+- 暝菜野厚: mǎng **j**ǎi ia hiâu. Alone: … **tsh**ǎi; here ng turns tsh into j.  
+- 儂客: noěyng **ng**áh (the book's own example). Alone: **kh**áh; after ng a kh becomes ng.  
+
+| about 1,500 joints | link (pairs once) | pairs that return 5 times or more |  
+|---|---|---|  
+| Matsu as spoken | **107** | 18 |  
+| the same sentences in dictionary sounds | -13 | 19 |  
+| Currier A | **129** (103 to 158) | 2.3 |  
+| Currier B | **226** (185 to 293) | 2.1 |  
+
+- (C) The change of sound alone makes the link: the same sentences have none without it. It runs through the phrase (joints 1 to 5: 390 125 116 100 223) and stands between ordinary syllables, not inside double sounds as in the spells.  
+- (C) The returning pairs are not touched by it: 18 or 19, as in any Chinese, against 2 in the Voynich.  
+- (U) Only if the text is Chinese: speech written as it is heard explains the joints of Currier A in strength, about half of Currier B. It does not explain why no pair returns; that is step 4.  
+- Against it, from before (theories/fuzhou_first_sounds.md): with the line start as the plain form, three kinds of ending hold only 56 % (A) and 72 % (B) of the Voynich joints.  
+- Limits: a modern primer, small, one dialect; the primer repeats its phrases because it teaches them; whether an old writer would note such changes is open.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

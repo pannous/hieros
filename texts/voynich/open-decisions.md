@@ -18,6 +18,6 @@
 ## User's choice 2027-01-01, morning popup: all four, in this order  
 1. fetch more spells: done, 8,545 spells (theories/linked_syllables.md)  
 2. Chinese chant or song texts that write filler sounds between the words: done, no link, fillers are fixed phrases (theories/linked_syllables.md)  
-3. Min or Fuzhou texts in Latin letters that write the changed sounds as spoken  
+3. Min or Fuzhou texts in Latin letters that write the changed sounds as spoken: done, 200 sentences of Matsu link like Currier A (107 against 129), but 18 pairs return (theories/linked_syllables.md)  
 4. what kind of writing removes the returning pairs but keeps one joining rule  
 Not answered: should the belief 'foreign words in Chinese syllables or linked speech' change? The spells speak against the first half now.  

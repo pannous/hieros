@@ -15,7 +15,8 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--strays": the few joints that break the rules, with their words, places and pages, to be read by eye.
 "--canon": the same for the 8,545 spells of the Buddhist canon: link inside double sounds, side by side, over gaps, over group ends.
 "--fillers": old Chinese songs with their filler sounds written in: do they link, do their pairs return?
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks|--strays|--canon|--fillers] > across_lines[_verse|_once|...].out"""
+"--spoken": Min of Matsu written as it is spoken, with the changed first sounds: how strong is the link, do pairs return?
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks|--strays|--canon|--fillers|--spoken] > across_lines[_verse|_once|...].out"""
 import html
 import random
 import re
@@ -55,6 +56,8 @@ BREAK_FLOOR, PLACES_SHOWN = 25, 7  # expected joints an avoided start needs; joi
 CANON, CANON_SIZE = Path(__file__).parent / "data" / "dharani_cbeta" / "spells.tsv", 1900
 CANON_TWINS = dict(zip("嚩嚕儞抳隷曩鉢吒誐拏毘謨弭哆攞覩訶㘑㗚囕娜埵唎囉蘖抧", "縛魯你尼隸囊缽咤我拿毗模米多羅睹呵隸栗覽那朵利羅糵支"))  # spell characters = a plain one with a mark
 SONGS = Path(__file__).parent / "data" / "chant" / "china_songs"  # 樂府詩集 54 and 19, zh.wikisource raw pages, fetched 2027-01-01
+PRIMER = Path(__file__).parent / "data" / "matsu" / "primer.txt"  # 馬祖福州話口語速成, 2013, www.matsu.idv.tw, pdftotext -layout
+PRIMER_LETTERS = {"tsh": "C", "ts": "Z", "ph": "P", "th": "T", "kh": "K", "ng": "ŋ"}
 BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
 VERSE_DEALS, SAMPLES = 50, 20
 PROSE_LINE = {"Latin": 6, "German": 7, "Sanskrit": 5}  # words, as long as the verse lines
@@ -550,6 +553,18 @@ def filler_songs():
     return [run for row in rows for run in re.findall("[㐀-鿿]+", re.sub(r"-\{(.*?)\}-", r"\1", row))]
 
 
+def pieces(lines, size, rng):
+    """link of pieces with as many neighbours, every pair once: mean [lowest highest]; pairs that return 5 times; share of the commonest word"""
+    joints, out = [pair for line in lines for pair in zip(line, line[1:])], []
+    for _ in range(SAMPLES):
+        at = rng.randrange(max(len(joints) - size, 1))
+        piece = joints[at:at + size]
+        out.append((tie([[(a[-1], b[0]) for a, b in sorted(set(piece))]], rng), sum(n >= 5 for n in Counter(piece).values()),
+                    Counter(a for a, _ in piece).most_common(1)[0][1] / len(piece)))
+    links, returning, top = zip(*out)
+    return f"link {sum(links) / SAMPLES:5.0f} [{min(links):4.0f} {max(links):4.0f}]  returning pairs {sum(returning) / SAMPLES:4.1f}  commonest {sum(top) / SAMPLES:4.0%}"
+
+
 def fillers():
     """songs with written filler sounds: which characters fill, which pairs return, how strong is the link? Verse and Voynich in pieces of the same size"""
     from chinese_varieties import CORE
@@ -561,27 +576,67 @@ def fillers():
     print("commonest: " + " ".join(f"{c} {n / signs.total():.1%}" for c, n in signs.most_common(12)))
     print("pairs at least 5 times (chance): " + ", ".join(f"{p} {n} ({signs[p[0]] * signs[p[1]] / signs.total():.1f})" for p, n in pairs.most_common() if n >= 5))
 
-    def pieces(lines, size):
-        """link of pieces with as many neighbours, every pair once: mean [lowest highest]; pairs that return 5 times; share of the commonest word"""
-        joints, out = [pair for line in lines for pair in zip(line, line[1:])], []
-        for _ in range(SAMPLES):
-            at = rng.randrange(max(len(joints) - size, 1))
-            piece = joints[at:at + size]
-            out.append((tie([[(a[-1], b[0]) for a, b in sorted(set(piece))]], rng), sum(n >= 5 for n in Counter(piece).values()),
-                        Counter(a for a, _ in piece).most_common(1)[0][1] / len(piece)))
-        links, returning, top = zip(*out)
-        return f"link {sum(links) / SAMPLES:5.0f} [{min(links):4.0f} {max(links):4.0f}]  returning pairs {sum(returning) / SAMPLES:4.1f}  commonest {sum(top) / SAMPLES:4.0%}"
     size = pairs.total()
     verse = {name.split(", ")[1]: rows for name, rows in chinese() if "verse" in name}
     for dialect, source in CORE.items():
         sound = sound_of(source)
         heard = [[s for s in map(sound, song) if s] for song in songs]
-        print(f"{dialect:24} songs: {pieces(heard, size)}   verse: {pieces(verse[dialect.split(', ')[0]], size)}")
+        print(f"{dialect:24} songs: {pieces(heard, size, rng)}   verse: {pieces(verse[dialect.split(', ')[0]], size, rng)}")
     for name, lines in voynich().items():
-        print(f"{name:24} {pieces(lines, size)}")
+        print(f"{name:24} {pieces(lines, size, rng)}")
+
+
+def primer_sentences():
+    """the 200 everyday sentences of the Matsu primer: (Chinese, syllables as spoken, one letter for first and last sound, 0 = none; split at , ? ! .)"""
+    text = PRIMER.read_text(encoding="utf8").split("第四章 常用句型\n")[1]
+    text = re.sub(r"\n *\d+\n|Print to PDF.*\n|\f", "\n", text)
+    for number, entry in re.findall(r"\n *(\d+)\. ((?:.*\n)+?) *-{20}", text):
+        rows = [row.strip() for row in entry.splitlines() if row.strip()]
+        spoken = " ".join(row for row in rows[1:] if not re.search("[㐀-鿿]", row))
+        phrases = re.split(r"[,.?!;:，。？！、﹑]+", unicodedata.normalize("NFD", spoken.lower()))
+        yield rows[0], spoken, [[spelled for word in phrase.split() if (spelled := one_letter_edges(word))] for phrase in phrases if phrase.strip()]
+
+
+def one_letter_edges(syllable):
+    plain = re.sub(r"[^a-z]", "", syllable)
+    parts = re.fullmatch(r"(tsh|ts|ph|th|kh|ng|[ptkhbmnljsw]|)([aeiouy]+)(ng|h|)", plain)
+    if not parts:
+        return print("not a syllable:", syllable) if plain else None
+    first, vowels, last = parts.groups()
+    return PRIMER_LETTERS.get(first, first or "0") + vowels + PRIMER_LETTERS.get(last, last)
+
+
+def spoken():
+    """Min as it is spoken on Matsu, written with the changed first sounds: link, returning pairs, and place in the phrase, beside Voynich pieces of the same size"""
+    from word_edges import FUZHOU, one_letter_initial, voynich
+    rng = random.Random(SEED)
+    sentences = list(primer_sentences())
+    phrases = [phrase for _, _, parts in sentences for phrase in parts]
+    joints = [pair for phrase in phrases for pair in zip(phrase, phrase[1:])]
+    print(f"{len(sentences)} sentences, {len(phrases)} phrases, {sum(map(len, phrases))} syllables, {len({w for p in phrases for w in p})} different, {len(joints)} joints")
+    print("returning pairs: " + ", ".join(f"{a} {b} {n}" for (a, b), n in Counter(joints).most_common(20)))
+    print(f"{'Matsu, spoken':24} {pieces(phrases, len(joints), rng)}")
+    sound = sound_of(FUZHOU)
+    plain = [[one_letter_initial(sound(c)) for c in run] for text, _, _ in sentences for part in re.findall("[㐀-鿿]+", text) for run in re.findall(r"[^ ]+", "".join(c if sound(c) else " " for c in part))]
+    print(f"{'same, dictionary sounds':24} {pieces(plain, len(joints), rng)}   ({sum(map(len, plain))} characters with a reading)")
+    for name, lines in voynich().items():
+        print(f"{name:24} {pieces(lines, len(joints), rng)}")
+    for place in range(5):
+        block = [(p[place][-1], p[place + 1][0]) for p in phrases if len(p) > place + 1]
+        print(f"joint {place + 1} of the phrase: {len(block)} joints, link {tie([block], rng):.0f}")
+    kinds = {"vowel": "aeiouy", "ŋ": "ŋ", "h": "h"}
+    starts = [c for c, _ in Counter(b[0] for _, b in joints).most_common()]
+    totals = Counter(b[0] for _, b in joints)
+    print("found / chance, by ending and next start\n" + " " * 8 + "".join(f"{c:>6}" for c in starts))
+    for kind, letters in kinds.items():
+        found = Counter(b[0] for a, b in joints if a[-1] in letters)
+        print(f"{kind:8}" + "".join(f"{found[c] * len(joints) / totals[c] / found.total():6.2f}" for c in starts))
+    print("\nsentences\n" + "\n".join(f"{chinese_text}\n    {latin}" for chinese_text, latin, _ in sentences[:20]))
 
 
 def main():
+    if "--spoken" in sys.argv:
+        return spoken()
     if "--fillers" in sys.argv:
         return fillers()
     if "--canon" in sys.argv:
