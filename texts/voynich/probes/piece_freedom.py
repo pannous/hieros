@@ -11,10 +11,14 @@ import random
 import re
 import sys
 from collections import Counter, defaultdict
+from itertools import combinations
 from pathlib import Path
 
-from pair_attraction import CONTROL_TEXTS, by_ear, joints_beyond, linked_speech, spelled_units
+import numpy as np
+
+from pair_attraction import CONTROL_TEXTS, CUT_BOOKS, by_ear, joints_beyond, linked_speech, spelled_units
 from voynich_corpus import split_prefix, tokens
+from word_edges import FUZHOU_VOWELS
 
 UNIT = re.compile(r"ch|sh|e+|i*n|i+|.")
 CUTS = {"l", "r", "y"}
@@ -23,6 +27,14 @@ VOWEL_GROUP = re.compile(r"[aeiouyæœ]+")
 ROUNDS = 50
 SEED = 17
 CUT_SAMPLE, CUT_DEALS = 10000, 60
+JOINED_SIGNS, JOIN_STEPS = 24, 12
+KNOWN_JOININGS = {
+    "Chinese": {"planted, undone": lambda u: u.strip("':")},
+    "Voynich": {"k t ch sh e i": lambda u: {"t": "k", "sh": "ch"}.get(u, re.sub(r"(e|i)+", r"\1", u)),
+                "k t only": lambda u: {"t": "k"}.get(u, u), "ch sh only": lambda u: {"sh": "ch"}.get(u, u),
+                "l r": lambda u: {"r": "l"}.get(u, u), "all n r l": lambda u: "l" if u in ("r", "l") or u[-1] == "n" else u}}
+RETURN_SPELLINGS = (1, 2, 4, 8)
+PLANTED_CHANGED, PLANTED_SECTION, PLANTED_LEAF = 0.35, 1200, 40  # share of changed first sounds; lines
 LINKED_SIZE, LINKED_SPELLINGS, CUT_SIGNS = 33000, (1, 2, 4), 8
 LINKED_CUTS = {"two syllables in every third word": (1, 1, 2), "two syllables in every second word": (1, 2)}
 LATIN_ENDINGS = sorted("a ae am arum as is us i o um orum os em e es ibus it at et unt ant ent".split(), key=len, reverse=True)
@@ -234,7 +246,122 @@ def against_chinese():
             print(f"{'':10}bound pairs, {label}: {len(bound)} (chance {chance:.1f}), {sum(r[2] - r[3] for r in bound) / len(sample):.1%} of all; " + "  ".join(f"{a}+{b} {n}/{e:.1f}" for _, (a, b), n, e in bound[:12]))
 
 
+def returning(kinds, joints, same):
+    """do pairs return more often than the joining rules let them when the signs in `same` are read as one? joints = (first word, second word, group) as numbers.
+    Pairs of equal joints, found and by chance (every group dealt by itself), and the surplus in deviations; a word beside itself is left out"""
+    merged = np.unique(["".join(same.get(u, u) for u in word) for word in kinds], return_inverse=True)[1]
+    first, second, group = merged[joints[0]], merged[joints[1]], joints[2]
+    _, found = np.unique((first * len(kinds) + second)[first != second], return_counts=True)
+    shape, size = (group.max() + 1, merged.max() + 1), np.maximum(np.bincount(group), 1)
+    ahead, after = (np.bincount(group * shape[1] + side, minlength=shape[0] * shape[1]).reshape(shape).astype(np.float32) for side in (first, second))
+    def across_groups(a, b):  # the two joints in different groups, then in one group, where a word is dealt only once
+        share = a / size[:, None]
+        every = ((share @ a.T) * (b @ (b / size[:, None]).T)).sum() - ((share * b).sum(0) ** 2).sum()
+        apart = ((a * a).sum(1) * (b * b).sum(1) - ((a * b) ** 2).sum(1)) / size ** 2
+        twice = a * (a - 1), b * (b - 1)
+        within = (twice[0].sum(1) * twice[1].sum(1) - (twice[0] * twice[1]).sum(1)) / np.maximum(size * (size - 1), 1)
+        return every - apart.sum() + within.sum()
+    chance = across_groups(ahead, after) / 2
+    equal = (found * (found - 1)).sum() / 2
+    return (equal - chance) / chance ** .5, equal, chance
+
+
+def joints_for(material, half=None):
+    """words as numbers for `returning`; material = (first word, second word, place, half, last sound, first sound)"""
+    kinds = sorted({tuple(w) for a, b, *_ in material for w in (a, b)})
+    number, groups = {w: k for k, w in enumerate(kinds)}, {}
+    return kinds, np.array([(number[tuple(a)], number[tuple(b)], groups.setdefault((place, last, first), len(groups)))
+                            for a, b, place, part, last, first in material if half in (None, part)]).T
+
+
+def voynich_material(place, languages="AB"):
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    return [(units := UNIT.findall(a.word), after := UNIT.findall(b.word), place(a), int("".join(re.findall(r"\d", a.folio)) or 0) % 2, units[-1], after[0])
+            for a, b in zip(toks, toks[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap and a.L in languages]
+
+
+def spoken_material(rows, spell, lines_together):
+    """lines of Chinese words, every syllable through `spell`; the spelling never changes the sounds that touch"""
+    out = []
+    for k, row in enumerate(rows):
+        written = [[u for syllable in word for u in spell(syllable)] for word in row]
+        out += [(a, b, k // lines_together, k // PLANTED_LEAF % 2, x[-1][-1], y[0][0]) for a, b, x, y in zip(written, written[1:], row, row[1:])]
+    return out
+
+
+def returns():
+    """free spelling thins the fixed pairs out, but not the ratio of equal joints, found to chance: how high is it in the Voynich and in Chinese? Page or section held, with the sounds that touch"""
+    rng = random.Random(SEED)
+    print(f"{'text':44}{'joints':>8}{'words':>7}   equal joints found / chance, by leaves (odd, even): section held, page held")
+
+    def row(name, by_place):
+        cells = []
+        for material in by_place:
+            parts = [returning(*joints_for(material, half), {}) for half in (None, 1, 0)]
+            cells.append(" ".join(f"{equal / chance:.2f}" for _, equal, chance in parts))
+        print(f"{name:44}{len(material):8}{len({tuple(a) for a, *_ in material}):7}   " + "     ".join(cells), flush=True)
+    for languages in ("AB", "A", "B"):
+        row(f"Voynich {languages}", [voynich_material(place, languages) for place in (lambda t: t.I, lambda t: t.folio)])
+    for book, size in CUT_BOOKS.items():
+        for lengths in ((1,), (1, 1, 1, 1, 1, 2)):
+            rows = linked_speech(book, size, lengths, rng, PLANTED_CHANGED)
+            for amount in RETURN_SPELLINGS:
+                fixed = random.Random(SEED)
+                made = [[[spelled_units(s, amount, fixed) for s in word] for word in line] for line in rows]
+                by_place = []
+                for together in (400, 20):
+                    spelled = iter([s for line in made for word in line for s in word])
+                    by_place.append(spoken_material(rows, lambda _, spelled=spelled: next(spelled), together))
+                row(f"{book}, {'one syllable' if len(lengths) == 1 else 'every sixth word two'}, {amount} spellings", by_place)
+
+
+def joinings():
+    """which signs must be read as one (or not at all) so that the returning pairs come back? Learnt step by step on the odd leaves, judged on the even ones; Chinese with two double spellings planted shows whether the search finds them"""
+    rng = random.Random(SEED)
+    rows = linked_speech("黃帝內經", LINKED_SIZE, (1, 1, 1, 1, 1, 2), rng, PLANTED_CHANGED)
+    materials = {"Chinese, every syllable in four spellings (marks ' and :)": spoken_material(rows, lambda syllable: twice_double(syllable, rng), PLANTED_SECTION),
+                 "Voynich": voynich_material(lambda t: t.I)}
+    for name, material in materials.items():
+        kinds, joints = joints_for(material)
+        half_of = np.array([part for _, _, _, part, *_ in material])
+        halves = [joints[:, half_of == half] for half in (1, 0)]
+        common = [u for u, n in Counter(u for a, _, *_ in material for u in a).most_common(JOINED_SIGNS)]
+        def show(step, same):
+            learnt, judged = (returning(kinds, half, same) for half in halves)
+            left = len({"".join(same.get(u, u) for u in w) for w in kinds})
+            print(f"  {step:18} learnt {learnt[0]:6.1f}   judged {judged[0]:6.1f} (equal joints {judged[1]:.0f}, {judged[1] / judged[2]:.2f} times chance)   {left} different words", flush=True)
+            return learnt[0]
+        print(f"\n{name}: {len(kinds)} different words, {halves[0].shape[1]} joints learnt, {halves[1].shape[1]} judged; surplus in deviations")
+        same, best = {}, show("as written", {})
+        for label, known in KNOWN_JOININGS[name[:7]].items():
+            show(label, {u: known(u) for w in kinds for u in w})
+        for _ in range(JOIN_STEPS):
+            tried = []
+            for a, b in combinations(["", *common], 2):
+                left, right = same.get(a, a), same.get(b, b)
+                if left != right:
+                    new = {u: left if same.get(u, u) == right else same.get(u, u) for u in {*same, a, b, right}}
+                    tried.append((returning(kinds, halves[0], new)[0], a, b, new))
+            gain, a, b, new = max(tried, key=lambda t: t[0])
+            if gain <= best:
+                break
+            best, same = gain, new
+            show(f"+ {a or 'nothing'} = {b}", same)
+
+
+def twice_double(syllable, rng):
+    """letters of a syllable, its first one with or without the mark ', its last vowel with or without the mark :"""
+    vowel = max((i for i, c in enumerate(syllable) if c in FUZHOU_VOWELS), default=len(syllable) - 1)
+    return [c + ("'" if i == 0 and rng.random() < .5 else "") + (":" if i == vowel and rng.random() < .5 else "") for i, c in enumerate(syllable)]
+
+
 def main():
+    if "--returns" in sys.argv:
+        returns()
+        return
+    if "--joinings" in sys.argv:
+        joinings()
+        return
     if "--linked" in sys.argv:
         linked_cuts()
         return

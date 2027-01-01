@@ -370,6 +370,23 @@ Example (the number marks the spelling, Z = ts, C = tsh): sɛi2ʔ Zai0 uo0ŋta0 
 - (U) Likely only if the text is Chinese: written by ear, syllable by syllable, mostly one syllable a word, each in about four spellings, the next first sound now and then written as it changes.  
 - Limits: four settings for five numbers, so a good fit alone proves little. The spellings are numbers put on the vowel, picked by chance; a real writer would need real letters for them, and the Voynich signs must still show such groups of four. The single-syllable reading with up to 12 spellings was weakened (weakened_ideas.md) for too few words that occur once; the sixth of double words mends that.  
 
+### Free spelling cannot be the reason for the missing pairs (2027-01-01, probes/piece_freedom.py --returns → piece_freedom_returns.out)  
+Counting fixed pairs is unfair to free spelling: every pair is split over many written forms until none is frequent enough to be seen. A fairer count: take two joints of the same page or section; how often are they the same two words, against chance with the touching sounds held? If the scribe picks the spelling by chance, real and chance matches shrink alike, so **this number stays the same however many spellings there are**.  
+
+| equal joints, found / chance | section held | page held |  
+|---|---|---|  
+| **Voynich** | **1.21** | **1.13** |  
+| Currier A / B | 1.25 / 1.18 | 1.14 / 1.12 |  
+| 黃帝內經, 1, 2, 4, 8 spellings a syllable | 1.95, 1.93, 1.93, 1.89 | 1.42, 1.41, 1.41, 1.38 |  
+| the same, every sixth word two syllables | 1.94, 1.95, 1.93, 1.95 | 1.41, 1.41, 1.41, 1.40 |  
+| 傷寒論, 1, 2, 4, 8 spellings | 2.06, 2.03, 2.01, 1.99 | 1.52, 1.51, 1.49, 1.50 |  
+
+Odd and even leaves agree (Voynich 1.16 and 1.24).  
+
+- (C) The order between Voynich words is weak in itself, not hidden by free spelling. Above chance the Chinese books have four to five times as much (0.9 to 1.1 against 0.2).  
+- (C) So the setting with four spellings hit the 10 pairs only because it splits them too finely to be seen. Its fit of link and word counts stays, its explanation of the pairs falls.  
+- Limits: two medical books, one dialect, the spelling picked by chance for every syllable. A text with little order between its words by nature is not ruled out.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

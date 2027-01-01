@@ -1,0 +1,20 @@
+text                                          joints  words   equal joints found / chance, by leaves (odd, even): section held, page held
+Voynich AB                                     29632   5769   1.21 1.16 1.24     1.13 1.11 1.13
+Voynich A                                       9190   2616   1.25 1.17 1.28     1.14 1.17 1.10
+Voynich B                                      20442   4102   1.18 1.11 1.23     1.12 1.08 1.15
+黃帝內經, one syllable, 1 spellings                29336    585   1.95 1.84 1.96     1.42 1.38 1.45
+黃帝內經, one syllable, 2 spellings                29336   1072   1.93 1.82 1.94     1.41 1.37 1.46
+黃帝內經, one syllable, 4 spellings                29336   1895   1.93 1.86 1.92     1.41 1.38 1.43
+黃帝內經, one syllable, 8 spellings                29336   3210   1.89 1.77 1.86     1.38 1.32 1.42
+黃帝內經, every sixth word two, 1 spellings        29336   4477   1.94 1.91 1.88     1.41 1.40 1.40
+黃帝內經, every sixth word two, 2 spellings        29336   5557   1.95 1.90 1.89     1.41 1.40 1.41
+黃帝內經, every sixth word two, 4 spellings        29336   6610   1.93 1.91 1.82     1.41 1.42 1.39
+黃帝內經, every sixth word two, 8 spellings        29336   7965   1.95 1.84 1.86     1.40 1.35 1.39
+傷寒論, one syllable, 1 spellings                 13336    539   2.06 1.98 2.07     1.52 1.52 1.53
+傷寒論, one syllable, 2 spellings                 13336    952   2.03 1.94 2.06     1.51 1.51 1.51
+傷寒論, one syllable, 4 spellings                 13336   1600   2.01 1.95 2.05     1.49 1.55 1.45
+傷寒論, one syllable, 8 spellings                 13336   2522   1.99 1.98 1.98     1.50 1.53 1.54
+傷寒論, every sixth word two, 1 spellings         13336   2323   2.14 2.12 2.09     1.55 1.54 1.56
+傷寒論, every sixth word two, 2 spellings         13336   2950   2.15 2.11 2.11     1.55 1.54 1.56
+傷寒論, every sixth word two, 4 spellings         13336   3657   2.09 2.02 2.04     1.55 1.52 1.55
+傷寒論, every sixth word two, 8 spellings         13336   4499   1.98 1.96 1.78     1.45 1.53 1.39

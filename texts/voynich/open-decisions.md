@@ -29,3 +29,4 @@ User's choice 2027-01-01, noon, in this order (belief 'written down by ear' adde
 1. look for groups of about four Voynich words that could be spellings of one syllable, written out with glyphs before any test: done, groups of four are there, but joining them brings no pairs back (12 instead of 10)  
 2. real letters for the spellings instead of numbers: does the inside of the word become easy?  
 3. old Chinese written down from hearing: how many spellings does a syllable get?  
+Added 12:50: first join the endings too (every joining of signs, learnt on half the leaves, judged on the other half); last: a kind of Chinese text with few returning pairs by nature.  
