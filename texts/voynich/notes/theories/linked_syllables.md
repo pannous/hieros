@@ -196,7 +196,8 @@ Joints found at most a quarter as often as expected: in Currier B -y a-, -n l-, 
 
 - (C) 13 to 19 % of what chance would give in B, 16 to 28 % in A (few cases), at every place and on every kind of page. The surplus before the last word in B (24 % of them, 13 % of all joints) comes mostly from words in a- (am, ar, al), which like the line end; what is left (43 against about 32) is weak.  
 - (C) No word is behind them: -y a- is ar 21 of 260, aiin 19 of 366, al 9 of 185.  
-- (U) So the exceptions look like slips or free choices, not like pauses. A few pages have more: f115v 11 (3 expected), f112r 9 (3), f105v 8 (3).  
+- (U) So the exceptions look like slips or free choices, not like pauses.  
+- (C) The pages with most of them (f115v 11, f112r 9, f105v 8) only hold more words in a- and l-. Against each page's own endings and starts they are usual: 11/31, 9/27, 8/27, with 15 % as the mean of Currier B. Over the 49 pages long enough the differences are just those of chance (spread 50, even rule 49). **One joining rule holds on all pages of Currier B**, as found before with the page-key idea (weakened_ideas.md). Currier A has too few cases to tell.  
 
 ## The spells link like the Voynich, but they have fixed pairs and the Voynich has none (night shift, 2027-01-01, probes/pair_attraction.py --spells → pair_attraction_spells.out)  
 Pairs of neighbours at least 5 times and 4 deviations above chance, with the last sound and the next start kept, by ear. Beside them five Voynich stretches with as many joints. Same measure as expected_pairs.md.  

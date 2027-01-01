@@ -456,6 +456,18 @@ def strays():
         pages = Counter(j[0].folio for j in joints)
         crowded = sorted(((n, len(odd) * pages[f] / len(joints), f) for f, n in Counter(j[0].folio for j in odd).items()), key=lambda x: x[1] - x[0])
         print("  pages: " + ", ".join(f"{f} {n} (expected {e:.1f})" for n, e, f in crowded[:10]))
+        own = defaultdict(list)
+        for joint, pair in zip(joints, touch):
+            own[joint[0].folio].append(pair)
+        rows = []
+        for folio, here in own.items():
+            e_here, s_here = Counter(e for e, _ in here), Counter(s for _, s in here)
+            rows.append((sum(pair in avoided for pair in here), sum(e_here[e] * s_here[s] / len(here) for e, s in avoided), folio))
+        usual = sum(n for n, *_ in rows) / sum(e for _, e, _ in rows)
+        spread = sum((n - usual * e) ** 2 / (usual * e) for n, e, _ in rows if usual * e >= 1)
+        print(f"  against the page's own endings and starts: usual share {usual:.0%}; spread over {sum(usual * e >= 1 for _, e, _ in rows)} pages {spread:.0f} (even rule: as many as pages); "
+              "most: " + ", ".join(f"{f} {n}/{e:.0f}" for n, e, f in sorted(rows, key=lambda r: usual * r[1] - r[0])[:8])
+              + "; fewest: " + ", ".join(f"{f} {n}/{e:.0f}" for n, e, f in sorted(rows, key=lambda r: r[0] - usual * r[1])[:6]))
         for a, b, i, _, line in odd[::max(len(odd) // 25, 1)]:
             print(f"    {a.folio}.{a.line}: " + " ".join(t.word for t in line[:i + 1]) + " | " + " ".join(t.word for t in line[i + 1:]))
 
