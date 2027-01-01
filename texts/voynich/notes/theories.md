@@ -66,6 +66,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [astrolabe / nocturnal](theories/f57v_astrolabe.md)  
 - [link to the f66r column](theories/f57v_f66r_link.md): shared rare signs (@172, x) and saly; no common order  
 - [Babylonian path of the moon](theories/babylonian_moon_path.md): MUL.APIN's 17-or-18 stations, ambiguous for the same reason (one sign or two)  
+- [28 tubes of f69v and the 28 moon stations](theories/28_moon_stations.md): known in Prague c. 1400, on the Rhine and in Bavaria; nearest wheel Clm 826 fol. 1v, 28 names in two colours in turn; no old wheel with pipes; okeod 󿐔󿐢󿐆󿐔󿐉 on three tubes speaks against 28 names  
 - [f49v numerals](theories/f49v_numerals.md): column o r y c v k s p = 1–8 read with Chinese number names; r = 二 also at ring slot 12 (十二), r y c in ring order at 12, 15, 16; all 8 fit in Teochew Min, 3 = sã  
 - [16 rhyme groups](theories/rhyme_groups.md): not the 17 ring signs (those are letters, the groups are endings), but about the size of our set of common word endings; tested: first sounds don't fit the groups (weakened); the vowel follows the first sound, the last letter doesn't  
 - [p and f words](theories/p_words.md): 74 % stand on paragraph-first lines; 風 = pchedy/pchody (Dunhuang pʰuŋ), 佛 = pol/por (Dunhuang bur); 不 too rare  
