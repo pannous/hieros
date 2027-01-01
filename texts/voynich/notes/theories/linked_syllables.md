@@ -278,6 +278,33 @@ The first running Chinese text found in which the writer notes the first sounds 
 - Against it, from before (theories/fuzhou_first_sounds.md): with the line start as the plain form, three kinds of ending hold only 56 % (A) and 72 % (B) of the Voynich joints.  
 - Limits: a modern primer, small, one dialect; the primer repeats its phrases because it teaches them; whether an old writer would note such changes is open.  
 
+## What kind of writing removes the returning pairs but keeps the link? Gaps set by feeling and two to four spellings (user's choice "why no returning pairs", 2027-01-01, probes/pair_attraction.py --cuts → pair_attraction_cuts.out)  
+
+黃帝內經 in Fuzhou Min with the changed sounds written. New against the earlier tests (theories/expected_pairs.md): the gaps do not follow the syllables or the real words; every second, third or fourth written word holds two syllables, by chance. On top one to four spellings for each word. 29,336 joints, as in the Voynich.  
+
+- one syllable a word: sɛiʔ Zai uoŋ na ʒaŋ ŋi liŋ niŋ ŋyoʔ (Z = ts, ʒ = the changed ts)  
+- two syllables now and then: sɛiʔ Zai uoŋ na ʒaŋ **ŋiliŋ niŋŋyoʔ** i **nɛiŋŋyoŋ**  
+
+| words of two syllables | spellings | returning pairs | different words | bits a word | occur once |  
+|---|---|---|---|---|---|  
+| **Voynich** | | **10** | **6,941** | **10.2** | **68 %** |  
+| none | 1 | 333 | 579 | 7.8 | 12 % |  
+| none | 4 | 74 | 1,847 | 9.5 | 19 % |  
+| every fourth | 1 | 140 | 5,758 | 9.7 | 67 % |  
+| every fourth | 2 | 55 | **6,990** | **10.4** | **70 %** |  
+| every fourth | 4 | 20 | 8,351 | 11.1 | 72 % |  
+| every third | 1 | 99 | **7,068** | **10.2** | **65 %** |  
+| every second | 2 | **10** | 11,507 | 11.8 | **69 %** |  
+
+傷寒論 goes the same way (13,336 joints).  
+
+- (C) First plain Chinese that has the three word counts of the Voynich at once: a syllable a word, two syllables in every third or fourth. The many words that occur once, which free spelling alone never gave (12 spellings: 25 %), come from the chance gaps.  
+- (C) The pairs become few as well, but not in the same setting: where the counts fit, 55 to 99 pairs are left; where 10 are left, there are too many different words.  
+- (C) The link stays whatever the gaps and spellings are, but it is far too strong here (about 900 against 156), because every sound changes by rule. Real Matsu speech has 107 (1,500 joints).  
+- (C) Against it stands the inside of the word: the two syllables of a written word should know each other, and no cut of the Voynich words gives halves that do (expected_pairs.md, "Every other cut inside the word").  
+- (U) Likely only if the text is Chinese: written by ear, the gaps set by feeling, every word in a few spellings.  
+- Limits: how often two syllables stand together and how many spellings there are were tried out, not known; three counts fitted with two free settings is not proof.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

@@ -29,6 +29,11 @@ FREEDOM_OUT = Path(__file__).with_name("pair_attraction_freedom.out")  # written
 SPELLS_OUT = Path(__file__).with_name("pair_attraction_spells.out")  # written by --spells
 CANON_OUT = Path(__file__).with_name("pair_attraction_canon.out")  # written by --canon
 LISTS_OUT = Path(__file__).with_name("pair_attraction_lists.out")  # written by --lists
+CUTS_OUT = Path(__file__).with_name("pair_attraction_cuts.out")  # written by --cuts
+CUT_BOOKS = {"黃帝內經": 33000, "傷寒論": 15000}  # words, as many joints as the whole Voynich; the second book is shorter
+CUTS = {"1": (1,), "2": (2,), "2, every second": (1, 2), "2, every third": (1, 1, 2), "2, every fourth": (1, 1, 1, 2), "1 to 3": (1, 2, 3)}
+CUT_SPELLINGS = (1, 2, 3, 4)
+WHOLE_LINE = 1000  # syllables: the sounds are linked without a pause
 WHOLE_OUT = Path(__file__).with_name("pair_attraction_whole_words.out")  # written by --whole-words
 WHOLE_ROUNDS, WHOLE_SPELLINGS = 3, (1, 2, 3, 4, 6)  # joining again gives words of up to 2, 4, 8 syllables
 COPIES_OUT = Path(__file__).with_name("pair_attraction_changed_copies.out")  # written by --changed-copies
@@ -181,6 +186,47 @@ def joined_words(units, rng):
         if not taken[i] and not taken[i + 1]:
             taken[i] = taken[i + 1] = start[i] = True
     return [units[i] + (units[i + 1] if i in start else "") for i in range(len(units)) if i in start or i - 1 not in start]
+
+
+def irregular_cuts():
+    """Fuzhou Min as it is spoken, the changed first sounds written, and the gaps set by chance after one, two or three syllables: do the pairs go while the link stays?"""
+    from across_lines import sound_of, tie
+    from word_edges import FUZHOU, liaison, one_letter_initial
+    rng = random.Random(SEED)
+    toks, real = voynich_joints()
+    sound = sound_of(FUZHOU)
+    out = [f"{'text':22}{'syllables a word':>18}{'spellings':>10}{'joints':>8}{'bound':>7}{'link':>6}{'kinds':>8}{'bits':>7}{'once':>6}"]
+
+    def row(name, cut_as, spellings, words, joints):
+        bound, _ = joints_beyond(joints, rng, FREEDOM_DEALS)
+        counts = Counter(words)
+        bits = -sum(c / len(words) * math.log2(c / len(words)) for c in counts.values())
+        link = tie([[(a, b) for _, _, a, b in sorted({(a, b, group[-2], group[-1]) for a, b, group in joints})]], rng)
+        out.append(f"{name:22}{cut_as:>18}{spellings:>10}{len(joints):8}{len(bound):7}{link:6.0f}{len(counts):8}{bits:7.2f}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}")
+        print(out[-1], flush=True)
+    for language in ("AB", "A", "B"):
+        part = [(a, b) for a, b in zip(toks, toks[1:]) if (a.folio, a.line) == (b.folio, b.line) and not b.after_gap and a.L in language]
+        row(f"Voynich {language}", "-", "-", [t.word for t in toks if t.L in language], [(a.word, b.word, (a.I, a.word[-1], OPENING.match(b.word)[0])) for a, b in part])
+    for book, size in CUT_BOOKS.items():
+        plain = [one_letter_initial(s) for c in body(TEXTS[book]) if (s := sound(c))]
+        for cut_as, lengths in CUTS.items():
+            lines, at = [], 0
+            while at < len(plain) and len(lines) * CONTROL_LINE < size:
+                sizes = rng.choices(lengths, k=CONTROL_LINE)
+                lines.append((plain[at:at + sum(sizes)], sizes))
+                at += sum(sizes)
+            for spoken in (False, True):
+                rows = [[("".join(said[sum(sizes[:k]):sum(sizes[:k + 1])])) for k in range(len(sizes))]
+                        for (syllables, sizes) in lines for said in (liaison([syllables], (WHOLE_LINE,), rng) if spoken else [syllables])]
+                rows = [[w for w in row if w] for row in rows]
+                for amount in CUT_SPELLINGS if spoken else (1,):
+                    def spelled(word):
+                        return word[:-1] + str(rng.choices(range(amount), [1 / (k + 1) for k in range(amount)])[0]) + word[-1]
+                    written = [[spelled(w) for w in row] for row in rows]
+                    row(f"{book} {'spoken' if spoken else 'plain'}", cut_as, amount, [w for r in written for w in r],
+                        [(a, b, (k * CONTROL_LINE // (CONTROL_PAGE * CONTROL_SECTION), x[-1], y[0])) for k, (r, source) in enumerate(zip(written, rows)) for a, b, x, y in zip(r, r[1:], source, source[1:])])
+                print("    " + " ".join(rows[0]))
+    CUTS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
 def whole_words():
@@ -940,6 +986,8 @@ if __name__ == "__main__":
         sys.exit(numbers())
     if "--changed-copies" in sys.argv:
         sys.exit(changed_copies())
+    if "--cuts" in sys.argv:
+        sys.exit(irregular_cuts())
     if "--whole-words" in sys.argv:
         sys.exit(whole_words())
     if "--canon" in sys.argv:
