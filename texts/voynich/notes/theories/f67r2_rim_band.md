@@ -122,11 +122,11 @@ Side by side: https://pannous.com/files/voynich/moon_wheels.jpg . Both found by 
 - 11 of the 12 red groups hold at least one k. Red: ykshy 󿐗󿐢󿐊󿐏󿐗, okar 󿐔󿐢󿐐󿐃, ykeody 󿐗󿐢󿐆󿐔󿐉󿐗, ykchy 󿐗󿐢󿐌󿐏󿐗. Moons: ytodal 󿐗󿐣󿐔󿐉󿐐󿐚, otolor 󿐔󿐣󿐔󿐚󿐔󿐃, otar dy 󿐔󿐣󿐐󿐃 󿐉󿐗.  
 - So k and t part by the kind of list on one page. It fits t_or_k.md (t leans by place), but the lean is far stronger here. Either one habit for each pass of the pen (the red was written in its own pass), or a real difference between the two lists.  
 - Two groups play on one word: ykchy.kchey.ykchys 󿐗󿐢󿐌󿐏󿐗 󿐢󿐌󿐏󿐆󿐗 󿐗󿐢󿐌󿐏󿐗󿐊 and chky.chykchs.chy 󿐌󿐏󿐢󿐗 󿐌󿐏󿐗󿐢󿐌󿐏󿐊 󿐌󿐏󿐗.  
-- No order of months or signs shared with the rims of f67r1, f67v1, f68v2 or f69r was found: no red word group comes back there.  
+- No order of months or signs shared with the rims of f67r1, f67v1, f68v2 or f69r was found: no whole red group comes back there. Single red words do: ykees 󿐗󿐢󿐆󿐆󿐊 on f67r1, ykaly 󿐗󿐢󿐐󿐚󿐗 and okar 󿐔󿐢󿐐󿐃 on f67v2, okar on f67v1 and f69r, ykar 󿐗󿐢󿐐󿐃 on f69r, kchy 󿐢󿐌󿐏󿐗 on f68r3, ykchy 󿐗󿐢󿐌󿐏󿐗 on f70r1; not at matching places that I could see.  
 
 ## The strokes of the band: a drawing rule, no count (C, by eye)  
 https://pannous.com/files/voynich/f67r2_handles.jpg ; all pieces: f67r2_strokes_a.jpg, f67r2_strokes_b.jpg  
-- **Handles match their joint.** Where the two marks are round, the handles on both sides are loops (pieces 01, 06, 07, 11); where the marks are strokes, the handles are strokes (03, 04, 08). Handles on shaded bars are nearly always strokes.  
+- **Handles match their joint.** Where the two marks are round, the handles on both sides are loops (pieces 01, 06, 07, 11); where the marks are strokes, the handles are strokes (03, 04, 05, 08). Handles on shaded bars are mostly strokes; in 06 and 07 some are thick or looped.  
 - Short blocks have 4 strokes on the right half (pieces 00 to 05) and mostly 3 at the lower left (end of 05, 06, 07).  
 - Long blocks: 2 to 5 strokes, 5 to 9 small marks in each row, 3 to 5 strokes; faint pieces can be off by one or two. No sum comes back from block to block.  
 - So it is drawn by a pattern and by feel, not measured. A scale of days or degrees has even divisions.  

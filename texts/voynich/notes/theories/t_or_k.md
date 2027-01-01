@@ -29,3 +29,7 @@ User's choice "Words said with t then k". Source: gallows_frames.py --t-or-k, la
 - (C) For qo-/o- and l/r the joining rules can do this (qo- follows -y, l goes before k). For k and t they hardly can. With the joining rules and the page held fixed, k/t shrinks to 66 against 53 (1.25), l/r to 48 against 35, while qo-/o- stays strong in B, 82 against 47 (expected_pairs.md, changed copies).  
 - (C) No order: k first as often as t first. Fixed Chinese words of this build (same rime, k then t: 疙瘩 lump, 骨朵 bud, 崆峒) would have one order.  
 - (U) So rather one word with a changed spelling, to avoid writing it twice in the same way. That suits "one sound", with the condition above.  
+
+## Two lists on one page part k from t: f67r2 (2027-01-01, by eye)  
+- (C) 28 red rim words: 20 with k 󿐢, 1 with t 󿐣. 12 labels under the moons: 8 with t, 2 with k (one has both). The text in the fields is mixed. Words and details: f67r2_rim_band.md.  
+- (C) Against "no habit of the day": here the red words may have been written in their own pass. If k and t are one sound, this is a habit of the pass; if not, the two lists differ in content. One page cannot decide it.  
