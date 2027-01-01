@@ -455,3 +455,24 @@ User's question: put the ring numbers into the text, for example on the month pa
 - **v 󿐛 = 5 belongs to f57v.** Outside this page it stands once, in vor (f3r line 9: sho vor sheoldam otchody ol), where dor 󿐉󿐔󿐃 would be ordinary. On f57v it stands in all four rings: it opens ring 2 (v sal …), closes ring 4 (… daro v), is second in ring 5 and fifth in the big ring. Ring 2 also has vs and v r, ring 4 vo.  
 - **Ring 4 as numbers** (a = 2, e left out): o d = 1 3 · okeeod = 1 7 1 3 (sum 12); l o = 2 1 · lkeeol = 2 7 1 2 (sum 12). The same sum comes from the like build (k 7 in both). dkedar 19, yf 24, aros 19, chedaiin 51, eeety 26, deeodal 11: nothing further.  
 - **Words built from the single signs before them:** weakened. In the whole book 6 of 92 words hold the two signs before them, 4.1 by chance. Most such pairs are only a split ol 󿐔󿐚, dy 󿐉󿐗 or or 󿐔󿐃. o d okeeod and l o lkeeol stay a peculiarity of ring 4.  
+
+## Like the weight row: five signs o l d s y = 1 2 3 12 15 stand together on two ring pages (C, by eye, 2027-01-01, user's question "similar structures to the weight system?")  
+Ring numbers as before, s 󿐊 = 12 assumed (place 11/12).  
+
+| place | lone signs | numbers |  
+|---|---|---|  
+| f69r, middle, six fields of the star, clockwise | y d o l s + a joined sign | 15 3 1 2 12 ? |  
+| f57v ring 4, its first six lone signs | o d · l o · s y | 1 3 · 2 1 · 12 15 |  
+| f57v ring 2 | o d … s y … d o l | 1 3 … 12 15 … 3 1 2 |  
+| f57v ring 5, second run | o r y t l s d y | 1 4 15 11 2 12 3 15 |  
+
+- (C) The five signs of f69r are exactly the first five different lone signs of ring 4. d o l stands in the same order in the star and in ring 2.  
+- (C) With the ring numbers they add up twice: **1 + 2 = 3** (o l d) and **3 + 12 = 15** (d s y). In the star y stands beside d, and d beside o l.  
+- (C) **Inner row, after the doublings: 3 13 16 | 9 12 15.** 3 + 13 = 16, and 9 12 15 (f s y) goes up by threes. So the row is 1 5 2 4 8 (aiin) by doubling, then 3 … 9 12 15 by threes. 3 12 15 come again at the end of the second run (s d y = 12 3 15).  
+- (C) The same signs run together in the column of f66r: y f f y o d s f = 15 9 9 15 · 1 · 3 12 9.  
+- The third sign of the second run is y 󿐗 by eye (ZL leaves it open, [a:?]): same shape and same long tail as the y after d in this ring (https://pannous.com/files/voynich/second_run.png). Then the run adds up to 63 = 1 + 2 + 4 + 8 + 16 + 32, and its first half o r y t to 31 = 1 + 2 + 4 + 8 + 16. (C) Nice, but found after looking; sums of small numbers hit something easily.  
+- Against: o l d s y are also the commonest signs at the edges of words, so they would meet in any group of lone signs. Among small numbers a sum such as 1 + 2 = 3 is cheap. It all hangs on s = 12.  
+- The other ring pages (f67r1, f67r2, f67v, f68r, f68v, f69v) have no such rows of lone signs in their rings.  
+
+### A measuring strip on f69r (C, by eye, 2027-01-01)  
+One field of the wheel holds no words but a strip like a ruler: groups of four or five strokes, a dot between every two groups, the groups growing towards the rim; six groups, the last one very faint. Picture: https://pannous.com/files/voynich/f69r_strokes.png. The star in the middle has six arms with a few dark bands each, and six fields. The single strokes are too faint to count surely.  
