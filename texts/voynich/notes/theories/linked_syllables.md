@@ -198,6 +198,22 @@ Joints found at most a quarter as often as expected: in Currier B -y a-, -n l-, 
 - (C) No word is behind them: -y a- is ar 21 of 260, aiin 19 of 366, al 9 of 185.  
 - (U) So the exceptions look like slips or free choices, not like pauses. A few pages have more: f115v 11 (3 expected), f112r 9 (3), f105v 8 (3).  
 
+## The spells link like the Voynich, but they have fixed pairs and the Voynich has none (night shift, 2027-01-01, probes/pair_attraction.py --spells → pair_attraction_spells.out)  
+Pairs of neighbours at least 5 times and 4 deviations above chance, with the last sound and the next start kept, by ear. Beside them five Voynich stretches with as many joints. Same measure as expected_pairs.md.  
+
+| dialect | joints | spells | each group once | verse | medical | Voynich, same size |  
+|---|---|---|---|---|---|---|  
+| Min | 1675 | 19 | 6 | 5 | 9 | 0 0 0 0 0 |  
+| Wu | 1793 | 12 | 2 | 4 | 3 | 0 0 0 0 0 |  
+| Hakka | 3521 | 36 | 9 | 14 | 36 | 0 0 0 0 1 |  
+| Cantonese | 3643 | 24 | 8 | 8 | 35 | 0 0 0 0 1 |  
+| Tang | 3508 | 18 | 6 | 5 | 18 | 0 0 0 0 1 |  
+
+- (C) Chance gives none. The spells repeat pieces of Indian words (Cantonese po lou 13 times, 4 expected; saam miu = 三藐 9; Tang bɑt tu = 勃陀 or 跋陀 15). With every group counted once they are as bound as Chinese verse, still not as free as the Voynich.  
+- (C) So the spells share **one** of the two big Voynich habits, the joining, and lack the other, the freedom between words.  
+- (U) If a Voynich word were one piece of a foreign word, as a character is in the spells, the pieces of one name would return together. They do not. Only if the text is Chinese: this speaks against "foreign words, one piece per written word". Left open: a very free spelling of the pieces (expected_pairs.md, 'freely spelled') or foreign words that hardly ever return.  
+- Limits: with each group once only 2 to 9 pairs, some of them plain Chinese from the opening verses of 楞嚴咒 (一切, 三藐 is Indian). Each-once rows have a third fewer joints than the Voynich stretches beside them, which favours the spells.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

@@ -26,6 +26,7 @@ CONTROL_SECTION = 20  # pages
 SPELLINGS = (1, 2, 3, 4, 6, 8, 12)  # so many spellings of every unit, the n-th used 1/n as often as the first
 FREEDOM_DEALS = 60
 FREEDOM_OUT = Path(__file__).with_name("pair_attraction_freedom.out")  # written by --freedom
+SPELLS_OUT = Path(__file__).with_name("pair_attraction_spells.out")  # written by --spells
 LISTS_OUT = Path(__file__).with_name("pair_attraction_lists.out")  # written by --lists
 WHOLE_OUT = Path(__file__).with_name("pair_attraction_whole_words.out")  # written by --whole-words
 WHOLE_ROUNDS, WHOLE_SPELLINGS = 3, (1, 2, 3, 4, 6)  # joining again gives words of up to 2, 4, 8 syllables
@@ -226,6 +227,31 @@ def lists():
               "Macer, herbs in verse": rows_of(macer), "Caesar": rows_of(caesar), "Bible": rows_of([w.lower() for w in LATIN_WORDS]),
               "invented names, Ars notoria": [row.split() for row in made_names], "names and litanies, Juratus": litanies("juratus.txt"),
               "Timm, text made by a rule": timm_sample()[1]}
+    beside_voynich(texts, LISTS_OUT, rng)
+
+
+def spells():
+    """Chinese spells (Indian words in Chinese syllables), by ear: do neighbours form fixed pairs beyond the joining rules? Beside them Chinese verse and medical books of the same size"""
+    from across_lines import chinese as syllable_rows
+    from chinese_varieties import CORE
+    texts, size = {}, {}
+    for name, rows in sorted(syllable_rows(), key=lambda text: "spells" not in text[0]):
+        dialect = next(d for d in CORE if name.endswith(d))
+        once = [list(row) for row in dict.fromkeys(map(tuple, rows))]
+        if "spells" in name:
+            size[dialect] = sum(len(row) - 1 for row in rows)
+            texts |= {f"spells {dialect}": rows, f"  each group once {dialect}": once}
+            continue
+        kept = []
+        for row in rows:
+            if sum(len(r) - 1 for r in kept) < size[dialect]:
+                kept.append(row)
+        texts[f"{name.split()[1]} {dialect}"] = kept
+    beside_voynich(texts, SPELLS_OUT, random.Random(SEED))
+
+
+def beside_voynich(texts, out_file, rng):
+    """bound pairs of each text beside Voynich stretches with as many joints"""
     toks, real = voynich_joints()
     out = [f"{'text':36}{'joints':>8}{'bound':>7}{'chance':>7}{'share':>8}{'kinds':>8}{'once':>6}   Voynich, as many joints: bound (stretches)   strongest pairs"]
     for name, rows in texts.items():
@@ -238,7 +264,7 @@ def lists():
         out.append(f"{name:36}{len(joints):8}{len(bound):7}{chance:7.1f}{sum(r[2] - r[3] for r in bound) / len(joints):8.1%}{len(counts):8}{sum(c == 1 for c in counts.values()) / len(counts):6.0%}   "
                    f"{' '.join(map(str, beside)):24}   " + ", ".join(f"{a} {b} {n}/{e:.0f}" for _, (a, b), n, e in bound[:8]))
         print(out[-1], flush=True)
-    LISTS_OUT.write_text("\n".join(out) + "\n", encoding="utf8")
+    out_file.write_text("\n".join(out) + "\n", encoding="utf8")
 
 
 def change(first, second, cut):
@@ -901,6 +927,8 @@ if __name__ == "__main__":
         sys.exit(changed_copies())
     if "--whole-words" in sys.argv:
         sys.exit(whole_words())
+    if "--spells" in sys.argv:
+        sys.exit(spells())
     if "--lists" in sys.argv:
         sys.exit(lists())
     if "--freedom" in sys.argv:

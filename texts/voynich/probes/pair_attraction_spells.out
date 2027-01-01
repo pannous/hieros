@@ -1,0 +1,21 @@
+text                                  joints  bound chance   share   kinds  once   Voynich, as many joints: bound (stretches)   strongest pairs
+spells Min (Taiwan)                     1675     19    0.0    6.7%     223   37%   0 0 0 0 0                  it tshiat 6/1, sam biau 9/1, kiat te 10/3, lam bo 45/37, po te 11/3, to thann 8/2, po ka 14/5, ke looh 15/8
+  each group once Min (Taiwan)          1170      6    0.1    1.9%     226   39%   0 0 0 0 0                  it tshiat 6/1, sam biau 5/1, sat po 10/9, tsit to 5/1, lam bo 27/22, siann to 5/1
+spells Wu (Shanghai)                    1793     12    0.0    3.8%     186   27%   0 0 0 0 0                  miau se 7/1, tu tha 8/1, seh tso 5/1, ci lu 15/9, bu ti 11/3, tseh tu 7/2, veh lu 14/7, sah te 6/1
+  each group once Wu (Shanghai)         1210      2    0.0    0.8%     186   29%   0 0 0 0 0                  tseh tu 6/1, ih chih 6/2
+spells Hakka (Meixian, 1900s)           3521     36    0.0    7.1%     258   28%   0 0 0 0 1                  tai tʰa 7/1, lo kiun 12/2, it tsʰiet 6/1, sam miau 9/2, nam mau 63/53, ki lu 7/1, tʃʰi lo 8/2, pʰi tʰo 21/7
+  each group once Hakka (Meixian, 1900s)    2419      9    0.0    1.9%     264   30%   0 0 0 0 1                  it tsʰiet 6/1, ʃin tsʰiu 5/0, nam mau 36/29, sam miau 5/1, kʰo li 12/5, tʃit to 7/2, sit tsa 5/1, li sit 7/2
+spells Cantonese                        3643     24    0.0    4.1%     255   26%   0 0 0 0 1                  naam mou 63/54, saam miu 9/2, tai saat 6/1, keoi lou 8/1, po lou 13/4, nei sin 6/1, ŋat lei 16/6, miu saam 7/2
+  each group once Cantonese             2493      8    0.0    1.4%     260   29%   0 0 0 0 1                  naam mou 36/30, pei se 5/1, saam miu 5/1, bat se 13/6, lei sat 6/1, syu laam 14/11, jat cit 6/2, zan jin 6/2
+spells Tang                             3508     18    0.0    2.8%     365   36%   0 0 0 0 1                  ja mʲie 30/29, vət tu 6/1, bɑt tu 15/5, lɑ kˠɨn 12/6, ʔaj lɑ 7/2, ɡˠɑ tɑ 8/2, ɱu dʑɑŋ 5/1, ʔʲit tsʰej 6/1
+  each group once Tang                  2411      6    0.0    1.5%     372   38%   0 0 0 0 1                  bɑt tu 12/3, ʔʲit tsʰej 6/1, kˠʰej lɑ 32/25, ɱu dʑɑŋ 5/1, ɕu lɑm 14/10, χɑ lˠi 12/5
+verse, Min (Taiwan)                     1676      5    0.0    1.2%     397   37%   0 0 0 0 0                  kui tsai 6/1, ui tsua 6/1, kaŋ hau 5/1, kian kun 5/2, mŋ si 5/1
+medical Min (Taiwan)                    1679      9    0.0    3.0%     270   28%   0 0 0 0 0                  tsi tsik 11/2, si koo 5/1, khi tsia 11/3, thian te 9/2, ban but 7/3, si tsi 7/2, goo tshaŋ 5/2, sioŋ koo 5/1
+verse, Wu (Shanghai)                    1794      4    0.0    1.1%     296   25%   0 0 0 0 0                  kue tse 6/1, ue zo 6/2, yu kue 11/5, boh yi 5/1
+medical Wu (Shanghai)                   1796      3    0.0    1.0%     233   29%   0 0 0 0 0                  in yan 16/8, u zan 6/2, tsy tseh 11/5
+verse, Hakka (Meixian, 1900s)           3521     14    0.1    2.6%     460   24%   0 0 0 0 0                  kiun tsɿ 21/4, i kʰui 16/4, kʰui tsai 6/1, tʃi tsɿ 17/5, tʃʰi iau 5/1, put kʰo 16/7, kaŋ tʃʰi 5/1, ken kiun 5/1
+medical Hakka (Meixian, 1900s)          3523     36    0.0    6.1%     327   23%   0 0 0 0 1                  voŋ ti 6/0, pʰin tan 5/0, ŋ tsʰoŋ 15/2, piaŋ ten 7/1, tsʰoŋ tsin 6/1, kʰi kʰuk 5/0, kʰoi kʰiau 5/0, kʰi tʃʰiu 5/0
+verse, Cantonese                        3645      8    0.0    1.1%     417   23%   0 0 0 0 1                  gwai zoi 6/1, bok jin 7/2, zi syun 5/1, wai se 6/1, jyu gwai 14/6, jau sam 5/1, sek jan 6/1, jik gei 6/2
+medical Cantonese                       3644     35    0.0    5.6%     306   21%   0 0 0 0 0                  gwai jyu 5/0, biŋ zoi 22/8, sei si 18/5, kei sou 5/1, taai joeŋ 8/2, fuŋ saaŋ 5/1, baak jyut 9/2, kei guk 5/1
+verse, Tang                             3508      5    0.0    1.0%     809   40%   0 0 0 0 1                  kˠun tsʲi 17/4, tɕi tsʲi 17/7, fɨw qʰɑ 14/8, su sʲi 5/2, ɖˠi ʔʲew 5/2
+medical Tang                            3508     18    0.0    3.1%     485   30%   0 0 0 0 1                  ʁwɑŋ tej 6/0, bʲen tɑn 5/1, tɕi tsɨk 11/3, ʁɑn tɕʰwi 9/2, sʲi dʑi 17/7, dzɑŋ tsʲaŋ 6/1, ju dzəj 13/7, bˠaŋ dzəj 22/12
