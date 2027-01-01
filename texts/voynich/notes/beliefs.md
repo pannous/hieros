@@ -158,6 +158,7 @@ Tags: (U) user/you (C) Claude, (B) Both (I) Internet quasi consensus see facts.m
 - (U) A 360-day year in groups of 15, starting with Pisces, matches the Chinese agricultural calendar (jieqi).  
 - (C) The Pisces/March start does not discriminate Asia from Europe: the Chinese first month contains the sun's entry into Pisces (yushui, 330°; from memory, unverified), but March years were standard in Europe (computus, Roman year, Venetian more veneto until 1797 — Polo was Venetian), and with the 15th-c. Julian drift the sun is in Pisces on 1 March anyway; 15-day steps also exist as Hellenistic pentads and half-signs.  
 - (C) The month names were added later by a reader of a northern French or Occitan dialect; they date the reader, not the authors.  
+- (C) Possible, only if the 12 fields of f67r2 are the months of one year and the painter made no slip: the red and yellow moons are long and short months of a calendar by the true new moon, as in China since the Tang. Against: swapping two neighbouring moons gives plain turns, red and yellow (theories/f67r2_rim_band.md).  
 
 ## Authors and origin  
 - (B) Written in a European context in the early 15th century by several cooperating scribes who had seen herbals and astrological manuscripts; drawings by 'limited' artists who improved over time.  

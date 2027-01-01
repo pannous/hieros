@@ -1,8 +1,8 @@
 # The rim band of f67r2: long and short blocks (C, by eye, 2027-01-01)  
 
 **The wheel with the twelve moons has a measured band on its rim: long and short blocks, joined in three ways.  
-It is the nearest thing in the book to the strip on f69r (f57v_dial.md). Long blocks I can see: 12, one for each field  
-of the wheel, but a stretch of the left edge is worn away, so 12 is not certain.**  
+It is the nearest thing in the book to the strip on f69r (f57v_dial.md). Long blocks: 12 clear ones and very likely a 13th at the  
+worn left edge, so they are not simply one for each of the 12 fields.**  
 
 Pictures: https://pannous.com/files/voynich/f67r2_view.jpg (wheel), https://pannous.com/files/voynich/f67r2_band.jpg (rim in 12 turned pieces, 30° each, clockwise from the top)  
 
@@ -12,18 +12,18 @@ Pictures: https://pannous.com/files/voynich/f67r2_view.jpg (wheel), https://pann
 - joints: **=** shaded bar, **:** two marks one above the other (round or a stroke), **gap** nothing  
 
 ## Clockwise from the top left  
-L=S | L=S:S=L | L:L:S (=?) L:S | L | S:S:L | S⁞S=L | S=S:S=S:S | S:S=S:S | L | S … worn … S:S | L | S:L  
+L=S | L=S:S=L | L:L:S (=?) L:S | L | S:S:L | S⁞S=L | S=S:S=S:S | S:S=S:S | L | L? … worn … S:S | L | S:L  
 
 - ⁞ stands once only: 4 strokes, 2 rows of 4 small strokes, 3 strokes (lower right). It could also be a long block with handles inside.  
-- L 12, S 22 (the ⁞ piece counted as two S), : 12, = 7 or 8  
-- The worn stretch is about 20° wide, room for one or two more blocks.  
+- L 12 and probably a 13th, S 21 (the ⁞ piece counted as two S), : 12, = 7 or 8  
+- The worn stretch is about 30° wide (253° to 283°). The block at its start, 249°, has three strokes and then marks in two rows: very likely a long one (https://pannous.com/files/voynich/edge_zoom.png). After it there is room for one or two more. f67r2 is not among the ten pages with published multispectral pictures.  
 - 12 to 14 chains between the gaps. They do not sit neatly over the 12 red labels.  
 - Not even: the right half has 8 long blocks, the left half 4; the lower left is nothing but short ones.  
 - No doubling, no steady growth in the stroke numbers; 3 or 4 looks free.  
 
 ## Seen before by others  
 - Ember, voynich.ninja thread 5203 (January 2026): 44 blocks visible, 50 estimated, seven kinds; counted by another rule. Replies need a login. https://www.voynich.ninja/thread-5203.html  
-- No old drawing with such a band found yet. 事林廣記 has a figure of the lengths of day and night (晝夜長短圖) and one of pitch pipes with hexagrams (律呂配卦圖); drawings not seen. Hexagrams need six lines a month, the band has one to five blocks a chain: no match.  
+- No old drawing with such a band found yet. 事林廣記 has a figure of the lengths of day and night (晝夜長短圖) and one of pitch pipes with hexagrams (律呂配卦圖); both drawings looked at, see below.  
 
 ## Same hand of ornament on f67v1  
 12 rim boxes, a panel at each end, 24 panels, four marks in each (top, bottom, left, right). Boxes 1–5 (upper left to upper right) have round  
@@ -39,7 +39,7 @@ https://pannous.com/files/voynich/star_arms.png
 |---|---|---|---|  
 | f57v | 4 figures |  | 17 signs, four times |  
 | f67r1 |  | 12 red and 12 blue rays, 12 labels |  |  
-| f67r2 | star of 8, 8 words round it | 12 fields, 12 moons, 12 red labels, 12 long blocks seen |  |  
+| f67r2 | star of 8, 8 words round it | 12 fields, 12 moons, 12 red labels, 12 or 13 long blocks |  |  
 | f67v1 |  | 12 boxes | 17 rays |  
 | f67v2 | 4 + 4 arms, 4 corners |  |  |  
 | f68r3 | 4 + 4 fields, 8 lines |  |  |  
@@ -53,3 +53,36 @@ https://pannous.com/files/voynich/star_arms.png
 
 Two families, one of 8 and one of 12, and both meet on f67r2 and f69r. No wheel grows by doubling as the weight row of f57v does.  
 https://pannous.com/files/voynich/wheels.jpg  
+
+## Blocks over the fields, clockwise from the field at the top (336° to 4°)  
+| field | moon | blocks whose middle lies over it |  
+|---|---|---|  
+| 1 | red | L S L |  
+| 2 | yellow | S S L |  
+| 3 | red | L |  
+| 4 | yellow | L S L |  
+| 5 | yellow | S L S S |  
+| 6 | red | L S |  
+| 7 | red | S L S |  
+| 8 | yellow | S S S S S S |  
+| 9 | red | S S L |  
+| 10 | yellow | L? and worn |  
+| 11 | red | worn, S S |  
+| 12 | yellow | L S L |  
+
+Three blocks stand close to a border (fields 1/2, 3/4, 7/8). Nothing goes with the moon colour, nor with the seven fields that have an extra word.  
+
+## The moons: red and yellow like long and short months  
+R Y R Y **Y R R** Y R Y R Y: six of each, in turn, but once two yellow and once two red side by side.  
+https://pannous.com/files/voynich/f67r2_moons.jpg  
+- Six months of 30 and six of 29 days make the lunar year of 354 days. Not our find: Arichichi, voynich.ninja thread 4181 (March 2024).  
+- New here (C): **which calendar can do that.** Months counted by a fixed rule give strict turns (Islamic tables, the Hebrew regular year); the Hebrew short year has three short months in a row, the full one three long ones (from memory). Chinese months by the average moon give two long ones now and then, never two short ones. Two long and two short in one year come only when every month starts with the real new moon: China since the Tang (定朔; 元史 53, 新唐書 25), or by watching the sky.  
+- **The plain explanation is as good:** swap the fifth and sixth moon and the whole wheel runs strictly red, yellow, red, yellow. One slip of the painter is enough, or colours in turn as ornament.  
+- Conditional: likely long and short months, only if the 12 fields are the months of one year. Only if the double places are also meant, and no slip, does the page show one particular year of a calendar by the true new moon.  
+- Open: which colour is long, where the year begins, which years fit. Many years will fit, so a fitting year alone proves nothing.  
+
+## Chinese drawings in 事林廣記 (椿莊書院 print, about 1330)  
+- https://pannous.com/files/voynich/shilin_wheels.jpg : right 律呂配卦圖, a wheel of 12 months with a group of strokes outside every field, the hexagrams; left 十二次日月交會圖, 12 fields for the 12 meetings of sun and moon.  
+- https://pannous.com/files/voynich/shilin_daynight.jpg : 晝夜長短之圖, curved lines and the 100 刻 round the rim. Not like the band.  
+- **Idea (C, seen after looking):** the band has only two kinds of stroke, whole ones and ones broken in two (upper and lower half). So do hexagrams: whole line yang, broken line yin. Then L = whole, broken, whole; `:` = one broken line; S = whole lines only.  
+- Against: hexagrams have six lines, L has about 11 to 17, and the 12 month hexagrams change step by step, the band does not. The strokes stand along the radius, in the print they lie across it. Whole and broken strokes are also simple ornament.  
