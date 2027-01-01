@@ -111,3 +111,27 @@ Side by side: https://pannous.com/files/voynich/moon_wheels.jpg . Both found by 
 - Heidelberg Cpg 691 f. 42r, 15th century: table of eclipses, each a disc marked sol or luna, all black when total, red with a black part when partial. https://pannous.com/files/voynich/eclipse_compare.jpg (Freiburg, Heidelberg, our 12 moons)  
 - Idea (C, weak): only if the crescents of f67r2 show something covering the face, they may be twelve eclipses. Against: sun and moon both stand in red there, the order does not take turns (long runs of luna), and the shares covered differ, ours are all much alike. Long and short months stay the simpler reading of the two colours.  
 - No European rim with such strokes found. Still not searched: astrolabe and volvelle scales, where short and long marks count degrees.  
+
+## The red words have k, the words under the moons have t (C, by eye, 2027-01-01)  
+| words | with k 󿐢 | with t 󿐣 |  
+|---|---|---|  
+| 28 red words on the rim (lines 1 to 12) | 20 | 1 (dchetay 󿐉󿐌󿐏󿐆󿐣󿐐󿐗) |  
+| 12 labels under the moons (lines 52 to 63) | 2 (ytokar 󿐗󿐣󿐔󿐢󿐐󿐃 has both) | 8 |  
+| text in the 12 fields | about 9 | about 10 |  
+
+- 11 of the 12 red groups hold at least one k. Red: ykshy 󿐗󿐢󿐊󿐏󿐗, okar 󿐔󿐢󿐐󿐃, ykeody 󿐗󿐢󿐆󿐔󿐉󿐗, ykchy 󿐗󿐢󿐌󿐏󿐗. Moons: ytodal 󿐗󿐣󿐔󿐉󿐐󿐚, otolor 󿐔󿐣󿐔󿐚󿐔󿐃, otar dy 󿐔󿐣󿐐󿐃 󿐉󿐗.  
+- So k and t part by the kind of list on one page. It fits t_or_k.md (t leans by place), but the lean is far stronger here. Either one habit for each pass of the pen (the red was written in its own pass), or a real difference between the two lists.  
+- Two groups play on one word: ykchy.kchey.ykchys 󿐗󿐢󿐌󿐏󿐗 󿐢󿐌󿐏󿐆󿐗 󿐗󿐢󿐌󿐏󿐗󿐊 and chky.chykchs.chy 󿐌󿐏󿐢󿐗 󿐌󿐏󿐗󿐢󿐌󿐏󿐊 󿐌󿐏󿐗.  
+- No order of months or signs shared with the rims of f67r1, f67v1, f68v2 or f69r was found: no red word group comes back there.  
+
+## The strokes of the band: a drawing rule, no count (C, by eye)  
+https://pannous.com/files/voynich/f67r2_handles.jpg ; all pieces: f67r2_strokes_a.jpg, f67r2_strokes_b.jpg  
+- **Handles match their joint.** Where the two marks are round, the handles on both sides are loops (pieces 01, 06, 07, 11); where the marks are strokes, the handles are strokes (03, 04, 08). Handles on shaded bars are nearly always strokes.  
+- Short blocks have 4 strokes on the right half (pieces 00 to 05) and mostly 3 at the lower left (end of 05, 06, 07).  
+- Long blocks: 2 to 5 strokes, 5 to 9 small marks in each row, 3 to 5 strokes; faint pieces can be off by one or two. No sum comes back from block to block.  
+- So it is drawn by a pattern and by feel, not measured. A scale of days or degrees has even divisions.  
+
+## Instruments and later moon wheels  
+- **Calendar after Johannes von Gmunden (d. 1442, Vienna), copy of 1496, Nuremberg:** https://pannous.com/files/voynich/gmunden_f67r2.jpg . Ring of even marks in red, white and dark for the days, 12 signs inside it; beside it a wheel for the hours of moonlight with the moon as a crescent with a face.  
+- **Its sign names take turns in red and black, only to tell neighbours apart.** That speaks for the plain reading of our moons: colours in turn, with one slip. The long and short months are weakened by it.  
+- The calendar is later than the Voynich; whether copies of Gmunden's own time have the same wheels is open. No Bavarian or Austrian copy of the Regensburg wheel from 1300 to 1450 found. Commons search was out of order, astrolabe drawings were not looked at.  
