@@ -215,6 +215,31 @@ Pairs of neighbours at least 5 times and 4 deviations above chance, with the las
 - (U) If a Voynich word were one piece of a foreign word, as a character is in the spells, the pieces of one name would return together. They do not. Only if the text is Chinese: this speaks against "foreign words, one piece per written word". Left open: a very free spelling of the pieces (expected_pairs.md, 'freely spelled') or foreign words that hardly ever return.  
 - Limits: with each group once only 2 to 9 pairs, some of them plain Chinese from the opening verses of 楞嚴咒 (一切). Those rows have a third fewer joints; Voynich stretches of that shorter size also give 0 or 1.  
 
+## 8,545 spells of the Buddhist canon: the link sits inside double sounds and is gone at the word gap (user's choice "fetch more spells", 2027-01-01)  
+Source: CBETA XML, volumes T19 to T21 (github.com/cbeta-org/xml-p5, non-commercial, local only), passages marked as dhāraṇī, 363,571 characters, mostly Tang (不空 2,423 spells), read out by `probes/spell_corpus.py`. The edition marks double sounds (娑嚩 二合 = sva), gaps between words, and the ends of numbered groups.  
+
+**Link** (probes/across_lines.py --canon; millibits above chance, every pair once, 1,900 pairs each, mean of 20 draws):  
+
+| | inside a double sound | side by side, no gap | at a gap | at a group end |  
+|---|---|---|---|---|  
+| Tang | **256** | 66 | 16 | 3 |  
+| Cantonese | **235** | 49 | 8 | 3 |  
+| Hakka | **171** | 42 | 7 | 8 |  
+| Min | **142** | 35 | 4 | 6 |  
+| Wu | **130** | 18 | 11 | 4 |  
+| Voynich A / B, between written words | | | **111 / 185** | |  
+
+**Fixed pairs** (probes/pair_attraction.py --canon; about 30,000 joints, every group once; Voynich of that size: 10 to 13):  
+
+| Min | Wu | Hakka | Cantonese | Tang |  
+|---|---|---|---|---|  
+| 225 | 177 | 327 | 233 | 229 |  
+
+- (C) The joining of the spells is the spelling of consonant clusters: two characters for one sound. At a gap between words nothing is left. The Voynich has its link exactly **at** the gap, as strong as the spells have it inside one sound.  
+- (C) The few-pairs result of the short spells holds at full size: about twenty times as many fixed pairs as the Voynich, with 不空 alone as well (Tang 203, Cantonese 242).  
+- (U) So, only if the text is Chinese: the spells are no model for the Voynich as it is spaced. What could still save them: the Voynich gaps are not word gaps but stand between the pieces of one sound, and the pieces are spelled so freely that no pair returns.  
+- Limits: 72 to 90 % of the characters have a dialect reading (spell characters such as 嚩 read as their plain twin); a broken reading ends a run. The gaps are those of the printed edition. The same spell stands in several books, hence every pair and group once.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  

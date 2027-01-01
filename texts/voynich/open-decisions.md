@@ -14,3 +14,10 @@
 2. more hidden structure: number rows and fixed steps in the circles, star pages, plant labels  
 3. what makes the word link: Chinese texts or dialects where sounds change before the next word  
 4. the older dialect comparisons without the novel, on medical books only  
+
+## User's choice 2027-01-01, morning popup: all four, in this order  
+1. fetch more spells: done, 8,545 spells (theories/linked_syllables.md)  
+2. Chinese chant or song texts that write filler sounds between the words  
+3. Min or Fuzhou texts in Latin letters that write the changed sounds as spoken  
+4. what kind of writing removes the returning pairs but keeps one joining rule  
+Not answered: should the belief 'foreign words in Chinese syllables or linked speech' change? The spells speak against the first half now.  

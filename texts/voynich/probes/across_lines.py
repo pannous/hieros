@@ -13,7 +13,8 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--groups": is the link of the spells only inside a group of Indian words or also across the 。 between two groups?
 "--breaks": could a Voynich line hide breaks where the next word starts freely, and is the link even along the line?
 "--strays": the few joints that break the rules, with their words, places and pages, to be read by eye.
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks|--strays] > across_lines[_verse|_once|...].out"""
+"--canon": the same for the 8,545 spells of the Buddhist canon: link inside double sounds, side by side, over gaps, over group ends.
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks|--strays|--canon] > across_lines[_verse|_once|...].out"""
 import html
 import random
 import re
@@ -50,6 +51,8 @@ CLOSING_SOUNDS = "ŋnmtkpʔh"
 LINE_END_WORDS = {"am", "ary", "aly", "dam", "arom"}
 STRAY = 0.25  # a joint found this seldom against chance breaks a rule
 BREAK_FLOOR, PLACES_SHOWN = 25, 7  # expected joints an avoided start needs; joints of the line measured one by one
+CANON, CANON_SIZE = Path(__file__).parent / "data" / "dharani_cbeta" / "spells.tsv", 1900
+CANON_TWINS = dict(zip("嚩嚕儞抳隷曩鉢吒誐拏毘謨弭哆攞覩訶㘑㗚囕娜埵唎囉蘖抧", "縛魯你尼隸囊缽咤我拿毗模米多羅睹呵隸栗覽那朵利羅糵支"))  # spell characters = a plain one with a mark
 BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
 VERSE_DEALS, SAMPLES = 50, 20
 PROSE_LINE = {"Latin": 6, "German": 7, "Sanskrit": 5}  # words, as long as the verse lines
@@ -116,12 +119,44 @@ def sanskrit():
     return [h for h in halves if len(h) >= 3], cut(plain(" ".join(prose)), PROSE_LINE["Sanskrit"])
 
 
-def sound_of(source):
+def sound_of(source, more_twins=()):
     """character -> syllable in one dialect; a rare spell character by its common twin"""
     from chinese_varieties import readings
     from weight_ring import SPELL_CHARACTERS
-    known = readings(source)
-    return lambda c: known.get(c) or known.get(SPELL_CHARACTERS.get(c))
+    known, twins = readings(source), {**dict(more_twins), **SPELL_CHARACTERS}
+    return lambda c: known.get(c) or known.get(twins.get(c))
+
+
+def canon_spells():
+    """author, spell: the marked spells of the canon (spell_corpus.py)"""
+    return [line.split("\t")[1:] for line in CANON.read_text(encoding="utf8").splitlines()]
+
+
+def canon():
+    """the spells of the canon, a hundred times as many as above: how strong is the link inside a double sound (娑嚩²), between characters without a gap,
+    over a gap, over the end of a numbered group? Every pair once, each kind measured on CANON_SIZE pairs; the Voynich beside it"""
+    from chinese_varieties import CORE
+    from word_edges import voynich
+    rng = random.Random(SEED)
+    joints = defaultdict(set)
+    for _, spell in canon_spells():
+        signs = [(m[1], m[2]) for m in re.finditer(r"(.)([² 。□]*)", spell)]
+        for (a, gap), (b, after) in zip(signs, signs[1:]):
+            kind = "group end" if "。" in gap else "gap" if " " in gap else "double sound" if "²" in after else "side by side"
+            if "□" not in a + gap + b:
+                joints[kind].add((a, b))
+
+    def measured(pairs):
+        draws = [tie([rng.sample(pairs, CANON_SIZE)], rng) for _ in range(SAMPLES)] if len(pairs) >= CANON_SIZE else [float("nan")]
+        return f"{sum(draws) / len(draws):6.0f} [{min(draws):4.0f} {max(draws):4.0f}] of {len(pairs):6}"
+    print(f"millibits above chance, every pair once, {SAMPLES} draws of {CANON_SIZE} pairs [lowest highest] of all pairs\n")
+    for dialect, source in CORE.items():
+        sound = sound_of(source, CANON_TWINS)
+        heard = {kind: [(sound(a)[-1], sound(b)[0]) for a, b in sorted(pairs) if sound(a) and sound(b)] for kind, pairs in joints.items()}
+        print(f"{dialect:24}" + "   ".join(f"{kind}: {measured(heard[kind])}" for kind in ("double sound", "side by side", "gap", "group end")), flush=True)
+    for name, lines in voynich().items():
+        pairs = sorted({pair for line in lines for pair in zip(line, line[1:])})
+        print(f"{name:24}between words: {measured([(a[-1], b[0]) for a, b in pairs])}")
 
 
 def chinese():
@@ -506,6 +541,8 @@ def breaks():
 
 
 def main():
+    if "--canon" in sys.argv:
+        return canon()
     if "--strays" in sys.argv:
         return strays()
     if "--breaks" in sys.argv:

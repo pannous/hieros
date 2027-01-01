@@ -27,6 +27,7 @@ SPELLINGS = (1, 2, 3, 4, 6, 8, 12)  # so many spellings of every unit, the n-th 
 FREEDOM_DEALS = 60
 FREEDOM_OUT = Path(__file__).with_name("pair_attraction_freedom.out")  # written by --freedom
 SPELLS_OUT = Path(__file__).with_name("pair_attraction_spells.out")  # written by --spells
+CANON_OUT = Path(__file__).with_name("pair_attraction_canon.out")  # written by --canon
 LISTS_OUT = Path(__file__).with_name("pair_attraction_lists.out")  # written by --lists
 WHOLE_OUT = Path(__file__).with_name("pair_attraction_whole_words.out")  # written by --whole-words
 WHOLE_ROUNDS, WHOLE_SPELLINGS = 3, (1, 2, 3, 4, 6)  # joining again gives words of up to 2, 4, 8 syllables
@@ -248,6 +249,20 @@ def spells():
                 kept.append(row)
         texts[f"{name.split()[1]} {dialect}"] = kept
     beside_voynich(texts, SPELLS_OUT, random.Random(SEED))
+
+
+def canon():
+    """the spells of the Buddhist canon (spell_corpus.py), every group of words once: fixed pairs at the full size of the Voynich; Amoghavajra (不空) alone as one hand"""
+    from across_lines import CANON_TWINS, canon_spells, sound_of
+    from chinese_varieties import CORE
+    texts = {}
+    for dialect, source in CORE.items():
+        sound = sound_of(source, CANON_TWINS)
+        for name, author in (("canon", ""), ("  不空 alone", "不空")):
+            groups = dict.fromkeys(group for by, spell in canon_spells() if author in by for group in re.split("[。□]", re.sub("[² ]", "", spell)))
+            rows = [[sound(c) for c in group] for group in groups]
+            texts[f"{name} {dialect}"] = [row for row in rows if len(row) > 1 and all(row)]
+    beside_voynich(texts, CANON_OUT, random.Random(SEED))
 
 
 def beside_voynich(texts, out_file, rng):
@@ -927,6 +942,8 @@ if __name__ == "__main__":
         sys.exit(changed_copies())
     if "--whole-words" in sys.argv:
         sys.exit(whole_words())
+    if "--canon" in sys.argv:
+        sys.exit(canon())
     if "--spells" in sys.argv:
         sys.exit(spells())
     if "--lists" in sys.argv:
