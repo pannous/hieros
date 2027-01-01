@@ -299,7 +299,7 @@ The first running Chinese text found in which the writer notes the first sounds 
 傷寒論 goes the same way (13,336 joints).  
 
 - (C) First plain Chinese that has the three word counts of the Voynich at once: a syllable a word, two syllables in every third or fourth. The many words that occur once, which free spelling alone never gave (12 spellings: 25 %), come from the chance gaps.  
-- (C) The pairs become few as well, but not in the same setting: where the counts fit, 55 to 99 pairs are left; where 10 are left, there are too many different words.  
+- (C) The pairs become few as well, but not in the same setting: where the counts fit, 64 to 105 pairs are left; where 12 are left, there are too many different words.  
 - (C) The link stays whatever the gaps and spellings are, but it is far too strong here (about 900 against 156), because every sound changes by rule. Real Matsu speech has 107 (1,500 joints).  
 - (C) Against it stands the inside of the word: the two syllables of a written word should know each other, and no cut of the Voynich words gives halves that do (expected_pairs.md, "Every other cut inside the word").  
 - (U) Likely only if the text is Chinese: written by ear, the gaps set by feeling, every word in a few spellings.  
@@ -326,7 +326,7 @@ Now only a third of the first sounds is written as changed, two syllables stand 
 | **Voynich** | 29,632 | **10** | **156** | **6,941** | **10.2** | **68 %** |  
 | 黃帝內經 | 29,336 | 16 | 154 | 7,175 | 10.8 | 75 % |  
 | **Currier A / B** | 9,190 / 20,442 | **0 / 8** | **122 / 195** | **3,234 / 4,809** | **9.8** | **69 / 68 %** |  
-| 傷寒論, the same setting | 13,336 | 6 | 149 to 162 | 3,887 | 10.4 | 69 % |  
+| 傷寒論, the same setting | 13,336 | 6 | 162 | 3,887 | 10.4 | 69 % |  
 
 Example (the number marks the spelling, Z = ts, C = tsh): sɛi2ʔ Zai0 uo0ŋta0 Ca0ŋ i3 si3ŋ li2ŋ yo0ʔ i0.  
 
