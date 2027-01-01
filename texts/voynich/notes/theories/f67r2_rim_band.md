@@ -86,3 +86,14 @@ https://pannous.com/files/voynich/f67r2_moons.jpg
 - https://pannous.com/files/voynich/shilin_daynight.jpg : 晝夜長短之圖, curved lines and the 100 刻 round the rim. Not like the band.  
 - **Idea (C, seen after looking):** the band has only two kinds of stroke, whole ones and ones broken in two (upper and lower half). So do hexagrams: whole line yang, broken line yin. Then L = whole, broken, whole; `:` = one broken line; S = whole lines only.  
 - Against: hexagrams have six lines, L has about 11 to 17, and the 12 month hexagrams change step by step, the band does not. The strokes stand along the radius, in the print they lie across it. Whole and broken strokes are also simple ornament.  
+
+## Nearest Chinese drawing so far: 名圖 of 司馬光's 潛虛 (C, by eye, 2027-01-01)  
+In 楊甲 六經圖 vol. 1 (四庫全書 copy, archive.org 06043611.cn, picture 161; the book is Song, this copy Qing).  
+- Beside f67r2: https://pannous.com/files/voynich/qianxu_f67r2.jpg ; more wheels of the volume: https://pannous.com/files/voynich/liujing_wheels.jpg  
+- What it is: 齊 in the middle, 54 names in a ring, and outside each name its two numbers from 1 to 10 in counting rods. The ring is the year from the winter solstice; 52 names carry 7 days each, 364 in all (潛虛: 周三百六十四變，變尸一日).  
+- Alike: a closed band of small groups of strokes on the rim, strokes standing along the radius, one word ring just inside, and it stands for a year.  
+- Not alike: no moons, no 12 fields, no handles, no shaded bars, no two rows of small marks. The rods change from group to group (1 to 10); our groups have nearly always 3 or 4 strokes, so they cannot be such numbers. 54 groups against about 34 seen here (about 50 estimated by Ember).  
+- Verdict: same kind of drawing, not the same drawing. The full ring of 64 hexagrams (伏羲先天圖) in the same volume is also a band of strokes, but six per group and lying across the radius.  
+
+## Do colours slip on other wheels?  
+f67r1 (stars, blue, red, twelve times) and f69v (blue, grey, fourteen times) have no slip. A weak sign that the double moons are meant: there the shape of the ray or tube told the painter the colour, the moons are all alike.  
