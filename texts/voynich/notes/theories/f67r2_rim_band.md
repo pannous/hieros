@@ -97,3 +97,10 @@ In 楊甲 六經圖 vol. 1 (四庫全書 copy, archive.org 06043611.cn, picture 
 
 ## Do colours slip on other wheels?  
 f67r1 (stars, blue, red, twelve times) and f69v (blue, grey, fourteen times) have no slip. A weak sign that the double moons are meant: there the shape of the ray or tube told the painter the colour, the moons are all alike.  
+
+## European moon wheels: nearer than the Chinese ones in everything but the rim (by eye, 2027-01-01)  
+Side by side: https://pannous.com/files/voynich/moon_wheels.jpg . Both found by others (voynichviews.wordpress.com, 29 Nov 2018), who read our moon colours in the same order.  
+- **Clm 14456 f. 70v, St. Emmeram in Regensburg, 9th century** (Commons: CLM_14456_70v71r.jpg): 12 fields, the month names round the rim, one moon in each field in red and yellow, the days of the moon below it. Same plan as f67r2.  
+- Biblioteca de Catalunya Ms 1452 f. 45r, 1400 to 1450: 12 fields, 12 moons, the zodiac names round the rim, lines to the middle.  
+- Not alike: both show the phases of one month, crescent to full and back; all moons of f67r2 are crescents with a face. Their colours do not take turns. Neither has a band of strokes on the rim, nor text blocks in the fields.  
+- So the plan of f67r2 (12 fields, a moon in each, 12 names outside) is a known European one, Bavaria included; the rim band has no near relative there yet, and only a distant one in China (名圖).  
