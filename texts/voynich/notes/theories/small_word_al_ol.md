@@ -166,3 +166,18 @@ Share of -l 󿐚 (against -r 󿐃) after a or o, by the next sign (probes/gallow
 
 - (U, weak after the correction) Phrases may return, written or spoken with other endings. That is one half of an answer to "no fixed phrases": the stem carries the phrase, the ending is free.  
 - Against: the stems are few (qok-, ch-, sh-, ok-), and neighbours in the book resemble each other, which the dealing breaks; part of the surplus may come from that.  
+
+## l-, ol-, qol- before ch and sh: which one stands depends on the word before (read by eye, 2027-01-01, bath pages f75 to f84)  
+All places where l, ol or qol stands before a ch- or sh- word, joined or apart, listed with the word before and read through.  
+
+| the word before ends in | then comes | example |  
+|---|---|---|  
+| -y 󿐗 | l-, qol- or ol- | qokedy lchedy 󿐝󿐔󿐢󿐆󿐉󿐗 󿐚󿐌󿐏󿐆󿐉󿐗, shedy qolchedy 󿐊󿐏󿐆󿐉󿐗 󿐝󿐔󿐚󿐌󿐏󿐆󿐉󿐗, lshedy olshedy 󿐚󿐊󿐏󿐆󿐉󿐗 󿐔󿐚󿐊󿐏󿐆󿐉󿐗 |  
+| -n 󿐁 | ol-, never l-, qol only twice (olkain qol sheedy, saiin qol shedy) | qokaiin olchedy 󿐝󿐔󿐢󿐐󿐀󿐀󿐁 󿐔󿐚󿐌󿐏󿐆󿐉󿐗, otain ol shedy 󿐔󿐣󿐐󿐀󿐁 󿐔󿐚 󿐊󿐏󿐆󿐉󿐗 |  
+| -r 󿐃 | ol-, never l-, qol once (shear qolchy, f77r.24) | qokar olchedy 󿐝󿐔󿐢󿐐󿐃 󿐔󿐚󿐌󿐏󿐆󿐉󿐗, dar ol shedy 󿐉󿐐󿐃 󿐔󿐚 󿐊󿐏󿐆󿐉󿐗 |  
+| -l 󿐚 | mostly ol-, sometimes l- or qol- | dal olchedy 󿐉󿐐󿐚 󿐔󿐚󿐌󿐏󿐆󿐉󿐗, dal lchedy 󿐉󿐐󿐚 󿐚󿐌󿐏󿐆󿐉󿐗 |  
+
+- (C) The bare l- needs a -y (now and then an -l) before it. After -n and -r the o is always there. This is the known rule for o- and qo- before k and t (cipher_facts.md, qo- after -y, o- after -n and -r), now seen on l as well, with a third form that has no vowel at all.  
+- (U) It looks like one small word in three forms, l / ol / qol, whose vowel may fall away after a vowel, if -y is a vowel.  
+- (C) ol and qol stand joined or apart in the same surroundings (qokain olchedy, qokain ol chedy), so the gap after them means little.  
+- Limits: bath pages only, one hand; doubtful gaps of the transcription read as gaps; -y is the commonest ending there, so the strong sign is the empty place after -n and -r, not the many -y.  

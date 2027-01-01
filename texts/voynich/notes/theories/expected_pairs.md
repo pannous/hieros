@@ -325,6 +325,7 @@ User's choice "Words on the same page". Clumping: how unevenly a word is spread 
 User's choice "Read down the page". Common words compared at every distance from 2 to 60 words, and with the word at the same place in the lines below.  
 - (C) **No other reading order shows up.** Voynich B stays at 0.5 to 1.6 at all distances, dealt pages at 0.5 to 1.3. Same place in the lines below: 0.8 to 1.4, once 1.8 six lines down.  
 - Chinese by ear keeps traces up to about 20 words on.  
+- (C, 2027-01-01) The same with a count that free spelling cannot blur, over all words (probes/piece_freedom.py --orders → piece_freedom_orders.out; same two words again, found / chance on the page): Voynich next word 2.19, every other distance up to 30 words 0.96 to 1.09, lines below 0.96 to 1.12. Tang poems: next word 2.11, others 1.00 to 1.10; written in columns, the 2.11 shows up at once in the line below. So the Voynich is not written in columns. Every other line backwards would give 1.44 at the next word and every second word first 1.24 to 1.35 at four and five words on; the Voynich shows no such second peak.  
 
 ### One sign per word (2026-12-31, probes/pair_attraction.py --one-sign → pair_attraction_one_sign.out)  
 User's choice. Does one part of each word form its own row? Thousandths of a bit above the same line in other orders.  

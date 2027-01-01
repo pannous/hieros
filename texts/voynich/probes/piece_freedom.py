@@ -36,6 +36,10 @@ KNOWN_JOININGS = {
                 "k t only": lambda u: {"t": "k"}.get(u, u), "ch sh only": lambda u: {"sh": "ch"}.get(u, u),
                 "l r": lambda u: {"r": "l"}.get(u, u), "all n r l": lambda u: "l" if u in ("r", "l") or u[-1] == "n" else u}}
 RETURN_SPELLINGS = (1, 2, 4, 8)
+RETURNS_HEAD = "equal joints found / chance, section held | page held; in each: touching sounds held (all leaves, odd, even), then the place alone held (all words, without the 30 commonest)\n" + f"{'text':44}{'joints':>8}{'words':>7}"
+EDGES_OFF = ((1, 0), (0, 1), (1, 1), (2, 1), (1, 2))  # signs
+PLACES_ON, LINES_BELOW, ORDER_LINES = (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 20, 30), (1, 2, 3, 4, 5, 6), 20
+LINE_SHIFTS = (("lines below", 0, False), ("lines below, one place left", -1, False), ("lines below, one place right", 1, False), ("lines below, from the line's end", 0, True))
 LEFT_OUT = 30  # commonest words
 PLACES = (400, 20)  # lines in a section, lines on a page
 KINDS = (*TEXTS, "buddhist", "dharani", "verse", "Tang poems", "star song", *CANON_KINDS)
@@ -306,8 +310,7 @@ def returns_row(name, by_place):
 
 
 def voynich_returns():
-    print("equal joints found / chance, section held | page held; in each: touching sounds held (all leaves, odd, even), then the place alone held (all words, without the 30 commonest)")
-    print(f"{'text':44}{'joints':>8}{'words':>7}")
+    print(RETURNS_HEAD)
     for languages in ("AB", "A", "B"):
         returns_row(f"Voynich {languages}", [voynich_material(place, languages) for place in (lambda t: t.I, lambda t: t.folio)])
 
@@ -342,6 +345,70 @@ def kinds_of_text():
         for label, order in ((name, words), ("   dealt anew (control)", rng.sample(words, len(words)))):
             rows = [order[i:i + CONTROL_LINE] for i in range(0, len(order), CONTROL_LINE)]
             returns_row(label, [spoken_material(rows, list, together) for together in PLACES])
+
+
+def changed_by_neighbour(material, rng):
+    """the last sign of every word turned into another one, by a fixed table that looks at the next word's first sign; then that first sign by the last one"""
+    lasts, firsts = (sorted({joint[side] for joint in material}) for side in (4, 5))
+    last_table = {first: dict(zip(lasts, rng.sample(lasts, len(lasts)))) for first in firsts}
+    first_table = {last: dict(zip(firsts, rng.sample(firsts, len(firsts)))) for last in lasts}
+    out = []
+    for a, b, place, half, last, first in material:
+        new_last = last_table[first][last]
+        new_first = first_table[new_last][first]
+        out.append(([*a[:-1], new_last], [new_first, *b[1:]], place, half, new_last, new_first))
+    return out
+
+
+def without_edges(material, last, first):
+    """so many signs taken off the end of the first word and the front of the second: what a neighbour can have changed is gone"""
+    return [(a[:len(a) - last], b[first:], *rest) for a, b, *rest in material]
+
+
+def neighbour_changes():
+    """a sign that changes beside the neighbouring word: can it hide the order between words? Planted in Chinese, then looked at with the touching signs taken off"""
+    rng = random.Random(SEED)
+    print(RETURNS_HEAD)
+    rows = linked_speech("黃帝內經", LINKED_SIZE, (1, 1, 1, 1, 1, 2), rng, PLANTED_CHANGED)
+    made = [[[spelled_units(s, 4, rng) for s in word] for word in row] for row in rows]
+    chinese = []
+    for together in PLACES:
+        spelled = iter([s for row in made for word in row for s in word])
+        chinese.append([(a, b, place, half, a[-1], b[0]) for a, b, place, half, *_ in spoken_material(rows, lambda _, spelled=spelled: next(spelled), together)])
+    planted = [changed_by_neighbour(material, random.Random(SEED)) for material in chinese]
+    voynich = [voynich_material(place) for place in (lambda t: t.I, lambda t: t.folio)]
+    for name, by_place in {"黃帝內經, four spellings": chinese, "  the same, edges changed by the neighbour": planted, "Voynich": voynich}.items():
+        returns_row(name, by_place)
+        for last, first in EDGES_OFF:
+            returns_row(f"     off: {last} at the end, {first} at the front", [without_edges(material, last, first) for material in by_place])
+
+
+def other_orders():
+    """are the words there, but in another reading order? Equal joints, found / chance with the page held, for the word so many places on, and for the word at the same place so many lines below; Tang poems as written, and written down in columns"""
+    sound = sound_of(FUZHOU)
+    toks = [t for t in tokens() if t.locus == "P" and t.word.isalpha()]
+    pages = {}
+    for t in toks:
+        pages.setdefault(t.folio, {}).setdefault(t.line, []).append(tuple(t.word))
+    voynich = [list(lines.values()) for lines in pages.values()]
+    said = [tuple(sound(c) or c) for c in book_text("Tang poems")]
+    sheet = ORDER_LINES * CONTROL_LINE
+    sheets = [said[i:i + sheet] for i in range(0, len(said) - sheet + 1, sheet)]
+    poems = [[words[k * CONTROL_LINE:(k + 1) * CONTROL_LINE] for k in range(ORDER_LINES)] for words in sheets]
+    columns = [[words[k::ORDER_LINES] for k in range(ORDER_LINES)] for words in sheets]
+    zigzag = [[line[::-1] if k % 2 else line for k, line in enumerate(page)] for page in poems]
+    every_second = [[line[::2] + line[1::2] for line in page] for page in poems]
+    for name, book in {"Voynich": voynich, "Tang poems": poems, "  written in columns": columns, "  every other line backwards": zigzag, "  first every second word of a line": every_second}.items():
+        cells = {"places on": [], "lines below": [], "lines below, one place left": [], "lines below, one place right": [], "lines below, from the line's end": []}
+        for label, far, pairs in [*(("places on", d, lambda page, d=d: (lambda run: zip(run, run[d:]))([w for line in page for w in line])) for d in PLACES_ON),
+                                  *((label, d, lambda page, d=d, shift=shift, back=back: [(x[i], y[-1 - i if back else i + shift]) for x, y in zip(page, page[d:]) for i in range(len(x)) if 0 <= i + shift < len(y)])
+                                    for label, shift, back in LINE_SHIFTS for d in LINES_BELOW)]:
+            material = [(a, b, n, 0, "", "") for n, page in enumerate(book) for a, b in pairs(page)]
+            _, equal, chance = returning(*joints_for(material, touching=False), {})
+            cells[label].append(f"{far}: {equal / chance:.2f}")
+        print(f"\n{name}, {sum(len(line) for page in book for line in page)} words")
+        for label, row in cells.items():
+            print(f"   {label:34}" + "  ".join(row), flush=True)
 
 
 def joinings():
@@ -390,6 +457,12 @@ def main():
         return
     if "--kinds" in sys.argv:
         kinds_of_text()
+        return
+    if "--neighbour" in sys.argv:
+        neighbour_changes()
+        return
+    if "--orders" in sys.argv:
+        other_orders()
         return
     if "--joinings" in sys.argv:
         joinings()

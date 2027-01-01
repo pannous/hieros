@@ -31,3 +31,10 @@ User's choice 2027-01-01, noon, in this order (belief 'written down by ear' adde
 3. old Chinese written down from hearing: how many spellings does a syllable get?  
 Added 12:50: first join the endings too (every joining of signs, learnt on half the leaves, judged on the other half); last: a kind of Chinese text with few returning pairs by nature.  
 Both done: no joining of signs brings the pairs back; Tang poems come nearest but still have 56 fixed pairs against 0 to 5 (theories/linked_syllables.md). Points 2 and 3 are still open.  
+
+## User's choice 2027-01-01, 14:00: all four, in this order (the question on the belief 'four spellings' was skipped, so it stays as it is)  
+1. signs that change beside the neighbouring word: the script run stopped after its first row, no result  
+2. words out of order: done, no other reading order (theories/expected_pairs.md)  
+3. old Chinese written down from hearing: how many spellings does a syllable get?  
+4. real letters for the spellings  
+Then the user stopped all Python scripts: for now only reading by eye.  
