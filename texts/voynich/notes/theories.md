@@ -56,6 +56,7 @@ Theories we don't follow and refuted ones: Negatives/bad_theories.md.
 - [sixteen](theories/sixteen.md): no list of 16 explains the inner f57v ring; geomancy and magic square weakened; lead: Vienna Cod. 2352 (Prague 1392/93) f. 95r, alphabet rings beside a fortune book with 16 kings  
 - [mirror key](theories/mirror_key.md): shifted ring read backwards, filled by eye to Latin letter shares; B words read et / der / des / dem; tuned on f44v and f103r, no sentence  
 - [letter mysticism](theories/letter_mysticism.md): Coptic treatise of 1393 on the letter shapes (Υ = descent to the dead and rising), Pachomius, Demotic table, Mandeville's Egyptian ABC, the ornate sign 󿑫  
+- [rim band of f67r2](theories/f67r2_rim_band.md): long and short blocks with three kinds of joint on the twelve-moon wheel, 12 long ones visible; table of fields in all wheels  
 - [dial / scale](theories/f57v_dial.md): 4 quarters × 17 counting positions  
 - [★ Greek letter-numerals on the ring](theories/f57v_dial.md): Cadmus' 17 lacks Η Θ, so the ring jumps 7 → 10; an/ain/aiin = 10/20/30 at Ι Κ Λ, y = Ρ 100; "oteos aiin" = "… 30" weakened (a cut oteo saiin), -laiin = 31 untested  
 - [Word totals point to names (isopsephy / onomancy)](theories/f57v_dial.md): a word's Greek total stands for every name with the same total, as in Pompeii's "I love her whose number is 545" and the Sphere of Apuleius (name + moon day, mod 30); label totals mod 30 at chance, lead kept (user, 2026-12-25)  
