@@ -1,0 +1,10 @@
+21 stanzas, 687 characters, 186 different
+commonest: 吾 9.3% 何 4.9% 來 4.8% 令 4.1% 嬰 3.1% 烏 2.8% 子 2.2% 幾 1.9% 哺 1.7% 盧 1.7% 諸 1.7% 時 1.5%
+pairs at least 5 times (chance): 令吾 23 (2.6), 來嬰 15 (1.0), 何來 10 (1.6), 幾令 10 (0.5), 微令 9 (0.4), 哺聲 7 (0.1), 母何 7 (0.3), 尊盧 7 (0.2), 吾哺 6 (1.1), 何吾 6 (3.2), 意何 6 (0.4), 何零 6 (0.3), 去時 6 (0.1), 吾何 5 (3.2), 何嬰 5 (1.0), 諸韓 5 (0.1)
+Min (Taiwan)             songs: link   -20 [ -29  -12]  returning pairs 17.0  commonest   8%   verse: link    -5 [ -35   17]  returning pairs  9.2  commonest   6%
+Wu (Shanghai)            songs: link    -4 [  -8    0]  returning pairs 18.0  commonest   8%   verse: link     8 [ -31   60]  returning pairs  9.9  commonest   6%
+Hakka (Meixian, 1900s)   songs: link   -49 [ -55  -40]  returning pairs 17.0  commonest   8%   verse: link     1 [ -48   58]  returning pairs  8.0  commonest   7%
+Cantonese                songs: link   -35 [ -40  -27]  returning pairs 17.0  commonest   8%   verse: link     9 [ -34   53]  returning pairs  8.6  commonest   7%
+Tang                     songs: link     9 [   0   20]  returning pairs 16.0  commonest   8%   verse: link    21 [ -27   70]  returning pairs  7.2  commonest   5%
+Currier A                link   123 [  76  176]  returning pairs  0.3  commonest   4%
+Currier B                link   225 [ 153  284]  returning pairs  0.1  commonest   4%

@@ -14,7 +14,8 @@ Latin, Middle High German, Sanskrit and Chinese verse, Chinese spells (dharani),
 "--breaks": could a Voynich line hide breaks where the next word starts freely, and is the link even along the line?
 "--strays": the few joints that break the rules, with their words, places and pages, to be read by eye.
 "--canon": the same for the 8,545 spells of the Buddhist canon: link inside double sounds, side by side, over gaps, over group ends.
-usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks|--strays|--canon] > across_lines[_verse|_once|...].out"""
+"--fillers": old Chinese songs with their filler sounds written in: do they link, do their pairs return?
+usage: PYTHONPATH=. python3 across_lines.py [--verse|--once|--rules|--places|--names|--values|--spelling|--groups|--breaks|--strays|--canon|--fillers] > across_lines[_verse|_once|...].out"""
 import html
 import random
 import re
@@ -53,6 +54,7 @@ STRAY = 0.25  # a joint found this seldom against chance breaks a rule
 BREAK_FLOOR, PLACES_SHOWN = 25, 7  # expected joints an avoided start needs; joints of the line measured one by one
 CANON, CANON_SIZE = Path(__file__).parent / "data" / "dharani_cbeta" / "spells.tsv", 1900
 CANON_TWINS = dict(zip("嚩嚕儞抳隷曩鉢吒誐拏毘謨弭哆攞覩訶㘑㗚囕娜埵唎囉蘖抧", "縛魯你尼隸囊缽咤我拿毗模米多羅睹呵隸栗覽那朵利羅糵支"))  # spell characters = a plain one with a mark
+SONGS = Path(__file__).parent / "data" / "chant" / "china_songs"  # 樂府詩集 54 and 19, zh.wikisource raw pages, fetched 2027-01-01
 BLOCK = 20  # verse lines dealt among each other, the size of a Voynich page
 VERSE_DEALS, SAMPLES = 50, 20
 PROSE_LINE = {"Latin": 6, "German": 7, "Sanskrit": 5}  # words, as long as the verse lines
@@ -540,7 +542,48 @@ def breaks():
                   + " ".join(f"{sum(tie([rng.sample(at[i], size)], rng) for _ in range(5)) / 5:.0f}" for i in range(PLACES_SHOWN)), flush=True)
 
 
+def filler_songs():
+    """the dance song 公莫舞 and the three court songs 上邪 晚芝 艾如張 (樂府詩集 54 and 19): old songs whose filler sounds were written in with the words"""
+    dance, court = ((SONGS / f"{name}.raw").read_text(encoding="utf8") for name in ("yuefu54", "yuefu19"))
+    court = court.split("==宋鼓吹鐃歌三首==")[1].split("==[[宋鼓吹鐃歌]]")[0]
+    rows = [line for line in dance.splitlines() if line.startswith("吾不見公莫時吾何嬰")] + [line for line in court.splitlines() if line and line[0] not in ":="]
+    return [run for row in rows for run in re.findall("[㐀-鿿]+", re.sub(r"-\{(.*?)\}-", r"\1", row))]
+
+
+def fillers():
+    """songs with written filler sounds: which characters fill, which pairs return, how strong is the link? Verse and Voynich in pieces of the same size"""
+    from chinese_varieties import CORE
+    from word_edges import voynich
+    rng = random.Random(SEED)
+    songs = filler_songs()
+    signs, pairs = Counter("".join(songs)), Counter(a + b for song in songs for a, b in zip(song, song[1:]))
+    print(f"{len(songs)} stanzas, {signs.total()} characters, {len(signs)} different")
+    print("commonest: " + " ".join(f"{c} {n / signs.total():.1%}" for c, n in signs.most_common(12)))
+    print("pairs at least 5 times (chance): " + ", ".join(f"{p} {n} ({signs[p[0]] * signs[p[1]] / signs.total():.1f})" for p, n in pairs.most_common() if n >= 5))
+
+    def pieces(lines, size):
+        """link of pieces with as many neighbours, every pair once: mean [lowest highest]; pairs that return 5 times; share of the commonest word"""
+        joints, out = [pair for line in lines for pair in zip(line, line[1:])], []
+        for _ in range(SAMPLES):
+            at = rng.randrange(max(len(joints) - size, 1))
+            piece = joints[at:at + size]
+            out.append((tie([[(a[-1], b[0]) for a, b in sorted(set(piece))]], rng), sum(n >= 5 for n in Counter(piece).values()),
+                        Counter(a for a, _ in piece).most_common(1)[0][1] / len(piece)))
+        links, returning, top = zip(*out)
+        return f"link {sum(links) / SAMPLES:5.0f} [{min(links):4.0f} {max(links):4.0f}]  returning pairs {sum(returning) / SAMPLES:4.1f}  commonest {sum(top) / SAMPLES:4.0%}"
+    size = pairs.total()
+    verse = {name.split(", ")[1]: rows for name, rows in chinese() if "verse" in name}
+    for dialect, source in CORE.items():
+        sound = sound_of(source)
+        heard = [[s for s in map(sound, song) if s] for song in songs]
+        print(f"{dialect:24} songs: {pieces(heard, size)}   verse: {pieces(verse[dialect.split(', ')[0]], size)}")
+    for name, lines in voynich().items():
+        print(f"{name:24} {pieces(lines, size)}")
+
+
 def main():
+    if "--fillers" in sys.argv:
+        return fillers()
     if "--canon" in sys.argv:
         return canon()
     if "--strays" in sys.argv:

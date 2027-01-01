@@ -240,6 +240,23 @@ Source: CBETA XML, volumes T19 to T21 (github.com/cbeta-org/xml-p5, non-commerci
 - (U) So, only if the text is Chinese: the spells are no model for the Voynich as it is spaced. What could still save them: the Voynich gaps are not word gaps but stand between the pieces of one sound, and the pieces are spelled so freely that no pair returns.  
 - Limits: 72 to 90 % of the characters have a dialect reading (spell characters such as 嚩 read as their plain twin); a broken reading ends a run. The gaps are those of the printed edition. The same spell stands in several books, hence every pair and group once.  
 
+## Songs with filler sounds written in: no link, and the fillers return as fixed phrases (user's choice "chant with filler sounds", 2027-01-01, probes/across_lines.py --fillers → across_lines_fillers.out)  
+
+Old songs whose singing sounds were written down among the words (聲辭合寫), from 樂府詩集: the dance song 公莫舞 (book 54) and the court songs 上邪, 晚芝, 艾如張 (book 19). 21 stanzas, 687 characters, 186 different.  
+
+- 公莫舞: 吾不見公莫時**吾何嬰**公**來嬰**姥時**吾哺聲**何為茂時為**來嬰**當恩吾明月之土轉起**吾何嬰**土**來嬰**轉去**吾哺聲** …  
+- 晚芝: 幾令吾幾令諸韓亂發正令吾 / 幾令吾諸韓從聽心令吾 … 韓**微令吾**  
+
+| | link (pairs once) | pairs that return 5 times or more | commonest word |  
+|---|---|---|---|  
+| songs, five dialects | -49 to 9 | 16 to 18 | 8 % |  
+| Chinese verse, same size | -5 to 21 | 7 to 10 | 5 to 7 % |  
+| Currier A / B, same size | **123 / 225** | 0.3 / 0.1 | 4 % |  
+
+- (C) The fillers are ready phrases (令吾 23 times, 來嬰 15, 何來 10, 哺聲 7, 尊盧 7). They do not change with the sound before them: 來嬰 stands after 公, 土 and many others alike. So they bring more returning pairs, not fewer, and no link.  
+- (U) Only if the text is Chinese: written filler sounds of this kind do not explain the Voynich. A filler that changes with its neighbour, as 啊 = ya, wa, na, is another matter (next section).  
+- Limits: very short, one small piece only; songs of Han to Song times read with much later sounds, so a link of their own day could be hidden. 玉音法事, the Taoist hymn book with filler sounds in its notation, is online only without the sung part.  
+
 ## A sound added between two words, as in 啊 = ya, wa, na (user's choice "What makes the word link", 2026-12-31; probes/word_edges.py added → word_edges_added.out)  
 Rule planted: a syllable that starts with a vowel gets y or w after a vowel, the nasal again after a nasal, nothing after a stop; medical books only, kept in the whole line. Link end → next start, millibits:  
 | text | as in the dictionary | with the added sound |  
